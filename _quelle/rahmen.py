@@ -131,6 +131,7 @@ NAV = [
     ("longevity/", "UMI Longevity", "lon"),
     ("therapien", "Therapien", "ther"),
     ("diagnostik", "Diagnostik", "dia"),
+    ("pakete/", "Pakete", "pak"),
     ("gutscheine/", "Gutscheine", "gut"),
     ("ueber-uns/", "Über uns", "ueber"),
 ]

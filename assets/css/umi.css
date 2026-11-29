@@ -283,3 +283,13 @@ a.card:hover{border-color:var(--accent)}
 @media (max-width:1060px){.nav.open{max-height:calc(100vh - 90px);overflow-y:auto}}
 .btn.ghost.light{background:transparent;color:var(--shell);border-color:var(--shell)}
 .btn.ghost.light:hover{background:var(--shell);color:var(--slate-deep)}
+.nav a,.dd-btn{white-space:nowrap}
+@media (min-width:1061px) and (max-width:1320px){
+  .site-header .wrap{gap:14px}
+  .nav{gap:0}
+  .nav a,.dd-btn{font-size:15px;padding:8px 8px}
+  .head-actions{gap:8px}
+}
+@media (min-width:1061px) and (max-width:1200px){
+  .head-actions .tel{display:none}
+}

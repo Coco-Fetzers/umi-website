@@ -1,0 +1,98 @@
+"""Paketübersicht nach CoCos Tabelle „Pakete Uebersicht“ (Stand 29.11.2026). Ansprache: Sie.
+Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
+from rahmen import Page, a, book, tel, price
+from bausteine import hero, liste, gutschein_hinweis
+
+GKHT = "Ganzkörperhyperthermie"
+HRV = "Messung des vegetativen Nervensystems (HRV)"
+
+# (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext)])
+GRUPPEN = [
+    ("checks", "Kennenlernen und Gesundheit prüfen",
+     "Analyse und Gespräch: Sie erfahren, wo Sie stehen, und besprechen die Ergebnisse mit unserer Ärztin.", [
+        ("Gesundheitscheck", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",
+         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
+        ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Der Gesundheitscheck, erweitert um Labordiagnostik.",
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
+        ("Umweltbelastungscheck", "paket_umweltcheck", "Für alle, die wissen möchten, welchen Umweltbelastungen sie ausgesetzt sind.",
+         ["Ärztliches Gespräch", "Labordiagnostik auf Umweltbelastungen, je nach Fragestellung zum Beispiel Schwermetalle, Schimmel, Toxine oder Mikroplastik", "Befundbesprechung"],
+         "umweltmedizin/", "Mehr zur Umweltmedizin"),
+        ("Energie-Check", "energie_check", "Wenn Sie sich seit Langem erschöpft fühlen.",
+         ["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien)", "Mikronährstoffe", "Schilddrüse",
+          "Befundgespräch mit Therapieplan", f"auf Wunsch {HRV}"], "energie-check/", "Zum Energie-Check"),
+        ("Frauen-Balance-Check", None, "Ein eigener Check für Frauen in der Lebensmitte ist in Vorbereitung.", [], None, None),
+    ]),
+    ("behandlung", "Analyse und Behandlung",
+     "Pakete, die Diagnostik, Gespräch und eine Reihe von Behandlungsterminen in einem festen Ablauf bündeln.", [
+        ("Gesundheits-Reset ++", "paket_gesundheits_reset", "Analyse, Gespräch und eine Serie von Regenerationsbehandlungen.",
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung",
+          f"{GKHT}, 6 Sitzungen", "Oxyvenierung, 12 Sitzungen", "Farblaser, 12 Sitzungen"], "medizin/regenerationskuren/", "Mehr zu den Behandlungen"),
+        ("Darmgesundheit-Reset", "paket_darm_reset", "Analyse des Darms und begleitende Behandlungen.",
+         ["Ärztliches Gespräch", "Mikrobiom-Analyse", "Histamin im Stuhl", "Befundbesprechung",
+          "Empfehlung zu Nahrungsergänzung", "Infusionen nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung"),
+        ("Stress und Erschöpfung", "paket_stress", "Wenn Stress Sie schon lange begleitet.",
+         ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "Infusionen nach ärztlicher Empfehlung"],
+         None, None),
+    ]),
+    ("apherese", "Apherese",
+     "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
+        ("INUSpherese", "apherese_programm", "Zwei Sitzungen mit Begleitdiagnostik vorher und nachher.",
+         ["Beratungsgespräch", "2 Sitzungen INUSpherese", "Dunkelfeldmikroskopie vorher und nachher", "Blutgasanalyse (BGA) vorher und nachher",
+          "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/apherese-programm/", "Mehr zum Ablauf"),
+        ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um Wärme.",
+         ["Alles aus dem Paket INUSpherese", GKHT, "Infusionen nach ärztlicher Empfehlung"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie"),
+        ("INUSpherese ++", "paket_inus_plus_plus", "Mit einer zweiten Runde nach sechs Wochen.",
+         ["Alles aus dem Paket INUSpherese", GKHT, "Nach 6 Wochen: eine weitere Sitzung INUSpherese und eine weitere Ganzkörperhyperthermie"],
+         "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese"),
+        ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
+         ["Beratungsgespräch", "Sitzungen H.E.L.P.-Apherese, Anzahl nach ärztlicher Empfehlung", "Dunkelfeldmikroskopie vorher und nachher",
+          "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese"),
+    ]),
+    ("longevity", "UMI Longevity",
+     "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
+        ("Longevity-Check", "longevity_check", "Wissen, wo Sie stehen.",
+         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs mit Leber", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check"),
+        ("Longevity-Check +", "longevity_check_plus", "Der Longevity-Check, deutlich erweitert.",
+         ["Alles aus dem Longevity-Check", "Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle", "Biologisches Alter",
+          "auf Wunsch Kontrolle nach 6 Monaten"], "longevity/check/", "Zum Longevity-Check"),
+        ("Supplement-Analyse", "supplement_analyse", "Was Sie wirklich brauchen.",
+         ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der Präparate, die Sie schon nehmen", "Befundbesprechung",
+          "Schriftlicher Plan", "auf Wunsch Kontrollwerte nach 6 Monaten"], "longevity/supplement-analyse/", "Zur Supplement-Analyse"),
+        ("Longevity Package", "paket_longevity_package", "Der Longevity-Check + mit ersten Maßnahmen.",
+         ["Alles aus dem Longevity-Check +", "Infusionen", f"2 Sitzungen {GKHT}"], None, None),
+        ("Longevity-Jahr", "paket_longevity_jahr", "Ein Jahr lang ärztlich begleitet.",
+         ["Alles aus dem Longevity-Check +", "Infusionen", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "weitere Apherese nach ärztlicher Empfehlung"],
+         None, None),
+    ]),
+]
+
+
+def _karte(name, key, kurz, inhalte, link, linktext):
+    pr = price(key) if key else '<span class="muted">folgt</span>'
+    li = liste(inhalte) if inhalte else ""
+    more = f'<p style="margin-top:auto;padding-top:10px">{a(link, linktext + " →")}</p>' if link else ""
+    return f'<div class="card"><h3>{name}</h3><p>{kurz}</p>{li}<p class="price">{pr}</p>{more}</div>'
+
+
+def pakete():
+    sprung = " · ".join(a(f"pakete/#{k}", t) for k, t, _, _ in GRUPPEN)
+    teile = []
+    for i, (k, t, intro, items) in enumerate(GRUPPEN):
+        bg = ' class="bg-white"' if i % 2 == 0 else ""
+        karten = "".join(_karte(*x) for x in items)
+        teile.append(f"""<section{bg} id="{k}"><div class="wrap"><h2>{t}</h2><p class="muted" style="max-width:720px">{intro}</p>
+<div class="grid g3" style="margin-top:24px">{karten}</div></div></section>""")
+    return f"""{hero('Pakete · UMI Stuttgart', 'Unsere Pakete im Überblick',
+    'Von Gesundheitscheck bis Longevity-Jahr: In unseren Paketen sind Gespräch, Diagnostik und Behandlung zu einem festen Ablauf gebündelt. Welches Paket zu Ihnen passt, besprechen wir gern mit Ihnen.',
+    book('Termin buchen') + tel('btn ghost', 'Anrufen'))}
+<section class="tight"><div class="wrap"><p>{sprung}</p></div></section>
+{''.join(teile)}
+<section class="tight"><div class="wrap"><div class="note"><b>Zu den Preisen:</b> Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Die genannten Preise sind voraussichtliche Beträge. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. {a('kosten/', 'Mehr zu Kosten und Erstattung')}</div></div></section>
+{gutschein_hinweis()}"""
+
+
+PAGES = [
+    Page("pakete", "Pakete im Überblick: Checks, Apherese, Longevity · UMI Stuttgart",
+         "Alle Pakete von UMI Stuttgart: Gesundheitscheck, Umweltbelastungscheck, Energie-Check, INUSpherese, H.E.L.P.-Apherese, Longevity-Check und Longevity-Jahr.",
+         pakete, nav="pak", crumbs=[(None, "Pakete")]),
+]

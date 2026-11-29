@@ -57,7 +57,20 @@ PREISE = {
     "pflanzen_60": None,
     "pflanzen_45": None,
     "pflanzen_30": None,
-    "apherese_reset": "ca. 5.400 €",
+    "apherese_reset": None,
+    "longevity_check_plus": None,
+    # Pakete laut "Pakete Uebersicht" (CoCo, 29.11.2026), Preise folgen
+    "paket_gesundheitscheck": None,
+    "paket_gesundheitscheck_plus": None,
+    "paket_umweltcheck": None,
+    "paket_gesundheits_reset": None,
+    "paket_darm_reset": None,
+    "paket_stress": None,
+    "paket_inus_plus": None,
+    "paket_inus_plus_plus": None,
+    "paket_help": None,
+    "paket_longevity_package": None,
+    "paket_longevity_jahr": None,
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.

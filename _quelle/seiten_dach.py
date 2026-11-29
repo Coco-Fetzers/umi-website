@@ -222,7 +222,7 @@ def schema_svg():
 def kosten():
     fh, fld = faq([
         ("Was kostet eine Blutwäsche (Apherese)?",
-         f"Eine Sitzung INUSpherese kostet voraussichtlich {price('apherese_sitzung', '')} nach GOÄ. Das Apherese-Programm mit Vorgespräch, Diagnostik, zwei Sitzungen und Nachgespräch kostet voraussichtlich {price('apherese_programm')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
+         f"Eine Sitzung INUSpherese kostet voraussichtlich {price('apherese_sitzung', '')} nach GOÄ. Das Paket INUSpherese mit Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen und Folgekontrolle kostet voraussichtlich {price('apherese_programm')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
         ("Zahlt die private Krankenversicherung?",
          "Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag."),
         ("Behandeln Sie gesetzlich Versicherte?",
@@ -237,7 +237,7 @@ def kosten():
     book('Vorgespräch buchen') + tel('btn ghost', 'Anrufen'))}
 <section class="bg-white"><div class="wrap">
 <h2>Voraussichtliche Kosten der Pakete</h2>
-<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>
+<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt. Alle Pakete mit Inhalten finden Sie unter {a('pakete/', 'Pakete im Überblick')}.</p>
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
 <tr><td>{a('medizin/apherese-programm/', 'Apherese-Programm')}</td><td>{price('apherese_programm')}</td></tr>

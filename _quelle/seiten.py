@@ -13,3 +13,5 @@ try:
     PAGES += seiten_longevity.PAGES
 except ImportError:
     pass
+import seiten_pakete
+PAGES += seiten_pakete.PAGES

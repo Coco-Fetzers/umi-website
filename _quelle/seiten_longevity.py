@@ -19,7 +19,7 @@ def longevity():
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/check/', 'Start hier', 'Longevity-Check', 'Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index und mehr, HRV-Messung und Auswertung mit persönlichem Plan.', price('longevity_check'))}
-<div class="card"><span class="tag">bald</span><h3>Longevity-Check Plus</h3><p>Der Check, erweitert um Zellenergie, Hormone, Schwermetalle, biologisches Alter und Ultraschall.</p></div>
+{card('pakete/#longevity', 'Mehr messen', 'Longevity-Check +', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, Schwermetalle und biologisches Alter.', price('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Check', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', '', 'Zum Energie-Check →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
@@ -57,13 +57,14 @@ def check():
         lead="Wissen, wo du stehst. Der Longevity-Check misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
         preis_html=price("longevity_check"),
         enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor: Entzündung (hsCRP), HbA1c, ApoB, Lp(a), Vitamin D, B12, Ferritin, Omega-3-Index",
-                   "Nervensystem-Messung (HRV)", "Auswertung mit persönlichem Plan"],
+                   "Nervensystem-Messung (HRV)", "Ultraschall des Oberbauchs mit Leber", "Auswertung mit persönlichem Plan"],
         ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und HRV", " am selben Termin, nüchtern."),
                 ("Auswertung", " nach etwa zwei bis drei Wochen, vor Ort oder per Video."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
         passt=["du gesund bist und wissen willst, wo du stehst", "du gezielt etwas tun willst statt zu raten", "du Wert auf eine ärztliche Einordnung legst"],
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Check oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
-        intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend. Ein eigener Frauen-Balance-Check folgt im Frühjahr.</div>
+        intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend. Ein eigener Frauen-Balance-Check ist in Vorbereitung.</div>
+<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, Schwermetalle und biologisches Alter, auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}. {a('pakete/#longevity', 'Alle Longevity-Pakete')}</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),
@@ -183,9 +184,9 @@ def supplement():
         lead="Viele nehmen Nahrungsergänzung nach Gefühl. Die Supplement-Analyse misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.",
         preis_html=price("supplement_analyse"),
         enthalten=["Gespräch zu Ernährung und bisherigen Präparaten", "Mikronährstoffstatus im Blut (Vitamine, Mineralstoffe, Spurenelemente)",
-                   "Prüfung der Präparate, die du schon nimmst", "Schriftlicher Plan", "Kontrollwerte nach 3 Monaten"],
+                   "Prüfung der Präparate, die du schon nimmst", "Befundbesprechung", "Schriftlicher Plan", "Auf Wunsch Kontrollwerte nach 6 Monaten"],
         ablauf=[("Gespräch", " Bring deine Präparate oder Fotos der Packungen mit."), ("Blutabnahme", " am selben Termin."),
-                ("Plan", " Was weg kann, was fehlt, in welcher Dosis."), ("Kontrolle", " nach 3 Monaten.")],
+                ("Plan", " Was weg kann, was fehlt, in welcher Dosis."), ("Kontrolle", " auf Wunsch nach 6 Monaten.")],
         passt=["du Nahrungsergänzung nimmst oder nehmen willst", "du wissen willst, ob sie sinnvoll ist", "du vegan oder vegetarisch lebst"],
         passt_nicht=["du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start"],
         team=["kafle", "buergler"],

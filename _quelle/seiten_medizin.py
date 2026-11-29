@@ -37,7 +37,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("medizin/apherese-programm/", "Apherese-Programm", "Vorgespräch, Diagnostik, zwei Sitzungen INUSpherese, Eluat-Analyse und Nachgespräch.", price("apherese_programm")),
+        ("medizin/apherese-programm/", "Apherese-Programm", "Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und Folgekontrolle, auf Wunsch Eluat-Analyse.", price("apherese_programm")),
         ("energie-check/", "Energie-Check", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
@@ -443,15 +443,19 @@ def apherese_programm():
     return paket(
         eyebrow="Paket · UMI Medizin", line="med",
         h1="Apherese-Programm",
-        lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Vorgespräch, Diagnostik, zwei Sitzungen INUSpherese, Eluat-Analyse und Nachgespräch in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
+        lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und eine Folgekontrolle in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
         preis_html=price("apherese_programm"),
-        enthalten=["Beratungs- und Vorgespräch mit der Ärztin", "Diagnostik vor der Behandlung", "2 Sitzungen INUSpherese",
-                   "Eluat-Analyse der abgefilterten Bestandteile", "Begleitende Infusionen nach ärztlicher Empfehlung", "Nachgespräch mit Befunden",
+        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Dunkelfeldmikroskopie vorher und nachher",
+                   "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle mit Befunden", "Auf Wunsch Eluat-Analyse der abgefilterten Bestandteile",
                    "Hilfe beim Erstattungsantrag an PKV oder Beihilfe"],
+        intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
+<div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie und Infusionen nach ärztlicher Empfehlung. Voraussichtlich {price('paket_inus_plus')}.</p></div>
+<div class="box"><h3>INUSpherese ++</h3><p>Wie INUSpherese +, dazu nach sechs Wochen eine weitere Sitzung INUSpherese und eine weitere Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
+</div><p style="margin-top:12px">{a('pakete/#apherese', 'Alle Apherese-Pakete im Überblick')}</p></div></section>""",
         ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
-                ("Diagnostik", " Labor und Untersuchung, danach auf Wunsch Kostenvoranschlag."),
+                ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
                 ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, innerhalb von fünf Tagen, mit mindestens einem Tag Pause dazwischen."),
-                ("Nachgespräch", " Ergebnisse der Eluat-Analyse, Verlauf, nächste Schritte.")],
+                ("Folgekontrolle", " Messungen danach, auf Wunsch Ergebnisse der Eluat-Analyse, nächste Schritte.")],
         passt=["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"],
         passt_nicht=["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Vorgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"],
         kosten_extra=f'<p>Jede weitere Sitzung voraussichtlich {price("apherese_sitzung", "")}.</p>',
@@ -469,7 +473,7 @@ def energie_check():
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Check schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
         preis_html=price("energie_check"),
         enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien, oxidativer Stress)",
-                   "Mikronährstoffe", "Schilddrüse", "Nervensystem-Messung (HRV)", "Befundgespräch mit Therapieplan"],
+                   "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (HRV)"],
         ablauf=[("Erstgespräch", " Ausführliche Anamnese, etwa 45 Minuten."), ("Labor und HRV", " Blutabnahme und Messung, am selben Tag möglich."),
                 ("Auswertung", " Die Ergebnisse liegen meist nach zwei bis drei Wochen vor."), ("Befundgespräch", " Ergebnisse verstehen, Plan festlegen.")],
         passt=["Sie sind seit Monaten erschöpft", "Ihre Werte beim Hausarzt sind unauffällig", "Sie wollen wissen, woran es liegt"],
