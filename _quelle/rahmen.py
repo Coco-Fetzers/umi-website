@@ -145,8 +145,8 @@ DROPDOWNS = {
                                       ("medizin/regenerationskuren/#oxyvenierung", "Oxyvenierung"),
                                       ("medizin/regenerationskuren/#farblaser", "Farblaser")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
-        ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie"), ("medizin/#heilpraktikerin", "Bei unserer Heilpraktikerin"),
-                            ("medizin/kinder/", "Kinder")]),
+        ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
+        ("Bei unserer Heilpraktikerin", [("medizin/#heilpraktikerin", "Für Erwachsene"), ("medizin/kinder/", "Für Kinder")]),
     ],
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
