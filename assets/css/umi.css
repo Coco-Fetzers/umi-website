@@ -293,3 +293,12 @@ a.card:hover{border-color:var(--accent)}
 @media (min-width:1061px) and (max-width:1200px){
   .head-actions .tel{display:none}
 }
+.hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+@media (max-width:1060px){.hero-img{margin-top:8px}.hero-img img{aspect-ratio:16/9}}
+.foto-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.foto-grid figure{margin:0}
+.foto-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius)}
+.foto-grid figcaption{margin-top:10px;font-weight:600}
+.foto-band{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.foto-band img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius)}
+@media (max-width:760px){.foto-band{grid-template-columns:1fr 1fr}.foto-band img:nth-child(3){display:none}}

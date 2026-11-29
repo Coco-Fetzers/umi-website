@@ -89,3 +89,34 @@ INFUSIONSPREISE = {
 WEITERLEITUNGEN = [
     ("leistungen", "medizin/"),
 ]
+
+# ------------------------------------------------------------ Fotos (CoCo, Ordner "09 Website/Bilder fuer Website", 29.11.2026)
+# Seite -> (Datei in assets/img/fotos, Alternativtext). Ersetzt die Bildmarke rechts im Kopfbereich.
+FOTOS = {
+    "medizin": ("arztgespraech.jpg", "Ärztliches Gespräch am Schreibtisch"),
+    "medizin/kinder": ("kinder.jpg", "Zwei Kinder liegen entspannt im Gras"),
+    "ganzheitliche-sprechstunde": ("akupunktur.jpg", "Akupunktur am Ohr"),
+    "internistische-sprechstunde": ("ekg.jpg", "EKG-Kurve auf Papier"),
+    "umweltmedizin": ("baum.jpg", "Einzelner Baum im Morgenlicht"),
+    "darmgesundheit": ("darm.jpg", "Hände formen ein Herz auf dem Bauch"),
+    "sub-health-syndrom": ("muede.jpg", "Erschöpfte Frau liegt im Bett"),
+    "long-covid-sprechstunde": ("haende.jpg", "Zwei Hände halten sich"),
+    "inuspherese-zentrum-stuttgart": ("inuspherese-behandlung.jpg", "Patientin entspannt während einer Apherese-Behandlung"),
+    "medizin/help-apherese": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
+    "medizin/apherese-programm": ("inuspherese-behandlung-2.jpg", "Patientin während einer INUSpherese-Behandlung"),
+    "energie-check": ("erschoepft.jpg", "Müder Mann fasst sich an die Stirn"),
+    "medizin/regenerationskuren": ("praxis-hyperthermie-liege.jpg", "Hyperthermie-Liege in der Praxis"),
+    "ganzkoerperhyperthermie": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
+    "labordiagnostik": ("labor-mikroskop.jpg", "Mikroskop im Labor"),
+    "longevity": ("familie-generationen.jpg", "Großeltern und Enkelin lachen gemeinsam"),
+    "longevity/check": ("entspannt.jpg", "Entspannte Frau auf dem Sofa"),
+    "longevity/infusionen": ("infusion.jpg", "Frau im Bademantel entspannt bei einer Infusion"),
+    "longevity/nad-infusion": ("wohlfuehlen.jpg", "Frau entspannt sich mit einer Tasse Tee"),
+    "longevity/regenerationskuren": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
+    "longevity/supplement-analyse": ("aerztin-notizen.jpg", "Ärztin notiert Werte auf einem Klemmbrett"),
+    "longevity/apherese-reset": ("inuspherese-filter.jpg", "Filter für die INUSpherese"),
+    "pakete": ("praxis-empfang-schild.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
+    "ueber-uns": ("praxis-besprechung.jpg", "Besprechungsecke in der Praxis"),
+    "ihr-besuch": ("praxis-flur.jpg", "Heller Flur mit Bildern in der Praxis"),
+    "karriere-stellenangebote-jobs": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
+}

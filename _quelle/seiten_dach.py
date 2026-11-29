@@ -180,6 +180,12 @@ def start():
 <div class="team" style="margin-top:28px">{start_team()}</div>
 <p style="margin-top:20px">{a('ueber-uns/', 'Alle im Team kennenlernen')}</p></div></section>
 
+<section class="tight"><div class="wrap"><div class="foto-band">
+<img src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Schild Umweltmedizinisches Institut Stuttgart am Empfang" loading="lazy" width="1200" height="800">
+<img src="{a_img('fotos/praxis-inuspherese-raum.jpg')}" alt="Behandlungsraum für Apherese" loading="lazy" width="1200" height="800">
+<img src="{a_img('fotos/praxis-flur.jpg')}" alt="Heller Flur mit Bildern" loading="lazy" width="1200" height="800"></div>
+<p style="margin-top:16px">{a('praxis/', 'Unsere Räume ansehen')}</p></div></section>
+
 <section><div class="wrap"><div class="split">
 <div><span class="eyebrow">Ihr Besuch bei uns</span><h2>Mitten in Stuttgart-Vaihingen</h2>
 <p>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p>{C.OEFFNUNGSZEITEN}</p>
@@ -362,13 +368,16 @@ def team():
 
 
 def praxis():
-    rooms = ["Empfang", "Wartezimmer", "Behandlungszimmer", "Infusionsraum", "INUSpherese-Raum", "Praxis"]
-    tiles = "".join(f'<div class="person"><div class="ph" style="aspect-ratio:3/2;font-size:20px;font-family:var(--sans)">Foto folgt</div><div class="tx"><h3>{r}</h3></div></div>' for r in rooms)
+    rooms = [("praxis-empfang-schild.jpg", "Empfang", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
+             ("praxis-besprechung.jpg", "Gesprächsecke", "Besprechungsecke mit Stühlen und Tisch"),
+             ("praxis-flur.jpg", "Flur", "Heller Flur mit Bildern und Sitzgelegenheiten"),
+             ("praxis-inuspherese-raum.jpg", "Apherese-Raum", "Behandlungsraum mit Apherese-Geräten und Liegen"),
+             ("praxis-hyperthermie-liege.jpg", "Hyperthermie", "Liege für die Ganzkörperhyperthermie")]
+    tiles = "".join(f'<figure><img src="{a_img("fotos/" + f)}" alt="{alt}" loading="lazy" width="1200" height="800"><figcaption>{r}</figcaption></figure>' for f, r, alt in rooms)
     return f"""{hero('Unsere Räume', 'Ruhige Räume für Gespräch und Behandlung',
     'Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.',
     a('ihr-besuch/', 'Ihr Besuch bei uns', 'btn') + book('Termin buchen', 'btn ghost'))}
-<section class="bg-white"><div class="wrap"><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">{tiles}</div>
-<p class="small muted" style="margin-top:16px">Die Fotos der heutigen Website werden hier übernommen.</p></div></section>"""
+<section class="bg-white"><div class="wrap"><div class="foto-grid">{tiles}</div></div></section>"""
 
 
 def karriere():

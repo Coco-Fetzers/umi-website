@@ -13,6 +13,7 @@ Ohne --live entsteht die Vorschau: Jede Seite trägt "noindex", robots.txt sperr
 alle Suchmaschinen, oben steht ein Vorschau-Hinweis.
 """
 import json
+import re
 import os
 import posixpath
 import sys
@@ -265,6 +266,10 @@ def render(page):
     ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
     title = page.title
     body = body.replace("{{CRUMBS}}", crumbs_html(page))
+    if page.path in getattr(C, "FOTOS", {}):
+        f, alt = C.FOTOS[page.path]
+        img = f'<div class="hero-img"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="1200" height="800" fetchpriority="high"></div>'
+        body = re.sub(r'<div class="hero-mark">.*?</div>', lambda m: img, body, count=1, flags=re.S)
     base = ""
     if page.path == "404":
         base = f'<base href="{C.BASIS_LIVE if LIVE else C.BASIS_VORSCHAU}">\n'
