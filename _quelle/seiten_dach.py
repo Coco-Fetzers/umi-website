@@ -338,7 +338,7 @@ TEAM = [
           "2019 Hausarztpraxis Herrenberg", "2025 Ausbildung Heilpflanzenkunde und Phytotherapie"]),
     ]),
     ("Verwaltung", [
-        ("Bini Göller", "Praxismanagement, Dipl.-Betriebswirtin (FH)", None,
+        ("Bini Göller", "Praxismanagement, Dipl.-Betriebswirtin (FH)", "team-bini-goeller.jpg",
          ["2003 Dipl.-Betriebswirtin (FH), Reutlingen", "Vertrieb und Controlling bei Bosch und der Daimler AG",
           "2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart"]),
     ]),
