@@ -243,7 +243,7 @@ def kosten():
     book('Vorgespräch buchen') + tel('btn ghost', 'Anrufen'))}
 <section class="bg-white"><div class="wrap">
 <h2>Voraussichtliche Kosten der Pakete</h2>
-<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt. Alle Pakete mit Inhalten finden Sie unter {a('pakete/', 'Pakete im Überblick')}.</p>
+<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
 <tr><td>{a('medizin/apherese-programm/', 'Apherese-Programm')}</td><td>{price('apherese_programm')}</td></tr>

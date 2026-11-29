@@ -115,7 +115,6 @@ FOTOS = {
     "longevity/regenerationskuren": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "longevity/supplement-analyse": ("aerztin-notizen.jpg", "Ärztin notiert Werte auf einem Klemmbrett"),
     "longevity/apherese-reset": ("inuspherese-filter.jpg", "Filter für die INUSpherese"),
-    "pakete": ("praxis-empfang-schild.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
     "ueber-uns": ("praxis-besprechung.jpg", "Besprechungsecke in der Praxis"),
     "ihr-besuch": ("praxis-flur.jpg", "Heller Flur mit Bildern in der Praxis"),
     "karriere-stellenangebote-jobs": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),

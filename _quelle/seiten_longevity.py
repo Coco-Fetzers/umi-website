@@ -19,7 +19,7 @@ def longevity():
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/check/', 'Start hier', 'Longevity-Check', 'Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index und mehr, HRV-Messung und Auswertung mit persönlichem Plan.', price('longevity_check'))}
-{card('pakete/#longevity', 'Mehr messen', 'Longevity-Check +', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, Schwermetalle und biologisches Alter.', price('longevity_check_plus'))}
+{card('longevity/#pakete', 'Mehr messen', 'Longevity-Check +', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, Schwermetalle und biologisches Alter.', price('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Check', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', '', 'Zum Energie-Check →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
@@ -64,7 +64,7 @@ def check():
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Check oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend. Ein eigener Frauen-Balance-Check ist in Vorbereitung.</div>
-<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, Schwermetalle und biologisches Alter, auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}. {a('pakete/#longevity', 'Alle Longevity-Pakete')}</p></div>
+<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, Schwermetalle und biologisches Alter, auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),

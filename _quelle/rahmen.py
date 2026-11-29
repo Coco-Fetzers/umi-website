@@ -132,7 +132,6 @@ NAV = [
     ("longevity/", "UMI Longevity", "lon"),
     ("therapien", "Therapien", "ther"),
     ("diagnostik", "Diagnostik", "dia"),
-    ("pakete/", "Pakete", "pak"),
     ("gutscheine/", "Gutscheine", "gut"),
     ("ueber-uns/", "Über uns", "ueber"),
 ]
@@ -270,6 +269,14 @@ def render(page):
         f, alt = C.FOTOS[page.path]
         img = f'<div class="hero-img"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="1200" height="800" fetchpriority="high"></div>'
         body = re.sub(r'<div class="hero-mark">.*?</div>', lambda m: img, body, count=1, flags=re.S)
+    import seiten_pakete
+    if page.path in seiten_pakete.AUF_SEITEN:
+        namen, titel = seiten_pakete.AUF_SEITEN[page.path]
+        blk = seiten_pakete.abschnitt(namen, titel, hier=page.path)
+        k = body.find('<section class="faq')
+        if k < 0:
+            k = body.rfind('<section')
+        body = body[:k] + blk + body[k:]
     base = ""
     if page.path == "404":
         base = f'<base href="{C.BASIS_LIVE if LIVE else C.BASIS_VORSCHAU}">\n'

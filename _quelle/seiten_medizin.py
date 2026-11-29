@@ -451,7 +451,7 @@ def apherese_programm():
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
 <div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie und Infusionen nach ärztlicher Empfehlung. Voraussichtlich {price('paket_inus_plus')}.</p></div>
 <div class="box"><h3>INUSpherese ++</h3><p>Wie INUSpherese +, dazu nach sechs Wochen eine weitere Sitzung INUSpherese und eine weitere Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
-</div><p style="margin-top:12px">{a('pakete/#apherese', 'Alle Apherese-Pakete im Überblick')}</p></div></section>""",
+</div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
         ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
                 ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
                 ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, innerhalb von fünf Tagen, mit mindestens einem Tag Pause dazwischen."),

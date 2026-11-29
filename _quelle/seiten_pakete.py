@@ -14,10 +14,10 @@ GRUPPEN = [
          ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
         ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Der Gesundheitscheck, erweitert um Labordiagnostik.",
          ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
-        ("Umweltbelastungscheck", "paket_umweltcheck", "Für alle, die wissen möchten, welchen Umweltbelastungen sie ausgesetzt sind.",
+        ("Umweltbelastungscheck", "paket_umweltcheck", "Welchen Umweltbelastungen bin ich ausgesetzt?",
          ["Ärztliches Gespräch", "Labordiagnostik auf Umweltbelastungen, je nach Fragestellung zum Beispiel Schwermetalle, Schimmel, Toxine oder Mikroplastik", "Befundbesprechung"],
          "umweltmedizin/", "Mehr zur Umweltmedizin"),
-        ("Energie-Check", "energie_check", "Wenn Sie sich seit Langem erschöpft fühlen.",
+        ("Energie-Check", "energie_check", "Bei anhaltender Erschöpfung.",
          ["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien)", "Mikronährstoffe", "Schilddrüse",
           "Befundgespräch mit Therapieplan", f"auf Wunsch {HRV}"], "energie-check/", "Zum Energie-Check"),
         ("Frauen-Balance-Check", None, "Ein eigener Check für Frauen in der Lebensmitte ist in Vorbereitung.", [], None, None),
@@ -30,7 +30,7 @@ GRUPPEN = [
         ("Darmgesundheit-Reset", "paket_darm_reset", "Analyse des Darms und begleitende Behandlungen.",
          ["Ärztliches Gespräch", "Mikrobiom-Analyse", "Histamin im Stuhl", "Befundbesprechung",
           "Empfehlung zu Nahrungsergänzung", "Infusionen nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung"),
-        ("Stress und Erschöpfung", "paket_stress", "Wenn Stress Sie schon lange begleitet.",
+        ("Stress und Erschöpfung", "paket_stress", "Wenn Stress schon lange zum Alltag gehört.",
          ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "Infusionen nach ärztlicher Empfehlung"],
          None, None),
     ]),
@@ -50,13 +50,13 @@ GRUPPEN = [
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
-        ("Longevity-Check", "longevity_check", "Wissen, wo Sie stehen.",
+        ("Longevity-Check", "longevity_check", "Der Einstieg in UMI Longevity.",
          ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs mit Leber", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check"),
         ("Longevity-Check +", "longevity_check_plus", "Der Longevity-Check, deutlich erweitert.",
          ["Alles aus dem Longevity-Check", "Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle", "Biologisches Alter",
           "auf Wunsch Kontrolle nach 6 Monaten"], "longevity/check/", "Zum Longevity-Check"),
-        ("Supplement-Analyse", "supplement_analyse", "Was Sie wirklich brauchen.",
-         ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der Präparate, die Sie schon nehmen", "Befundbesprechung",
+        ("Supplement-Analyse", "supplement_analyse", "Mikronährstoffe gezielt statt nach Gefühl.",
+         ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der bereits eingenommenen Präparate", "Befundbesprechung",
           "Schriftlicher Plan", "auf Wunsch Kontrollwerte nach 6 Monaten"], "longevity/supplement-analyse/", "Zur Supplement-Analyse"),
         ("Longevity Package", "paket_longevity_package", "Der Longevity-Check + mit ersten Maßnahmen.",
          ["Alles aus dem Longevity-Check +", "Infusionen", f"2 Sitzungen {GKHT}"], None, None),
@@ -91,8 +91,30 @@ def pakete():
 {gutschein_hinweis()}"""
 
 
-PAGES = [
-    Page("pakete", "Pakete im Überblick: Checks, Apherese, Longevity · UMI Stuttgart",
-         "Alle Pakete von UMI Stuttgart: Gesundheitscheck, Umweltbelastungscheck, Energie-Check, INUSpherese, H.E.L.P.-Apherese, Longevity-Check und Longevity-Jahr.",
-         pakete, nav="pak", crumbs=[(None, "Pakete")]),
-]
+def _alle():
+    return {x[0]: x for _, _, _, items in GRUPPEN for x in items}
+
+
+def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
+    """Abschnitt mit Paketkarten für eine Themenseite."""
+    alle = _alle()
+    karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:]))) for n in namen)
+    g = "g3" if len(namen) >= 3 else "g2"
+    i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
+    return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
+<div class="grid {g}" style="margin-top:24px">{karten}</div>
+<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+
+
+# Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.
+AUF_SEITEN = {
+    "umweltmedizin": (["Umweltbelastungscheck"], "Paket zur Umweltmedizin"),
+    "darmgesundheit": (["Darmgesundheit-Reset"], "Paket für Darm und Verdauung"),
+    "sub-health-syndrom": (["Stress und Erschöpfung", "Energie-Check"], "Pakete bei Stress und Erschöpfung"),
+    "inuspherese-zentrum-stuttgart": (["INUSpherese", "INUSpherese +", "INUSpherese ++"], "Pakete zur INUSpherese"),
+    "medizin/help-apherese": (["H.E.L.P.-Apherese"], "Paket zur H.E.L.P.-Apherese"),
+    "medizin/regenerationskuren": (["Gesundheits-Reset ++"], "Alle drei Kuren in einem Paket"),
+    "longevity": (["Longevity-Check +", "Longevity Package", "Longevity-Jahr"], "Mehr als ein Check"),
+}
+
+PAGES = []
