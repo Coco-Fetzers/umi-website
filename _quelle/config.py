@@ -32,7 +32,10 @@ FACEBOOK = "https://www.facebook.com/umistuttgart/"
 # Ein Doctolib-Profil für alle Knöpfe (heute gibt es zwei). PRÜFEN, welches bleibt.
 DOCTOLIB = "https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart"
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
-GUTSCHEIN_SHOP = None
+# Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Betrag frei wählbar ab 500 €.
+# None = Platzhalter, Button führt zum Hinweis "startet in Kürze". Anleitung: Artefakte/09 Website/Gutscheine – Stripe Payment Links einrichten.md
+GUTSCHEIN_LINKS = {"150": None, "300": None, "450": None, "500": None}
+GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
 
 # ------------------------------------------------------------ Preise
 # None = Platzhalter "ab … €" auf der Website. Werte als Text eintragen,

@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, tel, faq, mark, price
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price
 from bausteine import hero, liste, schritte, a_img
 import config as C
 
@@ -20,9 +20,12 @@ def voucher_cards(series="g"):
         amount, name = item[0], item[1]
         line = item[2] if series == "g" else "Ein Geschenk an dein zukünftiges Ich."
         ring = mark("light" if i == 4 else "dach")
-        out.append(f"""<div class="voucher v{i}" role="img" aria-label="Wertgutschein {amount}, {name}">
+        wert = amount.replace("ab ", "").replace(" €", "")
+        motiv = "gesundheit" if series == "g" else "longevity"
+        out.append(f"""<div class="voucher-item"><div class="voucher v{i}" role="img" aria-label="Wertgutschein {amount}, {name}">
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
-<div class="amount">{amount}</div>{ring}</div>""")
+<div class="amount">{amount}</div>{ring}</div>
+{shop(f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
 
 
@@ -35,11 +38,13 @@ def gutscheine():
         ("Wie lange gilt der Gutschein?",
          "Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029."),
         ("Wie bekomme ich den Gutschein?",
-         "Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Sie können ihn ausdrucken oder direkt weiterleiten."),
+         f"Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn {C.GUTSCHEIN_LIEFERZEIT}. Sie können ihn ausdrucken oder direkt weiterleiten."),
         ("Wie kann ich bezahlen?",
-         "Direkt online per PayPal oder Kreditkarte. Den Gutschein erhalten Sie danach sofort als PDF per E-Mail."),
+         "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."),
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
          "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."),
+        ("Kann ich den Betrag ab 500 € selbst wählen?",
+         "Ja. Beim Gutschein „ab 500 €“ geben Sie den Betrag beim Bezahlen selbst ein."),
         ("Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?",
          "Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden."),
         ("Kann ich den Gutschein weiterschenken?",
@@ -51,8 +56,8 @@ def gutscheine():
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
-<p class="lead">Wertgutscheine ab 150 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Sie erhalten ihn als PDF per E-Mail, zum Ausdrucken oder Weiterleiten.</p>
-<div class="btns">{shop()}{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div></div>
+<p class="lead">Wertgutscheine ab 150 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
+<div class="btns">{a('#werte', 'Gutschein auswählen', 'btn')}{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div></div>
 <div class="hero-mark">{mark('lon')}</div></div></section>
 
 <section class="bg-white" id="werte"><div class="wrap">
@@ -61,7 +66,8 @@ def gutscheine():
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
 <div style="margin-top:24px">{voucher_cards('l')}</div>
-<p class="voucher-meta muted">Ab 500 € in Schritten von 50 €. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+<p class="voucher-meta muted">Ab 500 € wählen Sie den Betrag beim Bezahlen selbst. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+{'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}
 </div></section>
 
 <section><div class="wrap"><div class="split">
@@ -75,11 +81,10 @@ def gutscheine():
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
-    ('Online', ' Betrag und Motiv wählen, direkt online bezahlen per PayPal oder Kreditkarte, das PDF kommt sofort per E-Mail. ' + ('' if C.GUTSCHEIN_SHOP else '<i>Der Online-Verkauf startet in Kürze.</i>')),
+    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn {C.GUTSCHEIN_LIEFERZEIT} als PDF per E-Mail.'),
     ('In der Praxis', f' Betrag und Motiv am Empfang wählen und bezahlen, {C.OEFFNUNGSZEITEN}. Das PDF schicken wir Ihnen per E-Mail.'),
     ('Am Telefon', f' Rufen Sie uns an unter {tel()}. Wir schicken Ihnen den Gutschein als PDF per E-Mail.'),
 ])}
-<div class="btns">{shop()}</div>
 <p class="small muted" style="margin-top:14px">Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere {a('gutscheinbedingungen/', 'Gutscheinbedingungen')}.</p>
 </div></div></div></section>
 
@@ -124,10 +129,13 @@ def gutscheinbedingungen():
 <li>Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.</li>
 <li>Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.</li>
 <li>Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).</li>
+<li>Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.</li>
+<li>Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.</li>
 <li>Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.</li>
 </ol>
 <h2>Widerrufsrecht beim Online-Kauf</h2>
-<p>Beim Kauf über unseren Online-Shop gilt ein Widerrufsrecht von 14 Tagen. Die Widerrufsbelehrung und das Muster-Widerrufsformular finden Sie im Shop vor dem Kauf.</p>
+<p>Beim Online-Kauf steht Ihnen als Verbraucherin oder Verbraucher ein Widerrufsrecht von 14 Tagen ab Vertragsschluss zu. Für den Widerruf genügt eine eindeutige Erklärung per E-Mail an <a href="mailto:{C.MAIL}">{C.MAIL}</a> oder per Post. Nach einem Widerruf erstatten wir den Betrag über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Wurde der Gutschein in dieser Zeit bereits eingelöst, ist der Widerruf für den eingelösten Teil ausgeschlossen.</p>
+<p class="muted small">Die vollständige Widerrufsbelehrung mit Muster-Widerrufsformular wird vor dem Verkaufsstart rechtlich geprüft und hier ergänzt.</p>
 <h2>Verkäufer</h2>
 <p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart · Telefon {tel()} · <a href="mailto:{C.MAIL}">{C.MAIL}</a></p>
 </div></section>"""
@@ -434,7 +442,7 @@ Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597
 def datenschutz():
     return f"""<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
 <h1>Datenschutzerklärung</h1>
-<p class="muted small">Entwurf für die neue Website, Stand November 2026. Er beschreibt die Seite, wie sie gebaut ist: ohne Cookies, ohne Analyse-Werkzeuge, mit Schriften vom eigenen Server. Vor dem Livegang prüfen lassen und ergänzen, sobald Analytics, Cookie-Banner oder Gutschein-Shop dazukommen.</p>
+<p class="muted small">Entwurf für die neue Website, Stand November 2026. Er beschreibt die Seite, wie sie gebaut ist: ohne Cookies, ohne Analyse-Werkzeuge, mit Schriften vom eigenen Server. Vor dem Livegang prüfen lassen und ergänzen, sobald Analytics oder ein Cookie-Banner dazukommen.</p>
 <h2>1. Verantwortlich</h2>
 <p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart, Telefon {tel()}, E-Mail <a href="mailto:{C.MAIL}">{C.MAIL}</a>.</p>
 <h2>2. Aufruf der Website</h2>
@@ -446,7 +454,7 @@ def datenschutz():
 <h2>5. Terminbuchung über Doctolib</h2>
 <p>Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.</p>
 <h2>6. Gutscheinkauf</h2>
-<p>Der Online-Kauf von Gutscheinen läuft über einen externen Shop-Anbieter. Angaben dazu ergänzen wir mit dem Start des Shops. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.</p>
+<p>Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.</p>
 <h2>7. Links zu sozialen Netzwerken</h2>
 <p>Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.</p>
 <h2>8. Ihre Rechte</h2>

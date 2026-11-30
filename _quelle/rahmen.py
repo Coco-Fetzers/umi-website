@@ -83,11 +83,18 @@ def book(label="Termin buchen", cls="btn", url=None):
     return f'<a class="{cls}" href="{u}" rel="noopener" target="_blank">{label}</a>'
 
 
-def shop(label="Gutschein online kaufen", cls="btn", value=None):
-    if C.GUTSCHEIN_SHOP:
-        return f'<a class="{cls}" href="{C.GUTSCHEIN_SHOP}" rel="noopener" target="_blank">{label}</a>'
-    return (f'<a class="{cls}" href="#" aria-disabled="true" '
-            f'title="Der Online-Shop wird gerade eingerichtet">{label} (in Kürze)</a>')
+def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
+    """Kaufen-Button für einen Gutscheinwert. Führt zum Stripe Payment Link; das Motiv geht als client_reference_id mit."""
+    url = C.GUTSCHEIN_LINKS.get(wert)
+    if url:
+        ref = f"?client_reference_id={motiv}-{wert}" if motiv else ""
+        return f'<a class="{cls}" href="{url}{ref}" rel="noopener">{label}</a>'
+    return (f'<a class="{cls}" href="#online-folgt" data-platzhalter="stripe-{wert}" '
+            f'title="Der Online-Kauf wird gerade eingerichtet">{label}</a>')
+
+
+def shop_aktiv():
+    return any(C.GUTSCHEIN_LINKS.values())
 
 
 def tel(cls=None, text=None):
