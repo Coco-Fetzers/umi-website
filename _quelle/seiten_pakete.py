@@ -20,7 +20,6 @@ GRUPPEN = [
         ("Energie-Check", "energie_check", "Bei anhaltender Erschöpfung.",
          ["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien)", "Mikronährstoffe", "Schilddrüse",
           "Befundgespräch mit Therapieplan", f"auf Wunsch {HRV}"], "energie-check/", "Zum Energie-Check"),
-        ("Frauen-Balance-Check", None, "Ein Check für Frauen in der Lebensmitte bei unserer Heilpraktikerin Aurelia Bürgler ist in Vorbereitung.", [], None, None),
     ]),
     ("behandlung", "Analyse und Behandlung",
      "Pakete, die Diagnostik, Gespräch und eine Reihe von Behandlungsterminen in einem festen Ablauf bündeln.", [
