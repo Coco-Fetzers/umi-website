@@ -377,7 +377,7 @@ def team():
 
 def praxis():
     rooms = [("praxis-empfang-schild.jpg", "Empfang", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
-             ("praxis-besprechung.jpg", "Gesprächsecke", "Besprechungsecke mit Stühlen und Tisch"),
+             ("praxis-besprechung.jpg", "Patientenwartezimmer", "Patientenwartezimmer mit Stühlen und Tisch"),
              ("praxis-flur.jpg", "Flur", "Heller Flur mit Bildern und Sitzgelegenheiten"),
              ("praxis-inuspherese-raum.jpg", "Apherese-Raum", "Behandlungsraum mit Apherese-Geräten und Liegen"),
              ("praxis-hyperthermie-liege.jpg", "Hyperthermie", "Liege für die Ganzkörperhyperthermie")]
