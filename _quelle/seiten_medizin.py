@@ -289,7 +289,7 @@ def apherese():
         ("Ist das eine Dialyse?", "Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma."),
         ("Bekomme ich fremdes Plasma?", "Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig."),
         ("Tut das weh und ist es gut verträglich?", "Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf."),
-        ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen innerhalb von fünf Tagen, mit mindestens einem Tag Pause dazwischen."),
+        ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf."),
         ("Was kostet die INUSpherese®?", f"Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}, zwei Behandlungen inklusive Vorgesprächen, Untersuchungen, Überwachung und begleitenden Infusionen voraussichtlich {price('apherese_programm')}. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
         ("Zahlt das meine Krankenkasse?", "In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen erstatten in Einzelfällen. Wir beraten Sie dazu."),
     ])
@@ -321,13 +321,14 @@ def apherese():
 <section id="filter"><div class="wrap">
 <span class="eyebrow">Teil 2</span><h2>Was die INUSpherese® aus dem Plasma filtert</h2>
 <div class="split"><div><p>Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.</p>
-<p>Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.</p></div>
+<p>Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.</p>
+<p class="small muted">Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.</p></div>
 <div class="svg-schema">{schema_svg()}</div></div>
 <h3 style="margin-top:36px">In Studien gemessen</h3>
 <div class="stoffe">{t2}</div>
 <div class="box" style="margin-top:20px"><h3>Was der Filter außerdem zurückhalten kann</h3>
 <p>Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:</p>
-{liste(['Chemikalien wie Pestizide und organische Lösemittel', 'Schwermetalle', 'Immunkomplexe, Allergene und Stoffwechselprodukte'])}
+{liste(['Chemikalien wie Pestizide und organische Lösemittel', 'Schwermetalle und an Metalle gebundene Stoffe', 'Entzündungsbotenstoffe wie Zytokine', 'Immunkomplexe, Autoantikörper und Allergene', 'an Eiweiße oder Fette gebundene Stoffwechselprodukte'])}
 <p class="small muted" style="margin:0">Dazu gibt es bisher nur Herstellerangaben und einzelne Fallberichte, noch keine größeren Studien. Ob und welche dieser Stoffe in Ihrem Fall im Filter bleiben, kann die Eluat-Analyse zeigen.</p></div>
 <div class="note" style="margin-top:24px"><b>Zur Studienlage:</b> Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.</div>
 </div></section>
@@ -351,7 +352,7 @@ def apherese():
 <div><h2>So läuft es ab</h2>{schritte([
     ('Erstgespräch', ' Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.'),
     ('Labor vorher', ' Wir messen die Werte, auf die es in Ihrem Fall ankommt.'),
-    ('Zwei Behandlungen', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen innerhalb von fünf Tagen, mit mindestens einem Tag Pause dazwischen.'),
+    ('Zwei Behandlungen', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.'),
     ('Auswertung', ' Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.'),
 ])}</div>
 <div class="box"><h3>Was dazugehört</h3>{liste([
@@ -364,7 +365,12 @@ def apherese():
 ])}
 <p class="price-line" style="margin:16px 0 0"><b>Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('medizin/apherese-programm/', 'Apherese-Programm')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
-</div></div></section>
+</div></div>
+<div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Wann wir keine INUSpherese® machen</h3>
+<p>Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:</p>
+{liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'zu niedrige Fibrinogen- oder Albuminwerte', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
+<p class="small muted" style="margin:0">Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.</p></div>
+</div></section>
 
 <section class="bg-white" id="verfahren"><div class="wrap">
 <h2>INUSpherese, H.E.L.P. und andere Verfahren</h2>
@@ -455,7 +461,7 @@ def apherese_programm():
 </div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
         ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
                 ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
-                ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, innerhalb von fünf Tagen, mit mindestens einem Tag Pause dazwischen."),
+                ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, im Abstand von zwei bis drei Tagen."),
                 ("Folgekontrolle", " Messungen danach, auf Wunsch Ergebnisse der Eluat-Analyse, nächste Schritte.")],
         passt=["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"],
         passt_nicht=["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Vorgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"],
@@ -487,11 +493,11 @@ def energie_check():
 
 KUREN = [
     ("Wärmekur", "Ganzkörperhyperthermie, 6 Sitzungen", "kur_hyperthermie",
-     "Kontrollierte Erwärmung des ganzen Körpers bis etwa 40,5 °C mit wassergefilterter Infrarot-A-Strahlung, ärztlich überwacht. Je Sitzung etwa zwei Stunden mit Ruhephase."),
+     "Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase."),
     ("Oxyvenierung", "nach Regelsberger, 12 Sitzungen", "kur_oxyvenierung",
-     "Sauerstoff wird in kleinen Mengen langsam in die Vene gegeben. Ein über Jahrzehnte angewandtes naturheilkundliches Verfahren."),
+     "Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten."),
     ("Farblaser", "intravasale Farblasertherapie, 12 Sitzungen", "kur_farblaser",
-     "Licht verschiedener Wellenlängen wird über eine feine Kanüle in die Vene geleitet. Eine Sitzung dauert etwa 30 bis 60 Minuten."),
+     "Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten."),
 ]
 
 
@@ -499,16 +505,41 @@ def kuren_html(du=False):
     return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span></div>' for n, s, k, d in KUREN)
 
 
+VERFAHREN_DETAILS = [
+    ("oxyvenierung-details", "Oxyvenierung nach Dr. Regelsberger",
+     "Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.",
+     "Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.",
+     ["akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall", "akute Infektion mit hohem Fieber oder Lungenentzündung",
+      "Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)", "Morbus Osler", "Schwangerschaft",
+      "nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung"]),
+    ("farblaser-details", "Intravasale Farblasertherapie",
+     "Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.",
+     "Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.",
+     ["Entzündung, Infektion oder Verletzung an der Einstichstelle", "erhöhte Blutungsneigung oder Gerinnungsstörung",
+      "instabiler Kreislauf oder eine schwere akute Erkrankung", "Unverträglichkeit gegenüber Materialien des Zugangs",
+      "Medikamente, die lichtempfindlich machen, prüfen wir vorher"]),
+]
+
+
+def verfahren_details():
+    boxes = "".join(f"""<div class="box" id="{i}"><h3>{n}</h3><p>{t}</p><p><b>Dauer:</b> {d}</p>
+<p style="margin-bottom:6px"><b>Wann wir nicht behandeln:</b></p>{liste(k)}</div>""" for i, n, t, d, k in VERFAHREN_DETAILS)
+    return f"""<section id="verfahren"><div class="wrap"><span class="eyebrow">Die Verfahren im Detail</span><h2>So funktionieren Oxyvenierung und Farblaser</h2>
+<div class="grid g2" style="margin-top:24px">{boxes}</div>
+<p class="small muted" style="margin-top:16px">Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.</p></div></section>"""
+
+
 def regeneration_med():
     fh, fld = faq([
         ("Welche Kur passt zu mir?", "Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben."),
         ("Kann ich Kuren kombinieren?", "Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab."),
-        ("Wie oft komme ich?", "Die Wärmekur hat 6 Termine, Oxyvenierung und Farblaser je 12. Meist ein- bis zweimal pro Woche."),
+        ("Wie oft komme ich?", "Die Wärmekur hat 6 Termine im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest."),
     ])
     body = f"""{hero('Paket · UMI Medizin', 'Regenerationskuren', 'Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.',
     book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen'), 'med')}
 <section class="bg-white"><div class="wrap"><div class="grid g3">{kuren_html()}</div>
 <p style="margin-top:20px">{a('ganzkoerperhyperthermie/', 'Alles zur Ganzkörperhyperthermie')}</p></div></section>
+{verfahren_details()}
 <section><div class="wrap"><div class="split"><div><h2>So läuft eine Kur ab</h2>{schritte([
     ('Erstgespräch', ' Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.'),
     ('Kosten', ' Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.'),
@@ -522,17 +553,17 @@ def regeneration_med():
 def hyperthermie():
     fh, fld = faq([
         ("Wie fühlt sich eine Ganzkörperhyperthermie an?", "Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend."),
-        ("Wie lange dauert eine Sitzung?", "Insgesamt etwa zwei Stunden mit Vorbereitung, Erwärmung, Plateau- und Ruhephase."),
+        ("Wie lange dauert eine Sitzung?", "Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf."),
         ("Was soll ich vorher beachten?", "Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen."),
         ("Wie wird überwacht?", "Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen."),
-        ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Häufig ist eine Kur mit 6 Sitzungen."),
+        ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Häufig ist eine Kur mit 6 Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen."),
         ("Kann ich danach Auto fahren?", "Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen."),
         ("Was kostet eine Ganzkörperhyperthermie?", f"Die Wärmekur mit 6 Sitzungen kostet voraussichtlich {price('kur_hyperthermie', '')}. Einzelne Sitzungen sind möglich, die Kosten nennen wir Ihnen vorab."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
     body = f"""{hero('Regeneration · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
-    'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
+    'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
     book('Erstgespräch buchen') + a('medizin/regenerationskuren/', 'Zur Wärmekur', 'btn ghost'), 'med',
     f'<p class="price-line"><b>Wärmekur mit 6 Sitzungen voraussichtlich {price("kur_hyperthermie", "")}</b> · nach GOÄ</p>')}
 <section class="bg-white"><div class="wrap"><div class="split">
@@ -544,9 +575,10 @@ def hyperthermie():
     ('Ruhephase', ' 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.')])}</div>
 <div><h2>Milde und moderate Hyperthermie</h2>
 <p>Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.</p>
+<p>Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.</p>
 <h3 style="margin-top:28px">Wann wir keine Hyperthermie machen</h3>
-{liste(['höhergradige Herzschwäche', 'schwere arterielle Durchblutungsstörungen', 'schwere Organschwäche', 'akute schwere Entzündungen',
-        'nicht eingestellter Bluthochdruck', 'nicht eingestellte Schilddrüsenüberfunktion', 'Schwangerschaft', 'Epilepsie und andere Anfallsleiden'])}
+{liste(['akute Infektion, Fieber oder akute Entzündung', 'höhergradige Herzschwäche oder relevante Herzrhythmusstörungen', 'schwere arterielle Durchblutungsstörungen', 'schwere Organschwäche',
+        'nicht eingestellter Bluthochdruck oder instabiler Kreislauf', 'nicht eingestellte Schilddrüsenüberfunktion', 'starker Flüssigkeitsmangel', 'gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können', 'Schwangerschaft', 'Epilepsie und andere Anfallsleiden'])}
 <p class="small muted">Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.</p></div>
 </div></div></section>
 <section><div class="wrap"><div class="grid g2">{kosten_box()}
