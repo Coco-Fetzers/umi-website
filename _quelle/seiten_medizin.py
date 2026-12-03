@@ -335,7 +335,7 @@ def apherese():
 
 <section class="bg-dark" id="eluat"><div class="wrap"><div class="split">
 <div><span class="eyebrow" style="color:var(--euca)">Eluat-Analyse</span><h2 style="color:var(--shell)">Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.</h2></div>
-<div><p>Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.</p></div>
+<div><p>Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.</p><p>Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte 86,75&nbsp;€ bis 568&nbsp;€.</p></div>
 </div></div></section>
 
 <section class="bg-white" id="fuer-wen"><div class="wrap"><div class="split wide">
@@ -360,7 +360,7 @@ def apherese():
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
     'Begleitende Infusionen, wenn ärztlich sinnvoll oder auf Wunsch<sup>*</sup>',
-    'Auf Wunsch Analyse des Eluats in einem externen Labor',
+    'Auf Wunsch Analyse des Eluats in einem externen Labor, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang',
     'Nachgespräch',
 ])}
 <p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
@@ -454,7 +454,7 @@ def apherese_programm():
         lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und eine Folgekontrolle in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
         preis_html=price("apherese_programm"),
         enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex<sup>*</sup>", "Dunkelfeldmikroskopie vorher und nachher<sup>*</sup>",
-                   "Blutgasanalyse (BGA) vorher und nachher<sup>*</sup>", "Folgekontrolle mit Befunden", "Auf Wunsch Eluat-Analyse der abgefilterten Bestandteile",
+                   "Blutgasanalyse (BGA) vorher und nachher<sup>*</sup>", "Folgekontrolle mit Befunden", "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)",
                    "Hilfe beim Erstattungsantrag an PKV oder Beihilfe"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
 <div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus')}.</p></div>
@@ -612,7 +612,7 @@ def diagnostik():
         ("umwelt", "Umweltmedizin", [
             ("Schwermetalle", "z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen"),
             ("Umweltbelastungen", "z. B. Pestizide und ausgewählte PFAS"),
-            ("Eluat-Analyse", "Analyse der abgefilterten Rückstände nach der INUSpherese®"),
+            ("Eluat-Analyse", "Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang"),
             ("Umweltmedizin", "Anamnese, Messung und Einordnung: " + a("umweltmedizin/", "zum Schwerpunkt"))]),
         ("untersuchungen", "Untersuchungen in der Praxis", [
             ("Körperliche Untersuchung", "mit ausführlicher Anamnese"), ("Ruhe-EKG", ""),

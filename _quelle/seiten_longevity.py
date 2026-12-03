@@ -34,7 +34,7 @@ def longevity():
 {card('longevity/supplement-analyse/', 'Analyse', 'Supplement-Analyse', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price('supplement_analyse'))}
 <div style="margin-top:16px">{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', price('pflanzen_45'))}</div></div>
 <div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
-{card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher, Eluat-Analyse und Auswertungsgespräch.', price('apherese_reset'))}</div>
+{card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>
 </div></div></section>
 <section id="ausgleichen"><div class="wrap"><div class="grid g2">
 <div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit HRV, Entspannungstraining und Hormonberatung für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
@@ -66,7 +66,7 @@ def check():
         team=["kafle"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend. Ein Frauen-Balance-Check bei unserer Heilpraktikerin ist in Vorbereitung. Bei Interesse melde dich bitte telefonisch.</div>
 <div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity-Check</h3>{liste(LAB_LONGEVITY)}</div>
-<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, und Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}.</p></div>
+<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, und Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Voraussichtlich {price('longevity_check_plus')}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),
@@ -247,7 +247,7 @@ def reset():
         lead="Die Apherese filtert das Blutplasma außerhalb des Körpers. Im Apherese Reset verbinden wir zwei Sitzungen INUSpherese mit Labor vorher und nachher, Eluat-Analyse und einem Auswertungsgespräch. Für Gesunde, ärztlich begleitet. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
         preis_html=price("apherese_reset"),
         enthalten=["Vorgespräch mit der Ärztin", "Labor vorher und nachher (Entzündung, Blutfette, Schadstoffe)", "2 Sitzungen INUSpherese",
-                   "Eluat-Analyse", "Auswertungsgespräch"],
+                   "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)", "Auswertungsgespräch"],
         ablauf=[("Vorgespräch", " Passt die Apherese zu dir? Aufklärung über Ablauf und Risiken."), ("Labor", " Ausgangswerte."),
                 ("Zwei Sitzungen", " je etwa zwei bis drei Stunden, im Abstand von zwei bis drei Tagen."), ("Auswertung", " Eluat-Analyse und Labor danach, gemeinsam besprochen.")],
         passt=["du gesund bist und dich für die Apherese interessierst", "du Messwerte vorher und nachher sehen willst", "du dir zwei Behandlungstage freihalten kannst"],
@@ -271,7 +271,7 @@ def preise():
         ("longevity/regenerationskuren/", "Wärmekur", "Ganzkörperhyperthermie, 6 Sitzungen", price("kur_hyperthermie")),
         ("longevity/regenerationskuren/", "Oxyvenierung", "12 Sitzungen", price("kur_oxyvenierung")),
         ("longevity/regenerationskuren/", "Farblaser", "12 Sitzungen", price("kur_farblaser")),
-        ("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Eluat-Analyse, Auswertung", price("apherese_reset")),
+        ("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset")),
         ("inuspherese-zentrum-stuttgart/", "INUSpherese einzeln", "je Sitzung", price("apherese_sitzung", "")),
     ]
     tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
