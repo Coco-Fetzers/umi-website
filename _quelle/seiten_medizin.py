@@ -497,7 +497,7 @@ KUREN = [
 
 
 def kuren_html(du=False):
-    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span></div>' for n, s, k, d in KUREN)
+    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)</p></div>' for n, s, k, d in KUREN)
 
 
 VERFAHREN_DETAILS = [
@@ -553,7 +553,7 @@ def hyperthermie():
         ("Wie wird überwacht?", "Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen."),
         ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Häufig ist eine Kur mit 6 Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen."),
         ("Kann ich danach Auto fahren?", "Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen."),
-        ("Was kostet eine Ganzkörperhyperthermie?", f"Die Wärmekur mit 6 Sitzungen kostet voraussichtlich {price('kur_hyperthermie', '')}. Einzelne Sitzungen sind möglich, die Kosten nennen wir Ihnen vorab."),
+        ("Was kostet eine Ganzkörperhyperthermie?", f"Die Wärmekur mit 6 Sitzungen kostet voraussichtlich {price('kur_hyperthermie', '')}. Eine einzelne Sitzung kostet voraussichtlich {price('hyperthermie_sitzung', '')}, dazu einmalig 30 € für die Aufklärung. Im Kurpreis ist die Aufklärung enthalten."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
