@@ -28,7 +28,9 @@ const GROUPS = [
       await p.goto(BASE + pg, { waitUntil: 'load' });
       const d = await p.evaluate(() => {
         document.querySelectorAll('details').forEach(x => x.open = true);
-        document.querySelectorAll('img').forEach(i => { i.setAttribute('src', i.src); i.removeAttribute('loading'); i.removeAttribute('srcset'); });
+        document.querySelectorAll('.person .ph, .team-row img').forEach(e => { const x = document.createElement('div'); x.className = 'x-platz'; x.textContent = 'X'; e.replaceWith(x); });
+        document.querySelectorAll('img').forEach(i => { const f = i.closest('figure, .hero-img, .foto-grid > *, .foto-band > *'); (f && !f.querySelector('h2,h3,p,ul')) ? f.remove() : i.remove(); });
+        document.querySelectorAll('.foto-grid, .foto-band').forEach(e => { if (!e.textContent.trim()) e.remove(); });
         document.querySelectorAll('a[href]').forEach(a => a.setAttribute('href', a.href));
         const m = document.querySelector('main');
         m.querySelectorAll('script').forEach(s => s.remove());
@@ -56,7 +58,7 @@ const GROUPS = [
   img { max-height: 55mm !important; width: auto !important; max-width: 100% !important; break-inside: avoid; }
   .card, .box, .note, .stoff, details, tr, li, .person { break-inside: avoid; }
   .person .ph img, .team-row img { width:100% !important; height:100% !important; max-height:none !important; object-fit:cover; }
-  .person .ph { max-height: 50mm; } .team { grid-template-columns: repeat(3, 1fr) !important; }
+  .x-platz { border: 1px solid #999; height: 28mm; display:flex; align-items:center; justify-content:center; font-size: 28px; color:#999; } .team { grid-template-columns: repeat(3, 1fr) !important; }
   .btn, .btns a { border: 1px solid #999 !important; background: #fff !important; color: #222 !important; }
   .faq details > div { display: block !important; }
   .faq summary::after { content: "" !important; }
