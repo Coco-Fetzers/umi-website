@@ -378,6 +378,8 @@ def team():
 def praxis():
     rooms = [("praxis-empfang-schild.jpg", "Empfang", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
              ("praxis-besprechung.jpg", "Patientenwartezimmer", "Patientenwartezimmer mit Stühlen und Tisch"),
+             ("praxis-sprechzimmer-1.jpg", "Sprechzimmer", "Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze"),
+             ("praxis-sprechzimmer-2.jpg", "Sprechzimmer", "Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege"),
              ("praxis-flur.jpg", "Flur", "Heller Flur mit Bildern und Sitzgelegenheiten"),
              ("praxis-inuspherese-raum.jpg", "Apherese-Raum", "Behandlungsraum mit Apherese-Geräten und Liegen"),
              ("praxis-hyperthermie-liege.jpg", "Hyperthermie", "Liege für die Ganzkörperhyperthermie")]
@@ -494,7 +496,7 @@ PAGES = [
          "Lernen Sie das Team von UMI Stuttgart kennen: Ärztinnen, Heilpraktikerin und Fachkräften mit Dialyse- und Apherese-Erfahrung.",
          team, nav="ueber", crumbs=[(None, "Über uns")]),
     Page("praxis", "Unsere Räume · UMI Stuttgart",
-         "Eindrücke aus der Praxis von UMI Stuttgart in Stuttgart-Vaihingen: Empfang, Behandlungszimmer, Infusionsraum, INUSpherese-Raum.",
+         "Eindrücke aus der Praxis von UMI Stuttgart in Stuttgart-Vaihingen: Empfang, Sprechzimmer, Behandlungszimmer, Infusionsraum, INUSpherese-Raum.",
          praxis, nav="ueber", crumbs=[("ueber-uns/", "Über uns"), (None, "Unsere Räume")]),
     Page("karriere-stellenangebote-jobs", "Karriere und Stellenangebote · UMI Stuttgart",
          "Jobs bei UMI Stuttgart: Apheresefachkraft, Ärztin oder Arzt, Vertretung. Kleines Team, geregelte Arbeitszeiten, Stuttgart-Vaihingen.",
