@@ -12,16 +12,18 @@ LAB_CHECK_PLUS = ["Großes Blutbild", "Nieren- und Leberwerte", "Natrium, Kalium
 LAB_LONGEVITY = ["Großes Blutbild", "Nieren- und Leberwerte", "Cholesterin, HDL, LDL, Triglyceride", "HbA1c (Langzeitzucker) und HOMA-Index",
                  "hs-CRP und Interleukin-6", "Ferritin", "Mitochondrienfunktion", "Coenzym Q10", "Glutathion (oxidiert und reduziert)",
                  "Nitrotyrosin", "Lipidperoxidation und oxidiertes LDL"]
-INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex"
+S = '<sup class="stern">*</sup>'
+FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
+INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex" + S
 
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext, [Laborwerte])])
 GRUPPEN = [
     ("checks", "Kennenlernen und Gesundheit prüfen",
      "Analyse und Gespräch: Sie erfahren, wo Sie stehen, und besprechen die Ergebnisse mit unserer Ärztin.", [
         ("Gesundheitscheck", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",
-         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None, []),
+         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)" + S, "Befundbesprechung"], None, None, []),
         ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Der Gesundheitscheck, erweitert um Labordiagnostik.",
-         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None, LAB_CHECK_PLUS),
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)" + S, "Befundbesprechung"], None, None, LAB_CHECK_PLUS),
         ("Umweltbelastungscheck", "paket_umweltcheck", "Welchen Umweltbelastungen bin ich ausgesetzt?",
          ["Ärztliches Gespräch", "Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik", "Befundbesprechung",
           "Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden"],
@@ -35,7 +37,7 @@ GRUPPEN = [
     ("behandlung", "Analyse und Behandlung",
      "Pakete, die Diagnostik, Gespräch und eine Reihe von Behandlungsterminen in einem festen Ablauf bündeln.", [
         ("Gesundheits-Reset ++", "paket_gesundheits_reset", "Analyse, Gespräch und eine Serie von Regenerationsbehandlungen.",
-         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung",
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)" + S, "Befundbesprechung",
           f"{GKHT}, 6 Sitzungen", "Oxyvenierung, 12 Sitzungen", "Farblaser, 12 Sitzungen"], "medizin/regenerationskuren/", "Mehr zu den Behandlungen",
          ["alle Werte aus dem Gesundheitscheck +", "Lipoprotein(a)", "Vitamine B1, B2, B6, B12 und Folsäure", "Omega-3-Index", "Selen, Zink, Kupfer, Mangan",
           "Malondialdehyd (MDA) und oxidiertes LDL", "Transferrinsättigung"]),
@@ -51,17 +53,17 @@ GRUPPEN = [
     ("apherese", "Apherese",
      "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
         ("INUSpherese", "apherese_programm", "Zwei Sitzungen mit Begleitdiagnostik vorher und nachher.",
-         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher", "Blutgasanalyse (BGA) vorher und nachher",
+         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/apherese-programm/", "Mehr zum Ablauf", []),
         ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um Wärme.",
          ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
         ("INUSpherese ++", "paket_inus_plus_plus", "Mit einer zweiten Runde nach sechs Wochen.",
-         ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen", f"2 Sitzungen {GKHT}",
-          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"],
+         ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen" + S, f"2 Sitzungen {GKHT}",
+          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"],
          "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
-         ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "Begleitende Infusion mit Vitamin C und Glutathion", "Dunkelfeldmikroskopie vorher und nachher",
-          "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
+         ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "Begleitende Infusion mit Vitamin C und Glutathion" + S, "Dunkelfeldmikroskopie vorher und nachher" + S,
+          "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
@@ -101,7 +103,7 @@ def pakete():
         bg = ' class="bg-white"' if i % 2 == 0 else ""
         karten = "".join(_karte(*x) for x in items)
         teile.append(f"""<section{bg} id="{k}"><div class="wrap"><h2>{t}</h2><p class="muted" style="max-width:720px">{intro}</p>
-<div class="grid g3" style="margin-top:24px">{karten}</div></div></section>""")
+<div class="grid g3" style="margin-top:24px">{karten}</div>{FUSSNOTE if S in karten else ""}</div></section>""")
     return f"""{hero('Pakete · UMI Stuttgart', 'Unsere Pakete im Überblick',
     'Von Gesundheitscheck bis Longevity-Jahr: In unseren Paketen sind Gespräch, Diagnostik und Behandlung zu einem festen Ablauf gebündelt. Welches Paket zu Ihnen passt, besprechen wir gern mit Ihnen.',
     book('Termin buchen') + tel('btn ghost', 'Anrufen'))}
@@ -123,7 +125,7 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
     i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
     return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div class="grid {g}" style="margin-top:24px">{karten}</div>
-<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE if S in karten else ""}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
 
 
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.

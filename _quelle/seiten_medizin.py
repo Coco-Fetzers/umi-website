@@ -359,10 +359,11 @@ def apherese():
     'Ausführliche Anamnese vor dem ersten Termin',
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
-    'Begleitende Infusionen, wenn ärztlich sinnvoll oder auf Wunsch',
+    'Begleitende Infusionen, wenn ärztlich sinnvoll oder auf Wunsch<sup>*</sup>',
     'Auf Wunsch Analyse des Eluats in einem externen Labor',
     'Nachgespräch',
 ])}
+<p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
 <p class="price-line" style="margin:16px 0 0"><b>Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('medizin/apherese-programm/', 'Apherese-Programm')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
 </div></div>
@@ -452,20 +453,20 @@ def apherese_programm():
         h1="Apherese-Programm",
         lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und eine Folgekontrolle in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
         preis_html=price("apherese_programm"),
-        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex", "Dunkelfeldmikroskopie vorher und nachher",
-                   "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle mit Befunden", "Auf Wunsch Eluat-Analyse der abgefilterten Bestandteile",
+        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex<sup>*</sup>", "Dunkelfeldmikroskopie vorher und nachher<sup>*</sup>",
+                   "Blutgasanalyse (BGA) vorher und nachher<sup>*</sup>", "Folgekontrolle mit Befunden", "Auf Wunsch Eluat-Analyse der abgefilterten Bestandteile",
                    "Hilfe beim Erstattungsantrag an PKV oder Beihilfe"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
 <div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus')}.</p></div>
-<div class="box"><h3>INUSpherese ++</h3><p>Das Programm mit zwei Begleitinfusionen und zwei Ganzkörperhyperthermien. Nach sechs Wochen folgen eine weitere Sitzung INUSpherese, eine Infusion und eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
+<div class="box"><h3>INUSpherese ++</h3><p>Das Programm mit zwei Begleitinfusionen<sup>*</sup> und zwei Ganzkörperhyperthermien. Nach sechs Wochen folgen eine weitere Sitzung INUSpherese, eine Infusion<sup>*</sup> und eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
 </div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
         ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
-                ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
+                ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse<sup>*</sup>. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
                 ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, im Abstand von zwei bis drei Tagen."),
                 ("Folgekontrolle", " Messungen danach, auf Wunsch Ergebnisse der Eluat-Analyse, nächste Schritte.")],
         passt=["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"],
         passt_nicht=["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Vorgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"],
-        kosten_extra=f'<p>Jede weitere Sitzung voraussichtlich {price("apherese_sitzung", "")}.</p>',
+        kosten_extra=f'<p>Jede weitere Sitzung voraussichtlich {price("apherese_sitzung", "")}.</p><p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>',
         team=["kafle", "gusic", "gentsch"],
         faqs=[("Kann ich nur eine Sitzung buchen?", "Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Das Programm ist für alle gedacht, die einen festen Rahmen mit Diagnostik möchten."),
               ("Muss ich für das Programm in Stuttgart übernachten?", "Nicht unbedingt. Wer weit anreist, bekommt Tipps für Unterkünfte in der Nähe."),
@@ -594,7 +595,7 @@ def diagnostik():
             ("Entzündungsstatus", "hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin"),
             ("Belastungsscreening", "oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion"),
             ("Organscreening", "Leber, Niere, Schilddrüse"),
-            ("Dunkelfeldmikroskopie", "Betrachtung eines frischen Blutstropfens unter dem Mikroskop")]),
+            ("Dunkelfeldmikroskopie<sup>*</sup>", "Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.")]),
         ("erweitertediagnostik", "Erweiterte Diagnostik", [
             ("Mikrobiom-Analyse", "Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion"),
             ("Nahrungsmittelunverträglichkeiten", "gezielte Tests, abgestimmt auf Ihre Beschwerden"),
