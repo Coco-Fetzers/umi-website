@@ -73,7 +73,7 @@ PREISE = {
     "paket_inus_plus_plus": "9.065 €",
     "paket_help": None,
     "paket_longevity_package": "1.765 €",
-    "paket_longevity_jahr": "16.890 €",
+    "paket_longevity_jahr": "16.965 €",
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.

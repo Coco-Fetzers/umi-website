@@ -81,7 +81,7 @@ GRUPPEN = [
         ("Longevity Package", "paket_longevity_package", "Der Longevity-Check + mit ersten Maßnahmen.",
          ["Alles aus dem Longevity-Check +", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity-Jahr", "paket_longevity_jahr", "Ein Jahr lang ärztlich begleitet.",
-         ["Alles aus dem Longevity-Check +", "Labor zweimal, im Abstand von 6 Monaten", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "5 Begleitinfusionen zur INUSpherese" + S, "weitere Apherese nach ärztlicher Empfehlung"],
+         ["Alles aus dem Longevity-Check +", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese" + S, "weitere Apherese nach ärztlicher Empfehlung"],
          None, None, []),
     ]),
 ]
