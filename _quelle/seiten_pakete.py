@@ -43,9 +43,9 @@ GRUPPEN = [
           "Malondialdehyd (MDA) und oxidiertes LDL", "Transferrinsättigung"]),
         ("Darmgesundheit-Reset", "paket_darm_reset", "Analyse des Darms und begleitende Behandlungen.",
          ["Ärztliches Gespräch", "Mikrobiom-Analyse", "Histamin im Stuhl", "Befundbesprechung",
-          "Empfehlung zu Nahrungsergänzung je nach Befund", "Darmgesundheit-Infusion nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung", []),
+          "Empfehlung zu Nahrungsergänzung je nach Befund", "1 Darmgesundheit-Infusion nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung", []),
         ("Stress und Erschöpfung", "paket_stress", "Wenn Stress schon lange zum Alltag gehört.",
-         ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "Infusion mit Mitochondrien-Rezeptur"],
+         ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "1 Infusion mit Mitochondrien-Rezeptur"],
          None, None,
          ["Neurostress-Profil (Speichel und Urin)", "Mitochondrienfunktion", "Coenzym Q10", "Schilddrüsenhormone", "Glutathion (oxidiert und reduziert)",
           "hs-CRP und Interleukin-6", "Nitrotyrosin"]),
@@ -61,14 +61,14 @@ GRUPPEN = [
          ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen" + S, f"2 Sitzungen {GKHT}",
           f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"],
          "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
-        ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
+        ("H.E.L.P.-Apherese", "ab2027", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
          ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "Begleitende Infusion mit Vitamin C und Glutathion" + S, "Dunkelfeldmikroskopie vorher und nachher" + S,
           "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
         ("Longevity-Check", "longevity_check", "Der Einstieg in UMI Longevity.",
-         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs mit Leber", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check",
+         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check",
          LAB_LONGEVITY),
         ("Longevity-Check +", "longevity_check_plus", "Der Longevity-Check, deutlich erweitert.",
          ["Alles aus dem Longevity-Check", "Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle",
@@ -79,16 +79,16 @@ GRUPPEN = [
           "Schriftlicher Plan"], "longevity/supplement-analyse/", "Zur Supplement-Analyse",
          ["Mineralstoffe", "Vitamine", "Omega-3", "Aminosäureprofil"]),
         ("Longevity Package", "paket_longevity_package", "Der Longevity-Check + mit ersten Maßnahmen.",
-         ["Alles aus dem Longevity-Check +", "Infusionen mit Mitochondrien-Rezeptur und Spermidin", f"2 Sitzungen {GKHT}"], None, None, []),
+         ["Alles aus dem Longevity-Check +", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity-Jahr", "paket_longevity_jahr", "Ein Jahr lang ärztlich begleitet.",
-         ["Alles aus dem Longevity-Check +", "5 Infusionen", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "weitere Apherese nach ärztlicher Empfehlung"],
+         ["Alles aus dem Longevity-Check +", "Labor zweimal, im Abstand von 6 Monaten", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "5 Begleitinfusionen zur INUSpherese" + S, "weitere Apherese nach ärztlicher Empfehlung"],
          None, None, []),
     ]),
 ]
 
 
 def _karte(name, key, kurz, inhalte, link, linktext, labor=()):
-    pr = price(key) if key else '<span class="muted">folgt</span>'
+    pr = ('<span class="muted">verfügbar ab Anfang 2027</span>' if key == "ab2027" else price(key) if key else '<span class="muted">folgt</span>')
     li = liste(inhalte) if inhalte else ""
     if labor:
         li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}</details>'

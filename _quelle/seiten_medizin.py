@@ -403,7 +403,7 @@ def help_apherese():
         ("Was bedeutet „außerhalb der Zulassung“?", "Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen."),
         ("Wie lange dauert eine Behandlung?", "Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit."),
         ("Ist die Behandlung gut verträglich?", "Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf."),
-        ("Was kostet die H.E.L.P.-Apherese?", f"Eine Behandlung voraussichtlich {price('help_sitzung', 'ab')}. Die genauen Kosten nennen wir Ihnen vorab gern, auf Wunsch als schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
+        ("Was kostet die H.E.L.P.-Apherese?", f"Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Die Preise nennen wir, sobald sie feststehen, gern auch vorab als schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese",
             "alternateName": "Heparin-induzierte extrakorporale LDL-Präzipitation",
@@ -414,7 +414,7 @@ def help_apherese():
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Bestimmte Blutfette und Eiweiße werden ausgefällt und abgefiltert, danach bekommen Sie Ihr Plasma zurück.',
     book('Arztgespräch vereinbaren') + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
-    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li></ul>')}
+    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
 <div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
@@ -435,7 +435,7 @@ def help_apherese():
     ('Behandlung', ' Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.'),
     ('Auswertung', ' Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.'),
 ])}</div>
-<div class="box"><h3>Kosten</h3><p>Eine Behandlung voraussichtlich <b>{price('help_sitzung', 'ab')}</b>, nach GOÄ. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.</p>
+<div class="box"><h3>Kosten</h3><p>Die H.E.L.P.-Apherese ist <b>ab Anfang 2027</b> verfügbar. Abgerechnet wird nach GOÄ. Die Preise folgen, auf Wunsch erhalten Sie dann vorab einen schriftlichen Kostenvoranschlag.</p>
 <p>Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
 <p style="margin:0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p></div>
 </div></div></section>
