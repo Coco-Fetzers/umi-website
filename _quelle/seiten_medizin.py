@@ -452,12 +452,12 @@ def apherese_programm():
         h1="Apherese-Programm",
         lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und eine Folgekontrolle in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
         preis_html=price("apherese_programm"),
-        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Dunkelfeldmikroskopie vorher und nachher",
+        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex", "Dunkelfeldmikroskopie vorher und nachher",
                    "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle mit Befunden", "Auf Wunsch Eluat-Analyse der abgefilterten Bestandteile",
                    "Hilfe beim Erstattungsantrag an PKV oder Beihilfe"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
-<div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie und Infusionen nach ärztlicher Empfehlung. Voraussichtlich {price('paket_inus_plus')}.</p></div>
-<div class="box"><h3>INUSpherese ++</h3><p>Wie INUSpherese +, dazu nach sechs Wochen eine weitere Sitzung INUSpherese und eine weitere Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
+<div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus')}.</p></div>
+<div class="box"><h3>INUSpherese ++</h3><p>Das Programm mit zwei Begleitinfusionen und zwei Ganzkörperhyperthermien. Nach sechs Wochen folgen eine weitere Sitzung INUSpherese, eine Infusion und eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
 </div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
         ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
                 ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),

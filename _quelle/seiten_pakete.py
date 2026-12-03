@@ -7,69 +7,89 @@ GKHT = "Ganzkörperhyperthermie"
 HRV = "Messung des vegetativen Nervensystems (HRV)"
 
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext)])
+LAB_CHECK_PLUS = ["Großes Blutbild", "Nieren- und Leberwerte", "Natrium, Kalium, Calcium, Magnesium", "Vitamin D",
+                  "Cholesterin, HDL, LDL, Triglyceride", "HbA1c (Langzeitzucker)", "hs-CRP", "Ferritin"]
+LAB_LONGEVITY = ["Großes Blutbild", "Nieren- und Leberwerte", "Cholesterin, HDL, LDL, Triglyceride", "HbA1c (Langzeitzucker) und HOMA-Index",
+                 "hs-CRP und Interleukin-6", "Ferritin", "Mitochondrienfunktion", "Coenzym Q10", "Glutathion (oxidiert und reduziert)",
+                 "Nitrotyrosin", "Lipidperoxidation und oxidiertes LDL"]
+INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex"
+
+# (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext, [Laborwerte])])
 GRUPPEN = [
     ("checks", "Kennenlernen und Gesundheit prüfen",
      "Analyse und Gespräch: Sie erfahren, wo Sie stehen, und besprechen die Ergebnisse mit unserer Ärztin.", [
         ("Gesundheitscheck", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",
-         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
+         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None, []),
         ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Der Gesundheitscheck, erweitert um Labordiagnostik.",
-         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None),
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung"], None, None, LAB_CHECK_PLUS),
         ("Umweltbelastungscheck", "paket_umweltcheck", "Welchen Umweltbelastungen bin ich ausgesetzt?",
-         ["Ärztliches Gespräch", "Labordiagnostik auf Umweltbelastungen, je nach Fragestellung zum Beispiel Schwermetalle, Schimmel, Toxine oder Mikroplastik", "Befundbesprechung"],
-         "umweltmedizin/", "Mehr zur Umweltmedizin"),
+         ["Ärztliches Gespräch", "Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik", "Befundbesprechung",
+          "Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden"],
+         "umweltmedizin/", "Mehr zur Umweltmedizin", []),
         ("Energie-Check", "energie_check", "Bei anhaltender Erschöpfung.",
          ["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien)", "Mikronährstoffe", "Schilddrüse",
-          "Befundgespräch mit Therapieplan", f"auf Wunsch {HRV}"], "energie-check/", "Zum Energie-Check"),
-        ("Frauen-Balance-Check", None, "Ein Check für Frauen in der Lebensmitte bei unserer Heilpraktikerin Aurelia Bürgler ist in Vorbereitung.", [], None, None),
+          "Befundgespräch mit Therapieplan", f"auf Wunsch {HRV}"], "energie-check/", "Zum Energie-Check",
+         ["Vitamine und Mineralstoffe", "Omega-3-Index", "Mitochondrienfunktion", "Coenzym Q10", "Schilddrüsenhormone", "Neurostress-Profil (Speichel und Urin)"]),
+        ("Frauen-Balance-Check", None, "Ein Check für Frauen in der Lebensmitte bei unserer Heilpraktikerin Aurelia Bürgler ist in Vorbereitung.", [], None, None, []),
     ]),
     ("behandlung", "Analyse und Behandlung",
      "Pakete, die Diagnostik, Gespräch und eine Reihe von Behandlungsterminen in einem festen Ablauf bündeln.", [
         ("Gesundheits-Reset ++", "paket_gesundheits_reset", "Analyse, Gespräch und eine Serie von Regenerationsbehandlungen.",
          ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)", "Befundbesprechung",
-          f"{GKHT}, 6 Sitzungen", "Oxyvenierung, 12 Sitzungen", "Farblaser, 12 Sitzungen"], "medizin/regenerationskuren/", "Mehr zu den Behandlungen"),
+          f"{GKHT}, 6 Sitzungen", "Oxyvenierung, 12 Sitzungen", "Farblaser, 12 Sitzungen"], "medizin/regenerationskuren/", "Mehr zu den Behandlungen",
+         ["alle Werte aus dem Gesundheitscheck +", "Lipoprotein(a)", "Vitamine B1, B2, B6, B12 und Folsäure", "Omega-3-Index", "Selen, Zink, Kupfer, Mangan",
+          "Malondialdehyd (MDA) und oxidiertes LDL", "Transferrinsättigung"]),
         ("Darmgesundheit-Reset", "paket_darm_reset", "Analyse des Darms und begleitende Behandlungen.",
          ["Ärztliches Gespräch", "Mikrobiom-Analyse", "Histamin im Stuhl", "Befundbesprechung",
-          "Empfehlung zu Nahrungsergänzung", "Infusionen nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung"),
+          "Empfehlung zu Nahrungsergänzung je nach Befund", "Darmgesundheit-Infusion nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung", []),
         ("Stress und Erschöpfung", "paket_stress", "Wenn Stress schon lange zum Alltag gehört.",
-         ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "Infusionen nach ärztlicher Empfehlung"],
-         None, None),
+         ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "Infusion mit Mitochondrien-Rezeptur"],
+         None, None,
+         ["Neurostress-Profil (Speichel und Urin)", "Mitochondrienfunktion", "Coenzym Q10", "Schilddrüsenhormone", "Glutathion (oxidiert und reduziert)",
+          "hs-CRP und Interleukin-6", "Nitrotyrosin"]),
     ]),
     ("apherese", "Apherese",
      "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
         ("INUSpherese", "apherese_programm", "Zwei Sitzungen mit Begleitdiagnostik vorher und nachher.",
-         ["Beratungsgespräch", "2 Sitzungen INUSpherese", "Dunkelfeldmikroskopie vorher und nachher", "Blutgasanalyse (BGA) vorher und nachher",
-          "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/apherese-programm/", "Mehr zum Ablauf"),
+         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher", "Blutgasanalyse (BGA) vorher und nachher",
+          "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/apherese-programm/", "Mehr zum Ablauf", []),
         ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um Wärme.",
-         ["Alles aus dem Paket INUSpherese", GKHT, "Infusionen nach ärztlicher Empfehlung"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie"),
+         ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
         ("INUSpherese ++", "paket_inus_plus_plus", "Mit einer zweiten Runde nach sechs Wochen.",
-         ["Alles aus dem Paket INUSpherese", GKHT, "Nach 6 Wochen: eine weitere Sitzung INUSpherese und eine weitere Ganzkörperhyperthermie"],
-         "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese"),
+         ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen", f"2 Sitzungen {GKHT}",
+          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"],
+         "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
-         ["Beratungsgespräch", "Sitzungen H.E.L.P.-Apherese, Anzahl nach ärztlicher Empfehlung", "Dunkelfeldmikroskopie vorher und nachher",
-          "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle", "auf Wunsch Eluat-Analyse"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese"),
+         ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "Begleitende Infusion mit Vitamin C und Glutathion", "Dunkelfeldmikroskopie vorher und nachher",
+          "Blutgasanalyse (BGA) vorher und nachher", "Folgekontrolle"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
         ("Longevity-Check", "longevity_check", "Der Einstieg in UMI Longevity.",
-         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs mit Leber", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check"),
+         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs mit Leber", "Befundbesprechung"], "longevity/check/", "Zum Longevity-Check",
+         LAB_LONGEVITY),
         ("Longevity-Check +", "longevity_check_plus", "Der Longevity-Check, deutlich erweitert.",
          ["Alles aus dem Longevity-Check", "Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle", "Biologisches Alter",
-          "auf Wunsch Kontrolle nach 6 Monaten"], "longevity/check/", "Zum Longevity-Check"),
+          "auf Wunsch Kontrolle nach 6 Monaten"], "longevity/check/", "Zum Longevity-Check",
+         ["alle Werte aus dem Longevity-Check", "Schwermetalle", "Biologisches Alter (erweitert)"]),
         ("Supplement-Analyse", "supplement_analyse", "Mikronährstoffe gezielt statt nach Gefühl.",
          ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der bereits eingenommenen Präparate", "Befundbesprechung",
-          "Schriftlicher Plan", "auf Wunsch Kontrollwerte nach 6 Monaten"], "longevity/supplement-analyse/", "Zur Supplement-Analyse"),
+          "Schriftlicher Plan", "auf Wunsch Kontrollwerte nach 3 bis 6 Monaten"], "longevity/supplement-analyse/", "Zur Supplement-Analyse",
+         ["Mineralstoffe", "Vitamine", "Omega-3", "Aminosäureprofil", "zweimal: zu Beginn und bei der Kontrolle"]),
         ("Longevity Package", "paket_longevity_package", "Der Longevity-Check + mit ersten Maßnahmen.",
-         ["Alles aus dem Longevity-Check +", "Infusionen", f"2 Sitzungen {GKHT}"], None, None),
+         ["Alles aus dem Longevity-Check +", "Infusionen mit Mitochondrien-Rezeptur und Spermidin", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity-Jahr", "paket_longevity_jahr", "Ein Jahr lang ärztlich begleitet.",
-         ["Alles aus dem Longevity-Check +", "Infusionen", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "weitere Apherese nach ärztlicher Empfehlung"],
-         None, None),
+         ["Alles aus dem Longevity-Check +", "5 Infusionen", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese", "weitere Apherese nach ärztlicher Empfehlung"],
+         None, None, []),
     ]),
 ]
 
 
-def _karte(name, key, kurz, inhalte, link, linktext):
+def _karte(name, key, kurz, inhalte, link, linktext, labor=()):
     pr = price(key) if key else '<span class="muted">folgt</span>'
     li = liste(inhalte) if inhalte else ""
+    if labor:
+        li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}</details>'
     more = f'<p style="margin-top:auto;padding-top:10px">{a(link, linktext + " →")}</p>' if link else ""
     return f'<div class="card"><h3>{name}</h3><p>{kurz}</p>{li}<p class="price">{pr}</p>{more}</div>'
 
@@ -98,7 +118,7 @@ def _alle():
 def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
     """Abschnitt mit Paketkarten für eine Themenseite."""
     alle = _alle()
-    karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:]))) for n in namen)
+    karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:6]) + (alle[n][6],))) for n in namen)
     g = "g3" if len(namen) >= 3 else "g2"
     i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
     return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}

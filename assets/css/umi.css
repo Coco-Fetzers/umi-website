@@ -304,3 +304,8 @@ a.card:hover{border-color:var(--accent)}
 @media (max-width:760px){.foto-band{grid-template-columns:1fr 1fr}.foto-band img:nth-child(3){display:none}}
 .voucher-item{display:flex;flex-direction:column;gap:12px}
 .voucher-item .btn{align-self:flex-start}
+.card details.labor{margin:10px 0 0;font-size:14px}
+.card details.labor summary{cursor:pointer;color:var(--ink,#2f3a40);font-weight:600;list-style:none}
+.card details.labor summary::before{content:"+ "}
+.card details.labor[open] summary::before{content:"– "}
+.card details.labor ul{margin-top:8px}
