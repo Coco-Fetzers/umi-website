@@ -16,7 +16,7 @@ SCHWERPUNKTE = [
     ("long-covid-sprechstunde/", "Beschwerden nach Infektionen", "Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung."),
     ("umweltmedizin/", "Umweltmedizin", "Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt."),
     ("darmgesundheit/", "Darm und Verdauung", "Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan."),
-    ("internistische-sprechstunde/#check-up", "Gesundheits-Check-up", "Gründliche Rundum-Untersuchung mit Labor, Ultraschall, EKG, Lungenfunktion und HRV-Messung."),
+    ("internistische-sprechstunde/#pakete", "Gesundheitscheck", "Zum Kennenlernen: Arztgespräch, Messung des vegetativen Nervensystems und Befundbesprechung. Als Gesundheitscheck + mit Labor."),
 ]
 
 
@@ -147,13 +147,7 @@ def internistisch():
         [("Ersetzt das den Hausarzt?", "Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht."),
          ("Wird die Untersuchung erstattet?", "Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.")],
         a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Check</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Check →</span>', "card"),
-        extra=f"""<section id="check-up"><div class="wrap"><div class="split wide">
-<div><span class="eyebrow">Ganzheitlicher Gesundheits-Check-up</span><h2>Einmal gründlich durchchecken</h2>
-<p>Für alle, die es genau wissen wollen: Beim Gesundheits-Check-up verbinden wir die internistische Untersuchung mit einer breiten Labor- und Funktionsdiagnostik. Was genau dazugehört, stimmen wir im Erstgespräch auf Sie ab.</p>
-{liste(["Ganzkörperuntersuchung und ausführliche Anamnese", "Labordiagnostik", "Ultraschall der Bauchorgane und Nieren", "Ruhe-EKG", "Sauerstoffsättigung und Lungenfunktion", "Nahrungsmittelunverträglichkeiten", "HRV-Messung (Stress und vegetatives Nervensystem)", "Urin, Stuhl und weitere Untersuchungen nach Bedarf"])}</div>
-<div class="box" style="align-self:center"><h3>Voraussichtliche Kosten</h3><p>Nach GOÄ, je nach Umfang. Wir sagen Ihnen vorher gern, womit Sie rechnen können, auf Wunsch auch schriftlich.</p>{book('Check-up anfragen')}<p class="small muted" style="margin:14px 0 0">Gesund und neugierig auf Ihre Werte? Dann passt auch der {a('longevity/check/', 'Longevity-Check')}.</p></div>
-</div></div></section>""")
-
+        )
 
 def subhealth():
     return schwerpunkt("Schwerpunkt · UMI Medizin", "Erschöpfung und Energie: wenn Sie ständig müde sind",
@@ -630,7 +624,7 @@ def diagnostik():
         ("Wer rechnet das Labor ab?", "Häufig rechnet das Fachlabor direkt mit Ihnen ab. Das sagen wir Ihnen vorab, auf Wunsch auch im Kostenvoranschlag."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
-    'Mehr als der Routine-Check: Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Für eine Rundum-Untersuchung gibt es den ' + a('internistische-sprechstunde/#check-up', 'Gesundheits-Check-up') + '.',
+    'Mehr als der Routine-Check: Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
     book('Erstgespräch buchen') + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
 {html}{fh}"""
     return body, [fld]

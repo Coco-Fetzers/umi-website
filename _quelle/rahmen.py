@@ -157,7 +157,7 @@ DROPDOWNS = {
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
-        ("Checks und Pakete", [("internistische-sprechstunde/#check-up", "Gesundheits-Check-up"), ("energie-check/", "Energie-Check"),
+        ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "Gesundheitscheck"), ("energie-check/", "Energie-Check"),
                                ("longevity/check/", "Longevity-Check"), ("longevity/supplement-analyse/", "Supplement-Analyse")]),
         ("Schwerpunkte", [("umweltmedizin/", "Umweltmedizin"), ("darmgesundheit/", "Darm und Mikrobiom")]),
     ],
