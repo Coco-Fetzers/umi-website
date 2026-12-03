@@ -487,7 +487,7 @@ def energie_check():
 
 
 KUREN = [
-    ("Wärmekur", "Ganzkörperhyperthermie, 6 Sitzungen", "kur_hyperthermie",
+    ("Wärmekur", "Ganzkörperhyperthermie, einzeln buchbar", "kur_hyperthermie",
      "Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase."),
     ("Oxyvenierung", "nach Regelsberger, 12 Sitzungen", "kur_oxyvenierung",
      "Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten."),
@@ -497,7 +497,11 @@ KUREN = [
 
 
 def kuren_html(du=False):
-    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)</p></div>' for n, s, k, d in KUREN)
+    def zusatz(k):
+        if k == "kur_hyperthermie":
+            return "zzgl. einmalig 30&nbsp;€ Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."
+        return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
+    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p></div>' for n, s, k, d in KUREN)
 
 
 VERFAHREN_DETAILS = [
@@ -528,7 +532,7 @@ def regeneration_med():
     fh, fld = faq([
         ("Welche Kur passt zu mir?", "Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben."),
         ("Kann ich Kuren kombinieren?", "Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab."),
-        ("Wie oft komme ich?", "Die Wärmekur hat 6 Termine im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest."),
+        ("Wie oft komme ich?", "Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest."),
     ])
     body = f"""{hero('Paket · UMI Medizin', 'Regenerationskuren', 'Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.',
     book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen'), 'med')}
@@ -551,16 +555,16 @@ def hyperthermie():
         ("Wie lange dauert eine Sitzung?", "Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf."),
         ("Was soll ich vorher beachten?", "Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen."),
         ("Wie wird überwacht?", "Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen."),
-        ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Häufig ist eine Kur mit 6 Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen."),
+        ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen."),
         ("Kann ich danach Auto fahren?", "Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen."),
-        ("Was kostet eine Ganzkörperhyperthermie?", f"Die Wärmekur mit 6 Sitzungen kostet voraussichtlich {price('kur_hyperthermie', '')}. Eine einzelne Sitzung kostet voraussichtlich {price('hyperthermie_sitzung', '')}, dazu einmalig 30 € für die Aufklärung. Im Kurpreis ist die Aufklärung enthalten."),
+        ("Was kostet eine Ganzkörperhyperthermie?", f"Eine Sitzung kostet voraussichtlich {price('hyperthermie_sitzung', '')}, dazu einmalig 30 € für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
     body = f"""{hero('Regeneration · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
     'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
-    book('Erstgespräch buchen') + a('medizin/regenerationskuren/', 'Zur Wärmekur', 'btn ghost'), 'med',
-    f'<p class="price-line"><b>Wärmekur mit 6 Sitzungen voraussichtlich {price("kur_hyperthermie", "")}</b> · nach GOÄ</p>')}
+    book('Erstgespräch buchen') + a('medizin/regenerationskuren/', 'Zu den Regenerationskuren', 'btn ghost'), 'med',
+    f'<p class="price-line"><b>Je Sitzung voraussichtlich {price("hyperthermie_sitzung", "")}</b>, zzgl. einmalig 30&nbsp;€ Aufklärung · nach GOÄ</p>')}
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Wie läuft eine Sitzung ab?</h2>{schritte([
     ('Vorgespräch und Aufklärung', ' Ärztliche Untersuchung, Gegenanzeigen ausschließen.'),
@@ -671,7 +675,7 @@ PAGES = [
          "Regenerationskuren in Stuttgart: Ganzkörperhyperthermie, Oxyvenierung und Farblaser als Kur mit festem Ablauf und voraussichtlichem Preis.",
          regeneration_med, line="med", nav="med", crumbs=MED + [(None, "Regenerationskuren")]),
     Page("ganzkoerperhyperthermie", "Ganzkörperhyperthermie Stuttgart (Fieberbett) · UMI",
-         "Ganzkörperhyperthermie in Stuttgart-Vaihingen: moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen, Kosten der Wärmekur.",
+         "Ganzkörperhyperthermie in Stuttgart-Vaihingen: moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen und Kosten je Sitzung.",
          hyperthermie, line="med", nav="med", crumbs=MED + [(None, "Ganzkörperhyperthermie")]),
     Page("labordiagnostik", "Labordiagnostik Stuttgart privat · UMI Medizin",
          "Labordiagnostik bei UMI Stuttgart: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, HRV. Ärztlich ausgewählt nach dem Erstgespräch.",

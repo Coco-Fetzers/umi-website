@@ -46,7 +46,7 @@ PREISE = {
     "apherese_sitzung": None,
     "help_sitzung": None,
     "energie_check": "914 €",
-    "kur_hyperthermie": "2.130 €",
+    "kur_hyperthermie": "350 € je Sitzung",
     "kur_oxyvenierung": "810 €",
     "kur_farblaser": "1.290 €",
     "hyperthermie_sitzung": "350 €",
