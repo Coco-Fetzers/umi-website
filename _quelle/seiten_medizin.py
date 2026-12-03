@@ -57,7 +57,7 @@ def medizin():
 <div class="split" style="margin-top:48px">
 <div><h2>Begleitend</h2>{liste(["Darmaufbau und Mikrobiom-Management", "Orthomolekulare und funktionelle Nährstofftherapie", "Hormontherapie", "Stress- und Schlafmanagement", "Ernährung, Lebensstil und Stressregulation", f"Beratung zu Heilpflanzen mit Evelyn Gentsch ({a('longevity/pflanzenwissen/', 'Pflanzenwissen')})"])}
 <p class="small muted">Frauengesundheit und Wechseljahre: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.</p></div>
-<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p class="small" style="margin:12px 0 0"><b>In Vorbereitung:</b> ein Frauen-Balance-Check für Frauen in der Lebensmitte.</p><p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p>{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div>
+<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p>{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div>
 </div>
 <div class="split" style="margin-top:32px">
 <div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0">{a('umweltmedizin/', 'Mehr zur Umweltmedizin')}</p></div>
