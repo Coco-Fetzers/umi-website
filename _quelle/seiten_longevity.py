@@ -20,7 +20,7 @@ def longevity():
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/check/', 'Start hier', 'Longevity-Check', 'Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index und mehr, HRV-Messung und Auswertung mit persönlichem Plan.', price('longevity_check'))}
-{card('longevity/#pakete', 'Mehr messen', 'Longevity-Check +', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, Schwermetalle und biologisches Alter.', price('longevity_check_plus'))}
+{card('longevity/#pakete', 'Mehr messen', 'Longevity-Check +', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, und Schwermetalle.', price('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Check', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', '', 'Zum Energie-Check →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
@@ -31,7 +31,7 @@ def longevity():
 </div></div></section>
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
-{card('longevity/supplement-analyse/', 'Analyse', 'Supplement-Analyse', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan und Kontrolle nach 3 bis 6 Monaten.', price('supplement_analyse'))}
+{card('longevity/supplement-analyse/', 'Analyse', 'Supplement-Analyse', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price('supplement_analyse'))}
 <div style="margin-top:16px">{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', price('pflanzen_45'))}</div></div>
 <div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
 {card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher, Eluat-Analyse und Auswertungsgespräch.', price('apherese_reset'))}</div>
@@ -66,12 +66,12 @@ def check():
         team=["kafle"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend. Ein Frauen-Balance-Check bei unserer Heilpraktikerin ist in Vorbereitung. Bei Interesse melde dich bitte telefonisch.</div>
 <div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity-Check</h3>{liste(LAB_LONGEVITY)}</div>
-<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, Schwermetalle und biologisches Alter (erweitert), auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}.</p></div>
+<div class="box" style="margin-top:16px"><h3>Longevity-Check +</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, und Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten. Voraussichtlich {price('longevity_check_plus')}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),
               ("Was passiert nach dem Check?", "Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein."),
-              ("Was ist mit dem biologischen Alter?", "Ein epigenetischer Test ist als Zusatz möglich. Was er aussagen kann und was nicht, erklären wir dir ehrlich.")],
+],
         next_step=("Nach dem Check: gezielt auftanken.", "longevity/nad-infusion/", "Zur NAD+-Kur"))
 
 
@@ -186,9 +186,9 @@ def supplement():
         lead="Viele nehmen Nahrungsergänzung nach Gefühl. Die Supplement-Analyse misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.",
         preis_html=price("supplement_analyse"),
         enthalten=["Gespräch zu Ernährung und bisherigen Präparaten", "Mikronährstoffstatus im Blut (Vitamine, Mineralstoffe, Spurenelemente)",
-                   "Prüfung der Präparate, die du schon nimmst", "Befundbesprechung", "Schriftlicher Plan", "Auf Wunsch Kontrollwerte nach 3 bis 6 Monaten"],
+                   "Prüfung der Präparate, die du schon nimmst", "Befundbesprechung", "Schriftlicher Plan"],
         ablauf=[("Gespräch", " Bring deine Präparate oder Fotos der Packungen mit."), ("Blutabnahme", " am selben Termin."),
-                ("Plan", " Was weg kann, was fehlt, in welcher Dosis."), ("Kontrolle", " auf Wunsch nach 3 bis 6 Monaten.")],
+                ("Plan", " Was weg kann, was fehlt, in welcher Dosis.")],
         passt=["du Nahrungsergänzung nimmst oder nehmen willst", "du wissen willst, ob sie sinnvoll ist", "du vegan oder vegetarisch lebst"],
         passt_nicht=["du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start"],
         team=["kafle", "buergler"],
@@ -265,7 +265,7 @@ def reset():
 def preise():
     rows = [
         ("longevity/check/", "Longevity-Check", "Gespräch, Labor, HRV, Auswertung", price("longevity_check")),
-        ("longevity/supplement-analyse/", "Supplement-Analyse", "Mikronährstoffe, Plan, Kontrolle nach 3 bis 6 Monaten", price("supplement_analyse")),
+        ("longevity/supplement-analyse/", "Supplement-Analyse", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price("supplement_analyse")),
         ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
         ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
         ("longevity/regenerationskuren/", "Wärmekur", "Ganzkörperhyperthermie, 6 Sitzungen", price("kur_hyperthermie")),
@@ -300,7 +300,7 @@ PAGES = [
          "Wärmekur, Oxyvenierung oder Farblaser als Kur mit festen Terminen bei UMI Longevity in Stuttgart. Nach ärztlichem Vorgespräch.",
          regeneration_lon, line="lon", nav="lon", crumbs=LON + [(None, "Regenerationskuren")]),
     Page("longevity/supplement-analyse", "Mikronährstoffanalyse Stuttgart · UMI Longevity",
-         "Supplement-Analyse bei UMI Stuttgart: Mikronährstoffstatus messen, eigene Präparate prüfen, schriftlicher Plan und Kontrolle nach 3 bis 6 Monaten.",
+         "Supplement-Analyse bei UMI Stuttgart: Mikronährstoffstatus messen, eigene Präparate prüfen, und schriftlicher Plan.",
          supplement, line="lon", nav="lon", crumbs=LON + [(None, "Supplement-Analyse")]),
     Page("longevity/pflanzenwissen", "Pflanzenwissen: Beratung zu Heilpflanzen in Stuttgart · UMI Longevity",
          "Heilpflanzen verstehen, sicher anwenden, selbst zubereiten: Beratung mit unserer Phytopraktikerin Evelyn Gentsch, auch zu den Wechseljahren. UMI Stuttgart.",
