@@ -46,7 +46,7 @@ const GROUPS = [
     toc += '</ol>';
   }
   const css = `
-  @page { size: A4; margin: 14mm 48mm 16mm 14mm; }
+  @page { size: A4; margin: 12mm 12mm 14mm 12mm; }
   body { background:#fff !important; font-size: 13px; }
   .druckseite { break-before: page; }
   .kopf { border-bottom: 2px solid #2f3a40; margin: 0 0 12px; padding: 0 0 6px; font-size: 14px; }
@@ -56,13 +56,13 @@ const GROUPS = [
   .bg-dark *, .hero * { color: #222 !important; }
   .wrap { max-width: none !important; padding: 0 !important; }
   img { max-height: 55mm !important; width: auto !important; max-width: 100% !important; break-inside: avoid; }
-  .card, .box, .note, .stoff, details, tr, li, .person { break-inside: avoid; }
+  .card, .box, .note, .stoff, tr { break-inside: avoid; }
   .person .ph img, .team-row img { width:100% !important; height:100% !important; max-height:none !important; object-fit:cover; }
-  .x-platz { border: 1px solid #999; height: 28mm; display:flex; align-items:center; justify-content:center; font-size: 28px; color:#999; } .team { grid-template-columns: repeat(3, 1fr) !important; }
+  .x-platz { border: 1px solid #999; height: 14mm; display:flex; align-items:center; justify-content:center; font-size: 28px; color:#999; } .team { grid-template-columns: repeat(3, 1fr) !important; }
   .btn, .btns a { border: 1px solid #999 !important; background: #fff !important; color: #222 !important; }
   .faq details > div { display: block !important; }
   .faq summary::after { content: "" !important; }
-  .grid.g3, .grid.g4 { grid-template-columns: 1fr 1fr !important; }
+  .grid.g3, .grid.g4 { grid-template-columns: 1fr 1fr 1fr !important; } .grid { gap: 10px !important; } .card, .box { padding: 12px !important; } section { padding-top: 6px !important; padding-bottom: 6px !important; } p, li { margin-top: 3px; margin-bottom: 3px; }
   h1 { font-size: 26px !important; } h2 { font-size: 20px !important; }
   .titel { text-align:left; } .titel h1 { font-size: 30px !important; margin-top: 30mm; }
   .toc ol { margin: 4px 0 12px; } .toc li { margin: 2px 0; } .toc h3 { margin: 14px 0 2px; }
@@ -71,7 +71,7 @@ const GROUPS = [
   const html = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="${BASE}assets/css/umi.css"><style>${css}</style></head><body>
   <section class="titel"><h1>Neue Website UMI Stuttgart<br>Prüffassung für das Praxisteam</h1>
   <p>Stand: ${new Date().toLocaleDateString('de-DE')} · Vorschau-Stand der Website, noch nicht öffentlich · ${n} Seiten</p>
-  <div class="hinweis"><b>So prüfen Sie:</b> Jede Website-Seite beginnt auf einem neuen Blatt mit Nummer, Titel und Adresse. Der breite rechte Rand ist für Ihre Anmerkungen. Bitte achten Sie besonders auf: fachliche Richtigkeit, Abläufe in der Praxis, Namen und Rollen, Preise und Leistungsumfang, Tippfehler. Aufklappbare Inhalte (Fragen und Antworten, Laborwerte) sind hier vollständig ausgedruckt. Bitte geben Sie Ihre Anmerkungen mit Ihrem Namen versehen zurück.</div>
+  <div class="hinweis"><b>So prüfen Sie:</b> Jede Website-Seite beginnt auf einem neuen Blatt mit Nummer, Titel und Adresse. Anmerkungen bitte direkt neben oder zwischen die Texte schreiben. Bitte achten Sie besonders auf: fachliche Richtigkeit, Abläufe in der Praxis, Namen und Rollen, Preise und Leistungsumfang, Tippfehler. Aufklappbare Inhalte (Fragen und Antworten, Laborwerte) sind hier vollständig ausgedruckt. Bitte geben Sie Ihre Anmerkungen mit Ihrem Namen versehen zurück.</div>
   <p style="margin-top:14px">Name der prüfenden Person: ______________________________</p></section>
   <section class="toc druckseite"><h2>Inhalt</h2>${toc}<h3>Anhang</h3><ol start="${n + 1}"><li><a href="#menu">Menü und Fußzeile (auf jeder Seite gleich)</a></li></ol></section>
   ${sections}
@@ -82,10 +82,10 @@ const GROUPS = [
   await p.goto(BASE + '_druck.html', { waitUntil: 'networkidle' });
   await p.addStyleTag({ content: `.menu-druck .dropdown, .menu-druck [class*=drop] { display:block !important; position: static !important; opacity:1 !important; visibility: visible !important; transform:none !important; box-shadow:none !important; } .menu-druck * { color:#222 !important; } .site-footer * { color:#222 !important; } .menu-druck nav, .menu-druck ul { display:block !important; }` });
   await p.emulateMedia({ media: 'print' });
-  await p.pdf({ path: process.argv[2], format: 'A4', printBackground: true, displayHeaderFooter: true,
-    headerTemplate: '<div style="font-size:8px;width:100%;padding:0 14mm;color:#888">UMI Stuttgart · Website-Prüffassung für das Praxisteam</div>',
-    footerTemplate: '<div style="font-size:8px;width:100%;padding:0 14mm;color:#888;text-align:right">Blatt <span class="pageNumber"></span> von <span class="totalPages"></span></div>',
-    margin: { top: '14mm', bottom: '16mm', left: '14mm', right: '48mm' } });
+  await p.pdf({ path: process.argv[2], format: 'A4', scale: 0.9, printBackground: true, displayHeaderFooter: true,
+    headerTemplate: '<div style="font-size:8px;width:100%;padding:0 12mm;color:#888">UMI Stuttgart · Website-Prüffassung für das Praxisteam</div>',
+    footerTemplate: '<div style="font-size:8px;width:100%;padding:0 12mm;color:#888;text-align:right">Blatt <span class="pageNumber"></span> von <span class="totalPages"></span></div>',
+    margin: { top: '12mm', bottom: '12mm', left: '12mm', right: '12mm' } });
   fs.unlinkSync(path.join(ROOT, '_druck.html'));
   await b.close(); console.log('pages', n);
 })();
