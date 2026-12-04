@@ -86,6 +86,8 @@ def book(label="Termin buchen", cls="btn", url=None):
 def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
     """Kaufen-Button für einen Gutscheinwert. Führt zum Stripe Payment Link; das Motiv geht als client_reference_id mit."""
     url = C.GUTSCHEIN_LINKS.get(wert)
+    if url and LIVE and "/test_" in url:
+        url = None
     if url:
         ref = f"?client_reference_id={motiv}-{wert}" if motiv else ""
         return f'<a class="{cls}" href="{url}{ref}" rel="noopener">{label}</a>'
@@ -94,7 +96,7 @@ def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
 
 
 def shop_aktiv():
-    return any(C.GUTSCHEIN_LINKS.values())
+    return any(u and not (LIVE and "/test_" in u) for u in C.GUTSCHEIN_LINKS.values())
 
 
 def tel(cls=None, text=None):
