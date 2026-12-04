@@ -32,8 +32,9 @@ def voucher_cards(series="g"):
 # ------------------------------------------------------------ Gutscheine
 
 def gutschein_danke():
-    """Danke-Seite nach dem Stripe-Kauf. Statisch, ohne Server: Der Gutschein zum Ausdrucken hat ein freies Feld
-    für die Gutscheinnummer. Die Nummer kommt per E-Mail; erst mit ihr ist der Gutschein gültig (CoCo, 04.12.2026)."""
+    """Danke-Seite nach dem Stripe-Kauf (CoCo, 04.12.2026):
+    1) 4 Sekunden Zahlungsbestätigung im Stil einer Checkout-Bestätigung (UMI-Name, kein Stripe-Branding),
+    2) Danke-Seite, 3) Gutschein im Popup zum Drucken/als PDF, mit freiem Feld für die Gutscheinnummer (kommt per E-Mail)."""
     karte = f"""<div class="geschenkkarte" id="karte">
 <div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
 <div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" aria-label="Betrag in Euro"> €</div></div>
@@ -47,7 +48,7 @@ def gutschein_danke():
 <p class="gk-fuss small">Gültig nur mit der Gutscheinnummer aus unserer E-Mail. Schulze-Delitzsch-Straße 38 · 70565 Stuttgart · {C.TEL} · umi-stuttgart.de</p>
 </div>"""
     css = """<style>
-.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:30px 34px;max-width:600px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 30px rgba(62,69,77,.08)}
+.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:30px 34px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:8px}
 .gk-kopf{display:flex;align-items:center;gap:12px}.gk-kopf svg{width:44px;height:44px}
 .gk-wert{margin-left:auto;text-align:right;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.1}
 .gk-wert .small{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--euca-deep)}
@@ -56,53 +57,86 @@ def gutschein_danke():
 .gk-text{margin:0}
 .gk-felder{margin-top:auto}.gk-felder p{margin:6px 0;display:flex;gap:8px;align-items:baseline}
 .gk-felder label{white-space:nowrap}
-.gk-felder input{flex:1;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
+.gk-felder input{flex:1;min-width:0;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
 .gk-felder input::placeholder{color:#a9a39c;font-style:italic}
 .gk-fuss{margin:6px 0 0;color:var(--muted);font-size:12px}
+/* Popup */
+.gk-dialog{border:0;border-radius:20px;padding:24px;max-width:680px;width:calc(100% - 24px);background:var(--shell);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.gk-dialog::backdrop{background:rgba(62,69,77,.55)}
+.gk-dialog-kopf{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.gk-dialog-kopf h2{margin:0;font-size:22px}
+.gk-zu{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--slate);padding:4px 8px}
+.gk-dialog .btns{margin-top:16px}
+.gk-dialog .hinweis{margin:10px 0 0}
+@media (max-width:600px){.geschenkkarte{padding:18px;aspect-ratio:auto}.gk-titel{font-size:28px}.gk-wert{font-size:26px}}
+/* Bestätigung im Stil einer Checkout-Seite */
+.zahlung-ok{position:fixed;inset:0;z-index:999;background:#fff;display:flex;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1a1f36;transition:opacity .5s}
+.zahlung-ok.weg{opacity:0;pointer-events:none}
+.zok-links{flex:1;background:#f6f9fc;display:flex;justify-content:flex-end;padding:72px 64px;border-right:1px solid #e3e8ee}
+.zok-links>div{width:100%;max-width:380px}
+.zok-haendler{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.zok-haendler span{width:28px;height:28px;border-radius:50%;background:#e3e8ee;display:inline-flex;align-items:center;justify-content:center;font-size:13px;color:#697386}
+.zok-produkt{margin-top:40px;color:#697386;font-size:15px}
+.zok-produkt b{display:block;color:#1a1f36;font-size:15px;font-weight:500;margin-bottom:4px}
+.zok-rechts{flex:1;display:flex;padding:72px 64px}
+.zok-rechts>div{max-width:380px;text-align:center;margin-top:40px}
+.zok-haken{width:56px;height:56px;border-radius:50%;background:#30b130;color:#fff;font-size:30px;line-height:56px;margin:0 auto 18px}
+.zok-rechts h2{font-family:inherit;font-size:22px;font-weight:600;margin:0 0 8px;color:#1a1f36}
+.zok-rechts p{font-size:15px;color:#697386;margin:0;line-height:1.5}
+.zok-balken{height:3px;background:#e3e8ee;border-radius:2px;overflow:hidden;width:200px;margin:28px auto 0}
+.zok-balken i{display:block;height:100%;background:#30b130;width:0;animation:zok 4s linear forwards}
+@keyframes zok{to{width:100%}}
+@media (max-width:760px){.zahlung-ok{flex-direction:column}.zok-links{flex:none;padding:24px;border-right:0;border-bottom:1px solid #e3e8ee;justify-content:flex-start}.zok-produkt{margin-top:16px}.zok-rechts{padding:40px 24px;justify-content:center}}
 @media print{
  @page{size:A5 landscape;margin:10mm}
- body>*:not(main),main>*:not(.gk-sektion),.gk-info,.preview-banner{display:none!important}
- .gk-sektion,.gk-sektion .wrap,.gk-sektion .split{display:block;padding:0;margin:0;background:none}
- .geschenkkarte{max-width:none;width:100%;aspect-ratio:auto;height:124mm;box-sizing:border-box;padding:9mm 12mm;box-shadow:none;border:1px solid #ccc;break-inside:avoid}
- .gk-wert input{border:0}
+ body>*:not(main),main>*:not(.gk-dialog),.zahlung-ok,.gk-dialog-kopf,.gk-dialog .btns,.gk-dialog .hinweis{display:none!important}
+ .gk-dialog{display:block!important;position:static;max-height:none;height:auto;overflow:visible;border:0;padding:0;margin:0;max-width:none;width:100%;box-shadow:none;background:none}
+ .geschenkkarte{width:100%;aspect-ratio:auto;height:118mm;box-sizing:border-box;padding:8mm 11mm;border:1px solid #ccc;break-inside:avoid}
  .geschenkkarte input{outline:none!important;box-shadow:none!important}
+ .gk-wert input{border:0}
  .gk-felder input::placeholder{color:transparent}
 }
-</style>
-<style>
-.zahlung-ok{position:fixed;inset:0;z-index:999;background:var(--shell);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .6s}
-.zahlung-ok.weg{opacity:0;pointer-events:none}
-.zahlung-ok .haken{width:84px;height:84px;border-radius:50%;background:var(--euca-deep);color:#fff;font-size:46px;line-height:84px;margin:0 auto 18px}
-.zahlung-ok .balken{height:4px;background:var(--flax);border-radius:2px;overflow:hidden;width:220px;margin:22px auto 0}
-.zahlung-ok .balken i{display:block;height:100%;background:var(--euca-deep);width:0;animation:zok 4s linear forwards}
-@keyframes zok{to{width:100%}}
-@media print{.zahlung-ok{display:none!important}}
-</style>
-<div class="zahlung-ok" id="zahlung-ok" role="status" hidden onclick="this.classList.add('weg')">
-<div><div class="haken">✓</div><h2 style="margin:0">Zahlung erfolgreich</h2>
-<p style="margin:8px 0 0">Vielen Dank, Ihre Zahlung ist eingegangen.<br>Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden per E-Mail.</p>
-<div class="balken"><i></i></div></div></div>
-<script>document.getElementById('zahlung-ok').hidden=false;</script>
-<script>document.addEventListener('DOMContentLoaded',function(){var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
-setTimeout(function(){var z=document.getElementById('zahlung-ok');if(z)z.classList.add('weg');},4000);});</script>"""
-    body = f"""{css}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
-    'Ihre Zahlung ist bei uns eingegangen. Die Zahlungsbestätigung kommt gleich per E-Mail. Ihren Gutschein können Sie hier sofort ausdrucken. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',
-    '<button class="btn" type="button" onclick="window.print()">Gutschein drucken</button>' + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
-<section class="bg-white gk-sektion"><div class="wrap"><div class="split">
-<div class="gk-info"><span class="eyebrow">Ihr Gutschein</span><h2>Ausfüllen, drucken, verschenken</h2>
-{schritte([('Betrag eintragen', ' oben rechts auf dem Gutschein, so wie Sie ihn gekauft haben.'),
+</style>"""
+    bestaetigung = """<div class="zahlung-ok" id="zahlung-ok" role="status" hidden onclick="this.classList.add('weg')">
+<div class="zok-links"><div><div class="zok-haendler"><span>U</span>UMI Stuttgart</div>
+<div class="zok-produkt"><b>Wertgutschein</b>Umweltmedizinisches Institut Stuttgart</div></div></div>
+<div class="zok-rechts"><div><div class="zok-haken">✓</div><h2>Vielen Dank für Ihre Zahlung</h2>
+<p>Ihre Zahlung an UMI Stuttgart ist eingegangen. Eine Bestätigung erhalten Sie per E-Mail.</p>
+<div class="zok-balken"><i></i></div></div></div></div>
+<script>document.getElementById('zahlung-ok').hidden=false;</script>"""
+    js = """<script>
+function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();}
+document.addEventListener('DOMContentLoaded',function(){
+ var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
+ var z=document.getElementById('zahlung-ok');
+ function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
+ if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
+});
+</script>"""
+    oeffnen = '<button class="btn" type="button" onclick="gkOeffnen()">Gutschein öffnen</button>'
+    body = f"""{css}{bestaetigung}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
+    'Ihre Zahlung ist bei uns eingegangen. Ihren Gutschein können Sie sofort ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',
+    oeffnen + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Ihr Gutschein</span><h2>Ausfüllen, drucken, verschenken</h2>
+{schritte([('Gutschein öffnen', ' und den gekauften Betrag oben rechts eintragen.'),
            ('Für und Von', ' ausfüllen, gern auch später von Hand.'),
-           ('Drucken oder als PDF speichern', ' über den Button unten. Im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.'),
+           ('Drucken oder als PDF speichern', ' im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.'),
            ('Gutscheinnummer eintragen', ' sobald unsere E-Mail da ist, am Bildschirm oder von Hand.')])}
-<p class="small muted" style="margin-top:14px">Gültig ist der Gutschein nur zusammen mit der Gutscheinnummer aus unserer E-Mail. Auf Wunsch schicken wir Ihnen den Gutschein mit Nummer zusätzlich als fertiges PDF.</p>
-<div class="btns"><button class="btn" type="button" onclick="window.print()">Gutschein drucken oder als PDF speichern</button></div></div>
-<div>{karte}</div>
-</div></div></section>
-<section><div class="wrap"><h2>So geht es weiter</h2>{schritte([
+<div class="btns" style="margin-top:18px">{oeffnen}</div></div>
+<div><h2>So geht es weiter</h2>{schritte([
     ('Zahlungsbestätigung', ' kommt sofort per E-Mail von unserem Zahlungsanbieter Stripe.'),
     ('Gutscheinnummer', f' per E-Mail, {C.GUTSCHEIN_LIEFERZEIT}.'),
     ('Einlösen', ' Die beschenkte Person bucht einen Termin und bringt den Gutschein mit Nummer mit.')])}
-<p style="margin-top:20px">Fragen zu Ihrer Bestellung? Rufen Sie uns an: {tel()}</p></div></section>"""
+<p class="small muted" style="margin-top:14px">Gültig ist der Gutschein nur zusammen mit der Gutscheinnummer aus unserer E-Mail. Fragen zu Ihrer Bestellung? {tel()}</p></div>
+</div></div></section>
+<dialog class="gk-dialog" id="gk-dialog" aria-label="Ihr Gutschein">
+<div class="gk-dialog-kopf"><h2>Ihr Gutschein</h2><form method="dialog"><button class="gk-zu" aria-label="Schließen">×</button></form></div>
+{karte}
+<p class="small muted hinweis">Betrag, Für und Von können Sie direkt im Gutschein eintragen. Gültig nur mit der Gutscheinnummer aus unserer E-Mail.</p>
+<div class="btns"><button class="btn" type="button" onclick="window.print()">Drucken oder als PDF speichern</button><form method="dialog" style="display:inline"><button class="btn ghost">Schließen</button></form></div>
+</dialog>
+{js}"""
     return body
 
 
