@@ -37,7 +37,7 @@ def gutschein_danke():
     2) Danke-Seite, 3) Gutschein im Popup zum Drucken/als PDF, mit freiem Feld für die Gutscheinnummer (kommt per E-Mail)."""
     karte = f"""<div class="geschenkkarte" id="karte">
 <div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
-<div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" aria-label="Betrag in Euro"> €</div></div>
+<div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" autocomplete="off" aria-label="Betrag in Euro"><span id="gk-betrag-druck" class="gk-druckwert">150</span> €</div></div>
 <h2 class="gk-titel" id="gk-titel">Zeit für Gesundheit.</h2>
 <p class="gk-zeile" id="gk-zeile"></p>
 <p class="gk-text">Einlösbar für alle Leistungen von UMI Stuttgart. Gültig bis 31.12.<span id="gk-jahr">2029</span>.</p>
@@ -53,7 +53,12 @@ def gutschein_danke():
 .gk-kopf{display:flex;align-items:center;gap:12px}.gk-kopf svg{width:44px;height:44px}
 .gk-wert{margin-left:auto;text-align:right;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.1}
 .gk-wert .small{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--euca-deep)}
-.gk-wert input{font:inherit;width:3.2em;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
+.gk-druckwert{display:none}
+.gk-wert input.fehlt{background:#fff6d6;border-bottom:2px solid #c98a00;border-radius:4px}
+.gk-wert input.fehlt::placeholder{color:#c98a00;font-size:.55em;font-family:var(--sans)}
+.gk-pflicht{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:#fff6d6;color:#6b4a00;font-size:15px}
+.gk-pflicht[hidden]{display:none}
+.gk-wert input{font:inherit;width:3.6ch;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
 .gk-titel{font-family:var(--serif);font-size:38px;margin:14px 0 0}
 .gk-text{margin:0}
 .gk-zeile{margin:0;font-style:italic;color:var(--muted)}.gk-zeile:empty{display:none}
@@ -95,7 +100,9 @@ def gutschein_danke():
  .gk-dialog{display:block!important;position:static;max-height:none;height:auto;overflow:visible;border:0;padding:0;margin:0;max-width:none;width:100%;box-shadow:none;background:none}
  .geschenkkarte{width:100%;aspect-ratio:auto;height:118mm;box-sizing:border-box;padding:8mm 11mm;border:1px solid #ccc;break-inside:avoid}
  .geschenkkarte input{outline:none!important;box-shadow:none!important}
- .gk-wert input{border:0}
+ .gk-wert input{display:none!important}
+ .gk-druckwert{display:inline}
+ .gk-pflicht{display:none!important}
  .gk-felder input::placeholder{color:transparent}
 }
 </style>"""
@@ -110,20 +117,32 @@ def gutschein_danke():
     namen = {"gesundheit": {g[0].replace("ab ", "").replace(" €", ""): [g[1], g[2]] for g in GUTSCHEINE_G},
              "longevity": {g[0].replace("ab ", "").replace(" €", ""): [g[1], "Ein Geschenk an dein zukünftiges Ich."] for g in GUTSCHEINE_L}}
     js = """<script>
-function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();}
+function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();var b=document.getElementById('gk-betrag');if(b&&!b.value)setTimeout(function(){b.focus();},50);}
+// Betrag in ein reines Textfeld spiegeln, damit der Druck/das PDF immer den eingetragenen Wert zeigt
+function gkBetrag(){var b=document.getElementById('gk-betrag'),d=document.getElementById('gk-betrag-druck'),h=document.getElementById('gk-pflicht');if(!b)return;
+ var v=b.value.replace(/[^0-9.,]/g,'');if(v!==b.value)b.value=v;d.textContent=v;
+ b.style.width=Math.max(v.length,b.placeholder&&!v?6:3)+0.6+'ch';
+ b.classList.toggle('fehlt',!v);if(h)h.hidden=!!v||!b.dataset.ab;return v;}
+function gkDrucken(){if(!gkBetrag()){var h=document.getElementById('gk-pflicht');h.hidden=false;document.getElementById('gk-betrag').focus();return;}window.print();}
+window.addEventListener('beforeprint',gkBetrag);
 document.addEventListener('DOMContentLoaded',function(){
  var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
  // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite
  var info={};try{info=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(info.t&&Date.now()-info.t>864e5)info={};}catch(e){}
  var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
- var NAMEN=__NAMEN__;
- if(w){var b=document.getElementById('gk-betrag');if(b)b.value=w;}
+ var NAMEN=__NAMEN__;var ABWERT=__AB__;
+ var b=document.getElementById('gk-betrag');
+ if(w&&b)b.value=w;
+ // „ab 500 €“: Betrag ist bei Stripe frei wählbar und hier nicht bekannt, also leer lassen und zum Eintragen auffordern
+ if(b&&w===ABWERT){b.value='';b.placeholder='Betrag';b.dataset.ab='1';}
+ if(b)b.addEventListener('input',gkBetrag);gkBetrag();
  var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
  if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
 });
-</script>""".replace("__NAMEN__", json.dumps(namen, ensure_ascii=False))
+</script>""".replace("__NAMEN__", json.dumps(namen, ensure_ascii=False)).replace(
+        "__AB__", json.dumps(next(g[0] for g in GUTSCHEINE_G if g[0].startswith("ab ")).replace("ab ", "").replace(" €", "")))
     oeffnen = '<button class="btn" type="button" onclick="gkOeffnen()">Gutschein öffnen</button>'
     body = f"""{css}{bestaetigung}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
     'Ihre Zahlung ist bei uns eingegangen. Ihren Gutschein können Sie sofort ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',
@@ -143,9 +162,10 @@ document.addEventListener('DOMContentLoaded',function(){
 </div></div></section>
 <dialog class="gk-dialog" id="gk-dialog" aria-label="Ihr Gutschein">
 <div class="gk-dialog-kopf"><h2>Ihr Gutschein</h2><form method="dialog"><button class="gk-zu" aria-label="Schließen">×</button></form></div>
+<p class="gk-pflicht" id="gk-pflicht" hidden><b>Bitte tragen Sie oben rechts im Gutschein den bezahlten Betrag ein.</b> Er steht in Ihrer Zahlungsbestätigung.</p>
 {karte}
 <p class="small muted hinweis">Betrag, Für und Von können Sie direkt im Gutschein eintragen. Gültig nur mit der Gutscheinnummer aus unserer E-Mail.</p>
-<div class="btns"><button class="btn" type="button" onclick="window.print()">Drucken oder als PDF speichern</button><form method="dialog" style="display:inline"><button class="btn ghost">Schließen</button></form></div>
+<div class="btns"><button class="btn" type="button" onclick="gkDrucken()">Drucken oder als PDF speichern</button><form method="dialog" style="display:inline"><button class="btn ghost">Schließen</button></form></div>
 </dialog>
 {js}"""
     return body
