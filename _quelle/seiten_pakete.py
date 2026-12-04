@@ -54,7 +54,7 @@ GRUPPEN = [
         ("INUSpherese", "apherese_programm", "Zwei Sitzungen mit Begleitdiagnostik vorher und nachher.",
          ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Folgekontrolle", "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], "medizin/apherese-programm/", "Mehr zum Ablauf", []),
-        ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um Wärme.",
+        ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.",
          ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
         ("INUSpherese ++", "paket_inus_plus_plus", "Mit einer zweiten Runde nach sechs Wochen.",
          ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen" + S, f"2 Sitzungen {GKHT}",
@@ -118,6 +118,12 @@ def _alle():
 
 def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
     """Abschnitt mit Paketkarten für eine Themenseite."""
+    if namen and namen[0].startswith("@"):
+        inhalt = stufen(namen[0][1:])
+        i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
+        return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
+<div style="margin-top:24px">{inhalt}</div>
+{FUSSNOTE if S in inhalt else ""}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
     alle = _alle()
     karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:6]) + (alle[n][6],))) for n in namen)
     g = "g3" if len(namen) >= 3 else "g2"
@@ -129,11 +135,12 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
 
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.
 AUF_SEITEN = {
-    "internistische-sprechstunde": (["Gesundheitscheck", "Gesundheitscheck +"], "Zum Kennenlernen: unsere Gesundheitschecks"),
+    "internistische-sprechstunde": (["@check"], "Zum Kennenlernen: unsere Gesundheitschecks"),
+    "longevity/check": (["@longevity"], "Longevity-Check und Longevity-Check +"),
     "umweltmedizin": (["Umweltbelastungscheck"], "Paket zur Umweltmedizin"),
     "darmgesundheit": (["Darmgesundheit-Reset"], "Paket für Darm und Verdauung"),
     "sub-health-syndrom": (["Stress und Erschöpfung", "Energie-Check"], "Pakete bei Stress und Erschöpfung"),
-    "inuspherese-zentrum-stuttgart": (["INUSpherese", "INUSpherese +", "INUSpherese ++"], "Pakete zur INUSpherese"),
+    "inuspherese-zentrum-stuttgart": (["@inus"], "Pakete zur INUSpherese"),
     "medizin/help-apherese": (["H.E.L.P.-Apherese"], "Paket zur H.E.L.P.-Apherese"),
     "medizin/regenerationskuren": (["Gesundheits-Reset ++"], "Alle drei Kuren in einem Paket"),
     "longevity": (["Longevity-Check +", "Longevity Package", "Longevity-Jahr"], "Mehr als ein Check"),
@@ -142,52 +149,65 @@ AUF_SEITEN = {
 PAGES = []
 
 
-# ------------------------------------------------------------ Vorschlag: INUSpherese-Pakete als Stufen
-def inus_stufen():
-    alle = _alle()
-    basis = alle["INUSpherese"]
-    plus_dazu = [f"1 Sitzung {GKHT}"]
-    pp_dazu = [f"1 weitere Sitzung {GKHT} (insgesamt 2)",
-               f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"]
-
-    def kopf(name, key, kurz):
-        return (f'<div class="stufe-kopf"><div><h3>{name}</h3><p class="small muted" style="margin:0">{kurz}</p></div>'
-                f'<p class="price" style="margin:0">{price(key)}</p></div>')
-
-    def dazu(items, wort):
-        return f'<div class="stufe-dazu"><span class="stufe-plus">{wort}</span>{liste(items)}</div>'
-
-    innen = f'<div class="stufe s1">{kopf("INUSpherese", basis[1], "Der Einstieg: zwei Sitzungen mit Begleitdiagnostik.")}{liste(basis[3])}</div>'
-    mitte = (f'<div class="stufe s2">{kopf("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus Wärme.")}'
-             f'<div class="stufe-reihe">{innen}{dazu(plus_dazu, "+ zusätzlich")}</div></div>')
-    aussen = (f'<div class="stufe s3">{kopf("INUSpherese ++", "paket_inus_plus_plus", "Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.")}'
-              f'<div class="stufe-reihe">{mitte}{dazu(pp_dazu, "+ zusätzlich")}</div></div>')
-    css = """<style>
-.stufe{border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:14px}
-.stufe.s3{background:#E3E9E2;border:2px solid var(--euca-deep)}
-.stufe.s2{background:var(--flax);border:2px solid var(--stone)}
-.stufe.s1{background:var(--white);border:2px solid var(--slate)}
-.stufe-kopf{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
-.stufe-kopf h3{margin:0}
-.stufe-reihe{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;align-items:start}
-.stufe.s3>.stufe-reihe{grid-template-columns:minmax(0,1fr) 260px}
-.stufe-dazu{padding-top:4px}
-.stufe-plus{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--euca-deep);margin-bottom:6px}
-.stufe.s2 .stufe-plus{color:#7A6A5F}
-@media (max-width:900px){.stufe-reihe,.stufe.s3>.stufe-reihe{grid-template-columns:1fr}.stufe{padding:14px}}
-</style>"""
-    return css + aussen
+# ------------------------------------------------------------ Aufeinander aufbauende Pakete als Stufen
+# Je Stufe: (Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], [Laborwerte]).
+# Stufe 1 listet alles, jede weitere Stufe nur, was hinzukommt.
+STUFEN = {
+    "inus": [
+        ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Sitzungen mit Begleitdiagnostik.",
+         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
+          "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle",
+          "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], []),
+        ("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.",
+         [f"1 Sitzung {GKHT}"], []),
+        ("INUSpherese ++", "paket_inus_plus_plus", "Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.",
+         [f"1 weitere Sitzung {GKHT} (insgesamt 2)",
+          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"], []),
+    ],
+    "check": [
+        ("Gesundheitscheck", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",
+         ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)" + S, "Befundbesprechung"], []),
+        ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Alles aus dem Gesundheitscheck, plus Labordiagnostik.",
+         ["Labordiagnostik"], LAB_CHECK_PLUS),
+    ],
+    "longevity": [
+        ("Longevity-Check", "longevity_check", "Der Einstieg in UMI Longevity.",
+         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)",
+          "Befundbesprechung"], LAB_LONGEVITY),
+        ("Longevity-Check +", "longevity_check_plus", "Alles aus dem Longevity-Check, deutlich erweitert.",
+         ["Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle",
+          "auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis"], []),
+    ],
+}
 
 
-def _vorschlag():
-    body = f"""{hero('Vorschlag · nicht veröffentlicht', 'INUSpherese-Pakete als Stufen',
-    'Entwurf für die Paketdarstellung auf der INUSpherese-Seite: Jedes Paket umschließt das vorherige. Innen steht das Basispaket, jeder größere Kasten zeigt, was hinzukommt, mit dem jeweiligen Gesamtpreis.', '')}
-<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>Pakete zur INUSpherese</h2>
-<p class="muted" style="max-width:720px">Die Pakete bauen aufeinander auf. Der Preis oben rechts gilt jeweils für das ganze Paket.</p>
-<div style="margin-top:24px">{inus_stufen()}</div>{FUSSNOTE}
-<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
-    return body
+def _stufe_kopf(name, key, kurz):
+    return (f'<div class="stufe-kopf"><div><h3>{name}</h3><p class="small muted" style="margin:0">{kurz}</p></div>'
+            f'<p class="stufe-preis">{price(key)}</p></div>')
 
 
-PAGES.append(Page("vorschlag/inuspherese-pakete", "Vorschlag INUSpherese-Pakete · UMI Stuttgart",
-                  "Entwurf, nicht veröffentlicht.", _vorschlag(), line="med"))
+def _stufe_inhalt(items, labor):
+    li = liste(items)
+    if labor:
+        li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}</details>'
+    return li
+
+
+def stufen(key):
+    st = STUFEN[key]
+    # Desktop: ineinander geschachtelte Kästen, innen die erste Stufe
+    n0, k0, d0, i0, l0 = st[0]
+    box = f'<div class="stufe s1">{_stufe_kopf(n0, k0, d0)}{_stufe_inhalt(i0, l0)}</div>'
+    for nr, (n, k, d, items, labor) in enumerate(st[1:], 2):
+        cls = "s3" if nr == len(st) and len(st) > 2 else "s2"
+        dazu = f'<div class="stufe-dazu"><span class="stufe-plus">+ zusätzlich</span>{_stufe_inhalt(items, labor)}</div>'
+        box = f'<div class="stufe {cls}">{_stufe_kopf(n, k, d)}<div class="stufe-reihe">{box}{dazu}</div></div>'
+    # Handy: Stufen untereinander
+    mob = ""
+    for nr, (n, k, d, items, labor) in enumerate(st):
+        cls = "s1" if nr == 0 else ("s3" if nr == len(st) - 1 and len(st) > 2 else "s2")
+        vor = "" if nr == 0 else '<span class="stufe-plus">+ zusätzlich</span>'
+        mob += f'<div class="mstufe {cls}">{_stufe_kopf(n, k, d)}{vor}{_stufe_inhalt(items, labor)}</div>'
+    return f'<div class="stufen-desktop">{box}</div><div class="stufen-mobil">{mob}</div>'
+
+

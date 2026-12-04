@@ -304,8 +304,35 @@ a.card:hover{border-color:var(--accent)}
 @media (max-width:760px){.foto-band{grid-template-columns:1fr 1fr}.foto-band img:nth-child(3){display:none}}
 .voucher-item{display:flex;flex-direction:column;gap:12px}
 .voucher-item .btn{align-self:flex-start}
-.card details.labor{margin:10px 0 0;font-size:14px}
-.card details.labor summary{cursor:pointer;color:var(--ink,#2f3a40);font-weight:600;list-style:none}
-.card details.labor summary::before{content:"+ "}
-.card details.labor[open] summary::before{content:"– "}
-.card details.labor ul{margin-top:8px}
+.card details.labor,#pakete details.labor{margin:10px 0 0;font-size:14px}
+.card details.labor summary,#pakete details.labor summary{cursor:pointer;color:var(--ink,#2f3a40);font-weight:600;list-style:none}
+.card details.labor summary::before,#pakete details.labor summary::before{content:"+ "}
+.card details.labor[open] summary::before,#pakete details.labor[open] summary::before{content:"– "}
+.card details.labor ul,#pakete details.labor ul{margin-top:8px}
+/* Aufeinander aufbauende Pakete (Stufen) */
+.stufe{border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:16px}
+.stufe.s3,.mstufe.s3{background:#E3E9E2;border:2px solid var(--euca-deep)}
+.stufe.s2,.mstufe.s2{background:#F1EADF;border:2px solid var(--stone)}
+.stufe.s1,.mstufe.s1{background:var(--white);border:2px solid var(--slate)}
+.stufe.s1{box-shadow:0 6px 18px rgba(62,69,77,.08)}
+.stufe-kopf{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.stufe-kopf h3{margin:0 0 2px}
+.stufe-preis{margin:0;white-space:nowrap;font-weight:700;font-size:18px;padding:6px 14px;border-radius:999px;background:var(--white);border:1px solid var(--flax)}
+.s1 .stufe-preis{background:var(--shell)}
+.stufe-reihe{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:18px;align-items:stretch}
+.stufe-dazu{background:rgba(255,255,255,.7);border:2px dashed var(--stone);border-radius:12px;padding:16px 16px 8px}
+.stufe.s3>.stufe-reihe>.stufe-dazu{border-color:var(--euca-deep)}
+.stufe ul,.mstufe ul{margin:0}
+.stufe-plus{display:block;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#7A6A5F;margin-bottom:8px}
+.s3 .stufe-plus{color:var(--euca-deep)}
+.stufe details.labor,.mstufe details.labor{margin-top:8px}
+.stufen-mobil{display:none}
+@media (max-width:1100px){.stufe-reihe{grid-template-columns:1fr}.stufe{padding:16px}}
+@media (max-width:760px){
+ .stufen-desktop{display:none}
+ .stufen-mobil{display:flex;flex-direction:column;position:relative;padding-left:22px}
+ .stufen-mobil:before{content:"";position:absolute;left:7px;top:24px;bottom:24px;width:3px;background:var(--euca);border-radius:2px}
+ .mstufe{position:relative;border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+ .mstufe:before{content:"";position:absolute;left:-22px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--white);border:3px solid var(--euca-deep)}
+ .mstufe .stufe-plus{margin:4px 0 0}
+}
