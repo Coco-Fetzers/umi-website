@@ -23,6 +23,7 @@ import config as C  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LIVE = "--live" in sys.argv
+NOINDEX = {"gutscheine/danke"}  # nie indexieren, nicht in die Sitemap
 PREVIEW = not LIVE
 
 
@@ -262,7 +263,7 @@ def render(page):
     extra_ld = []
     if isinstance(body, tuple):
         body, extra_ld = body
-    robots = '<meta name="robots" content="noindex, nofollow">' if PREVIEW else '<meta name="robots" content="index, follow">'
+    robots = '<meta name="robots" content="noindex, nofollow">' if (PREVIEW or page.path in NOINDEX) else '<meta name="robots" content="index, follow">'
     canonical = C.DOMAIN + "/" + (page.path + "/" if page.path else "")
     lds = [clinic_ld()] if page.path == "" else []
     lds += page.jsonld + extra_ld
@@ -350,7 +351,7 @@ def extras(pages):
             f.write(f"User-agent: *\nAllow: /\n\nSitemap: {C.DOMAIN}/sitemap.xml\n")
     # sitemap.xml
     urls = "".join(f"<url><loc>{C.DOMAIN}/{p.path + '/' if p.path else ''}</loc></url>\n"
-                   for p in pages if p.path != "404")
+                   for p in pages if p.path != "404" and p.path not in NOINDEX)
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")

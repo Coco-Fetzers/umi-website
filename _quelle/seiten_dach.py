@@ -31,6 +31,52 @@ def voucher_cards(series="g"):
 
 # ------------------------------------------------------------ Gutscheine
 
+def gutschein_danke():
+    """Danke-Seite nach dem Stripe-Kauf. Statisch: kein gültiger Gutschein, nur eine Geschenkkarte zum Ausdrucken.
+    Der offizielle Gutschein mit Nummer kommt weiter als PDF per E-Mail."""
+    karte = f"""<div class="geschenkkarte" id="karte">
+<div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div></div>
+<p class="gk-eyebrow">Ein Geschenk für dich</p>
+<h2 class="gk-titel">Zeit für Gesundheit.</h2>
+<p class="gk-text">Für dich ist ein Wertgutschein von UMI Stuttgart unterwegs. Einlösbar für alle Leistungen, drei Jahre gültig.</p>
+<div class="gk-felder"><p>Für: <span class="gk-linie"></span></p><p>Von: <span class="gk-linie"></span></p></div>
+<p class="gk-fuss small">Schulze-Delitzsch-Straße 38 · 70565 Stuttgart · umi-stuttgart.de</p>
+</div>"""
+    css = """<style>
+.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:36px;max-width:560px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 30px rgba(62,69,77,.08)}
+.gk-kopf{display:flex;align-items:center;gap:12px}.gk-kopf svg{width:44px;height:44px}
+.gk-eyebrow{margin:18px 0 0;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--euca-deep)}
+.gk-titel{font-family:var(--serif);font-size:40px;margin:0}
+.gk-text{margin:0}
+.gk-felder{margin-top:auto}.gk-felder p{margin:10px 0}
+.gk-linie{display:inline-block;border-bottom:1px solid var(--slate);width:70%;height:1em;vertical-align:bottom}
+.gk-fuss{margin:8px 0 0;color:var(--muted)}
+@media print{
+ @page{size:A5 landscape;margin:10mm}
+ body>*:not(main),main>*:not(.gk-sektion),.gk-info,.preview-banner{display:none!important}
+ .gk-sektion,.gk-sektion .wrap,.gk-sektion .split{display:block;padding:0;margin:0;background:none}
+ .geschenkkarte{max-width:none;width:100%;aspect-ratio:auto;height:124mm;box-sizing:border-box;padding:10mm 12mm;box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+}
+</style>"""
+    body = f"""{css}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
+    'Ihre Zahlung ist bei uns eingegangen. Die Zahlungsbestätigung kommt gleich per E-Mail. Ihren Gutschein mit Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' als PDF.',
+    '<button class="btn" type="button" onclick="window.print()">Geschenkkarte drucken</button>' + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
+<section class="bg-white gk-sektion"><div class="wrap"><div class="split">
+<div class="gk-info"><span class="eyebrow">Für die Übergabe heute</span><h2>Eine Karte zum Überreichen</h2>
+<p>Sie möchten sofort etwas in der Hand haben? Drucken Sie diese Karte aus oder speichern Sie sie als PDF. Sie kündigt den Gutschein an, bis das PDF mit der Gutscheinnummer bei Ihnen ist.</p>
+<p class="small muted">Die Karte selbst ist kein Gutschein. Eingelöst wird immer der Gutschein mit Gutscheinnummer aus unserer E-Mail.</p>
+<div class="btns"><button class="btn" type="button" onclick="window.print()">Drucken oder als PDF speichern</button></div>
+<p class="small muted">Tipp: Im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.</p></div>
+<div>{karte}</div>
+</div></div></section>
+<section><div class="wrap"><h2>So geht es weiter</h2>{schritte([
+    ('Zahlungsbestätigung', ' kommt sofort per E-Mail von unserem Zahlungsanbieter Stripe.'),
+    ('Gutschein als PDF', f' mit Gutscheinnummer, {C.GUTSCHEIN_LIEFERZEIT}. Zum Ausdrucken oder Weiterleiten.'),
+    ('Einlösen', ' Die beschenkte Person bucht einen Termin und bringt den Gutschein mit.')])}
+<p style="margin-top:20px">Fragen zu Ihrer Bestellung? Rufen Sie uns an: {tel()}</p></div></section>"""
+    return body
+
+
 def gutscheine():
     fh, fld = faq([
         ("Wofür kann man den Gutschein einlösen?",
@@ -483,6 +529,9 @@ PAGES = [
     Page("gutscheine", "Gesundheitsgutschein Stuttgart: Wertgutscheine · UMI",
          "Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 150 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.",
          gutscheine, nav="gut", crumbs=[(None, "Gutscheine")]),
+    Page("gutscheine/danke", "Vielen Dank für Ihren Gutscheinkauf · UMI Stuttgart",
+         "Danke für Ihren Kauf eines Wertgutscheins von UMI Stuttgart.",
+         gutschein_danke, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Danke")]),
     Page("einloesen", "Gutschein einlösen · UMI Stuttgart",
          "So lösen Sie Ihren Wertgutschein von UMI Stuttgart ein: Termin buchen, Gutschein mitbringen, im ärztlichen Gespräch klären, was passt.",
          einloesen, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Einlösen")]),
