@@ -69,7 +69,22 @@ def gutschein_danke():
  .gk-felder input::placeholder{color:transparent}
 }
 </style>
-<script>document.addEventListener('DOMContentLoaded',function(){var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;});</script>"""
+<style>
+.zahlung-ok{position:fixed;inset:0;z-index:999;background:var(--shell);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .6s}
+.zahlung-ok.weg{opacity:0;pointer-events:none}
+.zahlung-ok .haken{width:84px;height:84px;border-radius:50%;background:var(--euca-deep);color:#fff;font-size:46px;line-height:84px;margin:0 auto 18px}
+.zahlung-ok .balken{height:4px;background:var(--flax);border-radius:2px;overflow:hidden;width:220px;margin:22px auto 0}
+.zahlung-ok .balken i{display:block;height:100%;background:var(--euca-deep);width:0;animation:zok 4s linear forwards}
+@keyframes zok{to{width:100%}}
+@media print{.zahlung-ok{display:none!important}}
+</style>
+<div class="zahlung-ok" id="zahlung-ok" role="status" hidden onclick="this.classList.add('weg')">
+<div><div class="haken">✓</div><h2 style="margin:0">Zahlung erfolgreich</h2>
+<p style="margin:8px 0 0">Vielen Dank, Ihre Zahlung ist eingegangen.<br>Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden per E-Mail.</p>
+<div class="balken"><i></i></div></div></div>
+<script>document.getElementById('zahlung-ok').hidden=false;</script>
+<script>document.addEventListener('DOMContentLoaded',function(){var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
+setTimeout(function(){var z=document.getElementById('zahlung-ok');if(z)z.classList.add('weg');},4000);});</script>"""
     body = f"""{css}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
     'Ihre Zahlung ist bei uns eingegangen. Die Zahlungsbestätigung kommt gleich per E-Mail. Ihren Gutschein können Sie hier sofort ausdrucken. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',
     '<button class="btn" type="button" onclick="window.print()">Gutschein drucken</button>' + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
