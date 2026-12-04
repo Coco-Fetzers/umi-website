@@ -3,6 +3,7 @@ ErrorDocument 404 /404.html
 
 # Dauerhafte Weiterleitungen alter Adressen
 Redirect 301 /leistungen/ /medizin/
+Redirect 301 /medizin/apherese-programm/ /inuspherese-zentrum-stuttgart/#pakete
 
 # Alles auf https und ohne www
 RewriteEngine On

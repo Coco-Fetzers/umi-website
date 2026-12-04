@@ -93,6 +93,7 @@ INFUSIONSPREISE = {
 # (alte Adresse, neue Adresse) – als 301 in .htaccess und als Weiterleitungsseite
 WEITERLEITUNGEN = [
     ("leistungen", "medizin/"),
+    ("medizin/apherese-programm", "inuspherese-zentrum-stuttgart/#pakete"),
 ]
 
 # ------------------------------------------------------------ Fotos (CoCo, Ordner "09 Website/Bilder fuer Website", 29.11.2026)
@@ -108,7 +109,6 @@ FOTOS = {
     "long-covid-sprechstunde": ("haende.jpg", "Zwei Hände halten sich"),
     "inuspherese-zentrum-stuttgart": ("inuspherese-behandlung.jpg", "Patientin entspannt während einer Apherese-Behandlung"),
     "medizin/help-apherese": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
-    "medizin/apherese-programm": ("inuspherese-behandlung-2.jpg", "Patientin während einer INUSpherese-Behandlung"),
     "energie-check": ("erschoepft.jpg", "Müder Mann fasst sich an die Stirn"),
     "medizin/regenerationskuren": ("praxis-hyperthermie-liege.jpg", "Hyperthermie-Liege in der Praxis"),
     "ganzkoerperhyperthermie": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),

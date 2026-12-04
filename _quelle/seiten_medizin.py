@@ -28,7 +28,7 @@ def medizin():
                   f'<div class="card"><span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p></div>') for t, tag, n, d in [
         ("inuspherese-zentrum-stuttgart/", "Apherese", "INUSpherese®", "Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart."),
         ("medizin/help-apherese/", "Apherese", "H.E.L.P.-Apherese", "Off-Label-Anwendung, nur nach ärztlicher Prüfung."),
-        ("ganzkoerperhyperthermie/", "Wärme", "Ganzkörperhyperthermie", "Kontrollierte Erwärmung des Körpers, ärztlich überwacht."),
+        ("ganzkoerperhyperthermie/", "Hyperthermie", "Ganzkörperhyperthermie", "Kontrollierte Erwärmung des Körpers, ärztlich überwacht."),
         (None, "Infusionen", "Infusionstherapie", "Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde."),
         ("medizin/regenerationskuren/", "Kur", "Oxyvenierung nach Regelsberger", "Kleine Mengen Sauerstoff über die Vene, als Kur."),
         ("medizin/regenerationskuren/", "Kur", "Intravasale Farblasertherapie", "Licht über eine feine Faser in der Vene, als Kur."),
@@ -37,7 +37,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("medizin/apherese-programm/", "Apherese-Programm", "Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und Folgekontrolle, auf Wunsch Eluat-Analyse.", price("apherese_programm")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und Folgekontrolle, auf Wunsch Eluat-Analyse.", price("apherese_programm")),
         ("energie-check/", "Energie-Check", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
@@ -289,7 +289,9 @@ def apherese():
         ("Tut das weh und ist es gut verträglich?", "Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf."),
         ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf."),
         ("Was kostet die INUSpherese®?", f"Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}, zwei Behandlungen inklusive Vorgesprächen, Untersuchungen, Überwachung und begleitenden Infusionen voraussichtlich {price('apherese_programm')}. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
-        ("Zahlt das meine Krankenkasse?", "In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen erstatten in Einzelfällen. Wir beraten Sie dazu."),
+        ("Zahlt das meine Krankenkasse?", "In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen."),
+        ("Kann ich auch nur eine Sitzung buchen?", "Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten."),
+        ("Muss ich in Stuttgart übernachten?", "Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "INUSpherese",
             "alternateName": ["Doppelfiltrations-Plasmapherese", "Apherese"],
@@ -363,12 +365,16 @@ def apherese():
 ])}
 <p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
 <p class="price-line" style="margin:16px 0 0"><b>Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>
-<p class="small" style="margin:12px 0 0">Als festes Paket: {a('medizin/apherese-programm/', 'Apherese-Programm')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
+<p class="small" style="margin:12px 0 0">Als festes Paket: {a('#pakete', 'INUSpherese-Pakete')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
 </div></div>
 <div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Wann wir keine INUSpherese® machen</h3>
 <p>Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:</p>
 {liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'zu niedrige Fibrinogen- oder Albuminwerte', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
 <p class="small muted" style="margin:0">Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.</p></div>
+<div class="grid g2" style="margin-top:28px">
+<div class="box"><h3>Passt zu Ihnen, wenn …</h3>{liste(["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"])}</div>
+<div class="box"><h3>Eher nicht, wenn …</h3>{liste(["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Erstgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"])}</div>
+</div>
 </div></section>
 
 <section class="bg-white" id="verfahren"><div class="wrap">
@@ -444,33 +450,6 @@ def help_apherese():
 
 
 # ------------------------------------------------------------ Pakete
-
-def apherese_programm():
-    return paket(
-        eyebrow="Paket · UMI Medizin", line="med",
-        h1="Apherese-Programm",
-        lead="Für Menschen mit anhaltenden Beschwerden, bei denen eine Apherese sinnvoll sein kann. Das Programm bündelt Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und eine Folgekontrolle in einem festen Ablauf. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",
-        preis_html=price("apherese_programm"),
-        enthalten=["Beratungsgespräch mit der Ärztin", "2 Sitzungen INUSpherese", "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex<sup>*</sup>", "Dunkelfeldmikroskopie vorher und nachher<sup>*</sup>",
-                   "Blutgasanalyse (BGA) vorher und nachher<sup>*</sup>", "Folgekontrolle mit Befunden", "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)",
-                   "Hilfe beim Erstattungsantrag an PKV oder Beihilfe"],
-        intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
-<div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus')}.</p></div>
-<div class="box"><h3>INUSpherese ++</h3><p>Das Programm mit zwei Begleitinfusionen<sup>*</sup> und zwei Ganzkörperhyperthermien. Nach sechs Wochen folgen eine weitere Sitzung INUSpherese, eine Infusion<sup>*</sup> und eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
-</div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
-        ablauf=[("Vorgespräch", " In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video. Wir prüfen, ob die Apherese für Sie passt."),
-                ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse<sup>*</sup>. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
-                ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, im Abstand von zwei bis drei Tagen."),
-                ("Folgekontrolle", " Messungen danach, auf Wunsch Ergebnisse der Eluat-Analyse, nächste Schritte.")],
-        passt=["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"],
-        passt_nicht=["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Vorgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"],
-        kosten_extra=f'<p>Jede weitere Sitzung voraussichtlich {price("apherese_sitzung", "")}.</p><p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>',
-        team=["kafle", "gusic", "gentsch"],
-        faqs=[("Kann ich nur eine Sitzung buchen?", "Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Das Programm ist für alle gedacht, die einen festen Rahmen mit Diagnostik möchten."),
-              ("Muss ich für das Programm in Stuttgart übernachten?", "Nicht unbedingt. Wer weit anreist, bekommt Tipps für Unterkünfte in der Nähe."),
-              ("Werden die Kosten erstattet?", "Je nach Tarif und Anlass erstatten PKV und Beihilfe einen Teil. Wir stellen die Unterlagen für Ihren Antrag zusammen.")],
-        next_step=("Erst wissen, was die Apherese ist?", "inuspherese-zentrum-stuttgart/", "Mehr zur Apherese"))
-
 
 def energie_check():
     return paket(
@@ -669,9 +648,6 @@ PAGES = [
     Page("medizin/help-apherese", "H.E.L.P.-Apherese in Stuttgart · UMI Medizin",
          "H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.",
          help_apherese, line="med", nav="ther", crumbs=MED + [(None, "H.E.L.P.-Apherese")]),
-    Page("medizin/apherese-programm", "Apherese-Programm Stuttgart · UMI Medizin",
-         "Apherese-Programm bei UMI Stuttgart: Vorgespräch, Diagnostik, zwei Sitzungen INUSpherese, Eluat-Analyse. Voraussichtliche Kosten nach GOÄ.",
-         apherese_programm, line="med", nav="med", crumbs=MED + [(None, "Apherese-Programm")]),
     Page("energie-check", "Energie-Check: immer müde? · UMI Stuttgart",
          "Energie-Check bei UMI Stuttgart: Erschöpfung abklären mit Neurostress, Zellenergie, Mikronährstoffen, HRV und Therapieplan. Termin online buchen.",
          energie_check, line="med", nav="med", crumbs=MED + [(None, "Energie-Check")]),

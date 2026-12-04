@@ -4,7 +4,7 @@ const ROOT = '/home/user/umi-website', BASE = 'http://umi.test/umi-website/';
 const GROUPS = [
  ['Start und Über uns', ['', 'ueber-uns/', 'praxis/', 'ihr-besuch/', 'terminvereinbarung/', 'kosten/', 'karriere-stellenangebote-jobs/']],
  ['UMI Medizin', ['medizin/', 'ganzheitliche-sprechstunde/', 'internistische-sprechstunde/', 'sub-health-syndrom/', 'energie-check/', 'long-covid-sprechstunde/', 'umweltmedizin/', 'darmgesundheit/', 'medizin/kinder/', 'labordiagnostik/']],
- ['Apherese und Therapien', ['inuspherese-zentrum-stuttgart/', 'medizin/apherese-programm/', 'medizin/help-apherese/', 'medizin/regenerationskuren/', 'ganzkoerperhyperthermie/']],
+ ['Apherese und Therapien', ['inuspherese-zentrum-stuttgart/', 'medizin/help-apherese/', 'medizin/regenerationskuren/', 'ganzkoerperhyperthermie/']],
  ['UMI Longevity', ['longevity/', 'longevity/check/', 'longevity/supplement-analyse/', 'longevity/infusionen/', 'longevity/nad-infusion/', 'longevity/regenerationskuren/', 'longevity/apherese-reset/', 'longevity/pflanzenwissen/', 'longevity/preise/']],
  ['Gutscheine', ['gutscheine/', 'einloesen/', 'gutscheinbedingungen/']],
  ['Rechtliches', ['impressum/', 'datenschutzerklaerung-umi-stuttgart-gmbh/']],
@@ -19,7 +19,7 @@ const GROUPS = [
   });
   const all = GROUPS.flatMap(g => g[1]);
   const found = fs.readdirSync(ROOT, { recursive: true }).filter(f => f.endsWith('index.html') && !f.startsWith('_') && !f.startsWith('.git')).map(f => f.replace(/index\.html$/, ''));
-  const missing = found.filter(f => !all.includes(f) && f !== 'leistungen/'); if (missing.length) { console.log('MISSING', missing); GROUPS.push(['Weitere Seiten', missing]); }
+  const missing = found.filter(f => !all.includes(f) && f !== 'leistungen/' && f !== 'medizin/apherese-programm/'); if (missing.length) { console.log('MISSING', missing); GROUPS.push(['Weitere Seiten', missing]); }
   let sections = '', toc = '', n = 0, footer = '', menu = '';
   for (const [gname, pages] of GROUPS) {
     toc += `<h3>${gname}</h3><ol start="${n + 1}">`;

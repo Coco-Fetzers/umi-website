@@ -260,7 +260,7 @@ def kosten():
 <p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
-<tr><td>{a('medizin/apherese-programm/', 'Apherese-Programm')}</td><td>{price('apherese_programm')}</td></tr>
+<tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese-Paket')}</td><td>{price('apherese_programm')}</td></tr>
 <tr><td>INUSpherese, weitere Sitzung</td><td>{price('apherese_sitzung', '')}</td></tr>
 <tr><td>{a('energie-check/', 'Energie-Check')}</td><td>{price('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
