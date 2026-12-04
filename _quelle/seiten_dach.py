@@ -134,7 +134,9 @@ document.addEventListener('DOMContentLoaded',function(){
  var b=document.getElementById('gk-betrag');
  if(w&&b)b.value=w;
  // „ab 500 €“: Betrag ist bei Stripe frei wählbar und hier nicht bekannt, also leer lassen und zum Eintragen auffordern
- if(b&&w===ABWERT){b.value='';b.placeholder='Betrag';b.dataset.ab='1';}
+ if(b&&w===ABWERT){b.dataset.ab='1';
+  // Wunschbetrag, den die Person vor dem Kauf auf unserer Gutscheinseite eingegeben hat
+  if(info.w===ABWERT&&parseInt(info.b,10)>=500){b.value=info.b;}else{b.value='';b.placeholder='Betrag';}}
  if(b)b.addEventListener('input',gkBetrag);gkBetrag();
  var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
@@ -184,7 +186,7 @@ def gutscheine():
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
          "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."),
         ("Kann ich den Betrag ab 500 € selbst wählen?",
-         "Ja. Beim Gutschein „ab 500 €“ geben Sie den Betrag beim Bezahlen selbst ein."),
+         "Ja. Beim Gutschein „ab 500 €“ tragen Sie Ihren Wunschbetrag direkt unter dem Gutschein ein, mindestens 500 €."),
         ("Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?",
          "Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden."),
         ("Kann ich den Gutschein weiterschenken?",
@@ -206,7 +208,7 @@ def gutscheine():
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
 <div style="margin-top:24px">{voucher_cards('l')}</div>
-<p class="voucher-meta muted">Ab 500 € wählen Sie den Betrag beim Bezahlen selbst. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+<p class="voucher-meta muted">Ab 500 € tragen Sie Ihren Wunschbetrag direkt hier ein. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 {'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}
 </div></section>
 

@@ -24,3 +24,12 @@
     a.addEventListener('click', function (e) { e.preventDefault(); });
   });
 })();
+
+// Gutschein mit Wunschbetrag (ab 500 €): Betrag merken, damit die Danke-Seite ihn auf den Gutschein setzt, und bei Stripe vorbelegen
+function umiWunsch(f){
+  var v=parseInt(f.betrag.value,10);
+  if(!(v>=500)){f.betrag.focus();return false;}
+  try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'500',b:String(v),m:f.dataset.motiv,t:Date.now()}));}catch(e){}
+  location.href=f.dataset.url+'?client_reference_id='+encodeURIComponent(f.dataset.ref)+'&__prefilled_amount='+(v*100);
+  return false;
+}

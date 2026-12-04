@@ -92,6 +92,11 @@ def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
     if url:
         ref = f"?client_reference_id={motiv}-{wert}" if motiv else ""
         merk = (f' onclick="try{{localStorage.setItem(\'umi_gutschein\',JSON.stringify({{w:\'{wert}\',m:\'{motiv}\',t:Date.now()}}))}}catch(e){{}}"')
+        if wert == "500":
+            # Wunschbetrag: Betrag hier abfragen, merken (für den Ausdruck auf der Danke-Seite) und bei Stripe vorbelegen
+            return (f'<form class="wunschbetrag" data-url="{url}" data-ref="{motiv}-{wert}" data-motiv="{motiv}" onsubmit="return umiWunsch(this)">'
+                    f'<label>Ihr Betrag <span><input name="betrag" type="number" min="500" step="1" value="500" inputmode="numeric" required aria-label="Wunschbetrag in Euro"> €</span></label>'
+                    f'<button class="{cls}" type="submit">Gutschein kaufen</button></form>')
         return f'<a class="{cls}" href="{url}{ref}" rel="noopener"{merk}>{label}</a>'
     return (f'<a class="{cls}" href="#online-folgt" data-platzhalter="stripe-{wert}" '
             f'title="Der Online-Kauf wird gerade eingerichtet">{label}</a>')

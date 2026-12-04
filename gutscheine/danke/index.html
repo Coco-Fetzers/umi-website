@@ -141,7 +141,9 @@ document.addEventListener('DOMContentLoaded',function(){
  var b=document.getElementById('gk-betrag');
  if(w&&b)b.value=w;
  // „ab 500 €“: Betrag ist bei Stripe frei wählbar und hier nicht bekannt, also leer lassen und zum Eintragen auffordern
- if(b&&w===ABWERT){b.value='';b.placeholder='Betrag';b.dataset.ab='1';}
+ if(b&&w===ABWERT){b.dataset.ab='1';
+  // Wunschbetrag, den die Person vor dem Kauf auf unserer Gutscheinseite eingegeben hat
+  if(info.w===ABWERT&&parseInt(info.b,10)>=500){b.value=info.b;}else{b.value='';b.placeholder='Betrag';}}
  if(b)b.addEventListener('input',gkBetrag);gkBetrag();
  var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
