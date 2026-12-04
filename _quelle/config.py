@@ -31,6 +31,12 @@ FACEBOOK = "https://www.facebook.com/umistuttgart/"
 # ------------------------------------------------------------ Buchung und Shop
 # Ein Doctolib-Profil für alle Knöpfe (heute gibt es zwei). PRÜFEN, welches bleibt.
 DOCTOLIB = "https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart"
+# Doctolib-Terminart (Motiv-ID) für Infusionen. None = Button führt aufs Profil.
+# Sobald CoCo die Terminart "Infusion" in Doctolib angelegt hat, hier die Motiv-ID eintragen.
+DOCTOLIB_INFUSION_MOTIV = None
+DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/gemeinschaftspraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
+                     "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"
+                     "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content={kennung}&utm_term=umi-stuttgart")
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
 # Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Betrag frei wählbar ab 500 €.
 # None = Platzhalter, Button führt zum Hinweis "startet in Kürze". Anleitung: Artefakte/09 Website/Gutscheine – Stripe Payment Links einrichten.md

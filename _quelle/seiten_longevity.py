@@ -125,6 +125,7 @@ STERN2 = "Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufkl
 
 
 def infusionen():
+    url = C.DOCTOLIB_DEEPLINK.format(motiv=C.DOCTOLIB_INFUSION_MOTIV, kennung="infusion") if C.DOCTOLIB_INFUSION_MOTIV else None
     def one(v):
         return "ca.&nbsp;" + v.replace(" €", "&nbsp;€") if v else '<span class="preis-offen" title="Preis folgt nach Freigabe">…&nbsp;€</span>'
 
@@ -146,10 +147,10 @@ def infusionen():
     ])
     body = f"""{hero('Auftanken · UMI Longevity', 'Infusionsmenü in Stuttgart',
     '17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.',
-    book('Infusion buchen') + a('#menue', 'Zum Menü', 'btn ghost'), 'lon',
+    book('Infusion buchen', url=url) + a('#menue', 'Zum Menü', 'btn ghost'), 'lon',
     f'<p class="price-line"><b>Infusionen ab ca. {price("infusion_ab", "")}<sup><a href="#sterne" style="text-decoration:none">*</a></sup></b> · inklusive ärztlichem Gespräch · nach GOÄ</p>')}
 <section class="bg-white" id="menue"><div class="wrap"><div class="split wide">
-<div><span class="eyebrow">Das Menü</span><h2>Alle Infusionen</h2>{table}</div>
+<div><span class="eyebrow">Das Menü</span><h2>Alle Infusionen</h2>{table}<div class="btns" style="margin-top:20px">{book('Infusion buchen', url=url)}</div></div>
 <div class="box"><h3>So läuft es ab</h3>{schritte([
     ('Buchen', ' online oder am Telefon, ohne Formular.'),
     ('10 Minuten früher kommen', ' und den kurzen Gesundheitsbogen ausfüllen.'),
