@@ -140,3 +140,54 @@ AUF_SEITEN = {
 }
 
 PAGES = []
+
+
+# ------------------------------------------------------------ Vorschlag: INUSpherese-Pakete als Stufen
+def inus_stufen():
+    alle = _alle()
+    basis = alle["INUSpherese"]
+    plus_dazu = [f"1 Sitzung {GKHT}"]
+    pp_dazu = [f"1 weitere Sitzung {GKHT} (insgesamt 2)",
+               f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"]
+
+    def kopf(name, key, kurz):
+        return (f'<div class="stufe-kopf"><div><h3>{name}</h3><p class="small muted" style="margin:0">{kurz}</p></div>'
+                f'<p class="price" style="margin:0">{price(key)}</p></div>')
+
+    def dazu(items, wort):
+        return f'<div class="stufe-dazu"><span class="stufe-plus">{wort}</span>{liste(items)}</div>'
+
+    innen = f'<div class="stufe s1">{kopf("INUSpherese", basis[1], "Der Einstieg: zwei Sitzungen mit Begleitdiagnostik.")}{liste(basis[3])}</div>'
+    mitte = (f'<div class="stufe s2">{kopf("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus Wärme.")}'
+             f'<div class="stufe-reihe">{innen}{dazu(plus_dazu, "+ zusätzlich")}</div></div>')
+    aussen = (f'<div class="stufe s3">{kopf("INUSpherese ++", "paket_inus_plus_plus", "Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.")}'
+              f'<div class="stufe-reihe">{mitte}{dazu(pp_dazu, "+ zusätzlich")}</div></div>')
+    css = """<style>
+.stufe{border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:14px}
+.stufe.s3{background:#E3E9E2;border:2px solid var(--euca-deep)}
+.stufe.s2{background:var(--flax);border:2px solid var(--stone)}
+.stufe.s1{background:var(--white);border:2px solid var(--slate)}
+.stufe-kopf{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.stufe-kopf h3{margin:0}
+.stufe-reihe{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:20px;align-items:start}
+.stufe.s3>.stufe-reihe{grid-template-columns:minmax(0,1fr) 260px}
+.stufe-dazu{padding-top:4px}
+.stufe-plus{display:inline-block;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--euca-deep);margin-bottom:6px}
+.stufe.s2 .stufe-plus{color:#7A6A5F}
+@media (max-width:900px){.stufe-reihe,.stufe.s3>.stufe-reihe{grid-template-columns:1fr}.stufe{padding:14px}}
+</style>"""
+    return css + aussen
+
+
+def _vorschlag():
+    body = f"""{hero('Vorschlag · nicht veröffentlicht', 'INUSpherese-Pakete als Stufen',
+    'Entwurf für die Paketdarstellung auf der INUSpherese-Seite: Jedes Paket umschließt das vorherige. Innen steht das Basispaket, jeder größere Kasten zeigt, was hinzukommt, mit dem jeweiligen Gesamtpreis.', '')}
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>Pakete zur INUSpherese</h2>
+<p class="muted" style="max-width:720px">Die Pakete bauen aufeinander auf. Der Preis oben rechts gilt jeweils für das ganze Paket.</p>
+<div style="margin-top:24px">{inus_stufen()}</div>{FUSSNOTE}
+<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+    return body
+
+
+PAGES.append(Page("vorschlag/inuspherese-pakete", "Vorschlag INUSpherese-Pakete · UMI Stuttgart",
+                  "Entwurf, nicht veröffentlicht.", _vorschlag(), line="med"))
