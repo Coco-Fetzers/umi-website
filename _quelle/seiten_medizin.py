@@ -63,7 +63,7 @@ def medizin():
 <div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0">{a('umweltmedizin/', 'Mehr zur Umweltmedizin')}</p></div>
 <div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p>{tel('btn small ghost', 'Anrufen')}</div>
 </div></div></section>
-<section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch am Telefon oder per Video klären wir, ob wir Ihnen weiterhelfen können.</p>{book('Vorgespräch buchen', 'btn small')}</div></div></section>"""
+<section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p>{book('Vorgespräch buchen', 'btn small')}</div></div></section>"""
 
 
 def kinder():
@@ -165,12 +165,12 @@ def infektionen():
         "Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.",
         ["Ihre Beschwerden bestehen seit einer Infektion oder Impfung", "Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung",
          "Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt", "Sie möchten wissen, ob eine Apherese für Sie in Frage kommt"],
-        [("Vorgespräch", " Am Telefon oder per Video, wenn die Anreise anstrengend ist."),
+        [("Vorgespräch", " In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video."),
          ("Erstgespräch", " Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde."),
          ("Diagnostik", " Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung."),
          ("Plan", " Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.")],
         [("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
-         ("Kann ich das Gespräch per Video führen?", "Ja, das Vorgespräch ist per Telefon oder Video möglich."),
+         ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich."),
          ("Was ist mit der Apherese?", "Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.")],
         a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"))
 
@@ -454,7 +454,7 @@ def apherese_programm():
 <div class="box"><h3>INUSpherese +</h3><p>Das Programm, ergänzt um eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus')}.</p></div>
 <div class="box"><h3>INUSpherese ++</h3><p>Das Programm mit zwei Begleitinfusionen<sup>*</sup> und zwei Ganzkörperhyperthermien. Nach sechs Wochen folgen eine weitere Sitzung INUSpherese, eine Infusion<sup>*</sup> und eine Ganzkörperhyperthermie. Voraussichtlich {price('paket_inus_plus_plus')}.</p></div>
 </div><p style="margin-top:12px">{a('inuspherese-zentrum-stuttgart/#pakete', 'Alle INUSpherese-Pakete')}</p></div></section>""",
-        ablauf=[("Vorgespräch", " Telefon, Video oder in der Praxis. Wir prüfen, ob die Apherese für Sie passt."),
+        ablauf=[("Vorgespräch", " In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video. Wir prüfen, ob die Apherese für Sie passt."),
                 ("Messungen vorher", " Dunkelfeldmikroskopie und Blutgasanalyse<sup>*</sup>. Auf Wunsch erhalten Sie einen Kostenvoranschlag."),
                 ("Zwei Sitzungen", " Je etwa zwei bis drei Stunden, im Abstand von zwei bis drei Tagen."),
                 ("Folgekontrolle", " Messungen danach, auf Wunsch Ergebnisse der Eluat-Analyse, nächste Schritte.")],
@@ -657,7 +657,7 @@ PAGES = [
          "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Energie-Check bei UMI Stuttgart.",
          subhealth, line="med", nav="med", crumbs=MED + [(None, "Erschöpfung und Energie")]),
     Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart",
-         "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch auch per Video.",
+         "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video.",
          infektionen, line="med", nav="med", crumbs=MED + [(None, "Beschwerden nach Infektionen")]),
     Page("inuspherese-zentrum-stuttgart", "INUSpherese-Zentrum Stuttgart: Blutplasma filtern · UMI",
          "INUSpherese-Zentrum Stuttgart-Vaihingen: Blutplasma filtern und das Ergebnis im Labor sehen. Ablauf, Verfahren, Team, Info-Abend am 9.12. Erstgespräch online.",

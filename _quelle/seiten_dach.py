@@ -288,7 +288,7 @@ def termin():
 <div class="box"><h3>E-Mail</h3><p><a href="mailto:{C.MAIL}">{C.MAIL}</a></p><p class="small muted">Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.</p></div>
 </div></div></section>
 <section><div class="wrap"><div class="split">
-<div><h2>Noch unsicher, was passt?</h2><p>Im <b>Vorgespräch am Telefon oder per Video</b> klären wir, ob und wie wir Ihnen weiterhelfen können, bevor Sie anreisen. Das ist besonders für Patientinnen und Patienten mit weiter Anfahrt sinnvoll.</p>
+<div><h2>Noch unsicher, was passt?</h2><p>Im <b>Vorgespräch</b> klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.</p>
 <p>Für Angehörige bieten wir ein eigenes <b>Angehörigengespräch</b> an.</p></div>
 <div class="box"><h3>Adresse</h3><p>{C.NAME_LANG}<br>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p style="margin:0">{a('ihr-besuch/', 'Anfahrt, Parken und Ablauf')}</p></div>
 </div></div></section>"""
@@ -487,7 +487,7 @@ PAGES = [
          "Was kosten Apherese, Hyperthermie und Longevity-Check? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
          kosten, crumbs=[(None, "Kosten und Erstattung")]),
     Page("terminvereinbarung", "Termin vereinbaren · UMI Stuttgart",
-         f"Termin bei UMI Stuttgart online über Doctolib buchen, telefonisch unter {C.TEL} oder per E-Mail. Auch Vorgespräch per Telefon oder Video.",
+         f"Termin bei UMI Stuttgart online über Doctolib buchen, telefonisch unter {C.TEL} oder per E-Mail. Vorgespräch bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video.",
          termin, crumbs=[(None, "Termin und Kontakt")]),
     Page("ihr-besuch", "Ihr Besuch bei uns: Anfahrt und Ablauf · UMI Stuttgart",
          "Anfahrt, Parken und Ablauf Ihres Termins bei UMI Stuttgart in Stuttgart-Vaihingen. Was Sie mitbringen sollten und wie lange Behandlungen dauern.",
