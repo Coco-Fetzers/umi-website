@@ -60,7 +60,7 @@ def check():
         enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor: Entzündung (hsCRP), HbA1c, ApoB, Lp(a), Vitamin D, B12, Ferritin, Omega-3-Index",
                    "Nervensystem-Messung (HRV)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
         ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und HRV", " am selben Termin, nüchtern."),
-                ("Auswertung", " nach etwa zwei bis drei Wochen, vor Ort oder per Video."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
+                ("Auswertung", " nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
         passt=["du gesund bist und wissen willst, wo du stehst", "du gezielt etwas tun willst statt zu raten", "du Wert auf eine ärztliche Einordnung legst"],
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Check oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
