@@ -336,9 +336,3 @@ a.card:hover{border-color:var(--accent)}
  .mstufe:before{content:"";position:absolute;left:-22px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--white);border:3px solid var(--euca-deep)}
  .mstufe .stufe-plus{margin:4px 0 0}
 }
-.wunschbetrag{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.wunschbetrag label{display:flex;align-items:center;gap:8px;font-size:15px}
-.wunschbetrag label span{display:inline-flex;align-items:center;gap:4px}
-.wunschbetrag input{width:6.5em;font:inherit;padding:6px 10px;border:1px solid var(--stone);border-radius:999px;background:var(--white);text-align:right}
-.wunschbetrag label{white-space:nowrap}
-@media (max-width:600px){.wunschbetrag{gap:8px}.wunschbetrag input{width:5em;padding:6px 8px}.wunschbetrag label{font-size:14px;gap:6px}}

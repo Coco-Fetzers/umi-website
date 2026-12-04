@@ -23,7 +23,7 @@ import config as C  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 LIVE = "--live" in sys.argv
-NOINDEX = {"gutscheine/danke"}  # nie indexieren, nicht in die Sitemap
+NOINDEX = {"gutscheine/danke", "gutscheine/wunschbetrag"}  # nie indexieren, nicht in die Sitemap
 PREVIEW = not LIVE
 
 
@@ -43,6 +43,13 @@ class Page:
 
 
 _current = {"path": ""}
+
+
+def _stand(datei):
+    """Kurzer Inhalts-Hash als Cache-Breaker, damit Browser geänderte CSS/JS sofort laden."""
+    import hashlib, os
+    pfad = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), datei)
+    return hashlib.md5(open(pfad, "rb").read()).hexdigest()[:8]
 
 
 def rel(target):
@@ -93,10 +100,8 @@ def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
         ref = f"?client_reference_id={motiv}-{wert}" if motiv else ""
         merk = (f' onclick="try{{localStorage.setItem(\'umi_gutschein\',JSON.stringify({{w:\'{wert}\',m:\'{motiv}\',t:Date.now()}}))}}catch(e){{}}"')
         if wert == "500":
-            # Wunschbetrag: Betrag hier abfragen, merken (für den Ausdruck auf der Danke-Seite) und bei Stripe vorbelegen
-            return (f'<form class="wunschbetrag" data-url="{url}" data-ref="{motiv}-{wert}" data-motiv="{motiv}" onsubmit="return umiWunsch(this)">'
-                    f'<label>Ihr Betrag <span><input name="betrag" type="number" min="500" step="1" value="500" inputmode="numeric" required aria-label="Wunschbetrag in Euro"> €</span></label>'
-                    f'<button class="{cls}" type="submit">Gutschein kaufen</button></form>')
+            # Wunschbetrag: erst eigene Seite „Betrag wählen“, von dort zu Stripe
+            return f'<a class="{cls}" href="{rel("gutscheine/wunschbetrag/")}?motiv={motiv}">{label}</a>'
         return f'<a class="{cls}" href="{url}{ref}" rel="noopener"{merk}>{label}</a>'
     return (f'<a class="{cls}" href="#online-folgt" data-platzhalter="stripe-{wert}" '
             f'title="Der Online-Kauf wird gerade eingerichtet">{label}</a>')
@@ -310,7 +315,7 @@ def render(page):
 <meta property="og:description" content="{page.desc}">
 <link rel="icon" href="{rel('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="preload" href="{rel('assets/fonts/hanken-grotesk-regular.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{rel('assets/css/umi.css')}">
+<link rel="stylesheet" href="{rel('assets/css/umi.css')}?v={_stand('assets/css/umi.css')}">
 <meta name="theme-color" content="#F7F3ED">
 {ld_html}
 </head>
@@ -321,7 +326,7 @@ def render(page):
 {body}
 </main>
 {footer()}
-<script src="{rel('assets/js/umi.js')}" defer></script>
+<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>
 </body>
 </html>
 """

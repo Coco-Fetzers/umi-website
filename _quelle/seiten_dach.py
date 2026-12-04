@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE
 from bausteine import hero, liste, schritte, a_img
 import config as C
 
@@ -135,8 +135,8 @@ document.addEventListener('DOMContentLoaded',function(){
  if(w&&b)b.value=w;
  // „ab 500 €“: Betrag ist bei Stripe frei wählbar und hier nicht bekannt, also leer lassen und zum Eintragen auffordern
  if(b&&w===ABWERT){b.dataset.ab='1';
-  // Wunschbetrag, den die Person vor dem Kauf auf unserer Gutscheinseite eingegeben hat
-  if(info.w===ABWERT&&parseInt(info.b,10)>=500){b.value=info.b;}else{b.value='';b.placeholder='Betrag';}}
+  // Wunschbetrag, den die Person vor dem Kauf auf unserer Seite „Wunschbetrag“ gewählt hat
+  if(info.w===ABWERT&&parseInt(info.b,10)>=500){b.value=String(info.b).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');}else{b.value='';b.placeholder='Betrag';}}
  if(b)b.addEventListener('input',gkBetrag);gkBetrag();
  var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
@@ -173,6 +173,72 @@ document.addEventListener('DOMContentLoaded',function(){
     return body
 
 
+def gutschein_wunschbetrag():
+    """Zwischenschritt für „ab 500 €“: Betrag wählen, merken (für den Ausdruck auf der Danke-Seite), dann zu Stripe."""
+    import json
+    url = C.GUTSCHEIN_LINKS.get("500")
+    if url and LIVE and "/test_" in url:
+        url = None
+    g, l = GUTSCHEINE_G[3], GUTSCHEINE_L[3]
+    motive = {"gesundheit": [g[1], g[2]], "longevity": [l[1], "Ein Geschenk an dein zukünftiges Ich."]}
+    css = """<style>
+.wb{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.wb .voucher{max-width:440px;width:100%;aspect-ratio:1.6/1;height:auto;min-height:0}
+.wb-motiv{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.wb-motiv label,.wb-schnell button{border:1px solid var(--stone);border-radius:999px;padding:8px 16px;cursor:pointer;background:var(--white);font:inherit;font-size:15px;color:inherit}
+.wb-motiv input{position:absolute;opacity:0}
+.wb-motiv label:has(input:checked),.wb-schnell button.an{background:var(--slate);color:#fff;border-color:var(--slate)}
+.wb-feld{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:44px;font-weight:600;margin:6px 0 12px}
+.wb-feld input{font:inherit;width:4.2em;padding:4px 14px;border:2px solid var(--stone);border-radius:16px;background:var(--white);text-align:right;color:inherit}
+.wb-feld input:focus{outline:none;border-color:var(--slate)}
+.wb-schnell{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.wb-fehler{color:#a33;margin:0 0 12px}.wb-fehler[hidden]{display:none}
+@media (max-width:760px){.wb{grid-template-columns:1fr;gap:24px}.wb .voucher{aspect-ratio:2.2/1}.wb-feld{font-size:36px}}
+</style>"""
+    if url:
+        formular = f"""<form id="wb-form" novalidate>
+<p class="wb-motiv" role="radiogroup" aria-label="Motiv"><label><input type="radio" name="motiv" value="gesundheit" checked> Motiv Gesundheit</label><label><input type="radio" name="motiv" value="longevity"> Motiv Longevity</label></p>
+<label for="wb-betrag" class="small muted">Ihr Betrag in Euro, mindestens 500 €</label>
+<div class="wb-feld"><input id="wb-betrag" name="betrag" type="number" min="500" step="1" value="500" inputmode="numeric" required> €</div>
+<div class="wb-schnell"><button type="button" data-w="500">500 €</button><button type="button" data-w="750">750 €</button><button type="button" data-w="1000">1.000 €</button><button type="button" data-w="1500">1.500 €</button></div>
+<p class="wb-fehler" id="wb-fehler" hidden>Bitte geben Sie einen Betrag ab 500 € ein.</p>
+<button class="btn" type="submit">Weiter zur sicheren Zahlung</button>
+<p class="small muted" style="margin-top:12px">Sie zahlen über unseren Zahlungsanbieter Stripe. Danach steht Ihr Betrag automatisch auf dem Gutschein zum Ausdrucken.</p>
+</form>"""
+    else:
+        formular = f'<p>Der Online-Kauf wird gerade eingerichtet. Bitte rufen Sie uns an: {tel()}</p>'
+    js = """<script>
+(function(){
+ var M=__M__,URL=__U__,f=document.getElementById('wb-form');if(!f)return;
+ var inp=document.getElementById('wb-betrag'),err=document.getElementById('wb-fehler');
+ var q=new URLSearchParams(location.search);var m=q.get('motiv');
+ if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}
+ function motiv(){return f.querySelector('input[name=motiv]:checked').value;}
+ function fmt(v){return String(v).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');}
+ function zeigen(){var v=parseInt(inp.value,10),k=document.getElementById('wb-karte'),mm=M[motiv()];
+  document.getElementById('wb-name').textContent=mm[0];document.getElementById('wb-zeile').textContent=mm[1];
+  document.getElementById('wb-wert').textContent=(v>=500?fmt(v):'ab 500')+' €';
+  k.setAttribute('aria-label','Wertgutschein '+(v>=500?fmt(v):'ab 500')+' €, '+mm[0]);
+  f.querySelectorAll('.wb-schnell button').forEach(function(b){b.classList.toggle('an',b.dataset.w==String(v));});
+  if(v>=500)err.hidden=true;}
+ f.querySelectorAll('.wb-schnell button').forEach(function(b){b.addEventListener('click',function(){inp.value=b.dataset.w;zeigen();});});
+ inp.addEventListener('input',zeigen);f.addEventListener('change',zeigen);
+ f.addEventListener('submit',function(e){e.preventDefault();var v=parseInt(inp.value,10);
+  if(!(v>=500)){err.hidden=false;inp.focus();return;}
+  try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'500',b:String(v),m:motiv(),t:Date.now()}));}catch(x){}
+  location.href=URL+'?client_reference_id='+encodeURIComponent(motiv()+'-'+v)+'&__prefilled_amount='+(v*100);});
+ zeigen();
+})();
+</script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or ""))
+    return f"""{css}{hero('Gutschein · Wunschbetrag', 'Ihr Wunschbetrag', 'Wählen Sie Motiv und Betrag ab 500 €. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.')}
+<section class="bg-white"><div class="wrap"><div class="wb">
+<div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 500 €"><div><div class="vname" id="wb-name">{g[1]}</div><div class="vline" id="wb-zeile">{g[2]}</div></div>
+<div class="amount" id="wb-wert">500 €</div>{mark("light")}</div>
+<div>{formular}</div>
+</div></div></section>
+{js}"""
+
+
 def gutscheine():
     fh, fld = faq([
         ("Wofür kann man den Gutschein einlösen?",
@@ -186,7 +252,7 @@ def gutscheine():
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
          "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."),
         ("Kann ich den Betrag ab 500 € selbst wählen?",
-         "Ja. Beim Gutschein „ab 500 €“ tragen Sie Ihren Wunschbetrag direkt unter dem Gutschein ein, mindestens 500 €."),
+         "Ja. Beim Gutschein „ab 500 €“ wählen Sie nach dem Klick Ihren Wunschbetrag, mindestens 500 €. Er steht dann automatisch auf Ihrem Gutschein."),
         ("Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?",
          "Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden."),
         ("Kann ich den Gutschein weiterschenken?",
@@ -208,7 +274,7 @@ def gutscheine():
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
 <div style="margin-top:24px">{voucher_cards('l')}</div>
-<p class="voucher-meta muted">Ab 500 € tragen Sie Ihren Wunschbetrag direkt hier ein. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+<p class="voucher-meta muted">Ab 500 € wählen Sie Ihren Wunschbetrag im nächsten Schritt. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 {'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}
 </div></section>
 
@@ -628,6 +694,9 @@ PAGES = [
     Page("gutscheine/danke", "Vielen Dank für Ihren Gutscheinkauf · UMI Stuttgart",
          "Danke für Ihren Kauf eines Wertgutscheins von UMI Stuttgart.",
          gutschein_danke, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Danke")]),
+    Page("gutscheine/wunschbetrag", "Gutschein mit Wunschbetrag · UMI Stuttgart",
+         "Wertgutschein von UMI Stuttgart mit Wunschbetrag ab 500 €.",
+         gutschein_wunschbetrag, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Wunschbetrag")]),
     Page("einloesen", "Gutschein einlösen · UMI Stuttgart",
          "So lösen Sie Ihren Wertgutschein von UMI Stuttgart ein: Termin buchen, Gutschein mitbringen, im ärztlichen Gespräch klären, was passt.",
          einloesen, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Einlösen")]),
