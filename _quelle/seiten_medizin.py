@@ -102,9 +102,11 @@ def kinder():
 
 # ------------------------------------------------------------ Schwerpunkte
 
-def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra=""):
+def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis=""):
     fh, fld = faq(faqs)
+    hw = f'<section style="padding-top:0"><div class="wrap"><div class="hint"><p>{hinweis}</p></div></div></section>' if hinweis else ""
     body = f"""{hero(eyebrow, h1, lead, book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen'), 'med')}
+{hw}
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Für wen dieser Schwerpunkt da ist</h2>{liste(wer)}</div>
 <div><h2>So gehen wir vor</h2>{schritte(ablauf)}</div></div></div></section>
@@ -201,34 +203,37 @@ def darm():
 
 def umwelt():
     return schwerpunkt("Schwerpunkt · UMI Medizin", "Umweltmedizin in Stuttgart",
-        "Wir nehmen täglich Stoffe aus Wohnung, Beruf, Nahrung und Alltagsprodukten auf. Die Umweltmedizin fragt, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und misst gezielt, wo es sinnvoll ist. Das „U“ in UMI steht genau dafür.",
+        "Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.",
         ["Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte",
          "Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt",
          "Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere",
-         "Sie möchten wissen, ob und welche Umweltstoffe sich in Ihrem Blut messen lassen"],
+         "Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen"],
         [("Erstgespräch", " Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen."),
-         ("Diagnostik", " Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide, ausgewählte PFAS, oxidativer Stress und Zellenergie."),
+         ("Diagnostik", " Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie."),
          ("Befundgespräch", " Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht."),
          ("Plan", " Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.")],
-        [("Was ist Umweltmedizin?", "Ein ärztliches Fachgebiet, das den Zusammenhang zwischen Umweltfaktoren und Gesundheit untersucht. Dazu gehören Stoffe in Wohnung, Beruf und Alltag ebenso wie die Frage, wie der Körper mit ihnen umgeht."),
-         ("Kann man Umweltstoffe im Blut messen?", "Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft."),
+        [("Was ist Umweltmedizin?", "Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein."),
+         ("Messen Sie auch Schadstoffe in meiner Wohnung?", "Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner."),
+         ("Kann man Umweltstoffe im Körper messen?", "Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft."),
          ("Was ist, wenn erhöhte Werte gefunden werden?", "Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam."),
          ("Gehört die INUSpherese® dazu?", "Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch."),
          ("Wer bezahlt das?", "Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.")],
         a("labordiagnostik/#umwelt", '<span class="tag">Diagnostik</span><h3>Umweltdiagnostik</h3><p>Alle Messungen im Überblick.</p><span class="more">Zur Diagnostik →</span>', "card"),
         extra=f"""<section id="quellen"><div class="wrap">
-<span class="eyebrow">Woher Belastungen kommen können</span><h2>Wonach wir fragen</h2>
+<span class="eyebrow">Woher Belastungen kommen können</span><h2>Was wir im Gespräch erfragen</h2>
+<p>Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.</p>
 <div class="grid g4" style="margin-top:24px">
-<div class="card"><span class="tag">Wohnung</span><h3>Innenräume</h3><p>Ausdünstungen aus Möbeln, Farben und Bodenbelägen, Holzschutzmittel, Feuchtigkeit und Schimmel.</p></div>
+<div class="card"><span class="tag">Wohnung</span><h3>Zuhause</h3><p>Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.</p></div>
 <div class="card"><span class="tag">Beruf</span><h3>Arbeitsplatz</h3><p>Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.</p></div>
 <div class="card"><span class="tag">Alltag</span><h3>Produkte</h3><p>Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.</p></div>
 <div class="card"><span class="tag">Ernährung</span><h3>Wasser und Nahrung</h3><p>Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.</p></div>
 </div></div></section>
 <section class="bg-white" id="messen"><div class="wrap"><div class="split">
-<div><h2>Was wir messen können</h2>{liste(["Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen", "Pestizide und ausgewählte PFAS", "Oxidativer Stress, Glutathion, Q10", "Zellenergie und Mitochondrienfunktion", "Entzündungs- und Immunstatus", "Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht"])}</div>
+<div><h2>Was wir messen können</h2><p class="small muted">Je nach Fragestellung in Blut, Urin oder Eluat.</p>{liste(["Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen", "Pestizide und ausgewählte PFAS", "Oxidativer Stress, Glutathion, Q10", "Zellenergie und Mitochondrienfunktion", "Entzündungs- und Immunstatus", "Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht"])}</div>
 <div><h2>Wie wir begleiten</h2>{liste(["Belastungsquellen im Alltag erkennen und verringern", "Orthomolekulare und funktionelle Nährstofftherapie", "Ernährung, Darm und Lebensstil", "Wenn es passt: Ganzkörperhyperthermie oder " + a("inuspherese-zentrum-stuttgart/", "INUSpherese®") + ", jeweils nach ärztlicher Prüfung"])}
 <p class="small muted">Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.</p></div>
-</div></div></section>""")
+</div></div></section>""",
+        hinweis="<b>Wichtig:</b> Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.")
 
 
 # ------------------------------------------------------------ Apherese (Dach)
@@ -608,8 +613,8 @@ def diagnostik():
             ("HRV- und VNS-Analyse", "Herzratenvariabilität und vegetatives Nervensystem"),
             ("Erweitertes Labor", "Blutgerinnung, Hormonachsen, Histamin und Mastzellen")]),
         ("umwelt", "Umweltmedizin", [
-            ("Schwermetalle", "z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen"),
-            ("Umweltbelastungen", "z. B. Pestizide und ausgewählte PFAS"),
+            ("Schwermetalle", "z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat"),
+            ("Umweltbelastungen", "z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat"),
             ("Eluat-Analyse", "Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang"),
             ("Umweltmedizin", "Anamnese, Messung und Einordnung: " + a("umweltmedizin/", "zum Schwerpunkt"))]),
         ("untersuchungen", "Untersuchungen in der Praxis", [
