@@ -33,7 +33,7 @@ FACEBOOK = "https://www.facebook.com/umistuttgart/"
 DOCTOLIB = "https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart"
 # Doctolib-Terminart (Motiv-ID) für Infusionen. None = Button führt aufs Profil.
 # Sobald CoCo die Terminart "Infusion" in Doctolib angelegt hat, hier die Motiv-ID eintragen.
-DOCTOLIB_INFUSION_MOTIV = None
+DOCTOLIB_INFUSION_MOTIV = "17462551"
 DOCTOLIB_NAD_MOTIV = None  # Terminart "NAD+-Infusion mit Aufklärungsgespräch"
 DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/gemeinschaftspraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
                      "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"
