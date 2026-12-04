@@ -240,10 +240,10 @@ def umwelt():
 
 STOFFE = [
     # (Name, Unterzeile, Woher, Was man weiß, Was gemessen wurde)
-    ("Blutfette", "LDL-Cholesterin, Lipoprotein(a)",
-     "Teils aus der Ernährung. Lipoprotein(a) ist vor allem erblich bedingt.",
+    ("Blutfette", "Fette im Blut",
+     "Teils aus der Ernährung, teils erblich bedingt.",
      "Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.",
-     "LDL-Cholesterin, Triglyceride und Lipoprotein(a) waren nach der Behandlung deutlich niedriger."),
+     "Die Blutfette waren nach der Behandlung deutlich niedriger."),
     ("Fibrinogen", "Gerinnungseiweiß",
      "Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.",
      "Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.",
@@ -263,7 +263,7 @@ STOFFE = [
 ]
 
 FRAGEN = [
-    "Ihre Blutfette oder Ihr Lipoprotein(a) sind erhöht, obwohl Sie auf Ernährung und Bewegung achten?",
+    "Ihre Blutfette sind erhöht, obwohl Sie auf Ernährung und Bewegung achten?",
     "Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?",
     "Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?",
     "Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?",
@@ -275,7 +275,7 @@ FRAGEN = [
 
 VERFAHREN = [
     ("INUSpherese®", "Doppelfiltration des Plasmas, hält große Eiweiße, Fette und daran Gebundenes zurück", "ja"),
-    ("H.E.L.P.-Apherese", "fällt LDL-Cholesterin, Lipoprotein(a) und Fibrinogen mit Heparin aus dem Plasma", "Off-Label-Anwendung, nur nach ärztlicher Prüfung · {HELP_LINK}"),
+    ("H.E.L.P.-Apherese", "fällt Blutfette und Fibrinogen mit Heparin aus dem Plasma", "Off-Label-Anwendung, nur nach ärztlicher Prüfung · {HELP_LINK}"),
     ("Lipidapherese", "Sammelbegriff für Verfahren, die vor allem Blutfette senken", "nein"),
     ("Immunadsorption", "bindet gezielt Antikörper an eine Säule", "nein"),
     ("Plasmaaustausch", "Plasma wird verworfen und durch eine Lösung ersetzt", "nein"),
@@ -405,10 +405,8 @@ def help_apherese():
         ("Was kostet die H.E.L.P.-Apherese?", f"Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Die Preise nennen wir, sobald sie feststehen, gern auch vorab als schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese",
-            "alternateName": "Heparin-induzierte extrakorporale LDL-Präzipitation",
             "description": "Apherese-Verfahren, bei UMI Stuttgart als Off-Label-Anwendung nach ärztlicher Prüfung."}
-    werte = [("LDL-Cholesterin", "das „schlechte“ Cholesterin"), ("Lipoprotein(a)", "ein vor allem erblich bedingtes Blutfett"),
-             ("Fibrinogen", "ein Gerinnungseiweiß"), ("Triglyceride", "Neutralfette im Blut"), ("CRP", "ein Entzündungswert")]
+    werte = [("Blutfette", "bestimmte Fette im Blut"), ("Fibrinogen", "ein Gerinnungseiweiß"), ("CRP", "ein Entzündungswert")]
     wk = "".join(f'<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{d}</p></div>' for i, (n, d) in enumerate(werte, 1))
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Bestimmte Blutfette und Eiweiße werden ausgefällt und abgefiltert, danach bekommen Sie Ihr Plasma zurück.',
@@ -417,7 +415,7 @@ def help_apherese():
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
 <div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
-<p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie LDL-Cholesterin und Fibrinogen fallen aus. Ein Filter hält sie zurück.</p>
+<p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Fibrinogen fallen aus. Ein Filter hält sie zurück.</p>
 <p>Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.</p></div>
 <div class="svg-schema">{schema_svg(help=True)}</div></div></div></section>
 
