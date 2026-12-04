@@ -35,6 +35,7 @@
 .gk-wert input{font:inherit;width:3.2em;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
 .gk-titel{font-family:var(--serif);font-size:38px;margin:14px 0 0}
 .gk-text{margin:0}
+.gk-zeile{margin:0;font-style:italic;color:var(--muted)}.gk-zeile:empty{display:none}
 .gk-felder{margin-top:auto}.gk-felder p{margin:6px 0;display:flex;gap:8px;align-items:baseline}
 .gk-felder label{white-space:nowrap}
 .gk-felder input{flex:1;min-width:0;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
@@ -101,7 +102,8 @@
 <div class="geschenkkarte" id="karte">
 <div class="gk-kopf"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
 <div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" aria-label="Betrag in Euro"> €</div></div>
-<h2 class="gk-titel">Zeit für Gesundheit.</h2>
+<h2 class="gk-titel" id="gk-titel">Zeit für Gesundheit.</h2>
+<p class="gk-zeile" id="gk-zeile"></p>
 <p class="gk-text">Einlösbar für alle Leistungen von UMI Stuttgart. Gültig bis 31.12.<span id="gk-jahr">2029</span>.</p>
 <div class="gk-felder">
 <p><label>Für:</label> <input aria-label="Für"></p>
@@ -117,6 +119,12 @@
 function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();}
 document.addEventListener('DOMContentLoaded',function(){
  var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
+ // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite
+ var info={};try{info=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(info.t&&Date.now()-info.t>864e5)info={};}catch(e){}
+ var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
+ var NAMEN={"gesundheit": {"150": ["Kleine Gesundheitspause", "Eine Pause nur für dich und deine Gesundheit."], "300": ["Zeit für deine Gesundheit", "Zeit, in Ruhe auf deine Gesundheit zu schauen."], "450": ["Gesundheit im Blick", "Wissen, wo du stehst, und was du selbst tun kannst."], "500": ["Gesundheit nach Wunsch", "Ein Wert ganz nach deinem Wunsch."]}, "longevity": {"150": ["Insight", "Ein Geschenk an dein zukünftiges Ich."], "300": ["Atempause", "Ein Geschenk an dein zukünftiges Ich."], "450": ["Fokus", "Ein Geschenk an dein zukünftiges Ich."], "500": ["Aufbruch", "Ein Geschenk an dein zukünftiges Ich."]}};
+ if(w){var b=document.getElementById('gk-betrag');if(b)b.value=w;}
+ var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
  if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}

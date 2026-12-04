@@ -38,7 +38,8 @@ def gutschein_danke():
     karte = f"""<div class="geschenkkarte" id="karte">
 <div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
 <div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" aria-label="Betrag in Euro"> €</div></div>
-<h2 class="gk-titel">Zeit für Gesundheit.</h2>
+<h2 class="gk-titel" id="gk-titel">Zeit für Gesundheit.</h2>
+<p class="gk-zeile" id="gk-zeile"></p>
 <p class="gk-text">Einlösbar für alle Leistungen von UMI Stuttgart. Gültig bis 31.12.<span id="gk-jahr">2029</span>.</p>
 <div class="gk-felder">
 <p><label>Für:</label> <input aria-label="Für"></p>
@@ -55,6 +56,7 @@ def gutschein_danke():
 .gk-wert input{font:inherit;width:3.2em;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
 .gk-titel{font-family:var(--serif);font-size:38px;margin:14px 0 0}
 .gk-text{margin:0}
+.gk-zeile{margin:0;font-style:italic;color:var(--muted)}.gk-zeile:empty{display:none}
 .gk-felder{margin-top:auto}.gk-felder p{margin:6px 0;display:flex;gap:8px;align-items:baseline}
 .gk-felder label{white-space:nowrap}
 .gk-felder input{flex:1;min-width:0;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
@@ -104,15 +106,24 @@ def gutschein_danke():
 <p>Ihre Zahlung an UMI Stuttgart ist eingegangen. Eine Bestätigung erhalten Sie per E-Mail.</p>
 <div class="zok-balken"><i></i></div></div></div></div>
 <script>document.getElementById('zahlung-ok').hidden=false;</script>"""
+    import json
+    namen = {"gesundheit": {g[0].replace("ab ", "").replace(" €", ""): [g[1], g[2]] for g in GUTSCHEINE_G},
+             "longevity": {g[0].replace("ab ", "").replace(" €", ""): [g[1], "Ein Geschenk an dein zukünftiges Ich."] for g in GUTSCHEINE_L}}
     js = """<script>
 function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();}
 document.addEventListener('DOMContentLoaded',function(){
  var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
+ // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite
+ var info={};try{info=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(info.t&&Date.now()-info.t>864e5)info={};}catch(e){}
+ var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
+ var NAMEN=__NAMEN__;
+ if(w){var b=document.getElementById('gk-betrag');if(b)b.value=w;}
+ var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
  var z=document.getElementById('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
  if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
 });
-</script>"""
+</script>""".replace("__NAMEN__", json.dumps(namen, ensure_ascii=False))
     oeffnen = '<button class="btn" type="button" onclick="gkOeffnen()">Gutschein öffnen</button>'
     body = f"""{css}{bestaetigung}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
     'Ihre Zahlung ist bei uns eingegangen. Ihren Gutschein können Sie sofort ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',

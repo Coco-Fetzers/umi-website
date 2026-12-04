@@ -91,7 +91,8 @@ def shop(label="Jetzt kaufen", cls="btn", wert="150", motiv=""):
         url = None
     if url:
         ref = f"?client_reference_id={motiv}-{wert}" if motiv else ""
-        return f'<a class="{cls}" href="{url}{ref}" rel="noopener">{label}</a>'
+        merk = (f' onclick="try{{localStorage.setItem(\'umi_gutschein\',JSON.stringify({{w:\'{wert}\',m:\'{motiv}\',t:Date.now()}}))}}catch(e){{}}"')
+        return f'<a class="{cls}" href="{url}{ref}" rel="noopener"{merk}>{label}</a>'
     return (f'<a class="{cls}" href="#online-folgt" data-platzhalter="stripe-{wert}" '
             f'title="Der Online-Kauf wird gerade eingerichtet">{label}</a>')
 
