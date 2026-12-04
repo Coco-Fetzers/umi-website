@@ -125,7 +125,7 @@ STERN2 = "Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufkl
 
 
 def infusionen():
-    url = C.DOCTOLIB_DEEPLINK.format(motiv=C.DOCTOLIB_INFUSION_MOTIV, kennung="infusion") if C.DOCTOLIB_INFUSION_MOTIV else None
+    url = C.DOCTOLIB_INFUSION_LINK or (C.DOCTOLIB_DEEPLINK.format(motiv=C.DOCTOLIB_INFUSION_MOTIV, kennung="infusion") if C.DOCTOLIB_INFUSION_MOTIV else None)
     def one(v):
         return "ca.&nbsp;" + v.replace(" €", "&nbsp;€") if v else '<span class="preis-offen" title="Preis folgt nach Freigabe">…&nbsp;€</span>'
 
