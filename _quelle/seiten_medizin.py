@@ -261,6 +261,8 @@ STOFFE = [
      "Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.",
      "PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik."),
 ]
+# Reihenfolge (CoCo 04.12.2026): Blutfette und Fibrinogen ans Ende
+STOFFE = STOFFE[2:] + STOFFE[:2]
 
 FRAGEN = [
     "Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?",
