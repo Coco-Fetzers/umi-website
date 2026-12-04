@@ -257,7 +257,7 @@ def kosten():
 <tr><td>{a('medizin/apherese-programm/', 'Apherese-Programm')}</td><td>{price('apherese_programm')}</td></tr>
 <tr><td>INUSpherese, weitere Sitzung</td><td>{price('apherese_sitzung', '')}</td></tr>
 <tr><td>{a('energie-check/', 'Energie-Check')}</td><td>{price('energie_check')}</td></tr>
-<tr><td>{a('medizin/regenerationskuren/', 'Wärmekur')} (Ganzkörperhyperthermie, je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
+<tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>
 <tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr></table>
 <table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>

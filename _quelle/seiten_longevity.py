@@ -27,7 +27,7 @@ def longevity():
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/nad-infusion/', 'Infusion', 'NAD+-Infusion und NAD+-Kur', 'NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.', price('nad_infusion') + ' je Infusion')}
 {card('longevity/infusionen/', 'Menü', 'Infusionsmenü', '17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.', 'ab ca. ' + price('infusion_ab', ''))}
-{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Wärmekur, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', '')}
+{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', '')}
 </div></div></section>
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
@@ -169,7 +169,7 @@ def infusionen():
 
 def regeneration_lon():
     body = f"""{hero('Auftanken · UMI Longevity', 'Regenerationskuren: Zeit für Erholung',
-    'Feste Termine, die du dir für dich freihältst. Wärmekur, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.',
+    'Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.',
     book('Vorgespräch buchen') + a('ganzkoerperhyperthermie/', 'Mehr zur Hyperthermie', 'btn ghost'), 'lon')}
 <section class="bg-white"><div class="wrap"><div class="grid g3">{kuren_html(True)}</div></div></section>
 <section><div class="wrap"><div class="split"><div><h2>So läuft eine Kur ab</h2>{schritte([
@@ -268,7 +268,7 @@ def preise():
         ("longevity/supplement-analyse/", "Supplement-Analyse", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price("supplement_analyse")),
         ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
         ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
-        ("longevity/regenerationskuren/", "Wärmekur", "Ganzkörperhyperthermie, je Sitzung", price("hyperthermie_sitzung", "")),
+        ("longevity/regenerationskuren/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "")),
         ("longevity/regenerationskuren/", "Oxyvenierung", "12 Sitzungen", price("kur_oxyvenierung")),
         ("longevity/regenerationskuren/", "Farblaser", "12 Sitzungen", price("kur_farblaser")),
         ("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset")),
@@ -297,7 +297,7 @@ PAGES = [
          "Infusionsmenü bei UMI Stuttgart: 17 Infusionen von Winter bis NAD+, mit kurzem ärztlichem Gespräch, ohne Formular vorab. Preise ab ca. 55 €.",
          infusionen, line="lon", nav="lon", crumbs=LON + [(None, "Infusionsmenü")]),
     Page("longevity/regenerationskuren", "Regenerationskuren · UMI Longevity Stuttgart",
-         "Wärmekur, Oxyvenierung oder Farblaser als Kur mit festen Terminen bei UMI Longevity in Stuttgart. Nach ärztlichem Vorgespräch.",
+         "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festen Terminen bei UMI Longevity in Stuttgart. Nach ärztlichem Vorgespräch.",
          regeneration_lon, line="lon", nav="lon", crumbs=LON + [(None, "Regenerationskuren")]),
     Page("longevity/supplement-analyse", "Mikronährstoffanalyse Stuttgart · UMI Longevity",
          "Supplement-Analyse bei UMI Stuttgart: Mikronährstoffstatus messen, eigene Präparate prüfen, und schriftlicher Plan.",

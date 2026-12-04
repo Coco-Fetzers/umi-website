@@ -487,7 +487,7 @@ def energie_check():
 
 
 KUREN = [
-    ("Wärmekur", "Ganzkörperhyperthermie, einzeln buchbar", "kur_hyperthermie",
+    ("Ganzkörperhyperthermie", "einzeln buchbar", "kur_hyperthermie",
      "Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase."),
     ("Oxyvenierung", "nach Regelsberger, 12 Sitzungen", "kur_oxyvenierung",
      "Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten."),
@@ -581,7 +581,7 @@ def hyperthermie():
 <p class="small muted">Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.</p></div>
 </div></div></section>
 <section><div class="wrap"><div class="grid g2">{kosten_box()}
-{a('longevity/regenerationskuren/', '<span class="tag">Auch bei UMI Longevity</span><h3>Wärmekur zur Erholung</h3><p>Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.</p><span class="more">Zu Longevity →</span>', 'card')}</div></div></section>
+{a('longevity/regenerationskuren/', '<span class="tag">Auch bei UMI Longevity</span><h3>Ganzkörperhyperthermie zur Erholung</h3><p>Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.</p><span class="more">Zu Longevity →</span>', 'card')}</div></div></section>
 {team_mini(['kafle', 'gusic'])}{fh}{gutschein_hinweis()}"""
     return body, [fld, proc]
 
