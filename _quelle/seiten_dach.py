@@ -261,7 +261,7 @@ def kosten():
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
 <tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese-Paket')}</td><td>{price('apherese_programm')}</td></tr>
-<tr><td>INUSpherese, weitere Sitzung</td><td>{price('apherese_sitzung', '')}</td></tr>
+<tr><td>INUSpherese, einzelne Sitzung</td><td>{price('apherese_sitzung', '')}</td></tr>
 <tr><td>{a('energie-check/', 'Energie-Check')}</td><td>{price('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>

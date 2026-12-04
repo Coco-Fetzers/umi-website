@@ -43,7 +43,7 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 PREISE = {
     # UMI Medizin
     "apherese_programm": "5.410 €",
-    "apherese_sitzung": None,
+    "apherese_sitzung": "2.575 €",
     "help_sitzung": None,
     "energie_check": "914 €",
     "kur_hyperthermie": "350 € je Sitzung",
