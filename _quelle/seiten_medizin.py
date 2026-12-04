@@ -263,7 +263,6 @@ STOFFE = [
 ]
 
 FRAGEN = [
-    "Ihre Blutfette sind erhöht, obwohl Sie auf Ernährung und Bewegung achten?",
     "Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?",
     "Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?",
     "Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?",
