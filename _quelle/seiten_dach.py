@@ -32,47 +32,61 @@ def voucher_cards(series="g"):
 # ------------------------------------------------------------ Gutscheine
 
 def gutschein_danke():
-    """Danke-Seite nach dem Stripe-Kauf. Statisch: kein gültiger Gutschein, nur eine Geschenkkarte zum Ausdrucken.
-    Der offizielle Gutschein mit Nummer kommt weiter als PDF per E-Mail."""
+    """Danke-Seite nach dem Stripe-Kauf. Statisch, ohne Server: Der Gutschein zum Ausdrucken hat ein freies Feld
+    für die Gutscheinnummer. Die Nummer kommt per E-Mail; erst mit ihr ist der Gutschein gültig (CoCo, 04.12.2026)."""
     karte = f"""<div class="geschenkkarte" id="karte">
-<div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div></div>
-<p class="gk-eyebrow">Ein Geschenk für dich</p>
+<div class="gk-kopf">{mark('dach')}<div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
+<div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" aria-label="Betrag in Euro"> €</div></div>
 <h2 class="gk-titel">Zeit für Gesundheit.</h2>
-<p class="gk-text">Für dich ist ein Wertgutschein von UMI Stuttgart unterwegs. Einlösbar für alle Leistungen, drei Jahre gültig.</p>
-<div class="gk-felder"><p>Für: <span class="gk-linie"></span></p><p>Von: <span class="gk-linie"></span></p></div>
-<p class="gk-fuss small">Schulze-Delitzsch-Straße 38 · 70565 Stuttgart · umi-stuttgart.de</p>
+<p class="gk-text">Einlösbar für alle Leistungen von UMI Stuttgart. Gültig bis 31.12.<span id="gk-jahr">2029</span>.</p>
+<div class="gk-felder">
+<p><label>Für:</label> <input aria-label="Für"></p>
+<p><label>Von:</label> <input aria-label="Von"></p>
+<p><label>Gutscheinnummer:</label> <input aria-label="Gutscheinnummer" placeholder="kommt per E-Mail"></p>
+</div>
+<p class="gk-fuss small">Gültig nur mit der Gutscheinnummer aus unserer E-Mail. Schulze-Delitzsch-Straße 38 · 70565 Stuttgart · {C.TEL} · umi-stuttgart.de</p>
 </div>"""
     css = """<style>
-.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:36px;max-width:560px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:10px;box-shadow:0 10px 30px rgba(62,69,77,.08)}
+.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:30px 34px;max-width:600px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:8px;box-shadow:0 10px 30px rgba(62,69,77,.08)}
 .gk-kopf{display:flex;align-items:center;gap:12px}.gk-kopf svg{width:44px;height:44px}
-.gk-eyebrow{margin:18px 0 0;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--euca-deep)}
-.gk-titel{font-family:var(--serif);font-size:40px;margin:0}
+.gk-wert{margin-left:auto;text-align:right;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.1}
+.gk-wert .small{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--euca-deep)}
+.gk-wert input{font:inherit;width:3.2em;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
+.gk-titel{font-family:var(--serif);font-size:38px;margin:14px 0 0}
 .gk-text{margin:0}
-.gk-felder{margin-top:auto}.gk-felder p{margin:10px 0}
-.gk-linie{display:inline-block;border-bottom:1px solid var(--slate);width:70%;height:1em;vertical-align:bottom}
-.gk-fuss{margin:8px 0 0;color:var(--muted)}
+.gk-felder{margin-top:auto}.gk-felder p{margin:6px 0;display:flex;gap:8px;align-items:baseline}
+.gk-felder label{white-space:nowrap}
+.gk-felder input{flex:1;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
+.gk-felder input::placeholder{color:#a9a39c;font-style:italic}
+.gk-fuss{margin:6px 0 0;color:var(--muted);font-size:12px}
 @media print{
  @page{size:A5 landscape;margin:10mm}
  body>*:not(main),main>*:not(.gk-sektion),.gk-info,.preview-banner{display:none!important}
  .gk-sektion,.gk-sektion .wrap,.gk-sektion .split{display:block;padding:0;margin:0;background:none}
- .geschenkkarte{max-width:none;width:100%;aspect-ratio:auto;height:124mm;box-sizing:border-box;padding:10mm 12mm;box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+ .geschenkkarte{max-width:none;width:100%;aspect-ratio:auto;height:124mm;box-sizing:border-box;padding:9mm 12mm;box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+ .gk-wert input{border:0}
+ .geschenkkarte input{outline:none!important;box-shadow:none!important}
+ .gk-felder input::placeholder{color:transparent}
 }
-</style>"""
+</style>
+<script>document.addEventListener('DOMContentLoaded',function(){var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;});</script>"""
     body = f"""{css}{hero('Gutschein · UMI Stuttgart', 'Vielen Dank für Ihren Kauf!',
-    'Ihre Zahlung ist bei uns eingegangen. Die Zahlungsbestätigung kommt gleich per E-Mail. Ihren Gutschein mit Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' als PDF.',
-    '<button class="btn" type="button" onclick="window.print()">Geschenkkarte drucken</button>' + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
+    'Ihre Zahlung ist bei uns eingegangen. Die Zahlungsbestätigung kommt gleich per E-Mail. Ihren Gutschein können Sie hier sofort ausdrucken. Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.',
+    '<button class="btn" type="button" onclick="window.print()">Gutschein drucken</button>' + a('gutscheine/', 'Zurück zu den Gutscheinen', 'btn ghost'))}
 <section class="bg-white gk-sektion"><div class="wrap"><div class="split">
-<div class="gk-info"><span class="eyebrow">Für die Übergabe heute</span><h2>Eine Karte zum Überreichen</h2>
-<p>Sie möchten sofort etwas in der Hand haben? Drucken Sie diese Karte aus oder speichern Sie sie als PDF. Sie kündigt den Gutschein an, bis das PDF mit der Gutscheinnummer bei Ihnen ist.</p>
-<p class="small muted">Die Karte selbst ist kein Gutschein. Eingelöst wird immer der Gutschein mit Gutscheinnummer aus unserer E-Mail.</p>
-<div class="btns"><button class="btn" type="button" onclick="window.print()">Drucken oder als PDF speichern</button></div>
-<p class="small muted">Tipp: Im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.</p></div>
+<div class="gk-info"><span class="eyebrow">Ihr Gutschein</span><h2>Ausfüllen, drucken, verschenken</h2>
+{schritte([('Betrag eintragen', ' oben rechts auf dem Gutschein, so wie Sie ihn gekauft haben.'),
+           ('Für und Von', ' ausfüllen, gern auch später von Hand.'),
+           ('Drucken oder als PDF speichern', ' über den Button unten. Im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.'),
+           ('Gutscheinnummer eintragen', ' sobald unsere E-Mail da ist, am Bildschirm oder von Hand.')])}
+<p class="small muted" style="margin-top:14px">Gültig ist der Gutschein nur zusammen mit der Gutscheinnummer aus unserer E-Mail. Auf Wunsch schicken wir Ihnen den Gutschein mit Nummer zusätzlich als fertiges PDF.</p>
+<div class="btns"><button class="btn" type="button" onclick="window.print()">Gutschein drucken oder als PDF speichern</button></div></div>
 <div>{karte}</div>
 </div></div></section>
 <section><div class="wrap"><h2>So geht es weiter</h2>{schritte([
     ('Zahlungsbestätigung', ' kommt sofort per E-Mail von unserem Zahlungsanbieter Stripe.'),
-    ('Gutschein als PDF', f' mit Gutscheinnummer, {C.GUTSCHEIN_LIEFERZEIT}. Zum Ausdrucken oder Weiterleiten.'),
-    ('Einlösen', ' Die beschenkte Person bucht einen Termin und bringt den Gutschein mit.')])}
+    ('Gutscheinnummer', f' per E-Mail, {C.GUTSCHEIN_LIEFERZEIT}.'),
+    ('Einlösen', ' Die beschenkte Person bucht einen Termin und bringt den Gutschein mit Nummer mit.')])}
 <p style="margin-top:20px">Fragen zu Ihrer Bestellung? Rufen Sie uns an: {tel()}</p></div></section>"""
     return body
 
