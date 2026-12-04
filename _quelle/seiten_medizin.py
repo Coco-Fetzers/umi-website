@@ -419,7 +419,7 @@ def help_apherese():
 <div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
 <p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie LDL-Cholesterin und Fibrinogen fallen aus. Ein Filter hält sie zurück.</p>
 <p>Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.</p></div>
-<div class="svg-schema">{schema_svg()}</div></div></div></section>
+<div class="svg-schema">{schema_svg(help=True)}</div></div></div></section>
 
 <section id="werte"><div class="wrap">
 <span class="eyebrow">Was ausgefällt wird</span><h2>Welche Bestandteile das Verfahren erfasst</h2>

@@ -216,8 +216,8 @@ def start_team():
     return "".join(f"""<div class="person"><div class="ph"><img src="{a_img(i)}" alt="{n}, {r}" loading="lazy" width="480" height="720"></div><div class="tx"><h3>{n}</h3><p>{r}</p></div></div>""" for n, r, i in people)
 
 
-def schema_svg():
-    return """<svg viewBox="0 0 560 300" role="img" aria-label="Schema der Apherese: Blut wird entnommen, das Plasma abgetrennt und gefiltert und gereinigt zurückgegeben" style="width:100%;height:auto;font-family:'Hanken Grotesk',sans-serif">
+def schema_svg(help=False):
+    svg = """<svg viewBox="0 0 560 300" role="img" aria-label="Schema der Apherese: Blut wird entnommen, das Plasma abgetrennt und gefiltert und gereinigt zurückgegeben" style="width:100%;height:auto;font-family:'Hanken Grotesk',sans-serif">
 <rect x="0" y="0" width="560" height="300" fill="#FFFFFF"/>
 <g fill="#5F6770"><circle cx="70" cy="110" r="18"/><path d="M40 140 h60 v70 h-14 v60 h-12 v-60 h-8 v60 h-12 v-60 h-14z"/></g>
 <path d="M100 150 C150 150 160 80 210 80" fill="none" stroke="#9B8C82" stroke-width="5"/>
@@ -229,6 +229,12 @@ def schema_svg():
 <text x="230" y="258" text-anchor="middle" font-size="14" fill="#6F806E" font-weight="600">gefiltertes Plasma zurück</text>
 <text x="160" y="58" text-anchor="middle" font-size="14" fill="#5F6770">Blut</text>
 </svg>"""
+    if help:
+        svg = svg.replace("Schema der Apherese:", "Schema der H.E.L.P.-Apherese:").replace(">INUSpherese / H.E.L.P.<", ">H.E.L.P.<")
+        svg = svg.split('<path d="M445 110 L445 150"')[0] + '<path d="M380 100' + svg.split('<path d="M380 100', 1)[1]
+    else:
+        svg = svg.replace(">INUSpherese / H.E.L.P.<", ">INUSpherese®<")
+    return svg
 
 
 # ------------------------------------------------------------ Kosten
