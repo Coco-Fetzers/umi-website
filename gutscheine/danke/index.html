@@ -28,33 +28,92 @@
 </div></header>
 <main id="inhalt">
 <style>
-.geschenkkarte{background:var(--white);border:2px solid var(--flax);border-radius:var(--radius);padding:30px 34px;aspect-ratio:1.414/1;display:flex;flex-direction:column;gap:8px}
-.gk-kopf{display:flex;align-items:center;gap:12px}.gk-kopf svg{width:44px;height:44px}
-.gk-wert{margin-left:auto;text-align:right;font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.1}
-.gk-wert .small{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--euca-deep)}
-.gk-druckwert{display:none}
-.gk-wert input.fehlt{background:#fff6d6;border-bottom:2px solid #c98a00;border-radius:4px}
-.gk-wert input.fehlt::placeholder{color:#c98a00;font-size:.55em;font-family:var(--sans)}
-.gk-pflicht{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:#fff6d6;color:#6b4a00;font-size:15px}
-.gk-pflicht[hidden]{display:none}
-.gk-wert input{font:inherit;width:3.6ch;text-align:right;border:0;border-bottom:1px dashed var(--stone);background:none;color:inherit;padding:0}
-.gk-titel{font-family:var(--serif);font-size:38px;margin:14px 0 0}
-.gk-text{margin:0}
-.gk-zeile{margin:0;font-style:italic;color:var(--muted)}.gk-zeile:empty{display:none}
-.gk-felder{margin-top:auto}.gk-felder p{margin:6px 0;display:flex;gap:8px;align-items:baseline}
-.gk-felder label{white-space:nowrap}
-.gk-felder input{flex:1;min-width:0;font:inherit;border:0;border-bottom:1px solid var(--slate);background:none;padding:2px 0}
-.gk-felder input::placeholder{color:#a9a39c;font-style:italic}
-.gk-fuss{margin:6px 0 0;color:var(--muted);font-size:12px}
-/* Popup */
-.gk-dialog{border:0;border-radius:20px;padding:24px;max-width:680px;width:calc(100% - 24px);background:var(--shell);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.gkv,.gkv *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.gkv{font-family:'Hanken Grotesk',sans-serif;color:var(--slate-deep);line-height:normal;font-size:16px}
+.gkv{
+  --shell:#F7F3ED; --flax:#EBE1D3; --card:#FCFAF7; --euca:#A8B5A5; --euca-deep:#6F806E;
+  --stone:#9B8C82; --slate:#5F6770; --slate-deep:#3E454D; --mist:#BCC8CF;
+}
+.gkv .sheet{width:210mm;height:297mm;position:relative;padding-top:18mm;background:#fff;flex:none}
+.gkv .lab{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;color:#9B8C82;padding:0 10mm 2mm}
+.gkv .cut{border-top:.2mm dashed #9B8C82}
+.gkv .gap{height:12mm}
+.gkv .hint{position:absolute;left:10mm;right:10mm;bottom:10mm;font-size:7pt;line-height:1.5;color:#9B8C82}
+.gkv .card{width:210mm;height:99mm;position:relative;overflow:hidden;
+  --bg:var(--shell); --ink:var(--slate-deep); --soft:var(--slate); --ringA:var(--euca); --ringB:var(--stone); --fig:var(--slate-deep); --rule:rgba(62,69,77,.25);
+  background:var(--bg);color:var(--ink)}
+.gkv .t-flax{--bg:var(--flax); --ringA:var(--euca-deep); --ringB:var(--card)}
+.gkv .t-euca{--bg:var(--euca); --ringA:var(--shell); --ringB:var(--euca-deep); --soft:#3E454D; --rule:rgba(62,69,77,.35)}
+.gkv .t-dark{--bg:var(--slate-deep); --ink:var(--shell); --soft:#D9D2C7; --ringA:var(--euca); --ringB:var(--stone); --fig:var(--shell); --rule:rgba(247,243,237,.35)}
+.gkv .front .ring{position:absolute;right:-22mm;top:-14mm;width:128mm;height:128mm}
+.gkv .front .inner{position:absolute;inset:0;padding:9mm 10mm 9mm 11mm;display:flex;flex-direction:column;width:132mm}
+.gkv .lockup{display:flex;align-items:center;gap:2.6mm}
+.gkv .lockup svg{width:9mm;height:9mm}
+.gkv .lockup .umi{font-size:15pt;font-weight:700;letter-spacing:.06em;line-height:1}
+.gkv .lockup .city{font-size:8pt;font-weight:500;letter-spacing:.04em;color:var(--soft);line-height:1.1}
+.gkv .front .claim{margin-top:auto;font-size:9pt;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.gkv .front .name{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:29pt;line-height:1.02;margin:2mm 0 2.4mm;letter-spacing:-.005em}
+.gkv.m-longevity .front .name{font-size:40pt}
+.gkv .front .line{font-size:9.5pt;line-height:1.45;max-width:96mm}
+.gkv .front .bottom{margin-top:auto;display:flex;align-items:flex-end;gap:5mm}
+.gkv .front .value{font-size:30pt;font-weight:600;line-height:.9;letter-spacing:-.01em}
+.gkv .front .value small{font-size:16pt;font-weight:500;margin-left:1mm}
+.gkv .front .kind{font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);padding-bottom:1mm}
+.gkv .back{display:grid;grid-template-columns:82mm 1fr}
+.gkv .back .left{background:var(--card);color:var(--slate-deep);padding:8mm 8mm 7mm 10mm;display:flex;flex-direction:column;gap:2.6mm;position:relative}
+.gkv .field{display:flex;align-items:flex-end;gap:2.5mm;font-size:8.5pt;color:var(--slate)}
+.gkv .field b{font-weight:600;color:var(--slate-deep);min-width:9mm}
+.gkv .field span{flex:1;border-bottom:.25mm solid #9B8C82;min-height:5mm;padding-bottom:.6mm;color:var(--slate-deep);font-weight:500;line-height:1.2}
+.gkv .greet{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:13pt;line-height:1.18;color:var(--slate-deep);white-space:pre-line;overflow-wrap:anywhere}
+.gkv .greet.s{font-size:11pt}
+.gkv .greet.xs{font-size:9.5pt}
+.gkv .greet:empty{display:none}
+.gkv .meta{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:2.2mm 4mm}
+.gkv .meta .field{font-size:7.5pt}
+.gkv .meta .field b{min-width:0;font-weight:500;color:var(--slate)}
+.gkv .meta .field span{font-weight:600;font-size:8pt}
+.gkv .idea{font-size:7.5pt;line-height:1.42;color:var(--slate);border-top:.25mm solid var(--flax);padding-top:2mm}
+.gkv .idea b{color:var(--slate-deep);font-weight:600}
+.gkv .back .right{padding:8mm 10mm 7mm 8mm;display:flex;flex-direction:column;gap:2mm}
+.gkv .back h3{margin:0;font-size:7.5pt;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--soft)}
+.gkv .back ol{margin:0;padding-left:3.6mm;font-size:6.6pt;line-height:1.42;color:var(--ink)}
+.gkv .back ol li{margin:0 0 .7mm;padding-left:.6mm}
+.gkv .contact{margin-top:auto;display:flex;align-items:center;gap:3mm;border-top:.25mm solid var(--rule);padding-top:2.6mm;font-size:7pt;line-height:1.45;color:var(--ink)}
+.gkv .contact svg{width:7mm;height:7mm;flex:none}
+.gkv .contact b{font-weight:600}
+.gkv h3{font-family:inherit;line-height:normal}
+/* Website-Stile (.card, .hint, .claim) für den Gutschein neutralisieren */
+.gkv .card{border:0;border-radius:0;padding:0;gap:0}
+.gkv .card.front{display:block}
+.gkv .hint{display:block;background:none;border:0;border-radius:0;padding:0}
+.gkv .front .claim{font-family:'Hanken Grotesk',sans-serif;line-height:normal;max-width:none;margin-bottom:0}
+.gkv .greet,.gkv .name{font-family:'Cormorant Garamond',serif}
+.gkv #o-nr:empty::before{content:"folgt per E-Mail";color:#9B8C82;font-weight:400;font-style:italic}
+/* Popup mit Eingabe links und Gutschein (A4-Blatt, verkleinert) rechts */
+.gk-dialog{border:0;border-radius:20px;padding:22px 24px;max-width:1180px;width:calc(100% - 24px);max-height:calc(100% - 24px);background:var(--shell);box-shadow:0 20px 60px rgba(0,0,0,.25)}
 .gk-dialog::backdrop{background:rgba(62,69,77,.55)}
-.gk-dialog-kopf{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.gk-dialog-kopf{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .gk-dialog-kopf h2{margin:0;font-size:22px}
 .gk-zu{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--slate);padding:4px 8px}
-.gk-dialog .btns{margin-top:16px}
-.gk-dialog .hinweis{margin:10px 0 0}
-@media (max-width:600px){.geschenkkarte{padding:18px;aspect-ratio:auto}.gk-titel{font-size:28px}.gk-wert{font-size:26px}}
+.gk-grid{display:grid;grid-template-columns:320px 1fr;gap:24px;align-items:start}
+.gk-form{font-size:15px}
+.gk-form label.t{display:block;font-weight:600;font-size:13px;margin:12px 0 4px}
+.gk-form label.t small{font-weight:400;color:var(--muted)}
+.gk-form input:not([type=radio]),.gk-form textarea{width:100%;font:inherit;font-size:15px;padding:8px 10px;border:1px solid #cfc6ba;border-radius:8px;background:#fff;color:var(--slate-deep);box-sizing:border-box}
+.gk-form textarea{height:84px;resize:vertical}
+.gk-seg{display:flex;gap:6px}
+.gk-seg label{flex:1;font-size:14px;border:1px solid #cfc6ba;border-radius:8px;padding:7px 8px;text-align:center;cursor:pointer;background:#fff}
+.gk-seg input{position:absolute;opacity:0;pointer-events:none}
+.gk-seg label:has(input:checked){background:var(--slate-deep);color:var(--shell);border-color:var(--slate-deep)}
+.gk-form input.fehlt{background:#fff6d6;border-color:#c98a00}
+.gk-pflicht{margin:8px 0 0;padding:9px 12px;border-radius:10px;background:#fff6d6;color:#6b4a00;font-size:14px}
+.gk-pflicht[hidden]{display:none}
+.gk-form .btns{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.gk-form .btns .btn{width:100%;justify-content:center;text-align:center}
+.gk-form .hinweis{margin:10px 0 0;font-size:13px}
+.gk-buehne{background:#d9d4cc;border-radius:14px;padding:14px;overflow:hidden}
+.gk-buehne .sheet{box-shadow:0 2px 14px rgba(0,0,0,.14);margin:0 auto}
+@media (max-width:900px){.gk-grid{grid-template-columns:1fr}.gk-buehne{order:-1}}
 /* Bestätigung im Stil einer Checkout-Seite */
 .zahlung-ok{position:fixed;inset:0;z-index:999;background:#fff;display:flex;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1a1f36;transition:opacity .5s}
 .zahlung-ok.weg{opacity:0;pointer-events:none}
@@ -74,15 +133,14 @@
 @keyframes zok{to{width:100%}}
 @media (max-width:760px){.zahlung-ok{flex-direction:column}.zok-links{flex:none;padding:24px;border-right:0;border-bottom:1px solid #e3e8ee;justify-content:flex-start}.zok-produkt{margin-top:16px}.zok-rechts{padding:40px 24px;justify-content:center}}
 @media print{
- @page{size:A5 landscape;margin:10mm}
- body>*:not(main),main>*:not(.gk-dialog),.zahlung-ok,.gk-dialog-kopf,.gk-dialog .btns,.gk-dialog .hinweis{display:none!important}
- .gk-dialog{display:block!important;position:static;max-height:none;height:auto;overflow:visible;border:0;padding:0;margin:0;max-width:none;width:100%;box-shadow:none;background:none}
- .geschenkkarte{width:100%;aspect-ratio:auto;height:118mm;box-sizing:border-box;padding:8mm 11mm;border:1px solid #ccc;break-inside:avoid}
- .geschenkkarte input{outline:none!important;box-shadow:none!important}
- .gk-wert input{display:none!important}
- .gk-druckwert{display:inline}
- .gk-pflicht{display:none!important}
- .gk-felder input::placeholder{color:transparent}
+ @page{size:A4 portrait;margin:0}
+ html,body{background:#fff!important}
+ body>*:not(main),main>*:not(.gk-dialog),.zahlung-ok,.gk-dialog-kopf,.gk-form{display:none!important}
+ .gk-dialog{display:block!important;position:static;max-height:none;height:auto;overflow:visible;border:0;padding:0;margin:0;max-width:none;width:auto;box-shadow:none;background:none}
+ .gk-grid{display:block}
+ .gk-buehne{padding:0;background:none;border-radius:0;overflow:visible}
+ .gk-buehne .sheet{zoom:1!important;box-shadow:none;margin:0}
+ .gkv #o-nr:empty::before{content:""}
 }
 </style><div class="zahlung-ok" id="zahlung-ok" role="status" hidden onclick="this.classList.add('weg')">
 <div class="zok-links"><div><div class="zok-haendler"><span>U</span>UMI Stuttgart</div>
@@ -99,54 +157,158 @@
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><span class="eyebrow">Ihr Gutschein</span><h2>Ausfüllen, drucken, verschenken</h2>
-<ol class="steps"><li><b>Gutschein öffnen</b> und den gekauften Betrag oben rechts eintragen.</li><li><b>Für und Von</b> ausfüllen, gern auch später von Hand.</li><li><b>Drucken oder als PDF speichern</b> im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.</li><li><b>Gutscheinnummer eintragen</b> sobald unsere E-Mail da ist, am Bildschirm oder von Hand.</li></ol>
+<ol class="steps"><li><b>Gutschein öffnen</b> Betrag und Motiv sind schon eingetragen.</li><li><b>Für, Von und Grußtext</b> ergänzen, gern auch später von Hand.</li><li><b>Drucken oder als PDF speichern</b> im Druckfenster „Als PDF sichern“ bzw. „Als PDF speichern“ wählen.</li><li><b>Gutscheinnummer eintragen</b> sobald unsere E-Mail da ist, am Bildschirm oder von Hand.</li></ol>
 <div class="btns" style="margin-top:18px"><button class="btn" type="button" onclick="gkOeffnen()">Gutschein öffnen</button></div></div>
 <div><h2>So geht es weiter</h2><ol class="steps"><li><b>Zahlungsbestätigung</b> kommt sofort per E-Mail von unserem Zahlungsanbieter Stripe.</li><li><b>Gutscheinnummer</b> per E-Mail, innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.</li><li><b>Einlösen</b> Die beschenkte Person bucht einen Termin und bringt den Gutschein mit Nummer mit.</li></ol>
 <p class="small muted" style="margin-top:14px">Gültig ist der Gutschein nur zusammen mit der Gutscheinnummer aus unserer E-Mail. Fragen zu Ihrer Bestellung? <a href="tel:+4971140795002">0711 40 79 50 02</a></p></div>
 </div></div></section>
 <dialog class="gk-dialog" id="gk-dialog" aria-label="Ihr Gutschein">
 <div class="gk-dialog-kopf"><h2>Ihr Gutschein</h2><form method="dialog"><button class="gk-zu" aria-label="Schließen">×</button></form></div>
-<p class="gk-pflicht" id="gk-pflicht" hidden><b>Bitte tragen Sie oben rechts im Gutschein den bezahlten Betrag ein.</b> Er steht in Ihrer Zahlungsbestätigung.</p>
-<div class="geschenkkarte" id="karte">
-<div class="gk-kopf"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI Stuttgart</b><br><span class="small">Umweltmedizinisches Institut</span></div>
-<div class="gk-wert"><span class="small">Wertgutschein</span><br><input id="gk-betrag" value="150" inputmode="numeric" autocomplete="off" aria-label="Betrag in Euro"><span id="gk-betrag-druck" class="gk-druckwert">150</span> €</div></div>
-<h2 class="gk-titel" id="gk-titel">Zeit für Gesundheit.</h2>
-<p class="gk-zeile" id="gk-zeile"></p>
-<p class="gk-text">Einlösbar für alle Leistungen von UMI Stuttgart. Gültig bis 31.12.<span id="gk-jahr">2029</span>.</p>
-<div class="gk-felder">
-<p><label>Für:</label> <input aria-label="Für"></p>
-<p><label>Von:</label> <input aria-label="Von"></p>
-<p><label>Gutscheinnummer:</label> <input aria-label="Gutscheinnummer" placeholder="kommt per E-Mail"></p>
+<div class="gk-grid">
+<form class="gk-form" id="gk-form" onsubmit="return false">
+<label class="t">Motiv</label>
+<div class="gk-seg"><label><input type="radio" name="motiv" value="gesundheit" checked>Gesundheit</label><label><input type="radio" name="motiv" value="longevity">Longevity</label></div>
+<label class="t" for="gk-betrag">Betrag in € <small>(wie bezahlt)</small></label>
+<input id="gk-betrag" value="150" inputmode="numeric" autocomplete="off">
+<p class="gk-pflicht" id="gk-pflicht" hidden><b>Bitte tragen Sie den bezahlten Betrag ein.</b> Er steht in Ihrer Zahlungsbestätigung.</p>
+<label class="t" for="gk-fuer">Für <small>(optional)</small></label><input id="gk-fuer" maxlength="60" autocomplete="off">
+<label class="t" for="gk-von">Von <small>(optional)</small></label><input id="gk-von" maxlength="60" autocomplete="off">
+<label class="t" for="gk-gruss">Grußtext <small>(optional)</small></label><textarea id="gk-gruss" maxlength="255"></textarea>
+<label class="t">Ansprache</label>
+<div class="gk-seg"><label><input type="radio" name="anrede" value="du" checked>du</label><label><input type="radio" name="anrede" value="ihr">ihr (Paar, Familie)</label></div>
+<label class="t" for="gk-nr">Gutscheinnummer <small>(kommt per E-Mail)</small></label><input id="gk-nr" placeholder="z. B. UMI-2026-0001" autocomplete="off">
+<div class="btns"><button class="btn" type="button" onclick="gkDrucken()">Drucken oder als PDF speichern</button><button class="btn ghost" type="button" onclick="gk$('gk-dialog').close()">Schließen</button></div>
+<p class="small muted hinweis">A4, Originalgröße (100 %), Hintergrundgrafiken an. Gültig ist der Gutschein mit der Gutscheinnummer aus unserer E-Mail; die Nummer können Sie später auch von Hand eintragen.</p>
+</form>
+<div class="gk-buehne" id="gk-buehne"><div class="gkv" id="gkv"><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mark" viewBox="0 0 100 100">
+      <path d="M38 13 A39 39 0 0 0 44 89" fill="none" style="stroke:var(--ringA)" stroke-width="6" stroke-linecap="round"/>
+      <path d="M63 15 A39 39 0 0 1 72 82" fill="none" style="stroke:var(--ringB)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="52" cy="27" r="10" style="fill:var(--fig)"/>
+      <path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" style="fill:var(--fig)"/>
+    </symbol>
+    <symbol id="ring" viewBox="0 0 100 100">
+      <path d="M38 13 A39 39 0 0 0 44 89" fill="none" style="stroke:var(--ringA)" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M63 15 A39 39 0 0 1 72 82" fill="none" style="stroke:var(--ringB)" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg><div class="sheet" id="gkv-sheet">
+  <div class="lab cutui">Vorderseite</div>
+  <div class="cut cutui"></div>
+  <div class="card front" id="front">
+    <svg class="ring" aria-hidden="true"><use href="#ring"/></svg>
+    <div class="inner">
+      <div class="lockup"><svg aria-label="UMI Bildmarke"><use href="#mark"/></svg><div><div class="umi">UMI</div><div class="city">Stuttgart</div></div></div>
+      <div class="claim" id="o-claim"></div>
+      <div class="name" id="o-name"></div>
+      <div class="line" id="o-line"></div>
+      <div class="bottom"><div class="value"><span id="o-wert"></span><small>€</small></div><div class="kind">Wertgutschein</div></div>
+    </div>
+  </div>
+  <div class="cut cutui"></div>
+  <div class="gap"></div>
+  <div class="lab cutui">Rückseite</div>
+  <div class="cut cutui"></div>
+  <div class="card back" id="back">
+    <div class="left">
+      <div class="field"><b>Für</b><span id="o-fuer"></span></div>
+      <div class="field"><b>Von</b><span id="o-von"></span></div>
+      <div class="greet" id="o-gruss"></div>
+      <div class="meta">
+        <div class="field" style="grid-column:1/-1"><b>Gutschein-Nr.</b><span id="o-nr"></span></div>
+        <div class="field"><b>Ausgestellt</b><span id="o-datum"></span></div>
+        <div class="field"><b>Gültig bis</b><span id="o-gueltig"></span></div>
+      </div>
+      <div class="idea" id="o-idee"></div>
+    </div>
+    <div class="right">
+      <h3>Gutscheinbedingungen</h3>
+      <ol>
+        <li>Wertgutschein über den angegebenen Betrag, einlösbar für alle Leistungen von UMI Stuttgart.</li>
+        <li>Gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf, bei Kauf 2026 also bis 31.12.2029.</li>
+        <li>Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Ist eine Leistung aus medizinischen Gründen nicht möglich, gilt der Gutschein für andere Leistungen. Ist auch das nicht möglich, erstatten wir den Restwert.</li>
+        <li>Ärztliche Leistungen werden nach GOÄ berechnet. Der Gutschein wird auf die Rechnung angerechnet, ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.</li>
+        <li>Keine Barauszahlung, soweit Punkt 3 nichts anderes regelt.</li>
+        <li>Übertragbar. Bei Verlust Ersatz gegen Nachweis des Kaufs.</li>
+        <li>Die Erstattung durch private Krankenversicherung oder Beihilfe richtet sich nach deren Bedingungen. Vorsorge wird meist nicht erstattet.</li>
+      </ol>
+      <div class="contact"><svg aria-hidden="true"><use href="#mark"/></svg><div><b>UMI Stuttgart</b> · Schulze-Delitzsch-Str. 38 · 70565 Stuttgart<br>Termin: 0711 40 79 50 02 · info@umi-stuttgart.de · umi-stuttgart.de</div></div>
+    </div>
+  </div>
+  <div class="cut cutui"></div>
+  <div class="hint cutui">Zum Verschenken auf Papier: an den gestrichelten Linien ausschneiden (je 210 × 99 mm) und Vorder- und Rückseite zusammenkleben. In Originalgröße drucken (100 %, nicht „an Seite anpassen“). Zum Einlösen genügt auch das PDF auf dem Handy.</div>
 </div>
-<p class="gk-fuss small">Gültig nur mit der Gutscheinnummer aus unserer E-Mail. Schulze-Delitzsch-Straße 38 · 70565 Stuttgart · 0711 40 79 50 02 · umi-stuttgart.de</p>
+</div></div>
 </div>
-<p class="small muted hinweis">Betrag, Für und Von können Sie direkt im Gutschein eintragen. Gültig nur mit der Gutscheinnummer aus unserer E-Mail.</p>
-<div class="btns"><button class="btn" type="button" onclick="gkDrucken()">Drucken oder als PDF speichern</button><form method="dialog" style="display:inline"><button class="btn ghost">Schließen</button></form></div>
 </dialog>
 <script>
-function gkOeffnen(){var d=document.getElementById('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();var b=document.getElementById('gk-betrag');if(b&&!b.value)setTimeout(function(){b.focus();},50);}
-// Betrag in ein reines Textfeld spiegeln, damit der Druck/das PDF immer den eingetragenen Wert zeigt
-function gkBetrag(){var b=document.getElementById('gk-betrag'),d=document.getElementById('gk-betrag-druck'),h=document.getElementById('gk-pflicht');if(!b)return;
- var v=b.value.replace(/[^0-9.,]/g,'');if(v!==b.value)b.value=v;d.textContent=v;
- b.style.width=Math.max(v.length,b.placeholder&&!v?6:3)+0.6+'ch';
- b.classList.toggle('fehlt',!v);if(h)h.hidden=!!v||!b.dataset.ab;return v;}
-function gkDrucken(){if(!gkBetrag()){var h=document.getElementById('gk-pflicht');h.hidden=false;document.getElementById('gk-betrag').focus();return;}window.print();}
-window.addEventListener('beforeprint',gkBetrag);
+const IDEEN = {
+  150: {du:'eine Infusion aus unserem Infusionsmenü oder ein ausführliches Vorgespräch. Was zu dir passt, besprechen wir gemeinsam.',
+        ihr:'2 Infusionen aus unserem Infusionsmenü. Was zu euch passt, besprechen wir gemeinsam.'},
+  300: {du:'die Supplement-Analyse mit persönlichem Plan oder mehrere Infusionen. Was zu dir passt, besprechen wir gemeinsam.',
+        ihr:'die Supplement-Analyse mit persönlichem Plan oder mehrere Infusionen. Was zu euch passt, besprechen wir gemeinsam.'},
+  450: {du:'der Longevity-Check mit Labor, Messung und ärztlichem Gespräch. Was zu dir passt, besprechen wir gemeinsam.',
+        ihr:'der Longevity-Check mit Labor, Messung und ärztlichem Gespräch. Was zu euch passt, besprechen wir gemeinsam.'},
+  500: {du:'eine NAD+-Kur, der Energie-Check oder ein Apherese-Programm. Was zu dir passt, besprechen wir gemeinsam.',
+        ihr:'eine NAD+-Kur, der Energie-Check oder ein Apherese-Programm. Was zu euch passt, besprechen wir gemeinsam.'}
+};
+const TEXTE = {
+  gesundheit: {
+    claim:{du:'Zeit für dich und deine Gesundheit', ihr:'Zeit für euch und eure Gesundheit'},
+    150:{name:{du:'Kleine Gesundheitspause',ihr:'Kleine Gesundheitspause'}, line:{du:'Eine Pause nur für dich und deine Gesundheit.',ihr:'Eine Pause für euch und eure Gesundheit.'}},
+    300:{name:{du:'Zeit für deine Gesundheit',ihr:'Zeit für eure Gesundheit'}, line:{du:'Zeit, in Ruhe auf deine Gesundheit zu schauen.',ihr:'Zeit, in Ruhe auf eure Gesundheit zu schauen.'}},
+    450:{name:{du:'Gesundheit im Blick',ihr:'Gesundheit im Blick'}, line:{du:'Wissen, wo du stehst, und was du selbst tun kannst.',ihr:'Wissen, wo ihr steht, und was ihr selbst tun könnt.'}},
+    500:{name:{du:'Gesundheit nach Wunsch',ihr:'Gesundheit nach Wunsch'}, line:{du:'Ein Wert ganz nach deinem Wunsch.',ihr:'Ein Wert ganz nach eurem Wunsch.'}}
+  },
+  longevity: {
+    claim:{du:'Ein Geschenk an dein zukünftiges Ich', ihr:'Ein Geschenk an euer zukünftiges Ich'},
+    150:{name:{du:'Insight',ihr:'Insight'}, line:{du:'Wissen, wo du heute stehst, und was du selbst tun kannst.',ihr:'Wissen, wo ihr heute steht, und was ihr selbst tun könnt.'}},
+    300:{name:{du:'Atempause',ihr:'Atempause'}, line:{du:'Ein Moment, um ganz bei dir anzukommen.',ihr:'Ein Moment, um ganz bei euch anzukommen.'}},
+    450:{name:{du:'Fokus',ihr:'Fokus'}, line:{du:'Zeit, genau hinzuschauen: auf dich und deine Gesundheit.',ihr:'Zeit, genau hinzuschauen: auf euch und eure Gesundheit.'}},
+    500:{name:{du:'Aufbruch',ihr:'Aufbruch'}, line:{du:'Ein Wert ganz nach deinem Wunsch, für alles, was noch kommt.',ihr:'Ein Wert ganz nach eurem Wunsch, für alles, was noch kommt.'}}
+  }
+};
+const THEME = {150:'', 300:'t-flax', 450:'t-euca', 500:'t-dark'};
+
+
+function gk$(id){return document.getElementById(id);}
+function gkWahl(n){var e=document.querySelector('#gk-form input[name="'+n+'"]:checked');return e?e.value:'';}
+function gkZahl(v){return parseInt(String(v).replace(/[^0-9]/g,''),10)||0;}
+function gkStufe(b){return b>=500?500:b>=450?450:b>=300?300:150;}
+// Blatt so verkleinern, dass es in die Bühne passt
+function gkZoom(){var s=gk$('gkv-sheet'),bu=gk$('gk-buehne');if(!s||!bu||!bu.clientWidth)return;
+ var z=Math.min(1,(bu.clientWidth-28)/794);s.style.zoom=z;}
+function gkRender(){
+ var m=gkWahl('motiv')||'gesundheit',a=gkWahl('anrede')||'du',bIn=gk$('gk-betrag'),b=gkZahl(bIn.value);
+ var ab=bIn.dataset.ab==='1',st=ab?500:gkStufe(b),t=TEXTE[m];
+ gk$('gkv').className='gkv m-'+m;
+ gk$('front').className='card front '+THEME[st];gk$('back').className='card back '+THEME[st];
+ gk$('o-claim').textContent=t.claim[a];gk$('o-name').textContent=t[st].name[a];gk$('o-line').textContent=t[st].line[a];
+ gk$('o-wert').textContent=b?b.toLocaleString('de-DE'):'';
+ var fehlt=!b||(ab&&b<500);bIn.classList.toggle('fehlt',fehlt);
+ gk$('o-fuer').textContent=gk$('gk-fuer').value.trim();gk$('o-von').textContent=gk$('gk-von').value.trim();
+ var g=gk$('gk-gruss').value.trim();gk$('o-gruss').textContent=g;
+ gk$('o-gruss').className='greet'+(g.length>170?' xs':g.length>90?' s':'');
+ gk$('o-idee').innerHTML='<b>Eine Idee:</b> '+IDEEN[st][a];
+ gk$('o-nr').textContent=gk$('gk-nr').value.trim().toUpperCase();
+ var d=new Date();gk$('o-datum').textContent=('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear();
+ gk$('o-gueltig').textContent='31.12.'+(d.getFullYear()+3);
+ return !fehlt;}
+function gkOeffnen(){var d=gk$('gk-dialog');if(d&&d.showModal&&!d.open)d.showModal();gkZoom();if(!gkZahl(gk$('gk-betrag').value))setTimeout(function(){gk$('gk-betrag').focus();},50);}
+function gkDrucken(){if(!gkRender()){gk$('gk-pflicht').hidden=false;gk$('gk-betrag').focus();return;}gk$('gk-pflicht').hidden=true;window.print();}
+window.addEventListener('beforeprint',gkRender);window.addEventListener('resize',gkZoom);
 document.addEventListener('DOMContentLoaded',function(){
- var j=document.getElementById('gk-jahr');if(j)j.textContent=new Date().getFullYear()+3;
- // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite
+ // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite bzw. der Seite „Wunschbetrag“
  var info={};try{info=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(info.t&&Date.now()-info.t>864e5)info={};}catch(e){}
  var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
- var NAMEN={"gesundheit": {"150": ["Kleine Gesundheitspause", "Eine Pause nur für dich und deine Gesundheit."], "300": ["Zeit für deine Gesundheit", "Zeit, in Ruhe auf deine Gesundheit zu schauen."], "450": ["Gesundheit im Blick", "Wissen, wo du stehst, und was du selbst tun kannst."], "500": ["Gesundheit nach Wunsch", "Ein Wert ganz nach deinem Wunsch."]}, "longevity": {"150": ["Insight", "Ein Geschenk an dein zukünftiges Ich."], "300": ["Atempause", "Ein Geschenk an dein zukünftiges Ich."], "450": ["Fokus", "Ein Geschenk an dein zukünftiges Ich."], "500": ["Aufbruch", "Ein Geschenk an dein zukünftiges Ich."]}};var ABWERT="500";
- var b=document.getElementById('gk-betrag');
- if(w&&b)b.value=w;
- // „ab 500 €“: Betrag ist bei Stripe frei wählbar und hier nicht bekannt, also leer lassen und zum Eintragen auffordern
- if(b&&w===ABWERT){b.dataset.ab='1';
-  // Wunschbetrag, den die Person vor dem Kauf auf unserer Seite „Wunschbetrag“ gewählt hat
-  if(info.w===ABWERT&&parseInt(info.b,10)>=500){b.value=String(info.b).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}else{b.value='';b.placeholder='Betrag';}}
- if(b)b.addEventListener('input',gkBetrag);gkBetrag();
- var n=(NAMEN[m]||{})[w];if(n){document.getElementById('gk-titel').textContent=n[0];document.getElementById('gk-zeile').textContent=n[1];}
- var z=document.getElementById('zahlung-ok');
+ var bIn=gk$('gk-betrag');
+ if(m==='longevity'){var r=document.querySelector('#gk-form input[name=motiv][value=longevity]');if(r)r.checked=true;}
+ if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=500)?gkZahl(info.b).toLocaleString('de-DE'):'';}
+ else if(w){bIn.value=w;}
+ gk$('gk-form').addEventListener('input',gkRender);gk$('gk-form').addEventListener('change',gkRender);
+ gkRender();
+ var z=gk$('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
  if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
 });
