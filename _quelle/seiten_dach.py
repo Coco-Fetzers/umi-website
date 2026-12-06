@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, a_img
 import config as C
 
@@ -481,7 +481,7 @@ def kosten():
     ])
     body = f"""{hero('Kosten und Erstattung', 'Was kostet eine Behandlung bei UMI Stuttgart?',
     'Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.',
-    book('Vorgespräch buchen') + tel('btn ghost', 'Anrufen'))}
+    book('Vorgespräch buchen', url=dtermin('inus_beratung')) + tel('btn ghost', 'Anrufen'))}
 <section class="bg-white"><div class="wrap">
 <h2>Voraussichtliche Kosten der Pakete</h2>
 <p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>

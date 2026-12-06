@@ -86,6 +86,12 @@ def price(key, prefix="ab"):
     return f"{prefix + '&nbsp;' if prefix else ''}{v.replace(' €', '&nbsp;€')}"
 
 
+def doctolib_termin(key):
+    """Doctolib-Direktlink zu einer Terminart aus config.DOCTOLIB_TERMINE."""
+    motiv, kennung = C.DOCTOLIB_TERMINE[key]
+    return C.DOCTOLIB_DEEPLINK.format(motiv=motiv, kennung=kennung)
+
+
 def book(label="Termin buchen", cls="btn", url=None):
     u = url or C.DOCTOLIB
     return f'<a class="{cls}" href="{u}" rel="noopener" target="_blank">{label}</a>'

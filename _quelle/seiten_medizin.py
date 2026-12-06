@@ -1,5 +1,5 @@
 """Linie UMI Medizin (Ansprache: Sie) und die gemeinsame Apherese-Seite."""
-from rahmen import Page, a, book, tel, faq, price
+from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 import config as C
@@ -43,7 +43,7 @@ def medizin():
     ])
     return f"""{hero('UMI Medizin', 'Ursachen finden.',
     'Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.',
-    book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen: ' + C.TEL), 'med')}
+    book('Erstgespräch buchen', url=dtermin('integrativ')) + tel('btn ghost', 'Anrufen: ' + C.TEL), 'med')}
 <section class="bg-white" id="schwerpunkte"><div class="wrap">
 <span class="eyebrow">Schwerpunkte · früher „Sprechstunden“</span><h2>Wo fangen wir an?</h2>
 <p class="lead">In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.</p>
@@ -63,7 +63,7 @@ def medizin():
 <div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0">{a('umweltmedizin/', 'Mehr zur Umweltmedizin')}</p></div>
 <div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p>{tel('btn small ghost', 'Anrufen')}</div>
 </div></div></section>
-<section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p>{book('Vorgespräch buchen', 'btn small')}</div></div></section>"""
+<section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p>{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn small')}</div></div></section>"""
 
 
 def kinder():
@@ -102,10 +102,11 @@ def kinder():
 
 # ------------------------------------------------------------ Schwerpunkte
 
-def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis=""):
+def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None):
     fh, fld = faq(faqs)
     hw = f'<section style="padding-top:0"><div class="wrap"><div class="hint"><p>{hinweis}</p></div></div></section>' if hinweis else ""
-    body = f"""{hero(eyebrow, h1, lead, book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen'), 'med')}
+    knopf = (book('Erstgespräch buchen', url=dtermin(termin_key)) + tel('btn ghost', 'Anrufen')) if termin_key else tel('btn', 'Anrufen: ' + C.TEL)
+    body = f"""{hero(eyebrow, h1, lead, knopf, 'med')}
 {hw}
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Für wen dieser Schwerpunkt da ist</h2>{liste(wer)}</div>
@@ -125,6 +126,10 @@ ABLAUF_STD = [
 ]
 
 
+def _sp(key, *args, **kw):
+    return schwerpunkt(*args, termin_key=key, **kw)
+
+
 def ganzheitlich():
     return schwerpunkt("Schwerpunkt · UMI Medizin", "Ganzheitliche Medizin in Stuttgart",
         "Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.",
@@ -138,7 +143,7 @@ def ganzheitlich():
 
 
 def internistisch():
-    return schwerpunkt("Schwerpunkt · UMI Medizin", "Innere Medizin in Stuttgart-Vaihingen",
+    return _sp("internistisch", "Schwerpunkt · UMI Medizin", "Innere Medizin in Stuttgart-Vaihingen",
         "Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall der Bauchorgane. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.",
         ["Sie möchten Beschwerden internistisch abklären lassen", "Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler",
          "Sie suchen eine zweite Meinung zu Befunden"],
@@ -152,7 +157,7 @@ def internistisch():
         )
 
 def subhealth():
-    return schwerpunkt("Schwerpunkt · UMI Medizin", "Erschöpfung und Energie: wenn Sie ständig müde sind",
+    return _sp("subhealth", "Schwerpunkt · UMI Medizin", "Erschöpfung und Energie: wenn Sie ständig müde sind",
         "Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.",
         ["Sie sind seit Monaten müde und erschöpft", "Die Werte beim Hausarzt sind „normal“", "Schlaf und Urlaub bringen keine Erholung mehr",
          "Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen"],
@@ -163,7 +168,7 @@ def subhealth():
 
 
 def infektionen():
-    return schwerpunkt("Schwerpunkt · UMI Medizin", "Beschwerden nach Infektionen",
+    return _sp("longcovid", "Schwerpunkt · UMI Medizin", "Beschwerden nach Infektionen",
         "Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.",
         ["Ihre Beschwerden bestehen seit einer Infektion oder Impfung", "Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung",
          "Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt", "Sie möchten wissen, ob eine Apherese für Sie in Frage kommt"],
@@ -178,7 +183,7 @@ def infektionen():
 
 
 def darm():
-    return schwerpunkt("Schwerpunkt · UMI Medizin", "Darm und Verdauung: Mikrobiom verstehen",
+    return _sp("integrativ", "Schwerpunkt · UMI Medizin", "Darm und Verdauung: Mikrobiom verstehen",
         "Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.",
         ["Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung", "Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen",
          "Sie möchten wissen, wie es um Ihre Darmflora steht", "Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt"],
@@ -202,7 +207,7 @@ def darm():
 
 
 def umwelt():
-    return schwerpunkt("Schwerpunkt · UMI Medizin", "Umweltmedizin in Stuttgart",
+    return _sp("integrativ", "Schwerpunkt · UMI Medizin", "Umweltmedizin in Stuttgart",
         "Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.",
         ["Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte",
          "Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt",
@@ -308,7 +313,7 @@ def apherese():
 
     body = f"""{hero('Apherese in Stuttgart · INUSpherese-Zentrum', 'INUSpherese®-Zentrum Stuttgart<span class="h1-sub">Blutplasma filtern, Belastungsstoffe reduzieren</span>',
     'Bei der INUSpherese® wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
-    book('Erstgespräch vereinbaren') + a('#info-abend', 'Info-Abend am 9. Dezember', 'btn ghost'), 'dach',
+    book('Erstgespräch vereinbaren', url=dtermin('inus_beratung')) + a('#info-abend', 'Info-Abend am 9. Dezember', 'btn ghost'), 'dach',
     '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul>')}
 
 <section class="tight bg-dark"><div class="wrap"><p class="claim">Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.</p></div></section>
@@ -346,7 +351,7 @@ def apherese():
 <ul class="fragen">{fr}</ul>
 <p style="margin-top:18px"><b>Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.</b></p></div>
 <div class="box" style="align-self:center"><h3>Sie müssen das nicht selbst einschätzen.</h3><p>Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.</p>
-<div class="btns">{book('Erstgespräch vereinbaren')}</div>
+<div class="btns">{book('Erstgespräch vereinbaren', url=dtermin('inus_beratung'))}</div>
 <p class="small muted" style="margin:14px 0 0">Andere Beschwerden? Sprechen Sie uns trotzdem an: {tel()}</p></div>
 </div></div></section>
 
@@ -399,7 +404,7 @@ def apherese():
 <div class="box"><h3>Programm</h3>{liste(['Vorstellung Praxis und Team', 'Was ist Umweltmedizin?', 'Was sich im Blut ansammeln kann', 'So funktioniert die INUSpherese®', 'Was ergänzend möglich ist'])}</div>
 </div></div></section>
 {fh}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.</p>{book('Erstgespräch vereinbaren', 'btn')}</div></div></section>"""
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.</p>{book('Erstgespräch vereinbaren', 'btn', url=dtermin('inus_beratung'))}</div></div></section>"""
     return body, [fld, proc]
 
 
@@ -419,7 +424,7 @@ def help_apherese():
     wk = "".join(f'<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{d}</p></div>' for i, (n, d) in enumerate(werte, 1))
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Bestimmte Blutfette und Eiweiße werden ausgefällt und abgefiltert, danach bekommen Sie Ihr Plasma zurück.',
-    book('Arztgespräch vereinbaren') + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
+    book('Arztgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
     '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
@@ -447,7 +452,7 @@ def help_apherese():
 </div></div></section>
 {team_mini(['kafle', 'gusic', 'gentsch'])}
 {fh}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Arztgespräch vereinbaren', 'btn')}</div></div></section>"""
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Arztgespräch vereinbaren', 'btn', url=dtermin('inus_sprechstunde'))}</div></div></section>"""
     return body, [fld, proc]
 
 
@@ -455,6 +460,7 @@ def help_apherese():
 
 def energie_check():
     return paket(
+        termin_url=dtermin("hrv"),
         eyebrow="Paket · UMI Medizin", line="med",
         h1="Energie-Check: wenn Sie immer müde sind",
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Check schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
@@ -520,7 +526,7 @@ def regeneration_med():
         ("Wie oft komme ich?", "Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest."),
     ])
     body = f"""{hero('Paket · UMI Medizin', 'Regenerationskuren', 'Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.',
-    book('Erstgespräch buchen') + tel('btn ghost', 'Anrufen'), 'med')}
+    book('Erstgespräch buchen', url=dtermin('integrativ')) + tel('btn ghost', 'Anrufen'), 'med')}
 <section class="bg-white"><div class="wrap"><div class="grid g3">{kuren_html()}</div>
 <p style="margin-top:20px">{a('ganzkoerperhyperthermie/', 'Alles zur Ganzkörperhyperthermie')}</p></div></section>
 {verfahren_details()}
@@ -548,7 +554,7 @@ def hyperthermie():
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
     body = f"""{hero('Regeneration · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
     'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
-    book('Erstgespräch buchen') + a('medizin/regenerationskuren/', 'Zu den Regenerationskuren', 'btn ghost'), 'med',
+    book('Erstgespräch buchen', url=dtermin('hyperthermie_beratung')) + a('medizin/regenerationskuren/', 'Zu den Regenerationskuren', 'btn ghost'), 'med',
     f'<p class="price-line"><b>Je Sitzung voraussichtlich {price("hyperthermie_sitzung", "")}</b>, zzgl. einmalig 30&nbsp;€ Aufklärung · nach GOÄ</p>')}
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Wie läuft eine Sitzung ab?</h2>{schritte([
@@ -614,7 +620,7 @@ def diagnostik():
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
     'Mehr als der Routine-Check: Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
-    book('Erstgespräch buchen') + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
+    book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
 {html}{fh}"""
     return body, [fld]
 

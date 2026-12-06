@@ -1,5 +1,5 @@
 """Linie UMI Longevity (Ansprache: du)."""
-from rahmen import Page, a, book, tel, faq, price
+from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box
 from seiten_medizin import kuren_html
 import config as C
@@ -75,8 +75,14 @@ def check():
         next_step=("Nach dem Check: gezielt auftanken.", "longevity/nad-infusion/", "Zur NAD+-Kur"))
 
 
+def _infusion_url():
+    """Ein Ziel für alle Infusions-Knöpfe: Kategorie-Link, sonst Test-Terminart, sonst Profil."""
+    return C.DOCTOLIB_INFUSION_LINK or (C.DOCTOLIB_DEEPLINK.format(motiv=C.DOCTOLIB_INFUSION_MOTIV, kennung="infusion") if C.DOCTOLIB_INFUSION_MOTIV else None)
+
+
 def nad():
     return paket(
+        termin_url=_infusion_url(),
         eyebrow="Infusion · UMI Longevity", line="lon", du=True,
         h1="NAD+-Infusion und NAD+-Kur in Stuttgart",
         lead="NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.",
@@ -125,7 +131,7 @@ STERN2 = "Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufkl
 
 
 def infusionen():
-    url = C.DOCTOLIB_INFUSION_LINK or (C.DOCTOLIB_DEEPLINK.format(motiv=C.DOCTOLIB_INFUSION_MOTIV, kennung="infusion") if C.DOCTOLIB_INFUSION_MOTIV else None)
+    url = _infusion_url()
     def one(v):
         return "ca.&nbsp;" + v.replace(" €", "&nbsp;€") if v else '<span class="preis-offen" title="Preis folgt nach Freigabe">…&nbsp;€</span>'
 
@@ -171,7 +177,7 @@ def infusionen():
 def regeneration_lon():
     body = f"""{hero('Auftanken · UMI Longevity', 'Regenerationskuren: Zeit für Erholung',
     'Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.',
-    book('Vorgespräch buchen') + a('ganzkoerperhyperthermie/', 'Mehr zur Hyperthermie', 'btn ghost'), 'lon')}
+    book('Vorgespräch buchen', url=dtermin('hyperthermie_beratung')) + a('ganzkoerperhyperthermie/', 'Mehr zur Hyperthermie', 'btn ghost'), 'lon')}
 <section class="bg-white"><div class="wrap"><div class="grid g3">{kuren_html(True)}</div></div></section>
 <section><div class="wrap"><div class="split"><div><h2>So läuft eine Kur ab</h2>{schritte([
     ('Vorgespräch', ' Passt die Kur zu dir? Gibt es Gegenanzeigen?'), ('Termine', ' über einige Wochen, ein- bis zweimal pro Woche.'),
@@ -243,6 +249,7 @@ def pflanzen():
 
 def reset():
     return paket(
+        termin_url=dtermin("inus_beratung"),
         eyebrow="Premium · UMI Longevity", line="lon", du=True,
         h1="Apherese Reset in Stuttgart",
         lead="Die Apherese filtert das Blutplasma außerhalb des Körpers. Im Apherese Reset verbinden wir zwei Sitzungen INUSpherese mit Labor vorher und nachher, Eluat-Analyse und einem Auswertungsgespräch. Für Gesunde, ärztlich begleitet. Im Raum Stuttgart gibt es die INUSpherese® nur bei uns.",

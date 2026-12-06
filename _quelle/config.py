@@ -41,9 +41,21 @@ DOCTOLIB_INFUSION_LINK_BEREIT = ("https://www.doctolib.de/privatpraxis/stuttgart
                                  "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart")
 DOCTOLIB_INFUSION_LINK = None
 DOCTOLIB_NAD_MOTIV = None  # Terminart "NAD+-Infusion mit Aufklärungsgespräch"
-DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/gemeinschaftspraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
+DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
                      "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"
                      "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content={kennung}&utm_term=umi-stuttgart")
+# Direktlinks je Terminart (CoCo 06.12.2026, aus "09 Website/Doctolib-Deeplinks – Linkliste.md").
+# Profilpfad "privatpraxis" (lädt; "gemeinschaftspraxis" aus der Liste lädt nicht). Alle Terminarten Fachgebiet 1286 (Arzt).
+DOCTOLIB_TERMINE = {
+    "inus_beratung": ("13494310", "inus-beratung"),            # Beratungsgespräch INUSpherese, tel., kostenlos
+    "inus_sprechstunde": ("14556240", "sprechstunde-inuspherese"),
+    "hyperthermie_beratung": ("15415853", "beratungsgespraech-ganzkoerperhyperthermie"),
+    "integrativ": ("15295907", "integrative-sprechstunde-unklare-komplexe-beschwerden"),
+    "subhealth": ("14564970", "sub-health-sprechstunde"),
+    "longcovid": ("9047689", "longcovid"),
+    "internistisch": ("13521000", "internistische-sprechstunde"),
+    "hrv": ("15549023", "hrv-messung-vns-analyse"),
+}
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
 # Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Betrag frei wählbar ab 500 €.
 # None = Platzhalter, Button führt zum Hinweis "startet in Kürze". Anleitung: Artefakte/09 Website/Gutscheine – Stripe Payment Links einrichten.md
