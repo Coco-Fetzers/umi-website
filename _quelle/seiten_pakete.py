@@ -13,6 +13,8 @@ LAB_LONGEVITY = ["Großes Blutbild", "Nieren- und Leberwerte", "Cholesterin, HDL
                  "hs-CRP und Interleukin-6", "Ferritin", "Mitochondrienfunktion", "Coenzym Q10", "Glutathion (oxidiert und reduziert)",
                  "Nitrotyrosin", "Lipidperoxidation und oxidiertes LDL"]
 S = '<sup class="stern">*</sup>'
+INDIVIDUELL = ('<div class="hint" style="margin-top:20px"><p><b>Unsere Pakete sind Vorschläge.</b> Wir haben Zugriff auf rund 500 Laborwerte. '
+               'Wenn es medizinisch sinnvoll ist oder Sie es wünschen, passen wir den Umfang individuell an. Das besprechen wir mit Ihnen vorab.</p></div>')
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex" + S
 
@@ -123,14 +125,14 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE if S in inhalt else ""}{INDIVIDUELL}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
     alle = _alle()
     karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:6]) + (alle[n][6],))) for n in namen)
     g = "g3" if len(namen) >= 3 else "g2"
     i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
     return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div class="grid {g}" style="margin-top:24px">{karten}</div>
-{FUSSNOTE if S in karten else ""}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE if S in karten else ""}{INDIVIDUELL}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
 
 
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.

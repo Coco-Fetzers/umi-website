@@ -622,6 +622,7 @@ def diagnostik():
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
     'Mehr als der Routine-Check: Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
     book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Individuell statt von der Stange:</b> Wir haben Zugriff auf rund 500 Laborwerte. Die Bausteine unten und unsere Pakete sind Vorschläge. Wenn es medizinisch sinnvoll ist oder Sie es wünschen, stellen wir Ihre Diagnostik individuell zusammen.</p></div></div></section>
 {html}{fh}"""
     return body, [fld]
 
