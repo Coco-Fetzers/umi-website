@@ -72,6 +72,29 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 # ------------------------------------------------------------ Preise
 # None = Platzhalter "ab … €" auf der Website. Werte als Text eintragen,
 # z. B. "449 €" oder "ca. 1.900 €".
+# ------------------------------------------------------------ Neues Preismodell (Numbers „Pakete Uebersicht“, CoCo final 07.12.2026)
+# Paket -> (ärztliche Leistungen ca., Labor ca.). Labor immer getrennt ausgewiesen.
+# NICHT FREIGEGEBEN: erst nach CoCos Freigabe PREISMODELL_NEU = True setzen.
+PREISMODELL_NEU = False
+PAKET_PREISE_NEU = {
+    "UMI Kompass Start": ("335 €", None),
+    "UMI Kompass Plus": ("335 €", "136 €"),
+    "UMI Kompass Vital": ("335 €", "631 €"),
+    "UMI Neustart": ("4.565 €", "631 €"),
+    "INUSpherese": ("5.335 €", None),
+    "INUSpherese +": ("5.715 €", None),
+    "INUSpherese ++": ("8.990 €", None),
+    "Nährstoff-Kompass": ("225 €", "335 €"),
+    "Energie-Kompass": ("225 €", "688 €"),
+    "Umwelt-Kompass": ("225 €", "ab 63 €, je nach Fragestellung"),
+    "Longevity Insight": ("395 €", "442 €"),
+    "Longevity Insight Plus": ("395 €", "566 €"),
+    "Darm-Balance": ("334 €", "222 €"),
+    "Stress-Neustart": ("444 €", "527 €"),
+    "Longevity Aufbruch": ("1.364 €", "566 €"),
+    "Longevity 365": ("15.916 €", "1.131 €"),
+}
+
 PREISE = {
     # UMI Medizin
     # INUSpherese (CoCo 07.12.2026): Aufklärungsgespräch 185 €, zwei Behandlungen innerhalb von 3–4 Tagen 5.150 €, Folgebehandlungen je 2.575 €

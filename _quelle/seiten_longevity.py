@@ -19,8 +19,8 @@ def longevity():
     book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
-{card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index und mehr, HRV-Messung und Auswertung mit persönlichem Plan.', price('longevity_check'))}
-{card('longevity/#pakete', 'Mehr messen', 'Longevity Insight Plus', 'Der Check, erweitert um Mitochondrien, Q10 und Glutathion, vollen Mikronährstoffstatus, und Schwermetalle.', price('longevity_check_plus'))}
+{card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), HRV-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price('longevity_check'))}
+{card('longevity/#pakete', 'Mehr messen', 'Longevity Insight Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', '', 'Zum Energie-Kompass →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
@@ -57,7 +57,7 @@ def check():
         h1="Longevity Insight: dein Longevity-Check in Stuttgart",
         lead="Wissen, wo du stehst. Der Longevity Insight misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
         preis_html=price("longevity_check"),
-        enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor: Entzündung (hsCRP), HbA1c, ApoB, Lp(a), Vitamin D, B12, Ferritin, Omega-3-Index",
+        enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor mit UMI Zellprofil, rund 45 Werte: UMI Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index",
                    "Nervensystem-Messung (HRV)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
         ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und HRV", " am selben Termin, nüchtern."),
                 ("Auswertung", " nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
@@ -65,8 +65,8 @@ def check():
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend.</div>
-<div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity Insight</h3>{liste(LAB_LONGEVITY)}</div>
-<div class="box" style="margin-top:16px"><h3>Longevity Insight Plus</h3><p>Zusätzlich Mitochondrien, Q10 und Glutathion, voller Mikronährstoffstatus, und Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Voraussichtlich {price('longevity_check_plus')}.</p></div>
+<div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity Insight (UMI Zellprofil)</h3>{liste(LAB_LONGEVITY)}<p class="small muted" style="margin:8px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte. {a('labordiagnostik/#laborprofile', 'Alle UMI Laborprofile')}</p></div>
+<div class="box" style="margin-top:16px"><h3>Longevity Insight Plus (UMI Zellprofil Plus)</h3><p>Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Voraussichtlich {price('longevity_check_plus', 'ca.')}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),
@@ -276,13 +276,13 @@ def preise():
         ("longevity/supplement-analyse/", "Nährstoff-Kompass", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price("supplement_analyse")),
         ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
         ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
-        ("longevity/regenerationskuren/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "")),
+        ("longevity/regenerationskuren/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "ca.")),
         ("longevity/regenerationskuren/", "Oxyvenierung", "12 Sitzungen", price("kur_oxyvenierung")),
         ("longevity/regenerationskuren/", "Farblaser", "12 Sitzungen", price("kur_farblaser")),
         ("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen", price("apherese_programm", "")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung", price("apherese_sitzung", "")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "ca.")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen", price("apherese_programm", "ca.")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung", price("apherese_sitzung", "ca.")),
     ]
     tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
     return f"""{hero('UMI Longevity', 'Preise auf einen Blick',

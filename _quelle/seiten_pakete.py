@@ -1,6 +1,7 @@
 """Paketübersicht nach CoCos Tabelle „Pakete Uebersicht“ (Stand 29.11.2026). Ansprache: Sie.
 Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
 from rahmen import Page, a, book, tel, price
+import config as C
 from bausteine import hero, liste, gutschein_hinweis
 
 GKHT = "Ganzkörperhyperthermie"
@@ -12,12 +13,24 @@ LAB_CHECK_PLUS = ["Großes Blutbild", "Nieren- und Leberwerte", "Natrium, Kalium
 LAB_VITAL_DAZU = ["Lipoprotein(a)", "Vitamine B1, B2, B6, B12 und Folsäure", "Omega-3-Index", "Selen, Zink, Kupfer, Mangan",
                   "Malondialdehyd (MDA) und oxidiertes LDL", "Transferrinsättigung"]
 LAB_VITAL = ["alle Werte aus dem UMI Kernprofil"] + LAB_VITAL_DAZU
-LAB_LONGEVITY = ["Großes Blutbild", "Nieren- und Leberwerte", "Cholesterin, HDL, LDL, Triglyceride", "HbA1c (Langzeitzucker) und HOMA-Index",
-                 "hs-CRP und Interleukin-6", "Ferritin", "Mitochondrienfunktion", "Coenzym Q10", "Glutathion (oxidiert und reduziert)",
-                 "Nitrotyrosin", "Lipidperoxidation und oxidiertes LDL"]
+LAB_ZELL_DAZU = ["HOMA-Index (Insulinresistenz)", "Mitochondrienfunktion", "Coenzym Q10", "Glutathion (oxidiert und reduziert)",
+                 "Interleukin-6", "Nitrotyrosin", "Lipidperoxidation und oxidiertes LDL"]
+LAB_LONGEVITY = ["alle Werte aus dem UMI Kernprofil"] + LAB_ZELL_DAZU
+LAB_ZELL_PLUS = ["alle Werte aus dem UMI Zellprofil", "Schwermetalle"]
 S = '<sup class="stern">*</sup>'
-INDIVIDUELL = ('<div class="hint" style="margin-top:20px"><p><b>Unsere Pakete sind Vorschläge.</b> Wir haben Zugriff auf rund 500 Laborwerte. '
-               'Wenn es medizinisch sinnvoll ist oder Sie es wünschen, passen wir den Umfang individuell an. Das besprechen wir mit Ihnen vorab.</p></div>')
+INDIVIDUELL = ('<div class="hint" style="margin-top:20px"><p><b>Unsere Pakete sind Vorschläge.</b> Uns stehen rund 500 Laborwerte zur Verfügung. '
+               'In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.</p></div>')
+GOAE = ('<p class="small muted" style="margin-top:16px">Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, '
+        'der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p>')
+LABOR_500 = '<p class="small muted" style="margin:10px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.</p>'
+# Laborprofil je Paket (Numbers „UMI Laborprofile“, CoCo 07.12.2026)
+PROFIL = {
+    "UMI Kompass Plus": "UMI Kernprofil · rund 35 Werte", "UMI Kompass Vital": "UMI Vitalprofil · rund 50 Werte",
+    "UMI Neustart": "UMI Vitalprofil · rund 50 Werte", "Longevity Insight": "UMI Zellprofil · rund 45 Werte",
+    "Longevity Insight Plus": "UMI Zellprofil Plus", "Longevity Aufbruch": "UMI Zellprofil Plus", "Longevity 365": "UMI Zellprofil Plus, 2×",
+    "Nährstoff-Kompass": "UMI Fokus Mikronährstoffe", "Energie-Kompass": "UMI Fokus Energie", "Stress-Neustart": "UMI Fokus Stress",
+    "Darm-Balance": "UMI Fokus Darm", "Umwelt-Kompass": "UMI Fokus Umwelt",
+}
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 
@@ -43,12 +56,13 @@ GRUPPEN = [
     ("behandlung", "Analyse und Behandlung",
      "Pakete, die Diagnostik, Gespräch und eine Reihe von Behandlungsterminen in einem festen Ablauf bündeln.", [
         ("UMI Neustart", "paket_gesundheits_reset", "Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.",
-         ["Ärztliches Gespräch", HRV, "Labordiagnostik", "Blutgasanalyse (BGA)" + S, "Befundbesprechung",
+         ["Ärztliches Gespräch", HRV, "Labordiagnostik: UMI Vitalprofil", "Blutgasanalyse (BGA)" + S, "Befundbesprechung",
           f"{GKHT}, 6 Sitzungen", "Oxyvenierung, 12 Sitzungen", "Farblaser, 12 Sitzungen"], "medizin/regenerationskuren/", "Mehr zu den Behandlungen",
          LAB_VITAL),
         ("Darm-Balance", "paket_darm_reset", "Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.",
          ["Ärztliches Gespräch", "Mikrobiom-Analyse", "Histamin im Stuhl", "Befundbesprechung",
-          "Empfehlung zu Nahrungsergänzung je nach Befund", "1 Darmgesundheit-Infusion nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung", []),
+          "Empfehlung zu Nahrungsergänzung je nach Befund", "1 Darmgesundheit-Infusion nach ärztlicher Empfehlung"], "darmgesundheit/", "Mehr zu Darm und Verdauung",
+         ["Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)", "Endotoxin-Index", "Calprotectin", "Alpha-1-Antitrypsin", "Histamin im Stuhl"]),
         ("Stress-Neustart", "paket_stress", "Stress und Erschöpfung verstehen.",
          ["Ärztliches Gespräch", "Neurostress-Profil", "Diagnostik der Mikronährstoffe", HRV, "Befundbesprechung", "1 Infusion mit Mitochondrien-Rezeptur"],
          None, None,
@@ -73,12 +87,12 @@ GRUPPEN = [
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
         ("Longevity Insight", "longevity_check", "Longevity-Check mit UMI Zellprofil. Der Einstieg in UMI Longevity.",
-         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Befundbesprechung"], "longevity/check/", "Zum Longevity Insight",
+         ["Ärztliches Gespräch", "Labordiagnostik: UMI Zellprofil", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Befundbesprechung"], "longevity/check/", "Zum Longevity Insight",
          LAB_LONGEVITY),
         ("Longevity Insight Plus", "longevity_check_plus", "Longevity-Check mit UMI Zellprofil Plus.",
-         ["Alles aus dem Longevity Insight", "Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle",
+         ["Alles aus dem Longevity Insight", "Labordiagnostik: UMI Zellprofil Plus, zusätzlich Schwermetalle",
           "auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis"], "longevity/check/", "Zum Longevity Insight",
-         ["alle Werte aus dem Longevity Insight", "Mitochondrien, Q10 und Glutathion", "voller Mikronährstoffstatus", "Schwermetalle"]),
+         LAB_ZELL_PLUS),
         ("Nährstoff-Kompass", "supplement_analyse", "Supplement-Analyse: Mikronährstoffe gezielt statt nach Gefühl.",
          ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der bereits eingenommenen Präparate", "Befundbesprechung",
           "Schriftlicher Plan"], "longevity/supplement-analyse/", "Zum Nährstoff-Kompass",
@@ -86,10 +100,26 @@ GRUPPEN = [
         ("Longevity Aufbruch", "paket_longevity_package", "Insight Plus mit Infusion und Hyperthermie.",
          ["Alles aus dem Longevity Insight Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten.",
-         ["Alles aus dem Longevity Insight Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "weitere Apherese nach ärztlicher Empfehlung"],
+         ["Alles aus dem Longevity Insight Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
          None, None, []),
     ]),
 ]
+
+
+def _nb(t):
+    return t.replace(" €", "&nbsp;€")
+
+
+def preis_html(name, key):
+    """Preis einer Paketkarte. Neues Modell (nach Freigabe): Leistungen und Labor getrennt, beides ca."""
+    if C.PREISMODELL_NEU and name in C.PAKET_PREISE_NEU:
+        lei, lab = C.PAKET_PREISE_NEU[name]
+        z = f'<span class="preis-zeile"><span>Leistungen</span><b>ca.&nbsp;{_nb(lei)}</b></span>'
+        if lab:
+            lab = lab if lab.startswith("ab") else "ca.&nbsp;" + lab
+            z += f'<span class="preis-zeile"><span>Labor</span><b>{_nb(lab)}</b></span>'
+        return f'<span class="preis-split">{z}</span>'
+    return _preis(key)
 
 
 def _preis(key):
@@ -101,28 +131,45 @@ def _preis(key):
 
 
 def _karte(name, key, kurz, inhalte, link, linktext, labor=()):
-    pr = _preis(key)
     li = liste(inhalte) if inhalte else ""
     if labor:
-        li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}</details>'
+        li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}{LABOR_500}</details>'
     more = f'<p style="margin-top:auto;padding-top:10px">{a(link, linktext + " →")}</p>' if link else ""
-    return f'<div class="card"><h3>{name}</h3><p>{kurz}</p>{li}<p class="price">{pr}</p>{more}</div>'
+    tag = f'<span class="tag">{PROFIL[name]}</span>' if name in PROFIL else ""
+    return f'<div class="card">{tag}<h3>{name}</h3><p>{kurz}</p>{li}<p class="price">{preis_html(name, key)}</p>{more}</div>'
 
 
 def pakete():
     sprung = " · ".join(a(f"pakete/#{k}", t) for k, t, _, _ in GRUPPEN)
     teile = []
+    vorne = {"checks": ("@kompass", "UMI Kompass Start, Plus und Vital", "Weitere Checks"),
+             "longevity": ("@longevity", "Longevity Insight bis Longevity 365", "Gezielt für Nährstoffe"),
+             "apherese": ("@inus", "INUSpherese, INUSpherese + und ++", "H.E.L.P.-Apherese")}
     for i, (k, t, intro, items) in enumerate(GRUPPEN):
         bg = ' class="bg-white"' if i % 2 == 0 else ""
+        oben = ""
+        if k in vorne:
+            sch, h3, rest = vorne[k]
+            if sch in TREPPEN:
+                gezeigt = {x[0] for x in TREPPEN[sch]["stufen"]}
+                block = treppe(sch)
+            else:
+                gezeigt = {x[0] for x in STUFEN[sch[1:]]}
+                block = stufen(sch[1:])
+            items = [x for x in items if x[0] not in gezeigt]
+            oben = f'<h3 style="margin-top:24px">{h3}</h3><div style="margin-top:16px">{block}</div>'
+            if items:
+                oben += f'<h3 style="margin-top:40px">{rest}</h3>'
         karten = "".join(_karte(*x) for x in items)
+        grid = f'<div class="grid g3" style="margin-top:24px">{karten}</div>' if karten else ""
         teile.append(f"""<section{bg} id="{k}"><div class="wrap"><h2>{t}</h2><p class="muted" style="max-width:720px">{intro}</p>
-<div class="grid g3" style="margin-top:24px">{karten}</div>{FUSSNOTE if S in karten else ""}</div></section>""")
+{oben}{grid}{FUSSNOTE if S in karten + oben else ""}</div></section>""")
     return f"""{hero('Pakete · UMI Stuttgart', 'Unsere Pakete im Überblick',
     'Von UMI Kompass Start bis Longevity 365: In unseren Paketen sind Gespräch, Diagnostik und Behandlung zu einem festen Ablauf gebündelt. Welches Paket zu Ihnen passt, besprechen wir gern mit Ihnen.',
     book('Termin buchen') + tel('btn ghost', 'Anrufen'))}
 <section class="tight"><div class="wrap"><p>{sprung}</p></div></section>
 {''.join(teile)}
-<section class="tight"><div class="wrap"><div class="note"><b>Zu den Preisen:</b> Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Die genannten Preise sind voraussichtliche Beträge. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. {a('kosten/', 'Mehr zu Kosten und Erstattung')}</div></div></section>
+<section class="tight"><div class="wrap">{INDIVIDUELL}<div class="note" style="margin-top:16px"><b>Zu den Preisen:</b> Alle Preise sind Circa-Preise. Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir immer getrennt aus. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. {a('kosten/', 'Mehr zu Kosten und Erstattung')}</div></div></section>
 {gutschein_hinweis()}"""
 
 
@@ -132,38 +179,38 @@ def _alle():
 
 def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
     """Abschnitt mit Paketkarten für eine Themenseite."""
-    if namen and namen[0] == "@kompass":
-        inhalt = kompass_treppe()
-        i = f'<p class="muted" style="max-width:720px">{intro or "Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil."}</p>'
+    if namen and namen[0] in TREPPEN:
+        inhalt = treppe(namen[0])
+        i = f'<p class="muted" style="max-width:720px">{intro or TREPPEN[namen[0]]["intro"]}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE}{INDIVIDUELL}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE}{INDIVIDUELL}{GOAE}</div></section>"""
     if namen and namen[0].startswith("@"):
         inhalt = stufen(namen[0][1:])
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}{INDIVIDUELL}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE if S in inhalt else ""}{INDIVIDUELL}{GOAE}</div></section>"""
     alle = _alle()
     karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:6]) + (alle[n][6],))) for n in namen)
     g = "g3" if len(namen) >= 3 else "g2"
     i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
     return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div class="grid {g}" style="margin-top:24px">{karten}</div>
-{FUSSNOTE if S in karten else ""}{INDIVIDUELL}<p class="small muted" style="margin-top:16px">Voraussichtliche Kosten nach GOÄ. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section>"""
+{FUSSNOTE if S in karten else ""}{INDIVIDUELL}{GOAE}</div></section>"""
 
 
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.
 AUF_SEITEN = {
     "internistische-sprechstunde": (["@kompass"], "UMI Kompass: Start, Plus und Vital"),
-    "longevity/check": (["@longevity"], "Longevity Insight und Longevity Insight Plus"),
+    "longevity/check": (["@longevity"], "Longevity Insight bis Longevity 365"),
     "umweltmedizin": (["Umwelt-Kompass"], "Paket zur Umweltmedizin"),
     "darmgesundheit": (["Darm-Balance"], "Paket für Darm und Verdauung"),
     "sub-health-syndrom": (["Stress-Neustart", "Energie-Kompass"], "Pakete bei Stress und Erschöpfung"),
     "inuspherese-zentrum-stuttgart": (["@inus"], "Pakete zur INUSpherese"),
     "medizin/help-apherese": (["H.E.L.P.-Apherese"], "Paket zur H.E.L.P.-Apherese"),
     "medizin/regenerationskuren": (["UMI Neustart"], "Alle drei Kuren in einem Paket"),
-    "longevity": (["Longevity Insight Plus", "Longevity Aufbruch", "Longevity 365"], "Mehr als ein Check"),
+    "longevity": (["@longevity"], "Vom Check bis zur Jahresbegleitung"),
 }
 
 PAGES = []
@@ -190,20 +237,12 @@ STUFEN = {
         ("UMI Kompass Plus", "paket_gesundheitscheck_plus", "Alles aus dem UMI Kompass Start, plus Labordiagnostik.",
          ["Labordiagnostik"], LAB_CHECK_PLUS),
     ],
-    "longevity": [
-        ("Longevity Insight", "longevity_check", "Longevity-Check mit UMI Zellprofil. Der Einstieg in UMI Longevity.",
-         ["Ärztliches Gespräch", "Labordiagnostik", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)",
-          "Befundbesprechung"], LAB_LONGEVITY),
-        ("Longevity Insight Plus", "longevity_check_plus", "Alles aus dem Longevity Insight, deutlich erweitert.",
-         ["Mitochondrien", "Q10 und Glutathion", "Voller Mikronährstoffstatus", "Schwermetalle",
-          "auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis"], []),
-    ],
 }
 
 
 def _stufe_kopf(name, key, kurz):
     return (f'<div class="stufe-kopf"><div><h3>{name}</h3><p class="small muted" style="margin:0">{kurz}</p></div>'
-            f'<p class="stufe-preis">{price(key)}</p></div>')
+            f'<p class="stufe-preis">{preis_html(name, key)}</p></div>')
 
 
 def _stufe_inhalt(items, labor):
@@ -233,33 +272,133 @@ def stufen(key):
 
 
 
-# ------------------------------------------------------------ UMI Kompass als Treppe mit Vergleichstabelle (CoCo 07.12.2026)
-KOMPASS = [
-    ("UMI Kompass Start", "paket_gesundheitscheck", "Stufe 1", "ohne Labor", "Gesundheitscheck mit Arztgespräch und VNS-Analyse."),
-    ("UMI Kompass Plus", "paket_gesundheitscheck_plus", "Stufe 2", "rund 35 Laborwerte", "Gesundheitscheck mit UMI Kernprofil."),
-    ("UMI Kompass Vital", "anfrage", "Stufe 3", "rund 50 Laborwerte", "Gesundheitscheck mit UMI Vitalprofil."),
-]
-KOMPASS_VERGLEICH = [
-    ("Ärztliches Gespräch", (1, 1, 1)),
-    (HRV, (1, 1, 1)),
-    ("Blutgasanalyse (BGA)" + S, (1, 1, 1)),
-    ("Befundbesprechung", (1, 1, 1)),
-    ("UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin", (0, 1, 1)),
-    ("UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung", (0, 0, 1)),
-]
+# ------------------------------------------------------------ Pakete als Treppe mit Vergleichstabelle (CoCo 07.12.2026)
+# Stufe: (Name, Preis-Schlüssel, Stufenlabel, Laborzeile, Kurztext). Vergleich: (Text, je Stufe 1 = ✓, 0 = –, Zahl = Anzahl)
+TREPPEN = {
+    "@kompass": {
+        "intro": "Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.",
+        "stufen": [
+            ("UMI Kompass Start", "paket_gesundheitscheck", "Stufe 1", "ohne Labor", "Gesundheitscheck mit Arztgespräch und VNS-Analyse."),
+            ("UMI Kompass Plus", "paket_gesundheitscheck_plus", "Stufe 2", "rund 35 Laborwerte", "Gesundheitscheck mit UMI Kernprofil."),
+            ("UMI Kompass Vital", "anfrage", "Stufe 3", "rund 50 Laborwerte", "Gesundheitscheck mit UMI Vitalprofil."),
+        ],
+        "vergleich": [
+            ("Ärztliches Gespräch (ca. 60 Minuten)", (1, 1, 1)),
+            (HRV, (1, 1, 1)),
+            ("Blutgasanalyse (BGA)" + S, (1, 1, 1)),
+            ("Befundbesprechung (ca. 30 Minuten)", (1, 1, 1)),
+            ("UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin", (0, 1, 1)),
+            ("UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung", (0, 0, 1)),
+        ],
+        "details": [("UMI Kernprofil", LAB_CHECK_PLUS), ("UMI Vitalprofil, zusätzlich", LAB_VITAL_DAZU)],
+        "kurz": "UMI Kompass ",
+    },
+    "@longevity": {
+        "intro": "Vier Stufen, die aufeinander aufbauen: vom Longevity-Check bis zur Begleitung über ein ganzes Jahr.",
+        "stufen": [
+            ("Longevity Insight", "longevity_check", "Stufe 1", "rund 45 Laborwerte", "Longevity-Check mit UMI Zellprofil."),
+            ("Longevity Insight Plus", "longevity_check_plus", "Stufe 2", "rund 45 Laborwerte + Schwermetalle", "Longevity-Check mit UMI Zellprofil Plus."),
+            ("Longevity Aufbruch", "paket_longevity_package", "Stufe 3", "wie Insight Plus", "Insight Plus mit Infusion und Hyperthermie."),
+            ("Longevity 365", "paket_longevity_jahr", "Stufe 4", "Labor 2× im Jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten."),
+        ],
+        "vergleich": [
+            ("Ärztliches Gespräch (ca. 60 Minuten)", (1, 1, 1, 1)),
+            (HRV, (1, 1, 1, 1)),
+            ("Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", (1, 1, 1, 1)),
+            ("Befundbesprechung (ca. 30 Minuten)", (1, 1, 1, 2)),
+            ("UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index", (1, 1, 1, 2)),
+            ("Schwermetalle (UMI Zellprofil Plus)", (0, 1, 1, 2)),
+            ("Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", (0, 0, 1, 4)),
+            (GKHT, (0, 0, 2, 4)),
+            ("INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)", (0, 0, 0, 5)),
+            ("H.E.L.P.-Apherese" + S, (0, 0, 0, 3)),
+        ],
+        "details": [("UMI Zellprofil", LAB_LONGEVITY), ("UMI Zellprofil Plus, zusätzlich", ["Schwermetalle"])],
+        "kurz": "Longevity ",
+        "fuss": "Zahlen in der Tabelle: Anzahl im Paket. Beim Insight Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.",
+    },
+}
+
+
+def treppe(schluessel):
+    t = TREPPEN[schluessel]
+    st = t["stufen"]
+    karten = ""
+    for i, (name, k, stufe, labor, kurz) in enumerate(st):
+        karten += (f'<div class="treppe-karte t{i + 1}"><span class="treppe-stufe">{stufe}</span><h3>{name}</h3>'
+                   f'<p class="treppe-labor"><b>{labor}</b></p><p class="small muted">{kurz}</p><p class="price">{preis_html(name, k)}</p></div>')
+    kopf = "".join(f"<th>{name.replace(t['kurz'], '')}</th>" for name, *_ in st)
+
+    def zelle(x):
+        if x == 1:
+            return '<td class="ja">✓</td>'
+        if not x:
+            return '<td class="nein">–</td>'
+        return f'<td class="ja">{x}×</td>'
+    zeilen = "".join("<tr><td>" + txt + "</td>" + "".join(zelle(x) for x in xs) + "</tr>" for txt, xs in t["vergleich"])
+    if len(st) < 4:
+        zeilen += "<tr><td><b>Labor</b></td>" + "".join(f"<td><b>{l}</b></td>" for _, _, _, l, _ in st) + "</tr>"
+    det = "".join(f'<p class="small" style="margin:8px 0 4px"><b>{h}</b></p>{liste(w)}' for h, w in t["details"])
+    fuss = f'<p class="small muted" style="margin:8px 0 0">{t["fuss"]}</p>' if t.get("fuss") else ""
+    tabelle = (f'<div class="treppe-tabelle n{len(st)}"><table><thead><tr><th>Im Paket enthalten</th>{kopf}</tr></thead><tbody>{zeilen}</tbody></table></div>{fuss}'
+               f'<details class="labor" style="margin-top:12px"><summary>Alle Laborwerte im Detail</summary>{det}{LABOR_500}</details>')
+    return f'<div class="treppe n{len(st)}">{karten}</div>{tabelle}'
 
 
 def kompass_treppe():
-    karten = ""
-    for i, (n, k, stufe, labor, kurz) in enumerate(KOMPASS):
-        karten += (f'<div class="treppe-karte t{i + 1}"><span class="treppe-stufe">{stufe}</span><h3>{n}</h3>'
-                   f'<p class="treppe-labor"><b>{labor}</b></p><p class="small muted">{kurz}</p><p class="price">{_preis(k)}</p></div>')
-    kopf = "".join(f"<th>{n.replace('UMI Kompass ', '')}</th>" for n, *_ in KOMPASS)
-    zeilen = "".join("<tr><td>" + t + "</td>" + "".join(
-        '<td class="ja">✓</td>' if x else '<td class="nein">–</td>' for x in xs) + "</tr>" for t, xs in KOMPASS_VERGLEICH)
-    zeilen += "<tr><td><b>Laborwerte</b></td>" + "".join(f"<td><b>{l}</b></td>" for _, _, _, l, _ in KOMPASS) + "</tr>"
-    tabelle = (f'<div class="treppe-tabelle"><table><thead><tr><th>Im Paket enthalten</th>{kopf}</tr></thead><tbody>{zeilen}</tbody></table></div>'
-               f'<details class="labor" style="margin-top:12px"><summary>Alle Werte im Detail</summary>'
-               f'<p class="small" style="margin:8px 0 4px"><b>UMI Kernprofil</b></p>{liste(LAB_CHECK_PLUS)}'
-               f'<p class="small" style="margin:8px 0 4px"><b>UMI Vitalprofil, zusätzlich</b></p>{liste(LAB_VITAL_DAZU)}</details>')
-    return f'<div class="treppe">{karten}</div>{tabelle}'
+    return treppe("@kompass")
+
+
+# ------------------------------------------------------------ UMI Laborprofile (Numbers „UMI Laborprofile“, CoCo 07.12.2026)
+LAB_KERN_DETAIL = ["Großes Blutbild", "Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure", "Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE",
+                   "Natrium, Kalium, Calcium, Magnesium", "Vitamin D (25-OH)", "Cholesterin, HDL, LDL, Triglyceride", "HbA1c (Langzeitzucker)",
+                   "hs-CRP (stille Entzündung)", "Ferritin (Eisenspeicher)"]
+FOKUS = [
+    ("UMI Fokus Mikronährstoffe", "Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.",
+     ["Natrium, Kalium, Calcium, Magnesium", "Vitamin D, B1, B2, B6, Folsäure, B12", "Omega-3-Index", "Aminosäureprofil"],
+     "Nährstoff-Kompass", "longevity/supplement-analyse/"),
+    ("UMI Fokus Energie", "Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.",
+     ["Mineralstoffe, Vitamin D und B-Vitamine", "Omega-3-Index", "Mitochondrienfunktion und Coenzym Q10", "Schilddrüse: TSH, fT3, fT4",
+      "Neurostress-Profil (Speichel und Urin)"], "Energie-Kompass", "energie-check/"),
+    ("UMI Fokus Stress", "Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.",
+     ["Mitochondrienfunktion und Coenzym Q10", "Schilddrüse: TSH, fT3, fT4", "Glutathion (oxidiert und reduziert)", "hs-CRP, Interleukin-6, Nitrotyrosin",
+      "Neurostress-Profil (Speichel und Urin)"], "Stress-Neustart", "sub-health-syndrom/#pakete"),
+    ("UMI Fokus Darm", "Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.",
+     ["Mikrobiom-Analyse mit Sequenzierung", "Endotoxin-Index", "Calprotectin", "Alpha-1-Antitrypsin", "Histamin im Stuhl"], "Darm-Balance", "darmgesundheit/#pakete"),
+    ("UMI Fokus Umwelt", "Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.",
+     ["Schwermetalle in Vollblut oder Urin", "Schimmel", "Mikroplastik", "Umfang je nach Fragestellung"], "Umwelt-Kompass", "umweltmedizin/#pakete"),
+]
+
+
+def _profil(tag, name, anzahl, nutzen, werte, pakete, cls=""):
+    det = f'<details class="labor"><summary>Werte im Detail</summary>{liste(werte)}</details>'
+    pk = f'<p class="small" style="margin:auto 0 0;padding-top:10px">Enthalten in: {pakete}</p>' if pakete else ""
+    anz = f'<p class="treppe-labor" style="margin:0"><b>{anzahl}</b></p>' if anzahl else ""
+    return f'<div class="profil {cls}"><span class="treppe-stufe">{tag}</span><h3>{name}</h3>{anz}<p class="small">{nutzen}</p>{det}{pk}</div>'
+
+
+def laborprofile_html():
+    kern = _profil("Stufe 1 · Grundlage für beide Linien", "UMI Kernprofil", "rund 35 Laborwerte",
+                   "Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.",
+                   LAB_KERN_DETAIL, a("internistische-sprechstunde/#pakete", "UMI Kompass Plus"), "p1")
+    vital = _profil("Stufe 2 · UMI Medizin", "UMI Vitalprofil", "rund 50 Laborwerte",
+                    "Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.",
+                    ["alle Werte aus dem UMI Kernprofil"] + LAB_VITAL_DAZU,
+                    a("internistische-sprechstunde/#pakete", "UMI Kompass Vital") + ", " + a("medizin/regenerationskuren/#pakete", "UMI Neustart"), "p2")
+    zell = _profil("Stufe 2 · UMI Longevity", "UMI Zellprofil", "rund 45 Laborwerte",
+                   "Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.",
+                   LAB_LONGEVITY, a("longevity/check/", "Longevity Insight"), "p2")
+    zplus = _profil("Stufe 3 · UMI Longevity", "UMI Zellprofil Plus", "rund 45 Laborwerte + Schwermetalle",
+                    "Ergänzt die Zellebene um die Belastung mit Schwermetallen.", LAB_ZELL_PLUS,
+                    a("longevity/check/#pakete", "Longevity Insight Plus, Aufbruch und 365"), "p3")
+    fokus = "".join(_profil("Fokusprofil", n, "", nu, w, a(l, pk), "pf") for n, nu, w, pk, l in FOKUS)
+    return f"""<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">UMI Laborprofile</span><h2>Unsere Laborprofile: bewährte Zusammenstellungen</h2>
+<p class="muted" style="max-width:760px">Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.</p>
+<div class="hint" style="margin-top:16px"><p><b>Rund 500 Laborwerte verfügbar.</b> Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.</p></div>
+<div class="profil-baum" style="margin-top:24px">{kern}
+<div class="profil-aeste"><div class="profil-ast"><span class="profil-linie">UMI Medizin</span>{vital}</div>
+<div class="profil-ast"><span class="profil-linie">UMI Longevity</span>{zell}<span class="profil-pfeil">↓ zusätzlich Schwermetalle</span>{zplus}</div></div></div>
+<h3 style="margin-top:40px">Fokusprofile</h3>
+<div class="grid g3" style="margin-top:16px">{fokus}</div>
+<p class="small muted" style="margin-top:16px">Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.</p>
+</div></section>"""

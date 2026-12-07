@@ -2,6 +2,7 @@
 from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
+from seiten_pakete import laborprofile_html
 import config as C
 
 MED = [("medizin/", "UMI Medizin")]
@@ -37,7 +38,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "ca.")),
         ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
@@ -49,7 +50,8 @@ def medizin():
 <p class="lead">In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.</p>
 <div class="grid g3" style="margin-top:28px">{sp}</div></div></section>
 <section><div class="wrap"><span class="eyebrow">Pakete</span><h2>Klare Abläufe, voraussichtliche Kosten vorab</h2>
-<div class="grid g3" style="margin-top:28px">{pk}</div></div></section>
+<div class="grid g3" style="margin-top:28px">{pk}</div>
+<p class="small muted" style="margin-top:16px">Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.</p></div></section>
 <section class="bg-white" id="therapien"><div class="wrap">
 <span class="eyebrow">Therapien</span><h2>Was wir in der Praxis anbieten</h2>
 <p class="lead">Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.</p>
@@ -370,7 +372,7 @@ def apherese():
     'Auf Wunsch Analyse des Eluats in einem externen Labor, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang',
     'Nachgespräch',
 ])}
-<table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', '')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', '')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', '')}</td></tr></table>
+<table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr></table>
 <p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('#pakete', 'INUSpherese-Pakete')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
 </div></div>
@@ -491,7 +493,7 @@ def kuren_html(du=False):
     def zusatz(k):
         if k == "kur_hyperthermie":
             return "zzgl. einmalig 30&nbsp;€ Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."
-        return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
+        return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "ca.")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
     return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p></div>' for n, s, k, d in KUREN)
 
 
@@ -613,15 +615,17 @@ def diagnostik():
     html = ""
     for i, (anchor, h, items) in enumerate(blocks):
         cards = "".join(f'<div class="card"><h3>{n}</h3><p class="small">{d}</p></div>' for n, d in items)
-        html += f'<section class="{"bg-white" if i % 2 == 0 else ""}" id="{anchor}"><div class="wrap"><h2>{h}</h2><div class="grid g3" style="margin-top:20px">{cards}</div></div></section>'
+        html += f'<section class="{"bg-white" if i % 2 == 1 else ""}" id="{anchor}"><div class="wrap"><h2>{h}</h2><div class="grid g3" style="margin-top:20px">{cards}</div></div></section>'
     fh, fld = faq([
-        ("Kann ich einzelne Laborwerte bestellen?", "In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Feste Pakete sind UMI Kompass Start, Plus und Vital, der Energie-Kompass und bei UMI Longevity der Longevity Insight."),
-        ("Wer rechnet das Labor ab?", "Häufig rechnet das Fachlabor direkt mit Ihnen ab. Das sagen wir Ihnen vorab, auf Wunsch auch im Kostenvoranschlag."),
+        ("Kann ich einzelne Laborwerte bestellen?", "Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft."),
+        ("Was kostet das Labor?", "Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet."),
+        ("Wer rechnet das Labor ab?", "Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
     'Mehr als der Routine-Check: Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.',
     book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Kompass', 'btn ghost'), 'med')}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Individuell statt von der Stange:</b> Wir haben Zugriff auf rund 500 Laborwerte. Die Bausteine unten und unsere Pakete sind Vorschläge. Wenn es medizinisch sinnvoll ist oder Sie es wünschen, stellen wir Ihre Diagnostik individuell zusammen.</p></div></div></section>
+{laborprofile_html()}
+<section class="tight"><div class="wrap"><h2 style="margin:0">Alle Laborbausteine</h2><p class="muted" style="max-width:760px;margin-bottom:0">Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.</p></div></section>
 {html}{fh}"""
     return body, [fld]
 

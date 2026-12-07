@@ -174,7 +174,7 @@ DROPDOWNS = {
         ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
     ],
     "diagnostik": [
-        ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
+        ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
         ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "UMI Kompass Start"), ("energie-check/", "Energie-Kompass"),
                                ("longevity/check/", "Longevity Insight"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
