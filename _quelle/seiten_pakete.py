@@ -19,7 +19,7 @@ S = '<sup class="stern">*</sup>'
 INDIVIDUELL = ('<div class="hint" style="margin-top:20px"><p><b>Unsere Pakete sind Vorschläge.</b> Wir haben Zugriff auf rund 500 Laborwerte. '
                'Wenn es medizinisch sinnvoll ist oder Sie es wünschen, passen wir den Umfang individuell an. Das besprechen wir mit Ihnen vorab.</p></div>')
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
-INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex" + S
+INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext, [Laborwerte])])
 GRUPPEN = [
@@ -59,16 +59,16 @@ GRUPPEN = [
      "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
         ("INUSpherese", "apherese_programm", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.",
          ["Aufklärungsgespräch vorab, 185&nbsp;€ (zusätzlich)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
-          "Folgekontrolle", "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
+          "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.",
          ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
         ("INUSpherese ++", "paket_inus_plus_plus", "Mit einer zweiten Runde nach sechs Wochen.",
-         ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen" + S, f"2 Sitzungen {GKHT}",
-          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"],
+         ["Alles aus dem Paket INUSpherese, mit 2 Begleitinfusionen", f"2 Sitzungen {GKHT}",
+          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"],
          "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("H.E.L.P.-Apherese", "ab2027", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
-         ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "Begleitende Infusion mit Vitamin C und Glutathion" + S, "Dunkelfeldmikroskopie vorher und nachher" + S,
-          "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle"], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
+         ["Beratungsgespräch", "3 Sitzungen H.E.L.P.-Apherese", "3 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Sitzung", "Dunkelfeldmikroskopie vorher und nachher" + S,
+          "Blutgasanalyse (BGA) vorher und nachher" + S], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
@@ -86,7 +86,7 @@ GRUPPEN = [
         ("Longevity Aufbruch", "paket_longevity_package", "Insight Plus mit Infusion und Hyperthermie.",
          ["Alles aus dem Longevity Insight Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten.",
-         ["Alles aus dem Longevity Insight Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese" + S, "weitere Apherese nach ärztlicher Empfehlung"],
+         ["Alles aus dem Longevity Insight Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "weitere Apherese nach ärztlicher Empfehlung"],
          None, None, []),
     ]),
 ]
@@ -176,13 +176,13 @@ STUFEN = {
     "inus": [
         ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.",
          ["Aufklärungsgespräch vorab, 185&nbsp;€ (zusätzlich)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
-          "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle",
+          "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], []),
         ("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.",
          [f"1 Sitzung {GKHT}"], []),
         ("INUSpherese ++", "paket_inus_plus_plus", "Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.",
          [f"1 weitere Sitzung {GKHT} (insgesamt 2)",
-          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion{S} und 1 {GKHT}"], []),
+          f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"], []),
     ],
     "check": [
         ("UMI Kompass Start", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",

@@ -37,7 +37,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Folgekontrolle. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
         ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
@@ -366,11 +366,10 @@ def apherese():
     'Ausführliche Anamnese vor dem ersten Termin',
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
-    'Begleitende Infusionen, wenn ärztlich sinnvoll oder auf Wunsch<sup>*</sup>',
+    'Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten',
     'Auf Wunsch Analyse des Eluats in einem externen Labor, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang',
     'Nachgespräch',
 ])}
-<p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
 <table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', '')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', '')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', '')}</td></tr></table>
 <p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('#pakete', 'INUSpherese-Pakete')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
