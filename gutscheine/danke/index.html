@@ -303,7 +303,7 @@ window.addEventListener('beforeprint',gkRender);window.addEventListener('resize'
 document.addEventListener('DOMContentLoaded',function(){
  // Gekaufter Gutschein: Wert aus ?wert= (Stripe-Weiterleitung) oder aus dem Klick auf unserer Gutscheinseite bzw. der Seite „Wunschbetrag“
  var info={};try{info=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(info.t&&Date.now()-info.t>864e5)info={};}catch(e){}
- var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
+ var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;if(w==='wunsch')w='500';var m=q.get('motiv')||info.m;
  var bIn=gk$('gk-betrag');
  if(m==='longevity'){var r=document.querySelector('#gk-form input[name=motiv][value=longevity]');if(r)r.checked=true;}
  if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=50)?gkZahl(info.b).toLocaleString('de-DE'):'';}

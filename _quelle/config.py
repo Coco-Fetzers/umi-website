@@ -65,7 +65,7 @@ GUTSCHEIN_LINKS = {
     "150": "https://buy.stripe.com/test_eVq00ielbfCUex612s6kg00",
     "300": "https://buy.stripe.com/test_aFa14m2Ct3Uc88I3aA6kg01",
     "450": "https://buy.stripe.com/test_9B67sK5OF3Uc4WwfXm6kg02",
-    "500": "https://buy.stripe.com/test_6oUdR86SJ9ewdt2fXm6kg03",  # Wunschbetrag, mind. 50 € (Stripe-Mindestbetrag anpassen!)
+    "500": "https://buy.stripe.com/test_4gM4gy90R2Q89cMaD26kg04",  # Wunschbetrag, mind. 50 € (Stripe-Mindestbetrag anpassen!)
 }
 GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
 
