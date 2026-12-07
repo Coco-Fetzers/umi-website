@@ -77,7 +77,7 @@ def a(target, text, cls=None, extra=""):
     return f'<a href="{href}"{c}{ext}{extra}>{text}</a>'
 
 
-def price(key, prefix="ab"):
+def price(key, prefix="ca."):
     """Preis aus config.PREISE. Fehlt er, erscheint ein gut sichtbarer Platzhalter."""
     v = C.PREISE.get(key)
     if v is None:

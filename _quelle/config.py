@@ -74,8 +74,8 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 # z. B. "449 €" oder "ca. 1.900 €".
 # ------------------------------------------------------------ Neues Preismodell (Numbers „Pakete Uebersicht“, CoCo final 07.12.2026)
 # Paket -> (Gesamtpreis ca., davon Labor ca.). Anzeige: Gesamtpreis, darunter „(davon Labor ca. …)“ (CoCo 07.12.2026).
-# NICHT FREIGEGEBEN: erst nach CoCos Freigabe PREISMODELL_NEU = True setzen.
-PREISMODELL_NEU = False
+# Auf der Vorschau eingeschaltet am 07.12.2026 (CoCo: „Willst du das auf der Website alles anpassen?“).
+PREISMODELL_NEU = True
 PAKET_PREISE_NEU = {
     "UMI Kompass Start": ("335 €", None),
     "UMI Kompass Plus": ("471 €", "136 €"),
@@ -102,7 +102,7 @@ PREISE = {
     "apherese_programm": "5.150 €",
     "apherese_sitzung": "2.575 €",
     "help_sitzung": None,
-    "energie_check": "914 €",
+    "energie_check": "913 €",
     "kur_hyperthermie": "350 € je Sitzung",
     "kur_oxyvenierung": "810 €",
     "kur_farblaser": "1.290 €",
@@ -111,28 +111,29 @@ PREISE = {
     "farblaser_sitzung": "105 €",
     "erstgespraech": None,
     # UMI Longevity
-    "longevity_check": "796 €",
+    "longevity_check": "837 €",
     "nad_infusion": "349 €",
     "infusion_ab": "55 €",
     "darm_infusion": "109 €",
-    "supplement_analyse": "561 €",
+    "supplement_analyse": "560 €",
     "pflanzen_60": None,
     "pflanzen_45": None,
     "pflanzen_30": None,
     "apherese_reset": None,
-    "longevity_check_plus": "920 €",
+    "longevity_check_plus": "961 €",
     # Pakete laut "Pakete Uebersicht" (CoCo, 29.11.2026), Preise folgen
     "paket_gesundheitscheck": "335 €",
-    "paket_gesundheitscheck_plus": "522 €",
+    "paket_gesundheitscheck_plus": "471 €",
     "paket_umweltcheck": "225 € zzgl. Labor je nach Fragestellung",
-    "paket_gesundheits_reset": "5.247 €",
-    "paket_darm_reset": None,
+    "paket_gesundheits_reset": "5.196 €",
+    "paket_darm_reset": "556 €",
     "paket_stress": "971 €",
-    "paket_inus_plus": "5.790 €",
-    "paket_inus_plus_plus": "9.065 €",
+    "paket_inus_plus": "5.715 €",
+    "paket_inus_plus_plus": "8.990 €",
     "paket_help": None,
-    "paket_longevity_package": "1.765 €",
-    "paket_longevity_jahr": "16.965 €",
+    "paket_longevity_package": "1.930 €",
+    "paket_gesundheitscheck_vital": "966 €",
+    "paket_longevity_jahr": "17.047 €",
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.
