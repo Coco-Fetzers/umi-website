@@ -302,9 +302,9 @@ def gutscheine():
 <p>Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:</p>
 <table class="price-table"><tr><th>Wert</th><th>zum Beispiel</th></tr>
 <tr><td>150 €</td><td style="white-space:normal;font-weight:400">eine Infusion aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder ein Vorgespräch</td></tr>
-<tr><td>300 €</td><td style="white-space:normal;font-weight:400">die {a('longevity/supplement-analyse/', 'Supplement-Analyse')} oder mehrere Infusionen</td></tr>
-<tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/check/', 'Longevity-Check')}</td></tr>
-<tr><td>ab 500 €</td><td style="white-space:normal;font-weight:400">{a('longevity/nad-infusion/', 'NAD+-Kur')}, {a('energie-check/', 'Energie-Check')} oder {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} oder mehrere Infusionen</td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/check/', 'Longevity Insight')}</td></tr>
+<tr><td>ab 500 €</td><td style="white-space:normal;font-weight:400">{a('longevity/nad-infusion/', 'NAD+-Kur')}, {a('energie-check/', 'Energie-Kompass')} oder {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
@@ -388,7 +388,7 @@ def start():
 <p style="margin:0">Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.</p></div>
 <div>{a('gutscheine/', 'Gutschein wählen', 'btn')}</div></div></div></section>
 
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Immer müde, aber die Werte sind normal?</b> Der Energie-Check schaut genauer hin.</p>{a('energie-check/', 'Zum Energie-Check', 'btn ghost small')}</div></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Immer müde, aber die Werte sind normal?</b> Der Energie-Kompass schaut genauer hin.</p>{a('energie-check/', 'Zum Energie-Kompass', 'btn ghost small')}</div></div></section>
 
 <section class="tight bg-dark" id="umweltgifte"><div class="wrap">
 <span class="eyebrow" style="color:var(--mist)">Umweltmedizin</span>
@@ -490,15 +490,15 @@ def kosten():
 <tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese')}: Aufklärungsgespräch</td><td>{price('inus_aufklaerung', '')}</td></tr>
 <tr><td>INUSpherese: zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', '')}</td></tr>
 <tr><td>INUSpherese: Folgebehandlungen je</td><td>{price('apherese_sitzung', '')}</td></tr>
-<tr><td>{a('energie-check/', 'Energie-Check')}</td><td>{price('energie_check')}</td></tr>
+<tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>
 <tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr></table>
 <table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>
-<tr><td>{a('longevity/check/', 'Longevity-Check')}</td><td>{price('longevity_check')}</td></tr>
+<tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price('longevity_check')}</td></tr>
 <tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
 <tr><td>{a('longevity/infusionen/', 'Infusionsmenü')}, je Infusion inkl. ärztlichem Gespräch</td><td>ab ca. {price('infusion_ab', '')}</td></tr>
-<tr><td>{a('longevity/supplement-analyse/', 'Supplement-Analyse')}</td><td>{price('supplement_analyse')}</td></tr>
+<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price('supplement_analyse')}</td></tr>
 <tr><td>{a('longevity/apherese-reset/', 'Apherese Reset')}</td><td>{price('apherese_reset')}</td></tr></table>
 </div></div></section>
 <section><div class="wrap"><div class="grid g3">
@@ -724,7 +724,7 @@ PAGES = [
          "Bedingungen für Wertgutscheine von UMI Stuttgart: Gültigkeit, Einlösung, Restwert, Übertragbarkeit.",
          gutscheinbedingungen, crumbs=[("gutscheine/", "Gutscheine"), (None, "Bedingungen")]),
     Page("kosten", "Blutwäsche Kosten, GOÄ und Erstattung · UMI Stuttgart",
-         "Was kosten Apherese, Hyperthermie und Longevity-Check? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
+         "Was kosten Apherese, Hyperthermie und Longevity Insight? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
          kosten, crumbs=[(None, "Kosten und Erstattung")]),
     Page("terminvereinbarung", "Termin vereinbaren · UMI Stuttgart",
          f"Termin bei UMI Stuttgart online über Doctolib buchen, telefonisch unter {C.TEL} oder per E-Mail. Vorgespräch bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video.",

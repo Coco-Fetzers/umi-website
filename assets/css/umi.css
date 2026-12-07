@@ -336,3 +336,22 @@ a.card:hover{border-color:var(--accent)}
  .mstufe:before{content:"";position:absolute;left:-22px;top:22px;width:17px;height:17px;border-radius:50%;background:var(--white);border:3px solid var(--euca-deep)}
  .mstufe .stufe-plus{margin:4px 0 0}
 }
+
+/* UMI Kompass als Treppe */
+.treppe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:end}
+.treppe-karte{border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:6px;background:var(--white);border:2px solid var(--slate)}
+.treppe-karte h3{margin:0}.treppe-karte p{margin:0}
+.treppe-karte.t1{min-height:220px}
+.treppe-karte.t2{min-height:270px;background:#F1EADF;border-color:var(--stone)}
+.treppe-karte.t3{min-height:320px;background:#E3E9E2;border-color:var(--euca-deep)}
+.treppe-karte .price{margin-top:auto;font-weight:700}
+.treppe-stufe{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--euca-deep)}
+.treppe-labor{font-size:20px}
+.treppe-tabelle{overflow-x:auto;margin-top:24px}
+.treppe-tabelle table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}
+.treppe-tabelle th,.treppe-tabelle td{padding:10px 12px;border-bottom:1px solid var(--flax);text-align:center}
+.treppe-tabelle th:first-child,.treppe-tabelle td:first-child{text-align:left}
+.treppe-tabelle th{font-size:14px;background:var(--shell)}
+.treppe-tabelle td.ja{color:var(--euca-deep);font-weight:700;font-size:18px}
+.treppe-tabelle td.nein{color:#b9b1a8}
+@media (max-width:760px){.treppe{grid-template-columns:1fr;align-items:stretch}.treppe-karte.t1,.treppe-karte.t2,.treppe-karte.t3{min-height:0}.treppe-tabelle table{min-width:0;font-size:13.5px}.treppe-tabelle th,.treppe-tabelle td{padding:8px 4px}.treppe-tabelle th:not(:first-child),.treppe-tabelle td:not(:first-child){width:15%}}

@@ -12,11 +12,11 @@ MED = [("medizin/", "UMI Medizin")]
 SCHWERPUNKTE = [
     ("ganzheitliche-sprechstunde/", "Ganzheitliche Medizin", "Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen."),
     ("internistische-sprechstunde/", "Innere Medizin", "Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung."),
-    ("sub-health-syndrom/", "Erschöpfung und Energie", "Immer müde, aber die Werte sind normal? Wir schauen genauer hin, bis zum Energie-Check."),
+    ("sub-health-syndrom/", "Erschöpfung und Energie", "Immer müde, aber die Werte sind normal? Wir schauen genauer hin, bis zum Energie-Kompass."),
     ("long-covid-sprechstunde/", "Beschwerden nach Infektionen", "Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung."),
     ("umweltmedizin/", "Umweltmedizin", "Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt."),
     ("darmgesundheit/", "Darm und Verdauung", "Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan."),
-    ("internistische-sprechstunde/#pakete", "Gesundheitscheck", "Zum Kennenlernen: Arztgespräch, Messung des vegetativen Nervensystems und Befundbesprechung. Als Gesundheitscheck + mit Labor."),
+    ("internistische-sprechstunde/#pakete", "UMI Kompass Start", "Zum Kennenlernen: Arztgespräch, Messung des vegetativen Nervensystems und Befundbesprechung. Als UMI Kompass Plus und Vital mit Labor."),
 ]
 
 
@@ -38,7 +38,7 @@ def medizin():
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
         ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Folgekontrolle. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
-        ("energie-check/", "Energie-Check", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
+        ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
     return f"""{hero('UMI Medizin', 'Ursachen finden.',
@@ -153,7 +153,7 @@ def internistisch():
          ("Befundgespräch", " Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.")],
         [("Ersetzt das den Hausarzt?", "Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht."),
          ("Wird die Untersuchung erstattet?", "Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.")],
-        a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Check</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Check →</span>', "card"),
+        a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Kompass</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Kompass →</span>', "card"),
         )
 
 def subhealth():
@@ -162,9 +162,9 @@ def subhealth():
         ["Sie sind seit Monaten müde und erschöpft", "Die Werte beim Hausarzt sind „normal“", "Schlaf und Urlaub bringen keine Erholung mehr",
          "Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen"],
         ABLAUF_STD,
-        [("Was ist der Energie-Check?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit HRV-Messung. Voraussichtlich {price('energie_check')}."),
+        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit HRV-Messung. Voraussichtlich {price('energie_check')}."),
          ("Früher hieß das Sub-Health-Sprechstunde?", "Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.")],
-        a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Check</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Check →</span>', "card"))
+        a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Kompass →</span>', "card"))
 
 
 def infektionen():
@@ -463,8 +463,8 @@ def energie_check():
     return paket(
         termin_url=dtermin("hrv"),
         eyebrow="Paket · UMI Medizin", line="med",
-        h1="Energie-Check: wenn Sie immer müde sind",
-        lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Check schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
+        h1="Energie-Kompass: wenn Sie immer müde sind",
+        lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
         preis_html=price("energie_check"),
         enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien, oxidativer Stress)",
                    "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (HRV)"],
@@ -473,9 +473,9 @@ def energie_check():
         passt=["Sie sind seit Monaten erschöpft", "Ihre Werte beim Hausarzt sind unauffällig", "Sie wollen wissen, woran es liegt"],
         passt_nicht=["Sie haben akute Beschwerden, die rasch abgeklärt werden müssen", "Sie suchen nur eine einzelne Infusion"],
         team=["kafle", "buergler"],
-        faqs=[("Ist der Energie-Check auch für gesunde Menschen?", "Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity-Check richtig."),
+        faqs=[("Ist der Energie-Kompass auch für gesunde Menschen?", "Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Insight richtig."),
               ("Was passiert nach dem Check?", "Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.")],
-        next_step=("Gesund, aber neugierig auf deine Werte?", "longevity/check/", "Zum Longevity-Check"))
+        next_step=("Gesund, aber neugierig auf deine Werte?", "longevity/check/", "Zum Longevity Insight"))
 
 
 KUREN = [
@@ -616,12 +616,12 @@ def diagnostik():
         cards = "".join(f'<div class="card"><h3>{n}</h3><p class="small">{d}</p></div>' for n, d in items)
         html += f'<section class="{"bg-white" if i % 2 == 0 else ""}" id="{anchor}"><div class="wrap"><h2>{h}</h2><div class="grid g3" style="margin-top:20px">{cards}</div></div></section>'
     fh, fld = faq([
-        ("Kann ich einzelne Laborwerte bestellen?", "In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Feste Pakete sind der Energie-Check und bei UMI Longevity der Longevity-Check."),
+        ("Kann ich einzelne Laborwerte bestellen?", "In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Feste Pakete sind UMI Kompass Start, Plus und Vital, der Energie-Kompass und bei UMI Longevity der Longevity Insight."),
         ("Wer rechnet das Labor ab?", "Häufig rechnet das Fachlabor direkt mit Ihnen ab. Das sagen wir Ihnen vorab, auf Wunsch auch im Kostenvoranschlag."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
-    'Mehr als der Routine-Check: Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
-    book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
+    'Mehr als der Routine-Check: Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.',
+    book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Kompass', 'btn ghost'), 'med')}
 <section class="tight"><div class="wrap"><div class="hint"><p><b>Individuell statt von der Stange:</b> Wir haben Zugriff auf rund 500 Laborwerte. Die Bausteine unten und unsere Pakete sind Vorschläge. Wenn es medizinisch sinnvoll ist oder Sie es wünschen, stellen wir Ihre Diagnostik individuell zusammen.</p></div></div></section>
 {html}{fh}"""
     return body, [fld]
@@ -647,7 +647,7 @@ PAGES = [
          "Darm und Verdauung bei UMI Stuttgart: Mikrobiom-Analyse, Tests auf Nahrungsmittelunverträglichkeiten, Darmaufbau mit Plan. Erstgespräch online buchen.",
          darm, line="med", nav="med", crumbs=MED + [(None, "Darm und Verdauung")]),
     Page("sub-health-syndrom", "Ständig müde? Erschöpfung abklären in Stuttgart · UMI",
-         "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Energie-Check bei UMI Stuttgart.",
+         "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Energie-Kompass bei UMI Stuttgart.",
          subhealth, line="med", nav="med", crumbs=MED + [(None, "Erschöpfung und Energie")]),
     Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart",
          "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video.",
@@ -658,9 +658,9 @@ PAGES = [
     Page("medizin/help-apherese", "H.E.L.P.-Apherese in Stuttgart · UMI Medizin",
          "H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.",
          help_apherese, line="med", nav="ther", crumbs=MED + [(None, "H.E.L.P.-Apherese")]),
-    Page("energie-check", "Energie-Check: immer müde? · UMI Stuttgart",
-         "Energie-Check bei UMI Stuttgart: Erschöpfung abklären mit Neurostress, Zellenergie, Mikronährstoffen, HRV und Therapieplan. Termin online buchen.",
-         energie_check, line="med", nav="med", crumbs=MED + [(None, "Energie-Check")]),
+    Page("energie-check", "Energie-Kompass: immer müde? · UMI Stuttgart",
+         "Energie-Kompass bei UMI Stuttgart: Erschöpfung abklären mit Neurostress, Zellenergie, Mikronährstoffen, HRV und Therapieplan. Termin online buchen.",
+         energie_check, line="med", nav="med", crumbs=MED + [(None, "Energie-Kompass")]),
     Page("medizin/regenerationskuren", "Regenerationskuren: Hyperthermie, Oxyvenierung, Farblaser · UMI",
          "Regenerationskuren in Stuttgart: Ganzkörperhyperthermie, Oxyvenierung und Farblaser als Kur mit festem Ablauf und voraussichtlichem Preis.",
          regeneration_med, line="med", nav="med", crumbs=MED + [(None, "Regenerationskuren")]),
