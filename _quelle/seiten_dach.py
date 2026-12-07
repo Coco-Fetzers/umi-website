@@ -7,10 +7,10 @@ GUTSCHEINE_G = [
     ("150 €", "Kleine Gesundheitspause", "Eine Pause nur für dich und deine Gesundheit."),
     ("300 €", "Zeit für deine Gesundheit", "Zeit, in Ruhe auf deine Gesundheit zu schauen."),
     ("450 €", "Gesundheit im Blick", "Wissen, wo du stehst, und was du selbst tun kannst."),
-    ("ab 500 €", "Gesundheit nach Wunsch", "Ein Wert ganz nach deinem Wunsch."),
+    ("Wunschbetrag", "Gesundheit nach Wunsch", "Ein Wert ganz nach deinem Wunsch."),
 ]
 GUTSCHEINE_L = [
-    ("150 €", "Insight"), ("300 €", "Atempause"), ("450 €", "Fokus"), ("ab 500 €", "Aufbruch"),
+    ("150 €", "Insight"), ("300 €", "Atempause"), ("450 €", "Fokus"), ("Wunschbetrag", "Aufbruch"),
 ]
 
 
@@ -20,12 +20,13 @@ def voucher_cards(series="g"):
         amount, name = item[0], item[1]
         line = item[2] if series == "g" else "Ein Geschenk an dein zukünftiges Ich."
         ring = mark("light" if i == 4 else "dach")
-        wert = amount.replace("ab ", "").replace(" €", "")
+        wunsch = amount == "Wunschbetrag"
+        wert = "500" if wunsch else amount.replace(" €", "")
         motiv = "gesundheit" if series == "g" else "longevity"
-        out.append(f"""<div class="voucher-item"><div class="voucher v{i}" role="img" aria-label="Wertgutschein {amount}, {name}">
+        out.append(f"""<div class="voucher-item"><div class="voucher v{i}" role="img" aria-label="Wertgutschein {'Wunschbetrag ab 50 €' if wunsch else amount}, {name}">
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
-<div class="amount">{amount}</div>{ring}</div>
-{shop(f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
+<div class="amount{' wunsch' if wunsch else ''}">{amount}{'<span class="ab">ab 50 €</span>' if wunsch else ''}</div>{ring}</div>
+{shop("Betrag wählen" if wunsch else f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
 
 
@@ -123,11 +124,11 @@ function gkRender(){
  gk$('front').className='card front '+THEME[st];gk$('back').className='card back '+THEME[st];
  gk$('o-claim').textContent=t.claim[a];gk$('o-name').textContent=t[st].name[a];gk$('o-line').textContent=t[st].line[a];
  gk$('o-wert').textContent=b?b.toLocaleString('de-DE'):'';
- var fehlt=!b||(ab&&b<500);bIn.classList.toggle('fehlt',fehlt);
+ var fehlt=!b||(ab&&b<50);bIn.classList.toggle('fehlt',fehlt);
  gk$('o-fuer').textContent=gk$('gk-fuer').value.trim();gk$('o-von').textContent=gk$('gk-von').value.trim();
  var g=gk$('gk-gruss').value.trim();gk$('o-gruss').textContent=g;
  gk$('o-gruss').className='greet'+(g.length>170?' xs':g.length>90?' s':'');
- gk$('o-idee').innerHTML='<b>Eine Idee:</b> '+IDEEN[st][a];
+ gk$('o-idee').innerHTML='<b>Eine Idee:</b> '+IDEEN[ab?(b<150?50:gkStufe(b)):st][a];
  gk$('o-nr').textContent=gk$('gk-nr').value.trim().toUpperCase();
  var d=new Date();gk$('o-datum').textContent=('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear();
  gk$('o-gueltig').textContent='31.12.'+(d.getFullYear()+3);
@@ -141,7 +142,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
  var bIn=gk$('gk-betrag');
  if(m==='longevity'){var r=document.querySelector('#gk-form input[name=motiv][value=longevity]');if(r)r.checked=true;}
- if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=500)?gkZahl(info.b).toLocaleString('de-DE'):'';}
+ if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=50)?gkZahl(info.b).toLocaleString('de-DE'):'';}
  else if(w){bIn.value=w;}
  gk$('gk-form').addEventListener('input',gkRender);gk$('gk-form').addEventListener('change',gkRender);
  gkRender();
@@ -193,7 +194,7 @@ document.addEventListener('DOMContentLoaded',function(){
 
 
 def gutschein_wunschbetrag():
-    """Zwischenschritt für „ab 500 €“: Betrag wählen, merken (für den Ausdruck auf der Danke-Seite), dann zu Stripe."""
+    """Zwischenschritt für den Wunschbetrag (ab 50 €, CoCo 07.12.2026): Betrag wählen, merken (für den Ausdruck auf der Danke-Seite), dann zu Stripe."""
     import json
     url = C.GUTSCHEIN_LINKS.get("500")
     if url and LIVE and "/test_" in url:
@@ -217,10 +218,10 @@ def gutschein_wunschbetrag():
     if url:
         formular = f"""<form id="wb-form" novalidate>
 <p class="wb-motiv" role="radiogroup" aria-label="Motiv"><label><input type="radio" name="motiv" value="gesundheit" checked> Motiv Gesundheit</label><label><input type="radio" name="motiv" value="longevity"> Motiv Longevity</label></p>
-<label for="wb-betrag" class="small muted">Ihr Betrag in Euro, mindestens 500 €</label>
-<div class="wb-feld"><input id="wb-betrag" name="betrag" type="number" min="500" step="1" value="500" inputmode="numeric" required> €</div>
-<div class="wb-schnell"><button type="button" data-w="500">500 €</button><button type="button" data-w="750">750 €</button><button type="button" data-w="1000">1.000 €</button><button type="button" data-w="1500">1.500 €</button></div>
-<p class="wb-fehler" id="wb-fehler" hidden>Bitte geben Sie einen Betrag ab 500 € ein.</p>
+<label for="wb-betrag" class="small muted">Ihr Betrag in Euro, mindestens 50 €</label>
+<div class="wb-feld"><input id="wb-betrag" name="betrag" type="number" min="50" step="1" value="100" inputmode="numeric" required> €</div>
+<div class="wb-schnell"><button type="button" data-w="50">50 €</button><button type="button" data-w="100">100 €</button><button type="button" data-w="250">250 €</button><button type="button" data-w="500">500 €</button><button type="button" data-w="1000">1.000 €</button></div>
+<p class="wb-fehler" id="wb-fehler" hidden>Bitte geben Sie einen Betrag ab 50 € ein.</p>
 <button class="btn" type="submit">Weiter zur sicheren Zahlung</button>
 <p class="small muted" style="margin-top:12px">Sie zahlen über unseren Zahlungsanbieter Stripe. Danach steht Ihr Betrag automatisch auf dem Gutschein zum Ausdrucken.</p>
 </form>"""
@@ -236,23 +237,23 @@ def gutschein_wunschbetrag():
  function fmt(v){return String(v).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');}
  function zeigen(){var v=parseInt(inp.value,10),k=document.getElementById('wb-karte'),mm=M[motiv()];
   document.getElementById('wb-name').textContent=mm[0];document.getElementById('wb-zeile').textContent=mm[1];
-  document.getElementById('wb-wert').textContent=(v>=500?fmt(v):'ab 500')+' €';
-  k.setAttribute('aria-label','Wertgutschein '+(v>=500?fmt(v):'ab 500')+' €, '+mm[0]);
+  document.getElementById('wb-wert').textContent=(v>=50?fmt(v):'ab 50')+' €';
+  k.setAttribute('aria-label','Wertgutschein '+(v>=50?fmt(v):'ab 50')+' €, '+mm[0]);
   f.querySelectorAll('.wb-schnell button').forEach(function(b){b.classList.toggle('an',b.dataset.w==String(v));});
-  if(v>=500)err.hidden=true;}
+  if(v>=50)err.hidden=true;}
  f.querySelectorAll('.wb-schnell button').forEach(function(b){b.addEventListener('click',function(){inp.value=b.dataset.w;zeigen();});});
  inp.addEventListener('input',zeigen);f.addEventListener('change',zeigen);
  f.addEventListener('submit',function(e){e.preventDefault();var v=parseInt(inp.value,10);
-  if(!(v>=500)){err.hidden=false;inp.focus();return;}
+  if(!(v>=50)){err.hidden=false;inp.focus();return;}
   try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'500',b:String(v),m:motiv(),t:Date.now()}));}catch(x){}
   location.href=URL+'?client_reference_id='+encodeURIComponent(motiv()+'-'+v)+'&__prefilled_amount='+(v*100);});
  zeigen();
 })();
 </script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or ""))
-    return f"""{css}{hero('Gutschein · Wunschbetrag', 'Ihr Wunschbetrag', 'Wählen Sie Motiv und Betrag ab 500 €. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.')}
+    return f"""{css}{hero('Gutschein · Wunschbetrag', 'Ihr Wunschbetrag', 'Wählen Sie Motiv und Betrag ab 50 €. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.')}
 <section class="bg-white"><div class="wrap"><div class="wb">
-<div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 500 €"><div><div class="vname" id="wb-name">{g[1]}</div><div class="vline" id="wb-zeile">{g[2]}</div></div>
-<div class="amount" id="wb-wert">500 €</div>{mark("light")}</div>
+<div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 50 €"><div><div class="vname" id="wb-name">{g[1]}</div><div class="vline" id="wb-zeile">{g[2]}</div></div>
+<div class="amount" id="wb-wert">100 €</div>{mark("light")}</div>
 <div>{formular}</div>
 </div></div></section>
 {js}"""
@@ -270,8 +271,8 @@ def gutscheine():
          "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."),
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
          "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."),
-        ("Kann ich den Betrag ab 500 € selbst wählen?",
-         "Ja. Beim Gutschein „ab 500 €“ wählen Sie nach dem Klick Ihren Wunschbetrag, mindestens 500 €. Er steht dann automatisch auf Ihrem Gutschein."),
+        ("Kann ich den Betrag selbst wählen?",
+         "Ja, beim Wunschbetrag, ab 50 €. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein."),
         ("Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?",
          "Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden."),
         ("Kann ich den Gutschein weiterschenken?",
@@ -283,17 +284,17 @@ def gutscheine():
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
-<p class="lead">Wertgutscheine ab 150 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
+<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
 <div class="btns">{a('#werte', 'Gutschein auswählen', 'btn')}{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div></div>
 <div class="hero-mark">{mark('lon')}</div></div></section>
 
 <section class="bg-white" id="werte"><div class="wrap">
 <span class="eyebrow">Wertgutscheine</span>
-<h2>Vier Werte, zwei Motive</h2>
+<h2>Drei feste Werte und ein Wunschbetrag</h2>
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
 <div style="margin-top:24px">{voucher_cards('l')}</div>
-<p class="voucher-meta muted">Ab 500 € wählen Sie Ihren Wunschbetrag im nächsten Schritt. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+<p class="voucher-meta muted">Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab 50 €. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 {'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}
 </div></section>
 
@@ -304,7 +305,7 @@ def gutscheine():
 <tr><td>150 €</td><td style="white-space:normal;font-weight:400">eine Infusion aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder ein Vorgespräch</td></tr>
 <tr><td>300 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} oder mehrere Infusionen</td></tr>
 <tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/check/', 'Longevity Insight')}</td></tr>
-<tr><td>ab 500 €</td><td style="white-space:normal;font-weight:400">{a('longevity/nad-infusion/', 'NAD+-Kur')}, {a('energie-check/', 'Energie-Kompass')} oder {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
+<tr><td>Wunschbetrag</td><td style="white-space:normal;font-weight:400">jeder Betrag ab 50 €, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die {a('longevity/nad-infusion/', 'NAD+-Kur')} oder die {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
@@ -384,7 +385,7 @@ def start():
 </div></div></section>
 
 <section class="tight"><div class="wrap"><div class="banner">
-<div><span class="eyebrow">Wertgutscheine ab 150 €</span><h2>Schenken Sie Zeit für Gesundheit.</h2>
+<div><span class="eyebrow">Wertgutscheine ab 50 €</span><h2>Schenken Sie Zeit für Gesundheit.</h2>
 <p style="margin:0">Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.</p></div>
 <div>{a('gutscheine/', 'Gutschein wählen', 'btn')}</div></div></div></section>
 
@@ -709,13 +710,13 @@ PAGES = [
          "Umweltmedizinisches Institut Stuttgart, Privatpraxis in Stuttgart-Vaihingen: UMI Medizin für Menschen mit Beschwerden, UMI Longevity für alle, die gesund bleiben wollen. INUSpherese, H.E.L.P., Diagnostik.",
          start),
     Page("gutscheine", "Gesundheitsgutschein Stuttgart: Wertgutscheine · UMI",
-         "Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 150 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.",
+         "Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 50 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.",
          gutscheine, nav="gut", crumbs=[(None, "Gutscheine")]),
     Page("gutscheine/danke", "Vielen Dank für Ihren Gutscheinkauf · UMI Stuttgart",
          "Danke für Ihren Kauf eines Wertgutscheins von UMI Stuttgart.",
          gutschein_danke, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Danke")]),
     Page("gutscheine/wunschbetrag", "Gutschein mit Wunschbetrag · UMI Stuttgart",
-         "Wertgutschein von UMI Stuttgart mit Wunschbetrag ab 500 €.",
+         "Wertgutschein von UMI Stuttgart mit Wunschbetrag ab 50 €.",
          gutschein_wunschbetrag, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Wunschbetrag")]),
     Page("einloesen", "Gutschein einlösen · UMI Stuttgart",
          "So lösen Sie Ihren Wertgutschein von UMI Stuttgart ein: Termin buchen, Gutschein mitbringen, im ärztlichen Gespräch klären, was passt.",

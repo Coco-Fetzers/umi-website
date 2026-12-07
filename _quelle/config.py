@@ -57,7 +57,7 @@ DOCTOLIB_TERMINE = {
     "hrv": ("15549023", "hrv-messung-vns-analyse"),
 }
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
-# Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Betrag frei wählbar ab 500 €.
+# Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Wunschbetrag, frei wählbar ab 50 € (CoCo 07.12.2026; Schlüssel bleibt "500").
 # None = Platzhalter, Button führt zum Hinweis "startet in Kürze". Anleitung: Artefakte/09 Website/Gutscheine – Stripe Payment Links einrichten.md
 # TESTMODUS (Stripe-Sandbox, kein echtes Geld), 04.12.2026. Vor dem Livegang durch Live-Links ersetzen.
 # build.py --live ignoriert Links mit "/test_" (dann Platzhalter statt Testkasse).
@@ -65,7 +65,7 @@ GUTSCHEIN_LINKS = {
     "150": "https://buy.stripe.com/test_eVq00ielbfCUex612s6kg00",
     "300": "https://buy.stripe.com/test_aFa14m2Ct3Uc88I3aA6kg01",
     "450": "https://buy.stripe.com/test_9B67sK5OF3Uc4WwfXm6kg02",
-    "500": "https://buy.stripe.com/test_6oUdR86SJ9ewdt2fXm6kg03",  # Betrag frei, mind. 500 €
+    "500": "https://buy.stripe.com/test_6oUdR86SJ9ewdt2fXm6kg03",  # Wunschbetrag, mind. 50 € (Stripe-Mindestbetrag anpassen!)
 }
 GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
 

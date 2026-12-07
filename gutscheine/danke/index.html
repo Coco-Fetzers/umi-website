@@ -14,7 +14,7 @@
 <meta property="og:description" content="Danke für Ihren Kauf eines Wertgutscheins von UMI Stuttgart.">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../../assets/fonts/hanken-grotesk-regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/umi.css?v=bec4ce17">
+<link rel="stylesheet" href="../../assets/css/umi.css?v=406efd9c">
 <meta name="theme-color" content="#F7F3ED">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Gutscheine", "item": "https://umi-stuttgart.de/gutscheine/"}, {"@type": "ListItem", "position": 3, "name": "Danke", "item": "https://umi-stuttgart.de/gutscheine/danke/"}]}</script>
 </head>
@@ -244,6 +244,8 @@
 </dialog>
 <script>
 const IDEEN = {
+  50: {du:'ein ärztliches Gespräch, eine Anwendung oder ein Teil eines größeren Wunsches. Was zu dir passt, besprechen wir gemeinsam.',
+        ihr:'ein ärztliches Gespräch, eine Anwendung oder ein Teil eines größeren Wunsches. Was zu euch passt, besprechen wir gemeinsam.'},
   150: {du:'eine Infusion aus unserem Infusionsmenü oder ein ausführliches Vorgespräch. Was zu dir passt, besprechen wir gemeinsam.',
         ihr:'2 Infusionen aus unserem Infusionsmenü. Was zu euch passt, besprechen wir gemeinsam.'},
   300: {du:'die Supplement-Analyse mit persönlichem Plan oder mehrere Infusionen. Was zu dir passt, besprechen wir gemeinsam.',
@@ -286,11 +288,11 @@ function gkRender(){
  gk$('front').className='card front '+THEME[st];gk$('back').className='card back '+THEME[st];
  gk$('o-claim').textContent=t.claim[a];gk$('o-name').textContent=t[st].name[a];gk$('o-line').textContent=t[st].line[a];
  gk$('o-wert').textContent=b?b.toLocaleString('de-DE'):'';
- var fehlt=!b||(ab&&b<500);bIn.classList.toggle('fehlt',fehlt);
+ var fehlt=!b||(ab&&b<50);bIn.classList.toggle('fehlt',fehlt);
  gk$('o-fuer').textContent=gk$('gk-fuer').value.trim();gk$('o-von').textContent=gk$('gk-von').value.trim();
  var g=gk$('gk-gruss').value.trim();gk$('o-gruss').textContent=g;
  gk$('o-gruss').className='greet'+(g.length>170?' xs':g.length>90?' s':'');
- gk$('o-idee').innerHTML='<b>Eine Idee:</b> '+IDEEN[st][a];
+ gk$('o-idee').innerHTML='<b>Eine Idee:</b> '+IDEEN[ab?(b<150?50:gkStufe(b)):st][a];
  gk$('o-nr').textContent=gk$('gk-nr').value.trim().toUpperCase();
  var d=new Date();gk$('o-datum').textContent=('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear();
  gk$('o-gueltig').textContent='31.12.'+(d.getFullYear()+3);
@@ -304,7 +306,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var q=new URLSearchParams(location.search);var w=q.get('wert')||info.w;var m=q.get('motiv')||info.m;
  var bIn=gk$('gk-betrag');
  if(m==='longevity'){var r=document.querySelector('#gk-form input[name=motiv][value=longevity]');if(r)r.checked=true;}
- if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=500)?gkZahl(info.b).toLocaleString('de-DE'):'';}
+ if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=50)?gkZahl(info.b).toLocaleString('de-DE'):'';}
  else if(w){bIn.value=w;}
  gk$('gk-form').addEventListener('input',gkRender);gk$('gk-form').addEventListener('change',gkRender);
  gkRender();

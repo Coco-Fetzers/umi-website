@@ -24,9 +24,9 @@ def schritte(items):
 
 def gutschein_hinweis(du=False):
     if du:
-        t = "Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 150 €, einlösbar für alle Leistungen."
+        t = "Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 50 €, einlösbar für alle Leistungen."
     else:
-        t = "Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 150 €, einlösbar für alle Leistungen."
+        t = "Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 50 €, einlösbar für alle Leistungen."
     return f"""<section class="tight"><div class="wrap"><div class="hint"><p>{t}</p>{a('gutscheine/', 'Zu den Gutscheinen', 'btn ghost small')}</div></div></section>"""
 
 
