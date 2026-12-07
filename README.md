@@ -34,3 +34,4 @@ Neue, statische Website für [umi-stuttgart.de](https://umi-stuttgart.de): reine
 - Fotos der Räume und fehlende Teamfotos ergänzen
 - Impressum, Datenschutz und Gutscheinbedingungen rechtlich prüfen lassen
 - Bei Einbau von Analytics: Cookie-Banner mit Consent Mode und Datenschutz ergänzen
+- **301-Weiterleitungen prüfen** (stehen in `.htaccess`, gepflegt in `config.WEITERLEITUNGEN`): Die laufenden Google-Ads-Anzeigen zeigen auf `/inuspherese-lp` und `/hyperthermie`. Direkt nach dem Upload beide Adressen mit und ohne Schrägstrich aufrufen und prüfen, dass sie per 301 auf `/inuspherese-zentrum-stuttgart/` bzw. `/ganzkoerperhyperthermie/` gehen. Danach in Google Ads die Ziel-URLs auf die neuen Adressen umstellen.

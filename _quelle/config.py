@@ -128,6 +128,9 @@ INFUSIONSPREISE = {
 WEITERLEITUNGEN = [
     ("leistungen", "medizin/"),
     ("medizin/apherese-programm", "inuspherese-zentrum-stuttgart/#pakete"),
+    # Ziele der laufenden Google-Ads-Anzeigen (Stand 2026-12-07)
+    ("inuspherese-lp", "inuspherese-zentrum-stuttgart/"),
+    ("hyperthermie", "ganzkoerperhyperthermie/"),
 ]
 
 # ------------------------------------------------------------ Fotos (CoCo, Ordner "09 Website/Bilder fuer Website", 29.11.2026)

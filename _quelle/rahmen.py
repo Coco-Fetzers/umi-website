@@ -373,13 +373,14 @@ def extras(pages):
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
     # .htaccess für Host Europe (Apache)
-    rules = "\n".join(f"Redirect 301 /{o}/ /{n}" for o, n in C.WEITERLEITUNGEN)
+    # mod_rewrite mit NE, damit Anker (#) nicht kodiert werden; Query (z. B. gclid) bleibt erhalten
+    rules = "\n".join(f"RewriteRule ^{o}/?$ https://umi-stuttgart.de/{n} [R=301,L,NE]" for o, n in C.WEITERLEITUNGEN)
     with open(os.path.join(ROOT, ".htaccess"), "w") as f:
         f.write("# UMI Stuttgart – Apache-Einstellungen für Host Europe\n"
                 "ErrorDocument 404 /404.html\n\n"
-                "# Dauerhafte Weiterleitungen alter Adressen\n" + rules + "\n\n"
+                "RewriteEngine On\n\n"
+                "# Dauerhafte Weiterleitungen alter Adressen (u. a. Ziele der Google-Ads-Anzeigen)\n" + rules + "\n\n"
                 "# Alles auf https und ohne www\n"
-                "RewriteEngine On\n"
                 "RewriteCond %{HTTPS} off [OR]\n"
                 "RewriteCond %{HTTP_HOST} ^www\\. [NC]\n"
                 "RewriteRule ^ https://umi-stuttgart.de%{REQUEST_URI} [L,R=301]\n\n"
