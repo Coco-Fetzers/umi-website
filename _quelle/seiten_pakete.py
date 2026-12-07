@@ -117,9 +117,9 @@ def preis_html(name, key):
         h = f'ca.&nbsp;{_nb(ges)}'
         if lab:
             lab = lab if lab.startswith("ab") else "ca.&nbsp;" + lab
-            prof = PROFIL.get(name, "").split(" · ")[0].replace(", 2×", " 2×") or "Labor"
-            wort = "" if "zzgl" in ges else "davon "
-            h += f'<span class="preis-davon">({wort}{prof} {_nb(lab)})</span>'
+            prof = PROFIL.get(name, "").split(" · ")[0].replace(", 2×", " 2×")
+            wort = "Labor" if "zzgl" in ges else "darin enthalten Labor"
+            h += f'<span class="preis-davon">({wort} {prof} {_nb(lab)})</span>'
         return h
     return _preis(key)
 
