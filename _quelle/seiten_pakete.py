@@ -113,12 +113,14 @@ def _nb(t):
 def preis_html(name, key):
     """Preis einer Paketkarte. Neues Modell (nach Freigabe): Leistungen und Labor getrennt, beides ca."""
     if C.PREISMODELL_NEU and name in C.PAKET_PREISE_NEU:
-        lei, lab = C.PAKET_PREISE_NEU[name]
-        z = f'<span class="preis-zeile"><span>Leistungen</span><b>ca.&nbsp;{_nb(lei)}</b></span>'
+        ges, lab = C.PAKET_PREISE_NEU[name]
+        h = f'ca.&nbsp;{_nb(ges)}'
         if lab:
             lab = lab if lab.startswith("ab") else "ca.&nbsp;" + lab
-            z += f'<span class="preis-zeile"><span>Labor</span><b>{_nb(lab)}</b></span>'
-        return f'<span class="preis-split">{z}</span>'
+            prof = PROFIL.get(name, "").split(" · ")[0].replace(", 2×", " 2×") or "Labor"
+            wort = "" if "zzgl" in ges else "davon "
+            h += f'<span class="preis-davon">({wort}{prof} {_nb(lab)})</span>'
+        return h
     return _preis(key)
 
 
