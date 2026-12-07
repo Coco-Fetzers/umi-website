@@ -37,7 +37,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen INUSpherese und Folgekontrolle, auf Wunsch Eluat-Analyse.", price("apherese_programm")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Folgekontrolle. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
         ("energie-check/", "Energie-Check", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
@@ -295,7 +295,7 @@ def apherese():
         ("Bekomme ich fremdes Plasma?", "Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig."),
         ("Tut das weh und ist es gut verträglich?", "Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf."),
         ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf."),
-        ("Was kostet die INUSpherese®?", f"Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}, zwei Behandlungen inklusive Vorgesprächen, Untersuchungen, Überwachung und begleitenden Infusionen voraussichtlich {price('apherese_programm')}. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
+        ("Was kostet die INUSpherese®?", f"Voraussichtlich: Aufklärungsgespräch {price('inus_aufklaerung', '')}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {price('apherese_programm', '')}, Folgebehandlungen je {price('apherese_sitzung', '')}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
         ("Zahlt das meine Krankenkasse?", "In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen."),
         ("Kann ich auch nur eine Sitzung buchen?", "Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten."),
         ("Muss ich in Stuttgart übernachten?", "Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe."),
@@ -371,7 +371,8 @@ def apherese():
     'Nachgespräch',
 ])}
 <p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
-<p class="price-line" style="margin:16px 0 0"><b>Eine Behandlung voraussichtlich {price('apherese_sitzung', 'ab')}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>
+<table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', '')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', '')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', '')}</td></tr></table>
+<p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('#pakete', 'INUSpherese-Pakete')} · Für Gesunde: {a('longevity/apherese-reset/', 'Apherese Reset')}</p></div>
 </div></div>
 <div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Wann wir keine INUSpherese® machen</h3>

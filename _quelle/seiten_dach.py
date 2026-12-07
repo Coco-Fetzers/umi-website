@@ -469,7 +469,7 @@ def schema_svg(help=False):
 def kosten():
     fh, fld = faq([
         ("Was kostet eine Blutwäsche (Apherese)?",
-         f"Eine Sitzung INUSpherese kostet voraussichtlich {price('apherese_sitzung', '')} nach GOÄ. Das Paket INUSpherese mit Beratungsgespräch, Messungen vorher und nachher, zwei Sitzungen und Folgekontrolle kostet voraussichtlich {price('apherese_programm')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
+         f"INUSpherese voraussichtlich nach GOÄ: Aufklärungsgespräch {price('inus_aufklaerung', '')}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {price('apherese_programm', '')}, Folgebehandlungen je {price('apherese_sitzung', '')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
         ("Zahlt die private Krankenversicherung?",
          "Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag."),
         ("Behandeln Sie gesetzlich Versicherte?",
@@ -487,8 +487,9 @@ def kosten():
 <p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
-<tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese-Paket')}</td><td>{price('apherese_programm')}</td></tr>
-<tr><td>INUSpherese, einzelne Sitzung</td><td>{price('apherese_sitzung', '')}</td></tr>
+<tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese')}: Aufklärungsgespräch</td><td>{price('inus_aufklaerung', '')}</td></tr>
+<tr><td>INUSpherese: zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', '')}</td></tr>
+<tr><td>INUSpherese: Folgebehandlungen je</td><td>{price('apherese_sitzung', '')}</td></tr>
 <tr><td>{a('energie-check/', 'Energie-Check')}</td><td>{price('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', '')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>

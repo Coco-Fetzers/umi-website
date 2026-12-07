@@ -51,8 +51,8 @@ GRUPPEN = [
     ]),
     ("apherese", "Apherese",
      "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
-        ("INUSpherese", "apherese_programm", "Zwei Sitzungen mit Begleitdiagnostik vorher und nachher.",
-         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
+        ("INUSpherese", "apherese_programm", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.",
+         ["Aufklärungsgespräch vorab, 185&nbsp;€ (zusätzlich)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Folgekontrolle", "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.",
          ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
@@ -154,8 +154,8 @@ PAGES = []
 # Stufe 1 listet alles, jede weitere Stufe nur, was hinzukommt.
 STUFEN = {
     "inus": [
-        ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Sitzungen mit Begleitdiagnostik.",
-         ["Beratungsgespräch", "2 Sitzungen INUSpherese", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
+        ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.",
+         ["Aufklärungsgespräch vorab, 185&nbsp;€ (zusätzlich)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
           "Blutgasanalyse (BGA) vorher und nachher" + S, "Folgekontrolle",
           "Eluat-Analyse optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], []),
         ("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.",

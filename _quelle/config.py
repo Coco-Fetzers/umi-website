@@ -74,7 +74,9 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 # z. B. "449 €" oder "ca. 1.900 €".
 PREISE = {
     # UMI Medizin
-    "apherese_programm": "5.410 €",
+    # INUSpherese (CoCo 07.12.2026): Aufklärungsgespräch 185 €, zwei Behandlungen innerhalb von 3–4 Tagen 5.150 €, Folgebehandlungen je 2.575 €
+    "inus_aufklaerung": "185 €",
+    "apherese_programm": "5.150 €",
     "apherese_sitzung": "2.575 €",
     "help_sitzung": None,
     "energie_check": "914 €",
