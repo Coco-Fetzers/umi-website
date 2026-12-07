@@ -34,7 +34,7 @@ def medizin():
         ("medizin/regenerationskuren/", "Kur", "Intravasale Farblasertherapie", "Licht über eine feine Faser in der Vene, als Kur."),
         (None, "Naturheilkunde", "Akupunktur", "Traditionelle Nadeltherapie, auch begleitend."),
         (None, "Naturheilkunde", "Neuraltherapie", "Gezielte Injektionen mit einem örtlichen Betäubungsmittel."),
-        ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
+        ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
         ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Folgekontrolle. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "")),
@@ -620,7 +620,7 @@ def diagnostik():
         ("Wer rechnet das Labor ab?", "Häufig rechnet das Fachlabor direkt mit Ihnen ab. Das sagen wir Ihnen vorab, auf Wunsch auch im Kostenvoranschlag."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
-    'Mehr als der Routine-Check: Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
+    'Mehr als der Routine-Check: Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Viele Ursachen bleiben bei einer üblichen Untersuchung unentdeckt. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'Gesundheitscheck') + ', mit Labor als Gesundheitscheck +.',
     book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Check', 'btn ghost'), 'med')}
 {html}{fh}"""
     return body, [fld]
@@ -667,6 +667,6 @@ PAGES = [
          "Ganzkörperhyperthermie in Stuttgart-Vaihingen: moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen und Kosten je Sitzung.",
          hyperthermie, line="med", nav="med", crumbs=MED + [(None, "Ganzkörperhyperthermie")]),
     Page("labordiagnostik", "Labordiagnostik Stuttgart privat · UMI Medizin",
-         "Labordiagnostik bei UMI Stuttgart: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, HRV. Ärztlich ausgewählt nach dem Erstgespräch.",
+         "Labordiagnostik bei UMI Stuttgart mit rund 500 Laborwerten: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, HRV. Ärztlich ausgewählt nach dem Erstgespräch.",
          diagnostik, line="med", nav="med", crumbs=MED + [(None, "Diagnostik")]),
 ]

@@ -19,7 +19,7 @@ INUS_INF = "Begleitende Infusion mit Vitamin C, Glutathion und Vitamin-B-Komplex
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext, [Laborwerte])])
 GRUPPEN = [
     ("checks", "Kennenlernen und Gesundheit prüfen",
-     "Analyse und Gespräch: Sie erfahren, wo Sie stehen, und besprechen die Ergebnisse mit unserer Ärztin.", [
+     "Analyse und Gespräch: Sie erfahren, wo Sie stehen, und besprechen die Ergebnisse mit unserer Ärztin. Aus rund 500 Laborwerten wählen wir die aus, die für Sie sinnvoll sind.", [
         ("Gesundheitscheck", "paket_gesundheitscheck", "Der Einstieg, um UMI kennenzulernen.",
          ["Ärztliches Gespräch", HRV, "Blutgasanalyse (BGA)" + S, "Befundbesprechung"], None, None, []),
         ("Gesundheitscheck +", "paket_gesundheitscheck_plus", "Der Gesundheitscheck, erweitert um Labordiagnostik.",
