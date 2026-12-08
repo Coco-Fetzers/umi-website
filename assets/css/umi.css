@@ -1,7 +1,7 @@
 /* UMI Stuttgart – Coastal Calm (Linien-Design Variante 1, Beige aufgehellt) */
 
-@font-face{font-family:"Season Mix";src:url(../fonts/season-mix-vf.woff2) format("woff2");font-weight:300 900;font-display:swap}
-@font-face{font-family:"Season Sans";src:url(../fonts/season-sans-vf.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Noto Serif";src:url(../fonts/noto-serif-vf.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Noto Sans";src:url(../fonts/noto-sans-vf.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -18,8 +18,8 @@
   --text:#3E454D; --muted:#5F6770;
   --accent:var(--slate-deep); --accent-soft:var(--flax); --ring:var(--euca);
   --radius:16px; --wrap:1160px;
-  --serif:"Season Mix",Georgia,serif;
-  --sans:"Season Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Noto Serif",Georgia,serif;
+  --sans:"Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 body.med{--accent:#55707F; --accent-soft:#E6ECEF; --ring:var(--mist)}
 body.lon{--accent:var(--euca-deep); --accent-soft:var(--flax); --ring:var(--euca)}
@@ -379,7 +379,7 @@ a.card:hover{border-color:var(--accent)}
 .voucher .amount.wunsch{font-size:38px}.voucher .amount .ab{display:block;font-family:var(--sans,inherit);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;opacity:.85}
 @media (max-width:760px){.voucher .amount.wunsch{font-size:28px}}
 
-/* ---------- Redesign nach Eric (Schrift, Bilder, Icons, Pfeil-Buttons, Startseiten-Hero); Farben bleiben Coastal Calm ---------- */
+/* ---------- Redesign nach Eric (Schrift jetzt Noto Serif/Noto Sans, Bilder, Icons, Pfeil-Buttons, Startseiten-Hero); Farben bleiben Coastal Calm ---------- */
 body{font-weight:420;-webkit-font-smoothing:antialiased;font-synthesis:none}
 b,strong{font-weight:600}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:0;text-wrap:balance}
