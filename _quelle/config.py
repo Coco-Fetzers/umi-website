@@ -13,6 +13,8 @@ BASIS_LIVE = "/"
 
 # ------------------------------------------------------------ Kontakt
 NAME_LANG = "UMI Stuttgart – Umweltmedizinisches Institut"
+# Google-Bewertungen (CoCo 08.12.2026): nur verlinken, keine Zitate. Bei Gelegenheit durch den Rezensionen-Link aus dem Unternehmensprofil ersetzen.
+GOOGLE_BEWERTUNGEN = "https://www.google.com/maps/search/?api=1&query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart"
 STRASSE = "Schulze-Delitzsch-Str. 38"
 PLZ = "70565"
 ORT_LANG = "Stuttgart-Vaihingen"

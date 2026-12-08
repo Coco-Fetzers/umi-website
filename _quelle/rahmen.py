@@ -225,7 +225,8 @@ def footer():
 <li>{a('terminvereinbarung/', 'Termin und Kontakt')}</li><li>{a('ihr-besuch/', 'Ihr Besuch bei uns')}</li>
 <li>{a('kosten/', 'Kosten und Erstattung')}</li><li>{a('gutscheine/', 'Gutscheine')}</li>
 <li>{a('ueber-uns/', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
-<li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li></ul></div>
+<li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li>
+<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul></div>
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
 <div class="legal"><span>© {y} UMI Stuttgart GmbH</span>

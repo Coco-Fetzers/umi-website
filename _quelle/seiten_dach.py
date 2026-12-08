@@ -593,6 +593,7 @@ def team():
     'Ärztinnen, Heilpraktikerin und Fachkräfte mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.',
     book() + a('praxis/', 'Unsere Räume', 'btn ghost'))}
 <section class="bg-white"><div class="wrap">{''.join(groups)}</div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Was Patientinnen und Patienten über uns sagen,</b> lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.</p><a class="btn ghost small" href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></div></div></section>
 <section><div class="wrap"><div class="hint"><p><b>Wir suchen Verstärkung</b> für Pflege und Ärzteteam.</p>{a('karriere-stellenangebote-jobs/', 'Zu den Stellen', 'btn ghost small')}</div></div></section>"""
     return body, lds
 
