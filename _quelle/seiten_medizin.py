@@ -383,10 +383,6 @@ def apherese():
 <p>Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:</p>
 {liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'zu niedrige Fibrinogen- oder Albuminwerte', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
 <p class="small muted" style="margin:0">Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.</p></div>
-<div class="grid g2" style="margin-top:28px">
-<div class="box"><h3>Passt zu Ihnen, wenn …</h3>{liste(["Ihre Beschwerden bestehen seit Langem", "Sie haben eine gründliche Abklärung hinter sich oder wollen sie bei uns machen", "Sie möchten die Apherese in einem klaren Rahmen ausprobieren"])}</div>
-<div class="box"><h3>Eher nicht, wenn …</h3>{liste(["Sie haben eine akute, schwere Erkrankung", "Gegenanzeigen sprechen dagegen, das prüfen wir im Erstgespräch", "Sie suchen eine schnelle Lösung ohne Diagnostik"])}</div>
-</div>
 </div></section>
 
 <section class="bg-white" id="verfahren"><div class="wrap">
