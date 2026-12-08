@@ -21,7 +21,7 @@ def longevity():
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), HRV-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price('longevity_check'))}
 {card('longevity/#pakete', 'Mehr messen', 'Longevity Insight Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price('longevity_check_plus'))}
-{card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', '', 'Zum Energie-Kompass →')}
+{card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price('energie_check'), 'Zum Energie-Kompass →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
 <div class="grid g3" style="margin-top:24px">
