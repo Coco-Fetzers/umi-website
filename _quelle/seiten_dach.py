@@ -384,7 +384,7 @@ def start():
 <section><div class="wrap"><div class="doors" style="margin-top:0">
 <a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
 <p>Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.</p><span class="go">Ursachen finden →</span></a>
-<a class="door lon" href="{a_rel('longevity/')}">{bild('entspannt.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
+<a class="door lon" href="{a_rel('longevity/')}">{bild('longevity-weite.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
 <p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.</p><span class="go">Wissen, wo du stehst →</span></a>
 </div></div></section>
 
