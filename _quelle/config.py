@@ -163,7 +163,7 @@ WEITERLEITUNGEN = [
 FOTOS = {
     "medizin": ("arztgespraech.jpg", "Ärztliches Gespräch am Schreibtisch"),
     "medizin/kinder": ("kinder.jpg", "Zwei Kinder liegen entspannt im Gras"),
-    "ganzheitliche-sprechstunde": ("akupunktur.jpg", "Akupunktur am Ohr"),
+    "ganzheitliche-sprechstunde": ("puls.jpg", "Ärztin fühlt den Puls am Handgelenk"),
     "internistische-sprechstunde": ("ekg.jpg", "EKG-Kurve auf Papier"),
     "umweltmedizin": ("baum.jpg", "Einzelner Baum im Morgenlicht"),
     "darmgesundheit": ("darm.jpg", "Hände formen ein Herz auf dem Bauch"),
