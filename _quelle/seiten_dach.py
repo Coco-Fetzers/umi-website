@@ -1,6 +1,6 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
 from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE, doctolib_termin as dtermin
-from grafiken import icon, bild, foto, kreislauf
+from grafiken import icon, bild, foto
 from bausteine import hero, liste, schritte, a_img
 import config as C
 
@@ -449,7 +449,24 @@ def start_team():
 
 
 def schema_svg(help=False):
-    return kreislauf(help)
+    svg = """<svg viewBox="0 0 560 300" role="img" aria-label="Schema der Apherese: Blut wird entnommen, das Plasma abgetrennt und gefiltert und gereinigt zurückgegeben" style="width:100%;height:auto;font-family:inherit">
+<rect x="0" y="0" width="560" height="300" fill="#FFFFFF"/>
+<g fill="#5F6770"><circle cx="70" cy="110" r="18"/><path d="M40 140 h60 v70 h-14 v60 h-12 v-60 h-8 v60 h-12 v-60 h-14z"/></g>
+<path d="M100 150 C150 150 160 80 210 80" fill="none" stroke="#9B8C82" stroke-width="5"/>
+<rect x="210" y="50" width="110" height="60" rx="12" fill="#EBE1D3"/><text x="265" y="78" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">Plasma-</text><text x="265" y="96" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">abtrennung</text>
+<path d="M320 80 C360 80 360 80 380 80" fill="none" stroke="#9B8C82" stroke-width="5"/>
+<rect x="380" y="50" width="130" height="60" rx="12" fill="#A8B5A5"/><text x="445" y="78" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">Filter</text><text x="445" y="96" text-anchor="middle" font-size="13" fill="#3E454D">INUSpherese / H.E.L.P.</text>
+<path d="M445 110 L445 150" stroke="#9B8C82" stroke-width="3" stroke-dasharray="5 5"/><rect x="390" y="150" width="110" height="40" rx="10" fill="#F7F3ED" stroke="#9B8C82"/><text x="445" y="175" text-anchor="middle" font-size="13" fill="#3E454D">Eluat-Analyse</text>
+<path d="M380 100 C330 200 200 230 100 200" fill="none" stroke="#6F806E" stroke-width="5"/>
+<text x="230" y="258" text-anchor="middle" font-size="14" fill="#6F806E" font-weight="600">gefiltertes Plasma zurück</text>
+<text x="160" y="58" text-anchor="middle" font-size="14" fill="#5F6770">Blut</text>
+</svg>"""
+    if help:
+        svg = svg.replace("Schema der Apherese:", "Schema der H.E.L.P.-Apherese:").replace(">INUSpherese / H.E.L.P.<", ">H.E.L.P.<")
+        svg = svg.split('<path d="M445 110 L445 150"')[0] + '<path d="M380 100' + svg.split('<path d="M380 100', 1)[1]
+    else:
+        svg = svg.replace(">INUSpherese / H.E.L.P.<", ">INUSpherese®<")
+    return svg
 
 
 # ------------------------------------------------------------ Kosten

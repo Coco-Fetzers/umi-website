@@ -2,7 +2,6 @@
 from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
-from grafiken import filterprinzip
 from seiten_pakete import laborprofile_html
 import config as C
 
@@ -333,7 +332,7 @@ def apherese():
 <div class="split"><div><p>Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.</p>
 <p>Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.</p>
 <p class="small muted">Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.</p></div>
-<div class="svg-schema">{filterprinzip()}</div></div>
+<div class="svg-schema">{schema_svg()}</div></div>
 <h3 style="margin-top:36px">In Studien gemessen</h3>
 <div class="stoffe">{t2}</div>
 <div class="box" style="margin-top:20px"><h3>Was der Filter außerdem zurückhalten kann</h3>
@@ -359,7 +358,7 @@ def apherese():
 </div></div></section>
 
 <section id="ablauf"><div class="wrap"><div class="split">
-<div><h2>So läuft es ab</h2><div class="svg-schema" style="margin-bottom:32px">{schema_svg()}</div>{schritte([
+<div><h2>So läuft es ab</h2>{schritte([
     ('Erstgespräch', ' Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.'),
     ('Labor vorher', ' Wir messen die Werte, auf die es in Ihrem Fall ankommt.'),
     ('Zwei Behandlungen', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.'),
