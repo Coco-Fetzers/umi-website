@@ -223,6 +223,7 @@ def umwelt():
         [("Was ist Umweltmedizin?", "Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein."),
          ("Messen Sie auch Schadstoffe in meiner Wohnung?", "Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner."),
          ("Kann man Umweltstoffe im Körper messen?", "Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft."),
+         ("Wie lässt sich eine Schwermetallbelastung testen?", "Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen."),
          ("Was ist, wenn erhöhte Werte gefunden werden?", "Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam."),
          ("Gehört die INUSpherese® dazu?", "Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch."),
          ("Wer bezahlt das?", "Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.")],
@@ -295,6 +296,7 @@ VERFAHREN = [
 def apherese():
     fh, fld = faq([
         ("Ist das eine Dialyse?", "Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma."),
+        ("Ist die INUSpherese® eine Blutwäsche?", "Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese."),
         ("Bekomme ich fremdes Plasma?", "Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig."),
         ("Tut das weh und ist es gut verträglich?", "Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf."),
         ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf."),
@@ -315,9 +317,9 @@ def apherese():
     anmeldung = f"mailto:{C.MAIL}?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027"
 
     body = f"""{hero('Apherese in Stuttgart · INUSpherese-Zentrum', 'INUSpherese®-Zentrum Stuttgart<span class="h1-sub">Blutplasma filtern, Belastungsstoffe reduzieren</span>',
-    'Bei der INUSpherese® wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
+    'Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
     book('Erstgespräch vereinbaren', url=dtermin('inus_beratung')) + a('#info-abend', 'Info-Abend am 13. Januar', 'btn ghost'), 'dach',
-    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul>')}
+    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul><p class="sprung"><a href="#pakete">Preise und Pakete ansehen ↓</a></p>')}
 
 <section class="tight bg-dark"><div class="wrap"><p class="claim">Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.</p></div></section>
 
@@ -555,7 +557,7 @@ def hyperthermie():
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
-    body = f"""{hero('Regeneration · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
+    body = f"""{hero('Hyperthermie · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
     'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
     book('Erstgespräch buchen', url=dtermin('hyperthermie_beratung')) + a('medizin/regenerationskuren/', 'Zu den Regenerationskuren', 'btn ghost'), 'med',
     f'<p class="price-line"><b>Je Sitzung voraussichtlich {price("hyperthermie_sitzung", "")}</b>, zzgl. einmalig 30&nbsp;€ Aufklärung · nach GOÄ</p>')}
@@ -645,8 +647,8 @@ PAGES = [
     Page("internistische-sprechstunde", "Innere Medizin Stuttgart-Vaihingen · UMI Medizin",
          "Internistische Abklärung und Vorsorge in Stuttgart-Vaihingen mit Labor, EKG und Ultraschall. Privatpraxis UMI Stuttgart, Termin online.",
          internistisch, line="med", nav="med", crumbs=MED + [(None, "Innere Medizin")]),
-    Page("umweltmedizin", "Umweltmedizin Stuttgart · UMI Medizin",
-         "Umweltmedizin in Stuttgart-Vaihingen: umweltmedizinische Anamnese, Messung von Schwermetallen, Pestiziden und PFAS, Einordnung und Plan. Erstgespräch online buchen.",
+    Page("umweltmedizin", "Umweltmedizin Stuttgart: Schwermetalle und Schadstoffe testen · UMI",
+         "Schwermetallbelastung testen in Stuttgart-Vaihingen: umweltmedizinische Anamnese, Messung von Schwermetallen, Pestiziden und PFAS in Blut oder Urin, Fokusprofil Umwelt, Einordnung und Plan.",
          umwelt, line="med", nav="med", crumbs=MED + [(None, "Umweltmedizin")]),
     Page("darmgesundheit", "Darmgesundheit und Mikrobiom in Stuttgart · UMI Medizin",
          "Darm und Verdauung bei UMI Stuttgart: Mikrobiom-Analyse, Tests auf Nahrungsmittelunverträglichkeiten, Darmaufbau mit Plan. Erstgespräch online buchen.",
@@ -657,8 +659,8 @@ PAGES = [
     Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart",
          "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video.",
          infektionen, line="med", nav="med", crumbs=MED + [(None, "Beschwerden nach Infektionen")]),
-    Page("inuspherese-zentrum-stuttgart", "INUSpherese-Zentrum Stuttgart: Blutplasma filtern · UMI",
-         "INUSpherese-Zentrum Stuttgart-Vaihingen: Blutplasma filtern und das Ergebnis im Labor sehen. Ablauf, Verfahren, Team, Info-Abend am 9.12. Erstgespräch online.",
+    Page("inuspherese-zentrum-stuttgart", "INUSpherese-Zentrum Stuttgart: Blutwäsche (Apherese) · UMI",
+         "INUSpherese, oft Blutwäsche genannt, in Stuttgart-Vaihingen: Blutplasma filtern und das Ergebnis im Labor sehen. Ablauf, Preise, Team, Info-Abend. Erstgespräch online.",
          apherese, nav="ther", crumbs=[(None, "Apherese")]),
     Page("medizin/help-apherese", "H.E.L.P.-Apherese in Stuttgart · UMI Medizin",
          "H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.",
@@ -669,8 +671,8 @@ PAGES = [
     Page("medizin/regenerationskuren", "Regenerationskuren: Hyperthermie, Oxyvenierung, Farblaser · UMI",
          "Regenerationskuren in Stuttgart: Ganzkörperhyperthermie, Oxyvenierung und Farblaser als Kur mit festem Ablauf und voraussichtlichem Preis.",
          regeneration_med, line="med", nav="med", crumbs=MED + [(None, "Regenerationskuren")]),
-    Page("ganzkoerperhyperthermie", "Ganzkörperhyperthermie Stuttgart (Fieberbett) · UMI",
-         "Ganzkörperhyperthermie in Stuttgart-Vaihingen: moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen und Kosten je Sitzung.",
+    Page("ganzkoerperhyperthermie", "Hyperthermie Stuttgart: Ganzkörperhyperthermie (Fieberbett) · UMI",
+         "Hyperthermie in Stuttgart-Vaihingen: Ganzkörperhyperthermie moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen und Kosten je Sitzung.",
          hyperthermie, line="med", nav="med", crumbs=MED + [(None, "Ganzkörperhyperthermie")]),
     Page("labordiagnostik", "Labordiagnostik Stuttgart privat · UMI Medizin",
          "Labordiagnostik bei UMI Stuttgart mit rund 500 Laborwerten: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, HRV. Ärztlich ausgewählt nach dem Erstgespräch.",

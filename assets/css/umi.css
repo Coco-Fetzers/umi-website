@@ -242,6 +242,7 @@ a.card:hover{border-color:var(--accent)}
 @media (max-width:760px){.price-table th,.price-table td{padding:10px 8px}.price-table{font-size:14px}}
 /* INUSpherese */
 .pills{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.sprung{margin:18px 0 0;font-size:16px;font-weight:600}.sprung a{color:inherit;text-decoration:underline;text-underline-offset:4px}
 .pills li{background:var(--white);border:1px solid var(--flax);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500;margin:0}
 .claim{font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);line-height:1.35;margin:0;max-width:900px}
 .stoffe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:28px}
