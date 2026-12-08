@@ -486,8 +486,7 @@ def kosten():
 <tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price('longevity_check')}</td></tr>
 <tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
 <tr><td>{a('longevity/infusionen/', 'Infusionsmenü')}, je Infusion inkl. ärztlichem Gespräch</td><td>ab ca. {price('infusion_ab', '')}</td></tr>
-<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price('supplement_analyse')}</td></tr>
-<tr><td>{a('longevity/apherese-reset/', 'Apherese Reset')}</td><td>{price('apherese_reset')}</td></tr></table>
+<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price('supplement_analyse')}</td></tr>{(chr(10) + '<tr><td>' + a('longevity/apherese-reset/', 'Apherese Reset') + '</td><td>' + price('apherese_reset') + '</td></tr>') if C.APHERESE_RESET_AKTIV else ''}</table>
 </div></div></section>
 <section><div class="wrap"><div class="grid g3">
 <div class="box"><h3>Kostenvoranschlag auf Wunsch</h3><p>Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.</p></div>

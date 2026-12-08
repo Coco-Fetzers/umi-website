@@ -14,6 +14,9 @@ def card(t, tag, n, d, p, more="Mehr erfahren →"):
 
 
 def longevity():
+    PF_KARTE = f"""{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}"""
+    AP_BLOCK = f"""<div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
+{card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>"""
     return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
     'Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.',
     book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
@@ -32,9 +35,8 @@ def longevity():
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
 {card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price('supplement_analyse'))}
-<div style="margin-top:16px">{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}</div></div>
-<div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
-{card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>
+{('<div style="margin-top:16px">' + PF_KARTE + '</div>') if C.APHERESE_RESET_AKTIV else ''}</div>
+{AP_BLOCK if C.APHERESE_RESET_AKTIV else '<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>' + PF_KARTE + '</div>'}
 </div></div></section>
 <section id="ausgleichen"><div class="wrap"><div class="grid g2">
 <div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit HRV, Entspannungstraining und Hormonberatung für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
@@ -278,7 +280,7 @@ def preise():
         ("longevity/regenerationskuren/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "ca.")),
         ("longevity/regenerationskuren/", "Oxyvenierung", "12 Sitzungen", price("kur_oxyvenierung")),
         ("longevity/regenerationskuren/", "Farblaser", "12 Sitzungen", price("kur_farblaser")),
-        ("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset")),
+    ] + ([("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset"))] if C.APHERESE_RESET_AKTIV else []) + [
         ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "ca.")),
         ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen", price("apherese_programm", "ca.")),
         ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung", price("apherese_sitzung", "ca.")),
@@ -294,7 +296,7 @@ def preise():
 
 PAGES = [
     Page("longevity", "Longevity Stuttgart: ärztlich begleitet · UMI Longevity",
-         "UMI Longevity in Stuttgart: Longevity Insight, NAD+-Infusion, Infusionsmenü, Nährstoff-Kompass und Apherese Reset. Ärztlich, mit Messwerten statt Versprechen.",
+         "UMI Longevity in Stuttgart: Longevity Insight, NAD+-Infusion, Infusionsmenü und Nährstoff-Kompass. Ärztlich, mit Messwerten statt Versprechen.",
          longevity, line="lon", nav="lon", crumbs=[(None, "UMI Longevity")]),
     Page("longevity/check", "Longevity Insight: Longevity-Check Stuttgart · UMI Longevity",
          "Longevity Insight in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, HRV und persönlichem Plan. Jetzt online buchen.",
@@ -314,10 +316,14 @@ PAGES = [
     Page("longevity/pflanzenwissen", "Pflanzenwissen: Beratung zu Heilpflanzen in Stuttgart · UMI Longevity",
          "Heilpflanzen verstehen, sicher anwenden, selbst zubereiten: Beratung mit unserer Phytopraktikerin Evelyn Gentsch, auch zu den Wechseljahren. UMI Stuttgart.",
          pflanzen, line="lon", nav="lon", crumbs=LON + [(None, "Pflanzenwissen")]),
-    Page("longevity/apherese-reset", "Apherese Reset: Blutwäsche für Gesunde · UMI",
-         "Apherese Reset in Stuttgart: zwei Sitzungen INUSpherese, Labor vorher und nachher, Eluat-Analyse, Auswertung. Ärztlich begleitet.",
-         reset, line="lon", nav="lon", crumbs=LON + [(None, "Apherese Reset")]),
+
     Page("longevity/preise", "Preise UMI Longevity Stuttgart",
-         "Alle Preise von UMI Longevity auf einen Blick: Longevity Insight, NAD+, Infusionen, Kuren, Apherese Reset. Voraussichtliche Kosten nach GOÄ.",
+         "Alle Preise von UMI Longevity auf einen Blick: Longevity Insight, NAD+, Infusionen, Kuren und INUSpherese. Voraussichtliche Kosten nach GOÄ.",
          preise, line="lon", nav="lon", crumbs=LON + [(None, "Preise")]),
 ]
+
+if C.APHERESE_RESET_AKTIV:
+    PAGES.append(
+    Page("longevity/apherese-reset", "Apherese Reset: Blutwäsche für Gesunde · UMI",
+         "Apherese Reset in Stuttgart: zwei Sitzungen INUSpherese, Labor vorher und nachher, Eluat-Analyse, Auswertung. Ärztlich begleitet.",
+         reset, line="lon", nav="lon", crumbs=LON + [(None, "Apherese Reset")]))

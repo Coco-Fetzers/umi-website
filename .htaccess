@@ -8,6 +8,7 @@ RewriteRule ^leistungen/?$ https://umi-stuttgart.de/medizin/ [R=301,L,NE]
 RewriteRule ^medizin/apherese-programm/?$ https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/#pakete [R=301,L,NE]
 RewriteRule ^inuspherese-lp/?$ https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/ [R=301,L,NE]
 RewriteRule ^hyperthermie/?$ https://umi-stuttgart.de/ganzkoerperhyperthermie/ [R=301,L,NE]
+RewriteRule ^longevity/apherese-reset/?$ https://umi-stuttgart.de/longevity/ [R=301,L,NE]
 
 # Alles auf https und ohne www
 RewriteCond %{HTTPS} off [OR]

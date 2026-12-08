@@ -475,3 +475,6 @@ body.lon #pakete{background:#E4EAE2}
   h1,h2,h3,p,li,b,td{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 }
 .dd-gap{display:block;height:14px}
+/* Vier-Spalten-Raster am Handy einspaltig (CoCo 08.12.2026: Text lief aus den Kästen) */
+@media (max-width:600px){.g4{grid-template-columns:1fr}}
+@media (max-width:600px){.g4 .foto img{aspect-ratio:16/9;height:auto;width:100%;object-fit:cover}}

@@ -152,6 +152,9 @@ INFUSIONSPREISE = {
 
 # ------------------------------------------------------------ Weiterleitungen
 # (alte Adresse, neue Adresse) – als 301 in .htaccess und als Weiterleitungsseite
+# Apherese Reset vorerst ausgeblendet (CoCo 08.12.2026, Wiedervorlage 22.12.2026). True = wieder sichtbar.
+APHERESE_RESET_AKTIV = False
+
 WEITERLEITUNGEN = [
     ("leistungen", "medizin/"),
     ("medizin/apherese-programm", "inuspherese-zentrum-stuttgart/#pakete"),
@@ -208,3 +211,6 @@ BILDBAND = {
     "ihr-besuch": ("band-flur.jpg", "Heller Flur mit Bildern und Sesseln"),
     "karriere-stellenangebote-jobs": ("band-inuspherese-raum.jpg", "Behandlungsraum für die INUSpherese"),
 }
+
+if not APHERESE_RESET_AKTIV:
+    WEITERLEITUNGEN.append(("longevity/apherese-reset", "longevity/"))

@@ -227,7 +227,7 @@ def footer():
 <div><h4>UMI Longevity</h4><ul>
 <li>{a('longevity/', 'Übersicht')}</li><li>{a('longevity/check/', 'Longevity Insight')}</li>
 <li>{a('longevity/nad-infusion/', 'NAD+')}</li><li>{a('longevity/infusionen/', 'Infusionsmenü')}</li>
-<li>{a('longevity/apherese-reset/', 'Apherese Reset')}</li><li>{a('longevity/preise/', 'Preise')}</li></ul></div>
+{("<li>" + a('longevity/apherese-reset/', 'Apherese Reset') + "</li>") if C.APHERESE_RESET_AKTIV else ''}<li>{a('longevity/preise/', 'Preise')}</li></ul></div>
 <div><h4>Praxis</h4><ul>
 <li>{a('terminvereinbarung/', 'Termin und Kontakt')}</li><li>{a('ihr-besuch/', 'Ihr Besuch bei uns')}</li>
 <li>{a('kosten/', 'Kosten und Erstattung')}</li><li>{a('gutscheine/', 'Gutscheine')}</li>
