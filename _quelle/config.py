@@ -116,9 +116,10 @@ PREISE = {
     "infusion_ab": "55 €",
     "darm_infusion": "109 €",
     "supplement_analyse": "560 €",
-    "pflanzen_60": None,
-    "pflanzen_45": None,
-    "pflanzen_30": None,
+    "pflanzen_60": "89 €",
+    "pflanzen_45": "69 €",
+    "pflanzen_30": "49 €",
+    "pflanzen_check": "49 €",
     "apherese_reset": None,
     "longevity_check_plus": "961 €",
     # Pakete laut "Pakete Uebersicht" (CoCo, 29.11.2026), Preise folgen

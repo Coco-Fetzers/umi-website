@@ -461,3 +461,8 @@ body.lon #pakete{background:#E4EAE2}
 .voucher .amount.wunsch .ab{font-size:clamp(10px,4.6cqi,13px);margin-top:4px}
 .voucher .vname{font-size:clamp(15px,8.2cqi,22px)!important;overflow-wrap:anywhere;hyphens:auto}
 .voucher .vline{font-size:clamp(11px,4.8cqi,13px)}
+/* Paket-Stufen: nichts läuft über den Rand (Noto Sans ist breiter) */
+.stufe-reihe{grid-template-columns:minmax(0,1fr) minmax(0,300px)}
+.stufe-dazu,.stufe li,.mstufe li,.stufe-kopf p{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.stufe-dazu li{font-size:16px}
+.stufe,.mstufe,.stufe-dazu{min-width:0}

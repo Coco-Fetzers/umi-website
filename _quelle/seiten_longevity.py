@@ -32,7 +32,7 @@ def longevity():
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
 {card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price('supplement_analyse'))}
-<div style="margin-top:16px">{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', price('pflanzen_45'))}</div></div>
+<div style="margin-top:16px">{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}</div></div>
 <div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
 {card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>
 </div></div></section>
@@ -237,10 +237,11 @@ def pflanzen():
 </div></div></section>
 <section><div class="wrap"><div class="grid g2">
 <div class="box"><h3>Kosten</h3><table class="price-table">
-<tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung</td><td>{price('pflanzen_60')}</td></tr>
-<tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 45 Min.</td><td>{price('pflanzen_45')}</td></tr>
-<tr><td style="white-space:normal;font-weight:400">Folgegespräch, 30 Min.</td><td>{price('pflanzen_30')}</td></tr></table>
-<p class="small muted" style="margin:12px 0 0">Preise inkl. MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.</p></div>
+<tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung</td><td>{price('pflanzen_60', prefix='')}</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 45 Min.</td><td>{price('pflanzen_45', prefix='')}</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Folgegespräch, 30 Min.</td><td>{price('pflanzen_30', prefix='')}</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Heilpflanzen-und-Medikamente-Check, 30 Min.</td><td>{price('pflanzen_check', prefix='')}</td></tr></table>
+<p class="small muted" style="margin:12px 0 0">Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.</p></div>
 <div class="box"><h3>Passt gut dazu</h3><p>Der {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} zeigt, welche Nährstoffe dir fehlen. Der {a('longevity/check/', 'Longevity Insight')} zeigt, wo du gesundheitlich stehst.</p></div>
 </div></div></section>
 {team_mini(['gentsch'], True)}{fh}{gutschein_hinweis(True)}"""
