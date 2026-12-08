@@ -455,3 +455,9 @@ body.lon #pakete{background:#E4EAE2}
 #pakete .card{background:var(--white)}
 @media (max-width:1060px){.hero .wrap:has(.hero-img){grid-template-columns:1fr}.hero-img{min-height:0}}
 @media (max-width:760px){section{padding:56px 0}.bildband img{height:220px}}
+/* Gutscheinkarte Wunschbetrag: passt mit Noto Serif in jede Kartenbreite */
+.voucher{container-type:inline-size}
+.voucher .amount.wunsch{font-size:clamp(18px,12.5cqi,36px);white-space:nowrap}
+.voucher .amount.wunsch .ab{font-size:clamp(10px,4.6cqi,13px);margin-top:4px}
+.voucher .vname{font-size:clamp(15px,8.2cqi,22px)!important;overflow-wrap:anywhere;hyphens:auto}
+.voucher .vline{font-size:clamp(11px,4.8cqi,13px)}
