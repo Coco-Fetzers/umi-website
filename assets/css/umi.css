@@ -468,33 +468,7 @@ body.lon #pakete{background:#E4EAE2}
 .stufe-dazu li{font-size:16px}
 .stufe,.mstufe,.stufe-dazu{min-width:0}
 
-/* Lesbarkeit: Schrift etwas größer (CoCo 08.12.2026) */
-body{font-size:19px;line-height:1.65}
-.lead{font-size:22px}
-.small{font-size:16.5px}
-.note{font-size:17px}
-.pills li{font-size:16px}
-.stoff{font-size:17px}
-.stoff .sub{font-size:15px}
-.person p{font-size:16.5px}
-.person details{font-size:15.5px}
-.site-footer{font-size:17px}
-.site-footer .legal{font-size:15px}
-.price-table{font-size:18px}
-.card details.labor,#pakete details.labor{font-size:15.5px}
-.treppe-tabelle table{font-size:16.5px}
-.treppe-tabelle th{font-size:15.5px}
-.preis-davon{font-size:15.5px}
-.stufe-dazu li{font-size:17px}
-.sprung{font-size:17px}
-.eyebrow{font-size:15px}
-.card .tag,.treppe-stufe,.stufe-plus,.profil-linie{font-size:14px}
-.crumbs{font-size:15px}
-@media (max-width:760px){
-  body{font-size:18px}
-  .lead{font-size:20px}
-  .price-table{font-size:16px}
-}
+/* Preistabellen mobil ohne Querscrollen der Seite (08.12.2026) */
 @media (max-width:760px){
   .price-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
   .price-table td,.price-table th{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
