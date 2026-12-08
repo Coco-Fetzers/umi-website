@@ -320,12 +320,12 @@ def render(page):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{page.desc}">
 <link rel="icon" href="{rel('assets/img/favicon.svg')}" type="image/svg+xml">
-<link rel="preload" href="{rel('assets/fonts/hanken-grotesk-regular.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{rel('assets/fonts/season-sans-vf.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{rel('assets/css/umi.css')}?v={_stand('assets/css/umi.css')}">
 <meta name="theme-color" content="#F7F3ED">
 {ld_html}
 </head>
-<body class="{page.line}">
+<body class="{page.line}{' home' if page.path == '' else ''}">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 {header(page)}
 <main id="inhalt">

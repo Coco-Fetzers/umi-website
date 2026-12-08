@@ -1,5 +1,6 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
 from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE, doctolib_termin as dtermin
+from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
 
@@ -373,14 +374,17 @@ def gutscheinbedingungen():
 
 def start():
     return f"""
-<section class="hero" style="padding-bottom:40px"><div class="wrap" style="display:block">
+<section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', '', lazy=False)}<div class="wrap">
 <span class="eyebrow">Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen</span>
-<h1 style="max-width:900px">Medizin, die nach Ursachen sucht. <em>Und dich gesund begleitet.</em></h1>
+<h1>Medizin, die nach Ursachen sucht. <em>Und dich gesund begleitet.</em></h1>
 <p class="lead">UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>
-<div class="doors">
-<a class="door med" href="{a_rel('medizin/')}"><span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
+<div class="btns">{book()}{a('ueber-uns/', 'Team kennenlernen', 'btn ghost')}</div>
+</div></section>
+
+<section><div class="wrap"><div class="doors" style="margin-top:0">
+<a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
 <p>Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.</p><span class="go">Ursachen finden →</span></a>
-<a class="door lon" href="{a_rel('longevity/')}"><span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
+<a class="door lon" href="{a_rel('longevity/')}">{bild('entspannt.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
 <p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.</p><span class="go">Wissen, wo du stehst →</span></a>
 </div></div></section>
 
@@ -406,10 +410,10 @@ def start():
 
 <section><div class="wrap"><span class="eyebrow">So arbeiten wir</span><h2>Zuhören, genau hinschauen, gemeinsam planen</h2>
 <div class="grid g4" style="margin-top:28px">
-<div class="card"><span class="tag">1</span><h3>Gespräch</h3><p>Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.</p></div>
-<div class="card"><span class="tag">2</span><h3>Diagnostik</h3><p>Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.</p></div>
-<div class="card"><span class="tag">3</span><h3>Plan</h3><p>Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.</p></div>
-<div class="card"><span class="tag">4</span><h3>Begleitung</h3><p>Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.</p></div>
+<div class="card"><span class="tag">01</span>{icon('gespraech')}<h3>Gespräch</h3><p>Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.</p>{foto('praxis-sprechzimmer-1.jpg')}</div>
+<div class="card"><span class="tag">02</span>{icon('diagnostik')}<h3>Diagnostik</h3><p>Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.</p>{foto('labor-mikroskop.jpg')}</div>
+<div class="card"><span class="tag">03</span>{icon('plan')}<h3>Plan</h3><p>Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.</p>{foto('aerztin-notizen.jpg')}</div>
+<div class="card"><span class="tag">04</span>{icon('begleitung')}<h3>Begleitung</h3><p>Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.</p>{foto('infusion.jpg')}</div>
 </div></div></section>
 
 <section class="bg-white"><div class="wrap"><span class="eyebrow">Unser Team</span><h2>Ärztin, Heilpraktikerin und Fachkräfte mit Apherese-Erfahrung</h2>
@@ -427,7 +431,7 @@ def start():
 <p>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p>{C.OEFFNUNGSZEITEN}</p>
 <p>Telefon {tel()}<br>E-Mail <a href="mailto:{C.MAIL}">{C.MAIL}</a></p>
 <div class="btns">{a('ihr-besuch/', 'Anfahrt und Ablauf', 'btn ghost')}{book()}</div></div>
-<div class="box"><h3>Wir sind eine Privatpraxis</h3><p>Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.</p><p style="margin:0">{a('kosten/', 'Kosten und Erstattung')}</p></div>
+<div>{foto('praxis-sprechzimmer-2.jpg', 'Sprechzimmer der Praxis')}<div class="box"><h3>Wir sind eine Privatpraxis</h3><p>Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.</p><p style="margin:0">{a('kosten/', 'Kosten und Erstattung')}</p></div></div>
 </div></div></section>"""
 
 
@@ -445,24 +449,7 @@ def start_team():
 
 
 def schema_svg(help=False):
-    svg = """<svg viewBox="0 0 560 300" role="img" aria-label="Schema der Apherese: Blut wird entnommen, das Plasma abgetrennt und gefiltert und gereinigt zurückgegeben" style="width:100%;height:auto;font-family:'Hanken Grotesk',sans-serif">
-<rect x="0" y="0" width="560" height="300" fill="#FFFFFF"/>
-<g fill="#5F6770"><circle cx="70" cy="110" r="18"/><path d="M40 140 h60 v70 h-14 v60 h-12 v-60 h-8 v60 h-12 v-60 h-14z"/></g>
-<path d="M100 150 C150 150 160 80 210 80" fill="none" stroke="#9B8C82" stroke-width="5"/>
-<rect x="210" y="50" width="110" height="60" rx="12" fill="#EBE1D3"/><text x="265" y="78" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">Plasma-</text><text x="265" y="96" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">abtrennung</text>
-<path d="M320 80 C360 80 360 80 380 80" fill="none" stroke="#9B8C82" stroke-width="5"/>
-<rect x="380" y="50" width="130" height="60" rx="12" fill="#A8B5A5"/><text x="445" y="78" text-anchor="middle" font-size="15" fill="#3E454D" font-weight="600">Filter</text><text x="445" y="96" text-anchor="middle" font-size="13" fill="#3E454D">INUSpherese / H.E.L.P.</text>
-<path d="M445 110 L445 150" stroke="#9B8C82" stroke-width="3" stroke-dasharray="5 5"/><rect x="390" y="150" width="110" height="40" rx="10" fill="#F7F3ED" stroke="#9B8C82"/><text x="445" y="175" text-anchor="middle" font-size="13" fill="#3E454D">Eluat-Analyse</text>
-<path d="M380 100 C330 200 200 230 100 200" fill="none" stroke="#6F806E" stroke-width="5"/>
-<text x="230" y="258" text-anchor="middle" font-size="14" fill="#6F806E" font-weight="600">gefiltertes Plasma zurück</text>
-<text x="160" y="58" text-anchor="middle" font-size="14" fill="#5F6770">Blut</text>
-</svg>"""
-    if help:
-        svg = svg.replace("Schema der Apherese:", "Schema der H.E.L.P.-Apherese:").replace(">INUSpherese / H.E.L.P.<", ">H.E.L.P.<")
-        svg = svg.split('<path d="M445 110 L445 150"')[0] + '<path d="M380 100' + svg.split('<path d="M380 100', 1)[1]
-    else:
-        svg = svg.replace(">INUSpherese / H.E.L.P.<", ">INUSpherese®<")
-    return svg
+    return kreislauf(help)
 
 
 # ------------------------------------------------------------ Kosten

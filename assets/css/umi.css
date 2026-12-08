@@ -1,5 +1,7 @@
 /* UMI Stuttgart – Coastal Calm (Linien-Design Variante 1, Beige aufgehellt) */
 
+@font-face{font-family:"Season Mix";src:url(../fonts/season-mix-vf.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:"Season Sans";src:url(../fonts/season-sans-vf.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -16,8 +18,8 @@
   --text:#3E454D; --muted:#5F6770;
   --accent:var(--slate-deep); --accent-soft:var(--flax); --ring:var(--euca);
   --radius:16px; --wrap:1160px;
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Season Mix",Georgia,serif;
+  --sans:"Season Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 body.med{--accent:#55707F; --accent-soft:#E6ECEF; --ring:var(--mist)}
 body.lon{--accent:var(--euca-deep); --accent-soft:var(--flax); --ring:var(--euca)}
@@ -376,3 +378,55 @@ a.card:hover{border-color:var(--accent)}
 .preis-davon{display:block;font-size:14px;font-weight:400;color:#6B6F73;margin-top:2px}
 .voucher .amount.wunsch{font-size:38px}.voucher .amount .ab{display:block;font-family:var(--sans,inherit);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;opacity:.85}
 @media (max-width:760px){.voucher .amount.wunsch{font-size:28px}}
+
+/* ---------- Redesign nach Eric (Schrift, Bilder, Icons, Pfeil-Buttons, Startseiten-Hero); Farben bleiben Coastal Calm ---------- */
+body{font-weight:420;-webkit-font-smoothing:antialiased;font-synthesis:none}
+b,strong{font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:0;text-wrap:balance}
+h3{font-weight:500}
+.serif,h1 em,h2 em,body.lon h1,body.lon h2,.door.lon h2,.banner h2,.voucher .vname{font-family:var(--serif);font-style:normal;font-weight:400}
+h1 em,h2 em{color:var(--muted)}
+.btn{gap:12px}
+.btn::after{content:"";flex:none;width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+.btn:hover::after{transform:translateX(3px)}
+.btn.small::after,.mobile-bar .btn::after,.btn.no-arrow::after{display:none}
+.icon{width:44px;height:44px;margin:2px 0 8px;fill:none;stroke:var(--slate-deep);stroke-width:1.4}
+.slot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:calc(var(--radius) - 4px);background:var(--flax)}
+.card .foto{margin-top:auto}
+.card p:has(+.foto){margin-bottom:12px}
+.foto+.box{margin-top:16px}
+/* Seitenkopf: Foto füllt die rechte Spalte in voller Höhe */
+.hero .wrap:has(.hero-img){align-items:stretch}
+.hero-img{position:relative;min-height:420px}
+.hero-img img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+@media (max-width:1060px){.hero-img{min-height:0}.hero-img img{position:static;aspect-ratio:16/9}}
+/* Eingangstüren mit Foto */
+.door{position:relative;overflow:hidden;min-height:440px}
+.door>:not(.slot){position:relative;z-index:1}
+.door:has(.slot),.door:has(.slot):hover{color:#fff;border:0}
+.door:has(.slot)::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(62,69,77,.55),rgba(62,69,77,.1) 40%,rgba(62,69,77,.8))}
+.door:has(.slot) .line-name{color:#fff}
+.door:has(.slot) p{margin-top:auto;max-width:460px}
+.door:has(.slot) .go{margin-top:0}
+/* Startseite: großes Foto über die ganze Breite, Kopfzeile darüber durchsichtig */
+.hero-start{position:relative;overflow:hidden;color:#fff;margin-top:-77px;min-height:min(860px,calc(100svh - 34px));padding:150px 0 72px;display:flex;background:var(--slate-deep)}
+.hero-start .slot{left:30%;width:70%;object-position:60% 50%;-webkit-mask:linear-gradient(90deg,transparent 0,#000 30%);mask:linear-gradient(90deg,transparent 0,#000 30%)}
+.hero-start::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,52,58,.6) 0%,rgba(46,52,58,.35) 40%,rgba(46,52,58,0) 65%),linear-gradient(180deg,rgba(46,52,58,.55) 0%,rgba(46,52,58,0) 22%)}
+.hero-start .wrap{display:flex!important;gap:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;width:100%;position:relative;z-index:2}
+.hero-start h1{max-width:760px;color:#fff}
+.hero-start h1 em{color:rgba(255,255,255,.75)}
+.hero-start .lead{max-width:620px;color:rgba(255,255,255,.92)}
+.hero-start .eyebrow{color:#fff}
+.hero-start .btn{background:var(--shell);color:var(--slate-deep);border-color:var(--shell)}
+.hero-start .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.hero-start .btn:hover{background:#fff;color:var(--slate-deep)}
+.home .site-header{transition:background .25s,border-color .25s}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)){background:transparent;backdrop-filter:none;border-bottom-color:transparent}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) :is(.brand,.brand span,.nav>a,.dd-btn,.tel,.menu-toggle){color:#fff}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .brand svg [fill]:not([fill=none]){fill:#fff}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .brand svg [stroke]{stroke:#fff}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .menu-toggle{border-color:#fff}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .head-actions .btn{background:var(--shell);color:var(--slate-deep);border-color:var(--shell)}
+.home .site-header:not(.scrolled) .dd-btn:hover{background:rgba(255,255,255,.15)}
+@media (max-width:760px){.hero-start .slot{left:0;width:100%;-webkit-mask:none;mask:none}.hero-start{padding:120px 0 40px;min-height:calc(100svh - 120px)}.hero-start::after{background:linear-gradient(180deg,rgba(46,52,58,.6) 0%,rgba(46,52,58,.5) 35%,rgba(46,52,58,.85) 100%)}.door{min-height:360px}}
