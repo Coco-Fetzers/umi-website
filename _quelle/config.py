@@ -174,7 +174,7 @@ FOTOS = {
     "medizin/regenerationskuren": ("praxis-hyperthermie-liege.jpg", "Hyperthermie-Liege in der Praxis"),
     "ganzkoerperhyperthermie": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "labordiagnostik": ("labor-mikroskop.jpg", "Mikroskop im Labor"),
-    "longevity": ("familie-generationen.jpg", "Drei Generationen lachen gemeinsam im Freien"),
+    "longevity": ("longevity-weite.jpg", "Frau steht mit ausgebreiteten Armen in der Natur"),
     "longevity/check": ("entspannt.jpg", "Entspannte Frau auf dem Sofa"),
     "longevity/infusionen": ("infusion.jpg", "Frau im Bademantel entspannt bei einer Infusion"),
     "longevity/nad-infusion": ("wohlfuehlen.jpg", "Frau entspannt sich mit einer Tasse Tee"),
@@ -184,4 +184,24 @@ FOTOS = {
     "ueber-uns": ("praxis-besprechung.jpg", "Patientenwartezimmer in der Praxis"),
     "ihr-besuch": ("praxis-flur.jpg", "Heller Flur mit Bildern in der Praxis"),
     "karriere-stellenangebote-jobs": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
+}
+
+
+# Fotoband über die volle Breite (Redesign): Seite -> (Datei in assets/img/fotos, Alt-Text).
+# Wird nach dem ersten Inhaltsabschnitt eingefügt.
+BILDBAND = {
+    "medizin": ("band-sprechzimmer-1.jpg", "Sprechzimmer der Praxis UMI Stuttgart"),
+    "internistische-sprechstunde": ("band-sprechzimmer-2.jpg", "Untersuchungszimmer mit Liege"),
+    "ganzheitliche-sprechstunde": ("band-besprechung.jpg", "Besprechungsecke mit Orchidee"),
+    "inuspherese-zentrum-stuttgart": ("band-inuspherese-raum.jpg", "Behandlungsraum für die INUSpherese mit Liegesesseln"),
+    "medizin/help-apherese": ("band-inuspherese-behandlung.jpg", "Patientin während einer Apherese-Behandlung"),
+    "ganzkoerperhyperthermie": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
+    "medizin/regenerationskuren": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
+    "longevity": ("band-besprechung.jpg", "Besprechungsecke mit Orchidee"),
+    "longevity/check": ("band-sprechzimmer-1.jpg", "Sprechzimmer der Praxis UMI Stuttgart"),
+    "longevity/infusionen": ("band-flur.jpg", "Heller Flur mit Bildern und Sesseln"),
+    "longevity/regenerationskuren": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
+    "ueber-uns": ("band-empfang.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
+    "ihr-besuch": ("band-flur.jpg", "Heller Flur mit Bildern und Sesseln"),
+    "karriere-stellenangebote-jobs": ("band-inuspherese-raum.jpg", "Behandlungsraum für die INUSpherese"),
 }

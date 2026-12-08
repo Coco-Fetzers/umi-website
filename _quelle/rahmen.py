@@ -294,6 +294,13 @@ def render(page):
         f, alt = C.FOTOS[page.path]
         img = f'<div class="hero-img"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="1200" height="800" fetchpriority="high"></div>'
         body = re.sub(r'<div class="hero-mark">.*?</div>', lambda m: img, body, count=1, flags=re.S)
+    if page.path in getattr(C, "BILDBAND", {}):
+        f, alt = C.BILDBAND[page.path]
+        band = f'<section class="bildband"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="2000" height="800" loading="lazy"></section>'
+        k1 = body.find('</section>')
+        k2 = body.find('</section>', k1 + 10) if k1 >= 0 else -1
+        if k2 >= 0:
+            body = body[:k2 + 10] + band + body[k2 + 10:]
     import seiten_pakete
     if page.path in seiten_pakete.AUF_SEITEN:
         namen, titel = seiten_pakete.AUF_SEITEN[page.path]

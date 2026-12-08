@@ -442,3 +442,16 @@ h1 em,h2 em{color:var(--muted)}
 .hero-start .btn{background:var(--slate-deep);color:#fff;border-color:var(--slate-deep)}
 .hero-start .btn.ghost{background:transparent;color:var(--slate-deep);border-color:var(--slate-deep)}
 .door{min-height:360px}}
+
+/* ---------- Redesign Unterseiten: großes Kopfbild, Fotoband, farbige Bänder ---------- */
+section{padding:88px 0}
+section.tight{padding:44px 0}
+.hero .wrap:has(.hero-img){grid-template-columns:1fr 1fr;gap:56px}
+.hero-img{min-height:540px}
+.bildband{padding:0;line-height:0}
+.bildband img{width:100%;height:clamp(260px,36vw,560px);object-fit:cover;display:block}
+body.med #pakete,body.dach #pakete{background:#E6ECEF}
+body.lon #pakete{background:#E4EAE2}
+#pakete .card{background:var(--white)}
+@media (max-width:1060px){.hero .wrap:has(.hero-img){grid-template-columns:1fr}.hero-img{min-height:0}}
+@media (max-width:760px){section{padding:56px 0}.bildband img{height:220px}}
