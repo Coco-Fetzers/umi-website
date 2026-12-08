@@ -576,6 +576,9 @@ def hyperthermie():
         'nicht eingestellter Bluthochdruck oder instabiler Kreislauf', 'nicht eingestellte Schilddrüsenüberfunktion', 'starker Flüssigkeitsmangel', 'gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können', 'Schwangerschaft', 'Epilepsie und andere Anfallsleiden'])}
 <p class="small muted">Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.</p></div>
 </div></div></section>
+<section class="tight"><div class="wrap"><div class="hint" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+<img src="{a_img('team-evelyn-gentsch.jpg')}" alt="Evelyn Gentsch" width="96" height="144" loading="lazy" style="width:72px;height:auto;border-radius:12px">
+<p style="flex:1;min-width:240px;margin:0"><b>Wer Sie betreut:</b> Ob und in welcher Form die Hyperthermie für Sie passt, legt unsere Ärztin fest. Durchgeführt und begleitet wird die Behandlung von erfahrenen Fachkräften, unter anderem von <b>Evelyn Gentsch</b>, examinierte Kinderkrankenschwester.</p></div></div></section>
 <section><div class="wrap"><div class="grid g2">{kosten_box()}
 {a('longevity/regenerationskuren/', '<span class="tag">Auch bei UMI Longevity</span><h3>Ganzkörperhyperthermie zur Erholung</h3><p>Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.</p><span class="more">Zu Longevity →</span>', 'card')}</div></div></section>
 {team_mini(['kafle', 'gusic'])}{fh}{gutschein_hinweis()}"""

@@ -444,7 +444,7 @@ def start_team():
     people = [("Namrata Kafle", "Ärztliche Leitung, Innere Medizin", "team-namrata-kafle.jpg"),
               ("Aurelia Bürgler", "Heilpraktikerin", "team-aurelia-buergler.jpg"),
               ("Michaela Gusic", "Leitung INUSpherese-Zentrum", "team-michaela-gusic.jpg"),
-              ("Evelyn Gentsch", "Examinierte Kinderkrankenschwester, Phytopraktikerin", "team-evelyn-gentsch.jpg")]
+              ("Evelyn Gentsch", "Examinierte Kinderkrankenschwester, Ganzkörperhyperthermie, Phytopraktikerin", "team-evelyn-gentsch.jpg")]
     return "".join(f"""<div class="person"><div class="ph"><img src="{a_img(i)}" alt="{n}, {r}" loading="lazy" width="480" height="720"></div><div class="tx"><h3>{n}</h3><p>{r}</p></div></div>""" for n, r, i in people)
 
 
@@ -563,7 +563,7 @@ TEAM = [
         ("Michaela Gusic", "Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie", "team-michaela-gusic.jpg",
          ["1998 examinierte Krankenschwester", "1998 Dialyse, Klinikum Stuttgart", "2017 Leitung Dialysestation, Klinikum Stuttgart",
           "seit 2021 zertifizierte Qualitätsmanagement-Beauftragte"]),
-        ("Evelyn Gentsch", "Examinierte Kinderkrankenschwester, Phytopraktikerin", "team-evelyn-gentsch.jpg",
+        ("Evelyn Gentsch", "Examinierte Kinderkrankenschwester, Ganzkörperhyperthermie, Phytopraktikerin", "team-evelyn-gentsch.jpg",
          ["1999 examinierte Kinderkrankenschwester", "2001 Kinderchirurgie, Schwäbisch Hall", "2004 Kinderdialyse, Universitätsklinikum Tübingen",
           "2019 Hausarztpraxis Herrenberg", "2025 Ausbildung Heilpflanzenkunde und Phytotherapie"]),
     ]),
