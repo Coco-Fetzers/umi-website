@@ -422,6 +422,7 @@ h1 em,h2 em{color:var(--muted)}
 .hero-start .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .hero-start .btn:hover{background:#fff;color:var(--slate-deep)}
 .home .site-header{transition:background .25s,border-color .25s}
+@media (min-width:761px){
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)){background:transparent;backdrop-filter:none;border-bottom-color:transparent}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) :is(.brand,.brand span,.nav>a,.dd-btn,.tel,.menu-toggle){color:#fff}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .brand svg [fill]:not([fill=none]){fill:#fff}
@@ -429,4 +430,15 @@ h1 em,h2 em{color:var(--muted)}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .menu-toggle{border-color:#fff}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .head-actions .btn{background:var(--shell);color:var(--slate-deep);border-color:var(--shell)}
 .home .site-header:not(.scrolled) .dd-btn:hover{background:rgba(255,255,255,.15)}
-@media (max-width:760px){.hero-start .slot{left:0;width:100%;-webkit-mask:none;mask:none}.hero-start{padding:120px 0 40px;min-height:calc(100svh - 120px)}.hero-start::after{background:linear-gradient(180deg,rgba(46,52,58,.6) 0%,rgba(46,52,58,.5) 35%,rgba(46,52,58,.85) 100%)}.door{min-height:360px}}
+}
+@media (max-width:760px){
+.hero-start{margin-top:0;display:block;min-height:0;padding:0 0 40px;color:var(--slate-deep);background:var(--shell)}
+.hero-start::after{display:none}
+.hero-start .slot{position:relative;inset:auto;left:0;width:100%;height:auto;aspect-ratio:4/3;object-position:62% 50%;-webkit-mask:none;mask:none;margin-bottom:24px}
+.hero-start h1{color:var(--slate-deep)}
+.hero-start h1 em{color:var(--muted)}
+.hero-start .lead{color:var(--text)}
+.hero-start .eyebrow{color:var(--muted)}
+.hero-start .btn{background:var(--slate-deep);color:#fff;border-color:var(--slate-deep)}
+.hero-start .btn.ghost{background:transparent;color:var(--slate-deep);border-color:var(--slate-deep)}
+.door{min-height:360px}}
