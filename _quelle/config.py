@@ -174,6 +174,7 @@ FOTOS = {
     "medizin/regenerationskuren": ("praxis-hyperthermie-liege.jpg", "Hyperthermie-Liege in der Praxis"),
     "ganzkoerperhyperthermie": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "labordiagnostik": ("labor-mikroskop.jpg", "Mikroskop im Labor"),
+    "longevity": ("familie-generationen.jpg", "Drei Generationen lachen gemeinsam im Freien"),
     "longevity/check": ("entspannt.jpg", "Entspannte Frau auf dem Sofa"),
     "longevity/infusionen": ("infusion.jpg", "Frau im Bademantel entspannt bei einer Infusion"),
     "longevity/nad-infusion": ("wohlfuehlen.jpg", "Frau entspannt sich mit einer Tasse Tee"),
