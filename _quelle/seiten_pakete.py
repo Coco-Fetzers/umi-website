@@ -379,6 +379,14 @@ def _profil(tag, name, anzahl, nutzen, werte, pakete, cls=""):
     return f'<div class="profil {cls}"><span class="treppe-stufe">{tag}</span><h3>{name}</h3>{anz}<p class="small">{nutzen}</p>{det}{pk}</div>'
 
 
+def fokus_karte(name):
+    """Einzelnes Fokusprofil als Karte, z. B. auf der Themenseite (CoCo 08.12.2026)."""
+    for n, nu, w, pk, l in FOKUS:
+        if n == name:
+            return _profil("UMI Fokusprofil", n, "", nu, w, a(l, pk), "pf").replace('<details class="labor">', '<details class="labor" open>', 1).replace('</details>', '</details><p class="small muted" style="margin:10px 0 0">Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.</p>', 1)
+    raise KeyError(name)
+
+
 def laborprofile_html():
     kern = _profil("Stufe 1 · Grundlage für beide Linien", "UMI Kernprofil", "rund 35 Laborwerte",
                    "Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.",

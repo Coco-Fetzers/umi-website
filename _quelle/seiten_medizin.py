@@ -3,7 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 from grafiken import filterprinzip
-from seiten_pakete import laborprofile_html
+from seiten_pakete import laborprofile_html, fokus_karte
 import config as C
 
 MED = [("medizin/", "UMI Medizin")]
@@ -226,7 +226,7 @@ def umwelt():
          ("Was ist, wenn erhöhte Werte gefunden werden?", "Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam."),
          ("Gehört die INUSpherese® dazu?", "Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch."),
          ("Wer bezahlt das?", "Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.")],
-        a("labordiagnostik/#umwelt", '<span class="tag">Diagnostik</span><h3>Umweltdiagnostik</h3><p>Alle Messungen im Überblick.</p><span class="more">Zur Diagnostik →</span>', "card"),
+        fokus_karte("UMI Fokus Umwelt"),
         extra=f"""<section id="quellen"><div class="wrap">
 <span class="eyebrow">Woher Belastungen kommen können</span><h2>Was wir im Gespräch erfragen</h2>
 <p>Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.</p>
