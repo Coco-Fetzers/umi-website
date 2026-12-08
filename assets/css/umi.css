@@ -474,3 +474,4 @@ body.lon #pakete{background:#E4EAE2}
   .price-table td,.price-table th{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
   h1,h2,h3,p,li,b,td{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 }
+.dd-gap{display:block;height:14px}

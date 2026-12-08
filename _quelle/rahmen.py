@@ -172,6 +172,7 @@ DROPDOWNS = {
                                       ("medizin/regenerationskuren/#farblaser", "Farblaser")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
         ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
+        ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen mit Evelyn Gentsch")]),
     ],
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
@@ -188,9 +189,15 @@ def header(page):
     for target, label, key in NAV:
         cur = ' aria-current="page"' if page.nav == key else ""
         if target in DROPDOWNS:
-            groups = "".join(f'<div class="dd-group"><span class="dd-h">{g}</span>' +
-                             "".join(f'<a href="{rel(t)}">{x}</a>' for t, x in links) + "</div>"
-                             for g, links in DROPDOWNS[target])
+            # Gruppen mit "+" am Namensanfang stehen in derselben Spalte wie die vorige Gruppe
+            cols = []
+            for g, links in DROPDOWNS[target]:
+                part = (f'<span class="dd-h">{g.lstrip("+")}</span>' + "".join(f'<a href="{rel(t)}">{x}</a>' for t, x in links))
+                if g.startswith("+") and cols:
+                    cols[-1] += '<span class="dd-gap"></span>' + part
+                else:
+                    cols.append(part)
+            groups = "".join(f'<div class="dd-group">{c}</div>' for c in cols)
             items.append(f'<div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-{target}">{label}</button>'
                          f'<div class="dd-menu" id="dd-{target}">{groups}</div></div>')
             continue
