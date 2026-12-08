@@ -219,7 +219,6 @@ def pflanzen():
         ("Gut durch Herbst und Winter", "Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit."),
         ("Frühjahrskur mit Kräutern", "Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche."),
         ("Ruhig schlafen, gelassen bleiben", "Pflanzen und Rituale für den Abend."),
-        ("Heilpflanzen und Medikamente", "Ein kurzer Blick darauf, ob deine Tees und pflanzlichen Präparate zu dem passen, was du sonst nimmst."),
         ("Familie und Kinder", "Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört."),
     ])
     body = f"""{hero('Ergänzen · UMI Longevity', 'Pflanzenwissen für deinen Alltag',
@@ -239,8 +238,7 @@ def pflanzen():
 <div class="box"><h3>Kosten</h3><table class="price-table">
 <tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung</td><td>{price('pflanzen_60', prefix='')}</td></tr>
 <tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 45 Min.</td><td>{price('pflanzen_45', prefix='')}</td></tr>
-<tr><td style="white-space:normal;font-weight:400">Folgegespräch, 30 Min.</td><td>{price('pflanzen_30', prefix='')}</td></tr>
-<tr><td style="white-space:normal;font-weight:400">Heilpflanzen-und-Medikamente-Check, 30 Min.</td><td>{price('pflanzen_check', prefix='')}</td></tr></table>
+<tr><td style="white-space:normal;font-weight:400">Folgegespräch, 30 Min.</td><td>{price('pflanzen_30', prefix='')}</td></tr></table>
 <p class="small muted" style="margin:12px 0 0">Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.</p></div>
 <div class="box"><h3>Passt gut dazu</h3><p>Der {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} zeigt, welche Nährstoffe dir fehlen. Der {a('longevity/check/', 'Longevity Insight')} zeigt, wo du gesundheitlich stehst.</p></div>
 </div></div></section>
