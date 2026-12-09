@@ -178,7 +178,7 @@ FOTOS = {
     "sub-health-syndrom": ("muede.jpg", "Erschöpfte Frau liegt im Bett"),
     "long-covid-sprechstunde": ("haende.jpg", "Zwei Hände halten sich"),
     "inuspherese-zentrum-stuttgart": ("inuspherese-behandlung.jpg", "Patientin entspannt während einer Apherese-Behandlung"),
-    "medizin/help-apherese": ("praxis-inuspherese-raum.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
+    "medizin/help-apherese": ("praxis-apherese-raum-help.jpg", "Behandlungsraum für Apherese bei UMI Stuttgart"),
     "energie-check": ("erschoepft.jpg", "Müder Mann fasst sich an die Stirn"),
     "medizin/regenerationskuren": ("praxis-hyperthermie-liege.jpg", "Hyperthermie-Liege in der Praxis"),
     "ganzkoerperhyperthermie": ("hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
