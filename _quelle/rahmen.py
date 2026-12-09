@@ -222,7 +222,7 @@ def header(page):
     preview = ('<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · '
                'einzelne Preise folgen</div>') if PREVIEW else ""
     return f"""{preview}<header class="site-header"><div class="wrap">
-<a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span></div></a>
+<a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
 <div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
@@ -233,7 +233,7 @@ def footer():
     y = C.JAHR
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="{rel('')}" style="color:var(--shell)">{mark('light')}<div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span></div></a>
+<div><a class="brand" href="{rel('')}" style="color:var(--shell)">{mark('light')}<div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <p class="small" style="margin-top:16px">{C.NAME_LANG}<br>{C.STRASSE}<br>{C.PLZ} {C.ORT_LANG}</p>
 <p class="small">Telefon {tel()}<br>E-Mail <a href="mailto:{C.MAIL}">{C.MAIL}</a></p></div>
 <div><h4>UMI Medizin</h4><ul>
