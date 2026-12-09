@@ -24,7 +24,7 @@ SCHWERPUNKTE = [
 
 def medizin():
     sp = "".join(a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") for t, n, d in SCHWERPUNKTE)
-    hp = liste(["Schmerz", "Stress und Entspannung", "Frauengesundheit", f"{a('medizin/kinder/', 'Kindergesundheit')}", "Naturheilkunde und ganzheitliche Begleitung",
+    hp = liste(["Schmerz, mit Ohrakupunktur und Pulsationsmassage", "Stress und Entspannung", "Frauengesundheit", f"{a('medizin/kinder/', 'Kindergesundheit')}", "Naturheilkunde und ganzheitliche Begleitung",
                 "Begleitung bei anhaltender Erschöpfung"])
     th = "".join((a(t, f'<span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") if t else
                   f'<div class="card"><span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p></div>') for t, tag, n, d in [
@@ -34,7 +34,7 @@ def medizin():
         (None, "Infusionen", "Infusionstherapie", "Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde."),
         ("medizin/regenerationskuren/", "Kur", "Oxyvenierung nach Regelsberger", "Kleine Mengen Sauerstoff über die Vene, als Kur."),
         ("medizin/regenerationskuren/", "Kur", "Intravasale Farblasertherapie", "Licht über eine feine Faser in der Vene, als Kur."),
-        (None, "Naturheilkunde", "Akupunktur", "Traditionelle Nadeltherapie, auch begleitend."),
+        ("medizin/#heilpraktikerin", "Naturheilkunde", "Akupunktur", "Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. 90&nbsp;€ je Sitzung, bei unserer Heilpraktikerin."),
         (None, "Naturheilkunde", "Neuraltherapie", "Gezielte Injektionen mit einem örtlichen Betäubungsmittel."),
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
@@ -60,7 +60,7 @@ def medizin():
 <div class="split" style="margin-top:48px">
 <div><h2>Begleitend</h2>{liste(["Darmaufbau und Mikrobiom-Management", "Orthomolekulare und funktionelle Nährstofftherapie", "Hormontherapie", "Stress- und Schlafmanagement", "Ernährung, Lebensstil und Stressregulation", f"Beratung zu Heilpflanzen mit Evelyn Gentsch ({a('longevity/pflanzenwissen/', 'Pflanzenwissen')})"])}
 <p class="small muted">Frauengesundheit und Wechseljahre: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.</p></div>
-<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p>{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div>
+<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p style="margin:12px 0 0"><b>Schmerzen begleiten:</b> Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine {a('labordiagnostik/', 'Blutuntersuchung')} zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.</p><p style="margin:8px 0 0">Akupunktur: 90&nbsp;€ je Sitzung.</p><p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p>{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div>
 </div>
 <div class="split" style="margin-top:32px">
 <div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0">{a('umweltmedizin/', 'Mehr zur Umweltmedizin')}</p></div>

@@ -483,7 +483,8 @@ def kosten():
 <tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price_labor('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', 'ca.')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>
-<tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr></table>
+<tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr>
+<tr><td>{a('medizin/#heilpraktikerin', 'Akupunktur')} bei unserer Heilpraktikerin, je Sitzung</td><td>90&nbsp;€</td></tr></table>
 <table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>
 <tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price_labor('longevity_check')}</td></tr>
 <tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
