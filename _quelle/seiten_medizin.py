@@ -429,7 +429,7 @@ def help_apherese():
     wk = "".join(f'<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{d}</p></div>' for i, (n, d) in enumerate(werte, 1))
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.',
-    book('Arztgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
+    book('Aufklärungsgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
     '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
@@ -446,7 +446,7 @@ def help_apherese():
 
 <section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
 <div><h2>So läuft es ab</h2>{schritte([
-    ('Arztgespräch', ' Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.'),
+    ('Aufklärungsgespräch', ' Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.'),
     ('Labor vorher', ' Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.'),
     ('Behandlung', ' Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.'),
     ('Auswertung', ' Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.'),
@@ -457,7 +457,7 @@ def help_apherese():
 </div></div></section>
 {team_mini(['kafle', 'gusic', 'gentsch'])}
 {fh}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Arztgespräch vereinbaren', 'btn', url=dtermin('inus_sprechstunde'))}</div></div></section>"""
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Aufklärungsgespräch vereinbaren', 'btn', url=dtermin('inus_sprechstunde'))}</div></div></section>"""
     return body, [fld, proc]
 
 
