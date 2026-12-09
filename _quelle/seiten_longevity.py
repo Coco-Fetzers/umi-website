@@ -30,7 +30,7 @@ def longevity():
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/nad-infusion/', 'Infusion', 'NAD+-Infusion und NAD+-Kur', 'NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.', price('nad_infusion') + ' je Infusion')}
 {card('longevity/infusionen/', 'Menü', 'Infusionsmenü', '17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.', 'ab ca. ' + price('infusion_ab', ''))}
-{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', '')}
+{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', 'ab ca. ' + price('hyperthermie_sitzung', ''))}
 </div></div></section>
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
