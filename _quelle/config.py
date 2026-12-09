@@ -142,9 +142,9 @@ PREISE = {
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.
 # None = Platzhalter "… €". Auf der Website mit "ca.".
 INFUSIONSPREISE = {
-    "winter": "69 €", "winter_plus": "169 €", "myers": "139 €",
+    "winter": "80 €", "winter_plus": "169 €", "myers": "139 €",
     "recharge": "79 €", "recharge_plus": "139 €", "recharge_premium": "169 €",
-    "sport": "55 €", "sport_plus": "135 €", "night_out": None,
+    "sport": "55 €", "sport_plus": "135 €", "night_out": "60 €",
     "longevity": "139 €", "longevity_plus": "179 €", "longevity_premium": "219 €",
     "glow": "55 €", "glow_plus": "185 €", "mito": "109 €", "mito_plus": "239 €",
     "nad": "349 €",

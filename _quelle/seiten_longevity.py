@@ -105,7 +105,7 @@ def nad():
 
 INFUSIONEN = [
     # (Name, Inhalt, Preis-Schlüssel in config.INFUSIONSPREISE)
-    ("Winter", "Vitamin C, Zink, Lysin", "winter"),
+    ("Winter", "Vitamin C 7,5 g, Zink, Lysin", "winter"),
     ("Winter Plus", "Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren", "winter_plus"),
     ("Myers-Infusion", "Vitamin C, B-Vitamine, Folsäure", "myers"),
     ("Recharge", "Mikronährstoff-Rezeptur als Fertigpräparat", "recharge"),
@@ -113,7 +113,7 @@ INFUSIONEN = [
     ("Recharge Premium", "Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen", "recharge_premium"),
     ("Sport", "vier Aminosäuren", "sport"),
     ("Sport Plus", "L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.", "sport_plus"),
-    ("Night Out", "Elektrolyte, Glukose, Vitamin C, Magnesium · am besten vor dem Abend", "night_out"),
+    ("Night Out", "Elektrolyte, Glukose, Magnesium · am besten vor dem Abend", "night_out"),
     ("Longevity", "Eumetabol Detox: Fertigpräparat mit Mikronährstoffen", "longevity"),
     ("Longevity Plus", "mit Spermidin", "longevity_plus"),
     ("Longevity Premium", "mit Polyphenolen aus der Olive (Oliphenolia)", "longevity_premium"),
