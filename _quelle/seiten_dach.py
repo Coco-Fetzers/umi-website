@@ -606,7 +606,7 @@ def team():
                 lds.append({"@context": "https://schema.org", "@type": "Physician", "name": name,
                             "description": role, "worksFor": {"@type": "MedicalClinic", "name": "UMI Stuttgart"}})
         groups.append(f'<h2 style="margin-top:12px">{g}</h2><div class="team" style="margin:20px 0 48px">{"".join(cards)}</div>')
-    body = f"""{hero('Über uns', 'Das Team von UMI Stuttgart',
+    body = f"""{hero('Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen', 'Das Team von UMI Stuttgart',
     'Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.',
     book() + a('praxis/', 'Unsere Räume', 'btn ghost'))}
 <section class="bg-white"><div class="wrap">{''.join(groups)}</div></section>
