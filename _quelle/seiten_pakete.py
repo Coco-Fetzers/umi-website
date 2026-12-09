@@ -5,7 +5,7 @@ import config as C
 from bausteine import hero, liste, gutschein_hinweis
 
 GKHT = "Ganzkörperhyperthermie"
-HRV = "Messung des vegetativen Nervensystems (HRV)"
+HRV = "Messung des vegetativen Nervensystems (VNS)"
 
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext)])
 LAB_CHECK_PLUS = ["Großes Blutbild", "Nieren- und Leberwerte", "Natrium, Kalium, Calcium, Magnesium", "Vitamin D",

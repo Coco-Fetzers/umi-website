@@ -169,7 +169,7 @@ def subhealth():
         ["Sie sind seit Monaten müde und erschöpft", "Die Werte beim Hausarzt sind „normal“", "Schlaf und Urlaub bringen keine Erholung mehr",
          "Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen"],
         ABLAUF_STD,
-        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit HRV-Messung. Es kostet {price_labor('energie_check', inline=True)}."),
+        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit VNS-Messung. Es kostet {price_labor('energie_check', inline=True)}."),
          ("Früher hieß das Sub-Health-Sprechstunde?", "Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.")],
         a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
 
@@ -471,8 +471,8 @@ def energie_check():
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
         preis_html=price_labor("energie_check"),
         enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien, oxidativer Stress)",
-                   "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (HRV)"],
-        ablauf=[("Erstgespräch", " Ausführliche Anamnese, etwa 45 Minuten."), ("Labor und HRV", " Blutabnahme und Messung, am selben Tag möglich."),
+                   "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (VNS)"],
+        ablauf=[("Erstgespräch", " Ausführliche Anamnese, etwa 45 Minuten."), ("Labor und VNS-Messung", " Blutabnahme und Messung, am selben Tag möglich."),
                 ("Auswertung", " Die Ergebnisse liegen meist nach zwei bis drei Wochen vor."), ("Befundgespräch", " Ergebnisse verstehen, Plan festlegen.")],
         passt=["Sie sind seit Monaten erschöpft", "Ihre Werte beim Hausarzt sind unauffällig", "Sie wollen wissen, woran es liegt"],
         passt_nicht=["Sie haben akute Beschwerden, die rasch abgeklärt werden müssen", "Sie suchen nur eine einzelne Infusion"],
@@ -601,7 +601,7 @@ def diagnostik():
             ("Hormonstatus", "Hormonachsen, abgestimmt auf Ihre Fragestellung"),
             ("Neurostress-Profil", "Stresshormone und Botenstoffe"),
             ("Neuro- und Autoimmunprofile", "spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen"),
-            ("HRV- und VNS-Analyse", "Herzratenvariabilität und vegetatives Nervensystem"),
+            ("VNS-Analyse", "Messung des vegetativen Nervensystems"),
             ("Erweitertes Labor", "Blutgerinnung, Hormonachsen, Histamin und Mastzellen")]),
         ("umwelt", "Umweltmedizin", [
             ("Schwermetalle", "z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat"),
@@ -666,7 +666,7 @@ PAGES = [
          "H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.",
          help_apherese, line="med", nav="ther", crumbs=MED + [(None, "H.E.L.P.-Apherese")]),
     Page("energie-check", "Energie-Kompass: immer müde? · UMI Stuttgart",
-         "Energie-Kompass bei UMI Stuttgart: Erschöpfung abklären mit Neurostress, Zellenergie, Mikronährstoffen, HRV und Therapieplan. Termin online buchen.",
+         "Energie-Kompass bei UMI Stuttgart: Erschöpfung abklären mit Neurostress, Zellenergie, Mikronährstoffen, VNS-Analyse und Therapieplan. Termin online buchen.",
          energie_check, line="med", nav="med", crumbs=MED + [(None, "Energie-Kompass")]),
     Page("medizin/regenerationskuren", "Regenerationskuren: Hyperthermie, Oxyvenierung, Farblaser · UMI",
          "Regenerationskuren in Stuttgart: Ganzkörperhyperthermie, Oxyvenierung und Farblaser als Kur mit festem Ablauf und voraussichtlichem Preis.",
@@ -675,6 +675,6 @@ PAGES = [
          "Hyperthermie in Stuttgart-Vaihingen: Ganzkörperhyperthermie moderat bis 40,5 °C mit wIRA, ärztlich überwacht. Ablauf, Gegenanzeigen und Kosten je Sitzung.",
          hyperthermie, line="med", nav="med", crumbs=MED + [(None, "Ganzkörperhyperthermie")]),
     Page("labordiagnostik", "Labordiagnostik Stuttgart privat · UMI Medizin",
-         "Labordiagnostik bei UMI Stuttgart mit rund 500 Laborwerten: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, HRV. Ärztlich ausgewählt nach dem Erstgespräch.",
+         "Labordiagnostik bei UMI Stuttgart mit rund 500 Laborwerten: Immunstatus, Entzündung, Zellenergie, Mikronährstoffe, Schwermetalle, VNS-Analyse. Ärztlich ausgewählt nach dem Erstgespräch.",
          diagnostik, line="med", nav="med", crumbs=MED + [(None, "Diagnostik")]),
 ]

@@ -22,7 +22,7 @@ def longevity():
     book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
-{card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), HRV-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
+{card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
 {card('longevity/#pakete', 'Mehr messen', 'Longevity Insight Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
 </div></div></section>
@@ -39,7 +39,7 @@ def longevity():
 {AP_BLOCK if C.APHERESE_RESET_AKTIV else '<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>' + PF_KARTE + '</div>'}
 </div></div></section>
 <section id="ausgleichen"><div class="wrap"><div class="grid g2">
-<div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit HRV, Entspannungstraining und Hormonberatung für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
+<div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit VNS-Analyse, Entspannungstraining und Hormonberatung für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
 <div class="box"><span class="eyebrow">Dranbleiben</span><h3>Check-ins</h3><p>Nach 3 oder 6 Monaten schauen wir gemeinsam, was sich verändert hat. Check-ins buchst du direkt online.</p>{book('Check-in buchen', 'btn small ghost')}</div>
 </div></div></section>
 <section class="bg-soft"><div class="wrap"><div class="split">
@@ -60,8 +60,8 @@ def check():
         lead="Wissen, wo du stehst. Der Longevity Insight misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
         preis_html=price_labor("longevity_check"),
         enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor mit UMI Zellprofil, rund 45 Werte: UMI Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index",
-                   "Nervensystem-Messung (HRV)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
-        ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und HRV", " am selben Termin, nüchtern."),
+                   "Nervensystem-Messung (VNS)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
+        ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und VNS-Messung", " am selben Termin, nüchtern."),
                 ("Auswertung", " nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
         passt=["du gesund bist und wissen willst, wo du stehst", "du gezielt etwas tun willst statt zu raten", "du Wert auf eine ärztliche Einordnung legst"],
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
@@ -273,7 +273,7 @@ def reset():
 
 def preise():
     rows = [
-        ("longevity/check/", "Longevity Insight", "Gespräch, Labor, HRV, Auswertung", price_labor("longevity_check")),
+        ("longevity/check/", "Longevity Insight", "Gespräch, Labor, VNS, Auswertung", price_labor("longevity_check")),
         ("longevity/supplement-analyse/", "Nährstoff-Kompass", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price_labor("supplement_analyse")),
         ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
         ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
@@ -299,7 +299,7 @@ PAGES = [
          "UMI Longevity in Stuttgart: Longevity Insight, NAD+-Infusion, Infusionsmenü und Nährstoff-Kompass. Ärztlich, mit Messwerten statt Versprechen.",
          longevity, line="lon", nav="lon", crumbs=[(None, "UMI Longevity")]),
     Page("longevity/check", "Longevity Insight: Longevity-Check Stuttgart · UMI Longevity",
-         "Longevity Insight in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, HRV und persönlichem Plan. Jetzt online buchen.",
+         "Longevity Insight in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, VNS-Analyse und persönlichem Plan. Jetzt online buchen.",
          check, line="lon", nav="lon", crumbs=LON + [(None, "Longevity Insight")]),
     Page("longevity/nad-infusion", "NAD+ Infusion Stuttgart · UMI Longevity",
          "NAD+-Infusion (250 mg) und NAD+-Kur in Stuttgart, mit ärztlichem Gespräch und unter Aufsicht. Ablauf, Dauer und voraussichtliche Kosten ca. 349 €.",
