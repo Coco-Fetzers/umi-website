@@ -44,7 +44,7 @@ def medizin():
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
         ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. 185 €.", price("apherese_programm", "ca.")),
         ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price_labor("energie_check")),
-        ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
+        ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", "ab ca. " + price("hyperthermie_sitzung", "")),
     ])
     return f"""{hero('UMI Medizin', 'Ursachen finden.',
     'Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.',
