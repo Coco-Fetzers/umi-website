@@ -24,11 +24,25 @@ def voucher_cards(series="g"):
         wunsch = amount == "Wunschbetrag"
         wert = "500" if wunsch else amount.replace(" €", "")
         motiv = "gesundheit" if series == "g" else "longevity"
-        out.append(f"""<div class="voucher-item"><div class="voucher v{i}" role="img" aria-label="Wertgutschein {'Wunschbetrag ab 50 €' if wunsch else amount}, {name}">
+        k = f"{series}-{wert}"
+        out.append(f"""<div class="voucher-item"><div class="voucher v{i} zoombar" role="button" tabindex="0" data-gk="{k}" data-titel="{name}{' (Beispiel 200 €)' if wunsch else ''}" aria-label="Gutschein {name} {'Wunschbetrag ab 50 €' if wunsch else amount} groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
 <div class="amount{' wunsch' if wunsch else ''}">{amount}{'<span class="ab">ab 50 €</span>' if wunsch else ''}</div>{ring}</div>
 {shop("Betrag wählen" if wunsch else f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
+
+
+def gk_lightbox():
+    """Grosse Ansicht der echten Gutscheinkarte (Vorder- und Rueckseite), CoCo 09.12.2026."""
+    return f"""<dialog class="gk-lightbox" id="gk-lightbox" aria-label="Gutschein ansehen">
+<div class="gkl-kopf"><h2 id="gkl-titel">Gutschein</h2><button type="button" class="gk-zu" aria-label="Schließen" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">Vorderseite</p><img id="gkl-vorne" alt="Vorderseite des Gutscheins" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein</p><img id="gkl-hinten" alt="Rückseite des Gutscheins" width="1191" height="561">
+</dialog>
+<script>(function(){{var d=document.getElementById('gk-lightbox');var base="{a_img('gutschein-vorschau/')}";
+function zeig(v){{document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){{v.addEventListener('click',function(){{zeig(v)}});v.addEventListener('keydown',function(e){{if(e.key==='Enter'||e.key===' '){{e.preventDefault();zeig(v)}}}});}});
+d.addEventListener('click',function(e){{if(e.target===d)d.close();}});}})();</script>"""
 
 
 # ------------------------------------------------------------ Gutscheine
@@ -297,6 +311,7 @@ def gutscheine():
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
 <div style="margin-top:24px">{voucher_cards('l')}</div>
+{gk_lightbox()}
 <p class="voucher-meta muted">Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab 50 €. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 {'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}
 </div></section>
@@ -306,8 +321,8 @@ def gutscheine():
 <p>Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:</p>
 <table class="price-table"><tr><th>Wert</th><th>zum Beispiel</th></tr>
 <tr><td>150 €</td><td style="white-space:normal;font-weight:400">eine Infusion aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder ein Vorgespräch</td></tr>
-<tr><td>300 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} oder mehrere Infusionen</td></tr>
-<tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('longevity/check/', 'Longevity Insight')}</td></tr>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">zwei bis drei Infusionen aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder mehrere Beratungen zum {a('longevity/pflanzenwissen/', 'Pflanzenwissen')}</td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('internistische-sprechstunde/#pakete', 'UMI Kompass Start')}, eine {a('longevity/nad-infusion/', 'NAD+-Infusion')} oder eine Sitzung {a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</td></tr>
 <tr><td>Wunschbetrag</td><td style="white-space:normal;font-weight:400">jeder Betrag ab 50 €, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die {a('longevity/nad-infusion/', 'NAD+-Kur')} oder die {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
