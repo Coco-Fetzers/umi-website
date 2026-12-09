@@ -94,7 +94,7 @@ PAKET_PREISE_NEU = {
     "Darm-Balance": ("556 €", "222 €"),
     "Stress-Neustart": ("916 €", "527 €"),
     "Longevity Aufbruch": ("1.875 €", "566 €"),
-    "Longevity 365": ("23.142 €", "1.131 €"),
+    "Longevity 365": ("23.327 €", "1.131 €"),
 }
 
 PREISE = {
@@ -139,7 +139,7 @@ PREISE = {
     "paket_help": "6.335 €",  # 185 Aufklärung + 3 × 2.050 (CoCo 09.12.), ab 2027
     "paket_longevity_package": "1.875 €",
     "paket_gesundheitscheck_vital": "911 €",
-    "paket_longevity_jahr": "23.142 €",
+    "paket_longevity_jahr": "23.327 €",
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.
