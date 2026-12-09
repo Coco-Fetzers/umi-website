@@ -48,7 +48,11 @@ def longevity():
     ('Messen', ' Labor und Messungen, die über den Routine-Check hinausgehen.'),
     ('Auswertung', ' Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.'),
     ('Check-in', ' Nach einigen Monaten wird nachgemessen.')])}</div>
-<div class="box"><h3>Was wir nicht tun</h3><p>Wir versprechen keine Verjüngung und keine Wunder. Longevity heißt für uns: gesund älter werden, mit Wissen statt Bauchgefühl. Jede Infusion und jede Behandlung gibt es nur nach ärztlicher Aufklärung.</p></div>
+<div class="box nicht-tun"><h3>Was wir nicht tun</h3><ul>
+<li><span aria-hidden="true">✕</span>keine Verjüngungsversprechen</li>
+<li><span aria-hidden="true">✕</span>keine Wundermittel</li>
+<li><span aria-hidden="true">✕</span>keine Behandlung ohne ärztliche Aufklärung</li></ul>
+<p>Longevity heißt für uns: gesund älter werden, mit Wissen statt Bauchgefühl.</p></div>
 </div></div></section>
 {gutschein_hinweis(True)}"""
 

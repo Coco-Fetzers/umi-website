@@ -538,3 +538,10 @@ body.home main>section.tight{padding:22px 0}
 body.home main>section.tight.bg-dark{padding:48px 0}
 @media (max-width:760px){body.home main>section:not(.hero){padding:44px 0}body.home main>section.tight{padding:16px 0}}
 @media (max-width:760px){.nur-desktop{display:none!important}}
+/* Longevity: kompakter Kasten "Was wir nicht tun" */
+.split>.box.nicht-tun{align-self:center;padding:26px 28px;border-left:4px solid var(--euca-deep)}
+.nicht-tun h3{font-size:19px;margin:0 0 12px}
+.nicht-tun ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.nicht-tun li{display:flex;align-items:center;gap:10px;font-size:15.5px}
+.nicht-tun li span{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--shell);color:var(--euca-deep);font-weight:700}
+.nicht-tun p{margin:0;font-size:15px;color:var(--muted)}
