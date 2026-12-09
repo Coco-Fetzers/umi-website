@@ -511,3 +511,8 @@ details.aufklapp summary{cursor:pointer;text-decoration:underline;text-underline
 details.aufklapp summary::-webkit-details-marker{display:none}
 details.aufklapp summary::after{content:" ↓";text-decoration:none;display:inline-block;margin-left:4px}
 details.aufklapp[open] summary::after{content:" ↑"}
+/* Knoepfe in Boxen: gleicher Abstand zum rechten Rand (CoCo 09.12.2026) */
+.banner{padding:40px 32px}
+.hint{padding:24px 31px 24px 32px}
+.banner>div:last-child:has(>.btn){justify-self:end}
+@media (max-width:760px){.banner,.hint{padding:24px}.banner>div:last-child:has(>.btn){justify-self:start}}
