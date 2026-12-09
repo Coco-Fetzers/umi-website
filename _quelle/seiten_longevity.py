@@ -32,7 +32,7 @@ def longevity():
 {card('longevity/infusionen/', 'Menü', 'Infusionsmenü', '17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.', 'ab ca. ' + price('infusion_ab', ''))}
 {card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', 'ab ca. ' + price('hyperthermie_sitzung', ''))}
 </div></div></section>
-<section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2">
+<section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2 gleich">
 <div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
 {card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
 {('<div style="margin-top:16px">' + PF_KARTE + '</div>') if C.APHERESE_RESET_AKTIV else ''}</div>
