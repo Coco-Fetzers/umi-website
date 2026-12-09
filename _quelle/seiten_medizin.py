@@ -62,13 +62,13 @@ def medizin():
 <p class="lead">Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.</p>
 <div class="grid g3" style="margin-top:28px">{th}</div>
 <div class="split" style="margin-top:48px">
-<div><h2>Begleitend</h2>{liste(["Darmaufbau und Mikrobiom-Management", "Orthomolekulare und funktionelle Nährstofftherapie", "Hormontherapie", "Stress- und Schlafmanagement", "Ernährung, Lebensstil und Stressregulation", f"Beratung zu Heilpflanzen mit Evelyn Gentsch ({a('longevity/pflanzenwissen/', 'Pflanzenwissen')})"])}
+<div class="box"><h3>Begleitend</h3>{liste(["Darmaufbau und Mikrobiom-Management", "Orthomolekulare und funktionelle Nährstofftherapie", "Hormontherapie", "Stress- und Schlafmanagement", "Ernährung, Lebensstil und Stressregulation", f"Beratung zu Heilpflanzen mit Evelyn Gentsch ({a('longevity/pflanzenwissen/', 'Pflanzenwissen')})"])}
 <p class="small muted">Frauengesundheit und Wechseljahre: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.</p></div>
-<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p>{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div>
+<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p>{hp}<p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p><div class="box-cta">{tel('btn small ghost', 'Anrufen: ' + C.TEL)}</div></div>
 </div>
 <div class="split" style="margin-top:32px">
 <div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0">{a('umweltmedizin/', 'Mehr zur Umweltmedizin')}</p></div>
-<div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p>{tel('btn small ghost', 'Anrufen')}</div>
+<div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p><div class="box-cta">{tel('btn small ghost', 'Anrufen')}</div></div>
 </div></div></section>
 <section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p>{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn small')}</div></div></section>"""
 

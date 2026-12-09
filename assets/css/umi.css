@@ -527,3 +527,7 @@ details.aufklapp[open] summary::after{content:" ↑"}
 .gkl-kopf{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.gkl-kopf h2{margin:0;font-size:22px}
 .gk-lightbox .gk-zu{background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:var(--slate);padding:4px 8px}
 @media (max-width:760px){.voucher .vzoom .t{display:none}.voucher .vzoom{top:8px;bottom:auto;right:8px;padding:2px 7px}}
+/* Kaesten mit Knopf: gleicher Abstand Text-Knopf (CoCo 09.12.2026) */
+.box>p:has(+ .box-cta){margin-bottom:0}
+.box .box-cta{margin-top:16px}
+.split:has(>.box){align-items:stretch}
