@@ -606,10 +606,12 @@ def team():
                 lds.append({"@context": "https://schema.org", "@type": "Physician", "name": name,
                             "description": role, "worksFor": {"@type": "MedicalClinic", "name": "UMI Stuttgart"}})
         groups.append(f'<h2 style="margin-top:12px">{g}</h2><div class="team" style="margin:20px 0 48px">{"".join(cards)}</div>')
-    body = f"""{hero('Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen', 'Das Team von UMI Stuttgart',
-    'Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.',
-    book() + a('praxis/', 'Unsere Räume', 'btn ghost'))}
-<section class="bg-white"><div class="wrap">{''.join(groups)}</div></section>
+    body = f"""{hero('Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen', 'Über UMI Stuttgart',
+    'Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.',
+    book() + a('praxis/', 'Unsere Räume', 'btn ghost'),
+    extra='<p>Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen. <b>UMI Medizin</b> steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region. <b>UMI Longevity</b> richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.</p><p>Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.</p>')}
+<section class="bg-white"><div class="wrap"><h2>Das Team von UMI Stuttgart</h2>
+<p class="lead" style="max-width:760px">Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.</p>{''.join(groups)}</div></section>
 <section class="tight"><div class="wrap"><div class="hint"><p><b>Was Patientinnen und Patienten über uns sagen,</b> lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.</p><a class="btn ghost small" href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></div></div></section>
 <section><div class="wrap"><div class="hint"><p><b>Wir suchen Verstärkung</b> für Pflege und Ärzteteam.</p>{a('karriere-stellenangebote-jobs/', 'Zu den Stellen', 'btn ghost small')}</div></div></section>"""
     return body, lds
