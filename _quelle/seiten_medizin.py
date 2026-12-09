@@ -351,7 +351,7 @@ def apherese():
 
 <section class="bg-dark" id="eluat"><div class="wrap"><div class="split">
 <div><span class="eyebrow" style="color:var(--euca)">Eluat-Analyse</span><h2 style="color:var(--shell)">Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.</h2></div>
-<div><p>Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.</p><p>Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte 86,75&nbsp;€ bis 568&nbsp;€.</p></div>
+<div><p>Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.</p><p>Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. 81&nbsp;€ bis 925&nbsp;€.</p></div>
 </div></div></section>
 
 <section class="bg-white" id="fuer-wen"><div class="wrap"><div class="split wide">
@@ -376,7 +376,7 @@ def apherese():
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
     'Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten',
-    'Auf Wunsch Analyse des Eluats in einem externen Labor, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang',
+    'Auf Wunsch Analyse des Eluats in einem externen Labor, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang',
     'Nachgespräch',
 ])}
 <table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr></table>
@@ -606,7 +606,7 @@ def diagnostik():
         ("umwelt", "Umweltmedizin", [
             ("Schwermetalle", "z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat"),
             ("Umweltbelastungen", "z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat"),
-            ("Eluat-Analyse", "Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, 86,75&nbsp;€ bis 568&nbsp;€ je nach Umfang"),
+            ("Eluat-Analyse", "Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang"),
             ("Umweltmedizin", "Anamnese, Messung und Einordnung: " + a("umweltmedizin/", "zum Schwerpunkt"))]),
         ("untersuchungen", "Untersuchungen in der Praxis", [
             ("Körperliche Untersuchung", "mit ausführlicher Anamnese"), ("Ruhe-EKG", ""),
