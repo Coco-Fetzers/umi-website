@@ -367,7 +367,7 @@ def apherese():
 <section id="ablauf"><div class="wrap"><div class="split">
 <div><h2>So läuft es ab</h2><div class="svg-schema" style="margin-bottom:32px">{schema_svg()}</div>{schritte([
     ('Aufklärungsgespräch', ' Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.'),
-    ('Labor vorher', ' Wir messen die Werte, auf die es in Ihrem Fall ankommt.'),
+    ('Labor vorher (optional)', ' Wir messen die Werte, auf die es in Ihrem Fall ankommt.'),
     ('Zwei Behandlungen', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.'),
     ('Auswertung', ' Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.'),
 ])}</div>
