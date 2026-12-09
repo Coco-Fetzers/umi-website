@@ -495,6 +495,9 @@ def kosten():
 <tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese')}: Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr>
 <tr><td>INUSpherese: zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr>
 <tr><td>INUSpherese: Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr>
+<tr><td>{a('medizin/help-apherese/', 'H.E.L.P.-Apherese')} (ab Anfang 2027): Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr>
+<tr><td>H.E.L.P.-Apherese: zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch</td><td>{price('help_programm', 'ca.')}</td></tr>
+<tr><td>H.E.L.P.-Apherese: jede weitere Sitzung</td><td>{price('help_sitzung', 'ca.')}</td></tr>
 <tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price_labor('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', 'ca.')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>

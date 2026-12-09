@@ -103,7 +103,10 @@ PREISE = {
     "inus_aufklaerung": "185 €",
     "apherese_programm": "5.150 €",
     "apherese_sitzung": "2.575 €",
-    "help_sitzung": None,
+    # H.E.L.P.-Apherese ab Anfang 2027 (CoCo 09.12.2026): Aufklärungsgespräch 185 €, je Sitzung 2.050 €, zwei Sitzungen inkl. Aufklärung 4.285 €
+    "help_aufklaerung": "185 €",
+    "help_programm": "4.285 €",
+    "help_sitzung": "2.050 €",
     "energie_check": "913 €",
     "kur_hyperthermie": "350 € je Sitzung",
     "kur_oxyvenierung": "810 €",

@@ -417,7 +417,7 @@ def help_apherese():
         ("Was bedeutet „außerhalb der Zulassung“?", "Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen."),
         ("Wie lange dauert eine Behandlung?", "Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit."),
         ("Ist die Behandlung gut verträglich?", "Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf."),
-        ("Was kostet die H.E.L.P.-Apherese?", f"Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Die Preise nennen wir, sobald sie feststehen, gern auch vorab als schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
+        ("Was kostet die H.E.L.P.-Apherese?", f"Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch {price('help_aufklaerung', 'ca.')}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch {price('help_programm', 'ca.')}, jede weitere Sitzung {price('help_sitzung', 'ca.')}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese",
             "description": "Apherese-Verfahren, bei UMI Stuttgart als Off-Label-Anwendung nach ärztlicher Prüfung."}
@@ -449,7 +449,9 @@ def help_apherese():
     ('Behandlung', ' Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.'),
     ('Auswertung', ' Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.'),
 ])}</div>
-<div class="box"><h3>Kosten</h3><p>Die H.E.L.P.-Apherese ist <b>ab Anfang 2027</b> verfügbar. Abgerechnet wird nach GOÄ. Die Preise folgen, auf Wunsch erhalten Sie dann vorab einen schriftlichen Kostenvoranschlag.</p>
+<div class="box"><h3>Kosten</h3><p>Die H.E.L.P.-Apherese ist <b>ab Anfang 2027</b> verfügbar. Voraussichtliche Kosten nach GOÄ:</p>
+<table class="price-table" style="margin:0 0 8px"><tr><td>Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr><tr><td>Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch</td><td>{price('help_programm', 'ca.')}</td></tr><tr><td>Jede weitere Sitzung</td><td>{price('help_sitzung', 'ca.')}</td></tr></table>
+<p class="small muted">Kostenvoranschlag auf Wunsch.</p>
 <p>Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
 <p style="margin:0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p></div>
 </div></div></section>
