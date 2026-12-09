@@ -385,7 +385,7 @@ def apherese():
 </div>
 <div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Wann wir keine INUSpherese® machen</h3>
 <p>Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:</p>
-{liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'zu niedrige Fibrinogen- oder Albuminwerte', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
+{liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
 <p class="small muted" style="margin:0">Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.</p></div>
 </div></section>
 
