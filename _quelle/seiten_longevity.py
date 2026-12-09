@@ -207,7 +207,7 @@ def supplement():
 
 
 
-WECHSELJAHRE = """<p><b>Die Wechseljahre mit Pflanzenwissen begleiten.</b> Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest. Wenn du medizinische Fragen zu Hormonen hast, ist unsere Ärztin im Haus für dich da.</p>"""
+WECHSELJAHRE = """<p><b>Die Wechseljahre mit Pflanzenwissen begleiten.</b> Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.</p>"""
 
 
 def pflanzen():
