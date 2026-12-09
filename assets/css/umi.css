@@ -545,3 +545,5 @@ body.home main>section.tight.bg-dark{padding:48px 0}
 .nicht-tun li{display:flex;align-items:center;gap:10px;font-size:15.5px}
 .nicht-tun li span{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--shell);color:var(--euca-deep);font-weight:700}
 .nicht-tun p{margin:0;font-size:15px;color:var(--muted)}
+.stapel{display:flex;flex-direction:column;gap:24px}
+.stapel>.box{flex:1}
