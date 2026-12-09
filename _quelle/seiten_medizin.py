@@ -18,7 +18,6 @@ SCHWERPUNKTE = [
     ("long-covid-sprechstunde/", "Beschwerden nach Infektionen", "Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung."),
     ("umweltmedizin/", "Umweltmedizin", "Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt."),
     ("darmgesundheit/", "Darm und Verdauung", "Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan."),
-    ("internistische-sprechstunde/#pakete", "UMI Kompass Start", "Zum Kennenlernen: Arztgespräch, Messung des vegetativen Nervensystems und Befundbesprechung. Als UMI Kompass Plus und Vital mit Labor."),
 ]
 
 
