@@ -54,6 +54,7 @@ def medizin():
 <p class="lead">In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.</p>
 <div class="grid g3" style="margin-top:28px">{sp}</div></div></section>
 <section><div class="wrap"><span class="eyebrow">Pakete</span><h2>Klare Abläufe, voraussichtliche Kosten vorab</h2>
+<p class="lead">Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.</p>
 <div class="grid g3" style="margin-top:28px">{pk}</div>
 <p class="small muted" style="margin-top:16px">Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.</p></div></section>
 <section class="bg-white" id="therapien"><div class="wrap">
