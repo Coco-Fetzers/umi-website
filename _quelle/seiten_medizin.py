@@ -293,7 +293,7 @@ VERFAHREN = [
     ("Lipidapherese", "Sammelbegriff für Verfahren, die vor allem Blutfette senken", "nein"),
     ("Immunadsorption", "bindet gezielt Antikörper an eine Säule", "nein"),
     ("Plasmaaustausch", "Plasma wird verworfen und durch eine Lösung ersetzt", "nein"),
-    ("Dialyse", "ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Stoffe", "nein"),
+    ("Dialyse", "ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut", "nein"),
 ]
 
 
