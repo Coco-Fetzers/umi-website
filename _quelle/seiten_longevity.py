@@ -234,7 +234,7 @@ def pflanzen():
     ('Fragebogen', ' Du füllst vorab einen kurzen Fragebogen aus.'),
     ('Gespräch', ' 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.'),
     ('Zusammenfassung', ' Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.')])}</div>
-<div class="box"><h3>Gut zu wissen</h3><p style="margin:0">Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis. Bei UMI geht das unter einem Dach.</p></div>
+<div class="box"><h3>Gut zu wissen</h3><p style="margin:0">Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.</p></div>
 </div></div></section>
 <section><div class="wrap"><div class="grid g2">
 <div class="box"><h3>Kosten</h3><table class="price-table">
