@@ -532,3 +532,8 @@ details.aufklapp[open] summary::after{content:" ↑"}
 .box .box-cta{margin-top:16px}
 .split:has(>.box){align-items:stretch}
 @media (min-width:761px){.gleich{grid-template-rows:auto auto 1fr;row-gap:0}.gleich>div{display:grid;grid-row:span 3;grid-template-rows:subgrid}.gleich>div>h2{align-self:end}}
+/* Startseite: weniger Abstand zwischen den Themen (CoCo 09.12.) */
+body.home main>section:not(.hero){padding:60px 0}
+body.home main>section.tight{padding:22px 0}
+body.home main>section.tight.bg-dark{padding:48px 0}
+@media (max-width:760px){body.home main>section:not(.hero){padding:44px 0}body.home main>section.tight{padding:16px 0}}
