@@ -760,7 +760,7 @@ STUDIEN = [
          "Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.", "https://pubmed.ncbi.nlm.nih.gov/37017433/"),
     ]),
     ("Biologisches Altern: aktuelle Forschung", "Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.", [
-        ("Buck Institute u. a. · Aging Cell 2025 · USA", "Randomisierte, verblindete Studie mit Scheinbehandlung, 42 Teilnehmende",
+        ("Buck Institute u. a. · Aging Cell 2025 · USA", "Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende",
          "Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.",
          "Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.", "https://pubmed.ncbi.nlm.nih.gov/40424097/"),
         ("Studie 2025 · TU Dresden", "Vorher-nachher-Studie mit 12 Personen nach INUSpherese®",
@@ -786,10 +786,7 @@ def studien():
     return f"""{hero('Forschung · Apherese', 'Was Studien zeigen und was nicht',
     'Wir erklären offen, was Studien zur INUSpherese® und zu verwandten Apherese-Verfahren gemessen haben. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.', '', 'med')}
 <section class="bg-white"><div class="wrap">
-<div class="split"><div><h2>So lesen Sie diese Seite</h2>
-<p>Die meisten Studien zur Apherese vergleichen Werte <b>vor und nach</b> der Behandlung. Das zeigt, was der Filter zurückhält. Es zeigt nicht sicher, ob es Ihnen danach besser geht. Dafür braucht es Studien mit einer <b>Scheinbehandlung</b> zum Vergleich.</p>
-<p>Wir haben die Studien deshalb nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen.</p></div>
-<div class="box"><h3>Ehrlich gesagt</h3><p>Studien mit Scheinbehandlung gibt es zur INUSpherese® bisher nicht. Bei anderen Apherese-Verfahren haben solche Studien bei einzelnen Erkrankungen keinen Vorteil gegenüber der Scheinbehandlung gezeigt. Wir sagen Ihnen deshalb offen, was wir messen können und was nicht.</p></div></div>
+<p style="max-width:760px">Die meisten Studien zur Apherese vergleichen Werte <b>vor und nach</b> der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen.</p>
 {gruppen}
 <h2 style="margin-top:48px">Hintergrund: Wie Mikroplastik in den Körper gelangt</h2>
 <ul class="studien-hg">{hg}</ul>
