@@ -36,7 +36,7 @@ def kreislauf(help=False):
                 f'<text x="{x+w/2}" y="{y+h/2+(2 if sub else 6)}" text-anchor="middle" font-size="18" font-weight="600" fill="{col}">{t}</text>{s}')
 
     def nr(x, y, n):
-        return f'<text x="{x}" y="{y}" font-size="14" font-weight="600" fill="{MIST_D}">0{n}</text>'
+        return ''  # Schrittnummern entfernt (CoCo 09.12.2026)
     filt = ("Filter", "H.E.L.P.") if help else ("Filter", "INUSpherese® TKM58")
     name = "H.E.L.P.-Apherese" if help else "INUSpherese®"
     eluat = "" if help else (f'<path d="M570 120 V196" stroke="{SLATE}" stroke-dasharray="4 5" stroke-width="2" fill="none"/>'

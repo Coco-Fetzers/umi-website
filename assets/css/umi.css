@@ -515,4 +515,5 @@ details.aufklapp[open] summary::after{content:" ↑"}
 .banner{padding:40px 32px}
 .hint{padding:24px 31px 24px 32px}
 .banner>div:last-child:has(>.btn){justify-self:end}
-@media (max-width:760px){.banner,.hint{padding:24px}.banner>div:last-child:has(>.btn){justify-self:start}}
+.hint>.btn,.hint>.btns{margin-left:auto}
+@media (max-width:760px){.banner,.hint{padding:24px}}
