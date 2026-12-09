@@ -203,7 +203,7 @@ BILDBAND = {
     "internistische-sprechstunde": ("band-sprechzimmer-2.jpg", "Untersuchungszimmer mit Liege"),
     "ganzheitliche-sprechstunde": ("band-besprechung.jpg", "Besprechungsecke mit Orchidee"),
     "inuspherese-zentrum-stuttgart": ("band-inuspherese-raum.jpg", "Behandlungsraum für die INUSpherese mit Liegesesseln"),
-    "medizin/help-apherese": ("band-inuspherese-behandlung.jpg", "Patientin während einer Apherese-Behandlung"),
+    "medizin/help-apherese": ("band-flur.jpg", "Flur der Praxis UMI Stuttgart"),
     "ganzkoerperhyperthermie": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "medizin/regenerationskuren": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "longevity": ("band-besprechung.jpg", "Besprechungsecke mit Orchidee"),
