@@ -415,7 +415,7 @@ def apherese():
 
 def help_apherese():
     fh, fld = faq([
-        ("Was ist der Unterschied zur INUSpherese®?", "Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie ist vor allem auf Blutfette und Fibrinogen ausgerichtet."),
+        ("Was ist der Unterschied zur INUSpherese®?", "Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können."),
         ("Was bedeutet „außerhalb der Zulassung“?", "Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen."),
         ("Wie lange dauert eine Behandlung?", "Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit."),
         ("Ist die Behandlung gut verträglich?", "Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf."),
@@ -428,13 +428,13 @@ def help_apherese():
              ("Blutfette", "bestimmte Fette im Blut")]
     wk = "".join(f'<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{d}</p></div>' for i, (n, d) in enumerate(werte, 1))
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
-    'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Bestimmte Blutfette und Eiweiße werden ausgefällt und abgefiltert, danach bekommen Sie Ihr Plasma zurück.',
+    'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.',
     book('Arztgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
     '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
 <div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
-<p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Fibrinogen fallen aus. Ein Filter hält sie zurück.</p>
+<p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.</p>
 <p>Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.</p></div>
 <div class="svg-schema">{schema_svg(help=True)}</div></div></div></section>
 
