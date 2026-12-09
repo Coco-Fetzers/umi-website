@@ -378,7 +378,7 @@ def start():
     return f"""
 <section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', '', lazy=False)}<div class="wrap">
 <span class="eyebrow">Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen</span>
-<h1>Medizin, die nach Ursachen sucht. <em>Und Sie gesund begleitet.</em></h1>
+<h1>Medizin, die nach Ursachen sucht <em>und Sie dabei unterstützt, Ihre Gesundheit langfristig zu erhalten.</em></h1>
 <p class="lead">UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>
 <div class="btns">{book()}{a('ueber-uns/', 'Team kennenlernen', 'btn ghost')}</div>
 </div></section>
