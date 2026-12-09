@@ -86,6 +86,22 @@ def price(key, prefix="ca."):
     return f"{prefix + '&nbsp;' if prefix else ''}{v.replace(' €', '&nbsp;€')}"
 
 
+def price_labor(key, inline=False):
+    """Paketpreis "ca. X €" plus darunter "(darin enthalten Labor … ca. Y €)" (CoCo 07./09.12.2026).
+    Fuer Pakete mit Laboranteil laut config.PAKET_PREISE_NEU; sonst wie price()."""
+    import seiten_pakete as SP
+    v = C.PREISE.get(key)
+    name = next((n for n, (g, l) in C.PAKET_PREISE_NEU.items() if l and g == v), None)
+    if not name:
+        return price(key)
+    if not inline:
+        return SP.preis_html(name, key)
+    lab = C.PAKET_PREISE_NEU[name][1]
+    prof = SP.PROFIL.get(name, "").split(" · ")[0].replace(", 2×", " 2×")
+    lab = lab if lab.startswith("ab") else "ca. " + lab
+    return f"{price(key)} (darin enthalten Labor {prof} {lab})".replace("  ", " ").replace(" €", "&nbsp;€")
+
+
 def doctolib_termin(key):
     """Doctolib-Direktlink zu einer Terminart aus config.DOCTOLIB_TERMINE."""
     motiv, kennung = C.DOCTOLIB_TERMINE[key]
@@ -313,6 +329,10 @@ def render(page):
     if page.path in seiten_pakete.AUF_SEITEN:
         namen, titel = seiten_pakete.AUF_SEITEN[page.path]
         blk = seiten_pakete.abschnitt(namen, titel, hier=page.path)
+        if page.path.startswith("longevity"):  # Longevity-Ast duzt (CoCo 09.12.2026)
+            for a_, b_ in [("oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.", "oder du es wünschst. Den Umfang besprechen wir vorab mit dir."),
+                           ("Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.", "Auf Wunsch bekommst du vorab einen Kostenvoranschlag.")]:
+                blk = blk.replace(a_, b_)
         k = body.find('<section class="faq')
         if k < 0:
             k = body.rfind('<section')
@@ -335,6 +355,7 @@ def render(page):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{page.desc}">
 <link rel="icon" href="{rel('assets/img/favicon.svg')}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{rel('assets/img/apple-touch-icon.png')}">
 <link rel="preload" href="{rel('assets/fonts/noto-sans-vf.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{rel('assets/css/umi.css')}?v={_stand('assets/css/umi.css')}">
 <meta name="theme-color" content="#F7F3ED">

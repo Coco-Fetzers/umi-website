@@ -13,8 +13,9 @@
 <meta property="og:title" content="Vielen Dank für Ihren Gutscheinkauf · UMI Stuttgart">
 <meta property="og:description" content="Danke für Ihren Kauf eines Wertgutscheins von UMI Stuttgart.">
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/umi.css?v=625f0940">
+<link rel="stylesheet" href="../../assets/css/umi.css?v=ea51763a">
 <meta name="theme-color" content="#F7F3ED">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Gutscheine", "item": "https://umi-stuttgart.de/gutscheine/"}, {"@type": "ListItem", "position": 3, "name": "Danke", "item": "https://umi-stuttgart.de/gutscheine/danke/"}]}</script>
 </head>
@@ -148,7 +149,9 @@
 <div class="zok-rechts"><div><div class="zok-haken">✓</div><h2>Vielen Dank für Ihre Zahlung</h2>
 <p>Ihre Zahlung an UMI Stuttgart ist eingegangen. Eine Bestätigung erhalten Sie per E-Mail.</p>
 <div class="zok-balken"><i></i></div></div></div></div>
-<script>document.getElementById('zahlung-ok').hidden=false;</script><section class="hero"><div class="wrap"><div>
+<script>/* Bestaetigung nur nach echtem Kaufweg: Klick auf Kaufen (letzte 24 h) oder Stripe-Weiterleitung mit session_id (Problemliste C10) */
+(function(){var ok=!!new URLSearchParams(location.search).get('session_id');try{var i=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(i.t&&Date.now()-i.t<864e5)ok=true;}catch(e){}
+if(ok)document.getElementById('zahlung-ok').hidden=false;})();</script><section class="hero"><div class="wrap"><div>
 <nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">Gutscheine</a> › Danke</nav><span class="eyebrow">Gutschein · UMI Stuttgart</span>
 <h1>Vielen Dank für Ihren Kauf!</h1>
 <p class="lead">Ihre Zahlung ist bei uns eingegangen. Ihren Gutschein können Sie sofort ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail.</p>
@@ -312,7 +315,7 @@ document.addEventListener('DOMContentLoaded',function(){
  gkRender();
  var z=gk$('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
- if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
+ if(z&&!z.hidden){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
 });
 </script>
 </main>

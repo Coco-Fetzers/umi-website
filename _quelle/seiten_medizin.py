@@ -1,5 +1,5 @@
 """Linie UMI Medizin (Ansprache: Sie) und die gemeinsame Apherese-Seite."""
-from rahmen import Page, a, book, tel, faq, price, doctolib_termin as dtermin
+from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin as dtermin
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 from grafiken import filterprinzip
@@ -39,8 +39,8 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Aufklärungsgespräch 185 € zusätzlich.", price("apherese_programm", "ca.")),
-        ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price("energie_check")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. 185 €.", price("apherese_programm", "ca.")),
+        ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price_labor("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", price("kur_oxyvenierung")),
     ])
     return f"""{hero('UMI Medizin', 'Ursachen finden.',
@@ -105,7 +105,7 @@ def kinder():
 
 # ------------------------------------------------------------ Schwerpunkte
 
-def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None):
+def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None, team=("kafle", "buergler")):
     fh, fld = faq(faqs)
     hw = f'<section style="padding-top:0"><div class="wrap"><div class="hint"><p>{hinweis}</p></div></div></section>' if hinweis else ""
     knopf = (book('Erstgespräch buchen', url=dtermin(termin_key)) + tel('btn ghost', 'Anrufen')) if termin_key else tel('btn', 'Anrufen: ' + C.TEL)
@@ -116,7 +116,7 @@ def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis=
 <div><h2>So gehen wir vor</h2>{schritte(ablauf)}</div></div></div></section>
 {extra}
 <section><div class="wrap"><div class="grid g2">{weiter}{kosten_box()}</div></div></section>
-{team_mini(['kafle', 'buergler'])}
+{team_mini(list(team))}
 {fh}{gutschein_hinweis()}"""
     return body, [fld]
 
@@ -147,17 +147,17 @@ def ganzheitlich():
 
 def internistisch():
     return _sp("internistisch", "Schwerpunkt · UMI Medizin", "Innere Medizin in Stuttgart-Vaihingen",
-        "Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall der Bauchorgane. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.",
+        "Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.",
         ["Sie möchten Beschwerden internistisch abklären lassen", "Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler",
          "Sie suchen eine zweite Meinung zu Befunden"],
         [("Erstgespräch und Untersuchung", " Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung."),
-         ("Technische Untersuchungen", " Ruhe-EKG, Ultraschall der Bauchorgane und Nieren, Lungenfunktion nach Bedarf."),
+         ("Technische Untersuchungen", " Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf."),
          ("Labor", " Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung."),
          ("Befundgespräch", " Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.")],
         [("Ersetzt das den Hausarzt?", "Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht."),
          ("Wird die Untersuchung erstattet?", "Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.")],
-        a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Kompass</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Kompass →</span>', "card"),
-        )
+        a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Kompass</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
+
 
 def subhealth():
     return _sp("subhealth", "Schwerpunkt · UMI Medizin", "Erschöpfung und Energie: wenn Sie ständig müde sind",
@@ -165,9 +165,9 @@ def subhealth():
         ["Sie sind seit Monaten müde und erschöpft", "Die Werte beim Hausarzt sind „normal“", "Schlaf und Urlaub bringen keine Erholung mehr",
          "Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen"],
         ABLAUF_STD,
-        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit HRV-Messung. Voraussichtlich {price('energie_check')}."),
+        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit HRV-Messung. Es kostet {price_labor('energie_check', inline=True)}."),
          ("Früher hieß das Sub-Health-Sprechstunde?", "Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.")],
-        a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Kompass →</span>', "card"))
+        a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
 
 
 def infektionen():
@@ -182,7 +182,7 @@ def infektionen():
         [("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
          ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich."),
          ("Was ist mit der Apherese?", "Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.")],
-        a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"))
+        a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"), team=("kafle",))
 
 
 def darm():
@@ -206,7 +206,7 @@ def darm():
 <div class="note" style="margin-top:24px"><p style="margin:0 0 8px"><b>Infusion Darmgesundheit:</b> eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {price("darm_infusion", "")}<sup>*</sup> je Infusion, inklusive ärztlichem Gespräch.</p>
 <p class="small" style="margin:0">* Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. 10 € weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.</p></div>
 <p style="margin-top:20px">Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung. {a('longevity/pflanzenwissen/', 'Mehr zum Pflanzenwissen')}</p>
-</div></section>""")
+</div></section>""", team=("kafle",))
 
 
 def umwelt():
@@ -242,7 +242,7 @@ def umwelt():
 <div><h2>Wie wir begleiten</h2>{liste(["Belastungsquellen im Alltag erkennen und verringern", "Orthomolekulare und funktionelle Nährstofftherapie", "Ernährung, Darm und Lebensstil", "Wenn es passt: Ganzkörperhyperthermie oder " + a("inuspherese-zentrum-stuttgart/", "INUSpherese®") + ", jeweils nach ärztlicher Prüfung"])}
 <p class="small muted">Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.</p></div>
 </div></div></section>""",
-        hinweis="<b>Wichtig:</b> Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.")
+        hinweis="<b>Wichtig:</b> Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.", team=("kafle",))
 
 
 # ------------------------------------------------------------ Apherese (Dach)
@@ -393,7 +393,7 @@ def apherese():
 
 <section id="team"><div class="wrap"><div class="split wide">
 <div><h2>Unser Team und Ihre Sicherheit</h2>
-<p>Ihre INUSpherese® betreut unsere Ärztin <b>Namrata Kafle</b>, Ärztin für Innere Medizin, gemeinsam mit zwei erfahrenen Fachkräften. <b>Michaela Gusic</b> leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart. <b>Evelyn Gentsch</b> ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.</p>
+<p>Ihre INUSpherese® betreut unsere Ärztin <b>Namrata Kafle</b>, Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern. <b>Michaela Gusic</b> leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart. <b>Evelyn Gentsch</b> ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.</p>
 <p>Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.</p></div>
 <div class="team-row">{''.join(f'<img src="{a_img(f)}" alt="{n}" width="480" height="720">' for f, n in [('team-namrata-kafle.jpg', 'Namrata Kafle'), ('team-michaela-gusic.jpg', 'Michaela Gusic'), ('team-evelyn-gentsch.jpg', 'Evelyn Gentsch')])}</div>
 </div></div></section>
@@ -465,7 +465,7 @@ def energie_check():
         eyebrow="Paket · UMI Medizin", line="med",
         h1="Energie-Kompass: wenn Sie immer müde sind",
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
-        preis_html=price("energie_check"),
+        preis_html=price_labor("energie_check"),
         enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien, oxidativer Stress)",
                    "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (HRV)"],
         ablauf=[("Erstgespräch", " Ausführliche Anamnese, etwa 45 Minuten."), ("Labor und HRV", " Blutabnahme und Messung, am selben Tag möglich."),
@@ -475,7 +475,7 @@ def energie_check():
         team=["kafle", "buergler"],
         faqs=[("Ist der Energie-Kompass auch für gesunde Menschen?", "Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Insight richtig."),
               ("Was passiert nach dem Check?", "Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.")],
-        next_step=("Gesund, aber neugierig auf deine Werte?", "longevity/check/", "Zum Longevity Insight"))
+        next_step=("Gesund, aber neugierig auf Ihre Werte?", "longevity/check/", "Zum Longevity Insight"))
 
 
 KUREN = [
@@ -491,9 +491,9 @@ KUREN = [
 def kuren_html(du=False):
     def zusatz(k):
         if k == "kur_hyperthermie":
-            return "zzgl. einmalig 30&nbsp;€ Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."
-        return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "ca.")}, zzgl. einmalig 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
-    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">voraussichtlich {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p></div>' for n, s, k, d in KUREN)
+            return "zzgl. einmalig ca. 30&nbsp;€ Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."
+        return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "ca.")}, zzgl. einmalig ca. 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
+    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">ca. {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p></div>' for n, s, k, d in KUREN)
 
 
 VERFAHREN_DETAILS = [
@@ -537,7 +537,7 @@ def regeneration_med():
     ('Termine', ' Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.'),
     ('Abschluss', ' Gespräch zum Verlauf und zu weiteren Schritten.')])}</div>
 {kosten_box()}</div></div></section>
-{team_mini(['kafle', 'buergler'])}{fh}{gutschein_hinweis()}"""
+{team_mini(['kafle'])}{fh}{gutschein_hinweis()}"""
     return body, [fld]
 
 
@@ -549,14 +549,14 @@ def hyperthermie():
         ("Wie wird überwacht?", "Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen."),
         ("Wie viele Sitzungen sind sinnvoll?", "Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen."),
         ("Kann ich danach Auto fahren?", "Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen."),
-        ("Was kostet eine Ganzkörperhyperthermie?", f"Eine Sitzung kostet voraussichtlich {price('hyperthermie_sitzung', '')}, dazu einmalig 30 € für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."),
+        ("Was kostet eine Ganzkörperhyperthermie?", f"Eine Sitzung kostet ca. {price('hyperthermie_sitzung', '')}, dazu einmalig ca. 30 € für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
             "alternateName": ["Fieberbett", "Fiebertherapie"], "description": "Moderate Ganzkörperhyperthermie bis etwa 40,5 °C mit wIRA bei UMI Stuttgart."}
     body = f"""{hero('Hyperthermie · UMI Medizin', 'Ganzkörperhyperthermie in Stuttgart',
     'Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.',
     book('Erstgespräch buchen', url=dtermin('hyperthermie_beratung')) + a('medizin/regenerationskuren/', 'Zu den Regenerationskuren', 'btn ghost'), 'med',
-    f'<p class="price-line"><b>Je Sitzung voraussichtlich {price("hyperthermie_sitzung", "")}</b>, zzgl. einmalig 30&nbsp;€ Aufklärung · nach GOÄ</p>')}
+    f'<p class="price-line"><b>Je Sitzung ca. {price("hyperthermie_sitzung", "")}</b>, zzgl. einmalig ca. 30&nbsp;€ Aufklärung · nach GOÄ</p>')}
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Wie läuft eine Sitzung ab?</h2>{schritte([
     ('Vorgespräch und Aufklärung', ' Ärztliche Untersuchung, Gegenanzeigen ausschließen.'),
@@ -574,7 +574,7 @@ def hyperthermie():
 </div></div></section>
 <section class="tight"><div class="wrap"><div class="hint" style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
 <img src="{a_img('team-evelyn-gentsch.jpg')}" alt="Evelyn Gentsch" width="96" height="144" loading="lazy" style="width:72px;height:auto;border-radius:12px">
-<p style="flex:1;min-width:240px;margin:0"><b>Wer Sie betreut:</b> Ob und in welcher Form die Hyperthermie für Sie passt, legt unsere Ärztin fest. Durchgeführt und begleitet wird die Behandlung von erfahrenen Fachkräften, unter anderem von <b>Evelyn Gentsch</b>, examinierte Kinderkrankenschwester.</p></div></div></section>
+<p style="flex:1;min-width:240px;margin:0"><b>Wer Sie betreut:</b> Ob und in welcher Form die Hyperthermie für Sie passt, legt unsere Ärztin fest. Durchgeführt und begleitet wird die Behandlung von examinierten Krankenschwestern, unter anderem von <b>Evelyn Gentsch</b>, examinierte Kinderkrankenschwester.</p></div></div></section>
 <section><div class="wrap"><div class="grid g2">{kosten_box()}
 {a('longevity/regenerationskuren/', '<span class="tag">Auch bei UMI Longevity</span><h3>Ganzkörperhyperthermie zur Erholung</h3><p>Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.</p><span class="more">Zu Longevity →</span>', 'card')}</div></div></section>
 {team_mini(['kafle', 'gusic'])}{fh}{gutschein_hinweis()}"""
@@ -609,7 +609,7 @@ def diagnostik():
             ("Umweltmedizin", "Anamnese, Messung und Einordnung: " + a("umweltmedizin/", "zum Schwerpunkt"))]),
         ("untersuchungen", "Untersuchungen in der Praxis", [
             ("Körperliche Untersuchung", "mit ausführlicher Anamnese"), ("Ruhe-EKG", ""),
-            ("Ultraschall", "Bauchorgane und Nieren"),
+            ("Ultraschall", "Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)"),
             ("Blutdruck und Kreislauf", "Blutdruckanalyse, Puls, Sauerstoffsättigung"),
             ("Herz-Lungen-Funktion", "Lungenfunktion und Pulsoxymetrie"),
             ("Urin und Stuhl", "je nach Fragestellung")]),

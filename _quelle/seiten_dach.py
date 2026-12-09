@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, LIVE, doctolib_termin as dtermin
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin
 from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
@@ -107,7 +107,9 @@ def gutschein_danke():
 <div class="zok-rechts"><div><div class="zok-haken">✓</div><h2>Vielen Dank für Ihre Zahlung</h2>
 <p>Ihre Zahlung an UMI Stuttgart ist eingegangen. Eine Bestätigung erhalten Sie per E-Mail.</p>
 <div class="zok-balken"><i></i></div></div></div></div>
-<script>document.getElementById('zahlung-ok').hidden=false;</script>"""
+<script>/* Bestaetigung nur nach echtem Kaufweg: Klick auf Kaufen (letzte 24 h) oder Stripe-Weiterleitung mit session_id (Problemliste C10) */
+(function(){var ok=!!new URLSearchParams(location.search).get('session_id');try{var i=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(i.t&&Date.now()-i.t<864e5)ok=true;}catch(e){}
+if(ok)document.getElementById('zahlung-ok').hidden=false;})();</script>"""
     import json
     js = """<script>
 __TEXTE__
@@ -149,7 +151,7 @@ document.addEventListener('DOMContentLoaded',function(){
  gkRender();
  var z=gk$('zahlung-ok');
  function weiter(){if(z&&!z.classList.contains('weg'))z.classList.add('weg');setTimeout(gkOeffnen,500);}
- if(z){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
+ if(z&&!z.hidden){z.addEventListener('click',weiter);setTimeout(weiter,4000);}
 });
 </script>""".replace("__TEXTE__", GK.TEXTE_JS)
     oeffnen = '<button class="btn" type="button" onclick="gkOeffnen()">Gutschein öffnen</button>'
@@ -341,7 +343,7 @@ def einloesen():
 ])}
 <div class="grid g2" style="margin-top:32px">
 {a('medizin/', '<span class="tag">UMI Medizin</span><h3>Ich habe Beschwerden</h3><p>Ursachen finden, gründlich und ärztlich.</p><span class="more">Zu UMI Medizin →</span>', 'card')}
-{a('longevity/', '<span class="tag">UMI Longevity</span><h3>Ich will gesund bleiben</h3><p>Wissen, wo du stehst. Gezielt etwas tun.</p><span class="more">Zu UMI Longevity →</span>', 'card')}
+{a('longevity/', '<span class="tag">UMI Longevity</span><h3>Ich will gesund bleiben</h3><p>Wissen, wo Sie stehen. Gezielt etwas tun.</p><span class="more">Zu UMI Longevity →</span>', 'card')}
 </div>
 <p class="small muted" style="margin-top:24px">Gültigkeit, Restwert und alle Regeln: {a('gutscheinbedingungen/', 'Gutscheinbedingungen')}.</p>
 </div></section>"""
@@ -350,7 +352,7 @@ def einloesen():
 def gutscheinbedingungen():
     return f"""<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
 <h1>Gutscheinbedingungen</h1>
-<p class="muted small">Entwurf, Stand November 2026. Vor dem Verkaufsstart rechtlich prüfen lassen.</p>
+<p class="muted small">Stand: Dezember 2026</p>
 <ol>
 <li>Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.</li>
 <li>Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.</li>
@@ -376,7 +378,7 @@ def start():
     return f"""
 <section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', '', lazy=False)}<div class="wrap">
 <span class="eyebrow">Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen</span>
-<h1>Medizin, die nach Ursachen sucht. <em>Und dich gesund begleitet.</em></h1>
+<h1>Medizin, die nach Ursachen sucht. <em>Und Sie gesund begleitet.</em></h1>
 <p class="lead">UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>
 <div class="btns">{book()}{a('ueber-uns/', 'Team kennenlernen', 'btn ghost')}</div>
 </div></section>
@@ -385,7 +387,7 @@ def start():
 <a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
 <p>Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.</p><span class="go">Ursachen finden →</span></a>
 <a class="door lon" href="{a_rel('longevity/')}">{bild('longevity-weite.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
-<p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.</p><span class="go">Wissen, wo du stehst →</span></a>
+<p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu Ihrem Alltag passt.</p><span class="go">Wissen, wo Sie stehen →</span></a>
 </div></div></section>
 
 <section class="tight"><div class="wrap"><div class="banner">
@@ -416,7 +418,7 @@ def start():
 <div class="card"><span class="tag">04</span>{icon('begleitung')}<h3>Begleitung</h3><p>Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.</p>{foto('infusion.jpg')}</div>
 </div></div></section>
 
-<section class="bg-white"><div class="wrap"><span class="eyebrow">Unser Team</span><h2>Ärztin, Heilpraktikerin und Fachkräfte mit Apherese-Erfahrung</h2>
+<section class="bg-white"><div class="wrap"><span class="eyebrow">Unser Team</span><h2>Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung</h2>
 <div class="team" style="margin-top:28px">{start_team()}</div>
 <p style="margin-top:20px">{a('ueber-uns/', 'Alle im Team kennenlernen')}</p></div></section>
 
@@ -457,7 +459,7 @@ def schema_svg(help=False):
 def kosten():
     fh, fld = faq([
         ("Was kostet eine Blutwäsche (Apherese)?",
-         f"INUSpherese voraussichtlich nach GOÄ: Aufklärungsgespräch {price('inus_aufklaerung', '')}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {price('apherese_programm', '')}, Folgebehandlungen je {price('apherese_sitzung', '')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
+         f"INUSpherese nach GOÄ: Aufklärungsgespräch {price('inus_aufklaerung')}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {price('apherese_programm')}, Folgebehandlungen je {price('apherese_sitzung')}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
         ("Zahlt die private Krankenversicherung?",
          "Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag."),
         ("Behandeln Sie gesetzlich Versicherte?",
@@ -472,21 +474,21 @@ def kosten():
     book('Vorgespräch buchen', url=dtermin('inus_beratung')) + tel('btn ghost', 'Anrufen'))}
 <section class="bg-white"><div class="wrap">
 <h2>Voraussichtliche Kosten der Pakete</h2>
-<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ. Platzhalter „ab … €“ werden mit der Freigabe der Preise ersetzt.</p>
+<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ.</p>
 <div class="split" style="margin-top:20px">
 <table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
 <tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese')}: Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr>
 <tr><td>INUSpherese: zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr>
 <tr><td>INUSpherese: Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr>
-<tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price('energie_check')}</td></tr>
+<tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price_labor('energie_check')}</td></tr>
 <tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', 'ca.')}</td></tr>
 <tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>
 <tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr></table>
 <table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>
-<tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price('longevity_check')}</td></tr>
+<tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price_labor('longevity_check')}</td></tr>
 <tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
 <tr><td>{a('longevity/infusionen/', 'Infusionsmenü')}, je Infusion inkl. ärztlichem Gespräch</td><td>ab ca. {price('infusion_ab', '')}</td></tr>
-<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price('supplement_analyse')}</td></tr>{(chr(10) + '<tr><td>' + a('longevity/apherese-reset/', 'Apherese Reset') + '</td><td>' + price('apherese_reset') + '</td></tr>') if C.APHERESE_RESET_AKTIV else ''}</table>
+<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price_labor('supplement_analyse')}</td></tr>{(chr(10) + '<tr><td>' + a('longevity/apherese-reset/', 'Apherese Reset') + '</td><td>' + price('apherese_reset') + '</td></tr>') if C.APHERESE_RESET_AKTIV else ''}</table>
 </div></div></section>
 <section><div class="wrap"><div class="grid g3">
 <div class="box"><h3>Kostenvoranschlag auf Wunsch</h3><p>Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.</p></div>
@@ -558,7 +560,7 @@ TEAM = [
          ["2012 Entspannungstherapeutin, Stuttgart", "2015 Zulassung als Heilpraktikerin, Tübingen", "seit 2015 eigene Praxis",
           "2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen"]),
     ]),
-    ("INUSpherese-Zentrum und Fachkräfte", [
+    ("INUSpherese-Zentrum und Pflege", [
         ("Michaela Gusic", "Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie", "team-michaela-gusic.jpg",
          ["1998 examinierte Krankenschwester", "1998 Dialyse, Klinikum Stuttgart", "2017 Leitung Dialysestation, Klinikum Stuttgart",
           "seit 2021 zertifizierte Qualitätsmanagement-Beauftragte"]),
@@ -589,7 +591,7 @@ def team():
                             "description": role, "worksFor": {"@type": "MedicalClinic", "name": "UMI Stuttgart"}})
         groups.append(f'<h2 style="margin-top:12px">{g}</h2><div class="team" style="margin:20px 0 48px">{"".join(cards)}</div>')
     body = f"""{hero('Über uns', 'Das Team von UMI Stuttgart',
-    'Ärztinnen, Heilpraktikerin und Fachkräfte mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.',
+    'Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.',
     book() + a('praxis/', 'Unsere Räume', 'btn ghost'))}
 <section class="bg-white"><div class="wrap">{''.join(groups)}</div></section>
 <section class="tight"><div class="wrap"><div class="hint"><p><b>Was Patientinnen und Patienten über uns sagen,</b> lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.</p><a class="btn ghost small" href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></div></div></section>
@@ -636,7 +638,6 @@ def karriere():
 def impressum():
     return f"""<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
 <h1>Impressum</h1>
-<p class="muted small">Entwurf auf Grundlage des heutigen Impressums. Vor dem Livegang prüfen lassen.</p>
 <h2>Angaben gemäß § 5 DDG</h2>
 <p>UMI Stuttgart GmbH<br>Umweltmedizinisches Institut Stuttgart<br>{C.STRASSE}<br>{C.PLZ} Stuttgart</p>
 <p>Handelsregister: HRB 788067, Amtsgericht Stuttgart<br>Umsatzsteuer-Identifikationsnummer: DE359171405</p>
@@ -666,7 +667,7 @@ Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597
 def datenschutz():
     return f"""<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
 <h1>Datenschutzerklärung</h1>
-<p class="muted small">Entwurf für die neue Website, Stand November 2026. Er beschreibt die Seite, wie sie gebaut ist: ohne Cookies, ohne Analyse-Werkzeuge, mit Schriften vom eigenen Server. Vor dem Livegang prüfen lassen und ergänzen, sobald Analytics oder ein Cookie-Banner dazukommen.</p>
+<p class="muted small">Stand: Dezember 2026</p>
 <h2>1. Verantwortlich</h2>
 <p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart, Telefon {tel()}, E-Mail <a href="mailto:{C.MAIL}">{C.MAIL}</a>.</p>
 <h2>2. Aufruf der Website</h2>
@@ -721,7 +722,7 @@ PAGES = [
          "Anfahrt, Parken und Ablauf Ihres Termins bei UMI Stuttgart in Stuttgart-Vaihingen. Was Sie mitbringen sollten und wie lange Behandlungen dauern.",
          besuch, crumbs=[(None, "Ihr Besuch bei uns")]),
     Page("ueber-uns", "Team · UMI Stuttgart",
-         "Lernen Sie das Team von UMI Stuttgart kennen: Ärztinnen, Heilpraktikerin und Fachkräften mit Dialyse- und Apherese-Erfahrung.",
+         "Lernen Sie das Team von UMI Stuttgart kennen: Ärztin, Heilpraktikerin und examinierten Krankenschwestern mit Dialyse- und Apherese-Erfahrung.",
          team, nav="ueber", crumbs=[(None, "Über uns")]),
     Page("praxis", "Unsere Räume · UMI Stuttgart",
          "Eindrücke aus der Praxis von UMI Stuttgart in Stuttgart-Vaihingen: Empfang, Sprechzimmer, Behandlungszimmer, Infusionsraum, INUSpherese-Raum.",

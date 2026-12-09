@@ -74,7 +74,7 @@ def paket(*, eyebrow, h1, lead, preis_html, enthalten, ablauf, passt, passt_nich
           team, faqs, next_step=None, du=False, line="med", kosten_extra="", intro_extra="", termin_url=None):
     """Paketseite nach dem Muster aus der Sitemap (8 Blöcke)."""
     buttons = book("Termin buchen", url=termin_url) + tel("btn ghost", "Anrufen: " + C.TEL)
-    price_line = f'<p class="price-line"><b>{"Voraussichtliche Kosten" if not du else "Voraussichtlich"}: {preis_html}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>'
+    price_line = f'<p class="price-line"><b>Preis: {preis_html}</b> · nach GOÄ, Kostenvoranschlag auf Wunsch</p>'
     parts = [hero(eyebrow, h1, lead, buttons, line, price_line)]
     if intro_extra:
         parts.append(intro_extra)

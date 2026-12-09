@@ -63,6 +63,7 @@ li{margin:.25em 0}
 .nav a:hover,.nav a[aria-current]{background:var(--flax)}
 .nav a.hl{color:var(--euca-deep)}
 .head-actions{display:flex;align-items:center;gap:12px}
+.head-actions .btn,.head-actions .tel{white-space:nowrap;flex-shrink:0}
 .tel{font-weight:600;text-decoration:none;white-space:nowrap;font-size:16px}
 .menu-toggle{display:none;background:none;border:1px solid var(--stone);border-radius:999px;padding:8px 14px;font:inherit;font-size:15px;color:var(--slate-deep);cursor:pointer}
 
@@ -129,6 +130,7 @@ a.card:hover{border-color:var(--accent)}
 .price-table th,.price-table td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--flax);vertical-align:top}
 .price-table th{background:var(--accent-soft);font-weight:600}
 .price-table td:last-child{white-space:nowrap;font-weight:600}
+.price-table td:last-child .preis-davon{white-space:normal;min-width:180px;max-width:260px}
 
 /* Ablauf */
 .steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:16px}
@@ -236,7 +238,6 @@ a.card:hover{border-color:var(--accent)}
 @media print{.site-header,.mobile-bar,.preview-bar,.site-footer{display:none}}
 .nav .mob-only{display:none}
 @media (max-width:1060px){.nav .mob-only{display:block}}
-.price-table td:first-child{white-space:nowrap}
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:var(--radius)}
 .split>*{min-width:0}
 @media (max-width:760px){.price-table th,.price-table td{padding:10px 8px}.price-table{font-size:14px}}
@@ -298,7 +299,7 @@ a.card:hover{border-color:var(--accent)}
 }
 .hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
 @media (max-width:1060px){.hero-img{margin-top:8px}.hero-img img{aspect-ratio:16/9}}
-.foto-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.foto-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:24px}
 .foto-grid figure{margin:0}
 .foto-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius)}
 .foto-grid figcaption{margin-top:10px;font-weight:600}
@@ -470,11 +471,28 @@ body.lon #pakete{background:#E4EAE2}
 
 /* Preistabellen mobil ohne Querscrollen der Seite (08.12.2026) */
 @media (max-width:760px){
-  .price-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .price-table td,.price-table th{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+  /* Preistabellen am Handy als Liste: Leistung oben, Preis darunter */
+  .price-table,.price-table tbody,.price-table tr{display:block;width:100%}
+  .price-table tr{border-bottom:1px solid var(--flax);padding:12px 14px}
+  .price-table tr:last-child{border-bottom:0}
+  .price-table td,.price-table th{display:block;border:0;padding:2px 0;white-space:normal;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+  .price-table td:last-child{white-space:normal}
+  .price-table tr:has(th + th){display:none}
+  .price-table tr:has(th:only-child){background:var(--accent-soft)}
+  .price-table tr:has(th:only-child) th{background:transparent}
   h1,h2,h3,p,li,b,td{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 }
 .dd-gap{display:block;height:14px}
 /* Vier-Spalten-Raster am Handy einspaltig (CoCo 08.12.2026: Text lief aus den Kästen) */
 @media (max-width:600px){.g4{grid-template-columns:1fr}}
-@media (max-width:600px){.g4 .foto img{aspect-ratio:16/9;height:auto;width:100%;object-fit:cover}}
+@media (max-width:600px){.g4 .foto{aspect-ratio:16/9}.g4 .foto img{width:100%;height:100%;object-fit:cover}}
+.steps{grid-template-columns:minmax(0,1fr)}.steps li{min-width:0;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+/* Tablet: Dreispalter zweispaltig, lange Wörter trennen (Website-Test 09.12.2026) */
+@media (min-width:761px) and (max-width:1060px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card h3,.card p,.box h3,.box p{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.grid>*{min-width:0}
+@media (max-width:760px){.hero-img img{aspect-ratio:3/2;object-position:50% 30%}}
+/* C3: Longevity-Kachel Startseite: Ueberschrift ueber dem Arm besser lesbar */
+.door.lon:has(.slot)::after{background:linear-gradient(180deg,rgba(62,69,77,.7),rgba(62,69,77,.25) 45%,rgba(62,69,77,.85))}
+.door.lon:has(.slot) h2,.door.lon:has(.slot) p{text-shadow:0 1px 10px rgba(0,0,0,.45)}
+@media (max-width:1060px){.split:has(>.price-table){grid-template-columns:minmax(0,1fr)}}
