@@ -382,7 +382,7 @@ def apherese():
 <table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr><tr><td>Zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr><tr><td>Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr></table>
 <p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p class="small" style="margin:12px 0 0">Als festes Paket: {a('#pakete', 'INUSpherese-Pakete')}{(' · Für Gesunde: ' + a('longevity/apherese-reset/', 'Apherese Reset')) if C.APHERESE_RESET_AKTIV else ''}</p></div>
-</div></div>
+</div>
 <div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Wann wir keine INUSpherese® machen</h3>
 <p>Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:</p>
 {liste(['instabiler Kreislauf oder eine schwere akute Erkrankung', 'eine aktive schwere Infektion', 'ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung', 'zu niedrige Fibrinogen- oder Albuminwerte', 'Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen', 'schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen'])}
