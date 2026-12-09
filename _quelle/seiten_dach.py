@@ -321,8 +321,8 @@ def gutscheine():
 <p>Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:</p>
 <table class="price-table"><tr><th>Wert</th><th>zum Beispiel</th></tr>
 <tr><td>150 €</td><td style="white-space:normal;font-weight:400">eine Infusion aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder ein Vorgespräch</td></tr>
-<tr><td>300 €</td><td style="white-space:normal;font-weight:400">zwei bis drei Infusionen aus dem {a('longevity/infusionen/', 'Infusionsmenü')} oder mehrere Beratungen zum {a('longevity/pflanzenwissen/', 'Pflanzenwissen')}</td></tr>
-<tr><td>450 €</td><td style="white-space:normal;font-weight:400">den {a('internistische-sprechstunde/#pakete', 'UMI Kompass Start')}, eine {a('longevity/nad-infusion/', 'NAD+-Infusion')} oder eine Sitzung {a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</td></tr>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">mehrere {a('longevity/infusionen/', 'Infusionen')} oder einen kleinen {a('internistische-sprechstunde/#pakete', 'Gesundheitscheck')}</td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400">einen {a('internistische-sprechstunde/#pakete', 'Gesundheitscheck')}, eine {a('longevity/nad-infusion/', 'NAD+-Infusion')} oder eine Sitzung {a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</td></tr>
 <tr><td>Wunschbetrag</td><td style="white-space:normal;font-weight:400">jeder Betrag ab 50 €, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die {a('longevity/nad-infusion/', 'NAD+-Kur')} oder die {a('inuspherese-zentrum-stuttgart/', 'Apherese')}</td></tr></table>
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
