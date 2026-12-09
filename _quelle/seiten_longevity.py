@@ -39,7 +39,7 @@ def longevity():
 {AP_BLOCK if C.APHERESE_RESET_AKTIV else '<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>' + PF_KARTE + '</div>'}
 </div></div></section>
 <section id="ausgleichen"><div class="wrap"><div class="grid g2">
-<div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit VNS-Analyse, Entspannungstraining und Hormonberatung für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
+<div class="box"><span class="eyebrow">Ausgleichen · bald</span><h3>Stress, Schlaf, Hormone</h3><p>Stress-Messung mit VNS-Analyse, Entspannungstraining und {a('longevity/pflanzenwissen/', 'Pflanzenwissen')} für die Wechseljahre für Frauen. Bis die eigenen Angebote stehen, frag gern im Longevity-Gespräch danach.</p></div>
 <div class="box"><span class="eyebrow">Dranbleiben</span><h3>Check-ins</h3><p>Nach 3 oder 6 Monaten schauen wir gemeinsam, was sich verändert hat. Check-ins buchst du direkt online.</p>{book('Check-in buchen', 'btn small ghost')}</div>
 </div></div></section>
 <section class="bg-soft"><div class="wrap"><div class="split">
