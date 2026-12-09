@@ -547,3 +547,13 @@ body.home main>section.tight.bg-dark{padding:48px 0}
 .nicht-tun p{margin:0;font-size:15px;color:var(--muted)}
 .stapel{display:flex;flex-direction:column;gap:24px}
 .stapel>.box{flex:1}
+/* Studienseite */
+.studien{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.studie{background:var(--paper);border:1px solid var(--flax);border-radius:var(--radius);padding:22px 24px;display:flex;flex-direction:column;min-width:0;overflow-wrap:break-word}
+.studie p{margin:0 0 10px}
+.studie .studie-quelle{font-weight:700;color:var(--slate-deep)}
+.studie .studie-art{font-size:14px;color:var(--muted);margin-bottom:14px}
+.studie .studie-grenze{font-size:14.5px;color:var(--muted)}
+.studie .studie-link{margin:auto 0 0;padding-top:6px}
+.studien-hg{padding-left:20px;max-width:900px}.studien-hg li{margin-bottom:10px}
+@media (max-width:760px){.studien{grid-template-columns:1fr}}

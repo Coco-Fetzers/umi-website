@@ -344,7 +344,7 @@ def apherese():
 <p>Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:</p>
 {liste(['Chemikalien wie Pestizide und organische Lösemittel', 'Schwermetalle und an Metalle gebundene Stoffe', 'Entzündungsbotenstoffe wie Zytokine', 'Immunkomplexe, Autoantikörper und Allergene', 'an Eiweiße oder Fette gebundene Stoffwechselprodukte'])}
 <p class="small muted" style="margin:0">Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.</p></div>
-<div class="note" style="margin-top:24px"><b>Zur Studienlage:</b> Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.</div>
+<div class="note" style="margin-top:24px"><b>Zur Studienlage:</b> Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht. {a('studien/', 'Alle Studien mit Quellen und Grenzen')}</div>
 </div></section>
 
 <section class="bg-dark" id="eluat"><div class="wrap"><div class="split">

@@ -711,6 +711,90 @@ def nicht_gefunden():
     a('', 'Zur Startseite', 'btn') + a('medizin/', 'UMI Medizin', 'btn ghost') + a('longevity/', 'UMI Longevity', 'btn ghost') + a('gutscheine/', 'Gutscheine', 'btn ghost'))}"""
 
 
+# Studienseite (Entwurf 09.12.2026, CoCo): nach Messwert gruppiert, ohne Krankheitsbezug (§ 12 HWG),
+# Links nur auf PubMed, DOI, Zeitschrift oder Studienregister, nie auf Herstellerseiten.
+STUDIEN = [
+    ("Umweltstoffe: PFAS und Mikroplastik", "Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.", [
+        ("Bornstein SR u. a. · Brain Health 2026 · TU Dresden", "Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)",
+         "PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.",
+         "Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.", "https://doi.org/10.61373/bh026a.0024"),
+        ("Liu WS u. a. · Bioengineering 2023 · Taiwan", "Vorher-nachher-Studie zur Doppelfiltration (DFPP)",
+         "Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.",
+         "Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/"),
+        ("Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne", "Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate",
+         "Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.",
+         "Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8994130/"),
+        ("Journal of Clinical Apheresis 2025", "Fallserie zur Doppelfiltration",
+         "Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.",
+         "Kleine Fallzahl.", "https://doi.org/10.1002/jca.70060"),
+        ("Scholkmann F, Gatti AM · Compounds 2022", "Fallbericht, eine Person",
+         "Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.",
+         "Einzelfall, keine Aussage über die Menge im Körper.", "https://doi.org/10.3390/compounds2040030"),
+        ("ClinicalTrials.gov NCT07658443 · laufend", "Registrierte Studie zur Doppelfiltration (DFPP)",
+         "Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.",
+         "Ergebnisse liegen noch nicht vor.", "https://clinicaltrials.gov/study/NCT07658443"),
+    ]),
+    ("Entzündungswerte und Gerinnungseiweiße", "Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.", [
+        ("Bornstein SR u. a. · Brain Health 2026 · TU Dresden", "Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)",
+         "CRP und Fibrinogen waren nach den Behandlungen niedriger.",
+         "Ohne Kontrollgruppe, Messung kurz nach der Behandlung.", "https://doi.org/10.61373/bh026a.0024"),
+        ("Studie 2025 · retrospektive Auswertung", "Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten",
+         "Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.",
+         "Rückblickende Auswertung, ohne Kontrollgruppe.", "https://pubmed.ncbi.nlm.nih.gov/41237811/"),
+    ]),
+    ("Blutfette und Lipoprotein(a)", "Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.", [
+        ("Bornstein SR u. a. · Brain Health 2026 · TU Dresden", "Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)",
+         "LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.",
+         "Ohne Kontrollgruppe.", "https://doi.org/10.61373/bh026a.0024"),
+        ("Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017", "Langzeitbeobachtung mit 170 Personen über fünf Jahre",
+         "Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.",
+         "Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5352778/"),
+        ("Yin X u. a. · Thieme 2022", "Fachartikel zur Präzisionsmedizin in der Apherese",
+         "Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.",
+         "Übersicht, keine eigene Behandlungsstudie.", "https://doi.org/10.1055/a-1776-7943"),
+        ("Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023", "Leitlinie der American Society for Apheresis (ASFA)",
+         "Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.",
+         "Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.", "https://pubmed.ncbi.nlm.nih.gov/37017433/"),
+    ]),
+    ("Biologisches Altern: aktuelle Forschung", "Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.", [
+        ("Buck Institute u. a. · Aging Cell 2025 · USA", "Randomisierte, verblindete Studie mit Scheinbehandlung, 42 Teilnehmende",
+         "Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.",
+         "Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.", "https://pubmed.ncbi.nlm.nih.gov/40424097/"),
+        ("Studie 2025 · TU Dresden", "Vorher-nachher-Studie mit 12 Personen nach INUSpherese®",
+         "Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.",
+         "Sehr kleine Gruppe, ohne Kontrollgruppe.", "https://pubmed.ncbi.nlm.nih.gov/40233791/"),
+    ]),
+]
+STUDIEN_HINTERGRUND = [
+    ("Qian N u. a. · PNAS 2024", "In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.", "https://doi.org/10.1073/pnas.2300582121"),
+    ("Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022", "Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.", "https://www.sciencedirect.com/science/article/pii/S0048969722008221"),
+]
+
+
+def studien():
+    def ext(url, text):
+        return f'<a href="{url}" target="_blank" rel="noopener">{text}</a>'
+    gruppen = ""
+    for titel, intro, items in STUDIEN:
+        karten = "".join(f"""<div class="studie"><p class="studie-quelle">{q}</p><p class="studie-art">{art}</p>
+<p><b>Ergebnis:</b> {erg}</p><p class="studie-grenze"><b>Grenzen:</b> {gr}</p><p class="studie-link">{ext(url, 'Zur Studie')}</p></div>""" for q, art, erg, gr, url in items)
+        gruppen += f'<h2 style="margin-top:48px">{titel}</h2><p style="max-width:760px">{intro}</p><div class="studien">{karten}</div>'
+    hg = "".join(f'<li><b>{q}:</b> {t} {ext(u, "Zur Studie")}</li>' for q, t, u in STUDIEN_HINTERGRUND)
+    return f"""{hero('Forschung · Apherese', 'Was Studien zeigen und was nicht',
+    'Wir erklären offen, was Studien zur INUSpherese® und zu verwandten Apherese-Verfahren gemessen haben. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.', '', 'med')}
+<section class="bg-white"><div class="wrap">
+<div class="split"><div><h2>So lesen Sie diese Seite</h2>
+<p>Die meisten Studien zur Apherese vergleichen Werte <b>vor und nach</b> der Behandlung. Das zeigt, was der Filter zurückhält. Es zeigt nicht sicher, ob es Ihnen danach besser geht. Dafür braucht es Studien mit einer <b>Scheinbehandlung</b> zum Vergleich.</p>
+<p>Wir haben die Studien deshalb nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen.</p></div>
+<div class="box"><h3>Ehrlich gesagt</h3><p>Studien mit Scheinbehandlung gibt es zur INUSpherese® bisher nicht. Bei anderen Apherese-Verfahren haben solche Studien bei einzelnen Erkrankungen keinen Vorteil gegenüber der Scheinbehandlung gezeigt. Wir sagen Ihnen deshalb offen, was wir messen können und was nicht.</p></div></div>
+{gruppen}
+<h2 style="margin-top:48px">Hintergrund: Wie Mikroplastik in den Körper gelangt</h2>
+<ul class="studien-hg">{hg}</ul>
+<p class="small muted" style="margin-top:32px">Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.</p>
+</div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Fragen zur Studienlage?</b> Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.</p>{a('inuspherese-zentrum-stuttgart/', 'Zur INUSpherese®', 'btn ghost small')}</div></div></section>"""
+
+
 PAGES = [
     Page("", "UMI Stuttgart · Umweltmedizinisches Institut und INUSpherese-Zentrum",
          "Umweltmedizinisches Institut Stuttgart, Privatpraxis in Stuttgart-Vaihingen: UMI Medizin für Menschen mit Beschwerden, UMI Longevity für alle, die gesund bleiben wollen. INUSpherese, H.E.L.P., Diagnostik.",
@@ -752,5 +836,8 @@ PAGES = [
          crumbs=[(None, "Impressum")]),
     Page("datenschutzerklaerung-umi-stuttgart-gmbh", "Datenschutz · UMI Stuttgart",
          "Datenschutzerklärung der UMI Stuttgart GmbH.", datenschutz, crumbs=[(None, "Datenschutz")]),
+    Page("studien", "Studien zur Apherese: was sie zeigen und was nicht · UMI Stuttgart",
+         "Studien zur INUSpherese und zu verwandten Apherese-Verfahren, geordnet nach Messwerten: PFAS, Mikroplastik, Entzündungswerte, Blutfette, Lp(a). Mit Grenzen jeder Studie.",
+         studien, line="med", crumbs=[("inuspherese-zentrum-stuttgart/", "INUSpherese"), (None, "Studien")]),
     Page("404", "Seite nicht gefunden · UMI Stuttgart", "Diese Seite gibt es nicht.", nicht_gefunden),
 ]
