@@ -77,6 +77,17 @@ def a(target, text, cls=None, extra=""):
     return f'<a href="{href}"{c}{ext}{extra}>{text}</a>'
 
 
+def _geschuetzte_leerzeichen(html):
+    """Betrag und Euro bzw. "ca."/"ab"/"bis" und Zahl nie trennen (CoCo 09.12.2026). Nur im Text, nicht in Tags, Skripten oder Styles."""
+    teile = re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', html, flags=re.S)
+    for i in range(0, len(teile), 2):
+        t = teile[i]
+        t = re.sub(r'(\d) (€|Euro\b)', r'\1&nbsp;\2', t)
+        t = re.sub(r'\b(ca\.|ab|bis|je) (\d)', r'\1&nbsp;\2', t)
+        teile[i] = t
+    return "".join(teile)
+
+
 def price(key, prefix="ca."):
     """Preis aus config.PREISE. Fehlt er, erscheint ein gut sichtbarer Platzhalter."""
     v = C.PREISE.get(key)
@@ -372,6 +383,7 @@ def render(page):
 </body>
 </html>
 """
+    html = _geschuetzte_leerzeichen(html)
     out = os.path.join(ROOT, page.path, "index.html") if page.path != "404" else os.path.join(ROOT, "404.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
