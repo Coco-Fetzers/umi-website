@@ -184,7 +184,7 @@ def regeneration_lon():
 <section><div class="wrap"><div class="split"><div><h2>So läuft eine Kur ab</h2>{schritte([
     ('Vorgespräch', ' Passt die Kur zu dir? Gibt es Gegenanzeigen?'), ('Termine', ' über einige Wochen, ein- bis zweimal pro Woche.'),
     ('Check-in', ' Wie ging es dir, was machst du weiter?')])}</div>{kosten_box(True)}</div></div></section>
-{gutschein_hinweis(True)}"""
+{team_mini(['kafle', 'gusic', 'gentsch'], True)}{gutschein_hinweis(True)}"""
     return body
 
 

@@ -541,7 +541,7 @@ def regeneration_med():
     ('Termine', ' Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.'),
     ('Abschluss', ' Gespräch zum Verlauf und zu weiteren Schritten.')])}</div>
 {kosten_box()}</div></div></section>
-{team_mini(['kafle'])}{fh}{gutschein_hinweis()}"""
+{team_mini(['kafle', 'gusic', 'gentsch'])}{fh}{gutschein_hinweis()}"""
     return body, [fld]
 
 
