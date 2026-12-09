@@ -81,7 +81,7 @@ PREISMODELL_NEU = True
 PAKET_PREISE_NEU = {
     "UMI Kompass Start": ("280 €", None),
     "UMI Kompass Plus": ("416 €", "136 €"),
-    "UMI Kompass Vital": ("942 €", "631 €"),
+    "UMI Kompass Vital": ("911 €", "631 €"),
     "UMI Neustart": ("5.142 €", "631 €"),
     "INUSpherese": ("5.335 €", None),
     "INUSpherese +": ("5.715 €", None),
@@ -135,7 +135,7 @@ PREISE = {
     "paket_inus_plus_plus": "8.990 €",
     "paket_help": None,
     "paket_longevity_package": "1.875 €",
-    "paket_gesundheitscheck_vital": "942 €",
+    "paket_gesundheitscheck_vital": "911 €",
     "paket_longevity_jahr": "16.992 €",
 }
 
