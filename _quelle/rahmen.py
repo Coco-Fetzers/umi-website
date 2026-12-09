@@ -188,7 +188,7 @@ DROPDOWNS = {
                                       ("medizin/regenerationskuren/#farblaser", "Farblaser")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
         ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
-        ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen mit Evelyn Gentsch")]),
+        ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen")]),
     ],
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
