@@ -289,7 +289,7 @@ FRAGEN = [
 
 VERFAHREN = [
     ("INUSpherese®", "Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle", "ja"),
-    ("H.E.L.P.-Apherese", "fällt Blutfette und Fibrinogen mit Heparin aus dem Plasma", "Off-Label-Anwendung, nur nach ärztlicher Prüfung · {HELP_LINK}"),
+    ("H.E.L.P.-Apherese", "Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können", "Off-Label-Anwendung, nur nach ärztlicher Prüfung · {HELP_LINK}"),
     ("Lipidapherese", "Sammelbegriff für Verfahren, die vor allem Blutfette senken", "nein"),
     ("Immunadsorption", "bindet gezielt Antikörper an eine Säule", "nein"),
     ("Plasmaaustausch", "Plasma wird verworfen und durch eine Lösung ersetzt", "nein"),
