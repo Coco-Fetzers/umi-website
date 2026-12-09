@@ -507,3 +507,7 @@ body.lon #pakete{background:#E4EAE2}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .brand .brand-sub em{color:#fff}}
 .site-header .brand{padding:6px 0}
 @media (max-width:760px){.brand b{font-size:21px}.brand svg{width:38px;height:38px}}
+details.aufklapp summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600;list-style:none}
+details.aufklapp summary::-webkit-details-marker{display:none}
+details.aufklapp summary::after{content:" ↓";text-decoration:none;display:inline-block;margin-left:4px}
+details.aufklapp[open] summary::after{content:" ↑"}
