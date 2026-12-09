@@ -781,12 +781,11 @@ def studien():
     for titel, intro, items in STUDIEN:
         karten = "".join(f"""<div class="studie"><p class="studie-quelle">{q}</p><p class="studie-art">{art}</p>
 <p><b>Ergebnis:</b> {erg}</p><p class="studie-grenze"><b>Grenzen:</b> {gr}</p><p class="studie-link">{ext(url, 'Zur Studie')}</p></div>""" for q, art, erg, gr, url in items)
-        gruppen += f'<h2 style="margin-top:48px">{titel}</h2><p style="max-width:760px">{intro}</p><div class="studien">{karten}</div>'
+        gruppen += f'<h2 style="margin-top:{48 if gruppen else 0}px">{titel}</h2><p style="max-width:760px">{intro}</p><div class="studien">{karten}</div>'
     hg = "".join(f'<li><b>{q}:</b> {t} {ext(u, "Zur Studie")}</li>' for q, t, u in STUDIEN_HINTERGRUND)
-    return f"""{hero('Forschung · Apherese', 'Was Studien zeigen und was nicht',
-    'Wir erklären offen, was Studien zur INUSpherese® und zu verwandten Apherese-Verfahren gemessen haben. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.', '', 'med')}
+    return f"""{hero('Forschung · Apherese', 'Was Studien zeigen',
+    'Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.', '', 'med')}
 <section class="bg-white"><div class="wrap">
-<p style="max-width:760px">Die meisten Studien zur Apherese vergleichen Werte <b>vor und nach</b> der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen.</p>
 {gruppen}
 <h2 style="margin-top:48px">Hintergrund: Wie Mikroplastik in den Körper gelangt</h2>
 <ul class="studien-hg">{hg}</ul>
@@ -836,7 +835,7 @@ PAGES = [
          crumbs=[(None, "Impressum")]),
     Page("datenschutzerklaerung-umi-stuttgart-gmbh", "Datenschutz · UMI Stuttgart",
          "Datenschutzerklärung der UMI Stuttgart GmbH.", datenschutz, crumbs=[(None, "Datenschutz")]),
-    Page("studien", "Studien zur Apherese: was sie zeigen und was nicht · UMI Stuttgart",
+    Page("studien", "Was Studien zur Apherese zeigen · UMI Stuttgart",
          "Studien zur INUSpherese und zu verwandten Apherese-Verfahren, geordnet nach Messwerten: PFAS, Mikroplastik, Entzündungswerte, Blutfette, Lp(a). Mit Grenzen jeder Studie.",
          studien, line="med", crumbs=[("inuspherese-zentrum-stuttgart/", "INUSpherese"), (None, "Studien")]),
     Page("404", "Seite nicht gefunden · UMI Stuttgart", "Diese Seite gibt es nicht.", nicht_gefunden),
