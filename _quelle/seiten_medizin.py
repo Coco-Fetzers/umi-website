@@ -477,9 +477,9 @@ def energie_check():
         passt=["Sie sind seit Monaten erschöpft", "Ihre Werte beim Hausarzt sind unauffällig", "Sie wollen wissen, woran es liegt"],
         passt_nicht=["Sie haben akute Beschwerden, die rasch abgeklärt werden müssen", "Sie suchen nur eine einzelne Infusion"],
         team=["kafle", "buergler"],
-        faqs=[("Ist der Energie-Kompass auch für gesunde Menschen?", "Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Insight richtig."),
+        faqs=[("Ist der Energie-Kompass auch für gesunde Menschen?", "Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig."),
               ("Was passiert nach dem Check?", "Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.")],
-        next_step=("Gesund, aber neugierig auf Ihre Werte?", "longevity/check/", "Zum Longevity Insight"))
+        next_step=("Gesund, aber neugierig auf Ihre Werte?", "longevity/check/", "Zum Longevity Kompass"))
 
 
 KUREN = [

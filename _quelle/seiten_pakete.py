@@ -26,8 +26,8 @@ LABOR_500 = '<p class="small muted" style="margin:10px 0 0">Rund 500 Laborwerte 
 # Laborprofil je Paket (Numbers „UMI Laborprofile“, CoCo 07.12.2026)
 PROFIL = {
     "UMI Kompass Plus": "UMI Kernprofil · rund 35 Werte", "UMI Kompass Vital": "UMI Vitalprofil · rund 50 Werte",
-    "UMI Neustart": "UMI Vitalprofil · rund 50 Werte", "Longevity Insight": "UMI Zellprofil · rund 45 Werte",
-    "Longevity Insight Plus": "UMI Zellprofil Plus", "Longevity Aufbruch": "UMI Zellprofil Plus", "Longevity 365": "UMI Zellprofil Plus, 2×",
+    "UMI Neustart": "UMI Vitalprofil · rund 50 Werte", "Longevity Kompass": "UMI Zellprofil · rund 45 Werte",
+    "Longevity Kompass Plus": "UMI Zellprofil Plus", "Longevity Aufbruch": "UMI Zellprofil Plus", "Longevity 365": "UMI Zellprofil Plus, 2×",
     "Nährstoff-Kompass": "UMI Fokus Mikronährstoffe", "Energie-Kompass": "UMI Fokus Energie", "Stress-Neustart": "UMI Fokus Stress",
     "Darm-Balance": "UMI Fokus Darm", "Umwelt-Kompass": "UMI Fokus Umwelt",
 }
@@ -86,21 +86,21 @@ GRUPPEN = [
     ]),
     ("longevity", "UMI Longevity",
      "Für Gesunde, die wissen möchten, wo sie stehen, und gezielt etwas tun wollen.", [
-        ("Longevity Insight", "longevity_check", "Longevity-Check mit UMI Zellprofil. Der Einstieg in UMI Longevity.",
-         ["Ärztliches Gespräch", "Labordiagnostik: UMI Zellprofil", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Befundbesprechung"], "longevity/check/", "Zum Longevity Insight",
+        ("Longevity Kompass", "longevity_check", "Longevity-Check mit UMI Zellprofil. Der Einstieg in UMI Longevity.",
+         ["Ärztliches Gespräch", "Labordiagnostik: UMI Zellprofil", HRV, "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Befundbesprechung"], "longevity/check/", "Zum Longevity Kompass",
          LAB_LONGEVITY),
-        ("Longevity Insight Plus", "longevity_check_plus", "Longevity-Check mit UMI Zellprofil Plus.",
-         ["Alles aus dem Longevity Insight", "Labordiagnostik: UMI Zellprofil Plus, zusätzlich Schwermetalle",
-          "auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis"], "longevity/check/", "Zum Longevity Insight",
+        ("Longevity Kompass Plus", "longevity_check_plus", "Longevity-Check mit UMI Zellprofil Plus.",
+         ["Alles aus dem Longevity Kompass", "Labordiagnostik: UMI Zellprofil Plus, zusätzlich Schwermetalle",
+          "auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis"], "longevity/check/", "Zum Longevity Kompass",
          LAB_ZELL_PLUS),
         ("Nährstoff-Kompass", "supplement_analyse", "Supplement-Analyse: Mikronährstoffe gezielt statt nach Gefühl.",
          ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der bereits eingenommenen Präparate", "Befundbesprechung",
           "Schriftlicher Plan"], "longevity/supplement-analyse/", "Zum Nährstoff-Kompass",
          ["Mineralstoffe", "Vitamine", "Omega-3", "Aminosäureprofil"]),
-        ("Longevity Aufbruch", "paket_longevity_package", "Insight Plus mit Infusion und Hyperthermie.",
-         ["Alles aus dem Longevity Insight Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
+        ("Longevity Aufbruch", "paket_longevity_package", "Kompass Plus mit Infusion und Hyperthermie.",
+         ["Alles aus dem Longevity Kompass Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten.",
-         ["Alles aus dem Longevity Insight Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
+         ["Alles aus dem Longevity Kompass Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
          None, None, []),
     ]),
 ]
@@ -145,7 +145,7 @@ def pakete():
     sprung = " · ".join(a(f"pakete/#{k}", t) for k, t, _, _ in GRUPPEN)
     teile = []
     vorne = {"checks": ("@kompass", "UMI Kompass Start, Plus und Vital", "Weitere Checks"),
-             "longevity": ("@longevity", "Longevity Insight bis Longevity 365", "Gezielt für Nährstoffe"),
+             "longevity": ("@longevity", "Longevity Kompass bis Longevity 365", "Gezielt für Nährstoffe"),
              "apherese": ("@inus", "INUSpherese, INUSpherese + und ++", "H.E.L.P.-Apherese")}
     for i, (k, t, intro, items) in enumerate(GRUPPEN):
         bg = ' class="bg-white"' if i % 2 == 0 else ""
@@ -205,7 +205,7 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.
 AUF_SEITEN = {
     "internistische-sprechstunde": (["@kompass"], "UMI Kompass: Start, Plus und Vital"),
-    "longevity/check": (["@longevity"], "Longevity Insight bis Longevity 365"),
+    "longevity/check": (["@longevity"], "Longevity Kompass bis Longevity 365"),
     "umweltmedizin": (["Umwelt-Kompass"], "Paket zur Umweltmedizin"),
     "darmgesundheit": (["Darm-Balance"], "Paket für Darm und Verdauung"),
     "sub-health-syndrom": (["Stress-Neustart", "Energie-Kompass"], "Pakete bei Stress und Erschöpfung"),
@@ -298,9 +298,9 @@ TREPPEN = {
     "@longevity": {
         "intro": "Vier Stufen, die aufeinander aufbauen: vom Longevity-Check bis zur Begleitung über ein ganzes Jahr.",
         "stufen": [
-            ("Longevity Insight", "longevity_check", "Stufe 1", "rund 45 Laborwerte", "Longevity-Check mit UMI Zellprofil."),
-            ("Longevity Insight Plus", "longevity_check_plus", "Stufe 2", "rund 45 Laborwerte + Schwermetalle", "Longevity-Check mit UMI Zellprofil Plus."),
-            ("Longevity Aufbruch", "paket_longevity_package", "Stufe 3", "wie Insight Plus", "Insight Plus mit Infusion und Hyperthermie."),
+            ("Longevity Kompass", "longevity_check", "Stufe 1", "rund 45 Laborwerte", "Longevity-Check mit UMI Zellprofil."),
+            ("Longevity Kompass Plus", "longevity_check_plus", "Stufe 2", "rund 45 Laborwerte + Schwermetalle", "Longevity-Check mit UMI Zellprofil Plus."),
+            ("Longevity Aufbruch", "paket_longevity_package", "Stufe 3", "wie Kompass Plus", "Kompass Plus mit Infusion und Hyperthermie."),
             ("Longevity 365", "paket_longevity_jahr", "Stufe 4", "Labor 2× im Jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten."),
         ],
         "vergleich": [
@@ -317,7 +317,7 @@ TREPPEN = {
         ],
         "details": [("UMI Zellprofil", LAB_LONGEVITY), ("UMI Zellprofil Plus, zusätzlich", ["Schwermetalle"])],
         "kurz": "Longevity ",
-        "fuss": "Zahlen in der Tabelle: Anzahl im Paket. Beim Insight Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.",
+        "fuss": "Zahlen in der Tabelle: Anzahl im Paket. Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.",
     },
 }
 
@@ -397,10 +397,10 @@ def laborprofile_html():
                     a("internistische-sprechstunde/#pakete", "UMI Kompass Vital") + ", " + a("medizin/regenerationskuren/#pakete", "UMI Neustart"), "p2")
     zell = _profil("Stufe 2 · UMI Longevity", "UMI Zellprofil", "rund 45 Laborwerte",
                    "Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.",
-                   LAB_LONGEVITY, a("longevity/check/", "Longevity Insight"), "p2")
+                   LAB_LONGEVITY, a("longevity/check/", "Longevity Kompass"), "p2")
     zplus = _profil("Stufe 3 · UMI Longevity", "UMI Zellprofil Plus", "rund 45 Laborwerte + Schwermetalle",
                     "Ergänzt die Zellebene um die Belastung mit Schwermetallen.", LAB_ZELL_PLUS,
-                    a("longevity/check/#pakete", "Longevity Insight Plus, Aufbruch und 365"), "p3")
+                    a("longevity/check/#pakete", "Longevity Kompass Plus, Aufbruch und 365"), "p3")
     fokus = "".join(_profil("Fokusprofil", n, "", nu, w, a(l, pk), "pf") for n, nu, w, pk, l in FOKUS)
     return f"""<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">UMI Laborprofile</span><h2>Unsere Laborprofile: bewährte Zusammenstellungen</h2>
 <p class="muted" style="max-width:760px">Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.</p>

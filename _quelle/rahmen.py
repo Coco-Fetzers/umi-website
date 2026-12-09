@@ -205,7 +205,7 @@ DROPDOWNS = {
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
         ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "UMI Kompass Start"), ("energie-check/", "Energie-Kompass"),
-                               ("longevity/check/", "Longevity Insight"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
+                               ("longevity/check/", "Longevity Kompass"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
         ("Schwerpunkte", [("umweltmedizin/", "Umweltmedizin"), ("darmgesundheit/", "Darm und Mikrobiom")]),
     ],
 }
@@ -252,7 +252,7 @@ def footer():
 <li>{a('inuspherese-zentrum-stuttgart/', 'INUSpherese®')}</li><li>{a('medizin/help-apherese/', 'H.E.L.P.-Apherese')}</li><li>{a('umweltmedizin/', 'Umweltmedizin')}</li><li>{a('darmgesundheit/', 'Darm und Verdauung')}</li><li>{a('energie-check/', 'Energie-Kompass')}</li>
 <li>{a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</li><li>{a('labordiagnostik/', 'Diagnostik')}</li></ul></div>
 <div><h4>UMI Longevity</h4><ul>
-<li>{a('longevity/', 'Übersicht')}</li><li>{a('longevity/check/', 'Longevity Insight')}</li>
+<li>{a('longevity/', 'Übersicht')}</li><li>{a('longevity/check/', 'Longevity Kompass')}</li>
 <li>{a('longevity/nad-infusion/', 'NAD+')}</li><li>{a('longevity/infusionen/', 'Infusionsmenü')}</li>
 {("<li>" + a('longevity/apherese-reset/', 'Apherese Reset') + "</li>") if C.APHERESE_RESET_AKTIV else ''}<li>{a('longevity/preise/', 'Preise')}</li></ul></div>
 <div><h4>Praxis</h4><ul>

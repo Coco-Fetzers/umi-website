@@ -22,8 +22,8 @@ def longevity():
     book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
-{card('longevity/check/', 'Start hier', 'Longevity Insight', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
-{card('longevity/#pakete', 'Mehr messen', 'Longevity Insight Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
+{card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
+{card('longevity/#pakete', 'Mehr messen', 'Longevity Kompass Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
@@ -56,8 +56,8 @@ def longevity():
 def check():
     return paket(
         eyebrow="Paket · UMI Longevity", line="lon", du=True,
-        h1="Longevity Insight: dein Longevity-Check in Stuttgart",
-        lead="Wissen, wo du stehst. Der Longevity Insight misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
+        h1="Longevity Kompass: dein Longevity-Check in Stuttgart",
+        lead="Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
         preis_html=price_labor("longevity_check"),
         enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor mit UMI Zellprofil, rund 45 Werte: UMI Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index",
                    "Nervensystem-Messung (VNS)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
@@ -67,8 +67,8 @@ def check():
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend.</div>
-<div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity Insight (UMI Zellprofil)</h3>{liste(LAB_LONGEVITY)}<p class="small muted" style="margin:8px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte. {a('labordiagnostik/#laborprofile', 'Alle UMI Laborprofile')}</p></div>
-<div class="box" style="margin-top:16px"><h3>Longevity Insight Plus (UMI Zellprofil Plus)</h3><p>Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis {price_labor('longevity_check_plus', inline=True)}.</p></div>
+<div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)</h3>{liste(LAB_LONGEVITY)}<p class="small muted" style="margin:8px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte. {a('labordiagnostik/#laborprofile', 'Alle UMI Laborprofile')}</p></div>
+<div class="box" style="margin-top:16px"><h3>Longevity Kompass Plus (UMI Zellprofil Plus)</h3><p>Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis {price_labor('longevity_check_plus', inline=True)}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
               ("Zahlt die Krankenversicherung?", "Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag."),
@@ -202,8 +202,8 @@ def supplement():
         passt_nicht=["du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start"],
         team=["kafle", "buergler"],
         faqs=[("Verkauft ihr Supplemente?", "Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst."),
-              ("Brauche ich vorher den Longevity Insight?", "Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.")],
-        next_step=("Mehr als Mikronährstoffe messen?", "longevity/check/", "Zum Longevity Insight"))
+              ("Brauche ich vorher den Longevity Kompass?", "Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.")],
+        next_step=("Mehr als Mikronährstoffe messen?", "longevity/check/", "Zum Longevity Kompass"))
 
 
 
@@ -242,7 +242,7 @@ def pflanzen():
 <tr><td style="white-space:normal;font-weight:400">Pflanzenwissen-Gespräch, 45 Min.</td><td>{price('pflanzen_45', prefix='')}</td></tr>
 <tr><td style="white-space:normal;font-weight:400">Folgegespräch, 30 Min.</td><td>{price('pflanzen_30', prefix='')}</td></tr></table>
 <p class="small muted" style="margin:12px 0 0">Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.</p></div>
-<div class="box"><h3>Passt gut dazu</h3><p>Der {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} zeigt, welche Nährstoffe dir fehlen. Der {a('longevity/check/', 'Longevity Insight')} zeigt, wo du gesundheitlich stehst.</p></div>
+<div class="box"><h3>Passt gut dazu</h3><p>Der {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} zeigt, welche Nährstoffe dir fehlen. Der {a('longevity/check/', 'Longevity Kompass')} zeigt, wo du gesundheitlich stehst.</p></div>
 </div></div></section>
 {team_mini(['gentsch'], True)}{fh}{gutschein_hinweis(True)}"""
     return body, [fld]
@@ -268,12 +268,12 @@ def reset():
         faqs=[("Warum kostet der Reset nicht mehr als das Apherese-Programm?", "Es ist dieselbe Behandlung. Der Unterschied liegt in Begleitdiagnostik und Ziel, nicht in der Apherese selbst."),
               ("Zahlt die Versicherung?", "Bei Anwendung ohne medizinischen Anlass in der Regel nicht."),
               ("Was zeigt die Eluat-Analyse?", "Welche Bestandteile der Filter zurückgehalten hat. Was das für dich bedeutet, besprechen wir in der Auswertung.")],
-        next_step=("Erst einmal wissen, wo du stehst?", "longevity/check/", "Zum Longevity Insight"))
+        next_step=("Erst einmal wissen, wo du stehst?", "longevity/check/", "Zum Longevity Kompass"))
 
 
 def preise():
     rows = [
-        ("longevity/check/", "Longevity Insight", "Gespräch, Labor, VNS, Auswertung", price_labor("longevity_check")),
+        ("longevity/check/", "Longevity Kompass", "Gespräch, Labor, VNS, Auswertung", price_labor("longevity_check")),
         ("longevity/supplement-analyse/", "Nährstoff-Kompass", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price_labor("supplement_analyse")),
         ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
         ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
@@ -296,11 +296,11 @@ def preise():
 
 PAGES = [
     Page("longevity", "Longevity Stuttgart: ärztlich begleitet · UMI Longevity",
-         "UMI Longevity in Stuttgart: Longevity Insight, NAD+-Infusion, Infusionsmenü und Nährstoff-Kompass. Ärztlich, mit Messwerten statt Versprechen.",
+         "UMI Longevity in Stuttgart: Longevity Kompass, NAD+-Infusion, Infusionsmenü und Nährstoff-Kompass. Ärztlich, mit Messwerten statt Versprechen.",
          longevity, line="lon", nav="lon", crumbs=[(None, "UMI Longevity")]),
-    Page("longevity/check", "Longevity Insight: Longevity-Check Stuttgart · UMI Longevity",
-         "Longevity Insight in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, VNS-Analyse und persönlichem Plan. Jetzt online buchen.",
-         check, line="lon", nav="lon", crumbs=LON + [(None, "Longevity Insight")]),
+    Page("longevity/check", "Longevity Kompass: Longevity-Check Stuttgart · UMI Longevity",
+         "Longevity Kompass in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, VNS-Analyse und persönlichem Plan. Jetzt online buchen.",
+         check, line="lon", nav="lon", crumbs=LON + [(None, "Longevity Kompass")]),
     Page("longevity/nad-infusion", "NAD+ Infusion Stuttgart · UMI Longevity",
          "NAD+-Infusion (250 mg) und NAD+-Kur in Stuttgart, mit ärztlichem Gespräch und unter Aufsicht. Ablauf, Dauer und voraussichtliche Kosten ca. 349 €.",
          nad, line="lon", nav="lon", crumbs=LON + [(None, "NAD+")]),
@@ -318,7 +318,7 @@ PAGES = [
          pflanzen, line="lon", nav="lon", crumbs=LON + [(None, "Pflanzenwissen")]),
 
     Page("longevity/preise", "Preise UMI Longevity Stuttgart",
-         "Alle Preise von UMI Longevity auf einen Blick: Longevity Insight, NAD+, Infusionen, Kuren und INUSpherese. Voraussichtliche Kosten nach GOÄ.",
+         "Alle Preise von UMI Longevity auf einen Blick: Longevity Kompass, NAD+, Infusionen, Kuren und INUSpherese. Voraussichtliche Kosten nach GOÄ.",
          preise, line="lon", nav="lon", crumbs=LON + [(None, "Preise")]),
 ]
 

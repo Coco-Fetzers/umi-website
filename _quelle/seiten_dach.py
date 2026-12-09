@@ -501,7 +501,7 @@ def kosten():
 <tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr>
 <tr><td>{a('medizin/#heilpraktikerin', 'Akupunktur')} bei unserer Heilpraktikerin, je Sitzung</td><td>90&nbsp;€</td></tr></table>
 <table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>
-<tr><td>{a('longevity/check/', 'Longevity Insight')}</td><td>{price_labor('longevity_check')}</td></tr>
+<tr><td>{a('longevity/check/', 'Longevity Kompass')}</td><td>{price_labor('longevity_check')}</td></tr>
 <tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
 <tr><td>{a('longevity/infusionen/', 'Infusionsmenü')}, je Infusion inkl. ärztlichem Gespräch</td><td>ab ca. {price('infusion_ab', '')}</td></tr>
 <tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price_labor('supplement_analyse')}</td></tr>{(chr(10) + '<tr><td>' + a('longevity/apherese-reset/', 'Apherese Reset') + '</td><td>' + price('apherese_reset') + '</td></tr>') if C.APHERESE_RESET_AKTIV else ''}</table>
@@ -729,7 +729,7 @@ PAGES = [
          "Bedingungen für Wertgutscheine von UMI Stuttgart: Gültigkeit, Einlösung, Restwert, Übertragbarkeit.",
          gutscheinbedingungen, crumbs=[("gutscheine/", "Gutscheine"), (None, "Bedingungen")]),
     Page("kosten", "Blutwäsche Kosten, GOÄ und Erstattung · UMI Stuttgart",
-         "Was kosten Apherese, Hyperthermie und Longevity Insight? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
+         "Was kosten Apherese, Hyperthermie und Longevity Kompass? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
          kosten, crumbs=[(None, "Kosten und Erstattung")]),
     Page("terminvereinbarung", "Termin vereinbaren · UMI Stuttgart",
          f"Termin bei UMI Stuttgart online über Doctolib buchen, telefonisch unter {C.TEL} oder per E-Mail. Vorgespräch bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video.",
