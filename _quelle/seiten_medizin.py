@@ -323,7 +323,7 @@ def apherese():
     body = f"""{hero('Apherese in Stuttgart · INUSpherese-Zentrum', 'INUSpherese®-Zentrum Stuttgart<span class="h1-sub">Blutplasma filtern, Belastungsstoffe reduzieren</span>',
     'Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
     book('Erstgespräch vereinbaren', url=dtermin('inus_beratung')) + a('#info-abend', 'Info-Abend am 13. Januar', 'btn ghost'), 'dach',
-    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul><p class="sprung"><a href="#pakete">Preise und Pakete ansehen ↓</a></p>')}
+    '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul><p class="sprung"><a href="#pakete">Preise und Pakete ansehen ↓</a></p>')}
 
 <section class="tight bg-dark"><div class="wrap"><p class="claim">Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.</p></div></section>
 
@@ -430,7 +430,7 @@ def help_apherese():
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Bestimmte Blutfette und Eiweiße werden ausgefällt und abgefiltert, danach bekommen Sie Ihr Plasma zurück.',
     book('Arztgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
-    '<ul class="pills"><li>Ihr eigenes Plasma, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
+    '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
 <div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
