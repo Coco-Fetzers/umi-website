@@ -343,7 +343,7 @@ def einloesen():
 ])}
 <div class="grid g2" style="margin-top:32px">
 {a('medizin/', '<span class="tag">UMI Medizin</span><h3>Ich habe Beschwerden</h3><p>Ursachen finden, gründlich und ärztlich.</p><span class="more">Zu UMI Medizin →</span>', 'card')}
-{a('longevity/', '<span class="tag">UMI Longevity</span><h3>Ich will gesund bleiben</h3><p>Wissen, wo Sie stehen. Gezielt etwas tun.</p><span class="more">Zu UMI Longevity →</span>', 'card')}
+{a('longevity/', '<span class="tag">UMI Longevity</span><h3>Ich will gesund bleiben</h3><p>Wissen, wo du stehst. Gezielt etwas tun.</p><span class="more">Zu UMI Longevity →</span>', 'card')}
 </div>
 <p class="small muted" style="margin-top:24px">Gültigkeit, Restwert und alle Regeln: {a('gutscheinbedingungen/', 'Gutscheinbedingungen')}.</p>
 </div></section>"""
@@ -387,7 +387,7 @@ def start():
 <a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
 <p>Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.</p><span class="go">Ursachen finden →</span></a>
 <a class="door lon" href="{a_rel('longevity/')}">{bild('longevity-weite.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
-<p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu Ihrem Alltag passt.</p><span class="go">Wissen, wo Sie stehen →</span></a>
+<p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.</p><span class="go">Wissen, wo du stehst →</span></a>
 </div></div></section>
 
 <section class="tight"><div class="wrap"><div class="banner">
