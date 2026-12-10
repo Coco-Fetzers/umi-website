@@ -443,7 +443,8 @@ def start():
 <div class="team" style="margin-top:28px">{start_team()}</div>
 <p style="margin-top:20px">{a('ueber-uns/', 'Alle im Team kennenlernen')}</p></div></section>
 
-<section class="tight"><div class="wrap"><div class="foto-band" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+<section class="tight"><div class="wrap"><div class="foto-band">
+<img src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Schild Umweltmedizinisches Institut Stuttgart am Empfang" loading="lazy" width="1200" height="800">
 <img src="{a_img('fotos/praxis-inuspherese-raum.jpg')}" alt="Behandlungsraum für Apherese" loading="lazy" width="1200" height="800">
 <img src="{a_img('fotos/praxis-flur.jpg')}" alt="Heller Flur mit Bildern" loading="lazy" width="1200" height="800"></div>
 <p style="margin-top:16px">{a('praxis/', 'Unsere Räume ansehen')}</p></div></section>
