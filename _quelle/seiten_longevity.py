@@ -70,8 +70,7 @@ def check():
         passt=["du gesund bist und wissen willst, wo du stehst", "du gezielt etwas tun willst statt zu raten", "du Wert auf eine ärztliche Einordnung legst"],
         passt_nicht=["du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser", "du nur einzelne Werte ohne Gespräch willst"],
         team=["kafle"],
-        intro_extra=f"""<section class="tight"><div class="wrap"><div class="note"><b>In den Wechseljahren?</b> Viele Frauen zwischen 45 und 55 kommen mit Fragen zu Hormonen, Schlaf und Energie. Sag es uns im Gespräch, dann ergänzen wir den Check passend.</div>
-<div class="box" style="margin-top:16px"><h3>Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)</h3>{liste(LAB_LONGEVITY)}<p class="small muted" style="margin:8px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte. {a('labordiagnostik/#laborprofile', 'Alle UMI Laborprofile')}</p></div>
+        intro_extra=f"""<section class="tight"><div class="wrap"><div class="box"><h3>Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)</h3>{liste(LAB_LONGEVITY)}<p class="small muted" style="margin:8px 0 0">Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte. {a('labordiagnostik/#laborprofile', 'Alle UMI Laborprofile')}</p></div>
 <div class="box" style="margin-top:16px"><h3>Longevity Kompass Plus (UMI Zellprofil Plus)</h3><p>Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis {price_labor('longevity_check_plus', inline=True)}.</p></div>
 <div class="box" style="margin-top:16px">{WECHSELJAHRE}<p style="margin:0">{a('longevity/pflanzenwissen/#wechseljahre', 'Zur Beratung Pflanzenwissen')}</p></div></div></section>""",
         faqs=[("Muss ich nüchtern kommen?", "Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt."),
