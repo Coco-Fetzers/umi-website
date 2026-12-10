@@ -561,3 +561,5 @@ body.home main>section.tight.bg-dark{padding:48px 0}
 @media (min-width:1061px){
   .nav:has(.dd:hover) .dd:not(:hover) .dd-menu{display:none}
 }
+/* Serifenschrift etwas enger (CoCo 10.12.: 3–4 %) */
+h1,h2,h3,.serif,.claim,.banner h2,.door.lon h2,.voucher .amount,.voucher .vname{letter-spacing:-.035em}
