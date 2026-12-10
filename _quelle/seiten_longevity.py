@@ -28,7 +28,8 @@ def longevity():
     ('Check-in', ' Nach einigen Monaten wird nachgemessen.')])}</div>
 </div></div></section>
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
-<div class="grid g3" style="margin-top:24px">
+<div class="grid g4" style="margin-top:24px">
+{card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
 {card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
 {card('longevity/#pakete', 'Mehr messen', 'Longevity Kompass Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
 {card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
@@ -40,10 +41,9 @@ def longevity():
 {card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', 'ab ca. ' + price('hyperthermie_sitzung', ''))}
 </div></div></section>
 <section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2 gleich">
-<div><span class="eyebrow">Ergänzen</span><h2>Ernährung und Mikronährstoffe</h2>
-{card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
-{('<div style="margin-top:16px">' + PF_KARTE + '</div>') if C.APHERESE_RESET_AKTIV else ''}</div>
-{AP_BLOCK if C.APHERESE_RESET_AKTIV else '<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>' + PF_KARTE + '</div>'}
+<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>
+{PF_KARTE}</div>
+{AP_BLOCK if C.APHERESE_RESET_AKTIV else ''}
 </div></div></section>
 {gutschein_hinweis(True)}"""
 
