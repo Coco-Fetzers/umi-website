@@ -188,7 +188,6 @@ NAV = [
     ("therapien", "Therapien", "ther"),
     ("pakete", "Behandlungspakete", "pak"),
     ("gutscheine/", "Gutscheine", "gut"),
-    ("ueber-uns/", "Über uns", "ueber"),
 ]
 
 # Ausklappmenüs: (Gruppe oder None, [(Ziel, Text)])
@@ -240,7 +239,7 @@ def header(page):
     return f"""{preview}<header class="site-header"><div class="wrap">
 <a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
-<nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('ueber-uns/')}" class="mob-only">Über uns</a><a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
 <div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
 </div></header>"""
 
@@ -263,9 +262,10 @@ def footer():
 <div><h4>Praxis</h4><ul>
 <li>{a('terminvereinbarung/', 'Termin und Kontakt')}</li><li>{a('ihr-besuch/', 'Ihr Besuch bei uns')}</li>
 <li>{a('kosten/', 'Kosten und Erstattung')}</li><li>{a('gutscheine/', 'Gutscheine')}</li>
+<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<h4 style="margin-top:22px">{a('ueber-uns/', 'Über uns')}</h4><ul>
 <li>{a('ueber-uns/', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
-<li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li>
-<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul></div>
+<li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li></ul></div>
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
 <div class="legal"><span>© {y} UMI Stuttgart GmbH</span>
