@@ -487,28 +487,7 @@ def kosten():
     body = f"""{hero('Kosten und Erstattung', 'Was kostet eine Behandlung bei UMI Stuttgart?',
     'Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.',
     book('Vorgespräch buchen', url=dtermin('inus_beratung')) + tel('btn ghost', 'Anrufen'))}
-<section class="bg-white"><div class="wrap">
-<h2>Voraussichtliche Kosten der Pakete</h2>
-<p class="muted">Alle Preise sind voraussichtliche Kosten nach GOÄ.</p>
-<div class="split" style="margin-top:20px">
-<table class="price-table"><tr><th colspan="2">UMI Medizin</th></tr>
-<tr><td>{a('inuspherese-zentrum-stuttgart/#pakete', 'INUSpherese')}: Aufklärungsgespräch</td><td>{price('inus_aufklaerung', 'ca.')}</td></tr>
-<tr><td>INUSpherese: zwei Behandlungen innerhalb von 3 bis 4 Tagen</td><td>{price('apherese_programm', 'ca.')}</td></tr>
-<tr><td>INUSpherese: Folgebehandlungen je</td><td>{price('apherese_sitzung', 'ca.')}</td></tr>
-<tr><td>{a('medizin/help-apherese/', 'H.E.L.P.-Apherese')} (ab Anfang 2027): Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr>
-<tr><td>H.E.L.P.-Apherese: zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch</td><td>{price('help_programm', 'ca.')}</td></tr>
-<tr><td>H.E.L.P.-Apherese: jede weitere Sitzung</td><td>{price('help_sitzung', 'ca.')}</td></tr>
-<tr><td>{a('energie-check/', 'Energie-Kompass')}</td><td>{price_labor('energie_check')}</td></tr>
-<tr><td>{a('medizin/regenerationskuren/', 'Ganzkörperhyperthermie')} (je Sitzung)</td><td>{price('hyperthermie_sitzung', 'ca.')}</td></tr>
-<tr><td>Oxyvenierung, 12 Sitzungen</td><td>{price('kur_oxyvenierung')}</td></tr>
-<tr><td>Farblaser, 12 Sitzungen</td><td>{price('kur_farblaser')}</td></tr>
-<tr><td>{a('medizin/#heilpraktikerin', 'Akupunktur')} bei unserer Heilpraktikerin, je Sitzung</td><td>90&nbsp;€</td></tr></table>
-<table class="price-table"><tr><th colspan="2">UMI Longevity</th></tr>
-<tr><td>{a('longevity/check/', 'Longevity Kompass')}</td><td>{price_labor('longevity_check')}</td></tr>
-<tr><td>{a('longevity/nad-infusion/', 'NAD+-Infusion')}, je Infusion</td><td>ca. {price('nad_infusion', '')}</td></tr>
-<tr><td>{a('longevity/infusionen/', 'Infusionsmenü')}, je Infusion inkl. ärztlichem Gespräch</td><td>ab ca. {price('infusion_ab', '')}</td></tr>
-<tr><td>{a('longevity/supplement-analyse/', 'Nährstoff-Kompass')}</td><td>{price_labor('supplement_analyse')}</td></tr>{(chr(10) + '<tr><td>' + a('longevity/apherese-reset/', 'Apherese Reset') + '</td><td>' + price('apherese_reset') + '</td></tr>') if C.APHERESE_RESET_AKTIV else ''}</table>
-</div></div></section>
+{__import__("seiten_pakete").preisuebersicht()}
 <section><div class="wrap"><div class="grid g3">
 <div class="box"><h3>Kostenvoranschlag auf Wunsch</h3><p>Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.</p></div>
 <div class="box"><h3>Hilfe beim Erstattungsantrag</h3><p>Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.</p></div>

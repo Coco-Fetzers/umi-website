@@ -267,25 +267,11 @@ def reset():
 
 
 def preise():
-    rows = [
-        ("longevity/check/", "Longevity Kompass", "Gespräch, Labor, VNS, Auswertung", price_labor("longevity_check")),
-        ("longevity/supplement-analyse/", "Nährstoff-Kompass", "Mikronährstoffe, Prüfung deiner Präparate, schriftlicher Plan", price_labor("supplement_analyse")),
-        ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca. " + price("nad_infusion", "")),
-        ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je nach Infusion, mit kurzem ärztlichem Gespräch", "ab ca. " + price("infusion_ab", "")),
-        ("longevity/regenerationskuren/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "ca.")),
-        ("longevity/regenerationskuren/", "Oxyvenierung", "12 Sitzungen", price("kur_oxyvenierung")),
-        ("longevity/regenerationskuren/", "Farblaser", "12 Sitzungen", price("kur_farblaser")),
-    ] + ([("longevity/apherese-reset/", "Apherese Reset", "2 Sitzungen, Labor, Auswertung, Eluat-Analyse optional", price("apherese_reset"))] if C.APHERESE_RESET_AKTIV else []) + [
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "ca.")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen", price("apherese_programm", "ca.")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung", price("apherese_sitzung", "ca.")),
-    ]
-    tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
+    import seiten_pakete as SP
     return f"""{hero('UMI Longevity', 'Preise auf einen Blick',
     'Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.',
     book('Termin buchen') + a('kosten/', 'Kosten und Erstattung', 'btn ghost'), 'lon')}
-<section class="bg-white"><div class="wrap narrow"><table class="price-table"><tr><th>Angebot</th><th>Preis</th></tr>{tr}</table>
-<p class="small muted" style="margin-top:14px">Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet. Ob Umsatzsteuer anfällt, hängt von der Leistung ab.</p></div></section>
+{SP.preisuebersicht()}
 {gutschein_hinweis(True)}"""
 
 

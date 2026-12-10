@@ -454,3 +454,93 @@ def profil_aufklapp(name, themen, du=False):
     return (f'<details class="profil-auf"><summary>Laborprofil <b>{name}</b>: {themen}</summary>'
             f'{liste(werte, "punkte")}<p class="small muted" style="margin:6px 0 0">{hinweis} '
             f'{a("labordiagnostik/#laborprofile", "Alle UMI Laborprofile →")}</p></details>')
+
+
+# ------------------------------------------------------------ Preisübersicht (CoCo 10.12.2026)
+# Vier Abschnitte untereinander: UMI Laborprofile, UMI Check-ups, Therapien, Behandlungspakete.
+def _key(name):
+    for _, _, _, pakete in GRUPPEN:
+        for p in pakete:
+            if p[0] == name:
+                return p[1]
+    return None
+
+
+def _lab(paket):
+    """Laborpreis eines Profils aus dem Paket, in dem es steckt (config.PAKET_PREISE_NEU)."""
+    lab = C.PAKET_PREISE_NEU[paket][1]
+    return _nb(lab if lab.startswith("ab") else "ca. " + lab)
+
+
+def preisuebersicht():
+    L = "labordiagnostik/#"
+    labor = [
+        (L + "umi-kernprofil", "UMI Kernprofil", "rund 35 Laborwerte, Grundlage für beide Linien", _lab("UMI Kompass Plus")),
+        (L + "umi-vitalprofil", "UMI Vitalprofil", "rund 50 Laborwerte, UMI Medizin", _lab("UMI Kompass Vital")),
+        (L + "umi-zellprofil", "UMI Zellprofil", "rund 45 Laborwerte, UMI Longevity", _lab("Longevity Kompass")),
+        (L + "umi-zellprofil-plus", "UMI Zellprofil Plus", "UMI Zellprofil plus Schwermetalle", _lab("Longevity Kompass Plus")),
+        (L + "umi-fokus-mikronährstoffe", "UMI Fokus Mikronährstoffe", "Fokusprofil", _lab("Nährstoff-Kompass")),
+        (L + "umi-fokus-energie", "UMI Fokus Energie", "Fokusprofil", _lab("Energie-Kompass")),
+        (L + "umi-fokus-stress", "UMI Fokus Stress", "Fokusprofil", _lab("Stress-Neustart")),
+        (L + "umi-fokus-darm", "UMI Fokus Darm", "Fokusprofil", _lab("Darm-Balance")),
+        (L + "umi-fokus-umwelt", "UMI Fokus Umwelt", "Fokusprofil", _lab("Umwelt-Kompass")),
+    ]
+    checks = [
+        ("internistische-sprechstunde/#pakete", "UMI Kompass Start", "Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor"),
+        ("internistische-sprechstunde/#pakete", "UMI Kompass Plus", "wie Start, mit UMI Kernprofil"),
+        ("internistische-sprechstunde/#pakete", "UMI Kompass Vital", "wie Start, mit UMI Vitalprofil"),
+        ("longevity/check/", "Longevity Kompass", "Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung"),
+        ("longevity/check/#pakete", "Longevity Kompass Plus", "wie Longevity Kompass, mit UMI Zellprofil Plus"),
+        ("longevity/supplement-analyse/", "Nährstoff-Kompass", "Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan"),
+        ("energie-check/", "Energie-Kompass", "Ursachen von Energiemangel finden"),
+        ("umweltmedizin/#pakete", "Umwelt-Kompass", "Umweltbelastung prüfen, Labor je nach Fragestellung"),
+    ]
+    therapien = [
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "ca.")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen", price("apherese_programm", "ca.")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung, mit Begleitinfusion", price("apherese_sitzung", "ca.")),
+        ("medizin/help-apherese/", "H.E.L.P.-Apherese, Aufklärungsgespräch", "verfügbar ab Anfang 2027", price("help_aufklaerung", "ca.")),
+        ("medizin/help-apherese/", "H.E.L.P.-Apherese, Sitzung", "verfügbar ab Anfang 2027, je Sitzung", price("help_sitzung", "ca.")),
+        ("ganzkoerperhyperthermie/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "ca.")),
+        ("medizin/regenerationskuren/", "Oxyvenierung", "Kur mit 12 Sitzungen", price("kur_oxyvenierung")),
+        ("medizin/regenerationskuren/", "Farblaser", "Kur mit 12 Sitzungen", price("kur_farblaser")),
+        ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je Infusion mit kurzem ärztlichem Gespräch", "ab ca.&nbsp;" + _nb(C.PREISE["infusion_ab"])),
+        ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca.&nbsp;" + _nb(C.PREISE["nad_infusion"])),
+        ("medizin/#heilpraktikerin", "Akupunktur", "bei unserer Heilpraktikerin, je Sitzung", "90&nbsp;€"),
+        ("longevity/pflanzenwissen/", "Pflanzenwissen", "Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten",
+         " / ".join(_nb(C.PREISE[k]) for k in ("pflanzen_30", "pflanzen_45", "pflanzen_60"))),
+    ]
+    pakete = [
+        ("darmgesundheit/#pakete", "Darm-Balance"), ("sub-health-syndrom/#pakete", "Stress-Neustart"),
+        ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese"), ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese +"),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese ++"), ("medizin/help-apherese/#pakete", "H.E.L.P.-Apherese"),
+        ("longevity/#pakete", "Longevity Aufbruch"), ("longevity/#pakete", "Longevity 365"),
+    ]
+    kurz = {p[0]: p[2] for _, _, _, ps in GRUPPEN for p in ps}
+
+    def tab(rows):
+        tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
+        return f'<table class="price-table" style="margin-top:16px"><tr><th>Angebot</th><th>Preis</th></tr>{tr}</table>'
+
+    def abschnitt(anker, eyebrow, h2, intro, rows, bg=""):
+        return (f'<section{bg} id="{anker}"><div class="wrap narrow"><span class="eyebrow">{eyebrow}</span><h2>{h2}</h2>'
+                f'<p class="muted">{intro}</p>{tab(rows)}</div></section>')
+
+    return "\n".join([
+        abschnitt("laborprofile", "1 · Labor", "UMI Laborprofile",
+                  "Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.",
+                  labor, ' class="bg-white"'),
+        abschnitt("checkups", "2 · Check-ups", "UMI Check-ups",
+                  "Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.",
+                  [(t, n, d, preis_html(n, _key(n))) for t, n, d in checks]),
+        abschnitt("therapien", "3 · Therapien", "Therapien",
+                  "Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.",
+                  therapien, ' class="bg-white"'),
+        abschnitt("behandlungspakete", "4 · Behandlungspakete", "Behandlungspakete",
+                  "Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.",
+                  [(t, n, kurz.get(n, ""), preis_html(n, _key(n)) if n in C.PAKET_PREISE_NEU else price(_key(n), "ca.")) for t, n in pakete]),
+        '<section class="tight"><div class="wrap narrow"><p class="small muted">Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), '
+        'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. '
+        'Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.</p></div></section>',
+    ])
