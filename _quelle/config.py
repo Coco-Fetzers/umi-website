@@ -74,8 +74,8 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 # ------------------------------------------------------------ Cookie-Banner und Statistik (Google Consent Mode v2)
 # Container-ID des Google Tag Managers, z. B. "GTM-ABC1234". None = kein Banner, kein Consent-Skript, kein Fußlink
 # „Cookie-Einstellungen“; die erzeugten Seiten sind dann genau so wie ohne diese Funktion.
-# Vor dem Eintragen: Datenschutzerklärung Abschnitt 3 (seiten_dach.py, datenschutz()) ändern, sie sagt heute
-# „keine Cookies, keine Analyse- oder Werbewerkzeuge“. Banner und neue Datenschutzerklärung nur zusammen live stellen.
+# Mit der ID schaltet die Datenschutzerklärung Abschnitt 3 automatisch auf den Text zu Tag Manager, GA4 und Google Ads
+# um (seiten_dach.py, datenschutz_cookies()). Vorher im Tag Manager und in GA4 einstellen, was dort zugesagt wird.
 # Zum lokalen Testen nicht hier eintragen, sondern: UMI_GTM_ID=GTM-TEST123 python3 _quelle/build.py
 GTM_ID = None
 # Fassung der Einwilligung. Um 1 erhöhen, wenn sich Zwecke oder Dienste ändern: dann fragt der Banner alle neu.
@@ -84,6 +84,9 @@ CONSENT_VERSION = 1
 # "basic": Tag Manager lädt erst nach Zustimmung zu Statistik oder Marketing, vorher keine Anfrage an Google (Empfehlung).
 # "advanced": Tag Manager lädt sofort, Google erhält vor der Wahl cookielose Signale. Nur nach Rücksprache Datenschutz.
 CONSENT_MODUS = "basic"
+# Aufbewahrung der GA4-Daten in Monaten. Steht so in der Datenschutzerklärung (Abschnitt 3.3) und muss
+# mit der Einstellung in GA4 übereinstimmen (Verwaltung > Datenerfassung > Datenaufbewahrung: 2 oder 14 Monate).
+GA4_AUFBEWAHRUNG_MONATE = 14
 
 # ------------------------------------------------------------ Preise
 # None = Platzhalter "ab … €" auf der Website. Werte als Text eintragen,

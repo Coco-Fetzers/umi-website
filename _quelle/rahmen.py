@@ -278,7 +278,7 @@ def einwilligung_banner():
         return ""
     return f"""<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
 <h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
-<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="{rel('datenschutzerklaerung-umi-stuttgart-gmbh/')}">Datenschutzerklärung</a>.</p>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="{rel('datenschutzerklaerung-umi-stuttgart-gmbh/')}#cookies">Datenschutzerklärung</a>.</p>
 <div class="einw-knoepfe">
 <button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
 <button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
