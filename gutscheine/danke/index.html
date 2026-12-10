@@ -175,6 +175,7 @@
 .gk-form label.t small{font-weight:400;color:var(--muted)}
 .gk-form input:not([type=radio]),.gk-form textarea{width:100%;font:inherit;font-size:15px;padding:8px 10px;border:1px solid #cfc6ba;border-radius:8px;background:#fff;color:var(--slate-deep);box-sizing:border-box}
 .gk-form textarea{height:84px;resize:vertical}
+.gk-form input[readonly]{background:#f1ede6;color:var(--slate-deep);cursor:not-allowed}
 .gk-seg{display:flex;gap:6px}
 .gk-seg label{flex:1;font-size:14px;border:1px solid #cfc6ba;border-radius:8px;padding:7px 8px;text-align:center;cursor:pointer;background:#fff}
 .gk-seg input{position:absolute;opacity:0;pointer-events:none}
@@ -246,6 +247,7 @@ if(ok)document.getElementById('zahlung-ok').hidden=false;})();</script><section 
 <div class="gk-seg"><label><input type="radio" name="motiv" value="gesundheit" checked>Gesundheit</label><label><input type="radio" name="motiv" value="longevity">Longevity</label></div>
 <label class="t" for="gk-betrag">Betrag in € <small>(wie bezahlt)</small></label>
 <input id="gk-betrag" value="150" inputmode="numeric" autocomplete="off">
+<p class="muted" id="gk-betrag-fest" style="margin:4px 0 0;font-size:13px;line-height:1.4" hidden>Übernommen aus Ihrem Kauf. Bei einer Abweichung gilt der bezahlte Betrag aus unserer E-Mail.</p>
 <p class="gk-pflicht" id="gk-pflicht" hidden><b>Bitte tragen Sie den bezahlten Betrag ein.</b> Er steht in Ihrer Zahlungsbestätigung.</p>
 <label class="t" for="gk-fuer">Für <small>(optional)</small></label><input id="gk-fuer" maxlength="60" autocomplete="off">
 <label class="t" for="gk-von">Von <small>(optional)</small></label><input id="gk-von" maxlength="60" autocomplete="off">
@@ -384,6 +386,8 @@ document.addEventListener('DOMContentLoaded',function(){
  if(m==='longevity'){var r=document.querySelector('#gk-form input[name=motiv][value=longevity]');if(r)r.checked=true;}
  if(w==='500'){bIn.dataset.ab='1';bIn.value=(info.w==='500'&&gkZahl(info.b)>=50)?gkZahl(info.b).toLocaleString('de-DE'):'';}
  else if(w){bIn.value=w;}
+ // Betrag aus dem Kauf übernehmen und sperren (CoCo 10.12.2026); frei nur, wenn kein Kauf bekannt ist
+ if(gkZahl(bIn.value)&&(w||q.get('session_id'))){bIn.readOnly=true;gk$('gk-betrag-fest').hidden=false;}
  gk$('gk-form').addEventListener('input',gkRender);gk$('gk-form').addEventListener('change',gkRender);
  gkRender();
  var z=gk$('zahlung-ok');

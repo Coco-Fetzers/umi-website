@@ -464,7 +464,7 @@ def help_apherese():
 
 def energie_check():
     return paket(
-        termin_url=dtermin("hrv"),
+        termin_url=dtermin("subhealth"),
         eyebrow="Paket · UMI Medizin", line="med",
         h1="Energie-Kompass: wenn Sie immer müde sind",
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
@@ -495,7 +495,11 @@ def kuren_html(du=False):
         if k == "kur_hyperthermie":
             return "zzgl. einmalig ca. 30&nbsp;€ Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam."
         return f'Einzelsitzung {price(k.replace("kur_", "") + "_sitzung", "ca.")}, zzgl. einmalig ca. 30&nbsp;€ Aufklärung (im Kurpreis enthalten)'
-    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">ca. {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p></div>' for n, s, k, d in KUREN)
+    ziel = {"kur_hyperthermie": ("hyperthermie_beratung", "Vorgespräch buchen"), "kur_oxyvenierung": ("oxy", "Oxyvenierung buchen"), "kur_farblaser": ("farblaser", "Farblaser buchen")}
+    def knopf(k):
+        t = ziel.get(k)
+        return f'<p style="margin:auto 0 0;padding-top:12px">{book(t[1], "btn small", url=dtermin(t[0]))}</p>' if t else ""
+    return "".join(f'<div class="card" id="{k.replace("kur_", "")}"><span class="tag">{s}</span><h3>{n}</h3><p>{d}</p><span class="price">ca. {price(k, "")}</span><p class="small muted" style="margin:6px 0 0">{zusatz(k)}</p>{knopf(k)}</div>' for n, s, k, d in KUREN)
 
 
 VERFAHREN_DETAILS = [
@@ -624,7 +628,7 @@ def diagnostik():
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
     'Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.',
-    book('Erstgespräch buchen', url=dtermin('integrativ')) + a('energie-check/', 'Energie-Kompass', 'btn ghost'), 'med')}
+    book('Termin buchen', url=dtermin('labor')) + a('energie-check/', 'Energie-Kompass', 'btn ghost'), 'med')}
 <section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">Ursachen finden statt nur Symptome sehen.</h2><p style="margin:0">Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.</p></div></div></section>
 {laborprofile_html()}
 <section class="tight"><div class="wrap"><h2 style="margin:0">Alle Laborbausteine</h2><p class="muted" style="max-width:760px;margin-bottom:0">Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.</p></div></section>
