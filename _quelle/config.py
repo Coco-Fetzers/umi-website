@@ -42,7 +42,7 @@ DOCTOLIB_INFUSION_MOTIV = "17462551"
 DOCTOLIB_INFUSION_LINK_BEREIT = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/new-patient?telehealth=false&specialityId=1286"
                                  "&insurance_sector=private&pid=practice-461093&speciality_ids%5B%5D=1286&visit_motive_category_ids%5B%5D=615812"
                                  "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart")
-DOCTOLIB_INFUSION_LINK = None
+DOCTOLIB_INFUSION_LINK = DOCTOLIB_INFUSION_LINK_BEREIT  # aktiv seit 10.12.2026 (CoCo-Freigabe im Doctolib-Thread)
 DOCTOLIB_NAD_MOTIV = None  # Terminart "NAD+-Infusion mit Aufklärungsgespräch"
 DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
                      "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"
