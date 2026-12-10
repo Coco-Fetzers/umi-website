@@ -563,3 +563,9 @@ body.home main>section.tight.bg-dark{padding:48px 0}
 }
 /* Serifenschrift etwas enger (CoCo 10.12.: 3–4 %) */
 h1,h2,h3,.serif,.claim,.banner h2,.door.lon h2,.voucher .amount,.voucher .vname{letter-spacing:-.035em}
+/* Abstände vereinheitlicht (CoCo 10.12.): Abschnitte oben und unten gleich, kein Zusatzabstand durch Außenränder des ersten/letzten Elements */
+main section > .wrap > :first-child,main section > .wrap > :first-child > :first-child{margin-top:0}
+main section > .wrap > :last-child,main section > .wrap > :last-child > :last-child{margin-bottom:0}
+@media (max-width:808px){.narrow{max-width:none}}
+.btns:empty{display:none}
+@media (min-width:761px) and (max-width:1060px){.split:has(.price-table){grid-template-columns:minmax(0,1fr)}}
