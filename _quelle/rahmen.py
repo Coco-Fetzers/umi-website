@@ -565,6 +565,8 @@ def extras(pages):
                 "ErrorDocument 404 /404.html\n\n"
                 "RewriteEngine On\n\n"
                 "# Dauerhafte Weiterleitungen alter Adressen (u. a. Ziele der Google-Ads-Anzeigen)\n" + rules + "\n\n"
+                "# Alte WordPress-Sitemaps (Google kennt sie noch)\n"
+                "RewriteRule ^(sitemap_index|wp-sitemap|page-sitemap|post-sitemap)\\.xml$ https://umi-stuttgart.de/sitemap.xml [R=301,L]\n\n"
                 "# Alles auf https und ohne www\n"
                 "RewriteCond %{HTTPS} off [OR]\n"
                 "RewriteCond %{HTTP_HOST} ^www\\. [NC]\n"
