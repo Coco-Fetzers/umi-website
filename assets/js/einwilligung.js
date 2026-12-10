@@ -68,10 +68,7 @@
   function ablehnungenBereinigen(wahl) {
     if (!wahl.statistik) cookiesLoeschen(/^(_ga($|_)|_gid$)/);
     if (!wahl.marketing) cookiesLoeschen(/^_gcl_/);
-    if (!wahl.statistik && !wahl.marketing) {
-      try { window.localStorage.removeItem(kaufSchluessel); } catch (x) {}
-      try { window.sessionStorage.removeItem(kaufSchluessel); } catch (x) {}
-    }
+    // Kauf-Hashes bleiben auch beim Widerruf 30 Tage zur Deduplizierung gültig.
   }
 
   function waehlen(statistik, marketing) {
@@ -84,9 +81,11 @@
     var gespeichert = api.lesen();
     var wahl = gespeichert || {statistik: false, marketing: false};
     var bisher = api.aktuell();
-    if (!bisher || bisher.statistik !== wahl.statistik || bisher.marketing !== wahl.marketing) {
+    var geaendert = bisher ? bisher.statistik !== wahl.statistik || bisher.marketing !== wahl.marketing : !!gespeichert;
+    if (geaendert) {
       api.anwenden(wahl);
       auswahlAnzeigen(wahl);
+      kaufAbgeschlossen();
     }
     ablehnungenBereinigen(wahl);
     if (!gespeichert) {
@@ -95,6 +94,7 @@
     } else if (!vonFuss && !box.hidden) {
       schliessen();
     }
+    return geaendert;
   }
 
   box.addEventListener('click', function (e) {
@@ -125,7 +125,7 @@
     if (e.persisted) wahlAbgleichen();
   });
   window.addEventListener('resize', bannerPositionieren);
-  if (!api.aktuell()) zeigen(false);
+  if (!wahlAbgleichen()) kaufAbgeschlossen();
 
   // ------------------------------------------------------------ Ereignisse (nur mit Statistik oder Marketing)
   function melden(daten) {
@@ -225,5 +225,4 @@
     }
     melden({event: 'gutschein_kauf_abgeschlossen', value: undefined, currency: undefined});
   }
-  kaufAbgeschlossen();
 })();
