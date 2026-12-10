@@ -201,19 +201,32 @@
     return gemeldet;
   }
 
+  // Verkaufswert des Gutscheins für die Meldung: ?wert= aus der Stripe-Weiterleitung (150/300/450),
+  // beim Wunschbetrag der auf unserer Seite eingegebene Betrag (umi_gutschein.b). Derselbe Betrag,
+  // den die Danke-Seite in den Gutschein übernimmt; keine Bestätigung von Stripe (CoCo 10.12.2026).
+  function kaufWert(info) {
+    var w = null, b;
+    try { w = new URLSearchParams(location.search).get('wert'); } catch (x) {}
+    if (!w) w = info.w;
+    if (w === 'wunsch' || w === '500') {
+      b = info.w === '500' ? parseInt(info.b, 10) : NaN;
+    } else {
+      b = parseInt(w, 10);
+    }
+    return b >= 50 && b <= 10000 ? b : undefined;
+  }
+
   // Auf der Dankeseite wiederholte Kaufmeldungen anhand der Kaufhistorie erkennen.
-  // Der Betrag ist hier nicht verlässlich (nur der zuletzt angeklickte Wert, keine Bestätigung von Stripe).
   function kaufAbgeschlossen() {
     if (document.body.getAttribute('data-seite') !== 'gutscheine/danke' || !api.erlaubt()) return;
     // Wie die Zahlungsbestätigung auf der Seite: nur nach echtem Kaufweg (Stripe-Rückleitung oder Kaufklick in den letzten 24 h)
-    var kennung = null, info;
+    var kennung = null, info = {};
     try { kennung = new URLSearchParams(location.search).get('session_id'); } catch (x) {}
-    if (!kennung) {
-      try {
-        info = JSON.parse(localStorage.getItem('umi_gutschein') || '{}');
-        if (info.t && new Date().getTime() - info.t < 864e5) kennung = 'klick-' + info.t;
-      } catch (x) {}
-    }
+    try {
+      info = JSON.parse(localStorage.getItem('umi_gutschein') || '{}') || {};
+      if (!(info.t && new Date().getTime() - info.t < 864e5)) info = {};
+    } catch (x) { info = {}; }
+    if (!kennung && info.t) kennung = 'klick-' + info.t;
     if (!kennung) return;
     var hash = kaufHash(kennung);
     try {
@@ -223,6 +236,7 @@
         if (kaufSchonGemeldet(window.sessionStorage, hash)) return;
       } catch (y) {}
     }
-    melden({event: 'gutschein_kauf_abgeschlossen', value: undefined, currency: undefined});
+    var wert = kaufWert(info);
+    melden({event: 'gutschein_kauf_abgeschlossen', value: wert, currency: wert ? 'EUR' : undefined});
   }
 })();
