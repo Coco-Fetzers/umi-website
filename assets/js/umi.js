@@ -17,6 +17,16 @@
       if (open) { dd.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
     });
   });
+  // Maus über ein Menü: alle anderen schließen (auch das zuletzt angeklickte)
+  document.querySelectorAll('.dd').forEach(function (dd) {
+    dd.addEventListener('mouseenter', function () {
+      document.querySelectorAll('.dd').forEach(function (o) {
+        if (o === dd) return;
+        if (o.classList.contains('open')) { o.classList.remove('open'); o.firstChild.setAttribute('aria-expanded', 'false'); }
+        if (o.contains(document.activeElement)) document.activeElement.blur();
+      });
+    });
+  });
   document.addEventListener('click', function (e) {
     if (!e.target.closest('.dd')) document.querySelectorAll('.dd.open').forEach(function (o) { o.classList.remove('open'); o.firstChild.setAttribute('aria-expanded', 'false'); });
   });
