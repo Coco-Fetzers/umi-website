@@ -77,7 +77,7 @@ GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Wer
 # Mit der ID schaltet die Datenschutzerklärung Abschnitt 3 automatisch auf den Text zu Tag Manager, GA4 und Google Ads
 # um (seiten_dach.py, datenschutz_cookies()). Vorher im Tag Manager und in GA4 einstellen, was dort zugesagt wird.
 # Zum lokalen Testen nicht hier eintragen, sondern: UMI_GTM_ID=GTM-TEST123 python3 _quelle/build.py
-GTM_ID = None
+GTM_ID = "GTM-PZ7WZT5S"  # Container der Praxis, weiter genutzt (Patric 10.12.2026)
 # Fassung der Einwilligung. Um 1 erhöhen, wenn sich Zwecke oder Dienste ändern: dann fragt der Banner alle neu.
 # Unabhängig davon fragt er nach 12 Monaten neu.
 CONSENT_VERSION = 1
