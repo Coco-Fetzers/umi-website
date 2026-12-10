@@ -340,7 +340,7 @@ TREPPEN["@lon_pakete"] = {
     "intro": "Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.",
     "stufen": [("Longevity Aufbruch", "paket_longevity_package", "Behandlungspaket", "", "Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen."),
                ("Longevity 365", "paket_longevity_jahr", "Jahresbegleitung", "", "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.")],
-    "vergleich": [("Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall, Labor mit Schwermetallen, Befundbesprechung)", (1, 2))]
+    "vergleich": [("Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall, {{ZPLUS}} mit Schwermetallen, Befundbesprechung)", (1, 2))]
                  + [(t, xs[2:]) for t, xs in TREPPEN["@longevity"]["vergleich"] if not xs[0] and not xs[1]],
     "details": [],
     "kurz": "Longevity ",
@@ -364,7 +364,8 @@ def treppe(schluessel):
         if not x:
             return '<td class="nein">–</td>'
         return f'<td class="ja">{x}×</td>'
-    zeilen = "".join("<tr><td>" + txt + "</td>" + "".join(zelle(x) for x in xs) + "</tr>" for txt, xs in t["vergleich"])
+    zplus = a("labordiagnostik/#umi-zellprofil-plus", "UMI Zellprofil Plus", extra=' style="text-decoration:underline"')
+    zeilen = "".join("<tr><td>" + txt.replace("{{ZPLUS}}", zplus) + "</td>" + "".join(zelle(x) for x in xs) + "</tr>" for txt, xs in t["vergleich"])
     if len(st) < 4 and not t.get("ohne_laborzeile"):
         zeilen += "<tr><td><b>Labor</b></td>" + "".join(f"<td><b>{l}</b></td>" for _, _, _, l, _ in st) + "</tr>"
     det = "".join(f'<p class="small" style="margin:8px 0 4px"><b>{h}</b></p>{liste(w)}' for h, w in t["details"])
@@ -403,7 +404,8 @@ def _profil(tag, name, anzahl, nutzen, werte, pakete, cls=""):
     det = f'<details class="labor"><summary>Werte im Detail</summary>{liste(werte)}</details>'
     pk = f'<p class="small" style="margin:auto 0 0;padding-top:10px">Enthalten in: {pakete}</p>' if pakete else ""
     anz = f'<p class="treppe-labor" style="margin:0"><b>{anzahl}</b></p>' if anzahl else ""
-    return f'<div class="profil {cls}"><span class="treppe-stufe">{tag}</span><h3>{name}</h3>{anz}<p class="small">{nutzen}</p>{det}{pk}</div>'
+    pid = name.lower().replace(" ", "-")
+    return f'<div class="profil {cls}" id="{pid}" style="scroll-margin-top:110px"><span class="treppe-stufe">{tag}</span><h3>{name}</h3>{anz}<p class="small">{nutzen}</p>{det}{pk}</div>'
 
 
 def fokus_karte(name):

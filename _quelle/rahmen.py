@@ -202,8 +202,8 @@ DROPDOWNS = {
         ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen")]),
     ],
     "pakete": [
-        ("", [("darmgesundheit/#pakete", "Darm-Balance"), ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
-                               ("sub-health-syndrom/#pakete", "Stress-Neustart"), ("longevity/#pakete", "Longevity")]),
+        ("", [("darmgesundheit/#pakete", "Darm-Balance"), ("sub-health-syndrom/#pakete", "Stress-Neustart"),
+                               ("medizin/regenerationskuren/#pakete", "UMI Neustart"), ("longevity/#pakete", "Longevity")]),
     ],
     "diagnostik": [
         ("Check-ups", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
