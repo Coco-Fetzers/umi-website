@@ -227,7 +227,7 @@ def pflanzen():
     book('Beratung buchen') + tel('btn ghost', 'Anrufen'), 'lon')}
 <section class="bg-white" id="themen"><div class="wrap"><span class="eyebrow">Themen</span><h2>Worüber wir sprechen können</h2>
 <div class="grid g3" style="margin-top:24px">{themen}</div></div></section>
-<section id="wechseljahre"><div class="wrap narrow">{WECHSELJAHRE}</div></section>
+<section id="wechseljahre"><div class="wrap"><div style="max-width:760px">{WECHSELJAHRE}</div></div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>So läuft es ab</h2>{schritte([
     ('Fragebogen', ' Du füllst vorab einen kurzen Fragebogen aus.'),
