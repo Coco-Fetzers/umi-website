@@ -600,3 +600,5 @@ details.profil-auf ul.punkte li::before{content:none}
 @media (min-width:1061px) and (max-width:1420px){.nav a,.dd-btn{font-size:15px;padding:8px 8px}.nav{gap:0}.site-header .wrap{gap:16px}}
 @media (min-width:1061px) and (max-width:1330px){.nav a,.dd-btn{font-size:14.5px;padding:8px 6px}.site-header .wrap{padding-left:20px;padding-right:20px;gap:12px}.head-actions{gap:10px}}
 @media (min-width:1061px) and (max-width:1130px){.nav a,.dd-btn{font-size:14px;padding:8px 4px}.site-header .wrap{padding-left:14px;padding-right:14px}}
+@media (min-width:1061px) and (max-width:1240px){.site-header .wrap{position:relative}.nav .dd{position:static}.nav .dd-menu{top:calc(100% - 6px)}}
+@media (min-width:1061px){.nav .dd-menu::before{content:"";position:absolute;left:0;right:0;top:-24px;height:24px}}

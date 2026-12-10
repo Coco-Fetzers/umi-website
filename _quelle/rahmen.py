@@ -197,8 +197,8 @@ DROPDOWNS = {
         ("Wärme, Sauerstoff, Licht", [("ganzkoerperhyperthermie/", "Ganzkörperhyperthermie"),
                                       ("medizin/regenerationskuren/#oxyvenierung", "Oxyvenierung"),
                                       ("medizin/regenerationskuren/#farblaser", "Farblaser")]),
-        ("+Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
+        ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
         ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen")]),
     ],
     "pakete": [
