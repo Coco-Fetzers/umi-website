@@ -241,7 +241,7 @@ def header(page):
 <a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
-<div class="head-actions">{book('Termin buchen', 'btn small')}{tel('tel')}</div>
+<div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
 </div></header>"""
 
 
