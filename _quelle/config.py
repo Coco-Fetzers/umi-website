@@ -57,6 +57,11 @@ DOCTOLIB_TERMINE = {
     "longcovid": ("9047689", "longcovid"),
     "internistisch": ("13521000", "internistische-sprechstunde"),
     "hrv": ("15549023", "hrv-messung-vns-analyse"),
+    # 10.12.2026: Doctolib-Umbenennung/Freischaltung (IDs geprüft im Doctolib-Buchungsweg, privat, Neupatient)
+    "checkups": ("15817047", "check-ups-und-pakete"),        # „Check-ups und Pakete“ (ex Gesundheits-Check-up)
+    "labor": ("17491181", "laboruntersuchungen"),            # „Laboruntersuchungen“ (neu)
+    "oxy": ("8997982", "oxyvenierung"),                      # Oxyvenierungstherapie, privat online
+    "farblaser": ("8997983", "farblaser"),                   # Farblasertherapie, privat online
 }
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
 # Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Wunschbetrag, frei wählbar ab 50 € (CoCo 07.12.2026; Schlüssel bleibt "500").

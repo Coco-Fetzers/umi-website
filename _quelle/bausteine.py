@@ -64,10 +64,10 @@ def a_img(name):
     return rel("assets/img/" + name)
 
 
-def naechster(text, target, label, du=False):
+def naechster(text, target, label, du=False, url=None):
     return f"""<section class="bg-soft"><div class="wrap"><div class="split wide"><div>
 <span class="eyebrow">{'Und danach' if du else 'Der nächste Schritt'}</span><h2>{text}</h2></div>
-<div class="btns" style="align-self:center">{a(target, label, 'btn')}{book('Termin buchen', 'btn ghost')}</div></div></div></section>"""
+<div class="btns" style="align-self:center">{a(target, label, 'btn')}{book('Termin buchen', 'btn ghost', url=url)}</div></div></div></section>"""
 
 
 def paket(*, eyebrow, h1, lead, preis_html, enthalten, ablauf, passt, passt_nicht,
@@ -89,6 +89,6 @@ def paket(*, eyebrow, h1, lead, preis_html, enthalten, ablauf, passt, passt_nich
     fh, fld = faq(faqs)
     parts.append(fh)
     if next_step:
-        parts.append(naechster(*next_step, du=du))
+        parts.append(naechster(*next_step, du=du, url=termin_url))
     parts.append(gutschein_hinweis(du))
     return "".join(parts), [fld]

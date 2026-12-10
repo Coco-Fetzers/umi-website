@@ -19,7 +19,7 @@ def longevity():
 {card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>"""
     return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
     'Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.',
-    book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
+    book('Longevity-Gespräch buchen', url=dtermin('checkups')) + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
 <section class="bg-soft"><div class="wrap"><div style="max-width:760px">
 <div><h2>So arbeiten wir</h2>{schritte([
     ('Longevity-Gespräch', ' mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.'),
@@ -51,6 +51,7 @@ def longevity():
 
 def check():
     return paket(
+        termin_url=dtermin("checkups"),
         eyebrow="Paket · UMI Longevity", line="lon", du=True,
         h1="Longevity Kompass: dein Longevity-Check in Stuttgart",
         lead="Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
@@ -185,6 +186,7 @@ def regeneration_lon():
 
 def supplement():
     return paket(
+        termin_url=dtermin("checkups"),
         eyebrow="Ergänzen · UMI Longevity", line="lon", du=True,
         h1="Nährstoff-Kompass: was du wirklich brauchst",
         lead="Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.",
