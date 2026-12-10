@@ -3,7 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin 
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box
 from seiten_medizin import kuren_html
 import config as C
-from seiten_pakete import LAB_LONGEVITY
+from seiten_pakete import LAB_LONGEVITY, profil_aufklapp
 
 LON = [("longevity/", "UMI Longevity")]
 
@@ -54,7 +54,7 @@ def check():
         h1="Longevity Kompass: dein Longevity-Check in Stuttgart",
         lead="Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.",
         preis_html=price_labor("longevity_check"),
-        enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", "Longevity-Labor mit UMI Zellprofil, rund 45 Werte: UMI Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index",
+        enthalten=["Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)", profil_aufklapp("UMI Zellprofil", "rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index"),
                    "Nervensystem-Messung (VNS)", "Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)", "Auswertung mit persönlichem Plan"],
         ablauf=[("Longevity-Gespräch", " Ziele, Vorgeschichte, Lebensstil."), ("Blutabnahme und VNS-Messung", " am selben Termin, nüchtern."),
                 ("Auswertung", " nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich."), ("Check-in", " nach 3 oder 6 Monaten, wenn du magst.")],
@@ -188,7 +188,7 @@ def supplement():
         h1="Nährstoff-Kompass: was du wirklich brauchst",
         lead="Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.",
         preis_html=price_labor("supplement_analyse"),
-        enthalten=["Gespräch zu Ernährung und bisherigen Präparaten", "Mikronährstoffstatus im Blut (Vitamine, Mineralstoffe, Spurenelemente)",
+        enthalten=["Gespräch zu Ernährung und bisherigen Präparaten", profil_aufklapp("UMI Fokus Mikronährstoffe", "Vitamine, Mineralstoffe, Omega-3 und Aminosäuren"),
                    "Prüfung der Präparate, die du schon nimmst", "Befundbesprechung", "Schriftlicher Plan"],
         ablauf=[("Gespräch", " Bring deine Präparate oder Fotos der Packungen mit."), ("Blutabnahme", " am selben Termin."),
                 ("Plan", " Was weg kann, was fehlt, in welcher Dosis.")],

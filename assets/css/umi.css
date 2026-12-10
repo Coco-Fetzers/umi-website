@@ -581,3 +581,16 @@ main section > .wrap > :last-child,main section > .wrap > :last-child > :last-ch
 #pakete .treppe.n2 .treppe-karte.t1{min-height:260px;background:var(--white);border-color:var(--stone)}
 #pakete .treppe.n2 .treppe-karte.t2{min-height:320px;background:var(--white);border-color:var(--euca-deep);border-width:3px}
 @media (max-width:760px){.treppe.n2{grid-template-columns:1fr}#pakete .treppe.n2 .treppe-karte.t1,#pakete .treppe.n2 .treppe-karte.t2{min-height:0}}
+/* Laborprofil aufklappbar in „Was enthalten ist“ (10.12.2026) */
+details.profil-auf summary{cursor:pointer;list-style:none;text-decoration:underline;text-decoration-color:rgba(63,90,106,.45);text-underline-offset:3px}
+details.profil-auf summary::-webkit-details-marker{display:none}
+details.profil-auf summary::after{content:" +";font-weight:600;text-decoration:none;display:inline-block;margin-left:4px}
+details.profil-auf[open] summary::after{content:" –"}
+details.profil-auf ul.punkte{margin:8px 0 0;padding-left:18px;font-size:15px}
+details.profil-auf ul.punkte li{margin:2px 0;list-style:disc;padding-left:2px}
+details.profil-auf ul.punkte li::before{content:none}
+/* Longevity Behandlungspakete kompakter (CoCo 10.12.2026) */
+#pakete .treppe.n2 .treppe-karte{padding:18px 20px}
+#pakete .treppe.n2 .treppe-karte.t1{min-height:170px}
+#pakete .treppe.n2 .treppe-karte.t2{min-height:205px}
+@media (max-width:760px){#pakete .treppe.n2 .treppe-karte.t1,#pakete .treppe.n2 .treppe-karte.t2{min-height:0}}

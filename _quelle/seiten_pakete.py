@@ -439,3 +439,16 @@ def laborprofile_html():
 <div class="grid g3" style="margin-top:16px">{fokus}</div>
 <p class="small muted" style="margin-top:16px">Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.</p>
 </div></section>"""
+
+
+# ------------------------------------------------------------ Laborprofil in „Was enthalten ist“ (CoCo 10.12.2026)
+def profil_aufklapp(name, themen, du=False):
+    """Listenpunkt „Laborprofil X: Themen“, aufklappbar mit den einzelnen Werten und Link zu allen Profilen."""
+    if name == "UMI Zellprofil":
+        werte = LAB_KERN_DETAIL + LAB_ZELL_DAZU
+    else:
+        werte = next(w for n, _, w, _, _ in FOKUS if n == name)
+    hinweis = ("Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.")
+    return (f'<details class="profil-auf"><summary>Laborprofil <b>{name}</b>: {themen}</summary>'
+            f'{liste(werte, "punkte")}<p class="small muted" style="margin:6px 0 0">{hinweis} '
+            f'{a("labordiagnostik/#laborprofile", "Alle UMI Laborprofile →")}</p></details>')

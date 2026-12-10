@@ -3,7 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin 
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 from grafiken import filterprinzip
-from seiten_pakete import laborprofile_html, fokus_karte
+from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp
 import config as C
 
 MED = [("medizin/", "UMI Medizin")]
@@ -470,8 +470,7 @@ def energie_check():
         h1="Energie-Kompass: wenn Sie immer müde sind",
         lead="Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.",
         preis_html=price_labor("energie_check"),
-        enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", "Neurostress-Profil", "Zellenergie (Mitochondrien, oxidativer Stress)",
-                   "Mikronährstoffe", "Schilddrüse", "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (VNS)"],
+        enthalten=["Erstgespräch im Schwerpunkt Erschöpfung und Energie", profil_aufklapp("UMI Fokus Energie", "Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse"), "Befundgespräch mit Therapieplan", "Auf Wunsch Nervensystem-Messung (VNS)"],
         ablauf=[("Erstgespräch", " Ausführliche Anamnese, etwa 45 Minuten."), ("Labor und VNS-Messung", " Blutabnahme und Messung, am selben Tag möglich."),
                 ("Auswertung", " Die Ergebnisse liegen meist nach zwei bis drei Wochen vor."), ("Befundgespräch", " Ergebnisse verstehen, Plan festlegen.")],
         passt=["Sie sind seit Monaten erschöpft", "Ihre Werte beim Hausarzt sind unauffällig", "Sie wollen wissen, woran es liegt"],
