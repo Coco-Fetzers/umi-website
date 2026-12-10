@@ -197,16 +197,18 @@ DROPDOWNS = {
         ("Wärme, Sauerstoff, Licht", [("ganzkoerperhyperthermie/", "Ganzkörperhyperthermie"),
                                       ("medizin/regenerationskuren/#oxyvenierung", "Oxyvenierung"),
                                       ("medizin/regenerationskuren/#farblaser", "Farblaser")]),
+        ("+Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
-        ("Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
         ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen")]),
+        ("Behandlungspakete", [("darmgesundheit/#pakete", "Darm-Balance"), ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
+                               ("sub-health-syndrom/#pakete", "Stress-Neustart"), ("longevity/check/#pakete", "Longevity Aufbruch"),
+                               ("longevity/check/#pakete", "Longevity 365")]),
     ],
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
-        ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
-                               ("longevity/check/", "Longevity Kompass"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
-        ("Schwerpunkte", [("umweltmedizin/", "Umweltmedizin"), ("darmgesundheit/", "Darm und Mikrobiom")]),
+        ("Check-ups", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
+                       ("longevity/check/", "Longevity Kompass"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
     ],
 }
 
