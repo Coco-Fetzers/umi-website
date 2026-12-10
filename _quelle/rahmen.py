@@ -394,7 +394,7 @@ def footer():
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
 <div class="legal"><span>© {y} UMI Stuttgart GmbH</span>
-<span>{a('impressum/', 'Impressum')} · {a('datenschutzerklaerung-umi-stuttgart-gmbh/', 'Datenschutz')}{einwilligung_fusslink()} · {a('gutscheinbedingungen/', 'Gutscheinbedingungen')} · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
+<span>{a('impressum/', 'Impressum')} · {a('datenschutzerklaerung-umi-stuttgart-gmbh/', 'Datenschutz')}{einwilligung_fusslink()} · {a('gutscheinbedingungen/', 'Gutscheinbedingungen')} · {a('widerruf/', 'Vertrag widerrufen', 'widerruf-link')} · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
 <div class="mobile-bar">{tel('btn ghost', 'Anrufen')}{book('Termin buchen')}</div>"""
 

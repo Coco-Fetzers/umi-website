@@ -282,6 +282,65 @@ def gutschein_wunschbetrag():
 {js}"""
 
 
+def widerruf():
+    """Widerrufsfunktion nach § 356a BGB (CoCo 10.12.2026): Name, Vertrag, E-Mail, Knopf „Widerruf bestätigen“.
+    Mit C.WIDERRUF_ENDPOINT (PHP) automatische Eingangsbestätigung per E-Mail, sonst Notlösung über vorausgefüllte E-Mail."""
+    import json
+    ep = getattr(C, "WIDERRUF_ENDPOINT", None)
+    action = f' action="{rel(ep)}" method="post"' if ep else ""
+    css = """<style>
+.wf{max-width:620px}
+.wf label{display:block;font-weight:600;margin:16px 0 6px}
+.wf label small{font-weight:400;color:var(--muted)}
+.wf input,.wf textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfc6ba;border-radius:10px;background:#fff;box-sizing:border-box}
+.wf textarea{height:90px}
+.wf .btn{margin-top:20px}
+.wf-ok{border:1px solid var(--flax);background:var(--white);border-radius:var(--radius);padding:20px 22px;margin-top:20px}
+.wf-ok[hidden]{display:none}
+.wf-ok dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:12px 0}
+.wf-ok dt{color:var(--muted)}
+@media print{body>*:not(main),main>*:not(.wf-druck){display:none!important}}
+</style>"""
+    js = """<script>
+(function(){
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=__EP__,MAIL=__MAIL__;
+ if(!f)return;
+ f.addEventListener('submit',function(e){
+  var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();
+  if(!n||!v||!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(m)){e.preventDefault();f.reportValidity();return;}
+  var t=new Date(),zeit=t.toLocaleDateString('de-DE')+', '+t.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';
+  f.querySelector('[name=zeit]').value=t.toISOString();
+  if(EP)return; // Formular geht an das Skript, das die Eingangsbestätigung schickt
+  e.preventDefault();
+  var text='Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins.\\n\\nName: '+n+'\\nVertrag (Gutscheinnummer, Kaufdatum oder Betrag): '+v+'\\nE-Mail für die Eingangsbestätigung: '+m+((d.get('nachricht')||'').trim()?'\\nNachricht: '+d.get('nachricht').trim():'')+'\\n\\nAbgesendet über umi-stuttgart.de/widerruf am '+zeit;
+  document.getElementById('wf-n').textContent=n;document.getElementById('wf-v').textContent=v;document.getElementById('wf-m').textContent=m;document.getElementById('wf-z').textContent=zeit;
+  var href='mailto:'+MAIL+'?subject='+encodeURIComponent('Widerruf Gutscheinkauf – '+n)+'&body='+encodeURIComponent(text);
+  document.getElementById('wf-mail').href=href;ok.hidden=false;ok.scrollIntoView({behavior:'smooth'});location.href=href;
+ });
+})();
+</script>""".replace("__EP__", json.dumps(bool(ep))).replace("__MAIL__", json.dumps(C.MAIL_GUTSCHEIN))
+    hinweis_ok = ("Ihr Widerruf ist abgeschickt. Die Eingangsbestätigung mit Datum und Uhrzeit kommt per E-Mail." if ep else
+                  "Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet. <b>Bitte senden Sie die E-Mail ab.</b> Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat: "
+                  f'<a id="wf-mail" href="mailto:{C.MAIL_GUTSCHEIN}">hier klicken</a> oder den Widerruf an {C.MAIL_GUTSCHEIN} schicken.')
+    return f"""{css}<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
+<h1>Vertrag widerrufen</h1>
+<p>Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der {a('gutscheinbedingungen/#widerruf', 'Widerrufsbelehrung')}.</p>
+<form class="wf" id="wf"{action} novalidate>
+<label for="wf-name">Ihr Name</label><input id="wf-name" name="name" required autocomplete="name" maxlength="120">
+<label for="wf-vertrag">Welcher Kauf? <small>(Gutscheinnummer, Kaufdatum oder Betrag)</small></label><input id="wf-vertrag" name="vertrag" required maxlength="200" placeholder="z. B. UMI-2026-0012 oder 300 € vom 10.12.2026">
+<label for="wf-email">E-Mail-Adresse für die Eingangsbestätigung</label><input id="wf-email" name="email" type="email" required autocomplete="email" maxlength="200">
+<label for="wf-nachricht">Nachricht <small>(optional)</small></label><textarea id="wf-nachricht" name="nachricht" maxlength="1000"></textarea>
+<input type="hidden" name="zeit" value="">
+<button class="btn" type="submit">Widerruf bestätigen</button>
+</form>
+<div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Ihr Widerruf</h2>
+<dl><dt>Name</dt><dd id="wf-n"></dd><dt>Kauf</dt><dd id="wf-v"></dd><dt>E-Mail</dt><dd id="wf-m"></dd><dt>Zeitpunkt</dt><dd id="wf-z"></dd></dl>
+<p>{hinweis_ok}</p><p><button class="btn ghost small" type="button" onclick="window.print()">Diese Angaben drucken</button></p></div>
+<p class="small muted" style="margin-top:28px">Sie können auch per Post (UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart) oder per E-Mail an <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a> widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.</p>
+</div></section>
+{js}"""
+
+
 def gutscheine():
     fh, fld = faq([
         ("Wofür kann man den Gutschein einlösen?",
@@ -292,6 +351,8 @@ def gutscheine():
          f"Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn {C.GUTSCHEIN_LIEFERZEIT}. Sie können ihn ausdrucken oder direkt weiterleiten."),
         ("Wie kann ich bezahlen?",
          "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."),
+        ("Kann ich einen online gekauften Gutschein widerrufen?",
+         f"Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über {a('widerruf/', 'Vertrag widerrufen')}, Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel."),
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
          "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."),
         ("Kann ich den Betrag selbst wählen?",
@@ -385,9 +446,19 @@ def gutscheinbedingungen():
 <li>Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.</li>
 <li>Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.</li>
 </ol>
-<h2>Widerrufsrecht beim Online-Kauf</h2>
-<p>Beim Online-Kauf steht Ihnen als Verbraucherin oder Verbraucher ein Widerrufsrecht von 14 Tagen ab Vertragsschluss zu. Für den Widerruf genügt eine eindeutige Erklärung per E-Mail an <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a> oder per Post. Nach einem Widerruf erstatten wir den Betrag über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Wurde der Gutschein in dieser Zeit bereits eingelöst, ist der Widerruf für den eingelösten Teil ausgeschlossen.</p>
-<p class="muted small">Die vollständige Widerrufsbelehrung mit Muster-Widerrufsformular wird vor dem Verkaufsstart rechtlich geprüft und hier ergänzt.</p>
+<h2 id="widerruf">Widerrufsbelehrung für online gekaufte Gutscheine</h2>
+<h3>Widerrufsrecht</h3>
+<p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
+<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart, Telefon {tel()}, E-Mail <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a>) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter {a('widerruf/', 'umi-stuttgart.de/widerruf')} („Vertrag widerrufen“) ausüben.</p>
+<p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+<h3>Folgen des Widerrufs</h3>
+<p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
+<h3>Muster-Widerrufsformular</h3>
+<p class="small">(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)</p>
+<p class="small">An UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart, E-Mail {C.MAIL_GUTSCHEIN}:<br>
+Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):<br>
+Bestellt am (*):<br>Name des/der Verbraucher(s):<br>Anschrift des/der Verbraucher(s):<br>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):<br>Datum:<br>(*) Unzutreffendes streichen.</p>
+<p><a class="btn" href="{rel("widerruf/")}">Vertrag widerrufen</a></p>
 <h2>Verkäufer</h2>
 <p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart · Telefon {tel()} · <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a></p>
 </div></section>"""
@@ -818,6 +889,9 @@ PAGES = [
     Page("einloesen", "Gutschein einlösen · UMI Stuttgart",
          "So lösen Sie Ihren Wertgutschein von UMI Stuttgart ein: Termin buchen, Gutschein mitbringen, im ärztlichen Gespräch klären, was passt.",
          einloesen, nav="gut", crumbs=[("gutscheine/", "Gutscheine"), (None, "Einlösen")]),
+    Page("widerruf", "Vertrag widerrufen · UMI Stuttgart",
+         "Online gekauften Gutschein von UMI Stuttgart widerrufen: Formular mit Eingangsbestätigung, innerhalb von 14 Tagen ohne Angabe von Gründen.",
+         widerruf, crumbs=[("gutscheine/", "Gutscheine"), (None, "Vertrag widerrufen")]),
     Page("gutscheinbedingungen", "Gutscheinbedingungen · UMI Stuttgart",
          "Bedingungen für Wertgutscheine von UMI Stuttgart: Gültigkeit, Einlösung, Restwert, Übertragbarkeit.",
          gutscheinbedingungen, crumbs=[("gutscheine/", "Gutscheine"), (None, "Bedingungen")]),

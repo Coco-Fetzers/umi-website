@@ -25,6 +25,9 @@ FAX = "0711 40 18 92 96"
 MAIL = "info@umi-stuttgart.de"
 MAIL_BEWERBUNG = "verwaltung@umi-stuttgart.de"
 MAIL_GUTSCHEIN = "verwaltung@umi-stuttgart.de"  # Gutscheinprozess (CoCo 10.12.2026)
+# Widerrufsfunktion § 356a BGB (CoCo 10.12.2026). Formular /widerruf/ sendet an dieses Skript (PHP-Webspace nötig).
+# None = Notlösung: Formular öffnet eine vorausgefüllte E-Mail an MAIL_GUTSCHEIN (keine automatische Eingangsbestätigung).
+WIDERRUF_ENDPOINT = None  # nach Go-live auf PHP-Webspace: "widerruf/senden.php"
 # PRÜFEN: Die heutige Seite nennt meist Mo–Fr 8:30–16:30, das Impressum Fr nur bis 12:00.
 OEFFNUNGSZEITEN = "Montag bis Freitag, 8:30 bis 16:30 Uhr"
 OEFFNUNGSZEITEN_LD = "Mo-Fr 08:30-16:30"

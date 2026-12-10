@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertrag widerrufen · UMI Stuttgart</title>
+<meta name="description" content="Online gekauften Gutschein von UMI Stuttgart widerrufen: Formular mit Eingangsbestätigung, innerhalb von 14 Tagen ohne Angabe von Gründen.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/widerruf/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Vertrag widerrufen · UMI Stuttgart">
+<meta property="og:description" content="Online gekauften Gutschein von UMI Stuttgart widerrufen: Formular mit Eingangsbestätigung, innerhalb von 14 Tagen ohne Angabe von Gründen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/umi.css?v=d5a97c15">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Gutscheine", "item": "https://umi-stuttgart.de/gutscheine/"}, {"@type": "ListItem", "position": 3, "name": "Vertrag widerrufen", "item": "https://umi-stuttgart.de/widerruf/"}]}</script>
+</head>
+<body class="dach" data-seite="widerruf">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü"><a href="../medizin/">UMI Medizin</a><a href="../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostik</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../internistische-sprechstunde/#pakete">UMI Kompass</a><a href="../energie-check/">Energie-Kompass</a><a href="../longevity/check/">Longevity Kompass</a><a href="../longevity/supplement-analyse/">Nährstoff-Kompass</a></div><div class="dd-group"><span class="dd-h">Labor</span><a href="../labordiagnostik/">Alle Laboruntersuchungen</a><a href="../labordiagnostik/#laborprofile">UMI Laborprofile</a><a href="../labordiagnostik/#basisdiagnostik">Basisdiagnostik</a><a href="../labordiagnostik/#erweitertediagnostik">Erweiterte Diagnostik</a><a href="../labordiagnostik/#umwelt">Umweltdiagnostik</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Therapien</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apherese</span><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a><a href="../medizin/help-apherese/">H.E.L.P.-Apherese</a></div><div class="dd-group"><span class="dd-h">Wärme, Sauerstoff, Licht</span><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a><a href="../medizin/regenerationskuren/#oxyvenierung">Oxyvenierung</a><a href="../medizin/regenerationskuren/#farblaser">Farblaser</a></div><div class="dd-group"><span class="dd-h">Infusionen</span><a href="../longevity/infusionen/">Infusionsmenü</a><a href="../longevity/nad-infusion/">NAD+-Infusion</a></div><div class="dd-group"><span class="dd-h">Naturheilkunde</span><a href="../medizin/#therapien">Akupunktur und Neuraltherapie</a><span class="dd-gap"></span><span class="dd-h">Beratung</span><a href="../longevity/pflanzenwissen/">Pflanzenwissen</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Behandlungspakete</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../darmgesundheit/#pakete">Darm-Balance</a><a href="../sub-health-syndrom/#pakete">Stress-Neustart</a><a href="../medizin/regenerationskuren/#pakete">UMI Neustart</a><a href="../longevity/#pakete">Longevity</a></div></div></div><a href="../gutscheine/" class="hl">Gutscheine</a><a href="../ueber-uns/" class="mob-only">Über uns</a><a href="../terminvereinbarung/" class="mob-only">Termin und Kontakt</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">0711 40 79 50 02</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+</div></header>
+<main id="inhalt">
+<style>
+.wf{max-width:620px}
+.wf label{display:block;font-weight:600;margin:16px 0 6px}
+.wf label small{font-weight:400;color:var(--muted)}
+.wf input,.wf textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfc6ba;border-radius:10px;background:#fff;box-sizing:border-box}
+.wf textarea{height:90px}
+.wf .btn{margin-top:20px}
+.wf-ok{border:1px solid var(--flax);background:var(--white);border-radius:var(--radius);padding:20px 22px;margin-top:20px}
+.wf-ok[hidden]{display:none}
+.wf-ok dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:12px 0}
+.wf-ok dt{color:var(--muted)}
+@media print{body>*:not(main),main>*:not(.wf-druck){display:none!important}}
+</style><section><div class="wrap narrow legal-text"><nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › <a href="../gutscheine/">Gutscheine</a> › Vertrag widerrufen</nav>
+<h1>Vertrag widerrufen</h1>
+<p>Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der <a href="../gutscheinbedingungen/#widerruf">Widerrufsbelehrung</a>.</p>
+<form class="wf" id="wf" novalidate>
+<label for="wf-name">Ihr Name</label><input id="wf-name" name="name" required autocomplete="name" maxlength="120">
+<label for="wf-vertrag">Welcher Kauf? <small>(Gutscheinnummer, Kaufdatum oder Betrag)</small></label><input id="wf-vertrag" name="vertrag" required maxlength="200" placeholder="z. B. UMI-2026-0012 oder 300 € vom 10.12.2026">
+<label for="wf-email">E-Mail-Adresse für die Eingangsbestätigung</label><input id="wf-email" name="email" type="email" required autocomplete="email" maxlength="200">
+<label for="wf-nachricht">Nachricht <small>(optional)</small></label><textarea id="wf-nachricht" name="nachricht" maxlength="1000"></textarea>
+<input type="hidden" name="zeit" value="">
+<button class="btn" type="submit">Widerruf bestätigen</button>
+</form>
+<div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Ihr Widerruf</h2>
+<dl><dt>Name</dt><dd id="wf-n"></dd><dt>Kauf</dt><dd id="wf-v"></dd><dt>E-Mail</dt><dd id="wf-m"></dd><dt>Zeitpunkt</dt><dd id="wf-z"></dd></dl>
+<p>Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet. <b>Bitte senden Sie die E-Mail ab.</b> Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat: <a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">hier klicken</a> oder den Widerruf an verwaltung@umi-stuttgart.de schicken.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Diese Angaben drucken</button></p></div>
+<p class="small muted" style="margin-top:28px">Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.</p>
+</div></section>
+<script>
+(function(){
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ if(!f)return;
+ f.addEventListener('submit',function(e){
+  var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();
+  if(!n||!v||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){e.preventDefault();f.reportValidity();return;}
+  var t=new Date(),zeit=t.toLocaleDateString('de-DE')+', '+t.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';
+  f.querySelector('[name=zeit]').value=t.toISOString();
+  if(EP)return; // Formular geht an das Skript, das die Eingangsbestätigung schickt
+  e.preventDefault();
+  var text='Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins.\n\nName: '+n+'\nVertrag (Gutscheinnummer, Kaufdatum oder Betrag): '+v+'\nE-Mail für die Eingangsbestätigung: '+m+((d.get('nachricht')||'').trim()?'\nNachricht: '+d.get('nachricht').trim():'')+'\n\nAbgesendet über umi-stuttgart.de/widerruf am '+zeit;
+  document.getElementById('wf-n').textContent=n;document.getElementById('wf-v').textContent=v;document.getElementById('wf-m').textContent=m;document.getElementById('wf-z').textContent=zeit;
+  var href='mailto:'+MAIL+'?subject='+encodeURIComponent('Widerruf Gutscheinkauf – '+n)+'&body='+encodeURIComponent(text);
+  document.getElementById('wf-mail').href=href;ok.hidden=false;ok.scrollIntoView({behavior:'smooth'});location.href=href;
+ });
+})();
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Umweltmedizinisches Institut<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen</p>
+<p class="small">Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medizin</h4><ul>
+<li><a href="../medizin/">Übersicht</a></li><li><a href="../medizin/#schwerpunkte">Schwerpunkte</a></li>
+<li><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a></li><li><a href="../medizin/help-apherese/">H.E.L.P.-Apherese</a></li><li><a href="../umweltmedizin/">Umweltmedizin</a></li><li><a href="../darmgesundheit/">Darm und Verdauung</a></li><li><a href="../energie-check/">Energie-Kompass</a></li>
+<li><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></li><li><a href="../labordiagnostik/">Diagnostik</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Übersicht</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li>
+<li><a href="../longevity/nad-infusion/">NAD+</a></li><li><a href="../longevity/infusionen/">Infusionsmenü</a></li>
+<li><a href="../longevity/preise/">Preise</a></li></ul></div>
+<div><h4>Praxis</h4><ul>
+<li><a href="../terminvereinbarung/">Termin und Kontakt</a></li><li><a href="../ihr-besuch/">Ihr Besuch bei uns</a></li>
+<li><a href="../kosten/">Kosten und Erstattung</a></li><li><a href="../gutscheine/">Gutscheine</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<h4 style="margin-top:22px">Über uns</h4><ul>
+<li><a href="../ueber-uns/">Über UMI Stuttgart</a></li><li><a href="../ueber-uns/#team">Team</a></li><li><a href="../praxis/">Unsere Räume</a></li>
+<li><a href="../karriere-stellenangebote-jobs/">Karriere</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../impressum/">Impressum</a> · <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="./" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<script src="../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

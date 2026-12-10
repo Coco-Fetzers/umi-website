@@ -612,3 +612,4 @@ details.profil-auf ul.punkte li::before{content:none}
 @media (min-width:1061px) and (max-width:1330px){.head-actions .tel{padding:7px 12px;font-size:14px}}
 @media (min-width:1061px) and (max-width:1240px){.head-actions .tel{display:none}}
 @media (max-width:760px){.head-actions .tel{display:none}}
+.legal .widerruf-link{font-weight:700;text-decoration:underline}
