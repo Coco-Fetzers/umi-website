@@ -386,10 +386,10 @@ def gutscheinbedingungen():
 <li>Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.</li>
 </ol>
 <h2>Widerrufsrecht beim Online-Kauf</h2>
-<p>Beim Online-Kauf steht Ihnen als Verbraucherin oder Verbraucher ein Widerrufsrecht von 14 Tagen ab Vertragsschluss zu. Für den Widerruf genügt eine eindeutige Erklärung per E-Mail an <a href="mailto:{C.MAIL}">{C.MAIL}</a> oder per Post. Nach einem Widerruf erstatten wir den Betrag über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Wurde der Gutschein in dieser Zeit bereits eingelöst, ist der Widerruf für den eingelösten Teil ausgeschlossen.</p>
+<p>Beim Online-Kauf steht Ihnen als Verbraucherin oder Verbraucher ein Widerrufsrecht von 14 Tagen ab Vertragsschluss zu. Für den Widerruf genügt eine eindeutige Erklärung per E-Mail an <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a> oder per Post. Nach einem Widerruf erstatten wir den Betrag über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Wurde der Gutschein in dieser Zeit bereits eingelöst, ist der Widerruf für den eingelösten Teil ausgeschlossen.</p>
 <p class="muted small">Die vollständige Widerrufsbelehrung mit Muster-Widerrufsformular wird vor dem Verkaufsstart rechtlich geprüft und hier ergänzt.</p>
 <h2>Verkäufer</h2>
-<p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart · Telefon {tel()} · <a href="mailto:{C.MAIL}">{C.MAIL}</a></p>
+<p>UMI Stuttgart GmbH, {C.STRASSE}, {C.PLZ} Stuttgart · Telefon {tel()} · <a href="mailto:{C.MAIL_GUTSCHEIN}">{C.MAIL_GUTSCHEIN}</a></p>
 </div></section>"""
 
 
