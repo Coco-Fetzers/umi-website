@@ -232,7 +232,6 @@ BILDBAND = {
     "medizin/regenerationskuren": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "longevity": ("band-besprechung.jpg", "Besprechungsecke mit Orchidee"),
     "longevity/check": ("band-sprechzimmer-1.jpg", "Sprechzimmer der Praxis UMI Stuttgart"),
-    "longevity/infusionen": ("band-flur.jpg", "Heller Flur mit Bildern und Sesseln"),
     "longevity/regenerationskuren": ("band-hyperthermie.jpg", "Liege für die Ganzkörperhyperthermie"),
     "ueber-uns": ("band-empfang.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang"),
     "ihr-besuch": ("band-flur.jpg", "Heller Flur mit Bildern und Sesseln"),
