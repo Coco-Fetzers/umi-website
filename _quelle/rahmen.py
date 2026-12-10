@@ -26,6 +26,17 @@ LIVE = "--live" in sys.argv
 NOINDEX = {"gutscheine/danke", "gutscheine/wunschbetrag"}  # nie indexieren, nicht in die Sitemap
 PREVIEW = not LIVE
 
+# Cookie-Banner und Tag Manager (config.py, Abschnitt „Cookie-Banner und Statistik“).
+# Zum lokalen Testen überschreibt die Umgebungsvariable UMI_GTM_ID die ID aus config.py (nie committen).
+GTM_ID = os.environ.get("UMI_GTM_ID") or C.GTM_ID
+if GTM_ID is not None and not re.fullmatch(r"GTM-[A-Z0-9]{4,12}", GTM_ID):
+    sys.exit(f"Abbruch: „{GTM_ID}“ ist keine gültige Tag-Manager-ID (erwartet z. B. GTM-ABC1234). "
+             "Bitte GTM_ID in config.py bzw. die Umgebungsvariable UMI_GTM_ID prüfen.")
+if C.CONSENT_MODUS not in ("basic", "advanced"):
+    sys.exit(f"Abbruch: CONSENT_MODUS „{C.CONSENT_MODUS}“ in config.py ist ungültig (erlaubt: basic, advanced).")
+if not (isinstance(C.CONSENT_VERSION, int) and C.CONSENT_VERSION >= 1):
+    sys.exit("Abbruch: CONSENT_VERSION in config.py muss eine ganze Zahl ab 1 sein.")
+
 
 # ---------------------------------------------------------------- Hilfen
 
@@ -179,6 +190,116 @@ def mark(variant="dach", size=None):
             f'<path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="{cols[2]}"/></svg>')
 
 
+# ---------------------------------------------------------------- Einwilligung (Cookie-Banner)
+# Alles hier greift nur, wenn GTM_ID gesetzt ist. Ohne ID liefern die Funktionen leere Texte,
+# die Seiten bleiben byte-gleich.
+
+# Kopf-Skript: steht als erstes Skript im <head>. Legt dataLayer und gtag an, setzt den Consent-Default
+# (alles verweigert), wendet eine gespeicherte, gültige Wahl sofort an und lädt den Tag Manager
+# (Modus "basic" nur nach Zustimmung, "advanced" sofort). window.umiConsent ist die Schnittstelle
+# für assets/js/einwilligung.js, damit Gültigkeit und Speichern nur hier geregelt sind.
+_KOPF_JS = r"""<script>
+(function (w, d) {
+  var K = __K__;
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {}
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+"""
+
+
+def einwilligung_kopf():
+    """Inline-Skript für den <head> (Consent-Default, gespeicherte Wahl, Tag Manager)."""
+    if not GTM_ID:
+        return ""
+    # Gutscheinwerte der festen Stripe-Links (Pfad -> Wert) für das Ereignis gutschein_kauf_start.
+    # "500" ist der Wunschbetrag: dessen Wert kommt von der Seite „Wunschbetrag“, nicht vom Link.
+    werte = {}
+    for wert, url in C.GUTSCHEIN_LINKS.items():
+        if url and wert != "500" and url.startswith("https://buy.stripe.com/"):
+            werte[url[len("https://buy.stripe.com"):]] = int(wert)
+    k = json.dumps({"id": GTM_ID, "v": C.CONSENT_VERSION, "modus": C.CONSENT_MODUS, "werte": werte})
+    return _KOPF_JS.replace("__K__", k.replace("</", "<\\/"))
+
+
+def einwilligung_banner():
+    """Banner (versteckt; assets/js/einwilligung.js zeigt ihn). Ohne JavaScript bleibt er unsichtbar."""
+    if not GTM_ID:
+        return ""
+    return f"""<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="{rel('datenschutzerklaerung-umi-stuttgart-gmbh/')}">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+"""
+
+
+def einwilligung_fusslink():
+    """„Cookie-Einstellungen“ im Seitenfuß direkt hinter „Datenschutz“; versteckt, bis JavaScript ihn zeigt."""
+    if not GTM_ID:
+        return ""
+    return ('<span class="einw-fuss" id="einw-fuss" hidden> · '
+            '<button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span>')
+
+
 # ---------------------------------------------------------------- Rahmen
 
 NAV = [
@@ -268,7 +389,7 @@ def footer():
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
 <div class="legal"><span>© {y} UMI Stuttgart GmbH</span>
-<span>{a('impressum/', 'Impressum')} · {a('datenschutzerklaerung-umi-stuttgart-gmbh/', 'Datenschutz')} · {a('gutscheinbedingungen/', 'Gutscheinbedingungen')} · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
+<span>{a('impressum/', 'Impressum')} · {a('datenschutzerklaerung-umi-stuttgart-gmbh/', 'Datenschutz')}{einwilligung_fusslink()} · {a('gutscheinbedingungen/', 'Gutscheinbedingungen')} · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
 <div class="mobile-bar">{tel('btn ghost', 'Anrufen')}{book('Termin buchen')}</div>"""
 
@@ -357,11 +478,16 @@ def render(page):
     base = ""
     if page.path == "404":
         base = f'<base href="{C.BASIS_LIVE if LIVE else C.BASIS_VORSCHAU}">\n'
+    einw_css = einw_js = einw_seite = ""
+    if GTM_ID:  # nur mit Tag-Manager-ID: Banner-Stile, Banner-Skript, Seitenkennung (für die Danke-Seite)
+        einw_css = f'\n<link rel="stylesheet" href="{rel("assets/css/einwilligung.css")}?v={_stand("assets/css/einwilligung.css")}">'
+        einw_js = f'\n<script src="{rel("assets/js/einwilligung.js")}?v={_stand("assets/js/einwilligung.js")}" defer></script>'
+        einw_seite = f' data-seite="{page.path}"'
     html = f"""<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
-{base}<meta name="viewport" content="width=device-width, initial-scale=1">
+{base}{einwilligung_kopf()}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{page.desc}">
 {robots}
@@ -374,18 +500,18 @@ def render(page):
 <link rel="icon" href="{rel('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{rel('assets/img/apple-touch-icon.png')}">
 <link rel="preload" href="{rel('assets/fonts/noto-sans-vf.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{rel('assets/css/umi.css')}?v={_stand('assets/css/umi.css')}">
+<link rel="stylesheet" href="{rel('assets/css/umi.css')}?v={_stand('assets/css/umi.css')}">{einw_css}
 <meta name="theme-color" content="#F7F3ED">
 {ld_html}
 </head>
-<body class="{page.line}{' home' if page.path == '' else ''}">
+<body class="{page.line}{' home' if page.path == '' else ''}"{einw_seite}>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-{header(page)}
+{einwilligung_banner()}{header(page)}
 <main id="inhalt">
 {body}
 </main>
 {footer()}
-<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>
+<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
 </body>
 </html>
 """

@@ -71,6 +71,20 @@ GUTSCHEIN_LINKS = {
 }
 GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
 
+# ------------------------------------------------------------ Cookie-Banner und Statistik (Google Consent Mode v2)
+# Container-ID des Google Tag Managers, z. B. "GTM-ABC1234". None = kein Banner, kein Consent-Skript, kein Fußlink
+# „Cookie-Einstellungen“; die erzeugten Seiten sind dann genau so wie ohne diese Funktion.
+# Vor dem Eintragen: Datenschutzerklärung Abschnitt 3 (seiten_dach.py, datenschutz()) ändern, sie sagt heute
+# „keine Cookies, keine Analyse- oder Werbewerkzeuge“. Banner und neue Datenschutzerklärung nur zusammen live stellen.
+# Zum lokalen Testen nicht hier eintragen, sondern: UMI_GTM_ID=GTM-TEST123 python3 _quelle/build.py
+GTM_ID = None
+# Fassung der Einwilligung. Um 1 erhöhen, wenn sich Zwecke oder Dienste ändern: dann fragt der Banner alle neu.
+# Unabhängig davon fragt er nach 12 Monaten neu.
+CONSENT_VERSION = 1
+# "basic": Tag Manager lädt erst nach Zustimmung zu Statistik oder Marketing, vorher keine Anfrage an Google (Empfehlung).
+# "advanced": Tag Manager lädt sofort, Google erhält vor der Wahl cookielose Signale. Nur nach Rücksprache Datenschutz.
+CONSENT_MODUS = "basic"
+
 # ------------------------------------------------------------ Preise
 # None = Platzhalter "ab … €" auf der Website. Werte als Text eintragen,
 # z. B. "449 €" oder "ca. 1.900 €".

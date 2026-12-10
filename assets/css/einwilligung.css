@@ -1,0 +1,30 @@
+/* UMI Stuttgart: Cookie-Banner (Einwilligung). Nur eingebunden, wenn in config.py eine GTM_ID gesetzt ist.
+   Knöpfe kommen aus umi.css (.btn, .btn.ghost, .btn.small); hier nur Karte, Auswahl und Fußlink. */
+.einw{position:fixed;left:24px;bottom:24px;z-index:70;width:calc(100% - 48px);max-width:560px;max-height:calc(100vh - 48px);overflow-y:auto;background:var(--paper);color:var(--text);border:1px solid var(--flax);border-radius:var(--radius);box-shadow:0 12px 36px rgba(46,58,66,.16);padding:22px 24px;font-family:var(--sans);font-size:15px;line-height:1.5}
+.einw[hidden],.einw-wahl[hidden],.einw-fuss[hidden]{display:none}
+.einw:focus{outline:none}
+.einw:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+.einw-titel{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:0;margin:0 0 8px}
+.einw-text{margin:0 0 14px}
+.einw-wahl{border-top:1px solid var(--flax);padding-top:12px;margin:16px 0 0}
+.einw-zeile{margin:0 0 6px;color:var(--muted)}
+.einw-opt{display:flex;gap:10px;align-items:flex-start;min-height:24px;padding:6px 0;cursor:pointer}
+.einw-opt input{flex:none;width:20px;height:20px;margin:2px 0 0;accent-color:var(--slate-deep);cursor:pointer}
+.einw-opt small{display:block;color:var(--muted);font-size:14px}
+.einw .btn{font-family:var(--sans)} /* <button> erbt die Schrift nicht (sonst Arial) */
+.einw-wahl .btn{margin-top:8px}
+/* „Alle akzeptieren“ und „Nur notwendige“ gleich breit nebeneinander, „Einstellungen“ schwächer daneben */
+.einw-knoepfe{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
+.einw .btn:focus-visible,.einw a:focus-visible,.einw-opt input:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+/* Fußlink: sieht aus wie die Nachbarlinks Impressum und Datenschutz */
+.einw-fusslink{background:none;border:0;padding:0;margin:0;font:inherit;color:var(--shell);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.einw-fusslink:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:2px}
+@media (max-width:599px){
+  .einw{left:0;bottom:0;width:100%;max-width:none;max-height:85vh;border-width:1px 0 0;border-radius:var(--radius) var(--radius) 0 0;padding:16px 16px calc(14px + env(safe-area-inset-bottom));font-size:14px}
+  .einw-titel{font-size:18px;margin-bottom:6px}
+  .einw-text{margin-bottom:12px}
+  .einw-opt small{font-size:13px}
+  .einw-knoepfe{grid-template-columns:1fr 1fr;gap:8px}
+  .einw-knoepfe .btn{padding:9px 10px}
+  .einw-knoepfe .einw-mehr{grid-column:1 / -1}
+}
