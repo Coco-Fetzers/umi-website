@@ -2,6 +2,63 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/test_eVq00ielbfCUex612s6kg00": 150, "/test_aFa14m2Ct3Uc88I3aA6kg01": 300, "/test_9B67sK5OF3Uc4WwfXm6kg02": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datenschutz · UMI Stuttgart</title>
 <meta name="description" content="Datenschutzerklärung der UMI Stuttgart GmbH.">
@@ -16,11 +73,27 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/umi.css?v=2757ab9a">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
 <meta name="theme-color" content="#F7F3ED">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Datenschutz", "item": "https://umi-stuttgart.de/datenschutzerklaerung-umi-stuttgart-gmbh/"}]}</script>
 </head>
-<body class="dach">
+<body class="dach" data-seite="datenschutzerklaerung-umi-stuttgart-gmbh">
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="./#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
 <div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><header class="site-header"><div class="wrap">
 <a class="brand" href="../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
@@ -35,8 +108,20 @@
 <p>UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a>, E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</p>
 <h2>2. Aufruf der Website</h2>
 <p>Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.</p>
-<h2>3. Cookies und Analyse</h2>
-<p>Diese Website setzt keine Cookies und verwendet keine Analyse- oder Werbewerkzeuge. Schriften werden von unserem eigenen Server geladen.</p>
+<h2 id="cookies">3. Cookies, Statistik und Anzeigenmessung</h2>
+<h3>3.1 Ihre Einwilligung</h3>
+<p>Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.</p>
+<p>Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.</p>
+<h3>3.2 Google Tag Manager</h3>
+<p>Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.</p>
+<h3>3.3 Statistik mit Google Analytics</h3>
+<p>Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.</p>
+<h3>3.4 Anzeigenmessung mit Google Ads</h3>
+<p>Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.</p>
+<h3>3.5 Google Consent Mode</h3>
+<p>Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.</p>
+<h3>3.6 Verantwortung und Übermittlung in die USA</h3>
+<p>Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu: <a href="https://policies.google.com/privacy?hl=de" rel="noopener" target="_blank">Datenschutzerklärung von Google</a>.</p>
 <h2>4. Kontakt per Telefon und E-Mail</h2>
 <p>Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.</p>
 <h2>5. Terminbuchung über Doctolib</h2>
@@ -72,9 +157,10 @@
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
 <div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
-<span><a href="../impressum/">Impressum</a> · <a href="./">Datenschutz</a> · <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+<span><a href="../impressum/">Impressum</a> · <a href="./">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
 <div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
 <script src="../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../assets/js/einwilligung.js?v=0d13151e" defer></script>
 </body>
 </html>
