@@ -504,8 +504,6 @@ def preisuebersicht():
         ("ganzkoerperhyperthermie/", "Ganzkörperhyperthermie", "je Sitzung", price("hyperthermie_sitzung", "ca.")),
         ("medizin/regenerationskuren/", "Oxyvenierung", "Kur mit 12 Sitzungen", price("kur_oxyvenierung")),
         ("medizin/regenerationskuren/", "Farblaser", "Kur mit 12 Sitzungen", price("kur_farblaser")),
-        ("longevity/infusionen/", "Infusionsmenü", "17 Infusionen, je Infusion mit kurzem ärztlichem Gespräch", "ab ca.&nbsp;" + _nb(C.PREISE["infusion_ab"])),
-        ("longevity/nad-infusion/", "NAD+-Infusion, 250 mg", "je Infusion, mit ärztlichem Gespräch, Kur = Summe der Einzelinfusionen", "ca.&nbsp;" + _nb(C.PREISE["nad_infusion"])),
         ("medizin/#heilpraktikerin", "Akupunktur", "bei unserer Heilpraktikerin, je Sitzung", "90&nbsp;€"),
         ("longevity/pflanzenwissen/", "Pflanzenwissen", "Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten",
          " / ".join(_nb(C.PREISE[k]) for k in ("pflanzen_30", "pflanzen_45", "pflanzen_60"))),
@@ -518,6 +516,9 @@ def preisuebersicht():
         ("longevity/#pakete", "Longevity Aufbruch"), ("longevity/#pakete", "Longevity 365"),
     ]
     kurz = {p[0]: p[2] for _, _, _, ps in GRUPPEN for p in ps}
+    import seiten_longevity as SL
+    infusionen = [("longevity/nad-infusion/" if k == "nad" else "longevity/infusionen/", n, i,
+                   "ca.&nbsp;" + _nb(C.INFUSIONSPREISE[k])) for n, i, k in SL.INFUSIONEN]
 
     def tab(rows):
         tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
@@ -534,12 +535,17 @@ def preisuebersicht():
         abschnitt("checkups", "2 · Check-ups", "UMI Check-ups",
                   "Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.",
                   [(t, n, d, preis_html(n, _key(n))) for t, n, d in checks]),
-        abschnitt("therapien", "3 · Therapien", "Therapien",
+        abschnitt("infusionen", "3 · Infusionen", "Infusionen",
+                  "Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. 10&nbsp;€ weniger, "
+                  "NAD+ ca. 30&nbsp;€ weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. "
+                  "Eine Kur kostet die Summe der Einzelinfusionen.",
+                  infusionen, ' class="bg-white"'),
+        abschnitt("therapien", "4 · Therapien", "Therapien",
                   "Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.",
-                  therapien, ' class="bg-white"'),
-        abschnitt("behandlungspakete", "4 · Behandlungspakete", "Behandlungspakete",
+                  therapien),
+        abschnitt("behandlungspakete", "5 · Behandlungspakete", "Behandlungspakete",
                   "Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.",
-                  [(t, n, kurz.get(n, ""), preis_html(n, _key(n)) if n in C.PAKET_PREISE_NEU else price(_key(n), "ca.")) for t, n in pakete]),
+                  [(t, n, kurz.get(n, ""), preis_html(n, _key(n)) if n in C.PAKET_PREISE_NEU else price(_key(n), "ca.")) for t, n in pakete], ' class="bg-white"'),
         '<section class="tight"><div class="wrap narrow"><p class="small muted">Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), '
         'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. '
         'Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.</p></div></section>',
