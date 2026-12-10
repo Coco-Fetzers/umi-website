@@ -30,7 +30,6 @@ Neue, statische Website für [umi-stuttgart.de](https://umi-stuttgart.de): reine
 - Preise nach Freigabe in `config.py` eintragen
 - Link zum Gutschein-Shop in `config.py` (`GUTSCHEIN_SHOP`)
 - Doctolib: ein Profil für alle Knöpfe bestätigen
-- Öffnungszeiten (heute widersprüchlich: Fr bis 16:30 oder 12:00)
 - Fotos der Räume und fehlende Teamfotos ergänzen
 - Impressum, Datenschutz und Gutscheinbedingungen rechtlich prüfen lassen
 - Conversion-Tracking (noch nicht live): Klicks auf Doctolib, Telefon und Mail als GA4-Ereignisse, mit Google Ads verknüpft; dazu Cookie-Banner mit Consent Mode v2 und Datenschutz ergänzen
