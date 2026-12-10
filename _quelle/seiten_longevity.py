@@ -20,6 +20,13 @@ def longevity():
     return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
     'Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.',
     book('Longevity-Gespräch buchen') + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
+<section class="bg-soft"><div class="wrap"><div style="max-width:760px">
+<div><h2>So arbeiten wir</h2>{schritte([
+    ('Longevity-Gespräch', ' mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.'),
+    ('Messen', ' Labor und Messungen, die über den Routine-Check hinausgehen.'),
+    ('Auswertung', ' Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.'),
+    ('Check-in', ' Nach einigen Monaten wird nachgemessen.')])}</div>
+</div></div></section>
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g3" style="margin-top:24px">
 {card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
@@ -37,13 +44,6 @@ def longevity():
 {card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
 {('<div style="margin-top:16px">' + PF_KARTE + '</div>') if C.APHERESE_RESET_AKTIV else ''}</div>
 {AP_BLOCK if C.APHERESE_RESET_AKTIV else '<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>' + PF_KARTE + '</div>'}
-</div></div></section>
-<section class="bg-soft"><div class="wrap"><div style="max-width:760px">
-<div><h2>So arbeiten wir</h2>{schritte([
-    ('Longevity-Gespräch', ' mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.'),
-    ('Messen', ' Labor und Messungen, die über den Routine-Check hinausgehen.'),
-    ('Auswertung', ' Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.'),
-    ('Check-in', ' Nach einigen Monaten wird nachgemessen.')])}</div>
 </div></div></section>
 {gutschein_hinweis(True)}"""
 
