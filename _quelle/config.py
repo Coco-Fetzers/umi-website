@@ -67,12 +67,12 @@ DOCTOLIB_TERMINE = {
 # Link zum Gutschein-Shop, sobald er eingerichtet ist. None = Knopf "in Kürze".
 # Gutscheinkauf über Stripe Payment Links (CoCo, 30.11.2026). Ein Link je Wert, "500" = Wunschbetrag, frei wählbar ab 50 € (CoCo 07.12.2026; Schlüssel bleibt "500").
 # None = Platzhalter, Button führt zum Hinweis "startet in Kürze". Anleitung: Artefakte/09 Website/Gutscheine – Stripe Payment Links einrichten.md
-# 150/300/450: noch TESTMODUS (Stripe-Sandbox, kein echtes Geld), Live-Links folgen. "500" (Wunschbetrag) ist LIVE (CoCo 10.12.2026).
+# Alle vier Links LIVE seit 10.12.2026 (CoCo). Weiterleitung nach Kauf vorerst auf die Vorschau, vor Go-live auf umi-stuttgart.de (Stripe-Thread).
 # build.py --live ignoriert Links mit "/test_" (dann Platzhalter statt Testkasse).
 GUTSCHEIN_LINKS = {
-    "150": "https://buy.stripe.com/test_eVq00ielbfCUex612s6kg00",
-    "300": "https://buy.stripe.com/test_aFa14m2Ct3Uc88I3aA6kg01",
-    "450": "https://buy.stripe.com/test_9B67sK5OF3Uc4WwfXm6kg02",
+    "150": "https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02",  # LIVE 10.12.2026
+    "300": "https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03",  # LIVE 10.12.2026
+    "450": "https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04",  # LIVE 10.12.2026
     "500": "https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",  # LIVE seit 10.12.2026 (plink_1UlBZJ…), Wunschbetrag 50–10.000 €, Vorschlag 100 €
 }
 GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
