@@ -264,7 +264,7 @@ def footer():
 <li>{a('kosten/', 'Kosten und Erstattung')}</li><li>{a('gutscheine/', 'Gutscheine')}</li>
 <li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
 <h4 style="margin-top:22px">Über uns</h4><ul>
-<li>{a('ueber-uns/', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
+<li>{a('ueber-uns/', 'Über UMI Stuttgart')}</li><li>{a('ueber-uns/#team', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
 <li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li></ul></div>
 </div>
 <p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
