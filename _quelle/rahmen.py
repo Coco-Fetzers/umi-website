@@ -34,6 +34,9 @@ if GTM_ID is not None and not re.fullmatch(r"GTM-[A-Z0-9]{4,12}", GTM_ID):
              "Bitte GTM_ID in config.py bzw. die Umgebungsvariable UMI_GTM_ID prüfen.")
 if C.CONSENT_MODUS not in ("basic", "advanced"):
     sys.exit(f"Abbruch: CONSENT_MODUS „{C.CONSENT_MODUS}“ in config.py ist ungültig (erlaubt: basic, advanced).")
+if GTM_ID and C.CONSENT_MODUS != "basic":
+    sys.exit("Abbruch: Datenschutzerklärung Abschnitt 3 passt nur zu CONSENT_MODUS = \"basic\". "
+             "Für \"advanced\" zuerst den Text in seiten_dach.py, datenschutz_cookies() anpassen.")
 if not (isinstance(C.CONSENT_VERSION, int) and C.CONSENT_VERSION >= 1):
     sys.exit("Abbruch: CONSENT_VERSION in config.py muss eine ganze Zahl ab 1 sein.")
 
