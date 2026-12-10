@@ -184,8 +184,8 @@ def mark(variant="dach", size=None):
 NAV = [
     ("medizin/", "UMI Medizin", "med"),
     ("longevity/", "UMI Longevity", "lon"),
-    ("therapien", "Therapien", "ther"),
     ("diagnostik", "Diagnostik", "dia"),
+    ("therapien", "Therapien", "ther"),
     ("gutscheine/", "Gutscheine", "gut"),
     ("ueber-uns/", "Über uns", "ueber"),
 ]
@@ -205,10 +205,10 @@ DROPDOWNS = {
                                ("longevity/check/#pakete", "Longevity 365")]),
     ],
     "diagnostik": [
-        ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
-                   ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
         ("Check-ups", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
                        ("longevity/check/", "Longevity Kompass"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
+        ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
+                   ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
     ],
 }
 
