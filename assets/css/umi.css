@@ -594,3 +594,16 @@ details.profil-auf ul.punkte li::before{content:none}
 #pakete .treppe.n2 .treppe-karte.t1{min-height:170px}
 #pakete .treppe.n2 .treppe-karte.t2{min-height:205px}
 @media (max-width:760px){#pakete .treppe.n2 .treppe-karte.t1,#pakete .treppe.n2 .treppe-karte.t2{min-height:0}}
+/* Kopfzeile: Telefonnummer unter „Termin buchen“, eigener Reiter Behandlungspakete (CoCo 10.12.2026) */
+@media (min-width:1061px){
+  .head-actions{flex-direction:column;align-items:center;gap:3px}
+  .head-actions .tel{font-size:13.5px;font-weight:600;line-height:1.2}
+}
+@media (min-width:1061px) and (max-width:1200px){.head-actions .tel{display:inline}}
+@media (min-width:1061px){.site-header .wrap{max-width:none;padding-left:32px;padding-right:32px}}
+@media (min-width:1061px) and (max-width:1200px){
+  .site-header .wrap{padding-left:16px;padding-right:16px;gap:10px}
+  .nav a,.dd-btn{font-size:14px;padding:8px 5px}
+  .head-actions .btn.small{padding-left:14px;padding-right:14px}
+}
+@media (min-width:1061px) and (max-width:1120px){.nav a,.dd-btn{font-size:13.5px;padding:8px 4px}.site-header .wrap{padding-left:12px;padding-right:12px}}

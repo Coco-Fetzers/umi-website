@@ -186,6 +186,7 @@ NAV = [
     ("longevity/", "UMI Longevity", "lon"),
     ("diagnostik", "Diagnostik", "dia"),
     ("therapien", "Therapien", "ther"),
+    ("pakete", "Behandlungspakete", "pak"),
     ("gutscheine/", "Gutscheine", "gut"),
     ("ueber-uns/", "Über uns", "ueber"),
 ]
@@ -200,7 +201,9 @@ DROPDOWNS = {
         ("+Naturheilkunde", [("medizin/#therapien", "Akupunktur und Neuraltherapie")]),
         ("Infusionen", [("longevity/infusionen/", "Infusionsmenü"), ("longevity/nad-infusion/", "NAD+-Infusion")]),
         ("+Beratung", [("longevity/pflanzenwissen/", "Pflanzenwissen")]),
-        ("Behandlungspakete", [("darmgesundheit/#pakete", "Darm-Balance"), ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
+    ],
+    "pakete": [
+        ("", [("darmgesundheit/#pakete", "Darm-Balance"), ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
                                ("sub-health-syndrom/#pakete", "Stress-Neustart"), ("longevity/check/#pakete", "Longevity Aufbruch"),
                                ("longevity/check/#pakete", "Longevity 365")]),
     ],
@@ -221,7 +224,7 @@ def header(page):
             # Gruppen mit "+" am Namensanfang stehen in derselben Spalte wie die vorige Gruppe
             cols = []
             for g, links in DROPDOWNS[target]:
-                part = (f'<span class="dd-h">{g.lstrip("+")}</span>' + "".join(f'<a href="{rel(t)}">{x}</a>' for t, x in links))
+                part = ((f'<span class="dd-h">{g.lstrip("+")}</span>' if g else '') + "".join(f'<a href="{rel(t)}">{x}</a>' for t, x in links))
                 if g.startswith("+") and cols:
                     cols[-1] += '<span class="dd-gap"></span>' + part
                 else:
@@ -238,7 +241,7 @@ def header(page):
 <a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
-<div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
+<div class="head-actions">{book('Termin buchen', 'btn small')}{tel('tel')}</div>
 </div></header>"""
 
 

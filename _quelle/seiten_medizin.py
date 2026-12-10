@@ -50,7 +50,7 @@ def medizin():
     'Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.',
     book('Erstgespräch buchen', url=dtermin('integrativ')) + tel('btn ghost', 'Anrufen: ' + C.TEL), 'med')}
 <section class="bg-white" id="schwerpunkte"><div class="wrap">
-<span class="eyebrow">Schwerpunkte · früher „Sprechstunden“</span><h2>Wo fangen wir an?</h2>
+<span class="eyebrow">Schwerpunkte</span><h2>Wo fangen wir an?</h2>
 <p class="lead">In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.</p>
 <div class="grid g3" style="margin-top:28px">{sp}</div></div></section>
 <section><div class="wrap"><span class="eyebrow">Pakete</span><h2>Klare Abläufe, voraussichtliche Kosten vorab</h2>
