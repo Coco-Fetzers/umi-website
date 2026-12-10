@@ -569,3 +569,9 @@ main section > .wrap > :last-child,main section > .wrap > :last-child > :last-ch
 @media (max-width:808px){.narrow{max-width:none}}
 .btns:empty{display:none}
 @media (min-width:761px) and (max-width:1060px){.split:has(.price-table){grid-template-columns:minmax(0,1fr)}}
+/* Hervorgehobener Kasten (z. B. Longevity Kompass Plus) */
+.box.hervor{background:#3F5A6A;border-color:#3F5A6A;color:var(--white)}
+.box.hervor > :last-child{margin-bottom:0}
+.box.hervor h3,.box.hervor b,.box.hervor strong{color:var(--white)}
+.box.hervor a{color:var(--white)}
+.box.hervor .muted,.box.hervor .small,.box.hervor .preis-davon{color:#DDE5EA}
