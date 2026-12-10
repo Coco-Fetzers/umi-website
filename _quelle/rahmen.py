@@ -204,7 +204,7 @@ DROPDOWNS = {
     "diagnostik": [
         ("Labor", [("labordiagnostik/", "Alle Laboruntersuchungen"), ("labordiagnostik/#laborprofile", "UMI Laborprofile"), ("labordiagnostik/#basisdiagnostik", "Basisdiagnostik"),
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
-        ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "UMI Kompass Start"), ("energie-check/", "Energie-Kompass"),
+        ("Checks und Pakete", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
                                ("longevity/check/", "Longevity Kompass"), ("longevity/supplement-analyse/", "Nährstoff-Kompass")]),
         ("Schwerpunkte", [("umweltmedizin/", "Umweltmedizin"), ("darmgesundheit/", "Darm und Mikrobiom")]),
     ],
