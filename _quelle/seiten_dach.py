@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel
 from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
@@ -93,6 +93,7 @@ def gutschein_danke():
 .zok-links{flex:1;background:#f6f9fc;display:flex;justify-content:flex-end;padding:72px 64px;border-right:1px solid #e3e8ee}
 .zok-links>div{width:100%;max-width:380px}
 .zok-haendler{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.zok-haendler img{border-radius:50%;box-shadow:0 0 0 1px #e3e8ee}
 .zok-haendler span{width:28px;height:28px;border-radius:50%;background:#e3e8ee;display:inline-flex;align-items:center;justify-content:center;font-size:13px;color:#697386}
 .zok-produkt{margin-top:40px;color:#697386;font-size:15px}
 .zok-produkt b{display:block;color:#1a1f36;font-size:15px;font-weight:500;margin-bottom:4px}
@@ -117,7 +118,7 @@ def gutschein_danke():
 }
 </style>"""
     bestaetigung = """<div class="zahlung-ok" id="zahlung-ok" role="status" hidden onclick="this.classList.add('weg')">
-<div class="zok-links"><div><div class="zok-haendler"><span>U</span>UMI Stuttgart</div>
+<div class="zok-links"><div><div class="zok-haendler"><img src="__FAV__" alt="" width="28" height="28">UMI Stuttgart</div>
 <div class="zok-produkt"><b>Wertgutschein</b>Umweltmedizinisches Institut Stuttgart</div></div></div>
 <div class="zok-rechts"><div><div class="zok-haken">✓</div><h2>Vielen Dank für Ihre Zahlung</h2>
 <p>Ihre Zahlung an UMI Stuttgart ist eingegangen. Eine Bestätigung erhalten Sie per E-Mail.</p>
@@ -125,6 +126,7 @@ def gutschein_danke():
 <script>/* Bestaetigung nur nach echtem Kaufweg: Klick auf Kaufen (letzte 24 h) oder Stripe-Weiterleitung mit session_id (Problemliste C10) */
 (function(){var ok=!!new URLSearchParams(location.search).get('session_id');try{var i=JSON.parse(localStorage.getItem('umi_gutschein')||'{}');if(i.t&&Date.now()-i.t<864e5)ok=true;}catch(e){}
 if(ok)document.getElementById('zahlung-ok').hidden=false;})();</script>"""
+    bestaetigung = bestaetigung.replace("__FAV__", rel("assets/img/favicon.svg"))
     import json
     js = """<script>
 __TEXTE__
