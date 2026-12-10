@@ -165,7 +165,7 @@ WEITERLEITUNGEN = [
     # Ziele der laufenden Google-Ads-Anzeigen (Stand 2026-12-07)
     ("inuspherese-lp", "inuspherese-zentrum-stuttgart/"),
     ("hyperthermie", "ganzkoerperhyperthermie/"),
-    ("alzheimer-demenz_lp", ""),  # alte Ads-Landingpage -> Startseite (Coordinator 10.12.2026)
+    ("alzheimer-demenz_lp", "inuspherese-zentrum-stuttgart/"),  # alte Ads-Landingpage -> INUSpherese (Patric 10.12.2026, ersetzt Startseite)
 ]
 
 # ------------------------------------------------------------ Fotos (CoCo, Ordner "09 Website/Bilder fuer Website", 29.11.2026)
