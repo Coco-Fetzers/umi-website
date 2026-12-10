@@ -9,6 +9,7 @@ Neue, statische Website für [umi-stuttgart.de](https://umi-stuttgart.de): reine
 | `index.html`, `medizin/`, `longevity/`, `gutscheine/` … | die fertigen Seiten, eine `index.html` je Adresse. Die alten Adressen (z. B. `/inuspherese-zentrum-stuttgart/`) bleiben gleich. |
 | `assets/` | Schriften (Hanken Grotesk, Cormorant Garamond, selbst gehostet), Farben und Layout (`css/umi.css`), Bilder, Skript |
 | `_quelle/` | Werkzeug, das die Seiten erzeugt. Wird **nicht** auf den Server hochgeladen. |
+| `_deploy/` | Deploy-Skript und Anleitung (`DEPLOY.md`). Wird **nicht** hochgeladen. |
 | `_quelle/config.py` | **Preise, Doctolib-Link, Gutschein-Shop, Kontakt, Öffnungszeiten** an einer Stelle |
 | `_quelle/seiten_*.py` | Texte der Seiten (Dach, Medizin, Longevity) |
 | `.htaccess` | Weiterleitungen (301) und Einstellungen für den Apache-Server bei Host Europe |
@@ -23,7 +24,7 @@ Neue, statische Website für [umi-stuttgart.de](https://umi-stuttgart.de): reine
 ## Vorschau und Veröffentlichung
 
 - **Vorschau** (Standard): `python3 _quelle/build.py`. Jede Seite trägt `noindex`, `robots.txt` sperrt alle Suchmaschinen, oben steht ein Vorschau-Hinweis. So macht die Vorschau der alten Seite keine Konkurrenz.
-- **Livegang**: `python3 _quelle/build.py --live` erzeugt dieselben Seiten ohne Sperre. Danach alles außer `_quelle/`, `README.md` und `.git` per SFTP in den Webspace-Ordner von umi-stuttgart.de bei Host Europe laden. Vorher die alte WordPress-Installation sichern.
+- **Livegang / Deploy**: `_deploy/deploy.sh` baut den Haupt-Branch mit `--live`, prüft ihn und lädt ihn per SFTP in das cPanel-Paket bei Host Europe (Rücksprung mit `--zurueck`). Einrichtung und Ablauf: [`_deploy/DEPLOY.md`](_deploy/DEPLOY.md). Nicht von Hand in den Webspace laden.
 
 ## Vor dem Livegang offen
 
