@@ -13,6 +13,8 @@
   var cbMarketing = document.getElementById('einw-marketing');
   var fuss = document.getElementById('einw-fuss');
   var fussKnopf = document.getElementById('einw-fusslink');
+  var kontaktleiste = document.querySelector('.mobile-bar');
+  var kaufSchluessel = 'umi_kauf_gemeldet';
   var vonFuss = false;
 
   // ------------------------------------------------------------ Banner
@@ -20,12 +22,24 @@
     wahlBox.hidden = !auf;
     mehr.setAttribute('aria-expanded', auf ? 'true' : 'false');
   }
-  function zeigen(mitFokus) {
-    var w = api.aktuell();
+  function bannerPositionieren() {
+    var unten = '';
+    if (kontaktleiste && window.getComputedStyle(kontaktleiste).display !== 'none') {
+      var abstand = window.matchMedia('(min-width: 600px)').matches ? 12 : 0;
+      unten = (kontaktleiste.offsetHeight + abstand) + 'px';
+    }
+    if (unten) box.style.setProperty('--einw-unten', unten);
+    else box.style.removeProperty('--einw-unten');
+  }
+  function auswahlAnzeigen(w) {
     cbStatistik.checked = !!(w && w.statistik);
     cbMarketing.checked = !!(w && w.marketing);
+  }
+  function zeigen(mitFokus) {
+    auswahlAnzeigen(api.aktuell());
     einstellungen(false);
     box.hidden = false;
+    bannerPositionieren();
     vonFuss = mitFokus;
     if (mitFokus) box.focus();
   }
@@ -51,13 +65,36 @@
     });
   }
 
+  function ablehnungenBereinigen(wahl) {
+    if (!wahl.statistik) cookiesLoeschen(/^(_ga($|_)|_gid$)/);
+    if (!wahl.marketing) cookiesLoeschen(/^_gcl_/);
+    if (!wahl.statistik && !wahl.marketing) {
+      try { window.localStorage.removeItem(kaufSchluessel); } catch (x) {}
+      try { window.sessionStorage.removeItem(kaufSchluessel); } catch (x) {}
+    }
+  }
+
   function waehlen(statistik, marketing) {
-    var neu = api.speichern({statistik: statistik, marketing: marketing});
-    // Widerruf bzw. Ablehnung: Consent ist oben schon auf denied, hier die Cookies der Kategorie weg
-    if (!neu.statistik) cookiesLoeschen(/^(_ga($|_)|_gid$)/);
-    if (!neu.marketing) cookiesLoeschen(/^_gcl_/);
+    ablehnungenBereinigen(api.speichern({statistik: statistik, marketing: marketing}));
     schliessen();
     kaufAbgeschlossen();
+  }
+
+  function wahlAbgleichen() {
+    var gespeichert = api.lesen();
+    var wahl = gespeichert || {statistik: false, marketing: false};
+    var bisher = api.aktuell();
+    if (!bisher || bisher.statistik !== wahl.statistik || bisher.marketing !== wahl.marketing) {
+      api.anwenden(wahl);
+      auswahlAnzeigen(wahl);
+    }
+    ablehnungenBereinigen(wahl);
+    if (!gespeichert) {
+      if (box.hidden) zeigen(false);
+      else bannerPositionieren();
+    } else if (!vonFuss && !box.hidden) {
+      schliessen();
+    }
   }
 
   box.addEventListener('click', function (e) {
@@ -81,6 +118,13 @@
     fuss.hidden = false;
     fussKnopf.addEventListener('click', function () { zeigen(true); });
   }
+  window.addEventListener('storage', function (e) {
+    if (e.key === 'umi_consent' || e.key === null) wahlAbgleichen();
+  });
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) wahlAbgleichen();
+  });
+  window.addEventListener('resize', bannerPositionieren);
   if (!api.aktuell()) zeigen(false);
 
   // ------------------------------------------------------------ Ereignisse (nur mit Statistik oder Marketing)
@@ -123,12 +167,46 @@
     if (v >= 50) melden({event: 'gutschein_kauf_start', value: v, currency: 'EUR'});
   }, true);
 
-  // Danke-Seite nach dem Gutscheinkauf: höchstens einmal je Kauf melden, ohne Betrag.
+  function kaufHash(kennung) {
+    var hash = 0, i;
+    for (i = 0; i < kennung.length; i++) {
+      hash = (hash * 31 + kennung.charCodeAt(i)) | 0;
+    }
+    return (hash >>> 0).toString(16);
+  }
+
+  function kaufSchonGemeldet(speicher, hash) {
+    var roh = speicher.getItem(kaufSchluessel);
+    var jetzt = Date.now(), ablaufgrenze = jetzt - 30 * 864e5;
+    var liste;
+    try { liste = JSON.parse(roh); } catch (x) {}
+    if (Array.isArray(liste)) {
+      liste = liste.filter(function (eintrag) {
+        return eintrag && typeof eintrag.k === 'string' && /^[0-9a-f]{1,8}$/.test(eintrag.k) &&
+          typeof eintrag.t === 'number' && eintrag.t >= ablaufgrenze && eintrag.t <= jetzt;
+      });
+    } else {
+      // Alte Einzelkennungen beim nächsten Kauf als Hash übernehmen.
+      liste = /^(cs_|klick-)/.test(roh) ? [{k: kaufHash(roh), t: jetzt}] : [];
+    }
+    liste = liste.slice(-20);
+    var gemeldet = liste.some(function (eintrag) { return eintrag.k === hash; });
+    if (!gemeldet) liste.push({k: hash, t: jetzt});
+    var neu = JSON.stringify(liste.slice(-20));
+    if (neu !== roh) {
+      try { speicher.setItem(kaufSchluessel, neu); } catch (x) {
+        if (!gemeldet) throw x;
+      }
+    }
+    return gemeldet;
+  }
+
+  // Auf der Dankeseite wiederholte Kaufmeldungen anhand der Kaufhistorie erkennen.
   // Der Betrag ist hier nicht verlässlich (nur der zuletzt angeklickte Wert, keine Bestätigung von Stripe).
   function kaufAbgeschlossen() {
     if (document.body.getAttribute('data-seite') !== 'gutscheine/danke' || !api.erlaubt()) return;
     // Wie die Zahlungsbestätigung auf der Seite: nur nach echtem Kaufweg (Stripe-Rückleitung oder Kaufklick in den letzten 24 h)
-    var kennung = null, info, s1, s2;
+    var kennung = null, info;
     try { kennung = new URLSearchParams(location.search).get('session_id'); } catch (x) {}
     if (!kennung) {
       try {
@@ -137,11 +215,14 @@
       } catch (x) {}
     }
     if (!kennung) return;
-    try { s1 = sessionStorage.getItem('umi_kauf_gemeldet'); } catch (x) {}
-    try { s2 = localStorage.getItem('umi_kauf_gemeldet'); } catch (x) {}
-    if (s1 === kennung || s2 === kennung) return;
-    try { sessionStorage.setItem('umi_kauf_gemeldet', kennung); } catch (x) {}
-    try { localStorage.setItem('umi_kauf_gemeldet', kennung); } catch (x) {}
+    var hash = kaufHash(kennung);
+    try {
+      if (kaufSchonGemeldet(window.localStorage, hash)) return;
+    } catch (x) {
+      try {
+        if (kaufSchonGemeldet(window.sessionStorage, hash)) return;
+      } catch (y) {}
+    }
     melden({event: 'gutschein_kauf_abgeschlossen', value: undefined, currency: undefined});
   }
   kaufAbgeschlossen();

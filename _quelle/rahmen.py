@@ -240,7 +240,9 @@ _KOPF_JS = r"""<script>
     var neu = anwenden(wahl);
     try {
       w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
-    } catch (e) {}
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
     return neu;
   }
   w.umiConsent = {

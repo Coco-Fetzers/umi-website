@@ -1,6 +1,6 @@
 /* UMI Stuttgart: Cookie-Banner (Einwilligung). Nur eingebunden, wenn in config.py eine GTM_ID gesetzt ist.
    Knöpfe kommen aus umi.css (.btn, .btn.ghost, .btn.small); hier nur Karte, Auswahl und Fußlink. */
-.einw{position:fixed;left:24px;bottom:24px;z-index:70;width:calc(100% - 48px);max-width:560px;max-height:calc(100vh - 48px);overflow-y:auto;background:var(--paper);color:var(--text);border:1px solid var(--flax);border-radius:var(--radius);box-shadow:0 12px 36px rgba(46,58,66,.16);padding:22px 24px;font-family:var(--sans);font-size:15px;line-height:1.5}
+.einw{position:fixed;left:24px;bottom:var(--einw-unten,24px);z-index:70;width:calc(100% - 48px);max-width:560px;max-height:calc(100vh - 24px - var(--einw-unten,24px));overflow-y:auto;background:var(--paper);color:var(--text);border:1px solid var(--flax);border-radius:var(--radius);box-shadow:0 12px 36px rgba(46,58,66,.16);padding:22px 24px;font-family:var(--sans);font-size:15px;line-height:1.5}
 .einw[hidden],.einw-wahl[hidden],.einw-fuss[hidden]{display:none}
 .einw:focus{outline:none}
 .einw:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
@@ -17,10 +17,10 @@
 .einw-knoepfe{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
 .einw .btn:focus-visible,.einw a:focus-visible,.einw-opt input:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
 /* Fußlink: sieht aus wie die Nachbarlinks Impressum und Datenschutz */
-.einw-fusslink{background:none;border:0;padding:0;margin:0;font:inherit;color:var(--shell);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.einw-fusslink{background:none;border:0;padding:0;margin:0;display:inline-block;min-height:24px;font:inherit;line-height:24px;color:var(--shell);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .einw-fusslink:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:2px}
 @media (max-width:599px){
-  .einw{left:0;bottom:0;width:100%;max-width:none;max-height:85vh;border-width:1px 0 0;border-radius:var(--radius) var(--radius) 0 0;padding:16px 16px calc(14px + env(safe-area-inset-bottom));font-size:14px}
+  .einw{left:0;bottom:var(--einw-unten,0px);width:100%;max-width:none;max-height:min(85vh,calc(100vh - var(--einw-unten,0px)));border-width:1px 0 0;border-radius:var(--radius) var(--radius) 0 0;padding:16px 16px calc(14px + env(safe-area-inset-bottom));font-size:14px}
   .einw-titel{font-size:18px;margin-bottom:6px}
   .einw-text{margin-bottom:12px}
   .einw-opt small{font-size:13px}
