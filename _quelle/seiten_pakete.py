@@ -181,12 +181,16 @@ def _alle():
 
 def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
     """Abschnitt mit Paketkarten für eine Themenseite."""
+    if namen and namen[0] == "@longevity":
+        a_ = abschnitt(["@lon_kompass"], "Longevity Kompass: messen, wo du stehst", hier=hier).replace('id="pakete"', 'id="kompass"').replace('<span class="eyebrow">Pakete</span>', '<span class="eyebrow">Check-up · Messen</span>')
+        b_ = abschnitt(["@lon_pakete"], "Longevity Behandlungspakete", hier=hier).replace('<section class="bg-white" id="pakete">', '<section class="bg-soft" id="pakete">').replace('<span class="eyebrow">Pakete</span>', '<span class="eyebrow">Behandlungspakete · Messen und behandeln</span>')
+        return a_ + b_
     if namen and namen[0] in TREPPEN:
         inhalt = treppe(namen[0])
         i = f'<p class="muted" style="max-width:720px">{intro or TREPPEN[namen[0]]["intro"]}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE}{INDIVIDUELL}{GOAE}</div></section>"""
+{FUSSNOTE if S in inhalt else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
     if namen and namen[0].startswith("@"):
         inhalt = stufen(namen[0][1:])
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
@@ -322,6 +326,29 @@ TREPPEN = {
 }
 
 
+# Longevity getrennt (CoCo 10.12.2026): Kompass = messen, Behandlungspakete = gezielt behandeln
+TREPPEN["@lon_kompass"] = {
+    "intro": "Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.",
+    "stufen": TREPPEN["@longevity"]["stufen"][:2],
+    "vergleich": [(t, xs[:2]) for t, xs in TREPPEN["@longevity"]["vergleich"] if any(xs[:2])],
+    "details": TREPPEN["@longevity"]["details"],
+    "kurz": "Longevity ",
+    "fuss": "Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.",
+    "ohne_laborzeile": True,
+}
+TREPPEN["@lon_pakete"] = {
+    "intro": "Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.",
+    "stufen": [("Longevity Aufbruch", "paket_longevity_package", "Behandlungspaket", "Kompass Plus + Behandlungen", "Kompass Plus mit Infusion und zwei Hyperthermie-Sitzungen."),
+               ("Longevity 365", "paket_longevity_jahr", "Jahresbegleitung", "Kompass Plus 2× im Jahr + Behandlungen", "Ein Jahr Begleitung, ärztlich und mit Messwerten.")],
+    "vergleich": [("Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall, Labor mit Schwermetallen, Befundbesprechung)", (1, 2))]
+                 + [(t, xs[2:]) for t, xs in TREPPEN["@longevity"]["vergleich"] if not xs[0] and not xs[1]],
+    "details": [],
+    "kurz": "Longevity ",
+    "fuss": "Zahlen in der Tabelle: Anzahl im Paket.",
+    "ohne_laborzeile": True,
+}
+
+
 def treppe(schluessel):
     t = TREPPEN[schluessel]
     st = t["stufen"]
@@ -338,12 +365,12 @@ def treppe(schluessel):
             return '<td class="nein">–</td>'
         return f'<td class="ja">{x}×</td>'
     zeilen = "".join("<tr><td>" + txt + "</td>" + "".join(zelle(x) for x in xs) + "</tr>" for txt, xs in t["vergleich"])
-    if len(st) < 4:
+    if len(st) < 4 and not t.get("ohne_laborzeile"):
         zeilen += "<tr><td><b>Labor</b></td>" + "".join(f"<td><b>{l}</b></td>" for _, _, _, l, _ in st) + "</tr>"
     det = "".join(f'<p class="small" style="margin:8px 0 4px"><b>{h}</b></p>{liste(w)}' for h, w in t["details"])
     fuss = f'<p class="small muted" style="margin:8px 0 0">{t["fuss"]}</p>' if t.get("fuss") else ""
     tabelle = (f'<div class="treppe-tabelle n{len(st)}"><table><thead><tr><th>Im Paket enthalten</th>{kopf}</tr></thead><tbody>{zeilen}</tbody></table></div>{fuss}'
-               f'<details class="labor" style="margin-top:12px"><summary>Alle Laborwerte im Detail</summary>{det}{LABOR_500}</details>')
+               + (f'<details class="labor" style="margin-top:12px"><summary>Alle Laborwerte im Detail</summary>{det}{LABOR_500}</details>' if det else ''))
     return f'<div class="treppe n{len(st)}">{karten}</div>{tabelle}'
 
 

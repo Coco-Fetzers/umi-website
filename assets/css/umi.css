@@ -575,3 +575,9 @@ main section > .wrap > :last-child,main section > .wrap > :last-child > :last-ch
 .box.hervor h3,.box.hervor b,.box.hervor strong{color:var(--white)}
 .box.hervor a{color:var(--white)}
 .box.hervor .muted,.box.hervor .small,.box.hervor .preis-davon{color:#DDE5EA}
+/* Zwei Stufen (Longevity Kompass, Longevity Behandlungspakete) */
+.treppe.n2{grid-template-columns:repeat(2,1fr);max-width:860px}
+.treppe-tabelle.n2{max-width:860px}
+#pakete .treppe.n2 .treppe-karte.t1{min-height:260px;background:var(--white);border-color:var(--stone)}
+#pakete .treppe.n2 .treppe-karte.t2{min-height:320px;background:var(--white);border-color:var(--euca-deep);border-width:3px}
+@media (max-width:760px){.treppe.n2{grid-template-columns:1fr}#pakete .treppe.n2 .treppe-karte.t1,#pakete .treppe.n2 .treppe-karte.t2{min-height:0}}
