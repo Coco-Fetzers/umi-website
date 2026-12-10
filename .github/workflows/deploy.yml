@@ -1,0 +1,63 @@
+# UMI Stuttgart: Deploy auf den Webspace per Knopfdruck.
+# GitHub > Actions > "Website deployen" > Run workflow. Anleitung: _deploy/DEPLOY.md
+# Startet nur von Hand (Schreibrecht nötig). Zugangsdaten liegen als verschlüsselte Secrets im Repo.
+name: Website deployen
+
+on:
+  workflow_dispatch:
+    inputs:
+      aktion:
+        description: "Was soll passieren?"
+        type: choice
+        default: deployen
+        options:
+          - deployen
+          - trockenlauf (nur bauen und prüfen)
+          - zurueck (vorherigen Stand wiederherstellen)
+
+permissions:
+  contents: read
+
+concurrency:
+  group: umi-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Zugang einrichten
+        env:
+          KEY: ${{ secrets.UMI_SFTP_KEY }}
+          KNOWN_HOSTS: ${{ secrets.UMI_SFTP_KNOWN_HOSTS }}
+          DEPLOY_ENV: ${{ secrets.UMI_DEPLOY_ENV }}
+        run: |
+          [ -n "$KEY" ] && [ -n "$KNOWN_HOSTS" ] && [ -n "$DEPLOY_ENV" ] || { echo "Secrets fehlen (siehe _deploy/DEPLOY.md)"; exit 1; }
+          install -d -m 700 ~/.ssh ~/.config
+          printf '%s\n' "$KEY" > ~/.ssh/umi_deploy && chmod 600 ~/.ssh/umi_deploy
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts && chmod 600 ~/.ssh/known_hosts
+          { printf '%s\n' "$DEPLOY_ENV"; echo "UMI_SFTP_KEY=$HOME/.ssh/umi_deploy"; echo "UMI_PRUEF_URL=https://umi-stuttgart.de"; } > ~/.config/umi-deploy.env
+          chmod 600 ~/.config/umi-deploy.env
+
+      - name: Ausführen
+        env:
+          AKTION: ${{ inputs.aktion }}
+        run: |
+          case "$AKTION" in
+            deployen) _deploy/deploy.sh ;;
+            trockenlauf*) _deploy/deploy.sh --trocken ;;
+            zurueck*) _deploy/deploy.sh --zurueck ;;
+          esac
+
+      - name: Zugang entfernen
+        if: always()
+        run: rm -f ~/.ssh/umi_deploy ~/.config/umi-deploy.env

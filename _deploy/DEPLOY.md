@@ -1,6 +1,24 @@
 # Website live stellen (Deploy)
 
-Die Website liegt bei Host Europe in einem cPanel-WebHosting-Paket. Hochgeladen wird mit einem Befehl:
+Die Website liegt bei Host Europe in einem cPanel-WebHosting-Paket.
+
+## Der einfache Weg: Knopf auf GitHub (empfohlen)
+
+Kein Python, kein Schlüssel, nichts auf dem eigenen Rechner nötig. Du brauchst nur Schreibrecht am Repo.
+
+1. Auf GitHub das Repo öffnen, oben auf **Actions** klicken.
+2. Links **Website deployen** wählen, rechts **Run workflow**.
+3. Bei „Was soll passieren?“ wählen:
+   - **deployen**: aktuellen Stand des Haupt-Branches live stellen,
+   - **trockenlauf**: nur bauen und prüfen, nichts hochladen,
+   - **zurueck**: vorherigen Stand wiederherstellen.
+4. Grün **Run workflow** klicken. Nach etwa 5 Minuten zeigt ein grüner Haken: fertig. Rot: Lauf anklicken, die Meldung steht im Schritt „Ausführen“.
+
+Dahinter läuft dasselbe Skript wie unten, mit denselben Prüfungen. Die Zugangsdaten liegen als verschlüsselte Secrets im Repo (Settings > Secrets and variables > Actions): `UMI_SFTP_KEY` (privater Schlüssel „umi_deploy_github“), `UMI_SFTP_KNOWN_HOSTS` (Fingerabdruck des Servers), `UMI_DEPLOY_ENV` (Server und Benutzer). Den Schlüssel sperrt man bei Bedarf in cPanel unter SSH Access > Manage Keys > umi_deploy_github > Deauthorize.
+
+## Vom eigenen Rechner (für Entwickler)
+
+Hochgeladen wird mit einem Befehl:
 
 ```
 _deploy/deploy.sh
