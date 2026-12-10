@@ -14,7 +14,7 @@ MED = [("medizin/", "UMI Medizin")]
 SCHWERPUNKTE = [
     ("ganzheitliche-sprechstunde/", "Ganzheitliche Medizin", "Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen."),
     ("internistische-sprechstunde/", "Innere Medizin", "Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung."),
-    ("sub-health-syndrom/", "Erschöpfung und Energie", "Immer müde, aber die Werte sind normal? Wir schauen genauer hin, bis zum Energie-Kompass."),
+    ("sub-health-syndrom/", "Erschöpfung und Energie", "Immer müde, aber die Werte sind normal? Wir schauen genauer hin."),
     ("long-covid-sprechstunde/", "Beschwerden nach Infektionen", "Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung."),
     ("umweltmedizin/", "Umweltmedizin", "Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt."),
     ("darmgesundheit/", "Darm und Verdauung", "Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan."),
@@ -167,9 +167,8 @@ def subhealth():
         ["Sie sind seit Monaten müde und erschöpft", "Die Werte beim Hausarzt sind „normal“", "Schlaf und Urlaub bringen keine Erholung mehr",
          "Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen"],
         ABLAUF_STD,
-        [("Was ist der Energie-Kompass?", f"Ein festes Paket mit Erstgespräch, Neurostress-Profil, Zellenergie, Mikronährstoffen, Schilddrüse und Befundgespräch, auf Wunsch mit VNS-Messung. Es kostet {price_labor('energie_check', inline=True)}."),
-         ("Früher hieß das Sub-Health-Sprechstunde?", "Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.")],
-        a("energie-check/", '<span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Alle wichtigen Bausteine in einem Ablauf, mit Therapieplan.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
+        [         ("Früher hieß das Sub-Health-Sprechstunde?", "Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.")],
+        a("sub-health-syndrom/#pakete", '<span class="tag">Paket</span><h3>Stress-Neustart</h3><p>Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.</p><span class="more">Zum Paket →</span>', "card"), team=("kafle",))
 
 
 def infektionen():
@@ -653,7 +652,7 @@ PAGES = [
          "Darm und Verdauung bei UMI Stuttgart: Mikrobiom-Analyse, Tests auf Nahrungsmittelunverträglichkeiten, Darmaufbau mit Plan. Erstgespräch online buchen.",
          darm, line="med", nav="med", crumbs=MED + [(None, "Darm und Verdauung")]),
     Page("sub-health-syndrom", "Ständig müde? Erschöpfung abklären in Stuttgart · UMI",
-         "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Energie-Kompass bei UMI Stuttgart.",
+         "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Stress-Neustart bei UMI Stuttgart.",
          subhealth, line="med", nav="med", crumbs=MED + [(None, "Erschöpfung und Energie")]),
     Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart",
          "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video.",

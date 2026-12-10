@@ -212,7 +212,7 @@ AUF_SEITEN = {
     "longevity/check": (["@longevity"], "Longevity Kompass bis Longevity 365"),
     "umweltmedizin": (["Umwelt-Kompass"], "Paket zur Umweltmedizin"),
     "darmgesundheit": (["Darm-Balance"], "Paket für Darm und Verdauung"),
-    "sub-health-syndrom": (["Stress-Neustart", "Energie-Kompass"], "Pakete bei Stress und Erschöpfung"),
+    "sub-health-syndrom": (["Stress-Neustart"], "Paket bei Stress und Erschöpfung"),
     "inuspherese-zentrum-stuttgart": (["@inus"], "Pakete zur INUSpherese"),
     "medizin/help-apherese": (["H.E.L.P.-Apherese"], "Paket zur H.E.L.P.-Apherese"),
     "medizin/regenerationskuren": (["UMI Neustart"], "Alle drei Kuren in einem Paket"),

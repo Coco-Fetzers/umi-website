@@ -203,8 +203,7 @@ DROPDOWNS = {
     ],
     "pakete": [
         ("", [("darmgesundheit/#pakete", "Darm-Balance"), ("medizin/regenerationskuren/#pakete", "UMI Neustart"),
-                               ("sub-health-syndrom/#pakete", "Stress-Neustart"), ("longevity/check/#pakete", "Longevity Aufbruch"),
-                               ("longevity/check/#pakete", "Longevity 365")]),
+                               ("sub-health-syndrom/#pakete", "Stress-Neustart"), ("longevity/#pakete", "Longevity")]),
     ],
     "diagnostik": [
         ("Check-ups", [("internistische-sprechstunde/#pakete", "UMI Kompass"), ("energie-check/", "Energie-Kompass"),
@@ -349,7 +348,9 @@ def render(page):
             for a_, b_ in [("oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.", "oder du es wünschst. Den Umfang besprechen wir vorab mit dir."),
                            ("Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.", "Auf Wunsch bekommst du vorab einen Kostenvoranschlag.")]:
                 blk = blk.replace(a_, b_)
-        k = body.find('<section class="faq')
+        k = body.find('<!--PAKETE-->')
+        if k < 0:
+            k = body.find('<section class="faq')
         if k < 0:
             k = body.rfind('<section')
         body = body[:k] + blk + body[k:]
