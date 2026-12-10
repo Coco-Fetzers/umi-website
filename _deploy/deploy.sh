@@ -60,6 +60,7 @@ git -C "$REPO" fetch -q origin
 SHA=$(git -C "$REPO" rev-parse --short "$REF")
 W=$(mktemp -d "${TMPDIR:-/tmp}/umi-deploy-$SHA-XXXX")
 trap 'rm -rf "$W"' EXIT
+chmod 755 "$W"   # mktemp legt 700 an; der Webserver muss den Ordner lesen dürfen
 git -C "$REPO" archive "$REF" | tar -x -C "$W"
 echo "Stand: $SHA – $(git -C "$REPO" log -1 --format='%ci %s' "$REF")"
 
@@ -89,7 +90,7 @@ echo "Prüfungen ok: $(find . -name '*.html' | wc -l | tr -d ' ') HTML-Dateien, 
 # 4. Upload in neuen Ordner, dann Tausch
 NEU=public_html_neu_$TS
 echo "Lade hoch (dauert einige Minuten) ..."
-{ echo "mkdir $NEU"; echo "put -r . $NEU"; } | sftp_run >/dev/null
+{ echo "mkdir $NEU"; echo "put -r . $NEU"; echo "chmod 755 $NEU"; } | sftp_run >/dev/null
 printf 'rename public_html public_html_alt_%s\nrename %s public_html\n' "$TS" "$NEU" | sftp_run >/dev/null
 echo "Live getauscht. Vorheriger Stand: public_html_alt_$TS"
 
@@ -101,5 +102,10 @@ while IFS= read -r p; do
   [[ $c == 200 || $c == 301 ]] || { echo "  $c /$p"; f=$((f+1)); }
 done < <(find . -name index.html | sed 's#^\./##;s#index\.html$##')
 echo "Abruftest gegen $PRUEF_URL: $f Fehler."
-(( f == 0 )) || { echo "ACHTUNG: Seiten fehlerhaft. Zurück mit: _deploy/deploy.sh --zurueck"; exit 1; }
+if (( f > 0 )); then
+  echo "ACHTUNG: Seiten fehlerhaft. Hole automatisch den vorherigen Stand zurück ..."
+  printf 'rename public_html public_html_verworfen_%s\nrename public_html_alt_%s public_html\n' "$TS" "$TS" | sftp_run >/dev/null
+  echo "Zurückgeholt: public_html_alt_$TS ist wieder live, der fehlerhafte Stand liegt in public_html_verworfen_$TS."
+  exit 1
+fi
 echo "Deploy $SHA fertig."
