@@ -19,7 +19,9 @@ set -euo pipefail
 CONF=${UMI_DEPLOY_CONF:-$HOME/.config/umi-deploy.env}
 [[ -f $CONF ]] || { echo "Fehlt: $CONF (siehe _deploy/DEPLOY.md)"; exit 2; }
 # shellcheck disable=SC1090
+_PRUEF_ENV=${UMI_PRUEF_URL:-}
 source "$CONF"
+[[ -n $_PRUEF_ENV ]] && UMI_PRUEF_URL=$_PRUEF_ENV
 : "${UMI_SFTP_HOST:?in $CONF setzen}" "${UMI_SFTP_USER:?in $CONF setzen}"
 KEY=${UMI_SFTP_KEY:-$HOME/.ssh/umi_deploy}; KEY=${KEY/#\~/$HOME}
 PRUEF_URL=${UMI_PRUEF_URL:-https://umi-stuttgart.de}
