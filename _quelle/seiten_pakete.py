@@ -97,9 +97,9 @@ GRUPPEN = [
          ["Ärztliches Gespräch", "Mikronährstoffstatus im Labor", "Prüfung der bereits eingenommenen Präparate", "Befundbesprechung",
           "Schriftlicher Plan"], "longevity/supplement-analyse/", "Zum Nährstoff-Kompass",
          ["Mineralstoffe", "Vitamine", "Omega-3", "Aminosäureprofil"]),
-        ("Longevity Aufbruch", "paket_longevity_package", "Kompass Plus mit Infusion und Hyperthermie.",
+        ("Longevity Aufbruch", "paket_longevity_package", "Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.",
          ["Alles aus dem Longevity Kompass Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
-        ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten.",
+        ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.",
          ["Alles aus dem Longevity Kompass Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
          None, None, []),
     ]),
@@ -304,8 +304,8 @@ TREPPEN = {
         "stufen": [
             ("Longevity Kompass", "longevity_check", "Stufe 1", "rund 45 Laborwerte", "Longevity-Check mit UMI Zellprofil."),
             ("Longevity Kompass Plus", "longevity_check_plus", "Stufe 2", "rund 45 Laborwerte + Schwermetalle", "Longevity-Check mit UMI Zellprofil Plus."),
-            ("Longevity Aufbruch", "paket_longevity_package", "Stufe 3", "wie Kompass Plus", "Kompass Plus mit Infusion und Hyperthermie."),
-            ("Longevity 365", "paket_longevity_jahr", "Stufe 4", "Labor 2× im Jahr", "Ein Jahr Begleitung, ärztlich und mit Messwerten."),
+            ("Longevity Aufbruch", "paket_longevity_package", "Stufe 3", "wie Kompass Plus", "Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen."),
+            ("Longevity 365", "paket_longevity_jahr", "Stufe 4", "Labor 2× im Jahr", "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien."),
         ],
         "vergleich": [
             ("Ärztliches Gespräch (ca. 60 Minuten)", (1, 1, 1, 1)),
@@ -338,8 +338,8 @@ TREPPEN["@lon_kompass"] = {
 }
 TREPPEN["@lon_pakete"] = {
     "intro": "Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.",
-    "stufen": [("Longevity Aufbruch", "paket_longevity_package", "Behandlungspaket", "Kompass Plus + Behandlungen", "Kompass Plus mit Infusion und zwei Hyperthermie-Sitzungen."),
-               ("Longevity 365", "paket_longevity_jahr", "Jahresbegleitung", "Kompass Plus 2× im Jahr + Behandlungen", "Ein Jahr Begleitung, ärztlich und mit Messwerten.")],
+    "stufen": [("Longevity Aufbruch", "paket_longevity_package", "Behandlungspaket", "", "Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen."),
+               ("Longevity 365", "paket_longevity_jahr", "Jahresbegleitung", "", "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.")],
     "vergleich": [("Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall, Labor mit Schwermetallen, Befundbesprechung)", (1, 2))]
                  + [(t, xs[2:]) for t, xs in TREPPEN["@longevity"]["vergleich"] if not xs[0] and not xs[1]],
     "details": [],
@@ -355,7 +355,7 @@ def treppe(schluessel):
     karten = ""
     for i, (name, k, stufe, labor, kurz) in enumerate(st):
         karten += (f'<div class="treppe-karte t{i + 1}"><span class="treppe-stufe">{stufe}</span><h3>{name}</h3>'
-                   f'<p class="treppe-labor"><b>{labor}</b></p><p class="small muted">{kurz}</p><p class="price">{preis_html(name, k)}</p></div>')
+                   + (f'<p class="treppe-labor"><b>{labor}</b></p>' if labor else '') + f'<p class="small muted">{kurz}</p><p class="price">{preis_html(name, k)}</p></div>')
     kopf = "".join(f"<th>{name.replace(t['kurz'], '')}</th>" for name, *_ in st)
 
     def zelle(x):
