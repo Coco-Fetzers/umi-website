@@ -29,10 +29,10 @@ def longevity():
 </div></div></section>
 <section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
 <div class="grid g4" style="margin-top:24px">
-{card('longevity/supplement-analyse/', 'Analyse', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
+{card('longevity/supplement-analyse/', 'Supplements?', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
+{card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
 {card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
 {card('longevity/#pakete', 'Mehr messen', 'Longevity Kompass Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
-{card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
 </div></div></section>
 <section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
 <div class="grid g3" style="margin-top:24px">
