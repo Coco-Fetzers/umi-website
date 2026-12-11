@@ -57,6 +57,7 @@ class Page:
 
 
 _current = {"path": ""}
+_ALT = {}  # deutsche Seite -> {Sprache: Pfad}, gefüllt in main()
 
 
 def _stand(datei):
@@ -365,7 +366,7 @@ def header(page):
 <a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('ueber-uns/')}" class="mob-only">Über uns</a><a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
-<div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
+<div class="head-actions">{sprachumschalter(page, 'de')}{tel('tel')}{book('Termin buchen', 'btn small')}</div>
 </div></header>"""
 
 
@@ -445,14 +446,11 @@ def render(page):
     extra_ld = []
     if isinstance(body, tuple):
         body, extra_ld = body
-    robots = '<meta name="robots" content="noindex, nofollow">' if (PREVIEW or page.path in NOINDEX) else '<meta name="robots" content="index, follow">'
-    canonical = C.DOMAIN + "/" + (page.path + "/" if page.path else "")
     lds = [clinic_ld()] if page.path == "" else []
     lds += page.jsonld + extra_ld
     cl = crumbs_ld(page)
     if cl:
         lds.append(cl)
-    ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
     title = page.title
     body = body.replace("{{CRUMBS}}", crumbs_html(page))
     if page.path in getattr(C, "FOTOS", {}):
@@ -480,6 +478,64 @@ def render(page):
         if k < 0:
             k = body.rfind('<section')
         body = body[:k] + blk + body[k:]
+    if page.path in _ALT:  # Sprachfassungen dieser Seite (sprachen.py)
+        import sprachen
+        for lang, ziel in _ALT[page.path].items():
+            _current["path"] = ziel
+            b = sprachen.uebersetze(body, lang, page.path, ziel, rel)
+            ld = [clinic_ld()] if page.path == "" else []
+            f = sprachen.faq_ld(b)
+            if f:
+                ld.append(f)
+            _dokument(page, b, ld, lang, ziel)
+        _current["path"] = "" if page.path == "404" else page.path
+    return _dokument(page, body, lds, "de", page.path)
+
+
+def _alternativen(de_pfad):
+    """hreflang-Links: deutsche Seite und alle Sprachfassungen (x-default = Deutsch)."""
+    if de_pfad not in _ALT:
+        return ""
+    def url(p):
+        return C.DOMAIN + "/" + (p + "/" if p else "")
+    zeilen = [f'<link rel="alternate" hreflang="de" href="{url(de_pfad)}">']
+    zeilen += [f'<link rel="alternate" hreflang="{l}" href="{url(z)}">' for l, z in _ALT[de_pfad].items()]
+    zeilen.append(f'<link rel="alternate" hreflang="x-default" href="{url(de_pfad)}">')
+    return "\n".join(zeilen) + "\n"
+
+
+def sprachumschalter(page, lang):
+    """Kleiner Umschalter im Kopf: auf deutschen Seiten zu den Sprachfassungen, sonst zurück auf Deutsch."""
+    import sprachen
+    links = []
+    if lang == "de":
+        for l in sprachen.aktiv():
+            ziel = _ALT.get(page.path, {}).get(l, sprachen.modul(l).START)
+            m = sprachen.modul(l)
+            links.append(f'<a class="lang-switch" href="{rel(ziel + "/" if ziel else "")}" hreflang="{l}" lang="{l}" '
+                         f'title="{m.NAME}" aria-label="{m.NAME}">{l.upper()}</a>')
+    else:
+        links.append(f'<a class="lang-switch" href="{rel(page.path + "/" if page.path else "")}" hreflang="de" lang="de" '
+                     f'title="Deutsch" aria-label="Deutsch">DE</a>')
+    return "".join(links)
+
+
+def _dokument(page, body, lds, lang, ziel):
+    """Fertiges HTML-Dokument schreiben (lang = "de" oder eine Sprache aus sprachen.py)."""
+    import sprachen
+    m = sprachen.modul(lang) if lang != "de" else None
+    _current["path"] = "" if page.path == "404" else ziel
+    if m:
+        title, desc = m.SEITEN[page.path][1], m.SEITEN[page.path][2]
+        if hasattr(m, "HINWEIS"):  # Hinweis direkt unter dem ersten Abschnitt (Hero)
+            k = body.find("</section>")
+            k = k + len("</section>") if k >= 0 else 0
+            body = body[:k] + m.HINWEIS(rel) + body[k:]
+    else:
+        title, desc = page.title, page.desc
+    robots = '<meta name="robots" content="noindex, nofollow">' if (PREVIEW or page.path in NOINDEX) else '<meta name="robots" content="index, follow">'
+    canonical = C.DOMAIN + "/" + (ziel + "/" if ziel else "")
+    ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
     base = ""
     if page.path == "404":
         base = f'<base href="{C.BASIS_LIVE if LIVE else C.BASIS_VORSCHAU}">\n'
@@ -487,21 +543,30 @@ def render(page):
     if GTM_ID:  # nur mit Tag-Manager-ID: Banner-Stile, Banner-Skript, Seitenkennung (für die Danke-Seite)
         einw_css = f'\n<link rel="stylesheet" href="{rel("assets/css/einwilligung.css")}?v={_stand("assets/css/einwilligung.css")}">'
         einw_js = f'\n<script src="{rel("assets/js/einwilligung.js")}?v={_stand("assets/js/einwilligung.js")}" defer></script>'
-        einw_seite = f' data-seite="{page.path}"'
+        einw_seite = f' data-seite="{ziel}"'
+    banner = einwilligung_banner()
+    if m:
+        banner = sprachen.uebersetze(banner, lang, ziel, ziel, rel) if banner else ""
+        kopf, fuss = m.kopf(page, rel, PREVIEW, sprachumschalter(page, lang), mark, tel, book), m.fuss(rel, mark, tel, book, einwilligung_fusslink)
+        skip, richtung = m.SKIP, f' dir="{m.RICHTUNG}"' if getattr(m, "RICHTUNG", "ltr") != "ltr" else ""
+        locale = m.LOCALE
+    else:
+        kopf, fuss = header(page), footer()
+        skip, richtung, locale = "Zum Inhalt springen", "", "de_DE"
     html = f"""<!DOCTYPE html>
-<html lang="de">
+<html lang="{lang}"{richtung}>
 <head>
 <meta charset="utf-8">
 {base}{einwilligung_kopf()}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="{page.desc}">
+<meta name="description" content="{desc}">
 {robots}
 <link rel="canonical" href="{canonical}">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="de_DE">
+{_alternativen(page.path)}<meta property="og:type" content="website">
+<meta property="og:locale" content="{locale}">
 <meta property="og:site_name" content="UMI Stuttgart">
 <meta property="og:title" content="{title}">
-<meta property="og:description" content="{page.desc}">
+<meta property="og:description" content="{desc}">
 <link rel="icon" href="{rel('assets/img/favicon.svg')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{rel('assets/img/apple-touch-icon.png')}">
 <link rel="preload" href="{rel('assets/fonts/noto-sans-vf.woff2')}" as="font" type="font/woff2" crossorigin>
@@ -510,18 +575,18 @@ def render(page):
 {ld_html}
 </head>
 <body class="{page.line}{' home' if page.path == '' else ''}"{einw_seite}>
-<a class="skip" href="#inhalt">Zum Inhalt springen</a>
-{einwilligung_banner()}{header(page)}
+<a class="skip" href="#inhalt">{skip}</a>
+{banner}{kopf}
 <main id="inhalt">
 {body}
 </main>
-{footer()}
+{fuss}
 <script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
 </body>
 </html>
 """
     html = _geschuetzte_leerzeichen(html)
-    out = os.path.join(ROOT, page.path, "index.html") if page.path != "404" else os.path.join(ROOT, "404.html")
+    out = os.path.join(ROOT, ziel, "index.html") if page.path != "404" else os.path.join(ROOT, "404.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(html)
@@ -554,6 +619,8 @@ def extras(pages):
     # sitemap.xml
     urls = "".join(f"<url><loc>{C.DOMAIN}/{p.path + '/' if p.path else ''}</loc></url>\n"
                    for p in pages if p.path != "404" and p.path not in NOINDEX)
+    urls += "".join(f"<url><loc>{C.DOMAIN}/{z}/</loc></url>\n"
+                    for p in pages for z in _ALT.get(p.path, {}).values())
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
@@ -582,7 +649,9 @@ def extras(pages):
 
 def main():
     import seiten
+    import sprachen
     pages = seiten.PAGES
+    _ALT.update(sprachen.zuordnung())
     for p in pages:
         render(p)
     for o, n in C.WEITERLEITUNGEN:
@@ -591,6 +660,7 @@ def main():
     with open(os.path.join(ROOT, "assets/img/favicon.svg"), "w") as f:
         f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#F7F3ED"/>'
                 '<circle cx="52" cy="27" r="11" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg>')
+    sprachen.bericht()
     print(f"{len(pages)} Seiten erzeugt ({'LIVE' if LIVE else 'Vorschau, noindex'}).")
 
 

@@ -21,6 +21,14 @@ Neue, statische Website für [umi-stuttgart.de](https://umi-stuttgart.de): reine
 2. Im Hauptordner `python3 _quelle/build.py` ausführen (nur Python 3, keine weiteren Pakete).
 3. Änderungen committen.
 
+## Weitere Sprachen (Englisch unter `/en/`)
+
+- Die deutschen Seiten sind die Quelle. `_quelle/sprachen.py` erzeugt aus jeder übersetzten deutschen Seite die Sprachfassung, Layout, Bilder, Preise und Links bleiben dadurch gleich.
+- Texte: `_quelle/uebersetzung_en.txt` (Zeilenpaare `DE:` / `EN:`, Beträge als `{€}`). Seiten, Adressen, Titel, Menü und Fuß: `_quelle/sprache_en.py`.
+- Ändert sich ein deutscher Text, bleibt der Baustein auf Englisch deutsch und der Build meldet ihn. Liste: `python3 _quelle/build.py --fehlend en`.
+- Live erscheint eine Sprache erst, wenn sie in `config.SPRACHEN_LIVE` steht (nach Freigabe). In der Vorschau sind alle Sprachen sichtbar.
+- Neue Sprache: `sprache_xx.py` und `uebersetzung_xx.txt` nach dem Muster anlegen, in `sprachen.SPRACHEN` eintragen.
+
 ## Vorschau und Veröffentlichung
 
 - **Vorschau** (Standard): `python3 _quelle/build.py`. Jede Seite trägt `noindex`, `robots.txt` sperrt alle Suchmaschinen, oben steht ein Vorschau-Hinweis. So macht die Vorschau der alten Seite keine Konkurrenz.

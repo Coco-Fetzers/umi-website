@@ -97,6 +97,12 @@ CONSENT_MODUS = "basic"
 # mit der Einstellung in GA4 übereinstimmen (Verwaltung > Datenerfassung > Datenaufbewahrung: 2 oder 14 Monate).
 GA4_AUFBEWAHRUNG_MONATE = 14
 
+# ------------------------------------------------------------ Sprachen
+# Übersetzte Seiten (Englisch unter /en/, Texte in _quelle/uebersetzung_en.txt, Technik in sprachen.py).
+# In der Vorschau sind alle Sprachen sichtbar. Live (--live) erscheint eine Sprache erst, wenn sie hier steht,
+# also nach Freigabe durch CoCo, z. B. SPRACHEN_LIVE = ["en"].
+SPRACHEN_LIVE = []
+
 # ------------------------------------------------------------ Preise
 # None = Platzhalter "ab … €" auf der Website. Werte als Text eintragen,
 # z. B. "449 €" oder "ca. 1.900 €".
