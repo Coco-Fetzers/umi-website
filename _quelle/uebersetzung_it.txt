@@ -34,10 +34,10 @@ DE: Kosten
 IT: Costi
 
 DE: Kosten und Erstattung
-IT: Costi e rimborso (in tedesco)
+IT: Costi e rimborso
 
 DE: Mehr zu Kosten und Erstattung
-IT: Maggiori informazioni su costi e rimborso (in tedesco)
+IT: Maggiori informazioni su costi e rimborso
 
 DE: Fragen und Antworten
 IT: Domande e risposte
@@ -58,10 +58,10 @@ DE: Vital
 IT: =
 
 DE: Kompass
-IT: =
+IT: Compass
 
 DE: Kompass Plus
-IT: =
+IT: Compass Plus
 
 DE: Gespräch
 IT: Colloquio
@@ -85,7 +85,7 @@ DE: Check-in
 IT: =
 
 DE: Mehr erfahren →
-IT: Scopri di più (in tedesco) →
+IT: Scopri di più →
 
 DE: Vereinfachte Darstellung
 IT: Rappresentazione semplificata
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 IT: Chi si prende cura di Lei
 
 DE: Das ganze Team kennenlernen
-IT: Conosca tutto il team (in tedesco)
+IT: Conosca tutto il team
 
 DE: Alle im Team kennenlernen
-IT: Conosca tutto il team (in tedesco)
+IT: Conosca tutto il team
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il prezzo indicato è un importo previsto. Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 IT: UMI Stuttgart unisce una diagnostica approfondita a procedure altrimenti poco diffuse nella regione. Per persone con disturbi persistenti e per tutti coloro che vogliono restare in salute. Uniamo la diagnostica della medicina convenzionale alla medicina ambientale, all’aferesi e alla naturopatia.
 
 DE: Team kennenlernen
-IT: Conosca il team (in tedesco)
+IT: Conosca il team
 
 DE: Ich habe Beschwerden
 IT: Ho dei disturbi
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 IT: Un accertamento approfondito quando i valori sono normali ma Lei non si sente bene. Con aferesi, terapia del calore e naturopatia.
 
 DE: Ursachen finden →
-IT: Trovare le cause (in tedesco) →
+IT: Trovare le cause →
 
 DE: Ich will gesund bleiben
 IT: Voglio restare in salute
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 IT: Sempre stanchi, ma i valori sono normali?
 
 DE: Der Energie-Kompass schaut genauer hin.
-IT: L’Energie-Kompass guarda più da vicino.
+IT: L’Energy Compass guarda più da vicino.
 
 DE: Zum Energie-Kompass
-IT: All’Energie-Kompass (in tedesco)
+IT: All’Energy Compass
 
 DE: Umweltmedizin
 IT: Medicina ambientale
@@ -340,10 +340,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 IT: Le tossine ambientali come microplastiche, PFAS, pesticidi e metalli pesanti non dovrebbero trovarsi nel nostro corpo: sono sospettate di favorire molte malattie moderne della civiltà, come ad esempio molte malattie neurodegenerative.
 
 DE: Was die Studien zeigen
-IT: Cosa mostrano gli studi (in tedesco)
+IT: Cosa mostrano gli studi
 
 DE: Mehr zur Umweltmedizin
-IT: Maggiori informazioni sulla medicina ambientale (in tedesco)
+IT: Maggiori informazioni sulla medicina ambientale
 
 DE: Apherese in Stuttgart
 IT: Aferesi a Stoccarda
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 IT: Corridoio luminoso con quadri
 
 DE: Unsere Räume ansehen
-IT: Guardi i nostri locali (in tedesco)
+IT: Guardi i nostri locali
 
 DE: Ihr Besuch bei uns
 IT: La Sua visita
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 IT: L’importo è fisso; la persona che lo riceve sceglie la prestazione in seguito, insieme alla nostra dottoressa. Scelga semplicemente il motivo che preferisce.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-IT: Ingrandisci il buono «Kleine Gesundheitspause» {€}
+IT: Ingrandisci il buono «A Little Health Break» {€}
 
 DE: Ansehen
 IT: Vedi
 
 DE: Kleine Gesundheitspause
-IT: =
+IT: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 IT: Una pausa tutta per Lei e la Sua salute.
@@ -523,28 +523,28 @@ DE: {€} kaufen
 IT: Acquista {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-IT: Ingrandisci il buono «Zeit für deine Gesundheit» {€}
+IT: Ingrandisci il buono «Time for Your Health» {€}
 
 DE: Zeit für deine Gesundheit
-IT: =
+IT: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 IT: Tempo per guardare con calma alla propria salute.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-IT: Ingrandisci il buono «Gesundheit im Blick» {€}
+IT: Ingrandisci il buono «Health in Focus» {€}
 
 DE: Gesundheit im Blick
-IT: =
+IT: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 IT: Sapere a che punto si è e cosa si può fare da sé.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-IT: Ingrandisci il buono «Gesundheit nach Wunsch», importo libero da {€}
+IT: Ingrandisci il buono «Health as You Wish», importo libero da {€}
 
 DE: Gesundheit nach Wunsch
-IT: =
+IT: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 IT: Un importo interamente a Sua scelta.
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 IT: Un regalo al proprio io futuro.
 
 DE: Gutschein Atempause {€} groß ansehen
-IT: Ingrandisci il buono «Atempause» {€}
+IT: Ingrandisci il buono Breather {€}
 
 DE: Atempause
-IT: =
+IT: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-IT: Ingrandisci il buono «Fokus» {€}
+IT: Ingrandisci il buono «Focus» {€}
 
 DE: Fokus
-IT: =
+IT: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-IT: Ingrandisci il buono «Aufbruch», importo libero da {€}
+IT: Ingrandisci il buono «Kickstart», importo libero da {€}
 
 DE: Aufbruch
-IT: =
+IT: Kickstart
 
 DE: Gutschein ansehen
 IT: Vedi il buono
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 IT: un’infusione dal
 
 DE: Infusionsmenü
-IT: menu delle infusioni (in tedesco)
+IT: menu delle infusioni
 
 DE: oder ein Vorgespräch
 IT: o un colloquio preliminare
@@ -634,7 +634,7 @@ DE: mehrere
 IT: diverse
 
 DE: Infusionen
-IT: infusioni (in tedesco)
+IT: infusioni
 
 DE: oder einen kleinen
 IT: o un piccolo
@@ -649,19 +649,19 @@ DE: , eine
 IT: , un’
 
 DE: NAD+-Infusion
-IT: infusione di NAD+ (in tedesco)
+IT: infusione di NAD+
 
 DE: oder eine Sitzung
 IT: o una seduta di
 
 DE: Ganzkörperhyperthermie
-IT: ipertermia total body (in tedesco)
+IT: ipertermia total body
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 IT: qualsiasi importo da {€}, ad esempio come piccolo pensiero, come contributo o per programmi più ampi come il
 
 DE: NAD+-Kur
-IT: ciclo di NAD+ (in tedesco)
+IT: ciclo di NAD+
 
 DE: oder die
 IT: o l’
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 IT: Ogni buono ha un numero, un importo e una data di emissione. Valgono le nostre
 
 DE: Gutscheinbedingungen
-IT: condizioni dei buoni (in tedesco)
+IT: condizioni dei buoni
 
 DE: Drei Jahre gültig
 IT: Valido tre anni
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 IT: Ecco come utilizzarlo.
 
 DE: Gutschein einlösen
-IT: Utilizzare un buono (in tedesco)
+IT: Utilizzare un buono
 
 DE: Wofür kann man den Gutschein einlösen?
 IT: Per cosa si può utilizzare il buono?
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 IT: Sì, entro 14 giorni dall’acquisto senza indicarne i motivi. Il modo più semplice è tramite
 
 DE: Vertrag widerrufen
-IT: Recedere da un contratto (in tedesco)
+IT: Recedere da un contratto
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 IT: ; riceverà una conferma di ricezione. Rimborsiamo l’importo con lo stesso mezzo di pagamento.
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 IT: Vedi anche
 
 DE: Energie-Kompass
-IT: =
+IT: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 IT: In caso di stanchezza persistente senza un reperto chiaro.
 
 DE: Zum Energie-Kompass →
-IT: All’Energie-Kompass (in tedesco) →
+IT: All’Energy Compass →
 
 DE: UMI Kompass: Start, Plus und Vital
-IT: UMI Kompass: Start, Plus e Vital
+IT: UMI Compass: Start, Plus e Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 IT: Tre livelli progressivi: dal colloquio con misurazione al profilo di laboratorio completo.
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 IT: Livello 3
 
 DE: UMI Kompass Start
-IT: =
+IT: UMI Compass Start
 
 DE: UMI Kompass Plus
-IT: =
+IT: UMI Compass Plus
 
 DE: UMI Kompass Vital
-IT: =
+IT: UMI Compass Vital
 
 DE: ohne Labor
 IT: senza esami di laboratorio
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 IT: circa 50 parametri di laboratorio
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-IT: Check-up con l’UMI Kernprofil (profilo di base).
+IT: Check-up con l’UMI Core Profile (profilo di base).
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-IT: Check-up con l’UMI Vitalprofil.
+IT: Check-up con l’UMI Vital Profile.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-IT: (di cui laboratorio UMI Kernprofil ca. {€})
+IT: (di cui laboratorio UMI Core Profile ca. {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-IT: (di cui laboratorio UMI Vitalprofil ca. {€})
+IT: (di cui laboratorio UMI Vital Profile ca. {€})
 
 DE: Start
 IT: =
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 IT: Colloquio sui risultati (ca. 30 minuti)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-IT: UMI Kernprofil: emocromo, valori renali ed epatici, minerali, vitamina D, lipidi nel sangue, HbA1c, PCR ad alta sensibilità, ferritina
+IT: UMI Core Profile: emocromo, valori renali ed epatici, minerali, vitamina D, lipidi nel sangue, HbA1c, PCR ad alta sensibilità, ferritina
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-IT: UMI Vitalprofil in più: Lp(a), vitamine del gruppo B e acido folico, indice omega-3, oligoelementi, stress ossidativo, saturazione della transferrina
+IT: UMI Vital Profile in più: Lp(a), vitamine del gruppo B e acido folico, indice omega-3, oligoelementi, stress ossidativo, saturazione della transferrina
 
 DE: UMI Kernprofil
-IT: =
+IT: UMI Core Profile
 
 DE: Großes Blutbild
 IT: Emocromo completo con formula leucocitaria
@@ -1285,7 +1285,7 @@ DE: Ferritin
 IT: Ferritina
 
 DE: UMI Vitalprofil, zusätzlich
-IT: UMI Vitalprofil, in più
+IT: UMI Vital Profile, in più
 
 DE: Lipoprotein(a)
 IT: =
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 IT: Gli studi mostrano che questi valori sono significativamente più bassi subito dopo il trattamento. Se e come ciò influisca sui singoli disturbi non è ancora stato esaminato in grandi studi controllati.
 
 DE: Alle Studien mit Quellen und Grenzen
-IT: Tutti gli studi con fonti e limiti (in tedesco)
+IT: Tutti gli studi con fonti e limiti
 
 DE: Eluat-Analyse
 IT: Analisi dell’eluato
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 IT: Prenota una consulenza longevità
 
 DE: Alle Preise
-IT: Tutti i prezzi (in tedesco)
+IT: Tutti i prezzi
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 IT: Donna in piedi nella natura con le braccia aperte
@@ -2083,13 +2083,13 @@ DE: Supplements?
 IT: Integratori?
 
 DE: Nährstoff-Kompass
-IT: =
+IT: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 IT: Cosa Le manca, cosa assume già e cosa ha senso. Con un piano scritto.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-IT: (di cui laboratorio UMI Fokus Mikronährstoffe ca. {€})
+IT: (di cui laboratorio UMI Focus Micronutrients ca. {€})
 
 DE: Immer müde?
 IT: Sempre stanchi?
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 IT: Se si sente costantemente esausto, il nostro team medico guarda più da vicino.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-IT: (di cui laboratorio UMI Fokus Energie ca. {€})
+IT: (di cui laboratorio UMI Focus Energy ca. {€})
 
 DE: Start hier
 IT: Inizia qui
 
 DE: Longevity Kompass
-IT: =
+IT: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-IT: Consulenza longevità, esami con l’UMI Zellprofil (circa 45 valori: energia cellulare, protezione cellulare, infiammazione silente), misurazione del SNA, ecografia e valutazione con piano personale.
+IT: Consulenza longevità, esami con l’UMI Cell Profile (circa 45 valori: energia cellulare, protezione cellulare, infiammazione silente), misurazione del SNA, ecografia e valutazione con piano personale.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-IT: (di cui laboratorio UMI Zellprofil ca. {€})
+IT: (di cui laboratorio UMI Cell Profile ca. {€})
 
 DE: Mehr messen
 IT: Misurare di più
 
 DE: Longevity Kompass Plus
-IT: =
+IT: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-IT: Il check-up con l’UMI Zellprofil Plus: in più i metalli pesanti.
+IT: Il check-up con l’UMI Cell Profile Plus: in più i metalli pesanti.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-IT: (di cui laboratorio UMI Zellprofil Plus ca. {€})
+IT: (di cui laboratorio UMI Cell Profile Plus ca. {€})
 
 DE: Auftanken
 IT: Ricaricarsi
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 IT: Check-up · Misurare
 
 DE: Longevity Kompass: messen, wo du stehst
-IT: Longevity Kompass: misurare a che punto è
+IT: Longevity Compass: misurare a che punto è
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 IT: Due livelli di misurazione: a che punto è, e di cosa ha bisogno il Suo corpo? Con profilo di laboratorio, ecografia e colloquio dettagliato sui risultati.
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 IT: circa 45 parametri di laboratorio
 
 DE: Longevity-Check mit UMI Zellprofil.
-IT: Check-up longevità con l’UMI Zellprofil.
+IT: Check-up longevità con l’UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 IT: circa 45 parametri di laboratorio + metalli pesanti
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-IT: Check-up longevità con l’UMI Zellprofil Plus.
+IT: Check-up longevità con l’UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 IT: Ecografia dell’addome superiore (fegato, cistifellea, pancreas, reni)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-IT: UMI Zellprofil: profilo di base più energia cellulare, protezione cellulare, infiammazione silente, indice HOMA
+IT: UMI Cell Profile: profilo di base più energia cellulare, protezione cellulare, infiammazione silente, indice HOMA
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-IT: Metalli pesanti (UMI Zellprofil Plus)
+IT: Metalli pesanti (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-IT: Con il Longevity Kompass Plus è possibile, su richiesta e con supplemento, un controllo dopo 6 mesi.
+IT: Con il Longevity Compass Plus è possibile, su richiesta e con supplemento, un controllo dopo 6 mesi.
 
 DE: UMI Zellprofil
-IT: =
+IT: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-IT: tutti i valori dell’UMI Kernprofil
+IT: tutti i valori dell’UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 IT: Indice HOMA (insulino-resistenza)
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 IT: Perossidazione lipidica e LDL ossidate
 
 DE: UMI Zellprofil Plus, zusätzlich
-IT: UMI Zellprofil Plus, in più
+IT: UMI Cell Profile Plus, in più
 
 DE: Schwermetalle
 IT: Metalli pesanti
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 IT: Pacchetti di trattamento longevità
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-IT: Entrambi i pacchetti iniziano con il Longevity Kompass Plus e uniscono la misurazione a trattamenti mirati. Ogni prezzo vale per l’intero pacchetto.
+IT: Entrambi i pacchetti iniziano con il Longevity Compass Plus e uniscono la misurazione a trattamenti mirati. Ogni prezzo vale per l’intero pacchetto.
 
 DE: Behandlungspaket
 IT: Pacchetto di trattamento
 
 DE: Longevity Aufbruch
-IT: =
+IT: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 IT: Diagnostica approfondita più un’infusione e due sedute di ipertermia.
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 IT: Un anno di accompagnamento medico con diagnostica approfondita e diverse terapie.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-IT: (di cui laboratorio UMI Zellprofil Plus 2× ca. {€})
+IT: (di cui laboratorio UMI Cell Profile Plus 2× ca. {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-IT: Longevity Kompass Plus (colloquio, analisi del SNA, ecografia,
+IT: Longevity Compass Plus (colloquio, analisi del SNA, ecografia,
 
 DE: UMI Zellprofil Plus
-IT: =
+IT: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 IT: con metalli pesanti, colloquio sui risultati)
@@ -2275,31 +2275,31 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 IT: Conoscere le piante medicinali e usarle in sicurezza, con la nostra Phytopraktikerin (consulente in fitoterapia). Anche in menopausa.
 
 DE: › Longevity Kompass
-IT: › Longevity Kompass
+IT: › Longevity Compass
 
 DE: Paket · UMI Longevity
 IT: Pacchetto · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-IT: Longevity Kompass: il Suo check-up longevità a Stoccarda
+IT: Longevity Compass: il Suo check-up longevità a Stoccarda
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-IT: Sapere a che punto è. Il Longevity Kompass misura ciò che conta per invecchiare in salute: infiammazione, glicemia, lipidi nel sangue, micronutrienti e il Suo sistema nervoso. Poi riceve un piano personale.
+IT: Sapere a che punto è. Il Longevity Compass misura ciò che conta per invecchiare in salute: infiammazione, glicemia, lipidi nel sangue, micronutrienti e il Suo sistema nervoso. Poi riceve un piano personale.
 
 DE: Entspannte Frau auf dem Sofa
 IT: Donna rilassata su un divano
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-IT: Questi parametri fanno parte del Longevity Kompass (UMI Zellprofil)
+IT: Questi parametri fanno parte del Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
-IT: Tutti i profili di laboratorio UMI (in tedesco)
+IT: Tutti i profili di laboratorio UMI
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-IT: =
+IT: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-IT: In più i metalli pesanti, con controllo dopo 6 mesi su richiesta e con supplemento. Prezzo ca. {€} (di cui laboratorio UMI Zellprofil Plus ca. {€}).
+IT: In più i metalli pesanti, con controllo dopo 6 mesi su richiesta e con supplemento. Prezzo ca. {€} (di cui laboratorio UMI Cell Profile Plus ca. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 IT: Accompagnare la menopausa con il sapere delle piante.
@@ -2308,7 +2308,7 @@ DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten
 IT: Vampate di calore, notti agitate, umore altalenante: molte donne vogliono sapere cosa possono fare da sé in questo periodo. Durante la formazione come Phytopraktikerin (consulente in fitoterapia), Evelyn Gentsch ha approfondito le piante in menopausa. Spiega quali piante vengono usate tradizionalmente, cosa se ne sa e a cosa fare attenzione per qualità e interazioni.
 
 DE: Zur Beratung Pflanzenwissen
-IT: Alla consulenza sul sapere delle piante (in tedesco)
+IT: Alla consulenza sul sapere delle piante
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 IT: Studio medico presso UMI Stuttgart
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 IT: Ferritina (riserve di ferro)
 
 DE: Alle UMI Laborprofile →
-IT: Tutti i profili di laboratorio UMI (in tedesco) →
+IT: Tutti i profili di laboratorio UMI →
 
 DE: Nervensystem-Messung (VNS)
 IT: Misurazione del sistema nervoso (SNA)
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 IT: Meno adatto se …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-IT: ha disturbi acuti; in tal caso è meglio l’Energie-Kompass o una prima visita in UMI Medicina
+IT: ha disturbi acuti; in tal caso è meglio l’Energy Compass o una prima visita in UMI Medicina
 
 DE: du nur einzelne Werte ohne Gespräch willst
 IT: desidera solo singoli valori senza colloquio
@@ -2410,4 +2410,4 @@ DE: Nach dem Check: gezielt auftanken.
 IT: Dopo il check-up: ricaricarsi in modo mirato.
 
 DE: Zur NAD+-Kur
-IT: Al ciclo di NAD+ (in tedesco)
+IT: Al ciclo di NAD+

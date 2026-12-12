@@ -34,10 +34,10 @@ DE: Kosten
 AR: التكاليف
 
 DE: Kosten und Erstattung
-AR: التكاليف والتعويض (بالألمانية)
+AR: التكاليف والتعويض
 
 DE: Mehr zu Kosten und Erstattung
-AR: المزيد عن التكاليف والتعويض (بالألمانية)
+AR: المزيد عن التكاليف والتعويض
 
 DE: Fragen und Antworten
 AR: أسئلة وأجوبة
@@ -58,10 +58,10 @@ DE: Vital
 AR: =
 
 DE: Kompass
-AR: =
+AR: Compass
 
 DE: Kompass Plus
-AR: =
+AR: Compass Plus
 
 DE: Gespräch
 AR: الاستشارة
@@ -85,7 +85,7 @@ DE: Check-in
 AR: متابعة
 
 DE: Mehr erfahren →
-AR: لمعرفة المزيد (بالألمانية) ←
+AR: لمعرفة المزيد ←
 
 DE: Vereinfachte Darstellung
 AR: رسم مبسّط
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 AR: من يعتني بكم
 
 DE: Das ganze Team kennenlernen
-AR: تعرّفوا على الفريق كاملًا (بالألمانية)
+AR: تعرّفوا على الفريق كاملًا
 
 DE: Alle im Team kennenlernen
-AR: تعرّفوا على الفريق كاملًا (بالألمانية)
+AR: تعرّفوا على الفريق كاملًا
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 AR: تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 AR: يجمع UMI Stuttgart بين التشخيص الشامل وإجراءات نادرًا ما تتوفر في مكان آخر في المنطقة. للأشخاص الذين يعانون من شكاوى مستمرة، ولكل من يريد أن يبقى بصحة جيدة. نجمع بين تشخيص الطب التقليدي والطب البيئي والفصادة والعلاج الطبيعي.
 
 DE: Team kennenlernen
-AR: تعرّفوا على الفريق (بالألمانية)
+AR: تعرّفوا على الفريق
 
 DE: Ich habe Beschwerden
 AR: أعاني من شكاوى صحية
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 AR: فحص شامل عندما تكون نتائجكم طبيعية ومع ذلك لا تشعرون بأنكم بخير. مع الفصادة والعلاج بالحرارة والعلاج الطبيعي.
 
 DE: Ursachen finden →
-AR: العثور على الأسباب (بالألمانية) ←
+AR: العثور على الأسباب ←
 
 DE: Ich will gesund bleiben
 AR: أريد أن أبقى بصحة جيدة
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 AR: متعبون دائمًا، لكن النتائج طبيعية؟
 
 DE: Der Energie-Kompass schaut genauer hin.
-AR: يلقي Energie-Kompass نظرة أدق.
+AR: يلقي Energy Compass نظرة أدق.
 
 DE: Zum Energie-Kompass
-AR: إلى Energie-Kompass (بالألمانية)
+AR: إلى Energy Compass
 
 DE: Umweltmedizin
 AR: الطب البيئي
@@ -340,10 +340,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 AR: السموم البيئية مثل الجسيمات البلاستيكية الدقيقة وPFAS والمبيدات والمعادن الثقيلة لا مكان لها في أجسامنا: إذ يُشتبه في أنها تساهم في كثير من أمراض الحضارة الحديثة، مثل كثير من الأمراض التنكسية العصبية.
 
 DE: Was die Studien zeigen
-AR: ما تُظهره الدراسات (بالألمانية)
+AR: ما تُظهره الدراسات
 
 DE: Mehr zur Umweltmedizin
-AR: المزيد عن الطب البيئي (بالألمانية)
+AR: المزيد عن الطب البيئي
 
 DE: Apherese in Stuttgart
 AR: الفصادة في شتوتغارت
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 AR: ممر مضيء مع لوحات
 
 DE: Unsere Räume ansehen
-AR: شاهدوا مرافقنا (بالألمانية)
+AR: شاهدوا مرافقنا
 
 DE: Ihr Besuch bei uns
 AR: زيارتكم
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 AR: المبلغ ثابت؛ ويختار متلقّي القسيمة الخدمة لاحقًا مع طبيبتنا. اختاروا ببساطة التصميم الذي يعجبكم أكثر.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-AR: عرض قسيمة «Kleine Gesundheitspause» {€} بحجم كبير
+AR: عرض قسيمة «A Little Health Break» {€} بحجم كبير
 
 DE: Ansehen
 AR: عرض
 
 DE: Kleine Gesundheitspause
-AR: =
+AR: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 AR: استراحة لكم ولصحتكم وحدكم.
@@ -523,28 +523,28 @@ DE: {€} kaufen
 AR: شراء {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-AR: عرض قسيمة «Zeit für deine Gesundheit» {€} بحجم كبير
+AR: عرض قسيمة «Time for Your Health» {€} بحجم كبير
 
 DE: Zeit für deine Gesundheit
-AR: =
+AR: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 AR: وقت للنظر إلى صحتكم بهدوء.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-AR: عرض قسيمة «Gesundheit im Blick» {€} بحجم كبير
+AR: عرض قسيمة «Health in Focus» {€} بحجم كبير
 
 DE: Gesundheit im Blick
-AR: =
+AR: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 AR: أن تعرفوا أين تقفون وما الذي يمكنكم فعله بأنفسكم.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-AR: عرض قسيمة «Gesundheit nach Wunsch» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
+AR: عرض قسيمة «Health as You Wish» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
 
 DE: Gesundheit nach Wunsch
-AR: =
+AR: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 AR: مبلغ من اختياركم بالكامل.
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 AR: هدية لأنفسكم في المستقبل.
 
 DE: Gutschein Atempause {€} groß ansehen
-AR: عرض قسيمة «Atempause» {€} بحجم كبير
+AR: عرض قسيمة Breather {€} بحجم كبير
 
 DE: Atempause
-AR: =
+AR: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-AR: عرض قسيمة «Fokus» {€} بحجم كبير
+AR: عرض قسيمة «Focus» {€} بحجم كبير
 
 DE: Fokus
-AR: =
+AR: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-AR: عرض قسيمة «Aufbruch» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
+AR: عرض قسيمة «Kickstart» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
 
 DE: Aufbruch
-AR: =
+AR: Kickstart
 
 DE: Gutschein ansehen
 AR: عرض القسيمة
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 AR: تسريب وريدي من
 
 DE: Infusionsmenü
-AR: قائمة التسريبات الوريدية (بالألمانية)
+AR: قائمة التسريبات الوريدية
 
 DE: oder ein Vorgespräch
 AR: أو استشارة تمهيدية
@@ -634,7 +634,7 @@ DE: mehrere
 AR: عدة
 
 DE: Infusionen
-AR: تسريبات وريدية (بالألمانية)
+AR: تسريبات وريدية
 
 DE: oder einen kleinen
 AR: أو
@@ -649,19 +649,19 @@ DE: , eine
 AR: ، أو
 
 DE: NAD+-Infusion
-AR: تسريب NAD+ (بالألمانية)
+AR: تسريب NAD+
 
 DE: oder eine Sitzung
 AR: أو جلسة
 
 DE: Ganzkörperhyperthermie
-AR: فرط الحرارة لكامل الجسم (بالألمانية)
+AR: فرط الحرارة لكامل الجسم
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 AR: أي مبلغ ابتداءً من {€}، مثلًا كلفتة صغيرة أو كمساهمة أو لبرامج أكبر مثل
 
 DE: NAD+-Kur
-AR: كورس NAD+ (بالألمانية)
+AR: كورس NAD+
 
 DE: oder die
 AR: أو
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 AR: لكل قسيمة رقم وقيمة وتاريخ إصدار. تسري
 
 DE: Gutscheinbedingungen
-AR: شروط القسائم لدينا (بالألمانية)
+AR: شروط القسائم لدينا
 
 DE: Drei Jahre gültig
 AR: صالحة لثلاث سنوات
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 AR: إليكم طريقة استخدامها.
 
 DE: Gutschein einlösen
-AR: استخدام قسيمة (بالألمانية)
+AR: استخدام قسيمة
 
 DE: Wofür kann man den Gutschein einlösen?
 AR: فيمَ يمكن استخدام القسيمة؟
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 AR: نعم، خلال 14 يومًا من الشراء ودون ذكر أسباب. الطريقة الأسهل عبر
 
 DE: Vertrag widerrufen
-AR: إلغاء عقد (بالألمانية)
+AR: إلغاء عقد
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 AR: ، وستتلقون تأكيدًا بالاستلام. نعيد المبلغ بوسيلة الدفع نفسها.
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 AR: مواضيع ذات صلة
 
 DE: Energie-Kompass
-AR: =
+AR: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 AR: عند الإرهاق المستمر دون نتيجة واضحة.
 
 DE: Zum Energie-Kompass →
-AR: إلى Energie-Kompass (بالألمانية) ←
+AR: إلى Energy Compass ←
 
 DE: UMI Kompass: Start, Plus und Vital
-AR: UMI Kompass: Start وPlus وVital
+AR: UMI Compass: Start وPlus وVital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 AR: ثلاث مراحل متتالية: من الاستشارة مع القياس إلى الملف المخبري الشامل.
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 AR: المرحلة 3
 
 DE: UMI Kompass Start
-AR: =
+AR: UMI Compass Start
 
 DE: UMI Kompass Plus
-AR: =
+AR: UMI Compass Plus
 
 DE: UMI Kompass Vital
-AR: =
+AR: UMI Compass Vital
 
 DE: ohne Labor
 AR: دون تحاليل مخبرية
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 AR: نحو 50 قيمة مخبرية
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-AR: فحص صحي مع UMI Kernprofil (الملف الأساسي).
+AR: فحص صحي مع UMI Core Profile (الملف الأساسي).
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-AR: فحص صحي مع UMI Vitalprofil.
+AR: فحص صحي مع UMI Vital Profile.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-AR: (يشمل مختبر UMI Kernprofil بنحو {€})
+AR: (يشمل مختبر UMI Core Profile بنحو {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-AR: (يشمل مختبر UMI Vitalprofil بنحو {€})
+AR: (يشمل مختبر UMI Vital Profile بنحو {€})
 
 DE: Start
 AR: =
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 AR: استشارة النتائج (نحو 30 دقيقة)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-AR: UMI Kernprofil: تعداد الدم، وقيم الكلى والكبد، والمعادن، وفيتامين د، ودهون الدم، وHbA1c، وhs-CRP، والفيريتين
+AR: UMI Core Profile: تعداد الدم، وقيم الكلى والكبد، والمعادن، وفيتامين د، ودهون الدم، وHbA1c، وhs-CRP، والفيريتين
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-AR: UMI Vitalprofil إضافةً إلى ذلك: Lp(a)، وفيتامينات B وحمض الفوليك، ومؤشر أوميغا 3، والعناصر النادرة، والإجهاد التأكسدي، وتشبّع الترانسفيرين
+AR: UMI Vital Profile إضافةً إلى ذلك: Lp(a)، وفيتامينات B وحمض الفوليك، ومؤشر أوميغا 3، والعناصر النادرة، والإجهاد التأكسدي، وتشبّع الترانسفيرين
 
 DE: UMI Kernprofil
-AR: =
+AR: UMI Core Profile
 
 DE: Großes Blutbild
 AR: تعداد دم كامل مع الصيغة التفريقية
@@ -1285,7 +1285,7 @@ DE: Ferritin
 AR: الفيريتين
 
 DE: UMI Vitalprofil, zusätzlich
-AR: UMI Vitalprofil، إضافةً إلى ذلك
+AR: UMI Vital Profile، إضافةً إلى ذلك
 
 DE: Lipoprotein(a)
 AR: البروتين الدهني (a)
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 AR: تُظهر الدراسات أن هذه القيم تكون أقل بشكل ملحوظ مباشرة بعد العلاج. أما ما إذا كان ذلك يؤثر في الشكاوى الفردية وكيف، فلم يُدرس بعدُ في دراسات كبيرة مضبوطة.
 
 DE: Alle Studien mit Quellen und Grenzen
-AR: جميع الدراسات مع المصادر والقيود (بالألمانية)
+AR: جميع الدراسات مع المصادر والقيود
 
 DE: Eluat-Analyse
 AR: تحليل الإيلوات
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 AR: حجز استشارة طول العمر
 
 DE: Alle Preise
-AR: جميع الأسعار (بالألمانية)
+AR: جميع الأسعار
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 AR: امرأة تقف في الطبيعة فاتحة ذراعيها
@@ -2083,13 +2083,13 @@ DE: Supplements?
 AR: مكمّلات غذائية؟
 
 DE: Nährstoff-Kompass
-AR: =
+AR: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 AR: ما ينقصكم، وما تتناولونه بالفعل، وما المفيد منه. مع خطة مكتوبة.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-AR: (يشمل مختبر UMI Fokus Mikronährstoffe بنحو {€})
+AR: (يشمل مختبر UMI Focus Micronutrients بنحو {€})
 
 DE: Immer müde?
 AR: متعبون دائمًا؟
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 AR: إذا كنتم تشعرون بالإرهاق باستمرار، يلقي فريقنا الطبي نظرة أدق.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-AR: (يشمل مختبر UMI Fokus Energie بنحو {€})
+AR: (يشمل مختبر UMI Focus Energy بنحو {€})
 
 DE: Start hier
 AR: ابدأوا من هنا
 
 DE: Longevity Kompass
-AR: =
+AR: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-AR: استشارة طول العمر، وتحاليل مخبرية مع UMI Zellprofil (نحو 45 قيمة: طاقة الخلايا وحماية الخلايا والالتهاب الصامت)، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتقييم مع خطة شخصية.
+AR: استشارة طول العمر، وتحاليل مخبرية مع UMI Cell Profile (نحو 45 قيمة: طاقة الخلايا وحماية الخلايا والالتهاب الصامت)، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتقييم مع خطة شخصية.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-AR: (يشمل مختبر UMI Zellprofil بنحو {€})
+AR: (يشمل مختبر UMI Cell Profile بنحو {€})
 
 DE: Mehr messen
 AR: قياس أكثر
 
 DE: Longevity Kompass Plus
-AR: =
+AR: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-AR: الفحص مع UMI Zellprofil Plus: إضافةً إلى المعادن الثقيلة.
+AR: الفحص مع UMI Cell Profile Plus: إضافةً إلى المعادن الثقيلة.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-AR: (يشمل مختبر UMI Zellprofil Plus بنحو {€})
+AR: (يشمل مختبر UMI Cell Profile Plus بنحو {€})
 
 DE: Auftanken
 AR: استعادة الطاقة
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 AR: فحص · القياس
 
 DE: Longevity Kompass: messen, wo du stehst
-AR: Longevity Kompass: قيسوا أين تقفون
+AR: Longevity Compass: قيسوا أين تقفون
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 AR: مرحلتان للقياس: أين تقفون، وما الذي يحتاجه جسمكم؟ مع ملف مخبري وتصوير بالموجات فوق الصوتية واستشارة نتائج مفصّلة.
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 AR: نحو 45 قيمة مخبرية
 
 DE: Longevity-Check mit UMI Zellprofil.
-AR: فحص طول العمر مع UMI Zellprofil.
+AR: فحص طول العمر مع UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 AR: نحو 45 قيمة مخبرية + المعادن الثقيلة
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-AR: فحص طول العمر مع UMI Zellprofil Plus.
+AR: فحص طول العمر مع UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 AR: تصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-AR: UMI Zellprofil: الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA
+AR: UMI Cell Profile: الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-AR: المعادن الثقيلة (UMI Zellprofil Plus)
+AR: المعادن الثقيلة (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-AR: مع Longevity Kompass Plus يمكن عند الطلب ومقابل رسوم إضافية إجراء فحص متابعة بعد 6 أشهر.
+AR: مع Longevity Compass Plus يمكن عند الطلب ومقابل رسوم إضافية إجراء فحص متابعة بعد 6 أشهر.
 
 DE: UMI Zellprofil
-AR: =
+AR: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-AR: جميع قيم UMI Kernprofil
+AR: جميع قيم UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 AR: مؤشر HOMA (مقاومة الإنسولين)
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 AR: أكسدة الدهون الفوقية وLDL المؤكسد
 
 DE: UMI Zellprofil Plus, zusätzlich
-AR: UMI Zellprofil Plus، إضافةً إلى ذلك
+AR: UMI Cell Profile Plus، إضافةً إلى ذلك
 
 DE: Schwermetalle
 AR: المعادن الثقيلة
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 AR: باقات علاج طول العمر
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-AR: تبدأ الباقتان بـ Longevity Kompass Plus وتجمعان بين القياس والعلاجات الهادفة. كل سعر يشمل الباقة بأكملها.
+AR: تبدأ الباقتان بـ Longevity Compass Plus وتجمعان بين القياس والعلاجات الهادفة. كل سعر يشمل الباقة بأكملها.
 
 DE: Behandlungspaket
 AR: باقة علاج
 
 DE: Longevity Aufbruch
-AR: =
+AR: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 AR: تشخيص شامل إضافةً إلى تسريب وريدي وجلستي فرط حرارة.
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 AR: عام من المتابعة الطبية مع تشخيص شامل وعلاجات متنوعة.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-AR: (يشمل مختبر UMI Zellprofil Plus مرتين بنحو {€})
+AR: (يشمل مختبر UMI Cell Profile Plus مرتين بنحو {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-AR: Longevity Kompass Plus (استشارة، تحليل الجهاز العصبي اللاإرادي، تصوير بالموجات فوق الصوتية،
+AR: Longevity Compass Plus (استشارة، تحليل الجهاز العصبي اللاإرادي، تصوير بالموجات فوق الصوتية،
 
 DE: UMI Zellprofil Plus
-AR: =
+AR: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 AR: مع المعادن الثقيلة، استشارة النتائج)
@@ -2275,31 +2275,31 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 AR: فهم النباتات الطبية واستخدامها بأمان، مع Phytopraktikerin لدينا (مستشارة في طب الأعشاب). وكذلك في سن اليأس.
 
 DE: › Longevity Kompass
-AR: › Longevity Kompass
+AR: › Longevity Compass
 
 DE: Paket · UMI Longevity
 AR: باقة · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-AR: Longevity Kompass: فحص طول العمر الخاص بكم في شتوتغارت
+AR: Longevity Compass: فحص طول العمر الخاص بكم في شتوتغارت
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-AR: اعرفوا أين تقفون. يقيس Longevity Kompass ما يهمّ للتقدم في العمر بصحة: الالتهاب وسكر الدم ودهون الدم والعناصر الغذائية الدقيقة وجهازكم العصبي. بعد ذلك تحصلون على خطة شخصية.
+AR: اعرفوا أين تقفون. يقيس Longevity Compass ما يهمّ للتقدم في العمر بصحة: الالتهاب وسكر الدم ودهون الدم والعناصر الغذائية الدقيقة وجهازكم العصبي. بعد ذلك تحصلون على خطة شخصية.
 
 DE: Entspannte Frau auf dem Sofa
 AR: امرأة مسترخية على أريكة
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-AR: هذه القيم المخبرية جزء من Longevity Kompass (UMI Zellprofil)
+AR: هذه القيم المخبرية جزء من Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
-AR: جميع الملفات المخبرية لدى UMI (بالألمانية)
+AR: جميع الملفات المخبرية لدى UMI
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-AR: =
+AR: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-AR: إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو {€} (يشمل مختبر UMI Zellprofil Plus بنحو {€}).
+AR: إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو {€} (يشمل مختبر UMI Cell Profile Plus بنحو {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 AR: مرافقة سن اليأس بمعرفة النباتات.
@@ -2308,7 +2308,7 @@ DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten
 AR: هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.
 
 DE: Zur Beratung Pflanzenwissen
-AR: إلى استشارة معرفة النباتات (بالألمانية)
+AR: إلى استشارة معرفة النباتات
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 AR: غرفة الاستشارة في UMI Stuttgart
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 AR: الفيريتين (مخزون الحديد)
 
 DE: Alle UMI Laborprofile →
-AR: جميع الملفات المخبرية لدى UMI (بالألمانية) ←
+AR: جميع الملفات المخبرية لدى UMI ←
 
 DE: Nervensystem-Messung (VNS)
 AR: قياس الجهاز العصبي (اللاإرادي)
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 AR: أقل ملاءمة إذا …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-AR: كانت لديكم شكاوى حادة؛ عندها يكون Energie-Kompass أو استشارة أولى في UMI الطب أنسب
+AR: كانت لديكم شكاوى حادة؛ عندها يكون Energy Compass أو استشارة أولى في UMI الطب أنسب
 
 DE: du nur einzelne Werte ohne Gespräch willst
 AR: كنتم تريدون قيمًا منفردة فقط دون استشارة
@@ -2410,4 +2410,4 @@ DE: Nach dem Check: gezielt auftanken.
 AR: بعد الفحص: استعادة الطاقة بشكل هادف.
 
 DE: Zur NAD+-Kur
-AR: إلى كورس NAD+ (بالألمانية)
+AR: إلى كورس NAD+

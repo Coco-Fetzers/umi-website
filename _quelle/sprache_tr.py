@@ -14,10 +14,10 @@ TITEL = {
          "UMI Stuttgart’ta H.E.L.P. aferezi: endikasyon dışı kullanım yalnızca hekim değerlendirmesinden sonra. İşleyiş, süreç ve tahmini maliyetler."),
     "longevity": ("Stuttgart’ta Hekim Gözetiminde Longevity · UMI Longevity",
          "Stuttgart’ta UMI Longevity: ölçmek, anlamak, harekete geçmek. Tıbbi check-up’lar, laboratuvar profilleri, infüzyonlar ve paketler, vaat olmadan."),
-    "longevity/check": ("Longevity Kompass: Stuttgart’ta Longevity Check-up · UMI Longevity",
-         "UMI Stuttgart’ta Longevity Kompass: laboratuvar profili, ölçümler ve kişisel plan içeren tıbbi longevity check-up’ı."),
+    "longevity/check": ("Longevity Compass: Stuttgart’ta Longevity Check-up · UMI Longevity",
+         "UMI Stuttgart’ta Longevity Compass: laboratuvar profili, ölçümler ve kişisel plan içeren tıbbi longevity check-up’ı."),
     "internistische-sprechstunde": ("Stuttgart’ta İç Hastalıkları ve Check-up · UMI Tıp",
-         "Stuttgart-Vaihingen’de laboratuvar, istirahat EKG’si ve üst karın ultrasonu ile kapsamlı dahiliye muayenesi. UMI Kompass Start, Plus ve Vital check-up’ları."),
+         "Stuttgart-Vaihingen’de laboratuvar, istirahat EKG’si ve üst karın ultrasonu ile kapsamlı dahiliye muayenesi. UMI Compass Start, Plus ve Vital check-up’ları."),
     "gutscheine": ("Sağlık Hediye Çekleri Stuttgart · UMI",
          "UMI Stuttgart hediye çekleri 50 €’dan başlayan fiyatlarla, tüm hizmetlerde geçerli, üç yıl geçerlilik. E-posta ile PDF olarak gönderilir."),
     "terminvereinbarung": ("Randevu ve İletişim · UMI Stuttgart",
@@ -38,7 +38,7 @@ UI = dict(
     land="Almanya", internal="İç hastalıkları ve check-up", overview="Genel bakış", practice="Muayenehane",
     reviews="Google yorumları", hours_label="Çalışma saatleri", hours="Pazartesi–Cuma, 08:30–16:30",
     legal="Künye", privacy="Gizlilik", cookie="Çerez ayarları",
-    voucher_terms="Hediye çeki koşulları (Almanca)", cancel="Sözleşmeden cayma",
+    voucher_terms="Hediye çeki koşulları", cancel="Sözleşmeden cayma", kompass="Longevity Compass",
 )
 
 B.einrichten(

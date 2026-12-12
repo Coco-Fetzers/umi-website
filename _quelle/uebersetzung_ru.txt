@@ -34,10 +34,10 @@ DE: Kosten
 RU: Стоимость
 
 DE: Kosten und Erstattung
-RU: Стоимость и возмещение (на немецком)
+RU: Стоимость и возмещение
 
 DE: Mehr zu Kosten und Erstattung
-RU: Подробнее о стоимости и возмещении (на немецком)
+RU: Подробнее о стоимости и возмещении
 
 DE: Fragen und Antworten
 RU: Вопросы и ответы
@@ -58,10 +58,10 @@ DE: Vital
 RU: =
 
 DE: Kompass
-RU: =
+RU: Compass
 
 DE: Kompass Plus
-RU: =
+RU: Compass Plus
 
 DE: Gespräch
 RU: Консультация
@@ -85,7 +85,7 @@ DE: Check-in
 RU: Контроль
 
 DE: Mehr erfahren →
-RU: Подробнее (на немецком) →
+RU: Подробнее →
 
 DE: Vereinfachte Darstellung
 RU: Упрощённая схема
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 RU: Кто о Вас заботится
 
 DE: Das ganze Team kennenlernen
-RU: Познакомиться со всей командой (на немецком)
+RU: Познакомиться со всей командой
 
 DE: Alle im Team kennenlernen
-RU: Познакомиться со всей командой (на немецком)
+RU: Познакомиться со всей командой
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 RU: UMI Stuttgart сочетает тщательную диагностику с методами, которые в регионе почти нигде больше не предлагаются. Для людей с длительными жалобами и для всех, кто хочет оставаться здоровым. Мы сочетаем диагностику классической медицины с экологической медициной, аферезом и натуропатией.
 
 DE: Team kennenlernen
-RU: Познакомиться с командой (на немецком)
+RU: Познакомиться с командой
 
 DE: Ich habe Beschwerden
 RU: У меня есть жалобы
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 RU: Тщательное обследование, когда показатели в норме, а Вы всё равно чувствуете себя плохо. С аферезом, тепловой терапией и натуропатией.
 
 DE: Ursachen finden →
-RU: Найти причины (на немецком) →
+RU: Найти причины →
 
 DE: Ich will gesund bleiben
 RU: Я хочу оставаться здоровым
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 RU: Постоянная усталость, а показатели в норме?
 
 DE: Der Energie-Kompass schaut genauer hin.
-RU: Energie-Kompass присмотрится внимательнее.
+RU: Energy Compass присмотрится внимательнее.
 
 DE: Zum Energie-Kompass
-RU: К Energie-Kompass (на немецком)
+RU: К Energy Compass
 
 DE: Umweltmedizin
 RU: Экологическая медицина
@@ -340,10 +340,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 RU: Токсинам окружающей среды, таким как микропластик, PFAS, пестициды и тяжёлые металлы, не место в нашем организме: их подозревают в том, что они способствуют многим современным болезням цивилизации, например многим нейродегенеративным заболеваниям.
 
 DE: Was die Studien zeigen
-RU: Что показывают исследования (на немецком)
+RU: Что показывают исследования
 
 DE: Mehr zur Umweltmedizin
-RU: Подробнее об экологической медицине (на немецком)
+RU: Подробнее об экологической медицине
 
 DE: Apherese in Stuttgart
 RU: Аферез в Штутгарте
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 RU: Светлый коридор с картинами
 
 DE: Unsere Räume ansehen
-RU: Посмотреть наши помещения (на немецком)
+RU: Посмотреть наши помещения
 
 DE: Ihr Besuch bei uns
 RU: Ваш визит
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 RU: Сумма фиксирована; получатель выбирает услугу позже вместе с нашим врачом. Просто выберите понравившийся дизайн.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-RU: Увеличить сертификат «Kleine Gesundheitspause» {€}
+RU: Увеличить сертификат «A Little Health Break» {€}
 
 DE: Ansehen
 RU: Посмотреть
 
 DE: Kleine Gesundheitspause
-RU: =
+RU: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 RU: Пауза только для Вас и Вашего здоровья.
@@ -523,28 +523,28 @@ DE: {€} kaufen
 RU: Купить {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-RU: Увеличить сертификат «Zeit für deine Gesundheit» {€}
+RU: Увеличить сертификат «Time for Your Health» {€}
 
 DE: Zeit für deine Gesundheit
-RU: =
+RU: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 RU: Время спокойно взглянуть на своё здоровье.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-RU: Увеличить сертификат «Gesundheit im Blick» {€}
+RU: Увеличить сертификат «Health in Focus» {€}
 
 DE: Gesundheit im Blick
-RU: =
+RU: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 RU: Знать, где Вы находитесь и что можете сделать сами.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-RU: Увеличить сертификат «Gesundheit nach Wunsch», сумма на выбор от {€}
+RU: Увеличить сертификат «Health as You Wish», сумма на выбор от {€}
 
 DE: Gesundheit nach Wunsch
-RU: =
+RU: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 RU: Сумма полностью на Ваш выбор.
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 RU: Подарок себе в будущем.
 
 DE: Gutschein Atempause {€} groß ansehen
-RU: Увеличить сертификат «Atempause» {€}
+RU: Увеличить сертификат Breather {€}
 
 DE: Atempause
-RU: =
+RU: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-RU: Увеличить сертификат «Fokus» {€}
+RU: Увеличить сертификат «Focus» {€}
 
 DE: Fokus
-RU: =
+RU: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-RU: Увеличить сертификат «Aufbruch», сумма на выбор от {€}
+RU: Увеличить сертификат «Kickstart», сумма на выбор от {€}
 
 DE: Aufbruch
-RU: =
+RU: Kickstart
 
 DE: Gutschein ansehen
 RU: Посмотреть сертификат
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 RU: инфузия из
 
 DE: Infusionsmenü
-RU: меню инфузий (на немецком)
+RU: меню инфузий
 
 DE: oder ein Vorgespräch
 RU: или предварительная консультация
@@ -634,7 +634,7 @@ DE: mehrere
 RU: несколько
 
 DE: Infusionen
-RU: инфузий (на немецком)
+RU: инфузий
 
 DE: oder einen kleinen
 RU: или небольшой
@@ -649,19 +649,19 @@ DE: , eine
 RU: ,
 
 DE: NAD+-Infusion
-RU: инфузия NAD+ (на немецком)
+RU: инфузия NAD+
 
 DE: oder eine Sitzung
 RU: или сеанс
 
 DE: Ganzkörperhyperthermie
-RU: общей гипертермии (на немецком)
+RU: общей гипертермии
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 RU: любая сумма от {€}, например как небольшой знак внимания, как доплата или для более крупных программ, таких как
 
 DE: NAD+-Kur
-RU: курс NAD+ (на немецком)
+RU: курс NAD+
 
 DE: oder die
 RU: или
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 RU: У каждого сертификата есть номер, сумма и дата выдачи. Действуют наши
 
 DE: Gutscheinbedingungen
-RU: условия сертификатов (на немецком)
+RU: условия сертификатов
 
 DE: Drei Jahre gültig
 RU: Действует три года
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 RU: Вот как его использовать.
 
 DE: Gutschein einlösen
-RU: Использовать сертификат (на немецком)
+RU: Использовать сертификат
 
 DE: Wofür kann man den Gutschein einlösen?
 RU: На что можно использовать сертификат?
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 RU: Да, в течение 14 дней после покупки без объяснения причин. Проще всего через
 
 DE: Vertrag widerrufen
-RU: Отказ от договора (на немецком)
+RU: Отказ от договора
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 RU: ; Вы получите подтверждение получения. Сумму мы вернём тем же способом оплаты.
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 RU: См. также
 
 DE: Energie-Kompass
-RU: =
+RU: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 RU: При длительном истощении без ясной причины.
 
 DE: Zum Energie-Kompass →
-RU: К Energie-Kompass (на немецком) →
+RU: К Energy Compass →
 
 DE: UMI Kompass: Start, Plus und Vital
-RU: UMI Kompass: Start, Plus и Vital
+RU: UMI Compass: Start, Plus и Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 RU: Три последовательные ступени: от консультации с измерением до комплексного лабораторного профиля.
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 RU: Ступень 3
 
 DE: UMI Kompass Start
-RU: =
+RU: UMI Compass Start
 
 DE: UMI Kompass Plus
-RU: =
+RU: UMI Compass Plus
 
 DE: UMI Kompass Vital
-RU: =
+RU: UMI Compass Vital
 
 DE: ohne Labor
 RU: без лабораторных анализов
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 RU: около 50 лабораторных показателей
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-RU: Чек-ап с UMI Kernprofil (базовый профиль).
+RU: Чек-ап с UMI Core Profile (базовый профиль).
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-RU: Чек-ап с UMI Vitalprofil.
+RU: Чек-ап с UMI Vital Profile.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-RU: (в том числе лаборатория UMI Kernprofil ок. {€})
+RU: (в том числе лаборатория UMI Core Profile ок. {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-RU: (в том числе лаборатория UMI Vitalprofil ок. {€})
+RU: (в том числе лаборатория UMI Vital Profile ок. {€})
 
 DE: Start
 RU: =
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 RU: Консультация по результатам (ок. 30 минут)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-RU: UMI Kernprofil: анализ крови, почечные и печёночные показатели, минералы, витамин D, липиды крови, HbA1c, hs-CRP, ферритин
+RU: UMI Core Profile: анализ крови, почечные и печёночные показатели, минералы, витамин D, липиды крови, HbA1c, hs-CRP, ферритин
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-RU: UMI Vitalprofil дополнительно: Lp(a), витамины группы B и фолиевая кислота, индекс омега-3, микроэлементы, оксидативный стресс, насыщение трансферрина
+RU: UMI Vital Profile дополнительно: Lp(a), витамины группы B и фолиевая кислота, индекс омега-3, микроэлементы, оксидативный стресс, насыщение трансферрина
 
 DE: UMI Kernprofil
-RU: =
+RU: UMI Core Profile
 
 DE: Großes Blutbild
 RU: Развёрнутый анализ крови с лейкоцитарной формулой
@@ -1285,7 +1285,7 @@ DE: Ferritin
 RU: Ферритин
 
 DE: UMI Vitalprofil, zusätzlich
-RU: UMI Vitalprofil, дополнительно
+RU: UMI Vital Profile, дополнительно
 
 DE: Lipoprotein(a)
 RU: Липопротеин(a)
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 RU: Исследования показывают, что эти значения сразу после лечения значительно ниже. Влияет ли это на индивидуальные жалобы и как, в крупных контролируемых исследованиях ещё не изучалось.
 
 DE: Alle Studien mit Quellen und Grenzen
-RU: Все исследования с источниками и ограничениями (на немецком)
+RU: Все исследования с источниками и ограничениями
 
 DE: Eluat-Analyse
 RU: Анализ элюата
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 RU: Записаться на консультацию по longevity
 
 DE: Alle Preise
-RU: Все цены (на немецком)
+RU: Все цены
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 RU: Женщина стоит на природе с раскинутыми руками
@@ -2083,13 +2083,13 @@ DE: Supplements?
 RU: Добавки?
 
 DE: Nährstoff-Kompass
-RU: =
+RU: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 RU: Чего Вам не хватает, что Вы уже принимаете и что из этого целесообразно. С письменным планом.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-RU: (в том числе лаборатория UMI Fokus Mikronährstoffe ок. {€})
+RU: (в том числе лаборатория UMI Focus Micronutrients ок. {€})
 
 DE: Immer müde?
 RU: Постоянная усталость?
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 RU: Если Вы постоянно чувствуете себя истощённым, наша медицинская команда присмотрится внимательнее.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-RU: (в том числе лаборатория UMI Fokus Energie ок. {€})
+RU: (в том числе лаборатория UMI Focus Energy ок. {€})
 
 DE: Start hier
 RU: Начните здесь
 
 DE: Longevity Kompass
-RU: =
+RU: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-RU: Консультация по longevity, анализы с UMI Zellprofil (около 45 показателей: клеточная энергия, защита клеток, скрытое воспаление), измерение ВНС, УЗИ и оценка с личным планом.
+RU: Консультация по longevity, анализы с UMI Cell Profile (около 45 показателей: клеточная энергия, защита клеток, скрытое воспаление), измерение ВНС, УЗИ и оценка с личным планом.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-RU: (в том числе лаборатория UMI Zellprofil ок. {€})
+RU: (в том числе лаборатория UMI Cell Profile ок. {€})
 
 DE: Mehr messen
 RU: Измерить больше
 
 DE: Longevity Kompass Plus
-RU: =
+RU: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-RU: Чек-ап с UMI Zellprofil Plus: дополнительно тяжёлые металлы.
+RU: Чек-ап с UMI Cell Profile Plus: дополнительно тяжёлые металлы.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-RU: (в том числе лаборатория UMI Zellprofil Plus ок. {€})
+RU: (в том числе лаборатория UMI Cell Profile Plus ок. {€})
 
 DE: Auftanken
 RU: Восполнить силы
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 RU: Чек-ап · Измерить
 
 DE: Longevity Kompass: messen, wo du stehst
-RU: Longevity Kompass: измерить, где Вы находитесь
+RU: Longevity Compass: измерить, где Вы находитесь
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 RU: Две ступени измерения: где Вы находитесь и что нужно Вашему организму? С лабораторным профилем, УЗИ и подробной консультацией по результатам.
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 RU: около 45 лабораторных показателей
 
 DE: Longevity-Check mit UMI Zellprofil.
-RU: Чек-ап долголетия с UMI Zellprofil.
+RU: Чек-ап долголетия с UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 RU: около 45 лабораторных показателей + тяжёлые металлы
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-RU: Чек-ап долголетия с UMI Zellprofil Plus.
+RU: Чек-ап долголетия с UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 RU: УЗИ верхней части живота (печень, желчный пузырь, поджелудочная железа, почки)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-RU: UMI Zellprofil: базовый профиль плюс клеточная энергия, защита клеток, скрытое воспаление, индекс HOMA
+RU: UMI Cell Profile: базовый профиль плюс клеточная энергия, защита клеток, скрытое воспаление, индекс HOMA
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-RU: Тяжёлые металлы (UMI Zellprofil Plus)
+RU: Тяжёлые металлы (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-RU: С Longevity Kompass Plus по желанию за доплату возможен контроль через 6 месяцев.
+RU: С Longevity Compass Plus по желанию за доплату возможен контроль через 6 месяцев.
 
 DE: UMI Zellprofil
-RU: =
+RU: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-RU: все показатели UMI Kernprofil
+RU: все показатели UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 RU: Индекс HOMA (инсулинорезистентность)
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 RU: Перекисное окисление липидов и окисленные ЛПНП
 
 DE: UMI Zellprofil Plus, zusätzlich
-RU: UMI Zellprofil Plus, дополнительно
+RU: UMI Cell Profile Plus, дополнительно
 
 DE: Schwermetalle
 RU: Тяжёлые металлы
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 RU: Пакеты лечения longevity
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-RU: Оба пакета начинаются с Longevity Kompass Plus и сочетают измерения с целенаправленным лечением. Каждая цена — за весь пакет.
+RU: Оба пакета начинаются с Longevity Compass Plus и сочетают измерения с целенаправленным лечением. Каждая цена — за весь пакет.
 
 DE: Behandlungspaket
 RU: Пакет лечения
 
 DE: Longevity Aufbruch
-RU: =
+RU: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 RU: Подробная диагностика плюс инфузия и два сеанса гипертермии.
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 RU: Год врачебного сопровождения с подробной диагностикой и различными видами терапии.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-RU: (в том числе лаборатория UMI Zellprofil Plus 2× ок. {€})
+RU: (в том числе лаборатория UMI Cell Profile Plus 2× ок. {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-RU: Longevity Kompass Plus (консультация, анализ ВНС, УЗИ,
+RU: Longevity Compass Plus (консультация, анализ ВНС, УЗИ,
 
 DE: UMI Zellprofil Plus
-RU: =
+RU: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 RU: с тяжёлыми металлами, консультация по результатам)
@@ -2275,31 +2275,31 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 RU: Понимать лекарственные растения и безопасно их применять — с нашей Phytopraktikerin (консультант по фитотерапии). В том числе в период менопаузы.
 
 DE: › Longevity Kompass
-RU: › Longevity Kompass
+RU: › Longevity Compass
 
 DE: Paket · UMI Longevity
 RU: Пакет · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-RU: Longevity Kompass: Ваш чек-ап долголетия в Штутгарте
+RU: Longevity Compass: Ваш чек-ап долголетия в Штутгарте
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-RU: Узнайте, где Вы находитесь. Longevity Kompass измеряет то, что важно для здорового старения: воспаление, сахар крови, липиды крови, микроэлементы и Вашу нервную систему. После этого Вы получаете личный план.
+RU: Узнайте, где Вы находитесь. Longevity Compass измеряет то, что важно для здорового старения: воспаление, сахар крови, липиды крови, микроэлементы и Вашу нервную систему. После этого Вы получаете личный план.
 
 DE: Entspannte Frau auf dem Sofa
 RU: Расслабленная женщина на диване
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-RU: Эти лабораторные показатели входят в Longevity Kompass (UMI Zellprofil)
+RU: Эти лабораторные показатели входят в Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
-RU: Все лабораторные профили UMI (на немецком)
+RU: Все лабораторные профили UMI
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-RU: =
+RU: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-RU: Дополнительно тяжёлые металлы, по желанию за доплату контроль через 6 месяцев. Цена ок. {€} (в том числе лаборатория UMI Zellprofil Plus ок. {€}).
+RU: Дополнительно тяжёлые металлы, по желанию за доплату контроль через 6 месяцев. Цена ок. {€} (в том числе лаборатория UMI Cell Profile Plus ок. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 RU: Поддержка в менопаузе с помощью знаний о растениях.
@@ -2308,7 +2308,7 @@ DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten
 RU: Приливы, беспокойные ночи, перепады настроения: многие женщины хотят знать, что они могут сделать сами в этот период. Evelyn Gentsch во время обучения на Phytopraktikerin (консультант по фитотерапии) подробно изучила растения, применяемые в менопаузе. Она рассказывает, какие растения традиционно используются, что о них известно и на что обращать внимание в отношении качества и взаимодействий.
 
 DE: Zur Beratung Pflanzenwissen
-RU: К консультации по растениям (на немецком)
+RU: К консультации по растениям
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 RU: Кабинет врача в UMI Stuttgart
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 RU: Ферритин (запасы железа)
 
 DE: Alle UMI Laborprofile →
-RU: Все лабораторные профили UMI (на немецком) →
+RU: Все лабораторные профили UMI →
 
 DE: Nervensystem-Messung (VNS)
 RU: Измерение нервной системы (ВНС)
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 RU: Меньше подходит, если …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-RU: у Вас острые жалобы; тогда лучше Energie-Kompass или первичная консультация в UMI Медицина
+RU: у Вас острые жалобы; тогда лучше Energy Compass или первичная консультация в UMI Медицина
 
 DE: du nur einzelne Werte ohne Gespräch willst
 RU: Вам нужны только отдельные показатели без консультации
@@ -2410,4 +2410,4 @@ DE: Nach dem Check: gezielt auftanken.
 RU: После чек-апа: целенаправленно восполнить силы.
 
 DE: Zur NAD+-Kur
-RU: К курсу NAD+ (на немецком)
+RU: К курсу NAD+

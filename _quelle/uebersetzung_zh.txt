@@ -34,7 +34,7 @@ DE: Kosten
 ZH: 费用
 
 DE: Kosten und Erstattung
-ZH: 费用与报销（德语）
+ZH: 费用与报销
 
 DE: Mehr zu Kosten und Erstattung
 ZH: 更多费用与报销信息（德语）
@@ -58,10 +58,10 @@ DE: Vital
 ZH: =
 
 DE: Kompass
-ZH: =
+ZH: Compass
 
 DE: Kompass Plus
-ZH: =
+ZH: Compass Plus
 
 DE: Gespräch
 ZH: 咨询
@@ -85,7 +85,7 @@ DE: Check-in
 ZH: 复查
 
 DE: Mehr erfahren →
-ZH: 了解更多（德语）→
+ZH: 了解更多→
 
 DE: Vereinfachte Darstellung
 ZH: 简化示意图
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 ZH: 为您服务的团队
 
 DE: Das ganze Team kennenlernen
-ZH: 认识整个团队（德语）
+ZH: 认识整个团队
 
 DE: Alle im Team kennenlernen
-ZH: 认识整个团队（德语）
+ZH: 认识整个团队
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 ZH: 医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 ZH: UMI Stuttgart 将全面诊断与本地区少有的治疗方法相结合。面向长期不适的人群，以及所有希望保持健康的人。我们将常规医学诊断与环境医学、血液分离和自然疗法相结合。
 
 DE: Team kennenlernen
-ZH: 认识团队（德语）
+ZH: 认识团队
 
 DE: Ich habe Beschwerden
 ZH: 我有不适症状
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 ZH: 当检查结果正常但您仍感觉不适时，进行全面的查因。配合血液分离、热疗和自然疗法。
 
 DE: Ursachen finden →
-ZH: 寻找病因（德语）→
+ZH: 寻找病因→
 
 DE: Ich will gesund bleiben
 ZH: 我想保持健康
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 ZH: 总是疲惫，但检查结果正常？
 
 DE: Der Energie-Kompass schaut genauer hin.
-ZH: Energie-Kompass 会更仔细地查看。
+ZH: Energy Compass 会更仔细地查看。
 
 DE: Zum Energie-Kompass
-ZH: 前往 Energie-Kompass（德语）
+ZH: 前往 Energy Compass
 
 DE: Umweltmedizin
 ZH: 环境医学
@@ -340,7 +340,7 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 ZH: 微塑料、PFAS、农药和重金属等环境毒素不应存在于我们体内：它们被怀疑会促进许多现代文明病，例如许多神经退行性疾病。
 
 DE: Was die Studien zeigen
-ZH: 研究结果（德语）
+ZH: 研究结果
 
 DE: Mehr zur Umweltmedizin
 ZH: 更多环境医学信息（德语）
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 ZH: 挂有画作的明亮走廊
 
 DE: Unsere Räume ansehen
-ZH: 参观我们的诊室（德语）
+ZH: 参观我们的诊室
 
 DE: Ihr Besuch bei uns
 ZH: 您的来访
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 ZH: 金额固定；收礼人之后与我们的医生一起选择服务。只需选择您最喜欢的图案。
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-ZH: 放大查看礼券“Kleine Gesundheitspause” {€}
+ZH: 放大查看礼券“A Little Health Break” {€}
 
 DE: Ansehen
 ZH: 查看
 
 DE: Kleine Gesundheitspause
-ZH: =
+ZH: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 ZH: 一段只属于您和您健康的休憩时光。
@@ -523,28 +523,28 @@ DE: {€} kaufen
 ZH: 购买 {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-ZH: 放大查看礼券“Zeit für deine Gesundheit” {€}
+ZH: 放大查看礼券“Time for Your Health” {€}
 
 DE: Zeit für deine Gesundheit
-ZH: =
+ZH: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 ZH: 静下心来关注自己健康的时间。
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-ZH: 放大查看礼券“Gesundheit im Blick” {€}
+ZH: 放大查看礼券“Health in Focus” {€}
 
 DE: Gesundheit im Blick
-ZH: =
+ZH: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 ZH: 了解自己的状况，以及自己能做些什么。
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-ZH: 放大查看礼券“Gesundheit nach Wunsch”，自选金额 {€} 起
+ZH: 放大查看礼券“Health as You Wish”，自选金额 {€} 起
 
 DE: Gesundheit nach Wunsch
-ZH: =
+ZH: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 ZH: 金额完全由您决定。
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 ZH: 送给未来自己的礼物。
 
 DE: Gutschein Atempause {€} groß ansehen
-ZH: 放大查看礼券“Atempause” {€}
+ZH: 放大查看礼券Breather {€}
 
 DE: Atempause
-ZH: =
+ZH: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-ZH: 放大查看礼券“Fokus” {€}
+ZH: 放大查看礼券“Focus” {€}
 
 DE: Fokus
-ZH: =
+ZH: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-ZH: 放大查看礼券“Aufbruch”，自选金额 {€} 起
+ZH: 放大查看礼券“Kickstart”，自选金额 {€} 起
 
 DE: Aufbruch
-ZH: =
+ZH: Kickstart
 
 DE: Gutschein ansehen
 ZH: 查看礼券
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 ZH: 一次输液，详见
 
 DE: Infusionsmenü
-ZH: 输液菜单（德语）
+ZH: 输液菜单
 
 DE: oder ein Vorgespräch
 ZH: 或一次预先咨询
@@ -634,7 +634,7 @@ DE: mehrere
 ZH: 多次
 
 DE: Infusionen
-ZH: 输液（德语）
+ZH: 输液
 
 DE: oder einen kleinen
 ZH: 或一次小型
@@ -649,19 +649,19 @@ DE: , eine
 ZH: 、一次
 
 DE: NAD+-Infusion
-ZH: NAD+ 输液（德语）
+ZH: NAD+ 输液
 
 DE: oder eine Sitzung
 ZH: 或一次
 
 DE: Ganzkörperhyperthermie
-ZH: 全身热疗（德语）
+ZH: 全身热疗
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 ZH: {€} 起的任意金额，例如作为小小心意、作为补贴，或用于较大的项目，如
 
 DE: NAD+-Kur
-ZH: NAD+ 疗程（德语）
+ZH: NAD+ 疗程
 
 DE: oder die
 ZH: 或
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 ZH: 每张礼券都有编号、金额和签发日期。适用我们的
 
 DE: Gutscheinbedingungen
-ZH: 礼券条款（德语）
+ZH: 礼券条款
 
 DE: Drei Jahre gültig
 ZH: 有效期三年
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 ZH: 兑换方法如下。
 
 DE: Gutschein einlösen
-ZH: 兑换礼券（德语）
+ZH: 兑换礼券
 
 DE: Wofür kann man den Gutschein einlösen?
 ZH: 礼券可用于哪些服务？
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 ZH: 可以，购买后 14 天内无需说明理由。最简便的方式是通过
 
 DE: Vertrag widerrufen
-ZH: 撤销合同（德语）
+ZH: 撤销合同
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 ZH: ，您会收到收件确认。我们将通过原支付方式退款。
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 ZH: 相关内容
 
 DE: Energie-Kompass
-ZH: =
+ZH: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 ZH: 适用于无明确病因的长期疲惫。
 
 DE: Zum Energie-Kompass →
-ZH: 前往 Energie-Kompass（德语）→
+ZH: 前往 Energy Compass→
 
 DE: UMI Kompass: Start, Plus und Vital
-ZH: UMI Kompass：Start、Plus 和 Vital
+ZH: UMI Compass：Start、Plus 和 Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 ZH: 循序渐进的三个级别：从带测量的咨询到全面的实验室套餐。
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 ZH: 第 3 级
 
 DE: UMI Kompass Start
-ZH: =
+ZH: UMI Compass Start
 
 DE: UMI Kompass Plus
-ZH: =
+ZH: UMI Compass Plus
 
 DE: UMI Kompass Vital
-ZH: =
+ZH: UMI Compass Vital
 
 DE: ohne Labor
 ZH: 不含化验
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 ZH: 约 50 项实验室指标
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-ZH: 包含 UMI Kernprofil（基础套餐）的健康检查。
+ZH: 包含 UMI Core Profile（基础套餐）的健康检查。
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-ZH: 包含 UMI Vitalprofil 的健康检查。
+ZH: 包含 UMI Vital Profile 的健康检查。
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-ZH: （含 UMI Kernprofil 化验约 {€}）
+ZH: （含 UMI Core Profile 化验约 {€}）
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-ZH: （含 UMI Vitalprofil 化验约 {€}）
+ZH: （含 UMI Vital Profile 化验约 {€}）
 
 DE: Start
 ZH: Start
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 ZH: 结果咨询（约 30 分钟）
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-ZH: UMI Kernprofil：血常规、肾功能和肝功能指标、矿物质、维生素 D、血脂、HbA1c、超敏 C 反应蛋白、铁蛋白
+ZH: UMI Core Profile：血常规、肾功能和肝功能指标、矿物质、维生素 D、血脂、HbA1c、超敏 C 反应蛋白、铁蛋白
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-ZH: UMI Vitalprofil 另含：Lp(a)、B 族维生素和叶酸、Omega-3 指数、微量元素、氧化应激、转铁蛋白饱和度
+ZH: UMI Vital Profile 另含：Lp(a)、B 族维生素和叶酸、Omega-3 指数、微量元素、氧化应激、转铁蛋白饱和度
 
 DE: UMI Kernprofil
-ZH: =
+ZH: UMI Core Profile
 
 DE: Großes Blutbild
 ZH: 全血细胞计数及分类
@@ -1285,7 +1285,7 @@ DE: Ferritin
 ZH: 铁蛋白
 
 DE: UMI Vitalprofil, zusätzlich
-ZH: UMI Vitalprofil 另含
+ZH: UMI Vital Profile 另含
 
 DE: Lipoprotein(a)
 ZH: 脂蛋白(a)
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 ZH: 研究表明，这些数值在治疗后立即明显降低。这是否以及如何影响个人的不适症状，尚未在大型对照研究中得到检验。
 
 DE: Alle Studien mit Quellen und Grenzen
-ZH: 全部研究及来源与局限（德语）
+ZH: 全部研究及来源与局限
 
 DE: Eluat-Analyse
 ZH: 洗脱液分析
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 ZH: 预约长寿健康咨询
 
 DE: Alle Preise
-ZH: 全部价格（德语）
+ZH: 全部价格
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 ZH: 在大自然中张开双臂站立的女性
@@ -2083,13 +2083,13 @@ DE: Supplements?
 ZH: 补充剂？
 
 DE: Nährstoff-Kompass
-ZH: =
+ZH: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 ZH: 您缺什么、已经在服用什么、其中哪些有意义。附书面计划。
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-ZH: （含 UMI Fokus Mikronährstoffe 化验约 {€}）
+ZH: （含 UMI Focus Micronutrients 化验约 {€}）
 
 DE: Immer müde?
 ZH: 总是疲惫？
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 ZH: 如果您总感到精疲力竭，我们的医疗团队会仔细查看。
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-ZH: （含 UMI Fokus Energie 化验约 {€}）
+ZH: （含 UMI Focus Energy 化验约 {€}）
 
 DE: Start hier
 ZH: 从这里开始
 
 DE: Longevity Kompass
-ZH: =
+ZH: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-ZH: 长寿健康咨询、UMI Zellprofil 化验（约 45 项：细胞能量、细胞保护、隐性炎症）、ANS 测量、超声检查以及附个人计划的评估。
+ZH: 长寿健康咨询、UMI Cell Profile 化验（约 45 项：细胞能量、细胞保护、隐性炎症）、ANS 测量、超声检查以及附个人计划的评估。
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-ZH: （含 UMI Zellprofil 化验约 {€}）
+ZH: （含 UMI Cell Profile 化验约 {€}）
 
 DE: Mehr messen
 ZH: 测得更多
 
 DE: Longevity Kompass Plus
-ZH: =
+ZH: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-ZH: 使用 UMI Zellprofil Plus 的检查：另加重金属。
+ZH: 使用 UMI Cell Profile Plus 的检查：另加重金属。
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-ZH: （含 UMI Zellprofil Plus 化验约 {€}）
+ZH: （含 UMI Cell Profile Plus 化验约 {€}）
 
 DE: Auftanken
 ZH: 补充能量
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 ZH: 检查 · 测量
 
 DE: Longevity Kompass: messen, wo du stehst
-ZH: Longevity Kompass：测量您的状况
+ZH: Longevity Compass：测量您的状况
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 ZH: 两个测量级别：您现在处于什么状况，身体需要什么？包括实验室套餐、超声检查和详细的结果咨询。
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 ZH: 约 45 项实验室指标
 
 DE: Longevity-Check mit UMI Zellprofil.
-ZH: 使用 UMI Zellprofil 的长寿健康检查。
+ZH: 使用 UMI Cell Profile 的长寿健康检查。
 
 DE: rund 45 Laborwerte + Schwermetalle
 ZH: 约 45 项实验室指标 + 重金属
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-ZH: 使用 UMI Zellprofil Plus 的长寿健康检查。
+ZH: 使用 UMI Cell Profile Plus 的长寿健康检查。
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 ZH: 上腹部超声（肝、胆囊、胰腺、肾）
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-ZH: UMI Zellprofil：基础套餐加细胞能量、细胞保护、隐性炎症、HOMA 指数
+ZH: UMI Cell Profile：基础套餐加细胞能量、细胞保护、隐性炎症、HOMA 指数
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-ZH: 重金属（UMI Zellprofil Plus）
+ZH: 重金属（UMI Cell Profile Plus）
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-ZH: 选择 Longevity Kompass Plus，可应要求另付费用在 6 个月后复查。
+ZH: 选择 Longevity Compass Plus，可应要求另付费用在 6 个月后复查。
 
 DE: UMI Zellprofil
-ZH: =
+ZH: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-ZH: UMI Kernprofil 的全部指标
+ZH: UMI Core Profile 的全部指标
 
 DE: HOMA-Index (Insulinresistenz)
 ZH: HOMA 指数（胰岛素抵抗）
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 ZH: 脂质过氧化和氧化 LDL
 
 DE: UMI Zellprofil Plus, zusätzlich
-ZH: UMI Zellprofil Plus 另含
+ZH: UMI Cell Profile Plus 另含
 
 DE: Schwermetalle
 ZH: 重金属
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 ZH: 长寿健康治疗套餐
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-ZH: 两个套餐都从 Longevity Kompass Plus 开始，将测量与有针对性的治疗相结合。每个价格涵盖整个套餐。
+ZH: 两个套餐都从 Longevity Compass Plus 开始，将测量与有针对性的治疗相结合。每个价格涵盖整个套餐。
 
 DE: Behandlungspaket
 ZH: 治疗套餐
 
 DE: Longevity Aufbruch
-ZH: =
+ZH: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 ZH: 全面诊断，另加一次输液和两次热疗。
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 ZH: 为期一年的医疗陪伴，包括全面诊断和多种疗法。
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-ZH: （含 UMI Zellprofil Plus 化验 2 次约 {€}）
+ZH: （含 UMI Cell Profile Plus 化验 2 次约 {€}）
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-ZH: Longevity Kompass Plus（咨询、ANS 分析、超声、
+ZH: Longevity Compass Plus（咨询、ANS 分析、超声、
 
 DE: UMI Zellprofil Plus
-ZH: =
+ZH: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 ZH: 含重金属、结果咨询）
@@ -2275,31 +2275,31 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 ZH: 与我们的 Phytopraktikerin（植物疗法顾问）一起了解药用植物并安全使用。也涉及更年期。
 
 DE: › Longevity Kompass
-ZH: › Longevity Kompass
+ZH: › Longevity Compass
 
 DE: Paket · UMI Longevity
 ZH: 套餐 · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-ZH: Longevity Kompass：您在斯图加特的长寿健康检查
+ZH: Longevity Compass：您在斯图加特的长寿健康检查
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-ZH: 了解您的状况。Longevity Kompass 测量对健康老龄化重要的内容：炎症、血糖、血脂、微量营养素和您的神经系统。之后您会获得一份个人计划。
+ZH: 了解您的状况。Longevity Compass 测量对健康老龄化重要的内容：炎症、血糖、血脂、微量营养素和您的神经系统。之后您会获得一份个人计划。
 
 DE: Entspannte Frau auf dem Sofa
 ZH: 在沙发上放松的女性
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-ZH: 这些实验室指标属于 Longevity Kompass（UMI Zellprofil）
+ZH: 这些实验室指标属于 Longevity Compass（UMI Cell Profile）
 
 DE: Alle UMI Laborprofile
-ZH: 全部 UMI 实验室套餐（德语）
+ZH: 全部 UMI 实验室套餐
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-ZH: =
+ZH: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-ZH: 另加重金属，可应要求另付费用在 6 个月后复查。价格约 {€}（含 UMI Zellprofil Plus 化验约 {€}）。
+ZH: 另加重金属，可应要求另付费用在 6 个月后复查。价格约 {€}（含 UMI Cell Profile Plus 化验约 {€}）。
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 ZH: 用植物知识陪伴更年期。
@@ -2308,7 +2308,7 @@ DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten
 ZH: 潮热、夜不安眠、情绪起伏：许多女性想知道自己在这一阶段能做些什么。Evelyn Gentsch 在接受 Phytopraktikerin（植物疗法顾问）培训期间深入研究了更年期相关植物。她会介绍哪些植物在传统上被使用、目前对它们有哪些了解，以及在质量和相互作用方面需要注意什么。
 
 DE: Zur Beratung Pflanzenwissen
-ZH: 前往植物知识咨询（德语）
+ZH: 前往植物知识咨询
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 ZH: UMI Stuttgart 诊室
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 ZH: 铁蛋白（铁储备）
 
 DE: Alle UMI Laborprofile →
-ZH: 全部 UMI 实验室套餐（德语）→
+ZH: 全部 UMI 实验室套餐→
 
 DE: Nervensystem-Messung (VNS)
 ZH: 神经系统测量（ANS）
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 ZH: 不太适合，如果……
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-ZH: 您有急性不适；此时更适合 Energie-Kompass 或 UMI 医学的首诊
+ZH: 您有急性不适；此时更适合 Energy Compass 或 UMI 医学的首诊
 
 DE: du nur einzelne Werte ohne Gespräch willst
 ZH: 您只想要个别指标而不需要咨询
@@ -2410,4 +2410,4 @@ DE: Nach dem Check: gezielt auftanken.
 ZH: 检查之后：有针对性地补充能量。
 
 DE: Zur NAD+-Kur
-ZH: 前往 NAD+ 疗程（德语）
+ZH: 前往 NAD+ 疗程

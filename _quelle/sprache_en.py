@@ -91,7 +91,7 @@ UI = dict(
     call="Call", phone="Phone", email="E-mail", institut="UMI Stuttgart – Institute for Environmental Medicine",
     land="Germany", internal="Internal medicine and check-ups", overview="Overview", practice="Practice",
     reviews="Reviews on Google", hours_label="Opening hours", hours="Monday to Friday, 8:30 am to 4:30 pm",
-    legal="Legal notice", privacy="Privacy", cookie="Cookie settings", voucher_terms="Voucher terms (German)",
+    legal="Legal notice", privacy="Privacy", cookie="Cookie settings", voucher_terms="Voucher terms",
     cancel="Cancel a contract", kompass="Longevity Compass",
 )
 

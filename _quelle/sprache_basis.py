@@ -135,7 +135,7 @@ def einrichten(g, *, lang, name, kurz, locale, ui, titel, geld, richtung="ltr", 
 </div>
 <p class="small" style="margin-top:28px">{ui['hours_label']}: {ui['hours']}</p>
 <div class="legal"><span>© {C.JAHR} UMI Stuttgart GmbH</span>
-<span>{a(L + 'legal-notice/', ui['legal'])} · {a(L + 'privacy/', ui['privacy'])}{cookie} · {a('gutscheinbedingungen/', ui['voucher_terms'])} · <a href="{rel('widerruf/')}" class="widerruf-link">{ui['cancel']}</a> · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
+<span>{a(L + 'legal-notice/', ui['legal'])} · {a(L + 'privacy/', ui['privacy'])}{cookie} · {a(L + 'voucher-terms/', ui['voucher_terms'])} · <a href="{rel(L + 'withdrawal/')}" class="widerruf-link">{ui['cancel']}</a> · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
 <div class="mobile-bar">{tel('btn ghost', ui['call'])}{book(ui['book'])}</div>"""
 

@@ -34,10 +34,10 @@ DE: Kosten
 FR: Coûts
 
 DE: Kosten und Erstattung
-FR: Coûts et remboursement (en allemand)
+FR: Coûts et remboursement
 
 DE: Mehr zu Kosten und Erstattung
-FR: En savoir plus sur les coûts et le remboursement (en allemand)
+FR: En savoir plus sur les coûts et le remboursement
 
 DE: Fragen und Antworten
 FR: Questions et réponses
@@ -58,10 +58,10 @@ DE: Vital
 FR: =
 
 DE: Kompass
-FR: =
+FR: Compass
 
 DE: Kompass Plus
-FR: =
+FR: Compass Plus
 
 DE: Gespräch
 FR: Consultation
@@ -85,7 +85,7 @@ DE: Check-in
 FR: =
 
 DE: Mehr erfahren →
-FR: En savoir plus (en allemand) →
+FR: En savoir plus →
 
 DE: Vereinfachte Darstellung
 FR: Représentation simplifiée
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 FR: Qui s’occupe de vous
 
 DE: Das ganze Team kennenlernen
-FR: Découvrir toute l’équipe (en allemand)
+FR: Découvrir toute l’équipe
 
 DE: Alle im Team kennenlernen
-FR: Découvrir toute l’équipe (en allemand)
+FR: Découvrir toute l’équipe
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou par la Beihilfe dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 FR: UMI Stuttgart associe un diagnostic approfondi à des procédés rarement proposés ailleurs dans la région. Pour les personnes souffrant de troubles persistants et pour toutes celles et ceux qui veulent rester en bonne santé. Nous associons le diagnostic de la médecine conventionnelle à la médecine environnementale, à l’aphérèse et à la naturopathie.
 
 DE: Team kennenlernen
-FR: Découvrir l’équipe (en allemand)
+FR: Découvrir l’équipe
 
 DE: Ich habe Beschwerden
 FR: J’ai des troubles
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 FR: Un bilan approfondi lorsque vos résultats sont normaux mais que vous ne vous sentez pas bien. Avec aphérèse, thérapie par la chaleur et naturopathie.
 
 DE: Ursachen finden →
-FR: Trouver les causes (en allemand) →
+FR: Trouver les causes →
 
 DE: Ich will gesund bleiben
 FR: Je veux rester en bonne santé
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 FR: Toujours fatigué(e), mais des résultats normaux ?
 
 DE: Der Energie-Kompass schaut genauer hin.
-FR: L’Energie-Kompass y regarde de plus près.
+FR: L’Energy Compass y regarde de plus près.
 
 DE: Zum Energie-Kompass
-FR: Vers l’Energie-Kompass (en allemand)
+FR: Vers l’Energy Compass
 
 DE: Umweltmedizin
 FR: Médecine environnementale
@@ -340,10 +340,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 FR: Les toxines environnementales telles que les microplastiques, les PFAS, les pesticides et les métaux lourds n’ont rien à faire dans notre corps : elles sont soupçonnées de favoriser de nombreuses maladies de civilisation modernes, par exemple de nombreuses maladies neurodégénératives.
 
 DE: Was die Studien zeigen
-FR: Ce que montrent les études (en allemand)
+FR: Ce que montrent les études
 
 DE: Mehr zur Umweltmedizin
-FR: En savoir plus sur la médecine environnementale (en allemand)
+FR: En savoir plus sur la médecine environnementale
 
 DE: Apherese in Stuttgart
 FR: Aphérèse à Stuttgart
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 FR: Couloir lumineux avec des tableaux
 
 DE: Unsere Räume ansehen
-FR: Voir nos locaux (en allemand)
+FR: Voir nos locaux
 
 DE: Ihr Besuch bei uns
 FR: Votre visite
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 FR: Le montant est fixe ; la personne bénéficiaire choisit la prestation plus tard, avec notre médecin. Choisissez simplement le motif qui vous plaît le plus.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-FR: Agrandir le bon « Kleine Gesundheitspause » {€}
+FR: Agrandir le bon « A Little Health Break » {€}
 
 DE: Ansehen
 FR: Voir
 
 DE: Kleine Gesundheitspause
-FR: =
+FR: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 FR: Une pause rien que pour vous et votre santé.
@@ -523,28 +523,28 @@ DE: {€} kaufen
 FR: Acheter {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-FR: Agrandir le bon « Zeit für deine Gesundheit » {€}
+FR: Agrandir le bon « Time for Your Health » {€}
 
 DE: Zeit für deine Gesundheit
-FR: =
+FR: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 FR: Le temps de faire tranquillement le point sur sa santé.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-FR: Agrandir le bon « Gesundheit im Blick » {€}
+FR: Agrandir le bon « Health in Focus » {€}
 
 DE: Gesundheit im Blick
-FR: =
+FR: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 FR: Savoir où l’on en est et ce que l’on peut faire soi-même.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-FR: Agrandir le bon « Gesundheit nach Wunsch », montant libre à partir de {€}
+FR: Agrandir le bon « Health as You Wish », montant libre à partir de {€}
 
 DE: Gesundheit nach Wunsch
-FR: =
+FR: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 FR: Un montant entièrement à votre choix.
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 FR: Un cadeau à son futur soi.
 
 DE: Gutschein Atempause {€} groß ansehen
-FR: Agrandir le bon « Atempause » {€}
+FR: Agrandir le bon « Breather » {€}
 
 DE: Atempause
-FR: =
+FR: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
 FR: Agrandir le bon « Fokus » {€}
 
 DE: Fokus
-FR: =
+FR: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-FR: Agrandir le bon « Aufbruch », montant libre à partir de {€}
+FR: Agrandir le bon « Kickstart », montant libre à partir de {€}
 
 DE: Aufbruch
-FR: =
+FR: Kickstart
 
 DE: Gutschein ansehen
 FR: Voir le bon
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 FR: une perfusion du
 
 DE: Infusionsmenü
-FR: menu des perfusions (en allemand)
+FR: Infusion Menu
 
 DE: oder ein Vorgespräch
 FR: ou une consultation préalable
@@ -634,7 +634,7 @@ DE: mehrere
 FR: plusieurs
 
 DE: Infusionen
-FR: perfusions (en allemand)
+FR: perfusions
 
 DE: oder einen kleinen
 FR: ou un petit
@@ -649,19 +649,19 @@ DE: , eine
 FR: , une
 
 DE: NAD+-Infusion
-FR: perfusion de NAD+ (en allemand)
+FR: perfusion de NAD+
 
 DE: oder eine Sitzung
 FR: ou une séance d’
 
 DE: Ganzkörperhyperthermie
-FR: hyperthermie corps entier (en allemand)
+FR: hyperthermie corps entier
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 FR: tout montant à partir de {€}, par exemple comme petite attention, comme participation ou pour des programmes plus importants comme la
 
 DE: NAD+-Kur
-FR: cure de NAD+ (en allemand)
+FR: cure de NAD+
 
 DE: oder die
 FR: ou l’
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 FR: Chaque bon comporte un numéro, un montant et une date d’émission. Nos
 
 DE: Gutscheinbedingungen
-FR: conditions des bons cadeaux (en allemand) s’appliquent
+FR: conditions des bons cadeaux s’appliquent
 
 DE: Drei Jahre gültig
 FR: Valable trois ans
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 FR: Voici comment l’utiliser.
 
 DE: Gutschein einlösen
-FR: Utiliser un bon (en allemand)
+FR: Utiliser un bon
 
 DE: Wofür kann man den Gutschein einlösen?
 FR: Pour quoi le bon peut-il être utilisé ?
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 FR: Oui, dans les 14 jours suivant l’achat, sans avoir à vous justifier. Le plus simple est de passer par
 
 DE: Vertrag widerrufen
-FR: Résilier un contrat (en allemand)
+FR: Résilier un contrat
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 FR: ; vous recevez un accusé de réception. Nous remboursons le montant par le même moyen de paiement.
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 FR: À voir aussi
 
 DE: Energie-Kompass
-FR: =
+FR: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 FR: En cas d’épuisement persistant sans résultat clair.
 
 DE: Zum Energie-Kompass →
-FR: Vers l’Energie-Kompass (en allemand) →
+FR: Vers l’Energy Compass →
 
 DE: UMI Kompass: Start, Plus und Vital
-FR: UMI Kompass : Start, Plus et Vital
+FR: UMI Compass : Start, Plus et Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 FR: Trois niveaux progressifs : de la consultation avec mesure au profil de laboratoire complet.
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 FR: Niveau 3
 
 DE: UMI Kompass Start
-FR: =
+FR: UMI Compass Start
 
 DE: UMI Kompass Plus
-FR: =
+FR: UMI Compass Plus
 
 DE: UMI Kompass Vital
-FR: =
+FR: UMI Compass Vital
 
 DE: ohne Labor
 FR: sans analyses de laboratoire
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 FR: environ 50 paramètres de laboratoire
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-FR: Bilan de santé avec l’UMI Kernprofil (profil de base).
+FR: Bilan de santé avec l’UMI Core Profile (profil de base).
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-FR: Bilan de santé avec l’UMI Vitalprofil.
+FR: Bilan de santé avec l’UMI Vital Profile.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-FR: (dont laboratoire UMI Kernprofil env. {€})
+FR: (dont laboratoire UMI Core Profile env. {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-FR: (dont laboratoire UMI Vitalprofil env. {€})
+FR: (dont laboratoire UMI Vital Profile env. {€})
 
 DE: Start
 FR: =
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 FR: Consultation de résultats (env. 30 minutes)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-FR: UMI Kernprofil : numération sanguine, valeurs rénales et hépatiques, minéraux, vitamine D, lipides sanguins, HbA1c, CRP ultrasensible, ferritine
+FR: UMI Core Profile : numération sanguine, valeurs rénales et hépatiques, minéraux, vitamine D, lipides sanguins, HbA1c, CRP ultrasensible, ferritine
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-FR: UMI Vitalprofil en plus : Lp(a), vitamines B et acide folique, indice oméga-3, oligo-éléments, stress oxydatif, saturation de la transferrine
+FR: UMI Vital Profile en plus : Lp(a), vitamines B et acide folique, indice oméga-3, oligo-éléments, stress oxydatif, saturation de la transferrine
 
 DE: UMI Kernprofil
-FR: =
+FR: UMI Core Profile
 
 DE: Großes Blutbild
 FR: Hémogramme complet avec formule leucocytaire
@@ -1285,7 +1285,7 @@ DE: Ferritin
 FR: Ferritine
 
 DE: UMI Vitalprofil, zusätzlich
-FR: UMI Vitalprofil, en plus
+FR: UMI Vital Profile, en plus
 
 DE: Lipoprotein(a)
 FR: =
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 FR: Des études montrent que ces valeurs sont nettement plus basses juste après le traitement. Si et comment cela agit sur les troubles individuels n’a pas encore été examiné dans de grandes études contrôlées.
 
 DE: Alle Studien mit Quellen und Grenzen
-FR: Toutes les études avec sources et limites (en allemand)
+FR: Toutes les études avec sources et limites
 
 DE: Eluat-Analyse
 FR: Analyse de l’éluat
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 FR: Prendre rendez-vous pour une consultation longévité
 
 DE: Alle Preise
-FR: Tous les prix (en allemand)
+FR: Tous les prix
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 FR: Femme debout dans la nature, les bras ouverts
@@ -2083,13 +2083,13 @@ DE: Supplements?
 FR: Des compléments alimentaires ?
 
 DE: Nährstoff-Kompass
-FR: =
+FR: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 FR: Ce qui vous manque, ce que vous prenez déjà et ce qui est utile. Avec un plan écrit.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-FR: (dont laboratoire UMI Fokus Mikronährstoffe env. {€})
+FR: (dont laboratoire UMI Focus Micronutrients env. {€})
 
 DE: Immer müde?
 FR: Toujours fatigué(e) ?
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 FR: Si vous vous sentez constamment épuisé(e), notre équipe médicale y regarde de plus près.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-FR: (dont laboratoire UMI Fokus Energie env. {€})
+FR: (dont laboratoire UMI Focus Energy env. {€})
 
 DE: Start hier
 FR: Commencer ici
 
 DE: Longevity Kompass
-FR: =
+FR: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-FR: Consultation longévité, analyses avec l’UMI Zellprofil (environ 45 valeurs : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.
+FR: Consultation longévité, analyses avec l’UMI Cell Profile (environ 45 valeurs : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-FR: (dont laboratoire UMI Zellprofil env. {€})
+FR: (dont laboratoire UMI Cell Profile env. {€})
 
 DE: Mehr messen
 FR: Mesurer davantage
 
 DE: Longevity Kompass Plus
-FR: =
+FR: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-FR: Le bilan avec l’UMI Zellprofil Plus : les métaux lourds en plus.
+FR: Le bilan avec l’UMI Cell Profile Plus : les métaux lourds en plus.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-FR: (dont laboratoire UMI Zellprofil Plus env. {€})
+FR: (dont laboratoire UMI Cell Profile Plus env. {€})
 
 DE: Auftanken
 FR: Recharger
@@ -2149,7 +2149,7 @@ DE: Kur
 FR: Cure
 
 DE: Regenerationskuren
-FR: Cures de régénération
+FR: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 FR: Hyperthermie corps entier, oxyvénation ou laser coloré : des rendez-vous fixes que vous réservez à votre récupération.
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 FR: Bilan · Mesurer
 
 DE: Longevity Kompass: messen, wo du stehst
-FR: Longevity Kompass : mesurer où vous en êtes
+FR: Longevity Compass : mesurer où vous en êtes
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 FR: Deux niveaux de mesure : où en êtes-vous, et de quoi votre corps a-t-il besoin ? Avec profil de laboratoire, échographie et consultation de résultats détaillée.
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 FR: environ 45 paramètres de laboratoire
 
 DE: Longevity-Check mit UMI Zellprofil.
-FR: Bilan longévité avec l’UMI Zellprofil.
+FR: Bilan longévité avec l’UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 FR: environ 45 paramètres de laboratoire + métaux lourds
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-FR: Bilan longévité avec l’UMI Zellprofil Plus.
+FR: Bilan longévité avec l’UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 FR: Échographie de l’abdomen supérieur (foie, vésicule biliaire, pancréas, reins)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-FR: UMI Zellprofil : profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse, indice HOMA
+FR: UMI Cell Profile : profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse, indice HOMA
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-FR: Métaux lourds (UMI Zellprofil Plus)
+FR: Métaux lourds (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-FR: Avec le Longevity Kompass Plus, un contrôle après 6 mois est possible sur demande, moyennant supplément.
+FR: Avec le Longevity Compass Plus, un contrôle après 6 mois est possible sur demande, moyennant supplément.
 
 DE: UMI Zellprofil
-FR: =
+FR: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-FR: toutes les valeurs de l’UMI Kernprofil
+FR: toutes les valeurs de l’UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 FR: Indice HOMA (résistance à l’insuline)
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 FR: Peroxydation lipidique et LDL oxydé
 
 DE: UMI Zellprofil Plus, zusätzlich
-FR: UMI Zellprofil Plus, en plus
+FR: UMI Cell Profile Plus, en plus
 
 DE: Schwermetalle
 FR: Métaux lourds
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 FR: Forfaits de traitement longévité
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-FR: Les deux forfaits commencent par le Longevity Kompass Plus et associent la mesure à des traitements ciblés. Chaque prix couvre l’ensemble du forfait.
+FR: Les deux forfaits commencent par le Longevity Compass Plus et associent la mesure à des traitements ciblés. Chaque prix couvre l’ensemble du forfait.
 
 DE: Behandlungspaket
 FR: Forfait de traitement
 
 DE: Longevity Aufbruch
-FR: =
+FR: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 FR: Diagnostic approfondi plus une perfusion et deux séances d’hyperthermie.
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 FR: Une année d’accompagnement médical avec diagnostic approfondi et diverses thérapies.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-FR: (dont laboratoire UMI Zellprofil Plus 2× env. {€})
+FR: (dont laboratoire UMI Cell Profile Plus 2× env. {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-FR: Longevity Kompass Plus (consultation, analyse du SNA, échographie,
+FR: Longevity Compass Plus (consultation, analyse du SNA, échographie,
 
 DE: UMI Zellprofil Plus
-FR: =
+FR: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 FR: avec métaux lourds, consultation de résultats)
@@ -2275,40 +2275,40 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 FR: Comprendre les plantes médicinales et les utiliser en toute sécurité, avec notre Phytopraktikerin (conseillère en phytothérapie). Aussi pendant la ménopause.
 
 DE: › Longevity Kompass
-FR: › Longevity Kompass
+FR: › Longevity Compass
 
 DE: Paket · UMI Longevity
 FR: Forfait · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-FR: Longevity Kompass : votre bilan longévité à Stuttgart
+FR: Longevity Compass : votre bilan longévité à Stuttgart
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-FR: Savoir où vous en êtes. Le Longevity Kompass mesure ce qui compte pour bien vieillir : inflammation, glycémie, lipides sanguins, micronutriments et votre système nerveux. Vous recevez ensuite un plan personnel.
+FR: Savoir où vous en êtes. Le Longevity Compass mesure ce qui compte pour bien vieillir : inflammation, glycémie, lipides sanguins, micronutriments et votre système nerveux. Vous recevez ensuite un plan personnel.
 
 DE: Entspannte Frau auf dem Sofa
 FR: Femme détendue sur un canapé
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-FR: Ces paramètres de laboratoire font partie du Longevity Kompass (UMI Zellprofil)
+FR: Ces paramètres de laboratoire font partie du Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
-FR: Tous les profils de laboratoire UMI (en allemand)
+FR: Tous les profils de laboratoire UMI
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-FR: =
+FR: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-FR: Métaux lourds en plus, contrôle après 6 mois sur demande moyennant supplément. Prix env. {€} (dont laboratoire UMI Zellprofil Plus env. {€}).
+FR: Métaux lourds en plus, contrôle après 6 mois sur demande moyennant supplément. Prix env. {€} (dont laboratoire UMI Cell Profile Plus env. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-FR: Accompagner la ménopause avec le savoir des plantes.
+FR: Accompagner la ménopause avec Herbal Medicine.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 FR: Bouffées de chaleur, nuits agitées, humeur changeante : beaucoup de femmes veulent savoir ce qu’elles peuvent faire elles-mêmes pendant cette période. Evelyn Gentsch a étudié en profondeur les plantes de la ménopause au cours de sa formation de Phytopraktikerin (conseillère en phytothérapie). Elle explique quelles plantes sont traditionnellement utilisées, ce que l’on en sait et à quoi faire attention en matière de qualité et d’interactions.
 
 DE: Zur Beratung Pflanzenwissen
-FR: Vers la consultation « savoir des plantes » (en allemand)
+FR: Vers la consultation Herbal Medicine
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 FR: Cabinet de consultation chez UMI Stuttgart
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 FR: Ferritine (réserves en fer)
 
 DE: Alle UMI Laborprofile →
-FR: Tous les profils de laboratoire UMI (en allemand) →
+FR: Tous les profils de laboratoire UMI →
 
 DE: Nervensystem-Messung (VNS)
 FR: Mesure du système nerveux (SNA)
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 FR: Moins adapté si …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-FR: vous avez des troubles aigus ; l’Energie-Kompass ou une première consultation chez UMI Médecine conviennent alors mieux
+FR: vous avez des troubles aigus ; l’Energy Compass ou une première consultation chez UMI Médecine conviennent alors mieux
 
 DE: du nur einzelne Werte ohne Gespräch willst
 FR: vous voulez seulement des valeurs isolées sans consultation
@@ -2410,4 +2410,3030 @@ DE: Nach dem Check: gezielt auftanken.
 FR: Après le bilan : recharger de manière ciblée.
 
 DE: Zur NAD+-Kur
-FR: Vers la cure de NAD+ (en allemand)
+FR: Vers la cure de NAD+
+
+# --- Weitere Seiten (12.12.2026) ---
+
+DE: Gutscheine
+FR: Bons cadeaux
+
+DE: › Wunschbetrag
+FR: › Montant libre
+
+DE: Gutschein · Wunschbetrag
+FR: Bon cadeau · montant libre
+
+DE: Ihr Wunschbetrag
+FR: Votre montant
+
+DE: Wählen Sie Motiv und Betrag ab {€}. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.
+FR: Choisissez un motif et un montant à partir de {€}. Après l’achat, votre montant figure automatiquement sur le bon à imprimer.
+
+DE: Wertgutschein ab {€}
+FR: Bon cadeau à partir de {€}
+
+DE: Motiv
+FR: Motif
+
+DE: Motiv Gesundheit
+FR: Motif Santé
+
+DE: Motiv Longevity
+FR: Motif Longevity
+
+DE: Ihr Betrag in Euro, mindestens {€}
+FR: Votre montant en euros, au moins {€}
+
+DE: Bitte geben Sie einen Betrag ab {€} ein.
+FR: Veuillez saisir un montant d’au moins {€}.
+
+DE: Weiter zur sicheren Zahlung
+FR: Continuer vers le paiement sécurisé
+
+DE: Sie zahlen über unseren Zahlungsanbieter Stripe. Ihr Betrag ist dort schon eingetragen, bitte ändern Sie ihn dort nicht mehr. Danach steht er automatisch auf dem Gutschein zum Ausdrucken.
+FR: Vous payez via notre prestataire de paiement Stripe. Votre montant y est déjà saisi, merci de ne plus le modifier. Il figurera ensuite automatiquement sur le bon à imprimer.
+
+DE: › Einlösen
+FR: › Utiliser
+
+DE: Sie haben einen Gutschein von UMI Stuttgart bekommen?
+FR: Vous avez reçu un bon cadeau d’UMI Stuttgart ?
+
+DE: Schön, dass Sie da sind. Der Gutschein gilt für alle unsere Leistungen. So einfach geht es:
+FR: Nous sommes ravis de vous accueillir. Le bon est valable pour toutes nos prestations. C’est très simple :
+
+DE: online über Doctolib oder telefonisch. Sagen Sie uns gern dazu, dass Sie einen Gutschein haben.
+FR: en ligne via Doctolib ou par téléphone. N’hésitez pas à nous dire que vous avez un bon cadeau.
+
+DE: Gutschein mitbringen
+FR: Apporter le bon
+
+DE: ausgedruckt oder auf dem Handy. Wichtig ist die Gutscheinnummer.
+FR: imprimé ou sur votre téléphone. Le numéro du bon est essentiel.
+
+DE: Im Gespräch klären, was passt
+FR: Décider ensemble de ce qui vous convient
+
+DE: Unsere Ärztin bespricht mit Ihnen, welche Leistung sinnvoll ist. Zu den Kosten geben wir Ihnen gern Auskunft, auf Wunsch auch schriftlich als Kostenvoranschlag.
+FR: Notre médecin discute avec vous de la prestation qui a du sens. Nous vous renseignons volontiers sur les coûts, et sur demande par écrit sous forme de devis.
+
+DE: Verrechnen
+FR: Déduction
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Rest bleibt als Guthaben für später.
+FR: Le bon est déduit de la facture. Le reste éventuel reste disponible comme avoir.
+
+DE: Ursachen finden, gründlich und ärztlich.
+FR: Trouver les causes, de manière approfondie et médicale.
+
+DE: Zu UMI Medizin →
+FR: Vers UMI Médecine →
+
+DE: Wissen, wo du stehst. Gezielt etwas tun.
+FR: Savoir où vous en êtes. Agir de façon ciblée.
+
+DE: Zu UMI Longevity →
+FR: Vers UMI Longevity →
+
+DE: Gültigkeit, Restwert und alle Regeln:
+FR: Validité, valeur restante et toutes les règles :
+
+DE: › Vertrag widerrufen
+FR: › Se rétracter d’un contrat
+
+DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
+FR: Vous avez acheté un bon cadeau en ligne chez UMI Stuttgart et souhaitez vous rétracter ? C’est possible dans les 14 jours suivant l’achat, sans motif. Remplissez les trois champs et cliquez sur « Confirmer la rétractation ». Nous remboursons le montant par le même moyen de paiement, au plus tard sous 14 jours. Détails dans les
+
+DE: Widerrufsbelehrung
+FR: informations sur la rétractation
+
+DE: Ihr Name
+FR: Votre nom
+
+DE: Welcher Kauf?
+FR: Quel achat ?
+
+DE: (Gutscheinnummer, Kaufdatum oder Betrag)
+FR: (numéro du bon, date d’achat ou montant)
+
+DE: z. B. UMI-2026-0012 oder {€} vom 10.12.2026
+FR: p. ex. UMI-2026-0012 ou {€} du 10.12.2026
+
+DE: E-Mail-Adresse für die Eingangsbestätigung
+FR: Adresse e-mail pour l’accusé de réception
+
+DE: Nachricht
+FR: Message
+
+DE: (optional)
+FR: (facultatif)
+
+DE: Widerruf bestätigen
+FR: Confirmer la rétractation
+
+DE: Ihr Widerruf
+FR: Votre rétractation
+
+DE: Name
+FR: Nom
+
+DE: Kauf
+FR: Achat
+
+DE: Zeitpunkt
+FR: Date et heure
+
+DE: Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet.
+FR: Votre messagerie s’est ouverte avec votre rétractation.
+
+DE: Bitte senden Sie die E-Mail ab.
+FR: Veuillez envoyer l’e-mail.
+
+DE: Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat:
+FR: Nous confirmons la réception sans délai par e-mail. Si aucune messagerie ne s’est ouverte :
+
+DE: hier klicken
+FR: cliquez ici
+
+DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
+FR: ou envoyez la rétractation à verwaltung@umi-stuttgart.de.
+
+DE: Diese Angaben drucken
+FR: Imprimer ces informations
+
+DE: Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an
+FR: Vous pouvez aussi vous rétracter par courrier (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne) ou par e-mail à
+
+DE: verwaltung@umi-stuttgart.de
+FR: =
+
+DE: widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.
+FR: . Nous utilisons vos données uniquement pour traiter la rétractation.
+
+DE: › Bedingungen
+FR: › Conditions
+
+DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
+FR: Le bon est un bon de valeur pour le montant indiqué. Il peut être utilisé pour toutes les prestations du cabinet UMI Stuttgart.
+
+DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
+FR: Il est valable jusqu’au 31 décembre de la troisième année suivant l’achat. Un bon acheté en 2026 est valable jusqu’au 31.12.2029.
+
+DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kann eine gewünschte Leistung aus medizinischen Gründen nicht erbracht werden, ist der Gutschein für andere Leistungen einlösbar. Ist das nicht möglich, erstatten wir den Restwert.
+FR: La prestation appropriée est décidée lors de l’entretien médical. Si une prestation souhaitée ne peut pas être réalisée pour des raisons médicales, le bon peut être utilisé pour d’autres prestations. Si cela n’est pas possible, nous remboursons la valeur restante.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
+FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le bon est déduit de la facture. Une valeur restante est conservée comme avoir, un surplus est payé normalement.
+
+DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
+FR: Le paiement en espèces est exclu, sauf disposition contraire au point 3.
+
+DE: Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).
+FR: Le bon est transmissible. En cas de perte, nous le remplaçons sur preuve d’achat (numéro du bon).
+
+DE: Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.
+FR: Les bons sont vendus uniquement à leur valeur nominale. Il n’y a ni remises, ni avantages, ni bons pour un traitement déterminé.
+
+DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
+FR: Les bons achetés en ligne sont payés via le prestataire Stripe. Après réception du paiement, nous établissons le bon avec son numéro et l’envoyons en PDF à l’adresse e-mail indiquée, en règle générale sous 24 heures, le week-end le jour ouvrable suivant.
+
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
+FR: Le remboursement par une assurance maladie privée ou par l’aide de l’employeur public (Beihilfe) dépend de leurs conditions. Les prestations de prévention ne sont généralement pas remboursées.
+
+DE: Widerrufsbelehrung für online gekaufte Gutscheine
+FR: Informations sur la rétractation pour les bons achetés en ligne
+
+DE: Widerrufsrecht
+FR: Droit de rétractation
+
+DE: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+FR: Vous avez le droit de vous rétracter du présent contrat dans un délai de quatorze jours sans donner de motif. Le délai de rétractation est de quatorze jours à compter du jour de la conclusion du contrat.
+
+DE: Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+FR: Pour exercer le droit de rétractation, vous devez nous notifier (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, téléphone
+
+DE: ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter
+FR: ) votre décision de rétractation du présent contrat au moyen d’une déclaration dénuée d’ambiguïté (par exemple une lettre envoyée par la poste ou un e-mail). Vous pouvez utiliser le modèle de formulaire de rétractation ci-dessous, mais ce n’est pas obligatoire. Vous pouvez aussi exercer votre droit de rétractation en ligne sur
+
+DE: umi-stuttgart.de/widerruf
+FR: =
+
+DE: („Vertrag widerrufen“) ausüben.
+FR: (« Se rétracter d’un contrat »).
+
+DE: Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+FR: Pour que le délai de rétractation soit respecté, il suffit que vous transmettiez votre communication relative à l’exercice du droit de rétractation avant l’expiration du délai.
+
+DE: Folgen des Widerrufs
+FR: Effets de la rétractation
+
+DE: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+FR: En cas de rétractation de votre part du présent contrat, nous vous rembourserons tous les paiements reçus de vous, sans retard excessif et en tout état de cause au plus tard quatorze jours à compter du jour où nous sommes informés de votre décision de rétractation du présent contrat. Nous procéderons au remboursement en utilisant le même moyen de paiement que celui que vous aurez utilisé pour la transaction initiale, sauf si vous convenez expressément d’un moyen différent ; en tout état de cause, ce remboursement n’occasionnera pas de frais pour vous.
+
+DE: Muster-Widerrufsformular
+FR: Modèle de formulaire de rétractation
+
+DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+FR: (Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)
+
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
+FR: À l’attention de UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, e-mail verwaltung@umi-stuttgart.de :
+
+DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
+FR: Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur l’achat du bon cadeau suivant (numéro du bon ou montant) :
+
+DE: Bestellt am (*):
+FR: Commandé le (*) :
+
+DE: Name des/der Verbraucher(s):
+FR: Nom du (des) consommateur(s) :
+
+DE: Anschrift des/der Verbraucher(s):
+FR: Adresse du (des) consommateur(s) :
+
+DE: Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+FR: Signature du (des) consommateur(s) (uniquement en cas de notification sur papier) :
+
+DE: Datum:
+FR: Date :
+
+DE: (*) Unzutreffendes streichen.
+FR: (*) Rayer la mention inutile.
+
+DE: Verkäufer
+FR: Vendeur
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+FR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne · téléphone
+
+DE: › Kosten und Erstattung
+FR: › Coûts et remboursement
+
+DE: Was kostet eine Behandlung bei UMI Stuttgart?
+FR: Combien coûte un traitement chez UMI Stuttgart ?
+
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
+FR: Nous sommes un cabinet privé et facturons selon la nomenclature allemande des honoraires médicaux (GOÄ). N’hésitez pas à nous interroger sur les coûts à l’avance, nous vous renseignons en toute transparence. Sur demande, vous recevez un devis écrit.
+
+DE: Vorgespräch buchen
+FR: Réserver un entretien préalable
+
+DE: 1 · Labor
+FR: 1 · Laboratoire
+
+DE: UMI Laborprofile
+FR: UMI Lab Profiles
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
+FR: Environ 500 paramètres de laboratoire disponibles, d’autres sur demande lors de la consultation. Frais de laboratoire selon la GOÄ, facturés directement par le laboratoire ou par UMI.
+
+DE: Angebot
+FR: Prestation
+
+DE: Preis
+FR: Prix
+
+DE: rund 35 Laborwerte, Grundlage für beide Linien
+FR: environ 35 paramètres, la base des deux lignes
+
+DE: UMI Vitalprofil
+FR: UMI Vital Profile
+
+DE: rund 50 Laborwerte, UMI Medizin
+FR: environ 50 paramètres, UMI Médecine
+
+DE: rund 45 Laborwerte, UMI Longevity
+FR: environ 45 paramètres, UMI Longevity
+
+DE: UMI Zellprofil plus Schwermetalle
+FR: UMI Cell Profile plus métaux lourds
+
+DE: UMI Fokus Mikronährstoffe
+FR: UMI Focus Micronutrients
+
+DE: Fokusprofil
+FR: Profil ciblé
+
+DE: UMI Fokus Energie
+FR: UMI Focus Energy
+
+DE: UMI Fokus Stress
+FR: UMI Focus Stress
+
+DE: UMI Fokus Darm
+FR: UMI Focus Gut
+
+DE: UMI Fokus Umwelt
+FR: UMI Focus Environment
+
+DE: ab {€}, je nach Fragestellung
+FR: à partir de {€}, selon la question
+
+DE: 2 · Check-ups
+FR: 2 · Bilans de santé
+
+DE: UMI Check-ups
+FR: Bilans de santé UMI
+
+DE: Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.
+FR: Nos forfaits Compass : consultation, mesures et laboratoire en un seul parcours. La part de laboratoire est indiquée en dessous.
+
+DE: Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor
+FR: Consultation médicale, analyse du SNA et discussion des résultats, sans laboratoire
+
+DE: wie Start, mit UMI Kernprofil
+FR: comme Start, avec UMI Core Profile
+
+DE: wie Start, mit UMI Vitalprofil
+FR: comme Start, avec UMI Vital Profile
+
+DE: Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung
+FR: Consultation, UMI Cell Profile, analyse du SNA, échographie, discussion des résultats
+
+DE: wie Longevity Kompass, mit UMI Zellprofil Plus
+FR: comme Longevity Compass, avec UMI Cell Profile Plus
+
+DE: Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan
+FR: Micronutriments au laboratoire, vérification des compléments pris, plan écrit
+
+DE: Ursachen von Energiemangel finden
+FR: Trouver les causes du manque d’énergie
+
+DE: Umwelt-Kompass
+FR: Environmental Compass
+
+DE: Umweltbelastung prüfen, Labor je nach Fragestellung
+FR: Vérifier l’exposition environnementale, laboratoire selon la question
+
+DE: ca. {€} zzgl. Labor
+FR: env. {€} plus laboratoire
+
+DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
+FR: (laboratoire UMI Focus Environment à partir de {€}, selon la question)
+
+DE: 3 · Infusionen
+FR: 3 · Perfusions
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
+FR: Chaque prix comprend un court entretien médical avant la perfusion. La même perfusion dans les 4 semaines coûte env. {€} de moins, NAD+ env. {€} de moins, car l’entretien n’est alors pas facturé à nouveau. Avant la première perfusion de NAD+, un entretien d’information approfondi a lieu, inclus dans le prix. Une cure coûte la somme des perfusions individuelles.
+
+DE: Winter
+FR: =
+
+DE: Vitamin C 7,5 g, Zink, Lysin
+FR: Vitamine C 7,5 g, zinc, lysine
+
+DE: Winter Plus
+FR: =
+
+DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren
+FR: Eumetabol Immun : préparation prête à l’emploi avec vitamines, oligo-éléments et acides aminés
+
+DE: Myers-Infusion
+FR: Perfusion de Myers
+
+DE: Vitamin C, B-Vitamine, Folsäure
+FR: Vitamine C, vitamines B, acide folique
+
+DE: Recharge
+FR: =
+
+DE: Mikronährstoff-Rezeptur als Fertigpräparat
+FR: Formule de micronutriments, préparation prête à l’emploi
+
+DE: Recharge Plus
+FR: =
+
+DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
+FR: formule de micronutriments étendue selon le protocole du cabinet
+
+DE: Recharge Premium
+FR: =
+
+DE: Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen
+FR: Eumetabol Fatigue : préparation prête à l’emploi avec micronutriments
+
+DE: Sport
+FR: =
+
+DE: vier Aminosäuren
+FR: quatre acides aminés
+
+DE: Sport Plus
+FR: =
+
+DE: L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.
+FR: L-carnitine, glutathion, minéraux, vitamine C, vitamines B, etc.
+
+DE: Night Out
+FR: =
+
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
+FR: Électrolytes, glucose, magnésium · de préférence avant la soirée
+
+DE: Longevity
+FR: =
+
+DE: Eumetabol Detox: Fertigpräparat mit Mikronährstoffen
+FR: Eumetabol Detox : préparation prête à l’emploi avec micronutriments
+
+DE: Longevity Plus
+FR: =
+
+DE: mit Spermidin
+FR: avec spermidine
+
+DE: Longevity Premium
+FR: =
+
+DE: mit Polyphenolen aus der Olive (Oliphenolia)
+FR: avec polyphénols d’olive (Oliphenolia)
+
+DE: Glow
+FR: =
+
+DE: Rezeptur für Haut und Haar
+FR: Formule pour la peau et les cheveux
+
+DE: Glow Plus
+FR: =
+
+DE: Rezeptur für Haut und Haar mit Spermidin
+FR: Formule pour la peau et les cheveux avec spermidine
+
+DE: Mito
+FR: =
+
+DE: Mitochondrien-Rezeptur
+FR: Formule mitochondries
+
+DE: Mito Plus
+FR: =
+
+DE: Mitochondrien-Rezeptur mit Spermidin
+FR: Formule mitochondries avec spermidine
+
+DE: NAD+
+FR: =
+
+DE: NAD+ 250 mg, langsam über etwa 3 Stunden
+FR: NAD+ 250 mg, lentement sur environ 3 heures
+
+DE: 4 · Therapien
+FR: 4 · Thérapies
+
+DE: Therapien
+FR: Thérapies
+
+DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
+FR: Traitements individuels et cures. Les perfusions d’accompagnement sont comprises dans le prix de l’INUSpheresis®.
+
+DE: INUSpherese, Aufklärungsgespräch
+FR: INUSpheresis®, entretien d’information
+
+DE: einmalig
+FR: une seule fois
+
+DE: INUSpherese, zwei Behandlungen
+FR: INUSpheresis®, deux traitements
+
+DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
+FR: en 3 à 4 jours, avec perfusions d’accompagnement
+
+DE: INUSpherese, Folgebehandlung
+FR: INUSpheresis®, traitement de suivi
+
+DE: je Behandlung, mit Begleitinfusion
+FR: par traitement, avec perfusion d’accompagnement
+
+DE: H.E.L.P.-Apherese, Aufklärungsgespräch
+FR: Aphérèse H.E.L.P., entretien d’information
+
+DE: H.E.L.P.-Apherese, Sitzung
+FR: Aphérèse H.E.L.P., séance
+
+DE: verfügbar ab Anfang 2027, je Sitzung
+FR: disponible à partir de début 2027, par séance
+
+DE: je Sitzung
+FR: par séance
+
+DE: Oxyvenierung
+FR: Oxyvénation
+
+DE: Kur mit 12 Sitzungen
+FR: Cure de 12 séances
+
+DE: Farblaser
+FR: Laser couleur
+
+DE: Akupunktur
+FR: Acupuncture
+
+DE: bei unserer Heilpraktikerin, je Sitzung
+FR: chez notre naturopathe, par séance
+
+DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
+FR: Conseil avec notre phytopraticienne, 30, 45 ou 60 minutes
+
+DE: 5 · Behandlungspakete
+FR: 5 · Forfaits de traitement
+
+DE: Behandlungspakete
+FR: Forfaits de traitement
+
+DE: Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.
+FR: Diagnostic et traitements en un seul forfait. Le prix s’applique à l’ensemble du forfait.
+
+DE: Darm-Balance
+FR: Gut Balance
+
+DE: Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.
+FR: Flore intestinale et muqueuse : analyse et traitements d’accompagnement.
+
+DE: (darin enthalten Labor UMI Fokus Darm ca. {€})
+FR: (dont laboratoire UMI Focus Gut env. {€})
+
+DE: Stress-Neustart
+FR: Stress Reset
+
+DE: Stress und Erschöpfung verstehen.
+FR: Comprendre le stress et l’épuisement.
+
+DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
+FR: (dont laboratoire UMI Focus Stress env. {€})
+
+DE: UMI Neustart
+FR: UMI Restart
+
+DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
+FR: Bilan de santé avec UMI Vital Profile plus un Regeneration Programme.
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
+FR: Deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement avant et après.
+
+DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
+FR: Le forfait INUSpheresis®, complété par une hyperthermie du corps entier.
+
+DE: Mit einer zweiten Runde nach sechs Wochen.
+FR: Avec un second cycle après six semaines.
+
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
+FR: Tous les prix sont des prix approximatifs selon la nomenclature allemande des honoraires médicaux (GOÄ) ; le montant dépend de l’étendue réelle. Conseil Herbal Medicine TVA incluse, pas une prestation GOÄ. Les prestations de prévention ne sont généralement pas remboursées par les assurances maladie privées.
+
+DE: Kostenvoranschlag auf Wunsch
+FR: Devis sur demande
+
+DE: Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.
+FR: Demandez-nous avant le traitement combien il coûtera probablement. Nous vous renseignons en toute transparence. Si vous le souhaitez par écrit, par exemple pour votre assurance, nous établissons un devis.
+
+DE: Hilfe beim Erstattungsantrag
+FR: Aide pour la demande de remboursement
+
+DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
+FR: Pour votre assurance maladie privée ou la Beihilfe, nous rassemblons les documents nécessaires et vous expliquons ce qu’il faut envoyer.
+
+DE: Gesetzlich versichert?
+FR: Assuré auprès d’une caisse légale ?
+
+DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.
+FR: Vous êtes le bienvenu en tant que patient payant vous-même. Nous vous conseillons ouvertement sur les coûts à l’avance.
+
+DE: Was kostet eine Blutwäsche (Apherese)?
+FR: Combien coûte une épuration du sang (aphérèse) ?
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+FR: INUSpheresis® selon la GOÄ : entretien d’information env. {€}, deux traitements en 3 à 4 jours env. {€}, traitements de suivi env. {€} chacun. Sur demande, vous recevez un devis à l’avance.
+
+DE: Zahlt die private Krankenversicherung?
+FR: L’assurance maladie privée paie-t-elle ?
+
+DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+FR: Cela dépend de votre contrat et de la justification médicale. Pour les traitements liés à une maladie, les assureurs et la Beihilfe remboursent souvent une partie. Les prestations de prévention et de longévité ne sont généralement pas remboursées. Renseignez-vous de préférence à l’avance auprès de votre assurance. Pour votre demande, nous établissons un devis sur demande.
+
+DE: Behandeln Sie gesetzlich Versicherte?
+FR: Traitez-vous les assurés des caisses légales ?
+
+DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
+FR: Oui, en tant que patients payant eux-mêmes. Nous sommes un cabinet privé et ne facturons pas les caisses d’assurance maladie légales.
+
+DE: Warum steht „voraussichtlich“ vor den Preisen?
+FR: Pourquoi « prévisionnel » figure-t-il devant les prix ?
+
+DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
+FR: Les prestations médicales doivent être facturées selon la GOÄ. Le montant exact résulte des prestations réellement fournies. Nos prix décrivent ce que coûte habituellement un forfait.
+
+DE: Gibt es Rabatte?
+FR: Y a-t-il des remises ?
+
+DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
+FR: Non. Les médecins n’ont pas le droit d’accorder des remises sur les traitements. Si vous recevez la même perfusion dans les 4 semaines, elle coûte un peu moins cher, car l’entretien médical n’est alors pas facturé à nouveau selon la GOÄ.
+
+DE: › Über uns
+FR: › À propos
+
+DE: Über UMI Stuttgart
+FR: À propos d’UMI Stuttgart
+
+DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
+FR: L’Umweltmedizinisches Institut Stuttgart (Institut de médecine environnementale), UMI en abrégé, est un cabinet privé à Stuttgart-Vaihingen depuis 2023. Notre approche : nous ne demandons pas seulement quels troubles vous avez, mais aussi d’où ils peuvent venir, par exemple de l’environnement, de l’alimentation, du métabolisme ou du mode de vie.
+
+DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
+FR: Sous le toit d’UMI Stuttgart, deux domaines travaillent ensemble.
+
+DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region.
+FR: représente le diagnostic et la thérapie médicale, avec des domaines comme la médecine interne, la médecine environnementale et les procédés de régénération. Notre INUSpheresis® Center en fait partie, l’un des rares de la région.
+
+DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
+FR: s’adresse aux personnes en bonne santé qui veulent le rester, avec bilans, perfusions et conseils.
+
+DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
+FR: Notre petite équipe composée d’une médecin, d’infirmières diplômées et de la gestion du cabinet prend le temps pour vous. Nous travaillons avec des entretiens approfondis, un diagnostic de laboratoire moderne et des procédés que nous vous expliquons ouvertement et clairement.
+
+DE: Unsere Räume
+FR: Nos locaux
+
+DE: Patientenwartezimmer in der Praxis
+FR: Salle d’attente du cabinet
+
+DE: Das Team von UMI Stuttgart
+FR: L’équipe d’UMI Stuttgart
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
+FR: Médecin, naturopathe et infirmières diplômées avec de longues années d’expérience en dialyse et aphérèse. Nous prenons le temps, écoutons et expliquons ce que nous faisons.
+
+DE: Namrata Kafle, Ärztin für Innere Medizin
+FR: Namrata Kafle, médecin en médecine interne
+
+DE: Ärztin für Innere Medizin
+FR: Médecin en médecine interne
+
+DE: Werdegang
+FR: Parcours
+
+DE: 2011 Bachelor Medizin, Bangladesch
+FR: 2011 Licence de médecine, Bangladesh
+
+DE: 2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal
+FR: 2013 Médecin assistante, urgences et médecine interne, Katmandou, Népal
+
+DE: 2017 Assistenzärztin, AMEOS Gruppe Halberstadt
+FR: 2017 Médecin assistante, groupe AMEOS, Halberstadt
+
+DE: 2019 Approbation in Deutschland
+FR: 2019 Autorisation d’exercer en Allemagne
+
+DE: 2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen
+FR: 2022 Médecin assistante, médecine interne, RKH Bietigheim-Bissingen
+
+DE: 2023 Assistenzärztin, Filderklinik Stuttgart
+FR: 2023 Médecin assistante, Filderklinik Stuttgart
+
+DE: Naturheilkunde
+FR: Naturopathie
+
+DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
+FR: Aurelia Bürgler, naturopathe (Heilpraktikerin), thérapeute en relaxation
+
+DE: Heilpraktikerin, Entspannungstherapeutin
+FR: Naturopathe (Heilpraktikerin), thérapeute en relaxation
+
+DE: 2012 Entspannungstherapeutin, Stuttgart
+FR: 2012 Thérapeute en relaxation, Stuttgart
+
+DE: 2015 Zulassung als Heilpraktikerin, Tübingen
+FR: 2015 Agrément de naturopathe (Heilpraktikerin), Tübingen
+
+DE: seit 2015 eigene Praxis
+FR: cabinet propre depuis 2015
+
+DE: 2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen
+FR: 2023 à 2026 thérapeute au Börner Lebenswerk, Tübingen
+
+DE: INUSpherese-Zentrum und Pflege
+FR: INUSpheresis® Center et soins
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+FR: Michaela Gusic, responsable de l’INUSpheresis® Center, infirmière diplômée spécialisée en néphrologie
+
+DE: Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+FR: Responsable de l’INUSpheresis® Center, infirmière diplômée spécialisée en néphrologie
+
+DE: 1998 examinierte Krankenschwester
+FR: 1998 Infirmière diplômée
+
+DE: 1998 Dialyse, Klinikum Stuttgart
+FR: 1998 Dialyse, Klinikum Stuttgart
+
+DE: 2017 Leitung Dialysestation, Klinikum Stuttgart
+FR: 2017 Responsable du service de dialyse, Klinikum Stuttgart
+
+DE: seit 2021 zertifizierte Qualitätsmanagement-Beauftragte
+FR: depuis 2021 responsable qualité certifiée
+
+DE: 1999 examinierte Kinderkrankenschwester
+FR: 1999 Infirmière puéricultrice diplômée
+
+DE: 2001 Kinderchirurgie, Schwäbisch Hall
+FR: 2001 Chirurgie pédiatrique, Schwäbisch Hall
+
+DE: 2004 Kinderdialyse, Universitätsklinikum Tübingen
+FR: 2004 Dialyse pédiatrique, CHU de Tübingen
+
+DE: 2019 Hausarztpraxis Herrenberg
+FR: 2019 Cabinet de médecine générale, Herrenberg
+
+DE: 2025 Ausbildung Heilpflanzenkunde und Phytotherapie
+FR: 2025 Formation en plantes médicinales et phytothérapie
+
+DE: Verwaltung
+FR: Administration
+
+DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
+FR: Bini Göller, gestion du cabinet, diplômée en gestion d’entreprise (Dipl.-Betriebswirtin FH)
+
+DE: Bini Göller
+FR: =
+
+DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
+FR: Gestion du cabinet, diplômée en gestion d’entreprise (Dipl.-Betriebswirtin FH)
+
+DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
+FR: 2003 Diplômée en gestion d’entreprise (Dipl.-Betriebswirtin FH), Reutlingen
+
+DE: Vertrieb und Controlling bei Bosch und der Daimler AG
+FR: Vente et contrôle de gestion chez Bosch et Daimler AG
+
+DE: 2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart
+FR: 2018 Responsable du secrétariat, Institut de psychanalyse de la DPG Stuttgart
+
+DE: Was Patientinnen und Patienten über uns sagen,
+FR: Ce que les patientes et patients disent de nous,
+
+DE: lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.
+FR: vous le lirez dans nos avis sur Google. Les avis proviennent d’utilisateurs de Google, nous n’avons aucune influence sur leur contenu.
+
+DE: Bewertungen auf Google
+FR: Avis sur Google
+
+DE: Wir suchen Verstärkung
+FR: Nous recrutons
+
+DE: für Pflege und Ärzteteam.
+FR: pour l’équipe soignante et médicale.
+
+DE: Zu den Stellen
+FR: Voir les offres
+
+DE: Über uns
+FR: À propos
+
+DE: › Unsere Räume
+FR: › Nos locaux
+
+DE: Ruhige Räume für Gespräch und Behandlung
+FR: Des pièces calmes pour l’entretien et le traitement
+
+DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
+FR: Notre cabinet à Stuttgart-Vaihingen dispose de pièces dédiées aux entretiens, perfusions, thérapies par la chaleur et à l’aphérèse. Voici un premier aperçu.
+
+DE: Empfang
+FR: Accueil
+
+DE: Patientenwartezimmer mit Stühlen und Tisch
+FR: Salle d’attente avec chaises et table
+
+DE: Patientenwartezimmer
+FR: Salle d’attente
+
+DE: Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze
+FR: Cabinet de consultation lumineux avec bureau, chaises et plante
+
+DE: Sprechzimmer
+FR: Cabinet de consultation
+
+DE: Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege
+FR: Cabinet de consultation avec bureau, étagère et table d’examen
+
+DE: Heller Flur mit Bildern und Sitzgelegenheiten
+FR: Couloir lumineux avec tableaux et sièges
+
+DE: Flur
+FR: Couloir
+
+DE: Behandlungsraum mit Apherese-Geräten und Liegen
+FR: Salle de soins avec appareils d’aphérèse et lits
+
+DE: Apherese-Raum
+FR: Salle d’aphérèse
+
+DE: Liege für die Ganzkörperhyperthermie
+FR: Lit pour l’hyperthermie du corps entier
+
+DE: Hyperthermie
+FR: Hyperthermie
+
+DE: › Karriere
+FR: › Carrière
+
+DE: Karriere
+FR: Carrière
+
+DE: Werden Sie Teil unseres Teams
+FR: Rejoignez notre équipe
+
+DE: Gestalten Sie mit uns Medizin, die den Menschen in den Mittelpunkt stellt. Ein kleines Team, eine besondere Therapie und Zeit für Patientinnen und Patienten.
+FR: Construisez avec nous une médecine qui place l’humain au centre. Une petite équipe, une thérapie particulière et du temps pour les patients.
+
+DE: Jetzt bewerben
+FR: Postuler maintenant
+
+DE: Voll- oder Teilzeit
+FR: Temps plein ou temps partiel
+
+DE: Dialyse- oder Apheresefachkraft (m/w/d)
+FR: Spécialiste en dialyse ou en aphérèse (h/f/d)
+
+DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
+FR: Vous accompagnez les patients pendant l’INUSpheresis® et l’aphérèse H.E.L.P. Vous avez une formation en soins infirmiers, idéalement une expérience en dialyse. Nous offrons des horaires réguliers sans gardes hospitalières classiques.
+
+DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
+FR: Médecin (h/f/d) intéressé(e) par la médecine environnementale et holistique
+
+DE: Sie haben eine Approbation und möchten Patientinnen und Patienten gründlich und mit Zeit betreuen. Wir behandeln Privatversicherte und Selbstzahler.
+FR: Vous avez l’autorisation d’exercer et souhaitez suivre les patients de manière approfondie et avec du temps. Nous traitons des assurés privés et des patients payant eux-mêmes.
+
+DE: angestellt oder auf Honorarbasis
+FR: salarié ou en libéral
+
+DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
+FR: Médecin assistant ou spécialiste comme remplaçant régulier (h/f/d)
+
+DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
+FR: Remplacement pendant les congés, formations et maladies dans notre cabinet de Stuttgart-Vaihingen. Une formation à l’INUSpheresis® est incluse.
+
+DE: auf Honorarbasis
+FR: en libéral
+
+DE: Ärztin oder Arzt im Ruhestand als regelmäßige Vertretung (m/w/d)
+FR: Médecin retraité comme remplaçant régulier (h/f/d)
+
+DE: Wie oben, für erfahrene Kolleginnen und Kollegen, die weiter in einem kleinen Team arbeiten möchten.
+FR: Comme ci-dessus, pour des collègues expérimentés qui souhaitent continuer à travailler dans une petite équipe.
+
+DE: Bewerbungen bitte per E-Mail an
+FR: Candidatures par e-mail à
+
+DE: Behandlungsraum für die INUSpherese
+FR: Salle de traitement pour l’INUSpheresis®
+
+DE: › Studien
+FR: › Études
+
+DE: Forschung · Apherese
+FR: Recherche · aphérèse
+
+DE: Was Studien zeigen
+FR: Ce que montrent les études
+
+DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
+FR: La plupart des études sur l’INUSpheresis® et les procédés d’aphérèse apparentés comparent les valeurs avant et après le traitement. Nous les avons classées par valeurs mesurées et avons indiqué pour chaque étude ses limites. Notre médecin clarifie lors d’un entretien personnel si un procédé vous convient.
+
+DE: Umweltstoffe: PFAS und Mikroplastik
+FR: Substances environnementales : PFAS et microplastiques
+
+DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
+FR: On étudie depuis quelques années si les substances environnementales liées aux protéines et aux graisses du sang peuvent être réduites par des procédés d’aphérèse.
+
+DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
+FR: Bornstein SR et al. · Brain Health 2026 · TU Dresde
+
+DE: Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)
+FR: Étude expérimentale avec 34 personnes, deux doubles filtrations chacune (INUSpheresis®)
+
+DE: Ergebnis:
+FR: Résultat :
+
+DE: PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.
+FR: PFAS dans le sang jusqu’à 25 % plus bas après deux séances (sous-groupe de 14 personnes). Particules de polyéthylène mesurées plus bas chez 4 personnes.
+
+DE: Grenzen:
+FR: Limites :
+
+DE: Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.
+FR: Petits sous-groupes, sans groupe témoin. Les auteurs travaillent étroitement avec le procédé.
+
+DE: Zur Studie
+FR: Vers l’étude
+
+DE: Liu WS u. a. · Bioengineering 2023 · Taiwan
+FR: Liu WS et al. · Bioengineering 2023 · Taïwan
+
+DE: Vorher-nachher-Studie zur Doppelfiltration (DFPP)
+FR: Étude avant-après sur la double filtration (DFPP)
+
+DE: Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.
+FR: Après la double filtration, le PFOS, une substance PFAS fréquente, et les marqueurs inflammatoires dans le sang étaient plus bas.
+
+DE: Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.
+FR: Sans groupe témoin. Indépendante du fabricant de l’INUSpheresis®.
+
+DE: Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne
+FR: Gasiorowski R et al. · JAMA Network Open 2022 · Melbourne
+
+DE: Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate
+FR: Étude randomisée avec 285 pompiers sur 12 mois
+
+DE: Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.
+FR: Un don de plasma régulier toutes les six semaines a abaissé les taux de PFAS dans le sang d’environ 30 %, nettement plus que dans le groupe témoin.
+
+DE: Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.
+FR: Procédé différent (don de plasma), mais montre que les PFAS peuvent être réduits par le plasma.
+
+DE: Journal of Clinical Apheresis 2025
+FR: =
+
+DE: Fallserie zur Doppelfiltration
+FR: Série de cas sur la double filtration
+
+DE: Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.
+FR: Des métaux lourds, des composés organiques volatils et d’autres substances environnementales ont été trouvés dans le filtre (éluat). Les quantités variaient fortement.
+
+DE: Kleine Fallzahl.
+FR: Petit nombre de cas.
+
+DE: Scholkmann F, Gatti AM · Compounds 2022
+FR: =
+
+DE: Fallbericht, eine Person
+FR: Rapport de cas, une personne
+
+DE: Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.
+FR: Des micro- et nanoparticules ont été détectées au microscope électronique dans l’éluat d’une double filtration.
+
+DE: Einzelfall, keine Aussage über die Menge im Körper.
+FR: Cas unique, aucune indication sur la quantité dans le corps.
+
+DE: ClinicalTrials.gov NCT07658443 · laufend
+FR: ClinicalTrials.gov NCT07658443 · en cours
+
+DE: Registrierte Studie zur Doppelfiltration (DFPP)
+FR: Étude enregistrée sur la double filtration (DFPP)
+
+DE: Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.
+FR: Examine si la double filtration réduit les microplastiques et les PFAS dans le sang.
+
+DE: Ergebnisse liegen noch nicht vor.
+FR: Pas encore de résultats.
+
+DE: Entzündungswerte und Gerinnungseiweiße
+FR: Marqueurs inflammatoires et protéines de coagulation
+
+DE: Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.
+FR: Les marqueurs inflammatoires comme la CRP et les protéines de coagulation comme le fibrinogène sont de grosses molécules et sont donc retenus dans le filtre.
+
+DE: CRP und Fibrinogen waren nach den Behandlungen niedriger.
+FR: La CRP et le fibrinogène étaient plus bas après les traitements.
+
+DE: Ohne Kontrollgruppe, Messung kurz nach der Behandlung.
+FR: Sans groupe témoin, mesure peu après le traitement.
+
+DE: Studie 2025 · retrospektive Auswertung
+FR: Étude 2025 · analyse rétrospective
+
+DE: Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten
+FR: Double filtration (DFPP), analyse de données de traitement existantes
+
+DE: Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.
+FR: Les indices d’inflammation calculés à partir de la numération sanguine étaient plus bas après la double filtration.
+
+DE: Rückblickende Auswertung, ohne Kontrollgruppe.
+FR: Analyse rétrospective, sans groupe témoin.
+
+DE: Blutfette und Lipoprotein(a)
+FR: Lipides sanguins et lipoprotéine(a)
+
+DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
+FR: L’aphérèse des lipoprotéines en cas de Lp(a) fortement élevée est le domaine d’application le mieux étudié de l’aphérèse.
+
+DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
+FR: Le cholestérol LDL et la Lp(a) étaient plus bas après chaque séance.
+
+DE: Ohne Kontrollgruppe.
+FR: Sans groupe témoin.
+
+DE: Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+FR: Klingel R et al. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+
+DE: Langzeitbeobachtung mit 170 Personen über fünf Jahre
+FR: Observation à long terme de 170 personnes sur cinq ans
+
+DE: Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.
+FR: L’aphérèse des lipoprotéines a abaissé la Lp(a) d’environ deux tiers par séance. Les événements cardiovasculaires graves sont passés de 0,41 à 0,06 par an.
+
+DE: Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.
+FR: Comparaison avant-après sans groupe témoin, aphérèse des lipoprotéines au lieu de l’INUSpheresis®.
+
+DE: Yin X u. a. · Thieme 2022
+FR: Yin X et al. · Thieme 2022
+
+DE: Fachartikel zur Präzisionsmedizin in der Apherese
+FR: Article sur la médecine de précision en aphérèse
+
+DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
+FR: Décrit quels paramètres lipidiques et métaboliques peuvent être mesurés et abaissés de manière ciblée lors de l’aphérèse thérapeutique.
+
+DE: Übersicht, keine eigene Behandlungsstudie.
+FR: Synthèse, pas une étude de traitement propre.
+
+DE: Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023
+FR: Connelly-Smith L et al. · Journal of Clinical Apheresis 2023
+
+DE: Leitlinie der American Society for Apheresis (ASFA)
+FR: Recommandations de l’American Society for Apheresis (ASFA)
+
+DE: Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.
+FR: Évalue pour chaque procédé et domaine d’application la qualité des preuves.
+
+DE: Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.
+FR: Recommandations, évaluent surtout d’autres procédés d’aphérèse que l’INUSpheresis®.
+
+DE: Biologisches Altern: aktuelle Forschung
+FR: Vieillissement biologique : recherche actuelle
+
+DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
+FR: La question de savoir si les procédés d’aphérèse influencent des valeurs liées au vieillissement est un jeune champ de recherche. On ne peut en tirer aucune promesse.
+
+DE: Buck Institute u. a. · Aging Cell 2025 · USA
+FR: Buck Institute et al. · Aging Cell 2025 · États-Unis
+
+DE: Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende
+FR: Étude randomisée en aveugle avec groupe de comparaison, 42 participants
+
+DE: Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.
+FR: Après un échange plasmatique, plusieurs mesures épigénétiques de l’âge biologique montraient en moyenne des valeurs plus basses qu’avant.
+
+DE: Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.
+FR: Procédé différent (échange plasmatique contre albumine). On ignore si cela améliore la santé.
+
+DE: Studie 2025 · TU Dresden
+FR: Étude 2025 · TU Dresde
+
+DE: Vorher-nachher-Studie mit 12 Personen nach INUSpherese®
+FR: Étude avant-après avec 12 personnes après INUSpheresis®
+
+DE: Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.
+FR: Certaines protéines associées au vieillissement étaient modifiées après le traitement.
+
+DE: Sehr kleine Gruppe, ohne Kontrollgruppe.
+FR: Très petit groupe, sans groupe témoin.
+
+DE: Hintergrund: Wie Mikroplastik in den Körper gelangt
+FR: Contexte : comment les microplastiques entrent dans le corps
+
+DE: Qian N u. a. · PNAS 2024:
+FR: Qian N et al. · PNAS 2024 :
+
+DE: In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.
+FR: L’eau en bouteille contenait plus de 100 000 particules de plastique par litre, la plupart des nanoplastiques.
+
+DE: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+FR: =
+
+DE: Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.
+FR: Synthèse sur la façon dont les microplastiques passent des eaux à l’être humain via l’alimentation, et les questions de santé que cela soulève.
+
+DE: Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.
+FR: État des recherches : décembre 2026. Les liens mènent aux publications originales dans des revues, sur PubMed ou dans le registre des études. Cette page ne remplace pas un avis médical.
+
+DE: Fragen zur Studienlage?
+FR: Des questions sur l’état des études ?
+
+DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
+FR: Nous en parlons volontiers lors de l’entretien d’information sur l’INUSpheresis®.
+
+DE: Zur INUSpherese®
+FR: Vers l’INUSpheresis®
+
+DE: › UMI Medizin
+FR: › UMI Médecine
+
+DE: Ursachen finden.
+FR: Trouver les causes.
+
+DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+FR: Pour les personnes souffrant de troubles persistants qui recherchent un bilan approfondi et une thérapie presque introuvable ailleurs à Stuttgart. Nous associons le diagnostic de la médecine conventionnelle à la médecine environnementale, à l’aphérèse et à la naturopathie.
+
+DE: Ärztliches Gespräch am Schreibtisch
+FR: Entretien médical au bureau
+
+DE: Schwerpunkte
+FR: Domaines
+
+DE: Wo fangen wir an?
+FR: Par où commençons-nous ?
+
+DE: In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.
+FR: Dans chaque domaine, le traitement commence par une première consultation approfondie, suivie d’un diagnostic et d’un plan. Nous vous renseignons à tout moment sur les coûts, sur demande sous forme de devis.
+
+DE: Schwerpunkt
+FR: Domaine
+
+DE: Ganzheitliche Medizin
+FR: Médecine holistique
+
+DE: Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.
+FR: Pour toutes celles et ceux qui ne savent pas à qui s’adresser. Nous recueillons toute votre histoire et cherchons des liens.
+
+DE: Innere Medizin
+FR: Médecine interne
+
+DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
+FR: Bilan avec laboratoire, ECG et échographie. Aussi comme examen de prévention.
+
+DE: Erschöpfung und Energie
+FR: Épuisement et énergie
+
+DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
+FR: Toujours fatigué, mais vos résultats sont normaux ? Nous regardons de plus près.
+
+DE: Beschwerden nach Infektionen
+FR: Troubles après une infection
+
+DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
+FR: Quand des troubles persistent après une infection ou une vaccination. Bilan approfondi et accompagnement.
+
+DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
+FR: Métaux lourds, solvants, PFAS : nous vous interrogeons sur votre environnement et mesurons de manière ciblée.
+
+DE: Darm und Verdauung
+FR: Intestin et digestion
+
+DE: Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.
+FR: Ballonnements, intolérances, un ventre qui ne se calme pas ? Avec analyse du microbiome et un plan.
+
+DE: Klare Abläufe, voraussichtliche Kosten vorab
+FR: Des parcours clairs, des coûts prévisionnels à l’avance
+
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
+FR: Pour plus de clarté, nous proposons aussi notre diagnostic et nos thérapies sous forme de forfaits. Bien entendu, en accord avec notre médecin, vous pouvez recevoir à tout moment chaque examen et chaque thérapie séparément.
+
+DE: Paket
+FR: Forfait
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+FR: Deux traitements en 3 à 4 jours avec mesures avant et après et perfusions d’accompagnement. En plus, une seule fois, l’entretien d’information pour env. {€}.
+
+DE: Zum Paket →
+FR: Vers le forfait →
+
+DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
+FR: Bilan approfondi en cas d’épuisement persistant, avec discussion des résultats et plan de traitement.
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
+FR: Hyperthermie du corps entier, oxyvénation ou laser couleur en cure avec déroulement fixe.
+
+DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
+FR: Tous les prix sont des prix approximatifs selon la GOÄ ; le montant dépend de l’étendue réelle. Nous indiquons les frais de laboratoire séparément.
+
+DE: Was wir in der Praxis anbieten
+FR: Ce que nous proposons au cabinet
+
+DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
+FR: Nous décidons ensemble, après la première consultation et le diagnostic, quelle thérapie vous convient.
+
+DE: Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.
+FR: Filtrer le plasma sanguin hors du corps, avec analyse de l’éluat. Seul prestataire de la région de Stuttgart.
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung.
+FR: Usage hors AMM, uniquement après évaluation médicale.
+
+DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
+FR: Réchauffement contrôlé du corps, sous surveillance médicale.
+
+DE: Infusionstherapie
+FR: Perfusions
+
+DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
+FR: Sur prescription médicale, adaptées à vos résultats.
+
+DE: Oxyvenierung nach Regelsberger
+FR: Oxyvénation selon Regelsberger
+
+DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
+FR: De petites quantités d’oxygène par voie veineuse, en cure.
+
+DE: Intravasale Farblasertherapie
+FR: Thérapie laser couleur intravasculaire
+
+DE: Licht über eine feine Faser in der Vene, als Kur.
+FR: De la lumière par une fibre fine dans la veine, en cure.
+
+DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
+FR: Acupuncture auriculaire avec des aiguilles très fines, par exemple en accompagnement de douleurs. Généralement à peine perceptible, même pour les personnes qui ont peur des aiguilles. {€} par séance, chez notre naturopathe.
+
+DE: Neuraltherapie
+FR: Thérapie neurale
+
+DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
+FR: Injections ciblées d’un anesthésique local, chez notre naturopathe.
+
+DE: Labordiagnostik
+FR: Diagnostic de laboratoire
+
+DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.
+FR: Environ 500 paramètres : statut immunitaire, inflammation, microbiome, micronutriments, substances environnementales et plus.
+
+DE: Bei unserer Heilpraktikerin
+FR: Chez notre naturopathe
+
+DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
+FR: Aurelia Bürgler vous accompagne par la naturopathie, aussi en complément du traitement médical. Thèmes :
+
+DE: Akupunktur und Schmerzbegleitung
+FR: Acupuncture et accompagnement de la douleur
+
+DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
+FR: Qui vit longtemps avec la douleur prend souvent des antalgiques pendant des années. Aurelia Bürgler utilise en accompagnement l’acupuncture auriculaire avec des aiguilles très fines, associée selon les troubles à un massage par pulsations. En même temps, il vaut la peine de s’intéresser à la cause, car la douleur est un signal. En cas de douleurs nerveuses ou de migraine, par exemple, une carence en micronutriments peut jouer un rôle, ce que montre une
+
+DE: Blutuntersuchung
+FR: analyse de sang
+
+DE: zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.
+FR: . Ne modifiez vos médicaments qu’en accord avec votre médecin.
+
+DE: Akupunktur: {€} je Sitzung.
+FR: Acupuncture : {€} par séance.
+
+DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
+FR: Dans la thérapie neurale selon Huneke, un anesthésique local est injecté de manière ciblée dans la zone concernée. L’objectif est d’apaiser les structures irritées via le système nerveux végétatif. Le procédé associe la pensée naturopathique à une technique de médecine conventionnelle et est généralement peu douloureux.
+
+DE: Segmenttherapie:
+FR: Thérapie segmentaire :
+
+DE: kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.
+FR: petites injections ou infiltrations dans la partie du corps où se situent les troubles.
+
+DE: Störfeldtherapie:
+FR: Thérapie des champs perturbateurs :
+
+DE: kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.
+FR: envisageable si la thérapie segmentaire ne répond pas, par exemple sur les cicatrices.
+
+DE: Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.
+FR: Les domaines d’application fréquents sont les contractures musculaires douloureuses, les ligaments, tendons et insertions musculaires irrités, les douleurs dorsales et articulaires ainsi que les cicatrices. Nous clarifions lors d’un entretien si la thérapie neurale vous convient.
+
+DE: Stress und Entspannung
+FR: Stress et détente
+
+DE: Frauengesundheit
+FR: Santé des femmes
+
+DE: Kindergesundheit
+FR: Santé des enfants
+
+DE: Naturheilkunde und ganzheitliche Begleitung
+FR: Naturopathie et accompagnement holistique
+
+DE: Begleitung bei anhaltender Erschöpfung
+FR: Accompagnement en cas d’épuisement persistant
+
+DE: Bei Interesse melden Sie sich bitte telefonisch.
+FR: Si vous êtes intéressé(e), merci de nous contacter par téléphone.
+
+DE: Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.
+FR: Le « U » d’UMI (Umwelt, environnement) : nous vous interrogeons sur votre logement, votre profession et votre quotidien et mesurons dans le corps, quand c’est utile, des substances environnementales comme les métaux lourds, les pesticides ou certains PFAS.
+
+DE: Für Angehörige
+FR: Pour les proches
+
+DE: Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im
+FR: Vous cherchez de l’aide pour votre mère, votre père ou votre partenaire ? Lors de l’
+
+DE: klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.
+FR: nous répondons à vos questions, y compris sur la charge, le déroulement et le trajet. Vous pouvez aussi prendre rendez-vous pour une autre personne.
+
+DE: Noch unsicher?
+FR: Encore hésitant ?
+
+DE: Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.
+FR: Lors de l’entretien préalable, nous clarifions si nous pouvons vous aider. Si vous habitez hors du Bade-Wurtemberg, il peut aussi avoir lieu par téléphone ou vidéo.
+
+DE: › Kinder
+FR: › Enfants
+
+DE: UMI Medizin · bei unserer Heilpraktikerin
+FR: UMI Médecine · chez notre naturopathe
+
+DE: Kinder sind keine kleinen Erwachsenen.
+FR: Les enfants ne sont pas de petits adultes.
+
+DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
+FR: Plus haut, plus vite, plus loin : aujourd’hui déjà, les enfants sont pris entre écrans, pression de la performance et agenda chargé. L’âme de l’enfant a souvent trop peu de temps pour grandir à son rythme. Notre naturopathe Aurelia Bürgler accompagne les enfants et leurs parents par la naturopathie, avec douceur et beaucoup de temps.
+
+DE: Zwei Kinder liegen entspannt im Gras
+FR: Deux enfants allongés détendus dans l’herbe
+
+DE: Wir besprechen mit Ihnen, wie wir Ihr Kind begleiten können.
+FR: Nous discutons avec vous de la façon dont nous pouvons accompagner votre enfant.
+
+DE: Wann Eltern zu uns kommen
+FR: Quand les parents viennent nous voir
+
+DE: Elektronische Medien, Druck in der Schule, Veränderungen in der Familie, zu wenig Bewegung oder unausgewogenes Essen: Vieles davon spüren Kinder, auch wenn sie es nicht sagen können. Eltern kommen zu uns, wenn ihr Kind zum Beispiel
+FR: Médias électroniques, pression scolaire, changements dans la famille, manque d’activité physique ou alimentation déséquilibrée : les enfants ressentent beaucoup de ces choses, même s’ils ne savent pas le dire. Les parents viennent nous voir quand leur enfant, par exemple,
+
+DE: schlecht ein- oder durchschläft
+FR: a du mal à s’endormir ou à faire ses nuits
+
+DE: ängstlich oder unruhig ist
+FR: est anxieux ou agité
+
+DE: sich schwer konzentrieren kann
+FR: a du mal à se concentrer
+
+DE: oft Bauchweh oder Verdauungsprobleme hat
+FR: a souvent mal au ventre ou des troubles digestifs
+
+DE: zu Hautausschlägen neigt
+FR: a tendance aux éruptions cutanées
+
+DE: sich häufig Infekte einfängt
+FR: attrape souvent des infections
+
+DE: über Kopfschmerzen klagt
+FR: se plaint de maux de tête
+
+DE: Bitte lassen Sie solche Beschwerden zuerst kinderärztlich abklären. Wir begleiten ergänzend.
+FR: Faites d’abord examiner ces troubles par un pédiatre. Nous accompagnons en complément.
+
+DE: Wie wir begleiten
+FR: Comment nous accompagnons
+
+DE: mit Ihnen und Ihrem Kind, in Ruhe und auf Augenhöhe.
+FR: avec vous et votre enfant, au calme et d’égal à égal.
+
+DE: Gemeinsamer Plan
+FR: Plan commun
+
+DE: passend zum Alter, zum Alltag und zu dem, was Ihr Kind mag.
+FR: adapté à l’âge, au quotidien et à ce que votre enfant aime.
+
+DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu Hause machen kann.
+FR: avec des méthodes naturopathiques douces et des exercices que votre enfant peut aussi faire à la maison.
+
+DE: Naturheilkunde für Kinder
+FR: Naturopathie pour enfants
+
+DE: Womit wir arbeiten
+FR: Avec quoi nous travaillons
+
+DE: Homöopathie
+FR: Homéopathie
+
+DE: Ausgewählt nach einem ausführlichen Gespräch über Ihr Kind.
+FR: Choisie après un entretien approfondi sur votre enfant.
+
+DE: Bachblüten
+FR: Fleurs de Bach
+
+DE: Als sanfte Begleitung in Phasen, die für Ihr Kind gerade schwer sind.
+FR: Comme accompagnement doux dans les phases difficiles pour votre enfant.
+
+DE: Darm
+FR: Intestin
+
+DE: Darmaufbau
+FR: Reconstruction de la flore intestinale
+
+DE: Zum Beispiel nach einer Antibiotikatherapie, mit Ernährungstipps für den Familienalltag.
+FR: Par exemple après une antibiothérapie, avec des conseils alimentaires pour le quotidien familial.
+
+DE: Mitmachen
+FR: Participer
+
+DE: Fingerübungen und Fantasiereisen
+FR: Exercices de doigts et voyages imaginaires
+
+DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mit.
+FR: Très appréciés des enfants : ils participent ainsi activement à leur accompagnement.
+
+DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
+FR: Il n’existe pas de preuve scientifique d’efficacité de l’homéopathie et des fleurs de Bach au sens de la médecine conventionnelle. Nous les utilisons en complément et vous disons ouvertement ce qu’elles peuvent apporter et ce qu’elles ne peuvent pas.
+
+DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
+FR: « En tant que thérapeute et mère, je vois avec quel plaisir les enfants participent aux méthodes douces. Les enfants sont des êtres sensibles. Ils devraient recevoir tout le temps et tout l’amour, surtout dans ce monde rapide. »
+
+DE: Ersetzt das den Besuch beim Kinderarzt?
+FR: Cela remplace-t-il la visite chez le pédiatre ?
+
+DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
+FR: Non. En cas de troubles aigus, intenses ou inexpliqués, votre enfant doit d’abord voir un pédiatre. L’accompagnement naturopathique est une offre complémentaire, en accord avec le traitement médical.
+
+DE: Ab welchem Alter kann ich mein Kind bringen?
+FR: À partir de quel âge puis-je amener mon enfant ?
+
+DE: Wir begleiten Kinder jeden Alters. Bei jüngeren Kindern ist ein Elternteil immer dabei, bei Jugendlichen besprechen wir gemeinsam, wie es für alle passt.
+FR: Nous accompagnons les enfants de tout âge. Pour les plus jeunes, un parent est toujours présent ; avec les adolescents, nous convenons ensemble de ce qui convient à tous.
+
+DE: Wie läuft der erste Termin ab?
+FR: Comment se déroule le premier rendez-vous ?
+
+DE: Wir nehmen uns Zeit für das Gespräch mit Ihnen und Ihrem Kind: Was beschäftigt es, wie schläft und isst es, was ist in letzter Zeit passiert? Danach besprechen wir, welche Begleitung infrage kommt.
+FR: Nous prenons le temps de parler avec vous et votre enfant : qu’est-ce qui le préoccupe, comment dort-il et mange-t-il, que s’est-il passé récemment ? Ensuite, nous discutons de l’accompagnement envisageable.
+
+DE: Wer bezahlt das?
+FR: Qui paie ?
+
+DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
+FR: Les prestations de la naturopathe sont facturées selon la nomenclature des naturopathes (GebüH) et sont à la charge du patient. Certaines assurances complémentaires privées en remboursent une partie. Vous connaissez les coûts à l’avance.
+
+DE: › Ganzheitliche Medizin
+FR: › Médecine holistique
+
+DE: Ganzheitliche Medizin in Stuttgart
+FR: Médecine holistique à Stuttgart
+
+DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
+FR: Beaucoup de troubles n’entrent dans aucune case. Dans notre domaine de médecine holistique, nous prenons le temps pour toute votre histoire et associons diagnostic conventionnel et procédés naturopathiques.
+
+DE: Ärztin fühlt den Puls am Handgelenk
+FR: Médecin prenant le pouls au poignet
+
+DE: Sie haben mehrere Beschwerden und bisher keine Erklärung gefunden
+FR: Vous avez plusieurs troubles et n’avez pas encore trouvé d’explication
+
+DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
+FR: Vous souhaitez une médecin qui écoute et cherche des liens
+
+DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
+FR: Vous souhaitez associer médecine conventionnelle et naturopathie
+
+DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
+FR: Vous ne savez pas quel domaine est le bon
+
+DE: Erstgespräch
+FR: Première consultation
+
+DE: Ausführliche Anamnese und körperliche Untersuchung, etwa 45 bis 60 Minuten.
+FR: Anamnèse approfondie et examen physique, environ 45 à 60 minutes.
+
+DE: Gezielte Laboruntersuchungen und Messungen, je nach Fragestellung.
+FR: Analyses de laboratoire et mesures ciblées, selon la question.
+
+DE: Wir erklären die Ergebnisse und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+FR: Nous expliquons les résultats et proposons un plan, sur demande avec devis.
+
+DE: Therapie und Folgetermine, mit festen Ansprechpartnerinnen.
+FR: Thérapie et rendez-vous de suivi, avec des interlocutrices fixes.
+
+DE: Weiter
+FR: Pour aller plus loin
+
+DE: Welche Laborbausteine wir einsetzen und wofür.
+FR: Quels modules de laboratoire nous utilisons et pourquoi.
+
+DE: Zur Diagnostik →
+FR: Vers le diagnostic →
+
+DE: Was ist der Unterschied zur Inneren Medizin?
+FR: Quelle différence avec la médecine interne ?
+
+DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
+FR: La médecine interne examine de manière ciblée les organes et le métabolisme. La médecine holistique est l’entrée plus large et intègre les conditions de vie, l’environnement et la naturopathie.
+
+DE: Bringe ich Vorbefunde mit?
+FR: Dois-je apporter mes résultats antérieurs ?
+
+DE: Ja, bitte. Arztbriefe, Laborwerte und eine Liste Ihrer Medikamente helfen uns, nichts doppelt zu machen.
+FR: Oui, s’il vous plaît. Lettres de médecins, résultats de laboratoire et liste de vos médicaments nous aident à ne rien faire en double.
+
+DE: Wie lange dauert das Erstgespräch?
+FR: Combien de temps dure la première consultation ?
+
+DE: In der Regel 45 bis 60 Minuten.
+FR: En général 45 à 60 minutes.
+
+DE: › Umweltmedizin
+FR: › Médecine environnementale
+
+DE: Umweltmedizin in Stuttgart
+FR: Médecine environnementale à Stuttgart
+
+DE: Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.
+FR: Les substances de l’environnement, par exemple les métaux, les pesticides ou les plastifiants, peuvent peser sur l’organisme. Chez UMI, cette question fait partie intégrante de notre recherche des causes : nous regardons si de telles expositions pourraient jouer un rôle dans vos troubles et l’examinons de manière ciblée dans le sang, l’urine ou l’éluat. C’est exactement ce que signifie le « U » d’UMI.
+
+DE: Einzelner Baum im Morgenlicht
+FR: Un arbre seul dans la lumière du matin
+
+DE: Wichtig:
+FR: Important :
+
+DE: Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.
+FR: Nous examinons la personne, pas le logement. Les mesures de l’air intérieur, des moisissures ou des matériaux de construction sur place relèvent de la biologie de l’habitat et ne font pas partie de notre offre. Si cela semble utile, nous vous le dirons.
+
+DE: Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte
+FR: Vous avez des troubles persistants et vous demandez si votre environnement pourrait y être lié
+
+DE: Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt
+FR: Vous avez été exposé à des métaux, des solvants ou des pesticides au travail ou dans votre vie privée
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere
+FR: Vous réagissez plus fortement que d’autres aux parfums, aux produits chimiques ou aux émanations
+
+DE: Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen
+FR: Vous voulez savoir si et quelles substances environnementales peuvent être mesurées dans le sang, l’urine ou l’éluat
+
+DE: Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen.
+FR: Anamnèse environnementale approfondie : logement, lieu de travail, loisirs, alimentation, matériaux dentaires, expositions passées.
+
+DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie.
+FR: Mesures ciblées, par exemple métaux lourds, pesticides et certains PFAS dans le sang, l’urine ou l’éluat, ainsi que stress oxydatif et énergie cellulaire.
+
+DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
+FR: Nous interprétons les valeurs et vous disons ouvertement ce qu’elles signifient et ce qu’elles ne signifient pas.
+
+DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
+FR: Identifier et réduire les expositions au quotidien, thérapie nutritionnelle d’accompagnement et, si cela convient, d’autres procédés. Sur demande avec devis.
+
+DE: Woher Belastungen kommen können
+FR: D’où peuvent venir les expositions
+
+DE: Was wir im Gespräch erfragen
+FR: Ce que nous demandons lors de l’entretien
+
+DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
+FR: Lors de la première consultation, nous vous demandons avec quelles substances vous pourriez avoir été en contact. Cela nous aide à décider quelles valeurs de laboratoire sont utiles.
+
+DE: Wohnung
+FR: Logement
+
+DE: Zuhause
+FR: À la maison
+
+DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
+FR: Indices de sources possibles, comme des rénovations, des produits de traitement du bois ou l’humidité. Ces informations orientent le choix des valeurs de laboratoire.
+
+DE: Beruf
+FR: Profession
+
+DE: Arbeitsplatz
+FR: Lieu de travail
+
+DE: Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.
+FR: Métaux, solvants, pesticides ou poussières, y compris lors d’emplois antérieurs.
+
+DE: Alltag
+FR: Quotidien
+
+DE: Produkte
+FR: Produits
+
+DE: Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.
+FR: Poêles revêtues, emballages, textiles et cosmétiques, par exemple avec des PFAS.
+
+DE: Ernährung
+FR: Alimentation
+
+DE: Wasser und Nahrung
+FR: Eau et nourriture
+
+DE: Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.
+FR: Résidus dans les aliments, le poisson, l’eau potable et les vieilles canalisations.
+
+DE: Was wir messen können
+FR: Ce que nous pouvons mesurer
+
+DE: Je nach Fragestellung in Blut, Urin oder Eluat.
+FR: Selon la question, dans le sang, l’urine ou l’éluat.
+
+DE: Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen
+FR: Métaux lourds, p. ex. aluminium, plomb, cadmium, mercure, arsenic
+
+DE: Pestizide und ausgewählte PFAS
+FR: Pesticides et certains PFAS
+
+DE: Oxidativer Stress, Glutathion, Q10
+FR: Stress oxydatif, glutathion, Q10
+
+DE: Zellenergie und Mitochondrienfunktion
+FR: Énergie cellulaire et fonction mitochondriale
+
+DE: Entzündungs- und Immunstatus
+FR: Statut inflammatoire et immunitaire
+
+DE: Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht
+FR: Micronutriments dont le corps a besoin pour faire face aux expositions
+
+DE: Belastungsquellen im Alltag erkennen und verringern
+FR: Identifier et réduire les sources d’exposition au quotidien
+
+DE: Orthomolekulare und funktionelle Nährstofftherapie
+FR: Thérapie nutritionnelle orthomoléculaire et fonctionnelle
+
+DE: Ernährung, Darm und Lebensstil
+FR: Alimentation, intestin et mode de vie
+
+DE: Wenn es passt: Ganzkörperhyperthermie oder
+FR: Si cela convient : hyperthermie du corps entier ou
+
+DE: , jeweils nach ärztlicher Prüfung
+FR: , chaque fois après évaluation médicale
+
+DE: Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.
+FR: Nous ne promettons pas de « détox ». Nous mesurons, interprétons et planifions ensemble ce qui a du sens.
+
+DE: UMI Fokusprofil
+FR: Profil ciblé UMI
+
+DE: Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.
+FR: Exposition aux substances environnementales, ciblée selon votre question.
+
+DE: Werte im Detail
+FR: Valeurs en détail
+
+DE: Schwermetalle in Vollblut oder Urin
+FR: Métaux lourds dans le sang total ou l’urine
+
+DE: Schimmel
+FR: Moisissures
+
+DE: Mikroplastik
+FR: Microplastiques
+
+DE: Umfang je nach Fragestellung
+FR: Étendue selon la question
+
+DE: Enthalten in:
+FR: Inclus dans :
+
+DE: Paket zur Umweltmedizin
+FR: Forfait de médecine environnementale
+
+DE: Umweltbelastung prüfen: Welchen Stoffen bin ich ausgesetzt?
+FR: Vérifier l’exposition environnementale : à quelles substances suis-je exposé ?
+
+DE: Ärztliches Gespräch
+FR: Entretien médical
+
+DE: Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik
+FR: Diagnostic de laboratoire des expositions environnementales comme les métaux lourds, les moisissures ou les microplastiques
+
+DE: Befundbesprechung
+FR: Discussion des résultats
+
+DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
+FR: L’étendue du diagnostic et le prix dépendent de vos troubles
+
+DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
+FR: La médecine environnementale étudie la façon dont les substances de l’environnement peuvent agir sur le corps. Chez UMI, elle fait partie de la recherche médicale des causes : nous recherchons les expositions possibles, mesurons certaines substances dans le corps et interprétons les valeurs avec vos troubles.
+
+DE: Messen Sie auch Schadstoffe in meiner Wohnung?
+FR: Mesurez-vous aussi les polluants dans mon logement ?
+
+DE: Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner.
+FR: Non. Nous examinons si des substances sont détectables dans le corps. Pour les mesures à l’intérieur, les spécialistes en biologie de l’habitat ou les experts sont les bons interlocuteurs.
+
+DE: Kann man Umweltstoffe im Körper messen?
+FR: Peut-on mesurer les substances environnementales dans le corps ?
+
+DE: Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft.
+FR: Beaucoup, oui, par exemple les métaux lourds, certains pesticides et certains PFAS, selon la substance dans le sang, l’urine ou l’éluat. L’éluat, ce sont les résidus qui restent dans le filtre lors d’une INUSpheresis®. Nous déterminons après la première consultation quelles mesures sont utiles dans votre cas, afin de ne faire que ce qui aide.
+
+DE: Wie lässt sich eine Schwermetallbelastung testen?
+FR: Comment tester une exposition aux métaux lourds ?
+
+DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
+FR: Par une analyse de laboratoire du sang total ou de l’urine, selon le métal et la question. Nous déterminons lors de la première consultation quels métaux sont pertinents. Notre profil UMI Focus Environment (plus bas sur cette page) regroupe les valeurs les plus fréquentes, complétées par les moisissures et les microplastiques. Nous discutons ensuite des valeurs avec vous.
+
+DE: Was ist, wenn erhöhte Werte gefunden werden?
+FR: Et si des valeurs élevées sont trouvées ?
+
+DE: Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam.
+FR: Nous discutons d’abord d’où l’exposition pourrait venir et de la façon de la réduire au quotidien. Nous décidons ensemble des étapes suivantes utiles.
+
+DE: Gehört die INUSpherese® dazu?
+FR: L’INUSpheresis® en fait-elle partie ?
+
+DE: Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch.
+FR: C’est une possibilité parmi d’autres. Nous clarifions lors d’un entretien médical spécifique si elle vous convient.
+
+DE: Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.
+FR: Le diagnostic de médecine environnementale est généralement à la charge du patient. Les assurances privées remboursent selon le contrat et le motif. Nous vous renseignons volontiers à l’avance sur les coûts, sur demande sous forme de devis.
+
+DE: › Darm und Verdauung
+FR: › Intestin et digestion
+
+DE: Darm und Verdauung: Mikrobiom verstehen
+FR: Intestin et digestion : comprendre le microbiome
+
+DE: Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.
+FR: Ballonnements, transit variable, un ventre qui ne se calme pas, ou des aliments que vous ne supportez soudain plus : l’intestin se manifeste souvent discrètement, mais avec obstination. Nous faisons un bilan approfondi, examinons votre microbiome et en tirons un plan.
+
+DE: Hände formen ein Herz auf dem Bauch
+FR: Des mains formant un cœur sur le ventre
+
+DE: Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung
+FR: Vous avez des troubles digestifs depuis un certain temps sans explication claire
+
+DE: Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen
+FR: Vous soupçonnez de ne pas supporter certains aliments
+
+DE: Sie möchten wissen, wie es um Ihre Darmflora steht
+FR: Vous voulez savoir où en est votre flore intestinale
+
+DE: Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt
+FR: Vous avez déjà beaucoup essayé et cherchez un plan adapté à vos résultats
+
+DE: Beschwerden, Ernährung, Medikamente, Vorbefunde, körperliche Untersuchung.
+FR: Troubles, alimentation, médicaments, résultats antérieurs, examen physique.
+
+DE: Mikrobiom-Analyse aus dem Stuhl, Tests auf Nahrungsmittelunverträglichkeiten, Labor nach Bedarf, Ultraschall des Bauches.
+FR: Analyse du microbiome à partir des selles, tests d’intolérances alimentaires, laboratoire selon les besoins, échographie abdominale.
+
+DE: Wir erklären die Ergebnisse verständlich und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+FR: Nous expliquons les résultats de façon compréhensible et proposons un plan, sur demande avec devis.
+
+DE: Darmaufbau und Mikrobiom-Management, Ernährung und Nährstoffe, mit Kontrolle nach einigen Monaten.
+FR: Reconstruction de la flore et gestion du microbiome, alimentation et nutriments, avec contrôle après quelques mois.
+
+DE: Mikrobiom-Analyse
+FR: Analyse du microbiome
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion, aus einer Stuhlprobe.
+FR: Flore intestinale, équilibre bactérien, inflammation et fonction de barrière, à partir d’un échantillon de selles.
+
+DE: Klären
+FR: Clarifier
+
+DE: Unverträglichkeiten
+FR: Intolérances
+
+DE: Gezielte Tests auf Nahrungsmittelunverträglichkeiten, dazu bei Bedarf Histamin und Mastzellen.
+FR: Tests ciblés d’intolérances alimentaires, et si besoin histamine et mastocytes.
+
+DE: Begleiten
+FR: Accompagner
+
+DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgestimmt auf Ihre Befunde.
+FR: Gestion du microbiome, alimentation et thérapie nutritionnelle fonctionnelle, adaptées à vos résultats.
+
+DE: Infusion Darmgesundheit:
+FR: Perfusion santé intestinale :
+
+DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
+FR: une perfusion de nutriments dans le cadre de la reconstruction de la flore, après diagnostic et sur recommandation médicale. Env. {€}
+
+DE: je Infusion, inklusive ärztlichem Gespräch.
+FR: par perfusion, entretien médical compris.
+
+DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+FR: * Avant la première perfusion, notre médecin mène un entretien d’information approfondi, inclus dans le prix. Si vous recevez la perfusion à nouveau dans les 4 semaines, l’entretien n’est pas refacturé et la perfusion coûte env. {€} de moins. Facturation selon la GOÄ, après le traitement.
+
+DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
+FR: En complément de la prise en charge médicale, notre phytopraticienne Evelyn Gentsch propose des conseils sur les plantes médicinales au quotidien, par exemple sur la préparation ou les interactions. Cela ne remplace pas un traitement.
+
+DE: Mehr zum Pflanzenwissen
+FR: En savoir plus sur Herbal Medicine
+
+DE: Mikrobiom und mehr
+FR: Microbiome et plus
+
+DE: Alle Laborbausteine im Überblick.
+FR: Tous les modules de laboratoire en un coup d’œil.
+
+DE: Paket für Darm und Verdauung
+FR: Forfait intestin et digestion
+
+DE: Histamin im Stuhl
+FR: Histamine dans les selles
+
+DE: Empfehlung zu Nahrungsergänzung je nach Befund
+FR: Recommandation de compléments selon les résultats
+
+DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
+FR: 1 perfusion santé intestinale sur recommandation médicale
+
+DE: Diagnostik im Detail
+FR: Diagnostic en détail
+
+DE: Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)
+FR: Analyse du microbiome par séquençage (lab4gut NGS advanced)
+
+DE: Endotoxin-Index
+FR: Indice d’endotoxines
+
+DE: Calprotectin
+FR: Calprotectine
+
+DE: Alpha-1-Antitrypsin
+FR: Alpha-1-antitrypsine
+
+DE: Was zeigt eine Mikrobiom-Analyse?
+FR: Que montre une analyse du microbiome ?
+
+DE: Welche Bakterien in Ihrem Darm leben und in welchem Verhältnis, dazu Hinweise auf Entzündung und die Barrierefunktion der Darmschleimhaut. Was das für Sie bedeutet, besprechen wir im Befundgespräch.
+FR: Quelles bactéries vivent dans votre intestin et dans quelles proportions, ainsi que des indices d’inflammation et de la fonction de barrière de la muqueuse intestinale. Nous discutons de ce que cela signifie pour vous lors de la discussion des résultats.
+
+DE: Muss ich dafür zur Darmspiegelung?
+FR: Dois-je passer une coloscopie ?
+
+DE: Nein. Die Mikrobiom-Analyse wird aus einer Stuhlprobe gemacht, die Sie zu Hause nehmen. Ob zusätzlich eine Darmspiegelung sinnvoll ist, klären wir mit Ihnen und Ihrer Hausärztin oder Ihrem Hausarzt.
+FR: Non. L’analyse du microbiome est faite à partir d’un échantillon de selles que vous prélevez chez vous. Nous clarifions avec vous et votre médecin traitant si une coloscopie est également utile.
+
+DE: Verkaufen Sie Präparate?
+FR: Vendez-vous des compléments ?
+
+DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher Dosis. Kaufen können Sie sie, wo Sie möchten.
+FR: Non. Si des compléments sont utiles, nous vous disons lesquels et à quelle dose. Vous pouvez les acheter où vous voulez.
+
+DE: › Erschöpfung und Energie
+FR: › Épuisement et énergie
+
+DE: Erschöpfung und Energie: wenn Sie ständig müde sind
+FR: Épuisement et énergie : quand vous êtes toujours fatigué
+
+DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+FR: Beaucoup de personnes se sentent durablement épuisées alors que leurs analyses de routine sont normales. Nous prenons au sérieux ces troubles entre les résultats et recherchons de manière ciblée les causes, par exemple dans l’énergie cellulaire, les micronutriments, les hormones et la régulation du stress.
+
+DE: Erschöpfte Frau liegt im Bett
+FR: Femme épuisée allongée dans son lit
+
+DE: Sie sind seit Monaten müde und erschöpft
+FR: Vous êtes fatigué et épuisé depuis des mois
+
+DE: Die Werte beim Hausarzt sind „normal“
+FR: Les résultats chez votre médecin traitant sont « normaux »
+
+DE: Schlaf und Urlaub bringen keine Erholung mehr
+FR: Le sommeil et les vacances ne vous reposent plus
+
+DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
+FR: Vous voulez comprendre la cause avant de prendre quoi que ce soit
+
+DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
+FR: Comprendre le stress et l’épuisement : entretien, profil de neurostress, micronutriments, mesure de la VFC, discussion des résultats et une perfusion.
+
+DE: Paket bei Stress und Erschöpfung
+FR: Forfait stress et épuisement
+
+DE: Neurostress-Profil
+FR: Profil de neurostress
+
+DE: Diagnostik der Mikronährstoffe
+FR: Diagnostic des micronutriments
+
+DE: 1 Infusion mit Mitochondrien-Rezeptur
+FR: 1 perfusion avec formule mitochondries
+
+DE: Neurostress-Profil (Speichel und Urin)
+FR: Profil de neurostress (salive et urine)
+
+DE: Schilddrüsenhormone
+FR: Hormones thyroïdiennes
+
+DE: hs-CRP und Interleukin-6
+FR: hs-CRP et interleukine-6
+
+DE: Früher hieß das Sub-Health-Sprechstunde?
+FR: Cela s’appelait auparavant consultation sub-health ?
+
+DE: Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.
+FR: Oui. Le contenu est le même, le nouveau nom dit mieux de quoi il s’agit.
+
+DE: › Beschwerden nach Infektionen
+FR: › Troubles après une infection
+
+DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
+FR: Certains troubles persistent des semaines ou des mois après une infection ou une vaccination, comme l’épuisement, les troubles de la concentration ou l’intolérance à l’effort. Nous faisons un bilan approfondi et vous accompagnons avec un plan adapté à vos capacités.
+
+DE: Zwei Hände halten sich
+FR: Deux mains qui se tiennent
+
+DE: Ihre Beschwerden bestehen seit einer Infektion oder Impfung
+FR: Vos troubles existent depuis une infection ou une vaccination
+
+DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
+FR: Vous avez déjà fait de nombreux examens, sans explication
+
+DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
+FR: Vous cherchez un cabinet qui connaît l’épuisement persistant
+
+DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
+FR: Vous voulez savoir si une aphérèse pourrait être envisagée pour vous
+
+DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
+FR: Au cabinet, ou par téléphone ou vidéo si vous habitez hors du Bade-Wurtemberg.
+
+DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
+FR: Anamnèse approfondie, examen, examen de vos résultats antérieurs.
+
+DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung.
+FR: Selon le tableau, statut immunitaire, marqueurs inflammatoires, énergie cellulaire, mesure du système nerveux.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
+FR: En douceur et par étapes, sur demande avec devis. Nous discutons ouvertement de l’intérêt éventuel d’une aphérèse.
+
+DE: Therapie
+FR: Thérapie
+
+DE: Wie INUSpherese und H.E.L.P. funktionieren.
+FR: Comment fonctionnent l’INUSpheresis® et la H.E.L.P.
+
+DE: Zur Apherese →
+FR: Vers l’aphérèse →
+
+DE: Behandeln Sie Long-COVID und Post-Vac?
+FR: Traitez-vous le COVID long et les troubles post-vaccinaux ?
+
+DE: Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen.
+FR: Nous accompagnons des personnes souffrant de troubles persistants après des infections et des vaccinations. Nous clarifions lors de la première consultation quels diagnostics et traitements sont utiles dans votre cas. Nous ne pouvons pas promettre de guérison.
+
+DE: Kann ich das Gespräch per Video führen?
+FR: Puis-je avoir l’entretien par vidéo ?
+
+DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.
+FR: Oui, pour les patients qui habitent hors du Bade-Wurtemberg, l’entretien préalable est possible par téléphone ou vidéo.
+
+DE: Was ist mit der Apherese?
+FR: Et l’aphérèse ?
+
+DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
+FR: L’aphérèse est une possibilité parmi d’autres. Nous examinons lors de l’entretien de conseil si elle peut vous convenir. Elle n’est pas autorisée pour certaines applications. Nous vous en informons au préalable.
+
+DE: › Energie-Kompass
+FR: › Energy Compass
+
+DE: Paket · UMI Medizin
+FR: Forfait · UMI Médecine
+
+DE: Energie-Kompass: wenn Sie immer müde sind
+FR: Energy Compass : quand vous êtes toujours fatigué
+
+DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
+FR: Pour toutes celles et ceux qui se sentent épuisés depuis longtemps alors que leurs analyses de routine sont normales. L’Energy Compass examine la régulation du stress, l’énergie cellulaire, les micronutriments et la thyroïde, et se termine par un plan de traitement.
+
+DE: Müder Mann fasst sich an die Stirn
+FR: Homme fatigué se tenant le front
+
+DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
+FR: Première consultation dans le domaine épuisement et énergie
+
+DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
+FR:  : neurostress, énergie cellulaire, micronutriments et thyroïde
+
+DE: Mineralstoffe, Vitamin D und B-Vitamine
+FR: Minéraux, vitamine D et vitamines B
+
+DE: Mitochondrienfunktion und Coenzym Q10
+FR: Fonction mitochondriale et coenzyme Q10
+
+DE: Schilddrüse: TSH, fT3, fT4
+FR: Thyroïde : TSH, fT3, fT4
+
+DE: Befundgespräch mit Therapieplan
+FR: Discussion des résultats avec plan de traitement
+
+DE: Auf Wunsch Nervensystem-Messung (VNS)
+FR: Sur demande, mesure du système nerveux (SNA)
+
+DE: Ausführliche Anamnese, etwa 45 Minuten.
+FR: Anamnèse approfondie, environ 45 minutes.
+
+DE: Labor und VNS-Messung
+FR: Laboratoire et mesure du SNA
+
+DE: Blutabnahme und Messung, am selben Tag möglich.
+FR: Prise de sang et mesure, possibles le même jour.
+
+DE: Die Ergebnisse liegen meist nach zwei bis drei Wochen vor.
+FR: Les résultats sont généralement disponibles après deux à trois semaines.
+
+DE: Ergebnisse verstehen, Plan festlegen.
+FR: Comprendre les résultats, définir le plan.
+
+DE: Sie sind seit Monaten erschöpft
+FR: Vous êtes épuisé depuis des mois
+
+DE: Ihre Werte beim Hausarzt sind unauffällig
+FR: Vos résultats chez votre médecin traitant sont normaux
+
+DE: Sie wollen wissen, woran es liegt
+FR: Vous voulez savoir d’où cela vient
+
+DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
+FR: Vous avez des troubles aigus qui doivent être examinés rapidement
+
+DE: Sie suchen nur eine einzelne Infusion
+FR: Vous cherchez seulement une perfusion
+
+DE: Ist der Energie-Kompass auch für gesunde Menschen?
+FR: L’Energy Compass convient-il aussi aux personnes en bonne santé ?
+
+DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig.
+FR: Il est destiné aux personnes qui ont des troubles. Pour la prévention sans troubles, le Longevity Compass est le bon choix.
+
+DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
+FR: Selon les résultats, nous recommandons par exemple des micronutriments ciblés, des perfusions, un entraînement à la gestion du stress ou un Regeneration Programme.
+
+DE: Gesund, aber neugierig auf Ihre Werte?
+FR: En bonne santé, mais curieux de vos valeurs ?
+
+DE: Zum Longevity Kompass
+FR: Vers le Longevity Compass
+
+DE: › Regenerationskuren
+FR: › Regeneration Programmes
+
+DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
+FR: Trois procédés, chacun en cure avec déroulement fixe et prix prévisionnel : hyperthermie du corps entier, oxyvénation et laser couleur intravasculaire. Chaque cure commence par un entretien médical où nous vérifions si elle vous convient.
+
+DE: Hyperthermie-Liege in der Praxis
+FR: Lit d’hyperthermie au cabinet
+
+DE: einzeln buchbar
+FR: réservable à l’unité
+
+DE: Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase.
+FR: Réchauffement contrôlé de tout le corps à environ 38,5 à 40,5 °C par rayonnement infrarouge A filtré par l’eau (appareil von Ardenne), sous surveillance médicale. Environ 1,5 à 3 heures par séance avec phase de repos.
+
+DE: ca. {€} je Sitzung
+FR: env. {€} par séance
+
+DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+FR: plus une fois env. {€} pour l’entretien d’information. Nous décidons ensemble du nombre de séances utiles.
+
+DE: nach Regelsberger, 12 Sitzungen
+FR: selon Regelsberger, 12 séances
+
+DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten.
+FR: De l’oxygène médical est administré lentement par petites portions dans une veine, avec un appareil conçu à cet effet. L’administration dure environ 10 à 30 minutes.
+
+DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
+FR: Séance individuelle env. {€}, plus une fois env. {€} pour l’entretien d’information (inclus dans le prix de la cure)
+
+DE: Oxyvenierung buchen
+FR: Réserver l’oxyvénation
+
+DE: intravasale Farblasertherapie, 12 Sitzungen
+FR: thérapie laser couleur intravasculaire, 12 séances
+
+DE: Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten.
+FR: Une lumière laser de longueurs d’onde déterminées est délivrée directement dans la veine par une fibre optique stérile (appareil Weber Medical). Une séance dure environ 20 à 60 minutes.
+
+DE: Farblaser buchen
+FR: Réserver le laser couleur
+
+DE: Alles zur Ganzkörperhyperthermie
+FR: Tout sur l’hyperthermie du corps entier
+
+DE: Die Verfahren im Detail
+FR: Les procédés en détail
+
+DE: So funktionieren Oxyvenierung und Farblaser
+FR: Comment fonctionnent l’oxyvénation et le laser couleur
+
+DE: Oxyvenierung nach Dr. Regelsberger
+FR: Oxyvénation selon le Dr Regelsberger
+
+DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
+FR: Lors de l’oxyvénation, aussi appelée oxygénothérapie intraveineuse, un appareil spécial administre lentement de l’oxygène médical en très petites portions par un accès veineux. Les fines bulles d’oxygène s’y répartissent et sont absorbées par le sang. Selon le concept de traitement du Dr Regelsberger, il s’agit de la régulation des vaisseaux et des plus petits vaisseaux sanguins (microcirculation). Vous êtes confortablement allongé et accompagné tout du long.
+
+DE: Dauer:
+FR: Durée :
+
+DE: Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.
+FR: L’administration d’oxygène dure environ 10 à 30 minutes. Plusieurs séances par semaine pendant quelques semaines sont habituelles.
+
+DE: Wann wir nicht behandeln:
+FR: Quand nous ne traitons pas :
+
+DE: akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall
+FR: maladies graves aiguës comme un infarctus ou un AVC récent
+
+DE: akute Infektion mit hohem Fieber oder Lungenentzündung
+FR: infection aiguë avec forte fièvre ou pneumonie
+
+DE: Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)
+FR: trou dans la cloison cardiaque, y compris un foramen ovale perméable (FOP)
+
+DE: Morbus Osler
+FR: Maladie de Rendu-Osler
+
+DE: Schwangerschaft
+FR: Grossesse
+
+DE: nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung
+FR: après une embolie pulmonaire et en cas d’autres maladies cardiaques ou pulmonaires uniquement après une évaluation médicale soigneuse
+
+DE: Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.
+FR: Lors de la thérapie laser intravasculaire, aussi appelée irradiation sanguine au laser, une fibre optique stérile très fine est introduite par un accès veineux. Par la fibre, une lumière laser d’une longueur d’onde déterminée est délivrée directement au sang qui passe, selon le programme bleue, verte, jaune, rouge ou proche infrarouge. Le procédé relève de la photobiomodulation : la lumière de certaines longueurs d’onde doit stimuler des processus dépendant de la lumière dans les cellules. Nous travaillons avec un appareil Weber Medical.
+
+DE: Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.
+FR: Une séance dure environ 20 à 60 minutes. Une série de séances est habituelle, espacées d’un à plusieurs jours.
+
+DE: Entzündung, Infektion oder Verletzung an der Einstichstelle
+FR: Inflammation, infection ou blessure au point de ponction
+
+DE: erhöhte Blutungsneigung oder Gerinnungsstörung
+FR: tendance accrue aux saignements ou trouble de la coagulation
+
+DE: Unverträglichkeit gegenüber Materialien des Zugangs
+FR: Intolérance aux matériaux de l’accès
+
+DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
+FR: Nous vérifions au préalable les médicaments photosensibilisants
+
+DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.
+FR: Notre médecin vérifie toujours au cas par cas, avant le premier traitement, si un procédé vous convient, combien de séances sont utiles et ce qui s’y oppose.
+
+DE: So läuft eine Kur ab
+FR: Déroulement d’une cure
+
+DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
+FR: Nous clarifions si une cure convient et laquelle, et excluons les contre-indications.
+
+DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
+FR: Nous vous indiquons le prix prévisionnel, sur demande par écrit sous forme de devis.
+
+DE: Termine
+FR: Rendez-vous
+
+DE: Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.
+FR: Rendez-vous fixes sur quelques semaines, pris facilement en ligne ou à l’accueil.
+
+DE: Abschluss
+FR: Conclusion
+
+DE: Gespräch zum Verlauf und zu weiteren Schritten.
+FR: Entretien sur l’évolution et les étapes suivantes.
+
+DE: Alle drei Kuren in einem Paket
+FR: Les trois cures en un forfait
+
+DE: UMI Vitalprofil · rund 50 Werte
+FR: UMI Vital Profile · environ 50 valeurs
+
+DE: Labordiagnostik: UMI Vitalprofil
+FR: Diagnostic de laboratoire : UMI Vital Profile
+
+DE: Ganzkörperhyperthermie, 6 Sitzungen
+FR: Hyperthermie du corps entier, 6 séances
+
+DE: Oxyvenierung, 12 Sitzungen
+FR: Oxyvénation, 12 séances
+
+DE: Farblaser, 12 Sitzungen
+FR: Laser couleur, 12 séances
+
+DE: Welche Kur passt zu mir?
+FR: Quelle cure me convient ?
+
+DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
+FR: Nous en parlons lors de la première consultation. Vos troubles, vos antécédents et le temps dont vous disposez sont importants.
+
+DE: Kann ich Kuren kombinieren?
+FR: Puis-je combiner des cures ?
+
+DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
+FR: Oui, par exemple avec des perfusions. Nous organisons le déroulement avec vous.
+
+DE: Wie oft komme ich?
+FR: À quelle fréquence dois-je venir ?
+
+DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
+FR: L’hyperthermie du corps entier se réserve à l’unité ; nous décidons ensemble du nombre de séances, généralement espacées de quelques jours à quelques semaines. L’oxyvénation et le laser couleur comptent chacun 12 rendez-vous, généralement plusieurs fois par semaine pendant quelques semaines. Nous fixons ensemble le plan exact.
+
+DE: › Ganzkörperhyperthermie
+FR: › Hyperthermie du corps entier
+
+DE: Hyperthermie · UMI Medizin
+FR: Hyperthermie · UMI Médecine
+
+DE: Ganzkörperhyperthermie in Stuttgart
+FR: Hyperthermie du corps entier à Stuttgart
+
+DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
+FR: Lors de l’hyperthermie du corps entier, le corps est réchauffé de manière contrôlée, comme lors d’une fièvre. Nous travaillons avec l’IRATHERM 1000M de von Ardenne et un rayonnement infrarouge A filtré par l’eau (wIRA), modérément jusqu’à environ 40,5 °C et sous surveillance médicale. La température est mesurée en continu et nous ajustons constamment l’apport de chaleur. Beaucoup connaissent aussi le procédé sous le nom de « lit à fièvre » ou « thérapie par la fièvre ».
+
+DE: Je Sitzung ca. {€}
+FR: Par séance env. {€}
+
+DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
+FR: , plus une fois env. {€} pour l’entretien d’information · selon la GOÄ
+
+DE: Zu den Regenerationskuren
+FR: Vers les Regeneration Programmes
+
+DE: Wie läuft eine Sitzung ab?
+FR: Comment se déroule une séance ?
+
+DE: Vorgespräch und Aufklärung
+FR: Entretien préalable et information
+
+DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
+FR: Examen médical, exclusion des contre-indications.
+
+DE: Vorbereitung
+FR: Préparation
+
+DE: In einem eigenen Raum, Metallschmuck ablegen.
+FR: Dans une pièce dédiée ; retirer les bijoux en métal.
+
+DE: Erwärmung
+FR: Réchauffement
+
+DE: Langsamer Anstieg der Körpertemperatur unter Überwachung von Temperatur, Puls und Sauerstoff.
+FR: Montée lente de la température corporelle sous surveillance de la température, du pouls et de l’oxygène.
+
+DE: Plateauphase
+FR: Phase de plateau
+
+DE: Die Zieltemperatur wird für eine festgelegte Zeit gehalten.
+FR: La température cible est maintenue pendant une durée définie.
+
+DE: Ruhephase
+FR: Phase de repos
+
+DE: 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.
+FR: 15 à 30 minutes de repos, douche tiède si vous le souhaitez.
+
+DE: Milde und moderate Hyperthermie
+FR: Hyperthermie douce et modérée
+
+DE: Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.
+FR: Dans la forme douce, la température corporelle monte à environ 38,5 °C, dans la forme modérée jusqu’à 40,5 °C. La médecin détermine la forme qui vous convient.
+
+DE: Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.
+FR: Sous l’effet de la chaleur, les vaisseaux se dilatent ; la circulation et le métabolisme réagissent comme lors d’une fièvre.
+
+DE: Wann wir keine Hyperthermie machen
+FR: Quand nous ne pratiquons pas d’hyperthermie
+
+DE: akute Infektion, Fieber oder akute Entzündung
+FR: infection aiguë, fièvre ou inflammation aiguë
+
+DE: höhergradige Herzschwäche oder relevante Herzrhythmusstörungen
+FR: insuffisance cardiaque avancée ou troubles du rythme cardiaque significatifs
+
+DE: schwere arterielle Durchblutungsstörungen
+FR: troubles graves de la circulation artérielle
+
+DE: schwere Organschwäche
+FR: insuffisance organique sévère
+
+DE: nicht eingestellter Bluthochdruck oder instabiler Kreislauf
+FR: hypertension non contrôlée ou circulation instable
+
+DE: nicht eingestellte Schilddrüsenüberfunktion
+FR: hyperthyroïdie non contrôlée
+
+DE: starker Flüssigkeitsmangel
+FR: déshydratation importante
+
+DE: gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können
+FR: régulation thermique perturbée ou si vous ne pouvez pas exprimer la sensation de chaleur
+
+DE: Epilepsie und andere Anfallsleiden
+FR: Épilepsie et autres troubles convulsifs
+
+DE: Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.
+FR: Après un cancer uniquement une fois le traitement initial terminé et en accord avec les médecins traitants.
+
+DE: Auch bei UMI Longevity
+FR: Aussi chez UMI Longevity
+
+DE: Ganzkörperhyperthermie zur Erholung
+FR: Hyperthermie du corps entier pour récupérer
+
+DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
+FR: Pour les personnes en bonne santé qui prennent consciemment du temps pour se régénérer.
+
+DE: Zu Longevity →
+FR: Vers Longevity →
+
+DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
+FR: Quelle sensation procure l’hyperthermie du corps entier ?
+
+DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
+FR: Comme une fièvre artificielle : il fait chaud, vous transpirez. Beaucoup trouvent la phase de repos qui suit agréablement relaxante.
+
+DE: Wie lange dauert eine Sitzung?
+FR: Combien de temps dure une séance ?
+
+DE: Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf.
+FR: Au total environ 1,5 à 3 heures avec réchauffement, maintien et repos, selon la température cible et le déroulement.
+
+DE: Was soll ich vorher beachten?
+FR: À quoi dois-je faire attention avant ?
+
+DE: Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen.
+FR: Bien boire, manger léger, laisser les bijoux en métal à la maison. Apporter des vêtements confortables de rechange.
+
+DE: Wie wird überwacht?
+FR: Comment la surveillance se fait-elle ?
+
+DE: Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen.
+FR: La température, le pouls et la saturation en oxygène sont mesurés pendant tout le traitement.
+
+DE: Wie viele Sitzungen sind sinnvoll?
+FR: Combien de séances sont utiles ?
+
+DE: Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen.
+FR: Cela dépend du motif. Vous réservez à l’unité ; il s’agit souvent de plusieurs séances espacées de quelques jours à quelques semaines. L’essentiel est votre tolérance à la chaleur.
+
+DE: Kann ich danach Auto fahren?
+FR: Puis-je conduire après ?
+
+DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen.
+FR: Nous vous recommandons de vous faire raccompagner ou de prendre les transports en commun.
+
+DE: Was kostet eine Ganzkörperhyperthermie?
+FR: Combien coûte une hyperthermie du corps entier ?
+
+DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+FR: Une séance coûte env. {€}, plus une fois env. {€} pour l’entretien d’information. Nous décidons ensemble du nombre de séances utiles.
+
+DE: › Diagnostik
+FR: › Diagnostic
+
+DE: Diagnostik · UMI Medizin
+FR: Diagnostic · UMI Médecine
+
+DE: Labordiagnostik in Stuttgart: genau hinschauen
+FR: Diagnostic de laboratoire à Stuttgart : regarder de près
+
+DE: Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den
+FR: Du sang, de l’urine, de la salive et des selles jusqu’à la génétique. Après la première consultation, notre médecin choisit les modules utiles dans votre cas. Pour faire connaissance, il y a le
+
+DE: , mit Labor als UMI Kompass Plus und Vital.
+FR: , avec laboratoire en UMI Compass Plus et Vital.
+
+DE: Mikroskop im Labor
+FR: Microscope au laboratoire
+
+DE: Ursachen finden statt nur Symptome sehen.
+FR: Trouver les causes au lieu de ne voir que les symptômes.
+
+DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
+FR: Cela n’est possible qu’avec un diagnostic approfondi, auquel nous accordons une importance particulière chez UMI. C’est pourquoi nous mesurons souvent plus de valeurs que d’habitude, toujours de manière ciblée et avec explication. Environ 500 paramètres sont à notre disposition.
+
+DE: Unsere Laborprofile: bewährte Zusammenstellungen
+FR: Nos profils de laboratoire : des combinaisons éprouvées
+
+DE: Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.
+FR: Les profils s’appuient les uns sur les autres. La base est l’UMI Core Profile, sur lequel reposent le Vital Profile en médecine et le Cell Profile chez UMI Longevity. Pour certaines questions, il existe des profils ciblés.
+
+DE: Rund 500 Laborwerte verfügbar.
+FR: Environ 500 paramètres de laboratoire disponibles.
+
+DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
+FR: Nos profils sont des propositions. Lors de la consultation, nous choisissons volontiers d’autres valeurs ou des valeurs supplémentaires si c’est médicalement utile ou si vous le souhaitez.
+
+DE: Stufe 1 · Grundlage für beide Linien
+FR: Niveau 1 · base des deux lignes
+
+DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.
+FR: Un aperçu solide de la formation du sang, des organes, du métabolisme, du fer, de la vitamine D et de l’inflammation silencieuse.
+
+DE: Stufe 2 · UMI Medizin
+FR: Niveau 2 · UMI Médecine
+
+DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
+FR: Core Profile plus statut en vitamines B, indice oméga-3 et oligo-éléments, ainsi que des indices de risque vasculaire et de stress oxydatif.
+
+DE: Stufe 2 · UMI Longevity
+FR: Niveau 2 · UMI Longevity
+
+DE: Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.
+FR: Core Profile plus le niveau cellulaire : énergie cellulaire, protection cellulaire, inflammation silencieuse et début de résistance à l’insuline.
+
+DE: ↓ zusätzlich Schwermetalle
+FR: ↓ plus métaux lourds
+
+DE: Stufe 3 · UMI Longevity
+FR: Niveau 3 · UMI Longevity
+
+DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
+FR: Complète le niveau cellulaire par l’exposition aux métaux lourds.
+
+DE: alle Werte aus dem UMI Zellprofil
+FR: toutes les valeurs de l’UMI Cell Profile
+
+DE: Longevity Kompass Plus, Aufbruch und 365
+FR: Longevity Compass Plus, Kickstart et 365
+
+DE: Fokusprofile
+FR: Profils ciblés
+
+DE: Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.
+FR: Statut en minéraux, vitamines, indice oméga-3 et acides aminés comme base d’une supplémentation ciblée.
+
+DE: Vitamin D, B1, B2, B6, Folsäure, B12
+FR: Vitamine D, B1, B2, B6, acide folique, B12
+
+DE: Aminosäureprofil
+FR: Profil des acides aminés
+
+DE: Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.
+FR: Recherche les causes du manque d’énergie : nutriments, énergie cellulaire, thyroïde, hormones du stress.
+
+DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.
+FR: Montre comment le stress chronique se reflète dans l’énergie cellulaire, l’inflammation et les hormones du stress.
+
+DE: hs-CRP, Interleukin-6, Nitrotyrosin
+FR: hs-CRP, interleukine-6, nitrotyrosine
+
+DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
+FR: Image de la flore intestinale, de la barrière muqueuse, de l’inflammation et de la charge en histamine.
+
+DE: Mikrobiom-Analyse mit Sequenzierung
+FR: Analyse du microbiome par séquençage
+
+DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
+FR: Nous indiquons toujours les frais de laboratoire séparément des prestations médicales. Tous les prix sont des prix approximatifs selon la GOÄ.
+
+DE: Alle Laborbausteine
+FR: Tous les modules de laboratoire
+
+DE: Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.
+FR: En plus des profils, nous utilisons des modules individuels de manière ciblée. Environ 500 paramètres sont à notre disposition, à partir du sang, de l’urine, de la salive et des selles.
+
+DE: Basisdiagnostik
+FR: Diagnostic de base
+
+DE: Immunstatus
+FR: Statut immunitaire
+
+DE: Immunglobuline IgG, IgA, IgM, IL-6, optional Lymphozytenprofil, Th1/Th2-Balance und NK-Zellen
+FR: Immunoglobulines IgG, IgA, IgM, IL-6, en option profil lymphocytaire, équilibre Th1/Th2 et cellules NK
+
+DE: Entzündungsstatus
+FR: Statut inflammatoire
+
+DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
+FR: hsCRP, IL-6, en option TNF-α, peroxydation lipidique et nitrotyrosine
+
+DE: Belastungsscreening
+FR: Dépistage des expositions
+
+DE: oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion
+FR: stress oxydatif, glutathion, Q10, en option métaux lourds et fonction mitochondriale
+
+DE: Organscreening
+FR: Dépistage des organes
+
+DE: Leber, Niere, Schilddrüse
+FR: Foie, reins, thyroïde
+
+DE: Dunkelfeldmikroskopie
+FR: Microscopie à fond noir
+
+DE: Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.
+FR: Observation d’une goutte de sang frais au microscope. Disponible à partir de début 2027.
+
+DE: Erweiterte Diagnostik
+FR: Diagnostic étendu
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion
+FR: Flore intestinale, équilibre bactérien, inflammation et fonction de barrière
+
+DE: Nahrungsmittelunverträglichkeiten
+FR: Intolérances alimentaires
+
+DE: gezielte Tests, abgestimmt auf Ihre Beschwerden
+FR: tests ciblés, adaptés à vos troubles
+
+DE: Vitamine
+FR: Vitamines
+
+DE: z. B. Vitamin D, B-Komplex, Folat, B12
+FR: p. ex. vitamine D, complexe B, folate, B12
+
+DE: Mineralstoffe und Spurenelemente
+FR: Minéraux et oligo-éléments
+
+DE: z. B. Magnesium, Zink, Selen
+FR: p. ex. magnésium, zinc, sélénium
+
+DE: Aminosäurenprofil
+FR: Profil des acides aminés
+
+DE: Zellenergie
+FR: Énergie cellulaire
+
+DE: oxidativer Stress und Mitochondrien, z. B. Glutathion, Q10, Laktat/Pyruvat
+FR: stress oxydatif et mitochondries, p. ex. glutathion, Q10, lactate/pyruvate
+
+DE: Verhältnis der Fettsäuren im Blut (AA/EPA)
+FR: Rapport des acides gras dans le sang (AA/EPA)
+
+DE: Hormonstatus
+FR: Statut hormonal
+
+DE: Hormonachsen, abgestimmt auf Ihre Fragestellung
+FR: Axes hormonaux, adaptés à votre question
+
+DE: Stresshormone und Botenstoffe
+FR: Hormones du stress et neurotransmetteurs
+
+DE: Neuro- und Autoimmunprofile
+FR: Profils neurologiques et auto-immuns
+
+DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
+FR: profils spécifiques d’anticorps et de neurotransmetteurs, p. ex. en cas d’épuisement persistant après des infections
+
+DE: VNS-Analyse
+FR: Analyse du SNA
+
+DE: Messung des vegetativen Nervensystems
+FR: Mesure du système nerveux autonome
+
+DE: Erweitertes Labor
+FR: Laboratoire étendu
+
+DE: Blutgerinnung, Hormonachsen, Histamin und Mastzellen
+FR: Coagulation, axes hormonaux, histamine et mastocytes
+
+DE: z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat
+FR: p. ex. aluminium, plomb, cadmium, mercure, arsenic, dans le sang, l’urine ou l’éluat
+
+DE: Umweltbelastungen
+FR: Expositions environnementales
+
+DE: z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat
+FR: p. ex. pesticides et certains PFAS, dans le sang, l’urine ou l’éluat
+
+DE: Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. {€} bis {€} je nach Umfang
+FR: Analyse des résidus filtrés après l’INUSpheresis®, facultative, env. {€} à {€} selon l’étendue
+
+DE: Anamnese, Messung und Einordnung:
+FR: Anamnèse, mesure et interprétation :
+
+DE: zum Schwerpunkt
+FR: vers le domaine
+
+DE: Untersuchungen in der Praxis
+FR: Examens au cabinet
+
+DE: Körperliche Untersuchung
+FR: Examen physique
+
+DE: mit ausführlicher Anamnese
+FR: avec anamnèse approfondie
+
+DE: Ruhe-EKG
+FR: ECG de repos
+
+DE: Ultraschall
+FR: Échographie
+
+DE: Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+FR: Abdomen supérieur (foie, vésicule biliaire, pancréas, reins)
+
+DE: Blutdruck und Kreislauf
+FR: Tension artérielle et circulation
+
+DE: Blutdruckanalyse, Puls, Sauerstoffsättigung
+FR: Analyse de la tension, pouls, saturation en oxygène
+
+DE: Herz-Lungen-Funktion
+FR: Fonction cardio-pulmonaire
+
+DE: Lungenfunktion und Pulsoxymetrie
+FR: Fonction pulmonaire et oxymétrie de pouls
+
+DE: Urin und Stuhl
+FR: Urine et selles
+
+DE: je nach Fragestellung
+FR: selon la question
+
+DE: Kann ich einzelne Laborwerte bestellen?
+FR: Puis-je commander des valeurs de laboratoire individuelles ?
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
+FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres valeurs ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide.
+
+DE: Was kostet das Labor?
+FR: Combien coûte le laboratoire ?
+
+DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
+FR: Les frais de laboratoire dépendent des valeurs choisies et sont calculés selon la GOÄ. Nous les indiquons toujours séparément des prestations médicales. Tous les prix sont approximatifs, car le montant exact dépend de l’étendue réelle.
+
+DE: Wer rechnet das Labor ab?
+FR: Qui facture le laboratoire ?
+
+DE: Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus.
+FR: Deux voies sont possibles : soit le laboratoire spécialisé vous facture directement, soit vous recevez les frais de laboratoire via UMI. Nous vous indiquons à l’avance la voie applicable. Nous indiquons toujours les frais de laboratoire séparément de nos prestations médicales.
+
+DE: › NAD+
+FR: › NAD+
+
+DE: Infusion · UMI Longevity
+FR: Perfusion · UMI Longevity
+
+DE: NAD+-Infusion und NAD+-Kur in Stuttgart
+FR: Perfusion de NAD+ et cure de NAD+ à Stuttgart
+
+DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
+FR: Le NAD+ est une coenzyme qui participe au métabolisme énergétique de chaque cellule. Chez UMI, vous recevez 250 mg de NAD+ en perfusion, lentement sur environ 3 heures. Avant la première perfusion, la médecin mène avec vous un entretien d’information approfondi. À l’unité ou en cure de 5 ou 10 perfusions.
+
+DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
+FR: Prix : env. {€} par perfusion, entretien médical compris
+
+DE: Hinweise zum Preis
+FR: Remarques sur le prix
+
+DE: Frau entspannt sich mit einer Tasse Tee
+FR: Femme se détendant avec une tasse de thé
+
+DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
+FR: Entretien d’information approfondi avant la première perfusion pour vérifier si le NAD+ vous convient, court entretien avant chaque perfusion suivante
+
+DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
+FR: NAD+ 250 mg dans une atmosphère calme, lentement sur environ 3 heures
+
+DE: Überwachung durch unser Team
+FR: Surveillance par notre équipe
+
+DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
+FR: Cure : 5 ou 10 perfusions, prix = somme des perfusions individuelles
+
+DE: Gesundheitsbogen und Gespräch
+FR: Questionnaire de santé et entretien
+
+DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
+FR: Arriver 10 minutes plus tôt, remplir le questionnaire, puis entretien avec la médecin.
+
+DE: Erste Infusion
+FR: Première perfusion
+
+DE: langsam, damit du sie gut verträgst.
+FR: lentement, pour que vous la supportiez bien.
+
+DE: Weitere Termine
+FR: Rendez-vous suivants
+
+DE: bei einer Kur meist ein- bis zweimal pro Woche.
+FR: pour une cure, généralement une à deux fois par semaine.
+
+DE: Wie ging es dir, wie geht es weiter?
+FR: Comment cela s’est-il passé, quelle suite ?
+
+DE: du gesund bist und deine Regeneration unterstützen willst
+FR: vous êtes en bonne santé et souhaitez soutenir votre régénération
+
+DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
+FR: vous cherchez une perfusion sous suivi médical, pas un bar à perfusions
+
+DE: du schwanger bist oder stillst
+FR: vous êtes enceinte ou allaitez
+
+DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
+FR: vous êtes soumis aux règles antidopage (les perfusions de plus de 100 ml y sont interdites)
+
+DE: du eine schnelle Wirkung erwartest
+FR: vous attendez un effet rapide
+
+DE: Wie lange dauert eine NAD+-Infusion?
+FR: Combien de temps dure une perfusion de NAD+ ?
+
+DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
+FR: Environ 3 heures pour 250 mg. Une administration trop rapide est désagréable, c’est pourquoi nous prenons notre temps.
+
+DE: Was ist im Preis enthalten?
+FR: Qu’est-ce qui est compris dans le prix ?
+
+DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
+FR: L’entretien médical, approfondi la première fois, la perfusion elle-même et la surveillance. Si vous recevez du NAD+ à nouveau dans les 4 semaines, l’entretien n’est pas refacturé. La perfusion coûte alors env. {€} de moins. Ce n’est pas une remise, une prestation disparaît simplement.
+
+DE: Ist NAD+ sicher?
+FR: Le NAD+ est-il sûr ?
+
+DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
+FR: Les perfusions sont un acte médical. Une sensation de pression, des nausées ou des réactions circulatoires sont fréquentes si le NAD+ passe trop vite. C’est pourquoi nous ne donnons le NAD+ qu’après un entretien médical, lentement et sous surveillance.
+
+DE: Wie viele Infusionen brauche ich?
+FR: De combien de perfusions ai-je besoin ?
+
+DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+FR: Nous en discutons avant la première perfusion. Beaucoup commencent par une seule perfusion. Une cure coûte la somme des perfusions individuelles.
+
+DE: Noch mehr wissen?
+FR: Envie d’en savoir plus ?
+
+DE: Zum Infusionsmenü
+FR: Vers l’Infusion Menu
+
+DE: › Infusionsmenü
+FR: › Infusion Menu
+
+DE: Auftanken · UMI Longevity
+FR: Faire le plein · UMI Longevity
+
+DE: Infusionsmenü in Stuttgart
+FR: Infusion Menu à Stuttgart
+
+DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+FR: 17 perfusions aux composants clairs. Avant chaque perfusion, vous parlez brièvement avec notre médecin, c’est compris dans le prix. Sans formulaire préalable.
+
+DE: Infusionen ab ca. {€}
+FR: Perfusions à partir d’env. {€}
+
+DE: · inklusive ärztlichem Gespräch · nach GOÄ
+FR: · entretien médical compris · selon la GOÄ
+
+DE: Infusion buchen
+FR: Réserver une perfusion
+
+DE: Zum Menü
+FR: Vers le menu
+
+DE: Frau im Bademantel entspannt bei einer Infusion
+FR: Femme en peignoir se détendant pendant une perfusion
+
+DE: Das Menü
+FR: Le menu
+
+DE: Alle Infusionen
+FR: Toutes les perfusions
+
+DE: Inhalt
+FR: Composition
+
+DE: Buchen
+FR: Réserver
+
+DE: online oder am Telefon, ohne Formular.
+FR: en ligne ou par téléphone, sans formulaire.
+
+DE: 10 Minuten früher kommen
+FR: Arriver 10 minutes plus tôt
+
+DE: und den kurzen Gesundheitsbogen ausfüllen.
+FR: et remplir le court questionnaire de santé.
+
+DE: Kurzes ärztliches Gespräch
+FR: Court entretien médical
+
+DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
+FR: avant chaque perfusion : comment allez-vous, la perfusion vous convient-elle aujourd’hui ? Pour le NAD+, la médecin mène un entretien d’information approfondi avant la première perfusion.**
+
+DE: in Ruhe, unter Aufsicht.
+FR: au calme, sous surveillance.
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+FR: Chaque prix comprend un court entretien médical avant la perfusion. Si vous recevez la même perfusion dans les 4 semaines, l’entretien n’est pas refacturé. La perfusion coûte alors env. {€} de moins, le NAD+ env. {€} de moins. Facturation selon la GOÄ, après le traitement.
+
+DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
+FR: Avant la première perfusion, notre médecin mène un entretien d’information approfondi. Il est compris dans le prix.
+
+DE: Warum ärztlich?
+FR: Pourquoi un suivi médical ?
+
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+FR: En 2026, l’Institut fédéral allemand des médicaments a mis en garde contre les perfusions non contrôlées dans les bars à perfusions. Chez nous, chaque perfusion n’est donnée qu’après un entretien médical, avec vérification des contre-indications et sous surveillance. Nous ne promettons aucun effet.
+
+DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+FR: Chaque prix comprend le court entretien médical avant la perfusion. Une cure coûte la somme des perfusions individuelles.
+
+DE: Gibt es vor jeder Infusion ein Arztgespräch?
+FR: Y a-t-il un entretien médical avant chaque perfusion ?
+
+DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
+FR: Oui. Nous sommes un cabinet médical, il y a donc un court entretien médical avant chaque perfusion. On ne peut pas y renoncer. Il est compris dans le prix.
+
+DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
+FR: Pour quelles perfusions l’entretien est-il plus approfondi ?
+
+DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
+FR: Pour le NAD+. Avant la première perfusion, notre médecin mène un entretien d’information approfondi ; nous prévoyons donc plus de temps au premier rendez-vous. C’est aussi compris dans le prix.
+
+DE: Muss ich vorher ein Formular ausfüllen?
+FR: Dois-je remplir un formulaire à l’avance ?
+
+DE: Nein. Komm einfach 10 Minuten früher. Den kurzen Gesundheitsbogen füllst du bei uns aus.
+FR: Non. Venez simplement 10 minutes plus tôt. Vous remplissez le court questionnaire de santé chez nous.
+
+DE: Was bedeutet „Plus“?
+FR: Que signifie « Plus » ?
+
+DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendigeren Präparaten.
+FR: Les variantes Plus et Premium ont une formule étendue avec des préparations plus élaborées.
+
+DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
+FR: Pourquoi la même perfusion coûte-t-elle moins cher dans les 4 semaines ?
+
+DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
+FR: Parce que, selon la GOÄ, l’entretien médical ne peut être facturé qu’une fois en 4 semaines. Ce n’est pas une remise, une prestation disparaît simplement.
+
+DE: Was kostet eine Kur?
+FR: Combien coûte une cure ?
+
+DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
+FR: Une cure coûte la somme des perfusions individuelles. Nous n’accordons pas de remises.
+
+DE: Regenerationskuren: Zeit für Erholung
+FR: Regeneration Programmes : du temps pour récupérer
+
+DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
+FR: Des rendez-vous fixes que vous réservez pour vous. Hyperthermie du corps entier, oxyvénation ou laser couleur, chacun en cure avec déroulement fixe et après un entretien médical préalable.
+
+DE: Mehr zur Hyperthermie
+FR: En savoir plus sur l’hyperthermie
+
+DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
+FR: La cure vous convient-elle ? Y a-t-il des contre-indications ?
+
+DE: über einige Wochen, ein- bis zweimal pro Woche.
+FR: sur quelques semaines, une à deux fois par semaine.
+
+DE: Wie ging es dir, was machst du weiter?
+FR: Comment cela s’est-il passé, quelle suite ?
+
+DE: › Nährstoff-Kompass
+FR: › Nutrient Compass
+
+DE: Ergänzen · UMI Longevity
+FR: Compléter · UMI Longevity
+
+DE: Nährstoff-Kompass: was du wirklich brauchst
+FR: Nutrient Compass : ce dont vous avez vraiment besoin
+
+DE: Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.
+FR: Beaucoup prennent des compléments au feeling. Le Nutrient Compass mesure votre statut en micronutriments, vérifie vos compléments et en fait un plan écrit.
+
+DE: Ärztin notiert Werte auf einem Klemmbrett
+FR: Médecin notant des valeurs sur un porte-bloc
+
+DE: Gespräch zu Ernährung und bisherigen Präparaten
+FR: Entretien sur l’alimentation et les compléments pris jusqu’ici
+
+DE: : Vitamine, Mineralstoffe, Omega-3 und Aminosäuren
+FR:  : vitamines, minéraux, oméga-3 et acides aminés
+
+DE: Prüfung der Präparate, die du schon nimmst
+FR: Vérification des compléments que vous prenez déjà
+
+DE: Schriftlicher Plan
+FR: Plan écrit
+
+DE: Bring deine Präparate oder Fotos der Packungen mit.
+FR: Apportez vos compléments ou des photos des emballages.
+
+DE: Blutabnahme
+FR: Prise de sang
+
+DE: am selben Termin.
+FR: au même rendez-vous.
+
+DE: Was weg kann, was fehlt, in welcher Dosis.
+FR: Ce qui peut être arrêté, ce qui manque, à quelle dose.
+
+DE: du Nahrungsergänzung nimmst oder nehmen willst
+FR: vous prenez ou souhaitez prendre des compléments
+
+DE: du wissen willst, ob sie sinnvoll ist
+FR: vous voulez savoir s’ils ont du sens
+
+DE: du vegan oder vegetarisch lebst
+FR: vous êtes végan ou végétarien
+
+DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
+FR: vous voulez faire examiner des troubles ; UMI Médecine est alors le meilleur point de départ
+
+DE: Verkauft ihr Supplemente?
+FR: Vendez-vous des compléments ?
+
+DE: Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst.
+FR: Non. Nous recommandons ce qui a du sens, vous achetez où vous voulez.
+
+DE: Brauche ich vorher den Longevity Kompass?
+FR: Ai-je besoin du Longevity Compass avant ?
+
+DE: Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.
+FR: Non, le Nutrient Compass fonctionne aussi seul. Les deux se complètent bien.
+
+DE: Mehr als Mikronährstoffe messen?
+FR: Mesurer plus que les micronutriments ?
+
+DE: › Pflanzenwissen
+FR: › Herbal Medicine
+
+DE: Pflanzenwissen für deinen Alltag
+FR: Herbal Medicine pour votre quotidien
+
+DE: Heilpflanzen verstehen, sicher anwenden, selbst zubereiten. Pflanzen begleiten Menschen seit Jahrhunderten. Aber welcher Tee passt zu dir, worauf achtest du bei Qualität und Zubereitung, und was verträgt sich mit Medikamenten oder Nahrungsergänzung? Unsere Phytopraktikerin Evelyn Gentsch nimmt sich Zeit für deine Fragen und gibt dir Wissen mit, das du zu Hause direkt umsetzen kannst.
+FR: Comprendre les plantes médicinales, les utiliser en toute sécurité, les préparer soi-même. Les plantes accompagnent l’humanité depuis des siècles. Mais quelle tisane vous convient, à quoi faire attention pour la qualité et la préparation, et qu’est-ce qui est compatible avec des médicaments ou des compléments ? Notre phytopraticienne Evelyn Gentsch prend le temps de répondre à vos questions et vous transmet des connaissances directement applicables à la maison.
+
+DE: Beratung buchen
+FR: Réserver un conseil
+
+DE: Themen
+FR: Thèmes
+
+DE: Worüber wir sprechen können
+FR: De quoi nous pouvons parler
+
+DE: Pflanzenwissen für die Wechseljahre
+FR: Herbal Medicine pour la ménopause
+
+DE: Welche Pflanzen in dieser Lebensphase traditionell verwendet werden, was die Forschung dazu sagt und wie du sie in deinen Alltag einbaust.
+FR: Quelles plantes sont traditionnellement utilisées à cette période de la vie, ce qu’en dit la recherche et comment les intégrer à votre quotidien.
+
+DE: Gut durch Herbst und Winter
+FR: Bien passer l’automne et l’hiver
+
+DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
+FR: Tisanes, herbes aromatiques et habitudes pour la saison froide.
+
+DE: Frühjahrskur mit Kräutern
+FR: Cure de printemps aux herbes
+
+DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
+FR: Substances amères, herbes sauvages et cuisine printanière légère.
+
+DE: Ruhig schlafen, gelassen bleiben
+FR: Bien dormir, rester serein
+
+DE: Pflanzen und Rituale für den Abend.
+FR: Plantes et rituels pour le soir.
+
+DE: Familie und Kinder
+FR: Famille et enfants
+
+DE: Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört.
+FR: Pour les parents : ce qui a sa place dans la pharmacie familiale aux plantes, quelles tisanes, enveloppements et compresses ont fait leurs preuves au quotidien, et comment reconnaître quand votre enfant doit voir un pédiatre.
+
+DE: Fragebogen
+FR: Questionnaire
+
+DE: Du füllst vorab einen kurzen Fragebogen aus.
+FR: Vous remplissez au préalable un court questionnaire.
+
+DE: 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.
+FR: 45 ou 60 minutes sur vos questions, votre quotidien et ce que vous aimez.
+
+DE: Zusammenfassung
+FR: Résumé
+
+DE: Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.
+FR: Vous le recevez par écrit, avec plantes, préparation et sources d’approvisionnement.
+
+DE: Gut zu wissen
+FR: Bon à savoir
+
+DE: Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.
+FR: Le conseil relève de l’éducation à la santé et ne remplace pas un examen ou un traitement médical. Evelyn Gentsch ne pose pas de diagnostic et ne traite pas de maladies. Si vous avez des troubles, êtes enceinte ou prenez régulièrement des médicaments, parlez-en d’abord à notre médecin ou à votre médecin traitant. Pour les enfants, le conseil ne remplace pas la visite chez le pédiatre.
+
+DE: Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung
+FR: Entretien Herbal Medicine, 60 min, avec résumé écrit
+
+DE: Pflanzenwissen-Gespräch, 45 Min.
+FR: Entretien Herbal Medicine, 45 min
+
+DE: Folgegespräch, 30 Min.
+FR: Entretien de suivi, 30 min
+
+DE: Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.
+FR: Prix TVA de 19 % incluse. Le conseil n’est pas une prestation médicale et n’est en général pas remboursé par les caisses. Nous vous indiquons volontiers les coûts à l’avance.
+
+DE: Passt gut dazu
+FR: Va bien avec
+
+DE: Der
+FR: Le
+
+DE: zeigt, welche Nährstoffe dir fehlen. Der
+FR: montre quels nutriments vous manquent. Le
+
+DE: zeigt, wo du gesundheitlich stehst.
+FR: montre où vous en êtes sur le plan de la santé.
+
+DE: Ist das eine Behandlung?
+FR: Est-ce un traitement ?
+
+DE: Nein. Die Beratung ist Gesundheitsbildung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Bei Beschwerden sprichst du bitte zuerst mit unserer Ärztin.
+FR: Non. Le conseil relève de l’éducation à la santé. Evelyn Gentsch ne pose pas de diagnostic et ne traite pas de maladies. En cas de troubles, parlez-en d’abord à notre médecin.
+
+DE: Was bringe ich mit?
+FR: Que dois-je apporter ?
+
+DE: Tees, pflanzliche Präparate oder Nahrungsergänzung, die du schon nimmst, gern auch als Foto der Packung, und eine Liste deiner Medikamente.
+FR: Les tisanes, préparations à base de plantes ou compléments que vous prenez déjà (une photo de l’emballage suffit) et une liste de vos médicaments.
+
+DE: Zahlt die Krankenkasse?
+FR: La caisse d’assurance maladie paie-t-elle ?
+
+DE: In der Regel nicht. Die Beratung ist keine ärztliche Leistung. Die Kosten nennen wir dir gern vorab.
+FR: En général, non. Le conseil n’est pas une prestation médicale. Nous vous indiquons volontiers les coûts à l’avance.
+
+DE: › Preise
+FR: › Prix
+
+DE: Preise auf einen Blick
+FR: Les prix en un coup d’œil
+
+DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
+FR: Tous les prix sont des coûts prévisionnels selon la nomenclature allemande des honoraires médicaux (GOÄ). N’hésitez pas à nous interroger à l’avance, nous vous renseignons en toute transparence. Sur demande, vous recevez un devis écrit. Pas de remises chez nous, mais des prix clairs.

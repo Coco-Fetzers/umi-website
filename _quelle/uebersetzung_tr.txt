@@ -34,10 +34,10 @@ DE: Kosten
 TR: Maliyetler
 
 DE: Kosten und Erstattung
-TR: Maliyetler ve geri ödeme (Almanca)
+TR: Maliyetler ve geri ödeme
 
 DE: Mehr zu Kosten und Erstattung
-TR: Maliyetler ve geri ödeme hakkında daha fazlası (Almanca)
+TR: Maliyetler ve geri ödeme hakkında daha fazlası
 
 DE: Fragen und Antworten
 TR: Sorular ve cevaplar
@@ -58,10 +58,10 @@ DE: Vital
 TR: =
 
 DE: Kompass
-TR: =
+TR: Compass
 
 DE: Kompass Plus
-TR: =
+TR: Compass Plus
 
 DE: Gespräch
 TR: Görüşme
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 TR: Sizinle kim ilgilenir
 
 DE: Das ganze Team kennenlernen
-TR: Tüm ekibi tanıyın (Almanca)
+TR: Tüm ekibi tanıyın
 
 DE: Alle im Team kennenlernen
-TR: Tüm ekibi tanıyın (Almanca)
+TR: Tüm ekibi tanıyın
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 TR: Tıbbi hizmetler Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Belirtilen fiyat tahmini bir tutardır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 TR: UMI Stuttgart kapsamlı tanıyı bölgede başka yerde pek bulunmayan yöntemlerle birleştirir. Süregelen şikâyetleri olan kişiler ve sağlıklı kalmak isteyen herkes için. Klasik tıbbi tanıyı çevre hekimliği, aferez ve doğal tıp ile birleştiriyoruz.
 
 DE: Team kennenlernen
-TR: Ekibi tanıyın (Almanca)
+TR: Ekibi tanıyın
 
 DE: Ich habe Beschwerden
 TR: Şikâyetlerim var
@@ -301,7 +301,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 TR: Değerleriniz normal olduğu hâlde kendinizi iyi hissetmediğinizde kapsamlı bir inceleme. Aferez, ısı tedavisi ve doğal tıp ile.
 
 DE: Ursachen finden →
-TR: Nedenleri bulun (Almanca) →
+TR: Nedenleri bulun →
 
 DE: Ich will gesund bleiben
 TR: Sağlıklı kalmak istiyorum
@@ -328,10 +328,10 @@ DE: Immer müde, aber die Werte sind normal?
 TR: Hep yorgun, ama değerler normal mi?
 
 DE: Der Energie-Kompass schaut genauer hin.
-TR: Energie-Kompass daha yakından bakar.
+TR: Energy Compass daha yakından bakar.
 
 DE: Zum Energie-Kompass
-TR: Energie-Kompass’a git (Almanca)
+TR: Energy Compass’a git
 
 DE: Umweltmedizin
 TR: Çevre hekimliği
@@ -340,10 +340,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 TR: Mikroplastik, PFAS, pestisitler ve ağır metaller gibi çevresel toksinlerin vücudumuzda yeri yoktur: Örneğin birçok nörodejeneratif hastalık gibi pek çok modern uygarlık hastalığını kolaylaştırdığından şüphelenilmektedir.
 
 DE: Was die Studien zeigen
-TR: Çalışmalar ne gösteriyor (Almanca)
+TR: Çalışmalar ne gösteriyor
 
 DE: Mehr zur Umweltmedizin
-TR: Çevre hekimliği hakkında daha fazlası (Almanca)
+TR: Çevre hekimliği hakkında daha fazlası
 
 DE: Apherese in Stuttgart
 TR: Stuttgart’ta aferez
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 TR: Tablolu aydınlık koridor
 
 DE: Unsere Räume ansehen
-TR: Mekânlarımızı görün (Almanca)
+TR: Mekânlarımızı görün
 
 DE: Ihr Besuch bei uns
 TR: Ziyaretiniz
@@ -508,13 +508,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 TR: Tutar sabittir; hediye alan kişi hizmeti daha sonra hekimimizle birlikte seçer. Size en çok hitap eden motifi seçmeniz yeterli.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-TR: “Kleine Gesundheitspause” {€} hediye çekini büyük görüntüle
+TR: “A Little Health Break” {€} hediye çekini büyük görüntüle
 
 DE: Ansehen
 TR: Görüntüle
 
 DE: Kleine Gesundheitspause
-TR: =
+TR: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 TR: Yalnızca sizin ve sağlığınız için bir mola.
@@ -523,28 +523,28 @@ DE: {€} kaufen
 TR: Satın al {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-TR: “Zeit für deine Gesundheit” {€} hediye çekini büyük görüntüle
+TR: “Time for Your Health” {€} hediye çekini büyük görüntüle
 
 DE: Zeit für deine Gesundheit
-TR: =
+TR: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 TR: Sağlığınıza sakin bir şekilde bakmak için zaman.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-TR: “Gesundheit im Blick” {€} hediye çekini büyük görüntüle
+TR: “Health in Focus” {€} hediye çekini büyük görüntüle
 
 DE: Gesundheit im Blick
-TR: =
+TR: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 TR: Nerede durduğunuzu ve kendiniz neler yapabileceğinizi bilmek.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-TR: “Gesundheit nach Wunsch” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
+TR: “Health as You Wish” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
 
 DE: Gesundheit nach Wunsch
-TR: =
+TR: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 TR: Tamamen sizin seçeceğiniz bir tutar.
@@ -568,22 +568,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 TR: Geleceğinize bir hediye.
 
 DE: Gutschein Atempause {€} groß ansehen
-TR: “Atempause” {€} hediye çekini büyük görüntüle
+TR: Breather {€} hediye çekini büyük görüntüle
 
 DE: Atempause
-TR: =
+TR: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-TR: “Fokus” {€} hediye çekini büyük görüntüle
+TR: “Focus” {€} hediye çekini büyük görüntüle
 
 DE: Fokus
-TR: =
+TR: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-TR: “Aufbruch” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
+TR: “Kickstart” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
 
 DE: Aufbruch
-TR: =
+TR: Kickstart
 
 DE: Gutschein ansehen
 TR: Hediye çekini görüntüle
@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 TR: bir infüzyon, seçenekler:
 
 DE: Infusionsmenü
-TR: infüzyon menüsü (Almanca)
+TR: infüzyon menüsü
 
 DE: oder ein Vorgespräch
 TR: veya bir ön görüşme
@@ -634,7 +634,7 @@ DE: mehrere
 TR: birkaç
 
 DE: Infusionen
-TR: infüzyon (Almanca)
+TR: infüzyon
 
 DE: oder einen kleinen
 TR: veya küçük bir
@@ -649,19 +649,19 @@ DE: , eine
 TR: , bir
 
 DE: NAD+-Infusion
-TR: NAD+ infüzyonu (Almanca)
+TR: NAD+ infüzyonu
 
 DE: oder eine Sitzung
 TR: veya bir seans
 
 DE: Ganzkörperhyperthermie
-TR: tüm vücut hipertermisi (Almanca)
+TR: tüm vücut hipertermisi
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 TR: {€}’dan başlayan her tutar; örneğin küçük bir jest, katkı olarak ya da daha kapsamlı programlar için:
 
 DE: NAD+-Kur
-TR: NAD+ kürü (Almanca)
+TR: NAD+ kürü
 
 DE: oder die
 TR: veya
@@ -697,7 +697,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 TR: Her hediye çekinin bir numarası, bir tutarı ve bir düzenlenme tarihi vardır. Geçerli olan:
 
 DE: Gutscheinbedingungen
-TR: hediye çeki koşullarımız (Almanca)
+TR: hediye çeki koşullarımız
 
 DE: Drei Jahre gültig
 TR: Üç yıl geçerli
@@ -724,7 +724,7 @@ DE: So lösen Sie ihn ein.
 TR: Nasıl kullanacağınız burada.
 
 DE: Gutschein einlösen
-TR: Hediye çekini kullan (Almanca)
+TR: Hediye çekini kullan
 
 DE: Wofür kann man den Gutschein einlösen?
 TR: Hediye çeki ne için kullanılabilir?
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 TR: Evet, satın almadan itibaren 14 gün içinde gerekçe göstermeden. En kolay yol:
 
 DE: Vertrag widerrufen
-TR: Sözleşmeden cayma (Almanca)
+TR: Sözleşmeden cayma
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 TR: ; size bir alındı onayı gönderilir. Tutarı aynı ödeme yöntemiyle iade ederiz.
@@ -1180,16 +1180,16 @@ DE: Passend dazu
 TR: İlgili konular
 
 DE: Energie-Kompass
-TR: =
+TR: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 TR: Belirgin bir bulgu olmadan süregelen tükenmişlikte.
 
 DE: Zum Energie-Kompass →
-TR: Energie-Kompass’a git (Almanca) →
+TR: Energy Compass’a git →
 
 DE: UMI Kompass: Start, Plus und Vital
-TR: UMI Kompass: Start, Plus ve Vital
+TR: UMI Compass: Start, Plus ve Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 TR: Birbiri üzerine kurulan üç seviye: ölçümlü görüşmeden kapsamlı laboratuvar profiline.
@@ -1204,13 +1204,13 @@ DE: Stufe 3
 TR: Seviye 3
 
 DE: UMI Kompass Start
-TR: =
+TR: UMI Compass Start
 
 DE: UMI Kompass Plus
-TR: =
+TR: UMI Compass Plus
 
 DE: UMI Kompass Vital
-TR: =
+TR: UMI Compass Vital
 
 DE: ohne Labor
 TR: laboratuvarsız
@@ -1225,16 +1225,16 @@ DE: rund 50 Laborwerte
 TR: yaklaşık 50 laboratuvar değeri
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-TR: UMI Kernprofil (temel profil) ile sağlık kontrolü.
+TR: UMI Core Profile (temel profil) ile sağlık kontrolü.
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-TR: UMI Vitalprofil ile sağlık kontrolü.
+TR: UMI Vital Profile ile sağlık kontrolü.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-TR: (UMI Kernprofil laboratuvarı dahil, yakl. {€})
+TR: (UMI Core Profile laboratuvarı dahil, yakl. {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-TR: (UMI Vitalprofil laboratuvarı dahil, yakl. {€})
+TR: (UMI Vital Profile laboratuvarı dahil, yakl. {€})
 
 DE: Start
 TR: =
@@ -1252,13 +1252,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 TR: Sonuç görüşmesi (yakl. 30 dakika)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-TR: UMI Kernprofil: kan sayımı, böbrek ve karaciğer değerleri, mineraller, D vitamini, kan yağları, HbA1c, hs-CRP, ferritin
+TR: UMI Core Profile: kan sayımı, böbrek ve karaciğer değerleri, mineraller, D vitamini, kan yağları, HbA1c, hs-CRP, ferritin
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-TR: UMI Vitalprofil ek olarak: Lp(a), B vitaminleri ve folik asit, omega-3 indeksi, eser elementler, oksidatif stres, transferrin satürasyonu
+TR: UMI Vital Profile ek olarak: Lp(a), B vitaminleri ve folik asit, omega-3 indeksi, eser elementler, oksidatif stres, transferrin satürasyonu
 
 DE: UMI Kernprofil
-TR: =
+TR: UMI Core Profile
 
 DE: Großes Blutbild
 TR: Diferansiyelli tam kan sayımı
@@ -1285,7 +1285,7 @@ DE: Ferritin
 TR: Ferritin
 
 DE: UMI Vitalprofil, zusätzlich
-TR: UMI Vitalprofil, ek olarak
+TR: UMI Vital Profile, ek olarak
 
 DE: Lipoprotein(a)
 TR: =
@@ -1522,7 +1522,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 TR: Çalışmalar bu değerlerin tedaviden hemen sonra belirgin şekilde düştüğünü göstermektedir. Bunun bireysel şikâyetlere etki edip etmediği ve nasıl ettiği henüz büyük kontrollü çalışmalarda incelenmemiştir.
 
 DE: Alle Studien mit Quellen und Grenzen
-TR: Kaynakları ve sınırlarıyla tüm çalışmalar (Almanca)
+TR: Kaynakları ve sınırlarıyla tüm çalışmalar
 
 DE: Eluat-Analyse
 TR: Eluat analizi
@@ -2053,7 +2053,7 @@ DE: Longevity-Gespräch buchen
 TR: Longevity görüşmesi için randevu al
 
 DE: Alle Preise
-TR: Tüm fiyatlar (Almanca)
+TR: Tüm fiyatlar
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 TR: Doğada kollarını açmış duran kadın
@@ -2083,13 +2083,13 @@ DE: Supplements?
 TR: Takviyeler?
 
 DE: Nährstoff-Kompass
-TR: =
+TR: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 TR: Neyin eksik olduğu, neleri zaten aldığınız ve bunlardan hangisinin anlamlı olduğu. Yazılı bir planla.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-TR: (UMI Fokus Mikronährstoffe laboratuvarı dahil, yakl. {€})
+TR: (UMI Focus Micronutrients laboratuvarı dahil, yakl. {€})
 
 DE: Immer müde?
 TR: Hep yorgun musunuz?
@@ -2098,31 +2098,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 TR: Sürekli tükenmiş hissediyorsanız tıbbi ekibimiz daha yakından bakar.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-TR: (UMI Fokus Energie laboratuvarı dahil, yakl. {€})
+TR: (UMI Focus Energy laboratuvarı dahil, yakl. {€})
 
 DE: Start hier
 TR: Buradan başlayın
 
 DE: Longevity Kompass
-TR: =
+TR: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-TR: Longevity görüşmesi, UMI Zellprofil ile laboratuvar (yaklaşık 45 değer: hücresel enerji, hücre koruması, sessiz iltihap), OSS ölçümü, ultrason ve kişisel planla değerlendirme.
+TR: Longevity görüşmesi, UMI Cell Profile ile laboratuvar (yaklaşık 45 değer: hücresel enerji, hücre koruması, sessiz iltihap), OSS ölçümü, ultrason ve kişisel planla değerlendirme.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-TR: (UMI Zellprofil laboratuvarı dahil, yakl. {€})
+TR: (UMI Cell Profile laboratuvarı dahil, yakl. {€})
 
 DE: Mehr messen
 TR: Daha fazla ölçün
 
 DE: Longevity Kompass Plus
-TR: =
+TR: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-TR: UMI Zellprofil Plus ile check-up: ek olarak ağır metaller.
+TR: UMI Cell Profile Plus ile check-up: ek olarak ağır metaller.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-TR: (UMI Zellprofil Plus laboratuvarı dahil, yakl. {€})
+TR: (UMI Cell Profile Plus laboratuvarı dahil, yakl. {€})
 
 DE: Auftanken
 TR: Enerji toplayın
@@ -2158,7 +2158,7 @@ DE: Check-up · Messen
 TR: Check-up · Ölçmek
 
 DE: Longevity Kompass: messen, wo du stehst
-TR: Longevity Kompass: nerede durduğunuzu ölçün
+TR: Longevity Compass: nerede durduğunuzu ölçün
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 TR: İki ölçüm seviyesi: Nerede duruyorsunuz ve vücudunuzun neye ihtiyacı var? Laboratuvar profili, ultrason ve ayrıntılı sonuç görüşmesiyle.
@@ -2167,31 +2167,31 @@ DE: rund 45 Laborwerte
 TR: yaklaşık 45 laboratuvar değeri
 
 DE: Longevity-Check mit UMI Zellprofil.
-TR: UMI Zellprofil ile longevity check-up’ı.
+TR: UMI Cell Profile ile longevity check-up’ı.
 
 DE: rund 45 Laborwerte + Schwermetalle
 TR: yaklaşık 45 laboratuvar değeri + ağır metaller
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-TR: UMI Zellprofil Plus ile longevity check-up’ı.
+TR: UMI Cell Profile Plus ile longevity check-up’ı.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 TR: Üst karın ultrasonu (karaciğer, safra kesesi, pankreas, böbrekler)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-TR: UMI Zellprofil: temel profil artı hücresel enerji, hücre koruması, sessiz iltihap, HOMA indeksi
+TR: UMI Cell Profile: temel profil artı hücresel enerji, hücre koruması, sessiz iltihap, HOMA indeksi
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-TR: Ağır metaller (UMI Zellprofil Plus)
+TR: Ağır metaller (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-TR: Longevity Kompass Plus’ta istek üzerine ek ücretle 6 ay sonra kontrol mümkündür.
+TR: Longevity Compass Plus’ta istek üzerine ek ücretle 6 ay sonra kontrol mümkündür.
 
 DE: UMI Zellprofil
-TR: =
+TR: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-TR: UMI Kernprofil’deki tüm değerler
+TR: UMI Core Profile’deki tüm değerler
 
 DE: HOMA-Index (Insulinresistenz)
 TR: HOMA indeksi (insülin direnci)
@@ -2215,7 +2215,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 TR: Lipid peroksidasyonu ve okside LDL
 
 DE: UMI Zellprofil Plus, zusätzlich
-TR: UMI Zellprofil Plus, ek olarak
+TR: UMI Cell Profile Plus, ek olarak
 
 DE: Schwermetalle
 TR: Ağır metaller
@@ -2227,13 +2227,13 @@ DE: Longevity Behandlungspakete
 TR: Longevity tedavi paketleri
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-TR: Her iki paket de Longevity Kompass Plus ile başlar ve ölçümü hedefli tedavilerle birleştirir. Her fiyat paketin tamamını kapsar.
+TR: Her iki paket de Longevity Compass Plus ile başlar ve ölçümü hedefli tedavilerle birleştirir. Her fiyat paketin tamamını kapsar.
 
 DE: Behandlungspaket
 TR: Tedavi paketi
 
 DE: Longevity Aufbruch
-TR: =
+TR: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 TR: Kapsamlı tanı artı bir infüzyon ve iki hipertermi seansı.
@@ -2248,13 +2248,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 TR: Kapsamlı tanı ve çeşitli tedavilerle bir yıllık hekim eşliği.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-TR: (UMI Zellprofil Plus laboratuvarı 2× dahil, yakl. {€})
+TR: (UMI Cell Profile Plus laboratuvarı 2× dahil, yakl. {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-TR: Longevity Kompass Plus (görüşme, OSS analizi, ultrason,
+TR: Longevity Compass Plus (görüşme, OSS analizi, ultrason,
 
 DE: UMI Zellprofil Plus
-TR: =
+TR: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 TR: ağır metallerle, sonuç görüşmesi)
@@ -2275,31 +2275,31 @@ DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Au
 TR: Phytopraktikerin’imizle (bitkisel danışman) şifalı bitkileri anlamak ve güvenle kullanmak. Menopoz döneminde de.
 
 DE: › Longevity Kompass
-TR: › Longevity Kompass
+TR: › Longevity Compass
 
 DE: Paket · UMI Longevity
 TR: Paket · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-TR: Longevity Kompass: Stuttgart’ta longevity check-up’ınız
+TR: Longevity Compass: Stuttgart’ta longevity check-up’ınız
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-TR: Nerede durduğunuzu bilin. Longevity Kompass sağlıklı yaşlanma için önemli olanı ölçer: iltihap, kan şekeri, kan yağları, mikro besinler ve sinir sisteminiz. Ardından kişisel bir plan alırsınız.
+TR: Nerede durduğunuzu bilin. Longevity Compass sağlıklı yaşlanma için önemli olanı ölçer: iltihap, kan şekeri, kan yağları, mikro besinler ve sinir sisteminiz. Ardından kişisel bir plan alırsınız.
 
 DE: Entspannte Frau auf dem Sofa
 TR: Kanepede rahatlamış kadın
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-TR: Bu laboratuvar değerleri Longevity Kompass’ın (UMI Zellprofil) parçasıdır
+TR: Bu laboratuvar değerleri Longevity Compass’ın (UMI Cell Profile) parçasıdır
 
 DE: Alle UMI Laborprofile
-TR: Tüm UMI laboratuvar profilleri (Almanca)
+TR: Tüm UMI laboratuvar profilleri
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-TR: =
+TR: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-TR: Ek olarak ağır metaller, istek üzerine ek ücretle 6 ay sonra kontrol. Fiyat yakl. {€} (UMI Zellprofil Plus laboratuvarı dahil, yakl. {€}).
+TR: Ek olarak ağır metaller, istek üzerine ek ücretle 6 ay sonra kontrol. Fiyat yakl. {€} (UMI Cell Profile Plus laboratuvarı dahil, yakl. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 TR: Menopoza bitki bilgisiyle eşlik etmek.
@@ -2341,7 +2341,7 @@ DE: Ferritin (Eisenspeicher)
 TR: Ferritin (demir depoları)
 
 DE: Alle UMI Laborprofile →
-TR: Tüm UMI laboratuvar profilleri (Almanca) →
+TR: Tüm UMI laboratuvar profilleri →
 
 DE: Nervensystem-Messung (VNS)
 TR: Sinir sistemi ölçümü (OSS)
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 TR: Daha az uygunsa, eğer …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-TR: akut şikâyetleriniz varsa; o zaman Energie-Kompass veya UMI Tıp’ta bir ilk görüşme daha uygundur
+TR: akut şikâyetleriniz varsa; o zaman Energy Compass veya UMI Tıp’ta bir ilk görüşme daha uygundur
 
 DE: du nur einzelne Werte ohne Gespräch willst
 TR: görüşme olmadan yalnızca tekil değerler istiyorsanız
@@ -2410,4 +2410,4 @@ DE: Nach dem Check: gezielt auftanken.
 TR: Check-up’tan sonra: hedefli enerji toplayın.
 
 DE: Zur NAD+-Kur
-TR: NAD+ kürüne git (Almanca)
+TR: NAD+ kürüne git

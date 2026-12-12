@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Médecine environnementale Stuttgart : dépistage des métaux lourds et polluants · UMI</title>
+<meta name="description" content="Dépistage des métaux lourds à Stuttgart-Vaihingen : anamnèse environnementale, mesure des métaux lourds, pesticides et PFAS dans le sang ou l’urine, profil Focus Environment, interprétation et plan.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/environmental-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/umweltmedizin/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/environmental-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/environmental-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/umweltmedizin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Médecine environnementale Stuttgart : dépistage des métaux lourds et polluants · UMI">
+<meta property="og:description" content="Dépistage des métaux lourds à Stuttgart-Vaihingen : anamnèse environnementale, mesure des métaux lourds, pesticides et PFAS dans le sang ou l’urine, profil Focus Environment, interprétation et plan.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Qu’est-ce que la médecine environnementale ?", "acceptedAnswer": {"@type": "Answer", "text": "La médecine environnementale étudie la façon dont les substances de l’environnement peuvent agir sur le corps. Chez UMI, elle fait partie de la recherche médicale des causes : nous recherchons les expositions possibles, mesurons certaines substances dans le corps et interprétons les valeurs avec vos troubles."}}, {"@type": "Question", "name": "Mesurez-vous aussi les polluants dans mon logement ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Nous examinons si des substances sont détectables dans le corps. Pour les mesures à l’intérieur, les spécialistes en biologie de l’habitat ou les experts sont les bons interlocuteurs."}}, {"@type": "Question", "name": "Peut-on mesurer les substances environnementales dans le corps ?", "acceptedAnswer": {"@type": "Answer", "text": "Beaucoup, oui, par exemple les métaux lourds, certains pesticides et certains PFAS, selon la substance dans le sang, l’urine ou l’éluat. L’éluat, ce sont les résidus qui restent dans le filtre lors d’une INUSpheresis®. Nous déterminons après la première consultation quelles mesures sont utiles dans votre cas, afin de ne faire que ce qui aide."}}, {"@type": "Question", "name": "Comment tester une exposition aux métaux lourds ?", "acceptedAnswer": {"@type": "Answer", "text": "Par une analyse de laboratoire du sang total ou de l’urine, selon le métal et la question. Nous déterminons lors de la première consultation quels métaux sont pertinents. Notre profil UMI Focus Environment (plus bas sur cette page) regroupe les valeurs les plus fréquentes, complétées par les moisissures et les microplastiques. Nous discutons ensuite des valeurs avec vous."}}, {"@type": "Question", "name": "Et si des valeurs élevées sont trouvées ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous discutons d’abord d’où l’exposition pourrait venir et de la façon de la réduire au quotidien. Nous décidons ensemble des étapes suivantes utiles."}}, {"@type": "Question", "name": "L’INUSpheresis® en fait-elle partie ?", "acceptedAnswer": {"@type": "Answer", "text": "C’est une possibilité parmi d’autres. Nous clarifions lors d’un entretien médical spécifique si elle vous convient."}}, {"@type": "Question", "name": "Qui paie ?", "acceptedAnswer": {"@type": "Answer", "text": "Le diagnostic de médecine environnementale est généralement à la charge du patient. Les assurances privées remboursent selon le contrat et le motif. Nous vous renseignons volontiers à l’avance sur les coûts, sur demande sous forme de devis."}}]}</script>
+</head>
+<body class="med" data-seite="fr/environmental-medicine">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../umweltmedizin/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/environmental-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › <a href="../medicine/">UMI Médecine</a> › Médecine environnementale</nav><span class="eyebrow">Spécialité · UMI Médecine</span>
+<h1>Médecine environnementale à Stuttgart</h1>
+<p class="lead">Les substances de l’environnement, par exemple les métaux, les pesticides ou les plastifiants, peuvent peser sur l’organisme. Chez UMI, cette question fait partie intégrante de notre recherche des causes : nous regardons si de telles expositions pourraient jouer un rôle dans vos troubles et l’examinons de manière ciblée dans le sang, l’urine ou l’éluat. C’est exactement ce que signifie le « U » d’UMI.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une première consultation</a><a class="btn ghost" href="tel:+4971140795002">Appeler</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/baum.jpg" alt="Un arbre seul dans la lumière du matin" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section style="padding-top:0"><div class="wrap"><div class="hint"><p><b>Important :</b> Nous examinons la personne, pas le logement. Les mesures de l’air intérieur, des moisissures ou des matériaux de construction sur place relèvent de la biologie de l’habitat et ne font pas partie de notre offre. Si cela semble utile, nous vous le dirons.</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Pour qui</h2><ul class="checklist"><li>Vous avez des troubles persistants et vous demandez si votre environnement pourrait y être lié</li><li>Vous avez été exposé à des métaux, des solvants ou des pesticides au travail ou dans votre vie privée</li><li>Vous réagissez plus fortement que d’autres aux parfums, aux produits chimiques ou aux émanations</li><li>Vous voulez savoir si et quelles substances environnementales peuvent être mesurées dans le sang, l’urine ou l’éluat</li></ul></div>
+<div><h2>Notre démarche</h2><ol class="steps"><li><b>Première consultation</b> Anamnèse environnementale approfondie : logement, lieu de travail, loisirs, alimentation, matériaux dentaires, expositions passées.</li><li><b>Diagnostic</b> Mesures ciblées, par exemple métaux lourds, pesticides et certains PFAS dans le sang, l’urine ou l’éluat, ainsi que stress oxydatif et énergie cellulaire.</li><li><b>Consultation de résultats</b> Nous interprétons les valeurs et vous disons ouvertement ce qu’elles signifient et ce qu’elles ne signifient pas.</li><li><b>Plan</b> Identifier et réduire les expositions au quotidien, thérapie nutritionnelle d’accompagnement et, si cela convient, d’autres procédés. Sur demande avec devis.</li></ol></div></div></div></section>
+<section id="quellen"><div class="wrap">
+<span class="eyebrow">D’où peuvent venir les expositions</span><h2>Ce que nous demandons lors de l’entretien</h2>
+<p>Lors de la première consultation, nous vous demandons avec quelles substances vous pourriez avoir été en contact. Cela nous aide à décider quelles valeurs de laboratoire sont utiles.</p>
+<div class="grid g4" style="margin-top:24px">
+<div class="card"><span class="tag">Logement</span><h3>À la maison</h3><p>Indices de sources possibles, comme des rénovations, des produits de traitement du bois ou l’humidité. Ces informations orientent le choix des valeurs de laboratoire.</p></div>
+<div class="card"><span class="tag">Profession</span><h3>Lieu de travail</h3><p>Métaux, solvants, pesticides ou poussières, y compris lors d’emplois antérieurs.</p></div>
+<div class="card"><span class="tag">Quotidien</span><h3>Produits</h3><p>Poêles revêtues, emballages, textiles et cosmétiques, par exemple avec des PFAS.</p></div>
+<div class="card"><span class="tag">Alimentation</span><h3>Eau et nourriture</h3><p>Résidus dans les aliments, le poisson, l’eau potable et les vieilles canalisations.</p></div>
+</div></div></section>
+<section class="bg-white" id="messen"><div class="wrap"><div class="split">
+<div><h2>Ce que nous pouvons mesurer</h2><p class="small muted">Selon la question, dans le sang, l’urine ou l’éluat.</p><ul class="checklist"><li>Métaux lourds, p. ex. aluminium, plomb, cadmium, mercure, arsenic</li><li>Pesticides et certains PFAS</li><li>Stress oxydatif, glutathion, Q10</li><li>Énergie cellulaire et fonction mitochondriale</li><li>Statut inflammatoire et immunitaire</li><li>Micronutriments dont le corps a besoin pour faire face aux expositions</li></ul></div>
+<div><h2>Comment nous accompagnons</h2><ul class="checklist"><li>Identifier et réduire les sources d’exposition au quotidien</li><li>Thérapie nutritionnelle orthomoléculaire et fonctionnelle</li><li>Alimentation, intestin et mode de vie</li><li>Si cela convient : hyperthermie du corps entier ou <a href="../inuspherese/">INUSpheresis®</a>, chaque fois après évaluation médicale</li></ul>
+<p class="small muted">Nous ne promettons pas de « détox ». Nous mesurons, interprétons et planifions ensemble ce qui a du sens.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="grid g2"><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">Profil ciblé UMI</span><h3>UMI Focus Environment</h3><p class="small">Exposition aux substances environnementales, ciblée selon votre question.</p><details class="labor" open><summary>Valeurs en détail</summary><ul class="checklist"><li>Métaux lourds dans le sang total ou l’urine</li><li>Moisissures</li><li>Microplastiques</li><li>Étendue selon la question</li></ul></details><p class="small muted" style="margin:10px 0 0">Environ 500 paramètres de laboratoire disponibles, d’autres paramètres sur demande lors de la consultation.</p><p class="small" style="margin:auto 0 0;padding-top:10px">Inclus dans : <a href="./#pakete">Environmental Compass</a></p></div><div class="box"><h3>Coûts</h3><p>Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou par la Beihilfe dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.</p><p style="margin:0"><a href="../costs/">En savoir plus sur les coûts et le remboursement</a></p></div></div></div></section>
+<section><div class="wrap"><h2>Qui s’occupe de vous</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Direction médicale, médecin spécialiste en médecine interne" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Direction médicale, médecin spécialiste en médecine interne</p></div></div></div>
+<p style="margin-top:20px"><a href="../about-us/">Découvrir toute l’équipe</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Forfaits</span><h2>Forfait de médecine environnementale</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><span class="tag">UMI Focus Environment</span><h3>Environmental Compass</h3><p>Vérifier l’exposition environnementale : à quelles substances suis-je exposé ?</p><ul class="checklist"><li>Entretien médical</li><li>Diagnostic de laboratoire des expositions environnementales comme les métaux lourds, les moisissures ou les microplastiques</li><li>Discussion des résultats</li><li>L’étendue du diagnostic et le prix dépendent de vos troubles</li></ul><p class="price">env. 225 € plus laboratoire<span class="preis-davon">(laboratoire UMI Focus Environment à partir de 63 €, selon la question)</span></p></div></div>
+<div class="hint" style="margin-top:20px"><p><b>Nos forfaits sont des propositions.</b> Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.</p></div><p class="small muted" style="margin-top:16px">Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Qu’est-ce que la médecine environnementale ?</summary><div>La médecine environnementale étudie la façon dont les substances de l’environnement peuvent agir sur le corps. Chez UMI, elle fait partie de la recherche médicale des causes : nous recherchons les expositions possibles, mesurons certaines substances dans le corps et interprétons les valeurs avec vos troubles.</div></details><details><summary>Mesurez-vous aussi les polluants dans mon logement ?</summary><div>Non. Nous examinons si des substances sont détectables dans le corps. Pour les mesures à l’intérieur, les spécialistes en biologie de l’habitat ou les experts sont les bons interlocuteurs.</div></details><details><summary>Peut-on mesurer les substances environnementales dans le corps ?</summary><div>Beaucoup, oui, par exemple les métaux lourds, certains pesticides et certains PFAS, selon la substance dans le sang, l’urine ou l’éluat. L’éluat, ce sont les résidus qui restent dans le filtre lors d’une INUSpheresis®. Nous déterminons après la première consultation quelles mesures sont utiles dans votre cas, afin de ne faire que ce qui aide.</div></details><details><summary>Comment tester une exposition aux métaux lourds ?</summary><div>Par une analyse de laboratoire du sang total ou de l’urine, selon le métal et la question. Nous déterminons lors de la première consultation quels métaux sont pertinents. Notre profil UMI Focus Environment (plus bas sur cette page) regroupe les valeurs les plus fréquentes, complétées par les moisissures et les microplastiques. Nous discutons ensuite des valeurs avec vous.</div></details><details><summary>Et si des valeurs élevées sont trouvées ?</summary><div>Nous discutons d’abord d’où l’exposition pourrait venir et de la façon de la réduire au quotidien. Nous décidons ensemble des étapes suivantes utiles.</div></details><details><summary>L’INUSpheresis® en fait-elle partie ?</summary><div>C’est une possibilité parmi d’autres. Nous clarifions lors d’un entretien médical spécifique si elle vous convient.</div></details><details><summary>Qui paie ?</summary><div>Le diagnostic de médecine environnementale est généralement à la charge du patient. Les assurances privées remboursent selon le contrat et le motif. Nous vous renseignons volontiers à l’avance sur les coûts, sur demande sous forme de devis.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Vous souhaitez offrir à quelqu’un du temps pour sa santé ? Nos bons cadeaux sont disponibles à partir de 50 € et valables pour toutes les prestations.</p><a href="../vouchers/" class="btn ghost small">Vers les bons cadeaux</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../voucher-terms/">Conditions des bons cadeaux</a> · <a href="../withdrawal/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

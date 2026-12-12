@@ -14,10 +14,10 @@ TITEL = {
          "Aferesi H.E.L.P. presso UMI Stuttgart: uso off-label solo dopo valutazione medica. Funzionamento, svolgimento e costi previsti."),
     "longevity": ("Longevità a Stoccarda con supervisione medica · UMI Longevity",
          "UMI Longevity a Stoccarda: misurare, capire, agire. Check-up medici, profili di laboratorio, infusioni e pacchetti, senza promesse."),
-    "longevity/check": ("Longevity Kompass: check-up longevità a Stoccarda · UMI Longevity",
-         "Longevity Kompass presso UMI Stuttgart: check-up medico di longevità con profilo di laboratorio, misurazioni e piano personale."),
+    "longevity/check": ("Longevity Compass: check-up longevità a Stoccarda · UMI Longevity",
+         "Longevity Compass presso UMI Stuttgart: check-up medico di longevità con profilo di laboratorio, misurazioni e piano personale."),
     "internistische-sprechstunde": ("Medicina interna e check-up a Stoccarda · UMI Medicina",
-         "Accertamento internistico approfondito a Stoccarda-Vaihingen con esami di laboratorio, ECG a riposo ed ecografia addominale. Check-up UMI Kompass Start, Plus e Vital."),
+         "Accertamento internistico approfondito a Stoccarda-Vaihingen con esami di laboratorio, ECG a riposo ed ecografia addominale. Check-up UMI Compass Start, Plus e Vital."),
     "gutscheine": ("Buoni regalo salute Stoccarda · UMI",
          "Buoni regalo di UMI Stuttgart a partire da 50 €, utilizzabili per tutte le prestazioni, validi tre anni. Inviati in PDF via e-mail."),
     "terminvereinbarung": ("Appuntamenti e contatti · UMI Stuttgart",
@@ -39,7 +39,7 @@ UI = dict(
     internal="Medicina interna e check-up", overview="Panoramica", practice="Studio",
     reviews="Recensioni su Google", hours_label="Orari di apertura", hours="Dal lunedì al venerdì, dalle 8:30 alle 16:30",
     legal="Note legali", privacy="Privacy", cookie="Impostazioni cookie",
-    voucher_terms="Condizioni dei buoni (in tedesco)", cancel="Recedere da un contratto",
+    voucher_terms="Condizioni dei buoni", cancel="Recedere da un contratto", kompass="Longevity Compass",
 )
 
 B.einrichten(

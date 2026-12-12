@@ -38,10 +38,10 @@ DE: Kosten
 EN: Costs
 
 DE: Kosten und Erstattung
-EN: Costs and reimbursement (German)
+EN: Costs and reimbursement
 
 DE: Mehr zu Kosten und Erstattung
-EN: More on costs and reimbursement (German)
+EN: More on costs and reimbursement
 
 DE: Fragen und Antworten
 EN: Questions and answers
@@ -89,7 +89,7 @@ DE: Check-in
 EN: =
 
 DE: Mehr erfahren →
-EN: Learn more (German) →
+EN: Learn more →
 
 DE: Vereinfachte Darstellung
 EN: Simplified illustration
@@ -214,10 +214,10 @@ DE: Wer dich betreut
 EN: Who will look after you
 
 DE: Das ganze Team kennenlernen
-EN: Meet the whole team (German)
+EN: Meet the whole team
 
 DE: Alle im Team kennenlernen
-EN: Meet the whole team (German)
+EN: Meet the whole team
 
 # ------------------------------------------------------------------ Kosten-Kasten, Paket-Hinweise
 
@@ -302,7 +302,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 EN: UMI Stuttgart combines thorough diagnostics with procedures that are rarely available elsewhere in the region. For people with persistent complaints and for everyone who wants to stay healthy. We combine conventional medical diagnostics with environmental medicine, apheresis and naturopathy.
 
 DE: Team kennenlernen
-EN: Meet the team (German)
+EN: Meet the team
 
 DE: Ich habe Beschwerden
 EN: I have health complaints
@@ -311,7 +311,7 @@ DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nic
 EN: A thorough assessment when your test results are normal but you still don’t feel well. With apheresis, heat therapy and naturopathy.
 
 DE: Ursachen finden →
-EN: Find causes (German) →
+EN: Find causes →
 
 DE: Ich will gesund bleiben
 EN: I want to stay healthy
@@ -341,7 +341,7 @@ DE: Der Energie-Kompass schaut genauer hin.
 EN: The Energy Compass takes a closer look.
 
 DE: Zum Energie-Kompass
-EN: To the Energy Compass (German)
+EN: To the Energy Compass
 
 DE: Umweltmedizin
 EN: Environmental medicine
@@ -350,10 +350,10 @@ DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nic
 EN: Environmental toxins such as microplastics, PFAS, pesticides and heavy metals do not belong in our bodies: they are suspected of contributing to many modern lifestyle diseases, such as many neurodegenerative diseases.
 
 DE: Was die Studien zeigen
-EN: What the studies show (German)
+EN: What the studies show
 
 DE: Mehr zur Umweltmedizin
-EN: More on environmental medicine (German)
+EN: More on environmental medicine
 
 DE: Apherese in Stuttgart
 EN: Apheresis in Stuttgart
@@ -455,7 +455,7 @@ DE: Heller Flur mit Bildern
 EN: Bright corridor with pictures
 
 DE: Unsere Räume ansehen
-EN: See our rooms (German)
+EN: See our rooms
 
 DE: Ihr Besuch bei uns
 EN: Your visit
@@ -637,7 +637,7 @@ DE: eine Infusion aus dem
 EN: an infusion from the
 
 DE: Infusionsmenü
-EN: infusion menu (German)
+EN: infusion menu
 
 DE: oder ein Vorgespräch
 EN: or a preliminary consultation
@@ -646,7 +646,7 @@ DE: mehrere
 EN: several
 
 DE: Infusionen
-EN: infusions (German)
+EN: infusions
 
 DE: oder einen kleinen
 EN: or a small
@@ -661,19 +661,19 @@ DE: , eine
 EN: , an
 
 DE: NAD+-Infusion
-EN: NAD+ infusion (German)
+EN: NAD+ infusion
 
 DE: oder eine Sitzung
 EN: or a session of
 
 DE: Ganzkörperhyperthermie
-EN: whole-body hyperthermia (German)
+EN: whole-body hyperthermia
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 EN: any amount from {€}, for example as a small gesture, as a contribution or for larger programmes such as the
 
 DE: NAD+-Kur
-EN: NAD+ course (German)
+EN: NAD+ course
 
 DE: oder die
 EN: or
@@ -709,7 +709,7 @@ DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es ge
 EN: Every voucher has a number, an amount and a date of issue. Our
 
 DE: Gutscheinbedingungen
-EN: voucher terms (German) apply
+EN: voucher terms apply
 
 DE: Drei Jahre gültig
 EN: Valid for three years
@@ -736,7 +736,7 @@ DE: So lösen Sie ihn ein.
 EN: Here is how to redeem it.
 
 DE: Gutschein einlösen
-EN: Redeem a voucher (German)
+EN: Redeem a voucher
 
 DE: Wofür kann man den Gutschein einlösen?
 EN: What can the voucher be redeemed for?
@@ -769,7 +769,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 EN: Yes, within 14 days of purchase without giving reasons. The easiest way is via
 
 DE: Vertrag widerrufen
-EN: Cancel a contract (German)
+EN: Cancel a contract
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 EN: ; you will receive a confirmation of receipt. We refund the amount using the same means of payment.
@@ -1208,7 +1208,7 @@ DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 EN: For persistent exhaustion without a clear finding.
 
 DE: Zum Energie-Kompass →
-EN: To the Energy Compass (German) →
+EN: To the Energy Compass →
 
 DE: UMI Kompass: Start, Plus und Vital
 EN: UMI Compass: Start, Plus and Vital
@@ -1546,7 +1546,7 @@ DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedrig
 EN: Studies show that these values are significantly lower directly after treatment. Whether and how this affects individual complaints has not yet been examined in large controlled studies.
 
 DE: Alle Studien mit Quellen und Grenzen
-EN: All studies with sources and limitations (German)
+EN: All studies with sources and limitations
 
 DE: Eluat-Analyse
 EN: Eluate analysis
@@ -2081,7 +2081,7 @@ DE: Longevity-Gespräch buchen
 EN: Book a longevity consultation
 
 DE: Alle Preise
-EN: All prices (German)
+EN: All prices
 
 DE: Frau steht mit ausgebreiteten Armen in der Natur
 EN: Woman standing in nature with outstretched arms
@@ -2323,7 +2323,7 @@ DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
 EN: These lab values are part of the Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
-EN: All UMI lab profiles (German)
+EN: All UMI lab profiles
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
 EN: Longevity Compass Plus (UMI Cell Profile Plus)
@@ -2371,7 +2371,7 @@ DE: Ferritin (Eisenspeicher)
 EN: Ferritin (iron stores)
 
 DE: Alle UMI Laborprofile →
-EN: All UMI lab profiles (German) →
+EN: All UMI lab profiles →
 
 DE: Nervensystem-Messung (VNS)
 EN: Nervous system measurement (ANS)
@@ -2440,7 +2440,7 @@ DE: Nach dem Check: gezielt auftanken.
 EN: After the check-up: recharge in a targeted way.
 
 DE: Zur NAD+-Kur
-EN: To the NAD+ course (German)
+EN: To the NAD+ course
 
 # --- Weitere Seiten (12.12.2026) ---
 
