@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Condizioni dei buoni · UMI Stoccarda</title>
+<meta name="description" content="Condizioni dei buoni regalo di UMI Stoccarda: validità, utilizzo, valore residuo, trasferibilità (traduzione di cortesia).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/it/voucher-terms/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheinbedingungen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/voucher-terms/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/voucher-terms/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/voucher-terms/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheinbedingungen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Condizioni dei buoni · UMI Stoccarda">
+<meta property="og:description" content="Condizioni dei buoni regalo di UMI Stoccarda: validità, utilizzo, valore residuo, trasferibilità (traduzione di cortesia).">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="it/voucher-terms">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie e statistiche</h2>
+<p class="einw-text" id="einw-text">Vorremmo capire come viene utilizzato il nostro sito e quali annunci portano da noi pazienti. A questo scopo, e solo con il Suo consenso, utilizziamo Google Analytics e Google Ads. Può modificare la Sua scelta in qualsiasi momento in fondo alla pagina alla voce «Impostazioni cookie». Maggiori informazioni nella nostra <a href="../privacy/#cookies">informativa sulla privacy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accetta tutti</button>
+<button type="button" class="btn small" data-einw="notwendig">Solo necessari</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Impostazioni</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessari:</b> salva solo la Sua scelta su questo dispositivo. Sempre attivo.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiche</b> (Google Analytics)<small>Ci mostra quali pagine vengono visitate e dove ci si orienta con difficoltà.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, misurazione degli annunci, senza pubblicità personalizzata)<small>Ci mostra se le visite tramite i nostri annunci Google portano a chiamate, prenotazioni o acquisti di buoni regalo.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Salva la selezione</button>
+</div>
+</div>
+<div class="preview-bar">Anteprima del nuovo sito · non pubblica</div><nav class="sprachleiste" aria-label="Lingua"><div class="wrap"><a href="../../gutscheinbedingungen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/voucher-terms/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/voucher-terms/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><b aria-current="true" lang="it"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></b><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, pagina iniziale"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principale"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Aferesi H.E.L.P.</a><a href="../longevity/">Longevità</a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Buoni regalo</a><a href="../your-visit/" class="mob-only">La Sua visita</a><a href="../contact/" class="mob-only">Appuntamenti e contatti</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+</div></header>
+<main id="inhalt">
+<section><div class="wrap narrow legal-text"><nav class="crumbs" aria-label="Percorso di navigazione"><a href="../">Home</a> › <a href="../vouchers/">Buoni regalo</a> › Condizioni</nav>
+<h1>condizioni dei buoni</h1>
+<p class="muted small">Versione: dicembre 2026. Si tratta di una traduzione di cortesia; fa fede solo la versione tedesca.</p>
+<ol>
+<li>Il buono è un buono valore per l’importo indicato. Può essere utilizzato per tutte le prestazioni dello studio UMI Stuttgart.</li>
+<li>È valido fino al 31 dicembre del terzo anno successivo all’acquisto. Un buono acquistato nel 2026 è valido fino al 31.12.2029.</li>
+<li>La prestazione adatta viene decisa nel colloquio medico. Se una prestazione desiderata non può essere eseguita per motivi medici, il buono può essere utilizzato per altre prestazioni. Se ciò non è possibile, rimborsiamo il valore residuo.</li>
+<li>Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il buono viene detratto dalla fattura. Un valore residuo resta come credito, un importo eccedente si paga normalmente.</li>
+<li>Il pagamento in contanti è escluso, salvo diversa disposizione al punto 3.</li>
+<li>Il buono è trasferibile. In caso di smarrimento lo sostituiamo dietro prova d’acquisto (numero del buono).</li>
+<li>I buoni sono venduti solo al valore nominale. Non ci sono sconti, omaggi né buoni per un trattamento specifico.</li>
+<li>I buoni acquistati online si pagano tramite il fornitore Stripe. Ricevuto il pagamento, creiamo il buono con numero e lo inviamo in PDF all’indirizzo e-mail indicato, di norma entro 24 ore, nel fine settimana il giorno lavorativo successivo.</li>
+<li>Il rimborso da parte delle assicurazioni sanitarie private o dell’assistenza per i dipendenti pubblici (Beihilfe) dipende dalle loro condizioni. Le prestazioni di prevenzione di solito non vengono rimborsate.</li>
+</ol>
+<h2 id="widerruf">Informativa sul recesso per i buoni acquistati online</h2>
+<h3>Diritto di recesso</h3>
+<p>Ha il diritto di recedere dal presente contratto, senza indicarne le ragioni, entro quattordici giorni. Il periodo di recesso scade dopo quattordici giorni dal giorno della conclusione del contratto.</p>
+<p>Per esercitare il diritto di recesso, è tenuto a informarci (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, telefono <a href="tel:+4971140795002">0711 40 79 50 02</a>, e-mail <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a>) della Sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata per posta o e-mail). A tal fine può utilizzare il modulo tipo di recesso qui sotto, ma non è obbligatorio. Può esercitare il diritto di recesso anche online su <a href="../withdrawal/">umi-stuttgart.de/widerruf</a> («Recedere da un contratto»).</p>
+<p>Per rispettare il termine di recesso, è sufficiente che Lei invii la comunicazione relativa all’esercizio del diritto di recesso prima della scadenza del periodo di recesso.</p>
+<h3>Effetti del recesso</h3>
+<p>Se recede dal presente contratto, Le saranno rimborsati tutti i pagamenti che ha effettuato a nostro favore senza indebito ritardo e comunque entro quattordici giorni dal giorno in cui siamo informati della Sua decisione di recedere dal presente contratto. Detti rimborsi saranno effettuati utilizzando lo stesso mezzo di pagamento da Lei usato per la transazione iniziale, salvo che Lei non abbia espressamente convenuto altrimenti; in ogni caso, non dovrà sostenere alcun costo quale conseguenza di tale rimborso.</p>
+<h3>Modulo tipo di recesso</h3>
+<p class="small">(Compili e restituisca il presente modulo solo se desidera recedere dal contratto.)</p>
+<p class="small">A UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, e-mail verwaltung@umi-stuttgart.de:<br>
+Con la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di acquisto del seguente buono (numero del buono o importo):<br>
+Ordinato il (*):<br>Nome del/dei consumatore/i:<br>Indirizzo del/dei consumatore/i:<br>Firma del/dei consumatore/i (solo se il presente modulo è notificato in versione cartacea):<br>Data:<br>(*) Cancellare la dicitura inutile.</p>
+<p><a class="btn" href="../withdrawal/">Recedere da un contratto</a></p>
+<h2>Venditore</h2>
+<p>UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania · telefono <a href="tel:+4971140795002">0711 40 79 50 02</a> · <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a></p>
+</div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Istituto di medicina ambientale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germania</p>
+<p class="small">Telefono <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicina</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Aferesi H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Medicina interna e check-up</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Panoramica</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Studio</h4><ul>
+<li><a href="../contact/">Appuntamenti e contatti</a></li><li><a href="../your-visit/">La Sua visita</a></li>
+<li><a href="../vouchers/">Buoni regalo</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Recensioni su Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Orari di apertura: Dal lunedì al venerdì, dalle 8:30 alle 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Note legali</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Impostazioni cookie</button></span> · <a href="./">Condizioni dei buoni</a> · <a href="../withdrawal/" class="widerruf-link">Recedere da un contratto</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Chiama</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 IT: un’infusione dal
 
 DE: Infusionsmenü
-IT: menu delle infusioni
+IT: Infusion Menu
 
 DE: oder ein Vorgespräch
 IT: o un colloquio preliminare
@@ -2149,7 +2149,7 @@ DE: Kur
 IT: Ciclo
 
 DE: Regenerationskuren
-IT: Cicli di rigenerazione
+IT: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 IT: Ipertermia total body, ossivenazione o laser a colori: appuntamenti fissi che riserva al recupero.
@@ -2302,13 +2302,13 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 IT: In più i metalli pesanti, con controllo dopo 6 mesi su richiesta e con supplemento. Prezzo ca. {€} (di cui laboratorio UMI Cell Profile Plus ca. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-IT: Accompagnare la menopausa con il sapere delle piante.
+IT: Accompagnare la menopausa con Herbal Medicine.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 IT: Vampate di calore, notti agitate, umore altalenante: molte donne vogliono sapere cosa possono fare da sé in questo periodo. Durante la formazione come Phytopraktikerin (consulente in fitoterapia), Evelyn Gentsch ha approfondito le piante in menopausa. Spiega quali piante vengono usate tradizionalmente, cosa se ne sa e a cosa fare attenzione per qualità e interazioni.
 
 DE: Zur Beratung Pflanzenwissen
-IT: Alla consulenza sul sapere delle piante
+IT: Alla consulenza Herbal Medicine
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 IT: Studio medico presso UMI Stuttgart
@@ -2411,3 +2411,3029 @@ IT: Dopo il check-up: ricaricarsi in modo mirato.
 
 DE: Zur NAD+-Kur
 IT: Al ciclo di NAD+
+
+# --- Weitere Seiten (12.12.2026) ---
+
+DE: Gutscheine
+IT: Buoni regalo
+
+DE: › Wunschbetrag
+IT: › Importo a scelta
+
+DE: Gutschein · Wunschbetrag
+IT: Buono · importo a scelta
+
+DE: Ihr Wunschbetrag
+IT: Il Suo importo
+
+DE: Wählen Sie Motiv und Betrag ab {€}. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.
+IT: Scelga un motivo e un importo a partire da {€}. Dopo l’acquisto, il Suo importo compare automaticamente sul buono da stampare.
+
+DE: Wertgutschein ab {€}
+IT: Buono regalo da {€}
+
+DE: Motiv
+IT: Motivo
+
+DE: Motiv Gesundheit
+IT: Motivo Salute
+
+DE: Motiv Longevity
+IT: Motivo Longevity
+
+DE: Ihr Betrag in Euro, mindestens {€}
+IT: Il Suo importo in euro, almeno {€}
+
+DE: Bitte geben Sie einen Betrag ab {€} ein.
+IT: Inserisca un importo di almeno {€}.
+
+DE: Weiter zur sicheren Zahlung
+IT: Procedi al pagamento sicuro
+
+DE: Sie zahlen über unseren Zahlungsanbieter Stripe. Ihr Betrag ist dort schon eingetragen, bitte ändern Sie ihn dort nicht mehr. Danach steht er automatisch auf dem Gutschein zum Ausdrucken.
+IT: Paga tramite il nostro fornitore di pagamenti Stripe. Il Suo importo è già inserito, La preghiamo di non modificarlo. Comparirà poi automaticamente sul buono da stampare.
+
+DE: › Einlösen
+IT: › Utilizzare
+
+DE: Sie haben einen Gutschein von UMI Stuttgart bekommen?
+IT: Ha ricevuto un buono di UMI Stuttgart?
+
+DE: Schön, dass Sie da sind. Der Gutschein gilt für alle unsere Leistungen. So einfach geht es:
+IT: Siamo lieti di accoglierLa. Il buono vale per tutte le nostre prestazioni. È semplicissimo:
+
+DE: online über Doctolib oder telefonisch. Sagen Sie uns gern dazu, dass Sie einen Gutschein haben.
+IT: online tramite Doctolib o per telefono. Ci dica pure che ha un buono.
+
+DE: Gutschein mitbringen
+IT: Portare il buono
+
+DE: ausgedruckt oder auf dem Handy. Wichtig ist die Gutscheinnummer.
+IT: stampato o sul telefono. Importante è il numero del buono.
+
+DE: Im Gespräch klären, was passt
+IT: Decidere insieme cosa fa per Lei
+
+DE: Unsere Ärztin bespricht mit Ihnen, welche Leistung sinnvoll ist. Zu den Kosten geben wir Ihnen gern Auskunft, auf Wunsch auch schriftlich als Kostenvoranschlag.
+IT: La nostra dottoressa valuta con Lei quale prestazione ha senso. Siamo lieti di informarLa sui costi, su richiesta anche per iscritto con un preventivo.
+
+DE: Verrechnen
+IT: Detrazione
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Rest bleibt als Guthaben für später.
+IT: Il buono viene detratto dalla fattura. Un eventuale residuo resta come credito per dopo.
+
+DE: Ursachen finden, gründlich und ärztlich.
+IT: Trovare le cause, in modo approfondito e medico.
+
+DE: Zu UMI Medizin →
+IT: A UMI Medicina →
+
+DE: Wissen, wo du stehst. Gezielt etwas tun.
+IT: Sapere a che punto è. Agire in modo mirato.
+
+DE: Zu UMI Longevity →
+IT: A UMI Longevity →
+
+DE: Gültigkeit, Restwert und alle Regeln:
+IT: Validità, valore residuo e tutte le regole:
+
+DE: › Vertrag widerrufen
+IT: › Recedere da un contratto
+
+DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
+IT: Ha acquistato online un buono presso UMI Stuttgart e desidera recedere dall’acquisto? È possibile entro 14 giorni dall’acquisto senza indicarne i motivi. Compili i tre campi e clicchi su «Conferma recesso». Rimborsiamo l’importo con lo stesso mezzo di pagamento, al più tardi entro 14 giorni. Dettagli nell’
+
+DE: Widerrufsbelehrung
+IT: informativa sul recesso
+
+DE: Ihr Name
+IT: Il Suo nome
+
+DE: Welcher Kauf?
+IT: Quale acquisto?
+
+DE: (Gutscheinnummer, Kaufdatum oder Betrag)
+IT: (numero del buono, data di acquisto o importo)
+
+DE: z. B. UMI-2026-0012 oder {€} vom 10.12.2026
+IT: ad es. UMI-2026-0012 oppure {€} del 10.12.2026
+
+DE: E-Mail-Adresse für die Eingangsbestätigung
+IT: Indirizzo e-mail per la conferma di ricezione
+
+DE: Nachricht
+IT: Messaggio
+
+DE: (optional)
+IT: (facoltativo)
+
+DE: Widerruf bestätigen
+IT: Conferma recesso
+
+DE: Ihr Widerruf
+IT: Il Suo recesso
+
+DE: Name
+IT: Nome
+
+DE: Kauf
+IT: Acquisto
+
+DE: Zeitpunkt
+IT: Data e ora
+
+DE: Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet.
+IT: Il Suo programma di posta si è aperto con il Suo recesso.
+
+DE: Bitte senden Sie die E-Mail ab.
+IT: Invii l’e-mail.
+
+DE: Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat:
+IT: Confermiamo la ricezione senza indugio per e-mail. Se non si è aperto nessun programma di posta:
+
+DE: hier klicken
+IT: clicchi qui
+
+DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
+IT: oppure invii il recesso a verwaltung@umi-stuttgart.de.
+
+DE: Diese Angaben drucken
+IT: Stampa questi dati
+
+DE: Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an
+IT: Può recedere anche per posta (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania) o per e-mail a
+
+DE: verwaltung@umi-stuttgart.de
+IT: =
+
+DE: widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.
+IT: . Usiamo i Suoi dati solo per gestire il recesso.
+
+DE: › Bedingungen
+IT: › Condizioni
+
+DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
+IT: Il buono è un buono valore per l’importo indicato. Può essere utilizzato per tutte le prestazioni dello studio UMI Stuttgart.
+
+DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
+IT: È valido fino al 31 dicembre del terzo anno successivo all’acquisto. Un buono acquistato nel 2026 è valido fino al 31.12.2029.
+
+DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kann eine gewünschte Leistung aus medizinischen Gründen nicht erbracht werden, ist der Gutschein für andere Leistungen einlösbar. Ist das nicht möglich, erstatten wir den Restwert.
+IT: La prestazione adatta viene decisa nel colloquio medico. Se una prestazione desiderata non può essere eseguita per motivi medici, il buono può essere utilizzato per altre prestazioni. Se ciò non è possibile, rimborsiamo il valore residuo.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
+IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il buono viene detratto dalla fattura. Un valore residuo resta come credito, un importo eccedente si paga normalmente.
+
+DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
+IT: Il pagamento in contanti è escluso, salvo diversa disposizione al punto 3.
+
+DE: Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).
+IT: Il buono è trasferibile. In caso di smarrimento lo sostituiamo dietro prova d’acquisto (numero del buono).
+
+DE: Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.
+IT: I buoni sono venduti solo al valore nominale. Non ci sono sconti, omaggi né buoni per un trattamento specifico.
+
+DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
+IT: I buoni acquistati online si pagano tramite il fornitore Stripe. Ricevuto il pagamento, creiamo il buono con numero e lo inviamo in PDF all’indirizzo e-mail indicato, di norma entro 24 ore, nel fine settimana il giorno lavorativo successivo.
+
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
+IT: Il rimborso da parte delle assicurazioni sanitarie private o dell’assistenza per i dipendenti pubblici (Beihilfe) dipende dalle loro condizioni. Le prestazioni di prevenzione di solito non vengono rimborsate.
+
+DE: Widerrufsbelehrung für online gekaufte Gutscheine
+IT: Informativa sul recesso per i buoni acquistati online
+
+DE: Widerrufsrecht
+IT: Diritto di recesso
+
+DE: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+IT: Ha il diritto di recedere dal presente contratto, senza indicarne le ragioni, entro quattordici giorni. Il periodo di recesso scade dopo quattordici giorni dal giorno della conclusione del contratto.
+
+DE: Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+IT: Per esercitare il diritto di recesso, è tenuto a informarci (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, telefono
+
+DE: ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter
+IT: ) della Sua decisione di recedere dal presente contratto tramite una dichiarazione esplicita (ad esempio lettera inviata per posta o e-mail). A tal fine può utilizzare il modulo tipo di recesso qui sotto, ma non è obbligatorio. Può esercitare il diritto di recesso anche online su
+
+DE: umi-stuttgart.de/widerruf
+IT: =
+
+DE: („Vertrag widerrufen“) ausüben.
+IT: («Recedere da un contratto»).
+
+DE: Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+IT: Per rispettare il termine di recesso, è sufficiente che Lei invii la comunicazione relativa all’esercizio del diritto di recesso prima della scadenza del periodo di recesso.
+
+DE: Folgen des Widerrufs
+IT: Effetti del recesso
+
+DE: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+IT: Se recede dal presente contratto, Le saranno rimborsati tutti i pagamenti che ha effettuato a nostro favore senza indebito ritardo e comunque entro quattordici giorni dal giorno in cui siamo informati della Sua decisione di recedere dal presente contratto. Detti rimborsi saranno effettuati utilizzando lo stesso mezzo di pagamento da Lei usato per la transazione iniziale, salvo che Lei non abbia espressamente convenuto altrimenti; in ogni caso, non dovrà sostenere alcun costo quale conseguenza di tale rimborso.
+
+DE: Muster-Widerrufsformular
+IT: Modulo tipo di recesso
+
+DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+IT: (Compili e restituisca il presente modulo solo se desidera recedere dal contratto.)
+
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
+IT: A UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, e-mail verwaltung@umi-stuttgart.de:
+
+DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
+IT: Con la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di acquisto del seguente buono (numero del buono o importo):
+
+DE: Bestellt am (*):
+IT: Ordinato il (*):
+
+DE: Name des/der Verbraucher(s):
+IT: Nome del/dei consumatore/i:
+
+DE: Anschrift des/der Verbraucher(s):
+IT: Indirizzo del/dei consumatore/i:
+
+DE: Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+IT: Firma del/dei consumatore/i (solo se il presente modulo è notificato in versione cartacea):
+
+DE: Datum:
+IT: Data:
+
+DE: (*) Unzutreffendes streichen.
+IT: (*) Cancellare la dicitura inutile.
+
+DE: Verkäufer
+IT: Venditore
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+IT: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania · telefono
+
+DE: › Kosten und Erstattung
+IT: › Costi e rimborso
+
+DE: Was kostet eine Behandlung bei UMI Stuttgart?
+IT: Quanto costa un trattamento presso UMI Stuttgart?
+
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
+IT: Siamo uno studio privato e fatturiamo secondo il tariffario medico tedesco (GOÄ). Ci chieda pure in anticipo i costi, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto.
+
+DE: Vorgespräch buchen
+IT: Prenotare un colloquio preliminare
+
+DE: 1 · Labor
+IT: 1 · Laboratorio
+
+DE: UMI Laborprofile
+IT: UMI Lab Profiles
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
+IT: Circa 500 parametri di laboratorio disponibili, altri volentieri su richiesta durante la consulenza. Costi di laboratorio secondo la GOÄ, fatturati direttamente dal laboratorio o tramite UMI.
+
+DE: Angebot
+IT: Prestazione
+
+DE: Preis
+IT: Prezzo
+
+DE: rund 35 Laborwerte, Grundlage für beide Linien
+IT: circa 35 parametri, base per entrambe le linee
+
+DE: UMI Vitalprofil
+IT: UMI Vital Profile
+
+DE: rund 50 Laborwerte, UMI Medizin
+IT: circa 50 parametri, UMI Medicina
+
+DE: rund 45 Laborwerte, UMI Longevity
+IT: circa 45 parametri, UMI Longevity
+
+DE: UMI Zellprofil plus Schwermetalle
+IT: UMI Cell Profile più metalli pesanti
+
+DE: UMI Fokus Mikronährstoffe
+IT: UMI Focus Micronutrients
+
+DE: Fokusprofil
+IT: Profilo mirato
+
+DE: UMI Fokus Energie
+IT: UMI Focus Energy
+
+DE: UMI Fokus Stress
+IT: UMI Focus Stress
+
+DE: UMI Fokus Darm
+IT: UMI Focus Gut
+
+DE: UMI Fokus Umwelt
+IT: UMI Focus Environment
+
+DE: ab {€}, je nach Fragestellung
+IT: da {€}, a seconda della domanda
+
+DE: 2 · Check-ups
+IT: 2 · Check-up
+
+DE: UMI Check-ups
+IT: Check-up UMI
+
+DE: Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.
+IT: I nostri pacchetti Compass: colloquio, misurazioni e laboratorio in un unico percorso. La quota di laboratorio è indicata sotto ciascuno.
+
+DE: Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor
+IT: Colloquio medico, analisi del SNA e discussione dei risultati, senza laboratorio
+
+DE: wie Start, mit UMI Kernprofil
+IT: come Start, con UMI Core Profile
+
+DE: wie Start, mit UMI Vitalprofil
+IT: come Start, con UMI Vital Profile
+
+DE: Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung
+IT: Colloquio, UMI Cell Profile, analisi del SNA, ecografia, discussione dei risultati
+
+DE: wie Longevity Kompass, mit UMI Zellprofil Plus
+IT: come Longevity Compass, con UMI Cell Profile Plus
+
+DE: Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan
+IT: Micronutrienti in laboratorio, verifica degli integratori assunti, piano scritto
+
+DE: Ursachen von Energiemangel finden
+IT: Trovare le cause della mancanza di energia
+
+DE: Umwelt-Kompass
+IT: Environmental Compass
+
+DE: Umweltbelastung prüfen, Labor je nach Fragestellung
+IT: Verificare l’esposizione ambientale, laboratorio a seconda della domanda
+
+DE: ca. {€} zzgl. Labor
+IT: ca. {€} più laboratorio
+
+DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
+IT: (laboratorio UMI Focus Environment da {€}, a seconda della domanda)
+
+DE: 3 · Infusionen
+IT: 3 · Infusioni
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
+IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. La stessa infusione entro 4 settimane costa ca. {€} in meno, NAD+ ca. {€} in meno, perché il colloquio non viene addebitato di nuovo. Prima della prima infusione di NAD+ c’è un colloquio informativo approfondito, compreso nel prezzo. Un ciclo costa la somma delle singole infusioni.
+
+DE: Winter
+IT: =
+
+DE: Vitamin C 7,5 g, Zink, Lysin
+IT: Vitamina C 7,5 g, zinco, lisina
+
+DE: Winter Plus
+IT: =
+
+DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren
+IT: Eumetabol Immun: preparato pronto con vitamine, oligoelementi e aminoacidi
+
+DE: Myers-Infusion
+IT: Infusione di Myers
+
+DE: Vitamin C, B-Vitamine, Folsäure
+IT: Vitamina C, vitamine del gruppo B, acido folico
+
+DE: Recharge
+IT: =
+
+DE: Mikronährstoff-Rezeptur als Fertigpräparat
+IT: Formula di micronutrienti come preparato pronto
+
+DE: Recharge Plus
+IT: =
+
+DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
+IT: formula di micronutrienti estesa secondo il protocollo dello studio
+
+DE: Recharge Premium
+IT: =
+
+DE: Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen
+IT: Eumetabol Fatigue: preparato pronto con micronutrienti
+
+DE: Sport
+IT: =
+
+DE: vier Aminosäuren
+IT: quattro aminoacidi
+
+DE: Sport Plus
+IT: =
+
+DE: L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.
+IT: L-carnitina, glutatione, minerali, vitamina C, vitamine del gruppo B ecc.
+
+DE: Night Out
+IT: =
+
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
+IT: Elettroliti, glucosio, magnesio · meglio prima della serata
+
+DE: Longevity
+IT: =
+
+DE: Eumetabol Detox: Fertigpräparat mit Mikronährstoffen
+IT: Eumetabol Detox: preparato pronto con micronutrienti
+
+DE: Longevity Plus
+IT: =
+
+DE: mit Spermidin
+IT: con spermidina
+
+DE: Longevity Premium
+IT: =
+
+DE: mit Polyphenolen aus der Olive (Oliphenolia)
+IT: con polifenoli dell’oliva (Oliphenolia)
+
+DE: Glow
+IT: =
+
+DE: Rezeptur für Haut und Haar
+IT: Formula per pelle e capelli
+
+DE: Glow Plus
+IT: =
+
+DE: Rezeptur für Haut und Haar mit Spermidin
+IT: Formula per pelle e capelli con spermidina
+
+DE: Mito
+IT: =
+
+DE: Mitochondrien-Rezeptur
+IT: Formula per i mitocondri
+
+DE: Mito Plus
+IT: =
+
+DE: Mitochondrien-Rezeptur mit Spermidin
+IT: Formula per i mitocondri con spermidina
+
+DE: NAD+
+IT: =
+
+DE: NAD+ 250 mg, langsam über etwa 3 Stunden
+IT: NAD+ 250 mg, lentamente in circa 3 ore
+
+DE: 4 · Therapien
+IT: 4 · Terapie
+
+DE: Therapien
+IT: Terapie
+
+DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
+IT: Trattamenti singoli e cicli. Le infusioni di accompagnamento sono comprese nel prezzo dell’INUSpheresis®.
+
+DE: INUSpherese, Aufklärungsgespräch
+IT: INUSpheresis®, colloquio informativo
+
+DE: einmalig
+IT: una tantum
+
+DE: INUSpherese, zwei Behandlungen
+IT: INUSpheresis®, due trattamenti
+
+DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
+IT: entro 3–4 giorni, con infusioni di accompagnamento
+
+DE: INUSpherese, Folgebehandlung
+IT: INUSpheresis®, trattamento successivo
+
+DE: je Behandlung, mit Begleitinfusion
+IT: per trattamento, con infusione di accompagnamento
+
+DE: H.E.L.P.-Apherese, Aufklärungsgespräch
+IT: Aferesi H.E.L.P., colloquio informativo
+
+DE: H.E.L.P.-Apherese, Sitzung
+IT: Aferesi H.E.L.P., seduta
+
+DE: verfügbar ab Anfang 2027, je Sitzung
+IT: disponibile da inizio 2027, per seduta
+
+DE: je Sitzung
+IT: per seduta
+
+DE: Oxyvenierung
+IT: Ossivenazione
+
+DE: Kur mit 12 Sitzungen
+IT: Ciclo di 12 sedute
+
+DE: Farblaser
+IT: Laser a colori
+
+DE: Akupunktur
+IT: Agopuntura
+
+DE: bei unserer Heilpraktikerin, je Sitzung
+IT: dalla nostra naturopata, per seduta
+
+DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
+IT: Consulenza con la nostra fitopratica, 30, 45 o 60 minuti
+
+DE: 5 · Behandlungspakete
+IT: 5 · Pacchetti di trattamento
+
+DE: Behandlungspakete
+IT: Pacchetti di trattamento
+
+DE: Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.
+IT: Diagnostica e trattamenti in un unico pacchetto. Il prezzo vale per l’intero pacchetto.
+
+DE: Darm-Balance
+IT: Gut Balance
+
+DE: Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.
+IT: Flora intestinale e mucosa: analisi e trattamenti di accompagnamento.
+
+DE: (darin enthalten Labor UMI Fokus Darm ca. {€})
+IT: (di cui laboratorio UMI Focus Gut ca. {€})
+
+DE: Stress-Neustart
+IT: Stress Reset
+
+DE: Stress und Erschöpfung verstehen.
+IT: Capire stress ed esaurimento.
+
+DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
+IT: (di cui laboratorio UMI Focus Stress ca. {€})
+
+DE: UMI Neustart
+IT: UMI Restart
+
+DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
+IT: Check-up con UMI Vital Profile più un Regeneration Programme.
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
+IT: Due trattamenti entro 3–4 giorni, con diagnostica di accompagnamento prima e dopo.
+
+DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
+IT: Il pacchetto INUSpheresis®, integrato da un’ipertermia total body.
+
+DE: Mit einer zweiten Runde nach sechs Wochen.
+IT: Con un secondo ciclo dopo sei settimane.
+
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
+IT: Tutti i prezzi sono indicativi secondo il tariffario medico tedesco (GOÄ); l’importo dipende dall’entità effettiva. Consulenza Herbal Medicine IVA inclusa, non è una prestazione GOÄ. Le prestazioni di prevenzione di norma non sono rimborsate dalle assicurazioni sanitarie private.
+
+DE: Kostenvoranschlag auf Wunsch
+IT: Preventivo su richiesta
+
+DE: Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.
+IT: Ci chieda prima del trattamento quanto costerà presumibilmente. La informiamo in modo trasparente. Se lo desidera per iscritto, ad esempio per la Sua assicurazione, Le prepariamo un preventivo.
+
+DE: Hilfe beim Erstattungsantrag
+IT: Aiuto per la domanda di rimborso
+
+DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
+IT: Per la Sua assicurazione sanitaria privata o la Beihilfe raccogliamo i documenti necessari e Le spieghiamo cosa inviare.
+
+DE: Gesetzlich versichert?
+IT: Assicurato presso una cassa malattia pubblica?
+
+DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.
+IT: È il benvenuto come paziente pagante in proprio. La consigliamo apertamente sui costi in anticipo.
+
+DE: Was kostet eine Blutwäsche (Apherese)?
+IT: Quanto costa una depurazione del sangue (aferesi)?
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+IT: INUSpheresis® secondo la GOÄ: colloquio informativo ca. {€}, due trattamenti entro 3–4 giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
+
+DE: Zahlt die private Krankenversicherung?
+IT: L’assicurazione sanitaria privata paga?
+
+DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+IT: Dipende dalla Sua polizza e dalla motivazione medica. Per i trattamenti dovuti a una malattia, assicuratori e Beihilfe rimborsano spesso una parte. Le prestazioni di prevenzione e longevità di norma non sono rimborsate. È meglio chiedere prima alla Sua assicurazione. Per la richiesta Le prepariamo volentieri un preventivo.
+
+DE: Behandeln Sie gesetzlich Versicherte?
+IT: Curate anche gli assicurati delle casse pubbliche?
+
+DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
+IT: Sì, come pazienti paganti in proprio. Siamo uno studio privato e non fatturiamo alle casse malattia pubbliche.
+
+DE: Warum steht „voraussichtlich“ vor den Preisen?
+IT: Perché davanti ai prezzi c’è «indicativo»?
+
+DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
+IT: Le prestazioni mediche devono essere fatturate secondo la GOÄ. L’importo esatto risulta dalle prestazioni effettivamente erogate. I nostri prezzi descrivono quanto costa di solito un pacchetto.
+
+DE: Gibt es Rabatte?
+IT: Ci sono sconti?
+
+DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
+IT: No. I medici non possono concedere sconti sui trattamenti. Se riceve la stessa infusione entro 4 settimane, costa un po’ meno perché il colloquio medico secondo la GOÄ non viene addebitato di nuovo.
+
+DE: › Über uns
+IT: › Chi siamo
+
+DE: Über UMI Stuttgart
+IT: Su UMI Stuttgart
+
+DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
+IT: L’Umweltmedizinisches Institut Stuttgart (Istituto di medicina ambientale), in breve UMI, è dal 2023 uno studio privato a Stoccarda-Vaihingen. Il nostro approccio: non chiediamo solo quali disturbi ha, ma anche da dove possono provenire, ad esempio da ambiente, alimentazione, metabolismo o stile di vita.
+
+DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
+IT: Sotto il tetto di UMI Stuttgart lavorano insieme due aree.
+
+DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region.
+IT: rappresenta la diagnostica e la terapia medica, con aree come la medicina interna, la medicina ambientale e le procedure rigenerative. Ne fa parte il nostro INUSpheresis® Center, uno dei pochi della regione.
+
+DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
+IT: si rivolge a persone sane che vogliono restare tali, con check-up, infusioni e consulenza.
+
+DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
+IT: Il nostro piccolo team composto da dottoressa, infermiere diplomate e gestione dello studio si prende tempo per Lei. Lavoriamo con colloqui approfonditi, una diagnostica di laboratorio moderna e procedure che Le spieghiamo in modo aperto e comprensibile.
+
+DE: Unsere Räume
+IT: I nostri locali
+
+DE: Patientenwartezimmer in der Praxis
+IT: Sala d’attesa dello studio
+
+DE: Das Team von UMI Stuttgart
+IT: Il team di UMI Stuttgart
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
+IT: Dottoressa, naturopata e infermiere diplomate con pluriennale esperienza in dialisi e aferesi. Ci prendiamo tempo, ascoltiamo e spieghiamo cosa facciamo.
+
+DE: Namrata Kafle, Ärztin für Innere Medizin
+IT: Namrata Kafle, medico di medicina interna
+
+DE: Ärztin für Innere Medizin
+IT: Medico di medicina interna
+
+DE: Werdegang
+IT: Percorso
+
+DE: 2011 Bachelor Medizin, Bangladesch
+IT: 2011 Laurea triennale in medicina, Bangladesh
+
+DE: 2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal
+IT: 2013 Medico assistente, pronto soccorso e medicina interna, Kathmandu, Nepal
+
+DE: 2017 Assistenzärztin, AMEOS Gruppe Halberstadt
+IT: 2017 Medico assistente, gruppo AMEOS, Halberstadt
+
+DE: 2019 Approbation in Deutschland
+IT: 2019 Abilitazione alla professione in Germania
+
+DE: 2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen
+IT: 2022 Medico assistente, medicina interna, RKH Bietigheim-Bissingen
+
+DE: 2023 Assistenzärztin, Filderklinik Stuttgart
+IT: 2023 Medico assistente, Filderklinik Stoccarda
+
+DE: Naturheilkunde
+IT: Naturopatia
+
+DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
+IT: Aurelia Bürgler, naturopata (Heilpraktikerin), terapeuta del rilassamento
+
+DE: Heilpraktikerin, Entspannungstherapeutin
+IT: Naturopata (Heilpraktikerin), terapeuta del rilassamento
+
+DE: 2012 Entspannungstherapeutin, Stuttgart
+IT: 2012 Terapeuta del rilassamento, Stoccarda
+
+DE: 2015 Zulassung als Heilpraktikerin, Tübingen
+IT: 2015 Abilitazione come naturopata (Heilpraktikerin), Tubinga
+
+DE: seit 2015 eigene Praxis
+IT: studio proprio dal 2015
+
+DE: 2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen
+IT: dal 2023 al 2026 terapeuta presso il Börner Lebenswerk, Tubinga
+
+DE: INUSpherese-Zentrum und Pflege
+IT: INUSpheresis® Center e assistenza
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+IT: Michaela Gusic, responsabile dell’INUSpheresis® Center, infermiera diplomata specializzata in nefrologia
+
+DE: Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+IT: Responsabile dell’INUSpheresis® Center, infermiera diplomata specializzata in nefrologia
+
+DE: 1998 examinierte Krankenschwester
+IT: 1998 Infermiera diplomata
+
+DE: 1998 Dialyse, Klinikum Stuttgart
+IT: 1998 Dialisi, Klinikum Stuttgart
+
+DE: 2017 Leitung Dialysestation, Klinikum Stuttgart
+IT: 2017 Responsabile del reparto dialisi, Klinikum Stuttgart
+
+DE: seit 2021 zertifizierte Qualitätsmanagement-Beauftragte
+IT: dal 2021 responsabile qualità certificata
+
+DE: 1999 examinierte Kinderkrankenschwester
+IT: 1999 Infermiera pediatrica diplomata
+
+DE: 2001 Kinderchirurgie, Schwäbisch Hall
+IT: 2001 Chirurgia pediatrica, Schwäbisch Hall
+
+DE: 2004 Kinderdialyse, Universitätsklinikum Tübingen
+IT: 2004 Dialisi pediatrica, Policlinico universitario di Tubinga
+
+DE: 2019 Hausarztpraxis Herrenberg
+IT: 2019 Studio di medicina generale, Herrenberg
+
+DE: 2025 Ausbildung Heilpflanzenkunde und Phytotherapie
+IT: 2025 Formazione in piante medicinali e fitoterapia
+
+DE: Verwaltung
+IT: Amministrazione
+
+DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
+IT: Bini Göller, gestione dello studio, laureata in economia aziendale (Dipl.-Betriebswirtin FH)
+
+DE: Bini Göller
+IT: =
+
+DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
+IT: Gestione dello studio, laureata in economia aziendale (Dipl.-Betriebswirtin FH)
+
+DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
+IT: 2003 Laurea in economia aziendale (Dipl.-Betriebswirtin FH), Reutlingen
+
+DE: Vertrieb und Controlling bei Bosch und der Daimler AG
+IT: Vendite e controllo di gestione presso Bosch e Daimler AG
+
+DE: 2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart
+IT: 2018 Responsabile della segreteria, Istituto di psicoanalisi della DPG Stoccarda
+
+DE: Was Patientinnen und Patienten über uns sagen,
+IT: Cosa dicono di noi le pazienti e i pazienti
+
+DE: lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.
+IT: lo legga nelle nostre recensioni su Google. Le recensioni provengono da utenti Google; non abbiamo alcuna influenza sul loro contenuto.
+
+DE: Bewertungen auf Google
+IT: Recensioni su Google
+
+DE: Wir suchen Verstärkung
+IT: Cerchiamo rinforzi
+
+DE: für Pflege und Ärzteteam.
+IT: per il team infermieristico e medico.
+
+DE: Zu den Stellen
+IT: Alle offerte di lavoro
+
+DE: Über uns
+IT: Chi siamo
+
+DE: › Unsere Räume
+IT: › I nostri locali
+
+DE: Ruhige Räume für Gespräch und Behandlung
+IT: Locali tranquilli per colloqui e trattamenti
+
+DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
+IT: Il nostro studio a Stoccarda-Vaihingen dispone di locali dedicati a colloqui, infusioni, terapia del calore e aferesi. Ecco una prima impressione.
+
+DE: Empfang
+IT: Reception
+
+DE: Patientenwartezimmer mit Stühlen und Tisch
+IT: Sala d’attesa con sedie e tavolo
+
+DE: Patientenwartezimmer
+IT: Sala d’attesa
+
+DE: Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze
+IT: Studio luminoso con scrivania, sedie per i visitatori e pianta
+
+DE: Sprechzimmer
+IT: Studio medico
+
+DE: Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege
+IT: Studio medico con scrivania, scaffale e lettino da visita
+
+DE: Heller Flur mit Bildern und Sitzgelegenheiten
+IT: Corridoio luminoso con quadri e sedute
+
+DE: Flur
+IT: Corridoio
+
+DE: Behandlungsraum mit Apherese-Geräten und Liegen
+IT: Sala di trattamento con apparecchi per aferesi e lettini
+
+DE: Apherese-Raum
+IT: Sala aferesi
+
+DE: Liege für die Ganzkörperhyperthermie
+IT: Lettino per l’ipertermia total body
+
+DE: Hyperthermie
+IT: Ipertermia
+
+DE: › Karriere
+IT: › Carriera
+
+DE: Karriere
+IT: Carriera
+
+DE: Werden Sie Teil unseres Teams
+IT: Entri a far parte del nostro team
+
+DE: Gestalten Sie mit uns Medizin, die den Menschen in den Mittelpunkt stellt. Ein kleines Team, eine besondere Therapie und Zeit für Patientinnen und Patienten.
+IT: Costruisca con noi una medicina che mette la persona al centro. Un piccolo team, una terapia speciale e tempo per le pazienti e i pazienti.
+
+DE: Jetzt bewerben
+IT: Candidati ora
+
+DE: Voll- oder Teilzeit
+IT: Tempo pieno o parziale
+
+DE: Dialyse- oder Apheresefachkraft (m/w/d)
+IT: Specialista in dialisi o aferesi (m/f/d)
+
+DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
+IT: Assiste le pazienti e i pazienti durante l’INUSpheresis® e l’aferesi H.E.L.P. Ha una formazione infermieristica, idealmente esperienza in dialisi. Offriamo orari regolari senza i classici turni ospedalieri.
+
+DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
+IT: Medico (m/f/d) interessato alla medicina ambientale e olistica
+
+DE: Sie haben eine Approbation und möchten Patientinnen und Patienten gründlich und mit Zeit betreuen. Wir behandeln Privatversicherte und Selbstzahler.
+IT: Ha l’abilitazione e desidera seguire le pazienti e i pazienti in modo approfondito e con tempo. Curiamo assicurati privati e pazienti paganti in proprio.
+
+DE: angestellt oder auf Honorarbasis
+IT: dipendente o libero professionista
+
+DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
+IT: Medico assistente o specialista come sostituto regolare (m/f/d)
+
+DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
+IT: Sostituzione per ferie, formazione e malattia nel nostro studio a Stoccarda-Vaihingen. È inclusa una formazione sull’INUSpheresis®.
+
+DE: auf Honorarbasis
+IT: libero professionista
+
+DE: Ärztin oder Arzt im Ruhestand als regelmäßige Vertretung (m/w/d)
+IT: Medico in pensione come sostituto regolare (m/f/d)
+
+DE: Wie oben, für erfahrene Kolleginnen und Kollegen, die weiter in einem kleinen Team arbeiten möchten.
+IT: Come sopra, per colleghe e colleghi esperti che desiderano continuare a lavorare in un piccolo team.
+
+DE: Bewerbungen bitte per E-Mail an
+IT: Candidature per e-mail a
+
+DE: Behandlungsraum für die INUSpherese
+IT: Sala di trattamento per l’INUSpheresis®
+
+DE: › Studien
+IT: › Studi
+
+DE: Forschung · Apherese
+IT: Ricerca · aferesi
+
+DE: Was Studien zeigen
+IT: Cosa mostrano gli studi
+
+DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
+IT: La maggior parte degli studi sull’INUSpheresis® e su procedure di aferesi affini confronta i valori prima e dopo il trattamento. Li abbiamo ordinati per valori misurati e per ciascuno abbiamo indicato i limiti. Se una procedura fa per Lei lo chiarisce la nostra dottoressa in un colloquio personale.
+
+DE: Umweltstoffe: PFAS und Mikroplastik
+IT: Sostanze ambientali: PFAS e microplastiche
+
+DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
+IT: Da alcuni anni si studia se le sostanze ambientali legate a proteine e grassi del sangue possano essere ridotte con procedure di aferesi.
+
+DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
+IT: Bornstein SR et al. · Brain Health 2026 · TU Dresda
+
+DE: Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)
+IT: Studio sperimentale con 34 persone, due doppie filtrazioni ciascuna (INUSpheresis®)
+
+DE: Ergebnis:
+IT: Risultato:
+
+DE: PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.
+IT: PFAS nel sangue fino al 25 % più bassi dopo due sedute (sottogruppo di 14 persone). Particelle di polietilene misurate più basse in 4 persone.
+
+DE: Grenzen:
+IT: Limiti:
+
+DE: Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.
+IT: Sottogruppi piccoli, senza gruppo di controllo. Gli autori lavorano a stretto contatto con la procedura.
+
+DE: Zur Studie
+IT: Allo studio
+
+DE: Liu WS u. a. · Bioengineering 2023 · Taiwan
+IT: Liu WS et al. · Bioengineering 2023 · Taiwan
+
+DE: Vorher-nachher-Studie zur Doppelfiltration (DFPP)
+IT: Studio prima-dopo sulla doppia filtrazione (DFPP)
+
+DE: Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.
+IT: Dopo la doppia filtrazione, il PFOS, una sostanza PFAS frequente, e i marcatori infiammatori nel sangue erano più bassi.
+
+DE: Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.
+IT: Senza gruppo di controllo. Indipendente dal produttore dell’INUSpheresis®.
+
+DE: Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne
+IT: Gasiorowski R et al. · JAMA Network Open 2022 · Melbourne
+
+DE: Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate
+IT: Studio randomizzato con 285 vigili del fuoco per 12 mesi
+
+DE: Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.
+IT: Una donazione di plasma regolare ogni sei settimane ha ridotto i livelli di PFAS nel sangue di circa il 30 %, molto più che nel gruppo di controllo.
+
+DE: Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.
+IT: Procedura diversa (donazione di plasma), ma mostra che i PFAS possono essere ridotti tramite il plasma.
+
+DE: Journal of Clinical Apheresis 2025
+IT: =
+
+DE: Fallserie zur Doppelfiltration
+IT: Serie di casi sulla doppia filtrazione
+
+DE: Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.
+IT: Nel filtro (eluato) sono stati trovati metalli pesanti, composti organici volatili e altre sostanze ambientali. Le quantità variavano molto.
+
+DE: Kleine Fallzahl.
+IT: Numero di casi ridotto.
+
+DE: Scholkmann F, Gatti AM · Compounds 2022
+IT: =
+
+DE: Fallbericht, eine Person
+IT: Caso clinico, una persona
+
+DE: Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.
+IT: Nell’eluato di una doppia filtrazione sono state rilevate al microscopio elettronico micro- e nanoparticelle.
+
+DE: Einzelfall, keine Aussage über die Menge im Körper.
+IT: Caso singolo, nessuna indicazione sulla quantità nel corpo.
+
+DE: ClinicalTrials.gov NCT07658443 · laufend
+IT: ClinicalTrials.gov NCT07658443 · in corso
+
+DE: Registrierte Studie zur Doppelfiltration (DFPP)
+IT: Studio registrato sulla doppia filtrazione (DFPP)
+
+DE: Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.
+IT: Esamina se la doppia filtrazione riduce microplastiche e PFAS nel sangue.
+
+DE: Ergebnisse liegen noch nicht vor.
+IT: Risultati non ancora disponibili.
+
+DE: Entzündungswerte und Gerinnungseiweiße
+IT: Marcatori infiammatori e proteine della coagulazione
+
+DE: Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.
+IT: Marcatori infiammatori come la PCR e proteine della coagulazione come il fibrinogeno sono molecole grandi e vengono quindi trattenute nel filtro.
+
+DE: CRP und Fibrinogen waren nach den Behandlungen niedriger.
+IT: PCR e fibrinogeno erano più bassi dopo i trattamenti.
+
+DE: Ohne Kontrollgruppe, Messung kurz nach der Behandlung.
+IT: Senza gruppo di controllo, misurazione poco dopo il trattamento.
+
+DE: Studie 2025 · retrospektive Auswertung
+IT: Studio 2025 · analisi retrospettiva
+
+DE: Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten
+IT: Doppia filtrazione (DFPP), analisi di dati di trattamento esistenti
+
+DE: Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.
+IT: Gli indici di infiammazione calcolati dall’emocromo erano più bassi dopo la doppia filtrazione.
+
+DE: Rückblickende Auswertung, ohne Kontrollgruppe.
+IT: Analisi retrospettiva, senza gruppo di controllo.
+
+DE: Blutfette und Lipoprotein(a)
+IT: Lipidi nel sangue e lipoproteina(a)
+
+DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
+IT: L’aferesi delle lipoproteine in caso di Lp(a) molto elevata è il campo di applicazione dell’aferesi meglio studiato.
+
+DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
+IT: Colesterolo LDL e Lp(a) erano più bassi dopo ogni seduta.
+
+DE: Ohne Kontrollgruppe.
+IT: Senza gruppo di controllo.
+
+DE: Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+IT: Klingel R et al. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+
+DE: Langzeitbeobachtung mit 170 Personen über fünf Jahre
+IT: Osservazione a lungo termine di 170 persone per cinque anni
+
+DE: Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.
+IT: L’aferesi delle lipoproteine ha ridotto la Lp(a) di circa due terzi per seduta. Gli eventi cardiovascolari gravi sono scesi da 0,41 a 0,06 all’anno.
+
+DE: Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.
+IT: Confronto prima-dopo senza gruppo di controllo, aferesi delle lipoproteine invece dell’INUSpheresis®.
+
+DE: Yin X u. a. · Thieme 2022
+IT: Yin X et al. · Thieme 2022
+
+DE: Fachartikel zur Präzisionsmedizin in der Apherese
+IT: Articolo sulla medicina di precisione nell’aferesi
+
+DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
+IT: Descrive quali valori lipidici e metabolici possono essere misurati e ridotti in modo mirato con l’aferesi terapeutica.
+
+DE: Übersicht, keine eigene Behandlungsstudie.
+IT: Rassegna, non è uno studio di trattamento proprio.
+
+DE: Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023
+IT: Connelly-Smith L et al. · Journal of Clinical Apheresis 2023
+
+DE: Leitlinie der American Society for Apheresis (ASFA)
+IT: Linee guida dell’American Society for Apheresis (ASFA)
+
+DE: Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.
+IT: Valuta per ogni procedura e campo di applicazione la qualità delle prove.
+
+DE: Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.
+IT: Linee guida, valutano soprattutto procedure di aferesi diverse dall’INUSpheresis®.
+
+DE: Biologisches Altern: aktuelle Forschung
+IT: Invecchiamento biologico: ricerca attuale
+
+DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
+IT: Se le procedure di aferesi influenzino valori legati all’invecchiamento è un campo di ricerca giovane. Non se ne può ricavare alcuna promessa.
+
+DE: Buck Institute u. a. · Aging Cell 2025 · USA
+IT: Buck Institute et al. · Aging Cell 2025 · USA
+
+DE: Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende
+IT: Studio randomizzato in cieco con gruppo di confronto, 42 partecipanti
+
+DE: Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.
+IT: Dopo lo scambio plasmatico, diverse misurazioni epigenetiche dell’età biologica mostravano in media valori più bassi di prima.
+
+DE: Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.
+IT: Procedura diversa (scambio plasmatico con albumina). Resta aperto se ciò migliori la salute.
+
+DE: Studie 2025 · TU Dresden
+IT: Studio 2025 · TU Dresda
+
+DE: Vorher-nachher-Studie mit 12 Personen nach INUSpherese®
+IT: Studio prima-dopo con 12 persone dopo INUSpheresis®
+
+DE: Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.
+IT: Alcune proteine associate all’invecchiamento risultavano modificate dopo il trattamento.
+
+DE: Sehr kleine Gruppe, ohne Kontrollgruppe.
+IT: Gruppo molto piccolo, senza gruppo di controllo.
+
+DE: Hintergrund: Wie Mikroplastik in den Körper gelangt
+IT: Contesto: come le microplastiche entrano nel corpo
+
+DE: Qian N u. a. · PNAS 2024:
+IT: Qian N et al. · PNAS 2024:
+
+DE: In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.
+IT: Nell’acqua in bottiglia sono state trovate più di 100.000 particelle di plastica per litro, per lo più nanoplastiche.
+
+DE: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+IT: =
+
+DE: Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.
+IT: Rassegna su come le microplastiche passano dalle acque all’uomo attraverso gli alimenti e quali questioni sanitarie ne derivano.
+
+DE: Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.
+IT: Stato della ricerca: dicembre 2026. I link portano alle pubblicazioni originali su riviste scientifiche, su PubMed o nel registro degli studi. Questa pagina non sostituisce una consulenza medica.
+
+DE: Fragen zur Studienlage?
+IT: Domande sugli studi?
+
+DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
+IT: Ne parliamo volentieri nel colloquio informativo sull’INUSpheresis®.
+
+DE: Zur INUSpherese®
+IT: All’INUSpheresis®
+
+DE: › UMI Medizin
+IT: › UMI Medicina
+
+DE: Ursachen finden.
+IT: Trovare le cause.
+
+DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+IT: Per persone con disturbi persistenti che cercano una valutazione approfondita e una terapia che a Stoccarda quasi non esiste altrove. Uniamo la diagnostica della medicina convenzionale con medicina ambientale, aferesi e naturopatia.
+
+DE: Ärztliches Gespräch am Schreibtisch
+IT: Colloquio medico alla scrivania
+
+DE: Schwerpunkte
+IT: Aree
+
+DE: Wo fangen wir an?
+IT: Da dove iniziamo?
+
+DE: In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.
+IT: In ogni area il trattamento inizia con una prima visita approfondita, seguita da diagnostica e piano. La informiamo sui costi in qualsiasi momento, su richiesta con un preventivo.
+
+DE: Schwerpunkt
+IT: Area
+
+DE: Ganzheitliche Medizin
+IT: Medicina olistica
+
+DE: Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.
+IT: Per chi non sa a chi rivolgersi. Raccogliamo tutta la Sua storia e cerchiamo i collegamenti.
+
+DE: Innere Medizin
+IT: Medicina interna
+
+DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
+IT: Valutazione con laboratorio, ECG ed ecografia. Anche come visita di prevenzione.
+
+DE: Erschöpfung und Energie
+IT: Esaurimento ed energia
+
+DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
+IT: Sempre stanco, ma i valori sono normali? Guardiamo più a fondo.
+
+DE: Beschwerden nach Infektionen
+IT: Disturbi dopo infezioni
+
+DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
+IT: Quando i disturbi persistono dopo un’infezione o una vaccinazione. Valutazione approfondita e accompagnamento.
+
+DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
+IT: Metalli pesanti, solventi, PFAS: chiediamo del Suo ambiente e misuriamo in modo mirato.
+
+DE: Darm und Verdauung
+IT: Intestino e digestione
+
+DE: Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.
+IT: Gonfiore, intolleranze, una pancia che non si calma? Con analisi del microbioma e un piano.
+
+DE: Klare Abläufe, voraussichtliche Kosten vorab
+IT: Percorsi chiari, costi indicativi in anticipo
+
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
+IT: Per una migliore panoramica offriamo la nostra diagnostica e le nostre terapie anche in pacchetti. Naturalmente, d’accordo con la nostra dottoressa, può ricevere in qualsiasi momento ogni esame e ogni terapia anche singolarmente.
+
+DE: Paket
+IT: Pacchetto
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+IT: Due trattamenti entro 3–4 giorni con misurazioni prima e dopo e infusioni di accompagnamento. In più, una tantum, il colloquio informativo per ca. {€}.
+
+DE: Zum Paket →
+IT: Al pacchetto →
+
+DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
+IT: Valutazione approfondita dell’esaurimento persistente, con discussione dei risultati e piano terapeutico.
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
+IT: Ipertermia total body, ossivenazione o laser a colori come ciclo con programma fisso.
+
+DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
+IT: Tutti i prezzi sono indicativi secondo la GOÄ; l’importo dipende dall’entità effettiva. I costi di laboratorio sono indicati separatamente.
+
+DE: Was wir in der Praxis anbieten
+IT: Cosa offriamo nello studio
+
+DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
+IT: Quale terapia fa per Lei lo decidiamo insieme dopo la prima visita e la diagnostica.
+
+DE: Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.
+IT: Filtrare il plasma sanguigno fuori dal corpo, con analisi dell’eluato. Unico fornitore nell’area di Stoccarda.
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung.
+IT: Uso off-label, solo dopo valutazione medica.
+
+DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
+IT: Riscaldamento controllato del corpo, sotto controllo medico.
+
+DE: Infusionstherapie
+IT: Terapia infusionale
+
+DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
+IT: Su prescrizione medica, in base ai Suoi risultati.
+
+DE: Oxyvenierung nach Regelsberger
+IT: Ossivenazione secondo Regelsberger
+
+DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
+IT: Piccole quantità di ossigeno per via endovenosa, come ciclo.
+
+DE: Intravasale Farblasertherapie
+IT: Terapia laser a colori intravascolare
+
+DE: Licht über eine feine Faser in der Vene, als Kur.
+IT: Luce attraverso una fibra sottile nella vena, come ciclo.
+
+DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
+IT: Agopuntura auricolare con aghi sottilissimi, ad esempio come accompagnamento in caso di dolore. Di solito appena percettibile, anche per chi ha paura degli aghi. {€} per seduta, dalla nostra naturopata.
+
+DE: Neuraltherapie
+IT: Terapia neurale
+
+DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
+IT: Iniezioni mirate con un anestetico locale, dalla nostra naturopata.
+
+DE: Labordiagnostik
+IT: Diagnostica di laboratorio
+
+DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.
+IT: Circa 500 parametri: stato immunitario, infiammazione, microbioma, micronutrienti, sostanze ambientali e altro.
+
+DE: Bei unserer Heilpraktikerin
+IT: Dalla nostra naturopata
+
+DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
+IT: Aurelia Bürgler La accompagna con la naturopatia, anche a integrazione del trattamento medico. Temi:
+
+DE: Akupunktur und Schmerzbegleitung
+IT: Agopuntura e accompagnamento del dolore
+
+DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
+IT: Chi convive a lungo con il dolore spesso assume antidolorifici per anni. Aurelia Bürgler utilizza come accompagnamento l’agopuntura auricolare con aghi sottilissimi, combinata a seconda dei disturbi con un massaggio a pulsazione. Allo stesso tempo vale la pena guardare alla causa, perché il dolore è un segnale. In caso di dolori neuropatici o emicrania, ad esempio, può avere un ruolo una carenza di micronutrienti, che un
+
+DE: Blutuntersuchung
+IT: esame del sangue
+
+DE: zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.
+IT: può mostrare. Modifichi i Suoi farmaci solo d’accordo con il Suo medico.
+
+DE: Akupunktur: {€} je Sitzung.
+IT: Agopuntura: {€} per seduta.
+
+DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
+IT: Nella terapia neurale secondo Huneke, un anestetico locale viene iniettato in modo mirato nella zona interessata. L’obiettivo è calmare le strutture irritate attraverso il sistema nervoso vegetativo. La procedura unisce il pensiero naturopatico a una tecnica della medicina convenzionale ed è di solito poco dolorosa.
+
+DE: Segmenttherapie:
+IT: Terapia segmentale:
+
+DE: kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.
+IT: piccole iniezioni o infiltrazioni nella parte del corpo in cui si trovano i disturbi.
+
+DE: Störfeldtherapie:
+IT: Terapia dei campi di disturbo:
+
+DE: kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.
+IT: si può prendere in considerazione se la terapia segmentale non funziona, ad esempio sulle cicatrici.
+
+DE: Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.
+IT: Ambiti frequenti sono contratture muscolari dolorose, legamenti, tendini e inserzioni muscolari irritati, dolori alla schiena e alle articolazioni e cicatrici. Se la terapia neurale fa per Lei lo chiariamo in un colloquio.
+
+DE: Stress und Entspannung
+IT: Stress e rilassamento
+
+DE: Frauengesundheit
+IT: Salute femminile
+
+DE: Kindergesundheit
+IT: Salute dei bambini
+
+DE: Naturheilkunde und ganzheitliche Begleitung
+IT: Naturopatia e accompagnamento olistico
+
+DE: Begleitung bei anhaltender Erschöpfung
+IT: Accompagnamento in caso di esaurimento persistente
+
+DE: Bei Interesse melden Sie sich bitte telefonisch.
+IT: Se è interessato, ci contatti per telefono.
+
+DE: Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.
+IT: La «U» di UMI (Umwelt, ambiente): chiediamo della casa, del lavoro e della vita quotidiana e misuriamo nel corpo, dove ha senso, sostanze ambientali come metalli pesanti, pesticidi o PFAS selezionati.
+
+DE: Für Angehörige
+IT: Per i familiari
+
+DE: Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im
+IT: Cerca aiuto per Sua madre, Suo padre o il Suo partner? Nel
+
+DE: klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.
+IT: rispondiamo alle Sue domande, anche su carico, svolgimento e viaggio. Può prenotare appuntamenti anche per un’altra persona.
+
+DE: Noch unsicher?
+IT: Ancora indeciso?
+
+DE: Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.
+IT: Nel colloquio preliminare chiariamo se possiamo aiutarLa. Chi vive fuori dal Baden-Württemberg può farlo anche per telefono o in video.
+
+DE: › Kinder
+IT: › Bambini
+
+DE: UMI Medizin · bei unserer Heilpraktikerin
+IT: UMI Medicina · dalla nostra naturopata
+
+DE: Kinder sind keine kleinen Erwachsenen.
+IT: I bambini non sono piccoli adulti.
+
+DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
+IT: Più in alto, più veloce, più lontano: già oggi i bambini sono stretti tra schermi, pressione a rendere e agende piene. All’anima del bambino spesso resta troppo poco tempo per crescere al proprio ritmo. La nostra naturopata Aurelia Bürgler accompagna bambini e genitori con la naturopatia, con delicatezza e tanto tempo.
+
+DE: Zwei Kinder liegen entspannt im Gras
+IT: Due bambini sdraiati rilassati sull’erba
+
+DE: Wir besprechen mit Ihnen, wie wir Ihr Kind begleiten können.
+IT: Discutiamo con Lei come possiamo accompagnare Suo figlio.
+
+DE: Wann Eltern zu uns kommen
+IT: Quando i genitori vengono da noi
+
+DE: Elektronische Medien, Druck in der Schule, Veränderungen in der Familie, zu wenig Bewegung oder unausgewogenes Essen: Vieles davon spüren Kinder, auch wenn sie es nicht sagen können. Eltern kommen zu uns, wenn ihr Kind zum Beispiel
+IT: Media elettronici, pressione scolastica, cambiamenti in famiglia, poco movimento o alimentazione squilibrata: molte di queste cose i bambini le sentono, anche se non sanno dirlo. I genitori vengono da noi quando il loro bambino, ad esempio,
+
+DE: schlecht ein- oder durchschläft
+IT: fa fatica ad addormentarsi o a dormire tutta la notte
+
+DE: ängstlich oder unruhig ist
+IT: è ansioso o irrequieto
+
+DE: sich schwer konzentrieren kann
+IT: fa fatica a concentrarsi
+
+DE: oft Bauchweh oder Verdauungsprobleme hat
+IT: ha spesso mal di pancia o problemi digestivi
+
+DE: zu Hautausschlägen neigt
+IT: tende ad avere eruzioni cutanee
+
+DE: sich häufig Infekte einfängt
+IT: si ammala spesso di infezioni
+
+DE: über Kopfschmerzen klagt
+IT: si lamenta di mal di testa
+
+DE: Bitte lassen Sie solche Beschwerden zuerst kinderärztlich abklären. Wir begleiten ergänzend.
+IT: Faccia prima valutare questi disturbi dal pediatra. Noi accompagniamo in modo complementare.
+
+DE: Wie wir begleiten
+IT: Come accompagniamo
+
+DE: mit Ihnen und Ihrem Kind, in Ruhe und auf Augenhöhe.
+IT: con Lei e Suo figlio, con calma e alla pari.
+
+DE: Gemeinsamer Plan
+IT: Piano comune
+
+DE: passend zum Alter, zum Alltag und zu dem, was Ihr Kind mag.
+IT: adatto all’età, alla quotidianità e a ciò che piace a Suo figlio.
+
+DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu Hause machen kann.
+IT: con metodi naturopatici delicati ed esercizi che Suo figlio può fare anche a casa.
+
+DE: Naturheilkunde für Kinder
+IT: Naturopatia per bambini
+
+DE: Womit wir arbeiten
+IT: Con cosa lavoriamo
+
+DE: Homöopathie
+IT: Omeopatia
+
+DE: Ausgewählt nach einem ausführlichen Gespräch über Ihr Kind.
+IT: Scelta dopo un colloquio approfondito su Suo figlio.
+
+DE: Bachblüten
+IT: Fiori di Bach
+
+DE: Als sanfte Begleitung in Phasen, die für Ihr Kind gerade schwer sind.
+IT: Come accompagnamento delicato nelle fasi difficili per Suo figlio.
+
+DE: Darm
+IT: Intestino
+
+DE: Darmaufbau
+IT: Ricostruzione intestinale
+
+DE: Zum Beispiel nach einer Antibiotikatherapie, mit Ernährungstipps für den Familienalltag.
+IT: Ad esempio dopo una terapia antibiotica, con consigli alimentari per la vita familiare.
+
+DE: Mitmachen
+IT: Partecipare
+
+DE: Fingerübungen und Fantasiereisen
+IT: Esercizi con le dita e viaggi di fantasia
+
+DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mit.
+IT: Molto amati dai bambini: così partecipano attivamente al loro accompagnamento.
+
+DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
+IT: Per omeopatia e fiori di Bach non esiste una prova scientifica di efficacia nel senso della medicina convenzionale. Li utilizziamo in modo complementare e Le diciamo apertamente cosa possono fare e cosa no.
+
+DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
+IT: «Come terapeuta e madre vedo quanto volentieri i bambini partecipano ai metodi delicati. I bambini sono esseri sensibili. Dovrebbero ricevere tutto il tempo e tutto l’amore, proprio in questo mondo veloce.»
+
+DE: Ersetzt das den Besuch beim Kinderarzt?
+IT: Sostituisce la visita dal pediatra?
+
+DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
+IT: No. In caso di disturbi acuti, forti o poco chiari, Suo figlio deve andare prima dal pediatra. L’accompagnamento naturopatico è un’offerta complementare, d’accordo con il trattamento medico.
+
+DE: Ab welchem Alter kann ich mein Kind bringen?
+IT: Da che età posso portare mio figlio?
+
+DE: Wir begleiten Kinder jeden Alters. Bei jüngeren Kindern ist ein Elternteil immer dabei, bei Jugendlichen besprechen wir gemeinsam, wie es für alle passt.
+IT: Accompagniamo bambini di ogni età. Con i più piccoli è sempre presente un genitore; con gli adolescenti decidiamo insieme cosa va bene per tutti.
+
+DE: Wie läuft der erste Termin ab?
+IT: Come si svolge il primo appuntamento?
+
+DE: Wir nehmen uns Zeit für das Gespräch mit Ihnen und Ihrem Kind: Was beschäftigt es, wie schläft und isst es, was ist in letzter Zeit passiert? Danach besprechen wir, welche Begleitung infrage kommt.
+IT: Ci prendiamo tempo per parlare con Lei e Suo figlio: cosa lo preoccupa, come dorme e mangia, cosa è successo di recente? Poi discutiamo quale accompagnamento è possibile.
+
+DE: Wer bezahlt das?
+IT: Chi paga?
+
+DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
+IT: Le prestazioni della naturopata sono fatturate secondo il tariffario dei naturopati (GebüH) e sono a carico del paziente. Alcune assicurazioni integrative private ne rimborsano una parte. Conosce i costi in anticipo.
+
+DE: › Ganzheitliche Medizin
+IT: › Medicina olistica
+
+DE: Ganzheitliche Medizin in Stuttgart
+IT: Medicina olistica a Stoccarda
+
+DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
+IT: Molti disturbi non rientrano in nessuno schema. Nell’area della medicina olistica ci prendiamo tempo per tutta la Sua storia e uniamo la diagnostica convenzionale a procedure naturopatiche.
+
+DE: Ärztin fühlt den Puls am Handgelenk
+IT: Dottoressa che sente il polso al polso
+
+DE: Sie haben mehrere Beschwerden und bisher keine Erklärung gefunden
+IT: Ha diversi disturbi e finora non ha trovato una spiegazione
+
+DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
+IT: Desidera una dottoressa che ascolti e cerchi i collegamenti
+
+DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
+IT: Desidera unire medicina convenzionale e naturopatia
+
+DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
+IT: Non sa quale area sia quella giusta
+
+DE: Erstgespräch
+IT: Prima visita
+
+DE: Ausführliche Anamnese und körperliche Untersuchung, etwa 45 bis 60 Minuten.
+IT: Anamnesi approfondita ed esame obiettivo, circa 45–60 minuti.
+
+DE: Gezielte Laboruntersuchungen und Messungen, je nach Fragestellung.
+IT: Esami di laboratorio e misurazioni mirati, a seconda della domanda.
+
+DE: Wir erklären die Ergebnisse und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+IT: Spieghiamo i risultati e proponiamo un piano, su richiesta con preventivo.
+
+DE: Therapie und Folgetermine, mit festen Ansprechpartnerinnen.
+IT: Terapia e appuntamenti successivi, con referenti fisse.
+
+DE: Weiter
+IT: Approfondire
+
+DE: Welche Laborbausteine wir einsetzen und wofür.
+IT: Quali moduli di laboratorio utilizziamo e a cosa servono.
+
+DE: Zur Diagnostik →
+IT: Alla diagnostica →
+
+DE: Was ist der Unterschied zur Inneren Medizin?
+IT: Qual è la differenza con la medicina interna?
+
+DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
+IT: La medicina interna valuta in modo mirato organi e metabolismo. La medicina olistica è l’accesso più ampio e include condizioni di vita, ambiente e naturopatia.
+
+DE: Bringe ich Vorbefunde mit?
+IT: Devo portare i referti precedenti?
+
+DE: Ja, bitte. Arztbriefe, Laborwerte und eine Liste Ihrer Medikamente helfen uns, nichts doppelt zu machen.
+IT: Sì, per favore. Lettere mediche, valori di laboratorio e un elenco dei Suoi farmaci ci aiutano a non fare nulla due volte.
+
+DE: Wie lange dauert das Erstgespräch?
+IT: Quanto dura la prima visita?
+
+DE: In der Regel 45 bis 60 Minuten.
+IT: Di solito 45–60 minuti.
+
+DE: › Umweltmedizin
+IT: › Medicina ambientale
+
+DE: Umweltmedizin in Stuttgart
+IT: Medicina ambientale a Stoccarda
+
+DE: Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.
+IT: Sostanze dell’ambiente, ad esempio metalli, pesticidi o plastificanti, possono gravare sull’organismo. Da UMI questa domanda fa parte integrante della ricerca delle cause: verifichiamo se tali esposizioni possano avere un ruolo nei Suoi disturbi e lo esaminiamo in modo mirato nel sangue, nelle urine o nell’eluato. È proprio questo che significa la «U» di UMI.
+
+DE: Einzelner Baum im Morgenlicht
+IT: Un albero solitario nella luce del mattino
+
+DE: Wichtig:
+IT: Importante:
+
+DE: Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.
+IT: Esaminiamo la persona, non la casa. Le misurazioni dell’aria interna, della muffa o dei materiali da costruzione sul posto rientrano nella bioedilizia e non fanno parte della nostra offerta. Se sembra utile, Glielo diciamo.
+
+DE: Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte
+IT: Ha disturbi persistenti e si chiede se il Suo ambiente possa c’entrare
+
+DE: Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt
+IT: È stato esposto a metalli, solventi o pesticidi per lavoro o nella vita privata
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere
+IT: Reagisce a profumi, sostanze chimiche o esalazioni più di altri
+
+DE: Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen
+IT: Vuole sapere se e quali sostanze ambientali si possono misurare nel sangue, nelle urine o nell’eluato
+
+DE: Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen.
+IT: Anamnesi ambientale approfondita: casa, posto di lavoro, hobby, alimentazione, materiali dentali, esposizioni passate.
+
+DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie.
+IT: Misurazioni mirate, ad esempio metalli pesanti, pesticidi e PFAS selezionati nel sangue, nelle urine o nell’eluato, oltre a stress ossidativo ed energia cellulare.
+
+DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
+IT: Valutiamo i valori e Le diciamo apertamente cosa significano e cosa no.
+
+DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
+IT: Riconoscere e ridurre le esposizioni quotidiane, terapia nutrizionale di accompagnamento e, se adatto, altre procedure. Su richiesta con preventivo.
+
+DE: Woher Belastungen kommen können
+IT: Da dove possono venire le esposizioni
+
+DE: Was wir im Gespräch erfragen
+IT: Cosa chiediamo nel colloquio
+
+DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
+IT: Nella prima visita chiediamo con quali sostanze potrebbe essere venuto a contatto. Questo ci aiuta a decidere quali valori di laboratorio hanno senso.
+
+DE: Wohnung
+IT: Casa
+
+DE: Zuhause
+IT: A casa
+
+DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
+IT: Indizi su possibili fonti, ad esempio ristrutturazioni, prodotti per la protezione del legno o umidità. Queste informazioni orientano la scelta dei valori di laboratorio.
+
+DE: Beruf
+IT: Lavoro
+
+DE: Arbeitsplatz
+IT: Posto di lavoro
+
+DE: Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.
+IT: Metalli, solventi, pesticidi o polveri, anche da lavori precedenti.
+
+DE: Alltag
+IT: Vita quotidiana
+
+DE: Produkte
+IT: Prodotti
+
+DE: Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.
+IT: Padelle rivestite, imballaggi, tessuti e cosmetici, ad esempio con PFAS.
+
+DE: Ernährung
+IT: Alimentazione
+
+DE: Wasser und Nahrung
+IT: Acqua e cibo
+
+DE: Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.
+IT: Residui negli alimenti, nel pesce, nell’acqua potabile e nelle vecchie tubature.
+
+DE: Was wir messen können
+IT: Cosa possiamo misurare
+
+DE: Je nach Fragestellung in Blut, Urin oder Eluat.
+IT: A seconda della domanda, nel sangue, nelle urine o nell’eluato.
+
+DE: Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen
+IT: Metalli pesanti, ad es. alluminio, piombo, cadmio, mercurio, arsenico
+
+DE: Pestizide und ausgewählte PFAS
+IT: Pesticidi e PFAS selezionati
+
+DE: Oxidativer Stress, Glutathion, Q10
+IT: Stress ossidativo, glutatione, Q10
+
+DE: Zellenergie und Mitochondrienfunktion
+IT: Energia cellulare e funzione mitocondriale
+
+DE: Entzündungs- und Immunstatus
+IT: Stato infiammatorio e immunitario
+
+DE: Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht
+IT: Micronutrienti di cui il corpo ha bisogno per gestire le esposizioni
+
+DE: Belastungsquellen im Alltag erkennen und verringern
+IT: Riconoscere e ridurre le fonti di esposizione nella vita quotidiana
+
+DE: Orthomolekulare und funktionelle Nährstofftherapie
+IT: Terapia nutrizionale ortomolecolare e funzionale
+
+DE: Ernährung, Darm und Lebensstil
+IT: Alimentazione, intestino e stile di vita
+
+DE: Wenn es passt: Ganzkörperhyperthermie oder
+IT: Se adatto: ipertermia total body oppure
+
+DE: , jeweils nach ärztlicher Prüfung
+IT: , sempre dopo valutazione medica
+
+DE: Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.
+IT: Non promettiamo alcuna «disintossicazione». Misuriamo, valutiamo e pianifichiamo insieme ciò che ha senso.
+
+DE: UMI Fokusprofil
+IT: Profilo mirato UMI
+
+DE: Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.
+IT: Esposizione a sostanze ambientali, mirata alla Sua domanda.
+
+DE: Werte im Detail
+IT: Valori in dettaglio
+
+DE: Schwermetalle in Vollblut oder Urin
+IT: Metalli pesanti nel sangue intero o nelle urine
+
+DE: Schimmel
+IT: Muffa
+
+DE: Mikroplastik
+IT: Microplastiche
+
+DE: Umfang je nach Fragestellung
+IT: Entità a seconda della domanda
+
+DE: Enthalten in:
+IT: Contenuto in:
+
+DE: Paket zur Umweltmedizin
+IT: Pacchetto di medicina ambientale
+
+DE: Umweltbelastung prüfen: Welchen Stoffen bin ich ausgesetzt?
+IT: Verificare l’esposizione ambientale: a quali sostanze sono esposto?
+
+DE: Ärztliches Gespräch
+IT: Colloquio medico
+
+DE: Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik
+IT: Diagnostica di laboratorio delle esposizioni ambientali come metalli pesanti, muffa o microplastiche
+
+DE: Befundbesprechung
+IT: Discussione dei risultati
+
+DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
+IT: Entità della diagnostica e prezzo dipendono dai Suoi disturbi
+
+DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
+IT: La medicina ambientale studia come le sostanze dell’ambiente possano agire sul corpo. Da UMI fa parte della ricerca medica delle cause: chiediamo delle possibili esposizioni, misuriamo sostanze selezionate nel corpo e valutiamo i valori insieme ai Suoi disturbi.
+
+DE: Messen Sie auch Schadstoffe in meiner Wohnung?
+IT: Misurate anche le sostanze nocive in casa mia?
+
+DE: Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner.
+IT: No. Esaminiamo se le sostanze sono rilevabili nel corpo. Per le misurazioni negli ambienti interni, i biologi dell’edilizia o i periti sono gli interlocutori giusti.
+
+DE: Kann man Umweltstoffe im Körper messen?
+IT: Si possono misurare le sostanze ambientali nel corpo?
+
+DE: Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft.
+IT: Molte sì, ad esempio metalli pesanti, alcuni pesticidi e PFAS selezionati, a seconda della sostanza nel sangue, nelle urine o nell’eluato. L’eluato sono i residui che restano nel filtro durante un’INUSpheresis®. Quali misurazioni hanno senso nel Suo caso lo stabiliamo dopo la prima visita, così si fa solo ciò che aiuta.
+
+DE: Wie lässt sich eine Schwermetallbelastung testen?
+IT: Come si può testare un’esposizione ai metalli pesanti?
+
+DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
+IT: Con un esame di laboratorio del sangue intero o delle urine, a seconda del metallo e della domanda. Quali metalli hanno senso lo stabiliamo nella prima visita. Il nostro profilo UMI Focus Environment (più in basso in questa pagina) riunisce i valori più frequenti, integrati da muffa e microplastiche. Poi discutiamo i valori con Lei.
+
+DE: Was ist, wenn erhöhte Werte gefunden werden?
+IT: E se si trovano valori elevati?
+
+DE: Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam.
+IT: Prima discutiamo da dove potrebbe venire l’esposizione e come ridurla nella vita quotidiana. Quali altri passi hanno senso lo decidiamo insieme.
+
+DE: Gehört die INUSpherese® dazu?
+IT: L’INUSpheresis® ne fa parte?
+
+DE: Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch.
+IT: È una delle diverse possibilità. Se fa per Lei lo chiariamo in un colloquio medico apposito.
+
+DE: Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.
+IT: La diagnostica di medicina ambientale è di solito a carico del paziente. Le assicurazioni private rimborsano a seconda della polizza e del motivo. Siamo lieti di informarLa sui costi in anticipo, su richiesta con un preventivo.
+
+DE: › Darm und Verdauung
+IT: › Intestino e digestione
+
+DE: Darm und Verdauung: Mikrobiom verstehen
+IT: Intestino e digestione: capire il microbioma
+
+DE: Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.
+IT: Gonfiore, alvo variabile, una pancia che non si calma o alimenti che improvvisamente non tollera più: l’intestino si fa sentire spesso in modo discreto ma ostinato. Facciamo una valutazione approfondita, esaminiamo il Suo microbioma e ne ricaviamo un piano.
+
+DE: Hände formen ein Herz auf dem Bauch
+IT: Mani che formano un cuore sulla pancia
+
+DE: Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung
+IT: Ha da tempo disturbi digestivi senza una spiegazione chiara
+
+DE: Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen
+IT: Sospetta di non tollerare alcuni alimenti
+
+DE: Sie möchten wissen, wie es um Ihre Darmflora steht
+IT: Vuole sapere come sta la Sua flora intestinale
+
+DE: Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt
+IT: Ha già provato molto e cerca un piano adatto ai Suoi valori
+
+DE: Beschwerden, Ernährung, Medikamente, Vorbefunde, körperliche Untersuchung.
+IT: Disturbi, alimentazione, farmaci, referti precedenti, esame obiettivo.
+
+DE: Mikrobiom-Analyse aus dem Stuhl, Tests auf Nahrungsmittelunverträglichkeiten, Labor nach Bedarf, Ultraschall des Bauches.
+IT: Analisi del microbioma dalle feci, test per intolleranze alimentari, laboratorio se necessario, ecografia addominale.
+
+DE: Wir erklären die Ergebnisse verständlich und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+IT: Spieghiamo i risultati in modo comprensibile e proponiamo un piano, su richiesta con preventivo.
+
+DE: Darmaufbau und Mikrobiom-Management, Ernährung und Nährstoffe, mit Kontrolle nach einigen Monaten.
+IT: Ricostruzione intestinale e gestione del microbioma, alimentazione e nutrienti, con controllo dopo alcuni mesi.
+
+DE: Mikrobiom-Analyse
+IT: Analisi del microbioma
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion, aus einer Stuhlprobe.
+IT: Flora intestinale, equilibrio batterico, infiammazione e funzione di barriera, da un campione di feci.
+
+DE: Klären
+IT: Chiarire
+
+DE: Unverträglichkeiten
+IT: Intolleranze
+
+DE: Gezielte Tests auf Nahrungsmittelunverträglichkeiten, dazu bei Bedarf Histamin und Mastzellen.
+IT: Test mirati per intolleranze alimentari, se necessario anche istamina e mastociti.
+
+DE: Begleiten
+IT: Accompagnare
+
+DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgestimmt auf Ihre Befunde.
+IT: Gestione del microbioma, alimentazione e terapia nutrizionale funzionale, in base ai Suoi risultati.
+
+DE: Infusion Darmgesundheit:
+IT: Infusione salute intestinale:
+
+DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
+IT: un’infusione di nutrienti come parte della ricostruzione intestinale, dopo la diagnostica e su raccomandazione medica. Ca. {€}
+
+DE: je Infusion, inklusive ärztlichem Gespräch.
+IT: per infusione, colloquio medico compreso.
+
+DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+IT: * Prima della prima infusione, la nostra dottoressa svolge un colloquio informativo approfondito, compreso nel prezzo. Se riceve l’infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo e l’infusione costa ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
+
+DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
+IT: A integrazione dell’assistenza medica, la nostra fitopratica Evelyn Gentsch offre una consulenza sulle piante medicinali nella vita quotidiana, ad esempio sulla preparazione o sulle interazioni. Non sostituisce un trattamento.
+
+DE: Mehr zum Pflanzenwissen
+IT: Maggiori informazioni su Herbal Medicine
+
+DE: Mikrobiom und mehr
+IT: Microbioma e altro
+
+DE: Alle Laborbausteine im Überblick.
+IT: Tutti i moduli di laboratorio in sintesi.
+
+DE: Paket für Darm und Verdauung
+IT: Pacchetto intestino e digestione
+
+DE: Histamin im Stuhl
+IT: Istamina nelle feci
+
+DE: Empfehlung zu Nahrungsergänzung je nach Befund
+IT: Raccomandazione sugli integratori in base ai risultati
+
+DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
+IT: 1 infusione salute intestinale su raccomandazione medica
+
+DE: Diagnostik im Detail
+IT: Diagnostica in dettaglio
+
+DE: Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)
+IT: Analisi del microbioma con sequenziamento (lab4gut NGS advanced)
+
+DE: Endotoxin-Index
+IT: Indice di endotossine
+
+DE: Calprotectin
+IT: Calprotectina
+
+DE: Alpha-1-Antitrypsin
+IT: Alfa-1-antitripsina
+
+DE: Was zeigt eine Mikrobiom-Analyse?
+IT: Cosa mostra un’analisi del microbioma?
+
+DE: Welche Bakterien in Ihrem Darm leben und in welchem Verhältnis, dazu Hinweise auf Entzündung und die Barrierefunktion der Darmschleimhaut. Was das für Sie bedeutet, besprechen wir im Befundgespräch.
+IT: Quali batteri vivono nel Suo intestino e in che proporzione, oltre a indizi di infiammazione e della funzione di barriera della mucosa intestinale. Cosa significa per Lei lo discutiamo nel colloquio sui risultati.
+
+DE: Muss ich dafür zur Darmspiegelung?
+IT: Devo fare una colonscopia?
+
+DE: Nein. Die Mikrobiom-Analyse wird aus einer Stuhlprobe gemacht, die Sie zu Hause nehmen. Ob zusätzlich eine Darmspiegelung sinnvoll ist, klären wir mit Ihnen und Ihrer Hausärztin oder Ihrem Hausarzt.
+IT: No. L’analisi del microbioma si fa da un campione di feci che preleva a casa. Se una colonscopia abbia senso in aggiunta lo chiariamo con Lei e con il Suo medico di famiglia.
+
+DE: Verkaufen Sie Präparate?
+IT: Vendete integratori?
+
+DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher Dosis. Kaufen können Sie sie, wo Sie möchten.
+IT: No. Se gli integratori hanno senso, Le diciamo quali e in che dose. Può acquistarli dove preferisce.
+
+DE: › Erschöpfung und Energie
+IT: › Esaurimento ed energia
+
+DE: Erschöpfung und Energie: wenn Sie ständig müde sind
+IT: Esaurimento ed energia: quando è sempre stanco
+
+DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+IT: Molte persone si sentono costantemente esauste, anche se gli esami di routine sono nella norma. Prendiamo sul serio questi disturbi tra i referti e cerchiamo in modo mirato le cause, ad esempio nell’energia cellulare, nei micronutrienti, negli ormoni e nella regolazione dello stress.
+
+DE: Erschöpfte Frau liegt im Bett
+IT: Donna esausta a letto
+
+DE: Sie sind seit Monaten müde und erschöpft
+IT: È stanco ed esausto da mesi
+
+DE: Die Werte beim Hausarzt sind „normal“
+IT: I valori dal medico di famiglia sono «normali»
+
+DE: Schlaf und Urlaub bringen keine Erholung mehr
+IT: Sonno e vacanze non La riposano più
+
+DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
+IT: Vuole capire la causa prima di prendere qualcosa
+
+DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
+IT: Capire stress ed esaurimento: colloquio, profilo di neurostress, micronutrienti, misurazione della HRV, discussione dei risultati e un’infusione.
+
+DE: Paket bei Stress und Erschöpfung
+IT: Pacchetto stress ed esaurimento
+
+DE: Neurostress-Profil
+IT: Profilo di neurostress
+
+DE: Diagnostik der Mikronährstoffe
+IT: Diagnostica dei micronutrienti
+
+DE: 1 Infusion mit Mitochondrien-Rezeptur
+IT: 1 infusione con formula per i mitocondri
+
+DE: Neurostress-Profil (Speichel und Urin)
+IT: Profilo di neurostress (saliva e urine)
+
+DE: Schilddrüsenhormone
+IT: Ormoni tiroidei
+
+DE: hs-CRP und Interleukin-6
+IT: hs-CRP e interleuchina-6
+
+DE: Früher hieß das Sub-Health-Sprechstunde?
+IT: Prima si chiamava ambulatorio sub-health?
+
+DE: Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.
+IT: Sì. Il contenuto è lo stesso; il nuovo nome dice meglio di cosa si tratta.
+
+DE: › Beschwerden nach Infektionen
+IT: › Disturbi dopo infezioni
+
+DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
+IT: Alcuni disturbi persistono per settimane e mesi dopo un’infezione o una vaccinazione, ad esempio esaurimento, problemi di concentrazione o intolleranza allo sforzo. Facciamo una valutazione approfondita e La accompagniamo con un piano adatto alla Sua capacità di carico.
+
+DE: Zwei Hände halten sich
+IT: Due mani che si tengono
+
+DE: Ihre Beschwerden bestehen seit einer Infektion oder Impfung
+IT: I Suoi disturbi esistono da un’infezione o una vaccinazione
+
+DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
+IT: Ha già fatto molti esami senza una spiegazione
+
+DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
+IT: Cerca uno studio esperto di esaurimento persistente
+
+DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
+IT: Vuole sapere se un’aferesi può essere un’opzione per Lei
+
+DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
+IT: Nello studio, oppure per telefono o in video se vive fuori dal Baden-Württemberg.
+
+DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
+IT: Anamnesi approfondita, visita, esame dei Suoi referti precedenti.
+
+DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung.
+IT: A seconda del quadro, stato immunitario, marcatori infiammatori, energia cellulare, misurazione del sistema nervoso.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
+IT: Con delicatezza e per gradi, su richiesta con preventivo. Discutiamo apertamente se un’aferesi possa avere senso.
+
+DE: Therapie
+IT: Terapia
+
+DE: Wie INUSpherese und H.E.L.P. funktionieren.
+IT: Come funzionano INUSpheresis® e H.E.L.P.
+
+DE: Zur Apherese →
+IT: All’aferesi →
+
+DE: Behandeln Sie Long-COVID und Post-Vac?
+IT: Trattate il Long COVID e i disturbi post-vaccino?
+
+DE: Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen.
+IT: Accompagniamo persone con disturbi persistenti dopo infezioni e vaccinazioni. Quali diagnostica e trattamento hanno senso nel Suo caso lo chiariamo nella prima visita. Non possiamo promettere una guarigione.
+
+DE: Kann ich das Gespräch per Video führen?
+IT: Posso fare il colloquio in video?
+
+DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.
+IT: Sì, per le pazienti e i pazienti che vivono fuori dal Baden-Württemberg il colloquio preliminare è possibile per telefono o in video.
+
+DE: Was ist mit der Apherese?
+IT: E l’aferesi?
+
+DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
+IT: L’aferesi è una delle diverse possibilità. Se può fare per Lei lo verifichiamo nel colloquio di consulenza. Per alcune applicazioni non è autorizzata. La informiamo in anticipo.
+
+DE: › Energie-Kompass
+IT: › Energy Compass
+
+DE: Paket · UMI Medizin
+IT: Pacchetto · UMI Medicina
+
+DE: Energie-Kompass: wenn Sie immer müde sind
+IT: Energy Compass: quando è sempre stanco
+
+DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
+IT: Per chi si sente esausto da tempo anche se gli esami di routine sono normali. L’Energy Compass esamina regolazione dello stress, energia cellulare, micronutrienti e tiroide e si conclude con un piano terapeutico.
+
+DE: Müder Mann fasst sich an die Stirn
+IT: Uomo stanco con la mano sulla fronte
+
+DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
+IT: Prima visita nell’area esaurimento ed energia
+
+DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
+IT: : neurostress, energia cellulare, micronutrienti e tiroide
+
+DE: Mineralstoffe, Vitamin D und B-Vitamine
+IT: Minerali, vitamina D e vitamine del gruppo B
+
+DE: Mitochondrienfunktion und Coenzym Q10
+IT: Funzione mitocondriale e coenzima Q10
+
+DE: Schilddrüse: TSH, fT3, fT4
+IT: Tiroide: TSH, fT3, fT4
+
+DE: Befundgespräch mit Therapieplan
+IT: Colloquio sui risultati con piano terapeutico
+
+DE: Auf Wunsch Nervensystem-Messung (VNS)
+IT: Su richiesta misurazione del sistema nervoso (SNA)
+
+DE: Ausführliche Anamnese, etwa 45 Minuten.
+IT: Anamnesi approfondita, circa 45 minuti.
+
+DE: Labor und VNS-Messung
+IT: Laboratorio e misurazione del SNA
+
+DE: Blutabnahme und Messung, am selben Tag möglich.
+IT: Prelievo di sangue e misurazione, possibili nello stesso giorno.
+
+DE: Die Ergebnisse liegen meist nach zwei bis drei Wochen vor.
+IT: I risultati sono di solito disponibili dopo due o tre settimane.
+
+DE: Ergebnisse verstehen, Plan festlegen.
+IT: Capire i risultati, definire il piano.
+
+DE: Sie sind seit Monaten erschöpft
+IT: È esausto da mesi
+
+DE: Ihre Werte beim Hausarzt sind unauffällig
+IT: I Suoi valori dal medico di famiglia sono nella norma
+
+DE: Sie wollen wissen, woran es liegt
+IT: Vuole sapere da cosa dipende
+
+DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
+IT: Ha disturbi acuti che vanno chiariti rapidamente
+
+DE: Sie suchen nur eine einzelne Infusion
+IT: Cerca solo una singola infusione
+
+DE: Ist der Energie-Kompass auch für gesunde Menschen?
+IT: L’Energy Compass è anche per persone sane?
+
+DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig.
+IT: È pensato per persone con disturbi. Chi vuole fare prevenzione senza disturbi trova la scelta giusta nel Longevity Compass.
+
+DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
+IT: A seconda del risultato raccomandiamo ad esempio micronutrienti mirati, infusioni, training per lo stress o un Regeneration Programme.
+
+DE: Gesund, aber neugierig auf Ihre Werte?
+IT: Sano, ma curioso dei Suoi valori?
+
+DE: Zum Longevity Kompass
+IT: Al Longevity Compass
+
+DE: › Regenerationskuren
+IT: › Regeneration Programmes
+
+DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
+IT: Tre procedure, ciascuna come ciclo con programma fisso e prezzo indicativo: ipertermia total body, ossivenazione e laser a colori intravascolare. Ogni ciclo inizia con un colloquio medico in cui verifichiamo se fa per Lei.
+
+DE: Hyperthermie-Liege in der Praxis
+IT: Lettino per ipertermia nello studio
+
+DE: einzeln buchbar
+IT: prenotabile singolarmente
+
+DE: Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase.
+IT: Riscaldamento controllato di tutto il corpo a circa 38,5–40,5 °C con radiazione infrarossa A filtrata in acqua (apparecchio von Ardenne), sotto controllo medico. Circa 1,5–3 ore per seduta con fase di riposo.
+
+DE: ca. {€} je Sitzung
+IT: ca. {€} per seduta
+
+DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+IT: più una tantum ca. {€} per il colloquio informativo. Quante sedute abbiano senso lo decidiamo insieme.
+
+DE: nach Regelsberger, 12 Sitzungen
+IT: secondo Regelsberger, 12 sedute
+
+DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten.
+IT: Ossigeno medicale viene somministrato lentamente in piccole porzioni in una vena, con un apparecchio costruito appositamente. La somministrazione dura circa 10–30 minuti.
+
+DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
+IT: Seduta singola ca. {€}, più una tantum ca. {€} per il colloquio informativo (compreso nel prezzo del ciclo)
+
+DE: Oxyvenierung buchen
+IT: Prenotare l’ossivenazione
+
+DE: intravasale Farblasertherapie, 12 Sitzungen
+IT: terapia laser a colori intravascolare, 12 sedute
+
+DE: Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten.
+IT: Luce laser di determinate lunghezze d’onda viene erogata direttamente nella vena tramite una fibra ottica sterile (apparecchio Weber Medical). Una seduta dura circa 20–60 minuti.
+
+DE: Farblaser buchen
+IT: Prenotare il laser a colori
+
+DE: Alles zur Ganzkörperhyperthermie
+IT: Tutto sull’ipertermia total body
+
+DE: Die Verfahren im Detail
+IT: Le procedure in dettaglio
+
+DE: So funktionieren Oxyvenierung und Farblaser
+IT: Come funzionano ossivenazione e laser a colori
+
+DE: Oxyvenierung nach Dr. Regelsberger
+IT: Ossivenazione secondo il Dr. Regelsberger
+
+DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
+IT: Nell’ossivenazione, detta anche ossigenoterapia endovenosa, un apparecchio speciale somministra lentamente ossigeno medicale in porzioni molto piccole tramite un accesso venoso. Lì le sottili bollicine di ossigeno si distribuiscono e vengono assorbite dal sangue. Secondo il concetto terapeutico del Dr. Regelsberger, si tratta della regolazione dei vasi e dei vasi sanguigni più piccoli (microcircolazione). Lei è comodamente sdraiato e assistito per tutto il tempo.
+
+DE: Dauer:
+IT: Durata:
+
+DE: Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.
+IT: La somministrazione di ossigeno dura circa 10–30 minuti. Di solito si fanno più sedute a settimana per alcune settimane.
+
+DE: Wann wir nicht behandeln:
+IT: Quando non trattiamo:
+
+DE: akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall
+IT: malattie gravi acute come un infarto o un ictus recente
+
+DE: akute Infektion mit hohem Fieber oder Lungenentzündung
+IT: infezione acuta con febbre alta o polmonite
+
+DE: Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)
+IT: foro nel setto cardiaco, anche un forame ovale pervio (PFO)
+
+DE: Morbus Osler
+IT: Malattia di Osler
+
+DE: Schwangerschaft
+IT: Gravidanza
+
+DE: nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung
+IT: dopo un’embolia polmonare e in caso di altre malattie cardiache o polmonari solo dopo un’attenta valutazione medica
+
+DE: Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.
+IT: Nella terapia laser intravascolare, detta anche irradiazione laser del sangue, una fibra ottica sterile e sottilissima viene introdotta tramite un accesso venoso. Attraverso la fibra, luce laser di una determinata lunghezza d’onda viene erogata direttamente al sangue che scorre, a seconda del programma blu, verde, gialla, rossa o nel vicino infrarosso. La procedura rientra nella fotobiomodulazione: la luce di determinate lunghezze d’onda dovrebbe stimolare processi dipendenti dalla luce nelle cellule. Lavoriamo con un apparecchio Weber Medical.
+
+DE: Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.
+IT: Una seduta dura circa 20–60 minuti. Di solito si fa una serie di sedute, a distanza di uno o più giorni.
+
+DE: Entzündung, Infektion oder Verletzung an der Einstichstelle
+IT: Infiammazione, infezione o lesione nel punto di inserzione
+
+DE: erhöhte Blutungsneigung oder Gerinnungsstörung
+IT: maggiore tendenza al sanguinamento o disturbi della coagulazione
+
+DE: Unverträglichkeit gegenüber Materialien des Zugangs
+IT: Intolleranza ai materiali dell’accesso
+
+DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
+IT: Verifichiamo prima i farmaci fotosensibilizzanti
+
+DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.
+IT: Se una procedura fa per Lei, quante sedute hanno senso e cosa vi si oppone lo verifica sempre la nostra dottoressa caso per caso prima del primo trattamento.
+
+DE: So läuft eine Kur ab
+IT: Come si svolge un ciclo
+
+DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
+IT: Chiariamo se e quale ciclo è adatto ed escludiamo le controindicazioni.
+
+DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
+IT: Le indichiamo il prezzo indicativo, su richiesta per iscritto con un preventivo.
+
+DE: Termine
+IT: Appuntamenti
+
+DE: Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.
+IT: Appuntamenti fissi per alcune settimane, comodamente online o alla reception.
+
+DE: Abschluss
+IT: Conclusione
+
+DE: Gespräch zum Verlauf und zu weiteren Schritten.
+IT: Colloquio sull’andamento e sui passi successivi.
+
+DE: Alle drei Kuren in einem Paket
+IT: Tutti e tre i cicli in un pacchetto
+
+DE: UMI Vitalprofil · rund 50 Werte
+IT: UMI Vital Profile · circa 50 valori
+
+DE: Labordiagnostik: UMI Vitalprofil
+IT: Diagnostica di laboratorio: UMI Vital Profile
+
+DE: Ganzkörperhyperthermie, 6 Sitzungen
+IT: Ipertermia total body, 6 sedute
+
+DE: Oxyvenierung, 12 Sitzungen
+IT: Ossivenazione, 12 sedute
+
+DE: Farblaser, 12 Sitzungen
+IT: Laser a colori, 12 sedute
+
+DE: Welche Kur passt zu mir?
+IT: Quale ciclo fa per me?
+
+DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
+IT: Ne parliamo nella prima visita. Contano i Suoi disturbi, le malattie precedenti e il tempo che ha a disposizione.
+
+DE: Kann ich Kuren kombinieren?
+IT: Posso combinare i cicli?
+
+DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
+IT: Sì, ad esempio con le infusioni. Concordiamo lo svolgimento con Lei.
+
+DE: Wie oft komme ich?
+IT: Quanto spesso vengo?
+
+DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
+IT: L’ipertermia total body si prenota singolarmente; il numero di sedute lo decidiamo insieme, di solito a distanza di alcuni giorni o settimane. Ossivenazione e laser a colori prevedono ciascuno 12 appuntamenti, di solito più volte a settimana per alcune settimane. Il piano esatto lo stabiliamo insieme.
+
+DE: › Ganzkörperhyperthermie
+IT: › Ipertermia total body
+
+DE: Hyperthermie · UMI Medizin
+IT: Ipertermia · UMI Medicina
+
+DE: Ganzkörperhyperthermie in Stuttgart
+IT: Ipertermia total body a Stoccarda
+
+DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
+IT: Nell’ipertermia total body il corpo viene riscaldato in modo controllato, come durante la febbre. Lavoriamo con l’IRATHERM 1000M di von Ardenne e radiazione infrarossa A filtrata in acqua (wIRA), in modo moderato fino a circa 40,5 °C e sotto controllo medico. La temperatura viene misurata per tutto il tempo e adattiamo costantemente l’apporto di calore. Molti conoscono la procedura anche come «letto della febbre» o «terapia della febbre».
+
+DE: Je Sitzung ca. {€}
+IT: Per seduta ca. {€}
+
+DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
+IT: , più una tantum ca. {€} per il colloquio informativo · secondo la GOÄ
+
+DE: Zu den Regenerationskuren
+IT: Ai Regeneration Programmes
+
+DE: Wie läuft eine Sitzung ab?
+IT: Come si svolge una seduta?
+
+DE: Vorgespräch und Aufklärung
+IT: Colloquio preliminare e informazione
+
+DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
+IT: Visita medica, esclusione delle controindicazioni.
+
+DE: Vorbereitung
+IT: Preparazione
+
+DE: In einem eigenen Raum, Metallschmuck ablegen.
+IT: In una stanza dedicata; togliere i gioielli di metallo.
+
+DE: Erwärmung
+IT: Riscaldamento
+
+DE: Langsamer Anstieg der Körpertemperatur unter Überwachung von Temperatur, Puls und Sauerstoff.
+IT: Aumento lento della temperatura corporea con monitoraggio di temperatura, polso e ossigeno.
+
+DE: Plateauphase
+IT: Fase di plateau
+
+DE: Die Zieltemperatur wird für eine festgelegte Zeit gehalten.
+IT: La temperatura target viene mantenuta per un tempo stabilito.
+
+DE: Ruhephase
+IT: Fase di riposo
+
+DE: 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.
+IT: 15–30 minuti di riposo, se desidera una doccia tiepida.
+
+DE: Milde und moderate Hyperthermie
+IT: Ipertermia lieve e moderata
+
+DE: Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.
+IT: Nella forma lieve la temperatura corporea sale a circa 38,5 °C, in quella moderata fino a 40,5 °C. La dottoressa stabilisce quale forma fa per Lei.
+
+DE: Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.
+IT: Con il calore i vasi sanguigni si dilatano; circolazione e metabolismo reagiscono in modo simile alla febbre.
+
+DE: Wann wir keine Hyperthermie machen
+IT: Quando non facciamo l’ipertermia
+
+DE: akute Infektion, Fieber oder akute Entzündung
+IT: infezione acuta, febbre o infiammazione acuta
+
+DE: höhergradige Herzschwäche oder relevante Herzrhythmusstörungen
+IT: insufficienza cardiaca avanzata o aritmie cardiache rilevanti
+
+DE: schwere arterielle Durchblutungsstörungen
+IT: gravi disturbi della circolazione arteriosa
+
+DE: schwere Organschwäche
+IT: grave insufficienza d’organo
+
+DE: nicht eingestellter Bluthochdruck oder instabiler Kreislauf
+IT: ipertensione non controllata o circolazione instabile
+
+DE: nicht eingestellte Schilddrüsenüberfunktion
+IT: ipertiroidismo non controllato
+
+DE: starker Flüssigkeitsmangel
+IT: grave disidratazione
+
+DE: gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können
+IT: termoregolazione alterata o se non può comunicare la sensazione di calore
+
+DE: Epilepsie und andere Anfallsleiden
+IT: Epilessia e altre patologie convulsive
+
+DE: Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.
+IT: Dopo un tumore solo a trattamento iniziale concluso e d’accordo con i medici curanti.
+
+DE: Auch bei UMI Longevity
+IT: Anche presso UMI Longevity
+
+DE: Ganzkörperhyperthermie zur Erholung
+IT: Ipertermia total body per recuperare
+
+DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
+IT: Per persone sane che si prendono consapevolmente del tempo per rigenerarsi.
+
+DE: Zu Longevity →
+IT: A Longevity →
+
+DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
+IT: Come ci si sente durante un’ipertermia total body?
+
+DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
+IT: Come una febbre artificiale: fa caldo, si suda. Molti trovano la fase di riposo successiva piacevolmente rilassante.
+
+DE: Wie lange dauert eine Sitzung?
+IT: Quanto dura una seduta?
+
+DE: Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf.
+IT: In totale circa 1,5–3 ore con riscaldamento, mantenimento e riposo, a seconda della temperatura target e dello svolgimento.
+
+DE: Was soll ich vorher beachten?
+IT: Cosa devo considerare prima?
+
+DE: Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen.
+IT: Bere a sufficienza, mangiare leggero, lasciare a casa i gioielli di metallo. Portare abiti comodi di ricambio.
+
+DE: Wie wird überwacht?
+IT: Come avviene il monitoraggio?
+
+DE: Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen.
+IT: Temperatura, polso e saturazione di ossigeno vengono misurati per tutto il trattamento.
+
+DE: Wie viele Sitzungen sind sinnvoll?
+IT: Quante sedute hanno senso?
+
+DE: Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen.
+IT: Dipende dal motivo. Prenota singolarmente; spesso si tratta di più sedute a distanza di alcuni giorni o settimane. Decisivo è quanto bene tollera il calore.
+
+DE: Kann ich danach Auto fahren?
+IT: Posso guidare dopo?
+
+DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen.
+IT: Consigliamo di farsi venire a prendere o di usare i mezzi pubblici.
+
+DE: Was kostet eine Ganzkörperhyperthermie?
+IT: Quanto costa un’ipertermia total body?
+
+DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+IT: Una seduta costa ca. {€}, più una tantum ca. {€} per il colloquio informativo. Quante sedute abbiano senso lo decidiamo insieme.
+
+DE: › Diagnostik
+IT: › Diagnostica
+
+DE: Diagnostik · UMI Medizin
+IT: Diagnostica · UMI Medicina
+
+DE: Labordiagnostik in Stuttgart: genau hinschauen
+IT: Diagnostica di laboratorio a Stoccarda: guardare da vicino
+
+DE: Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den
+IT: Da sangue, urine, saliva e feci fino alla genetica. Dopo la prima visita, la nostra dottoressa sceglie i moduli utili nel Suo caso. Per conoscerci c’è il
+
+DE: , mit Labor als UMI Kompass Plus und Vital.
+IT: , con laboratorio come UMI Compass Plus e Vital.
+
+DE: Mikroskop im Labor
+IT: Microscopio in laboratorio
+
+DE: Ursachen finden statt nur Symptome sehen.
+IT: Trovare le cause invece di vedere solo i sintomi.
+
+DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
+IT: Ciò riesce solo con una diagnostica approfondita, a cui da UMI diamo particolare importanza. Per questo misuriamo spesso più valori del solito, sempre in modo mirato e con spiegazione. Abbiamo a disposizione circa 500 parametri.
+
+DE: Unsere Laborprofile: bewährte Zusammenstellungen
+IT: I nostri profili di laboratorio: combinazioni collaudate
+
+DE: Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.
+IT: I profili si basano l’uno sull’altro. La base è l’UMI Core Profile, su cui si fondano il Vital Profile in medicina e il Cell Profile presso UMI Longevity. Per domande specifiche esistono profili mirati.
+
+DE: Rund 500 Laborwerte verfügbar.
+IT: Circa 500 parametri di laboratorio disponibili.
+
+DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
+IT: I nostri profili sono proposte. Durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi, se ha senso dal punto di vista medico o se lo desidera.
+
+DE: Stufe 1 · Grundlage für beide Linien
+IT: Livello 1 · base per entrambe le linee
+
+DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.
+IT: Una solida panoramica di formazione del sangue, organi, metabolismo, ferro, vitamina D e infiammazione silente.
+
+DE: Stufe 2 · UMI Medizin
+IT: Livello 2 · UMI Medicina
+
+DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
+IT: Core Profile più stato delle vitamine del gruppo B, Omega-3 Index e oligoelementi, oltre a indizi di rischio vascolare e stress ossidativo.
+
+DE: Stufe 2 · UMI Longevity
+IT: Livello 2 · UMI Longevity
+
+DE: Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.
+IT: Core Profile più il livello cellulare: energia cellulare, protezione cellulare, infiammazione silente e insulino-resistenza iniziale.
+
+DE: ↓ zusätzlich Schwermetalle
+IT: ↓ in più metalli pesanti
+
+DE: Stufe 3 · UMI Longevity
+IT: Livello 3 · UMI Longevity
+
+DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
+IT: Integra il livello cellulare con l’esposizione ai metalli pesanti.
+
+DE: alle Werte aus dem UMI Zellprofil
+IT: tutti i valori dell’UMI Cell Profile
+
+DE: Longevity Kompass Plus, Aufbruch und 365
+IT: Longevity Compass Plus, Kickstart e 365
+
+DE: Fokusprofile
+IT: Profili mirati
+
+DE: Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.
+IT: Stato di minerali, vitamine, Omega-3 Index e aminoacidi come base per un’integrazione mirata.
+
+DE: Vitamin D, B1, B2, B6, Folsäure, B12
+IT: Vitamina D, B1, B2, B6, acido folico, B12
+
+DE: Aminosäureprofil
+IT: Profilo degli aminoacidi
+
+DE: Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.
+IT: Cerca le cause della mancanza di energia: nutrienti, energia cellulare, tiroide, ormoni dello stress.
+
+DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.
+IT: Mostra come lo stress cronico si riflette su energia cellulare, infiammazione e ormoni dello stress.
+
+DE: hs-CRP, Interleukin-6, Nitrotyrosin
+IT: hs-CRP, interleuchina-6, nitrotirosina
+
+DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
+IT: Quadro della flora intestinale, della barriera mucosa, dell’infiammazione e del carico di istamina.
+
+DE: Mikrobiom-Analyse mit Sequenzierung
+IT: Analisi del microbioma con sequenziamento
+
+DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
+IT: Indichiamo sempre i costi di laboratorio separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi secondo la GOÄ.
+
+DE: Alle Laborbausteine
+IT: Tutti i moduli di laboratorio
+
+DE: Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.
+IT: Oltre ai profili utilizziamo singoli moduli in modo mirato. Abbiamo a disposizione circa 500 parametri, da sangue, urine, saliva e feci.
+
+DE: Basisdiagnostik
+IT: Diagnostica di base
+
+DE: Immunstatus
+IT: Stato immunitario
+
+DE: Immunglobuline IgG, IgA, IgM, IL-6, optional Lymphozytenprofil, Th1/Th2-Balance und NK-Zellen
+IT: Immunoglobuline IgG, IgA, IgM, IL-6, opzionale profilo linfocitario, equilibrio Th1/Th2 e cellule NK
+
+DE: Entzündungsstatus
+IT: Stato infiammatorio
+
+DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
+IT: hsCRP, IL-6, opzionale TNF-α, perossidazione lipidica e nitrotirosina
+
+DE: Belastungsscreening
+IT: Screening delle esposizioni
+
+DE: oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion
+IT: stress ossidativo, glutatione, Q10, opzionale metalli pesanti e funzione mitocondriale
+
+DE: Organscreening
+IT: Screening degli organi
+
+DE: Leber, Niere, Schilddrüse
+IT: Fegato, reni, tiroide
+
+DE: Dunkelfeldmikroskopie
+IT: Microscopia in campo oscuro
+
+DE: Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.
+IT: Osservazione di una goccia di sangue fresco al microscopio. Disponibile da inizio 2027.
+
+DE: Erweiterte Diagnostik
+IT: Diagnostica estesa
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion
+IT: Flora intestinale, equilibrio batterico, infiammazione e funzione di barriera
+
+DE: Nahrungsmittelunverträglichkeiten
+IT: Intolleranze alimentari
+
+DE: gezielte Tests, abgestimmt auf Ihre Beschwerden
+IT: test mirati, in base ai Suoi disturbi
+
+DE: Vitamine
+IT: Vitamine
+
+DE: z. B. Vitamin D, B-Komplex, Folat, B12
+IT: ad es. vitamina D, complesso B, folato, B12
+
+DE: Mineralstoffe und Spurenelemente
+IT: Minerali e oligoelementi
+
+DE: z. B. Magnesium, Zink, Selen
+IT: ad es. magnesio, zinco, selenio
+
+DE: Aminosäurenprofil
+IT: Profilo degli aminoacidi
+
+DE: Zellenergie
+IT: Energia cellulare
+
+DE: oxidativer Stress und Mitochondrien, z. B. Glutathion, Q10, Laktat/Pyruvat
+IT: stress ossidativo e mitocondri, ad es. glutatione, Q10, lattato/piruvato
+
+DE: Verhältnis der Fettsäuren im Blut (AA/EPA)
+IT: Rapporto degli acidi grassi nel sangue (AA/EPA)
+
+DE: Hormonstatus
+IT: Stato ormonale
+
+DE: Hormonachsen, abgestimmt auf Ihre Fragestellung
+IT: Assi ormonali, in base alla Sua domanda
+
+DE: Stresshormone und Botenstoffe
+IT: Ormoni dello stress e neurotrasmettitori
+
+DE: Neuro- und Autoimmunprofile
+IT: Profili neurologici e autoimmuni
+
+DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
+IT: profili speciali di anticorpi e neurotrasmettitori, ad es. in caso di esaurimento persistente dopo infezioni
+
+DE: VNS-Analyse
+IT: Analisi del SNA
+
+DE: Messung des vegetativen Nervensystems
+IT: Misurazione del sistema nervoso autonomo
+
+DE: Erweitertes Labor
+IT: Laboratorio esteso
+
+DE: Blutgerinnung, Hormonachsen, Histamin und Mastzellen
+IT: Coagulazione, assi ormonali, istamina e mastociti
+
+DE: z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat
+IT: ad es. alluminio, piombo, cadmio, mercurio, arsenico, nel sangue, nelle urine o nell’eluato
+
+DE: Umweltbelastungen
+IT: Esposizioni ambientali
+
+DE: z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat
+IT: ad es. pesticidi e PFAS selezionati, nel sangue, nelle urine o nell’eluato
+
+DE: Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. {€} bis {€} je nach Umfang
+IT: Analisi dei residui filtrati dopo l’INUSpheresis®, facoltativa, ca. {€}–{€} a seconda dell’entità
+
+DE: Anamnese, Messung und Einordnung:
+IT: Anamnesi, misurazione e valutazione:
+
+DE: zum Schwerpunkt
+IT: all’area
+
+DE: Untersuchungen in der Praxis
+IT: Esami nello studio
+
+DE: Körperliche Untersuchung
+IT: Esame obiettivo
+
+DE: mit ausführlicher Anamnese
+IT: con anamnesi approfondita
+
+DE: Ruhe-EKG
+IT: ECG a riposo
+
+DE: Ultraschall
+IT: Ecografia
+
+DE: Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+IT: Addome superiore (fegato, cistifellea, pancreas, reni)
+
+DE: Blutdruck und Kreislauf
+IT: Pressione e circolazione
+
+DE: Blutdruckanalyse, Puls, Sauerstoffsättigung
+IT: Analisi della pressione, polso, saturazione di ossigeno
+
+DE: Herz-Lungen-Funktion
+IT: Funzione cardiopolmonare
+
+DE: Lungenfunktion und Pulsoxymetrie
+IT: Funzione polmonare e pulsossimetria
+
+DE: Urin und Stuhl
+IT: Urine e feci
+
+DE: je nach Fragestellung
+IT: a seconda della domanda
+
+DE: Kann ich einzelne Laborwerte bestellen?
+IT: Posso ordinare singoli valori di laboratorio?
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
+IT: Abbiamo a disposizione circa 500 parametri. I nostri UMI Lab Profiles sono combinazioni collaudate, ma durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi. In medicina componiamo la diagnostica dopo il colloquio, così si fa solo ciò che aiuta.
+
+DE: Was kostet das Labor?
+IT: Quanto costa il laboratorio?
+
+DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
+IT: I costi di laboratorio dipendono dai valori scelti e sono calcolati secondo la GOÄ. Li indichiamo sempre separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi, perché l’importo esatto dipende dall’entità effettiva.
+
+DE: Wer rechnet das Labor ab?
+IT: Chi fattura il laboratorio?
+
+DE: Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus.
+IT: Le strade sono due: il laboratorio specializzato fattura direttamente a Lei, oppure riceve i costi di laboratorio tramite UMI. Le diciamo in anticipo quale vale nel Suo caso. Indichiamo sempre i costi di laboratorio separatamente dalle nostre prestazioni mediche.
+
+DE: › NAD+
+IT: › NAD+
+
+DE: Infusion · UMI Longevity
+IT: Infusione · UMI Longevity
+
+DE: NAD+-Infusion und NAD+-Kur in Stuttgart
+IT: Infusione di NAD+ e ciclo di NAD+ a Stoccarda
+
+DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
+IT: Il NAD+ è un coenzima coinvolto nel metabolismo energetico di ogni cellula. Da UMI riceve 250 mg di NAD+ come infusione, lentamente in circa 3 ore. Prima della prima infusione la dottoressa svolge con Lei un colloquio informativo approfondito. Singolarmente o come ciclo di 5 o 10 infusioni.
+
+DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
+IT: Prezzo: ca. {€} per infusione, colloquio medico compreso
+
+DE: Hinweise zum Preis
+IT: Note sul prezzo
+
+DE: Frau entspannt sich mit einer Tasse Tee
+IT: Donna che si rilassa con una tazza di tè
+
+DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
+IT: Colloquio informativo approfondito prima della prima infusione con verifica se il NAD+ fa per Lei, breve colloquio prima di ogni infusione successiva
+
+DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
+IT: NAD+ 250 mg in un’atmosfera tranquilla, lentamente in circa 3 ore
+
+DE: Überwachung durch unser Team
+IT: Sorveglianza da parte del nostro team
+
+DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
+IT: Ciclo: 5 o 10 infusioni, prezzo = somma delle singole infusioni
+
+DE: Gesundheitsbogen und Gespräch
+IT: Questionario sanitario e colloquio
+
+DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
+IT: Arrivare 10 minuti prima, compilare il questionario, poi colloquio con la dottoressa.
+
+DE: Erste Infusion
+IT: Prima infusione
+
+DE: langsam, damit du sie gut verträgst.
+IT: lentamente, perché la tolleri bene.
+
+DE: Weitere Termine
+IT: Appuntamenti successivi
+
+DE: bei einer Kur meist ein- bis zweimal pro Woche.
+IT: per un ciclo, di solito una o due volte a settimana.
+
+DE: Wie ging es dir, wie geht es weiter?
+IT: Com’è andata, come si prosegue?
+
+DE: du gesund bist und deine Regeneration unterstützen willst
+IT: è in buona salute e vuole sostenere la Sua rigenerazione
+
+DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
+IT: cerca un’infusione con assistenza medica, non un drip bar
+
+DE: du schwanger bist oder stillst
+IT: è in gravidanza o allatta
+
+DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
+IT: è soggetto alle regole antidoping (lì le infusioni oltre 100 ml sono vietate)
+
+DE: du eine schnelle Wirkung erwartest
+IT: si aspetta un effetto rapido
+
+DE: Wie lange dauert eine NAD+-Infusion?
+IT: Quanto dura un’infusione di NAD+?
+
+DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
+IT: Circa 3 ore per 250 mg. Una somministrazione troppo rapida è sgradevole, perciò ci prendiamo tempo.
+
+DE: Was ist im Preis enthalten?
+IT: Cosa è compreso nel prezzo?
+
+DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
+IT: Il colloquio medico (approfondito la prima volta), l’infusione stessa e la sorveglianza. Se riceve NAD+ di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca. {€} in meno. Non è uno sconto: semplicemente viene meno una prestazione.
+
+DE: Ist NAD+ sicher?
+IT: Il NAD+ è sicuro?
+
+DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
+IT: Le infusioni sono un intervento medico. Sensazione di pressione, nausea o reazioni circolatorie sono frequenti se il NAD+ scorre troppo in fretta. Per questo da noi il NAD+ si riceve solo dopo un colloquio medico, lentamente e sotto sorveglianza.
+
+DE: Wie viele Infusionen brauche ich?
+IT: Di quante infusioni ho bisogno?
+
+DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+IT: Ne parliamo prima della prima infusione. Molti iniziano con una singola infusione. Un ciclo costa la somma delle singole infusioni.
+
+DE: Noch mehr wissen?
+IT: Vuole saperne di più?
+
+DE: Zum Infusionsmenü
+IT: All’Infusion Menu
+
+DE: › Infusionsmenü
+IT: › Infusion Menu
+
+DE: Auftanken · UMI Longevity
+IT: Fare il pieno · UMI Longevity
+
+DE: Infusionsmenü in Stuttgart
+IT: Infusion Menu a Stoccarda
+
+DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+IT: 17 infusioni con ingredienti chiari. Prima di ogni infusione parla brevemente con la nostra dottoressa, è compreso nel prezzo. Senza modulo preliminare.
+
+DE: Infusionen ab ca. {€}
+IT: Infusioni da ca. {€}
+
+DE: · inklusive ärztlichem Gespräch · nach GOÄ
+IT: · colloquio medico compreso · secondo la GOÄ
+
+DE: Infusion buchen
+IT: Prenotare un’infusione
+
+DE: Zum Menü
+IT: Al menu
+
+DE: Frau im Bademantel entspannt bei einer Infusion
+IT: Donna in accappatoio che si rilassa durante un’infusione
+
+DE: Das Menü
+IT: Il menu
+
+DE: Alle Infusionen
+IT: Tutte le infusioni
+
+DE: Inhalt
+IT: Contenuto
+
+DE: Buchen
+IT: Prenotare
+
+DE: online oder am Telefon, ohne Formular.
+IT: online o per telefono, senza modulo.
+
+DE: 10 Minuten früher kommen
+IT: Arrivare 10 minuti prima
+
+DE: und den kurzen Gesundheitsbogen ausfüllen.
+IT: e compilare il breve questionario sanitario.
+
+DE: Kurzes ärztliches Gespräch
+IT: Breve colloquio medico
+
+DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
+IT: prima di ogni infusione: come sta, l’infusione va bene oggi? Per il NAD+ la dottoressa svolge un colloquio informativo approfondito prima della prima infusione.**
+
+DE: in Ruhe, unter Aufsicht.
+IT: con calma, sotto sorveglianza.
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. Se riceve la stessa infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca. {€} in meno, il NAD+ ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
+
+DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
+IT: Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito. È compreso nel prezzo.
+
+DE: Warum ärztlich?
+IT: Perché con il medico?
+
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+IT: Nel 2026 l’Istituto federale tedesco per i farmaci ha messo in guardia contro le infusioni non controllate nei drip bar. Da noi ogni infusione si riceve solo dopo un colloquio medico, con verifica delle controindicazioni e sotto sorveglianza. Non promettiamo alcun effetto.
+
+DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+IT: Ogni prezzo comprende il breve colloquio medico prima dell’infusione. Un ciclo costa la somma delle singole infusioni.
+
+DE: Gibt es vor jeder Infusion ein Arztgespräch?
+IT: C’è un colloquio medico prima di ogni infusione?
+
+DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
+IT: Sì. Siamo uno studio medico, quindi prima di ogni infusione c’è un breve colloquio medico. Non vi si può rinunciare. È compreso nel prezzo.
+
+DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
+IT: Per quali infusioni il colloquio è più approfondito?
+
+DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
+IT: Per il NAD+. Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito, per cui al primo appuntamento prevediamo più tempo. Anche questo è compreso nel prezzo.
+
+DE: Muss ich vorher ein Formular ausfüllen?
+IT: Devo compilare un modulo prima?
+
+DE: Nein. Komm einfach 10 Minuten früher. Den kurzen Gesundheitsbogen füllst du bei uns aus.
+IT: No. Venga semplicemente 10 minuti prima. Il breve questionario sanitario lo compila da noi.
+
+DE: Was bedeutet „Plus“?
+IT: Cosa significa «Plus»?
+
+DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendigeren Präparaten.
+IT: Le varianti Plus e Premium hanno una formula estesa con preparati più elaborati.
+
+DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
+IT: Perché la stessa infusione entro 4 settimane costa meno?
+
+DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
+IT: Perché secondo la GOÄ il colloquio medico può essere addebitato solo una volta entro 4 settimane. Non è uno sconto: semplicemente viene meno una prestazione.
+
+DE: Was kostet eine Kur?
+IT: Quanto costa un ciclo?
+
+DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
+IT: Un ciclo costa la somma delle singole infusioni. Da noi non ci sono sconti.
+
+DE: Regenerationskuren: Zeit für Erholung
+IT: Regeneration Programmes: tempo per recuperare
+
+DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
+IT: Appuntamenti fissi che riserva per sé. Ipertermia total body, ossivenazione o laser a colori, ciascuno come ciclo con programma fisso e dopo un colloquio medico preliminare.
+
+DE: Mehr zur Hyperthermie
+IT: Maggiori informazioni sull’ipertermia
+
+DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
+IT: Il ciclo fa per Lei? Ci sono controindicazioni?
+
+DE: über einige Wochen, ein- bis zweimal pro Woche.
+IT: per alcune settimane, una o due volte a settimana.
+
+DE: Wie ging es dir, was machst du weiter?
+IT: Com’è andata, come prosegue?
+
+DE: › Nährstoff-Kompass
+IT: › Nutrient Compass
+
+DE: Ergänzen · UMI Longevity
+IT: Integrare · UMI Longevity
+
+DE: Nährstoff-Kompass: was du wirklich brauchst
+IT: Nutrient Compass: ciò di cui ha davvero bisogno
+
+DE: Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.
+IT: Molti assumono integratori a sensazione. Il Nutrient Compass misura il Suo stato di micronutrienti, verifica i Suoi integratori e ne ricava un piano scritto.
+
+DE: Ärztin notiert Werte auf einem Klemmbrett
+IT: Dottoressa che annota valori su una cartellina
+
+DE: Gespräch zu Ernährung und bisherigen Präparaten
+IT: Colloquio su alimentazione e integratori assunti finora
+
+DE: : Vitamine, Mineralstoffe, Omega-3 und Aminosäuren
+IT: : vitamine, minerali, omega-3 e aminoacidi
+
+DE: Prüfung der Präparate, die du schon nimmst
+IT: Verifica degli integratori che già assume
+
+DE: Schriftlicher Plan
+IT: Piano scritto
+
+DE: Bring deine Präparate oder Fotos der Packungen mit.
+IT: Porti i Suoi integratori o foto delle confezioni.
+
+DE: Blutabnahme
+IT: Prelievo di sangue
+
+DE: am selben Termin.
+IT: nello stesso appuntamento.
+
+DE: Was weg kann, was fehlt, in welcher Dosis.
+IT: Cosa si può togliere, cosa manca, in che dose.
+
+DE: du Nahrungsergänzung nimmst oder nehmen willst
+IT: assume o vuole assumere integratori
+
+DE: du wissen willst, ob sie sinnvoll ist
+IT: vuole sapere se hanno senso
+
+DE: du vegan oder vegetarisch lebst
+IT: segue un’alimentazione vegana o vegetariana
+
+DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
+IT: vuole far valutare dei disturbi: allora UMI Medicina è il punto di partenza migliore
+
+DE: Verkauft ihr Supplemente?
+IT: Vendete integratori?
+
+DE: Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst.
+IT: No. Raccomandiamo ciò che ha senso, Lei acquista dove preferisce.
+
+DE: Brauche ich vorher den Longevity Kompass?
+IT: Ho bisogno prima del Longevity Compass?
+
+DE: Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.
+IT: No, il Nutrient Compass funziona anche da solo. Insieme si completano bene.
+
+DE: Mehr als Mikronährstoffe messen?
+IT: Misurare più dei micronutrienti?
+
+DE: › Pflanzenwissen
+IT: › Herbal Medicine
+
+DE: Pflanzenwissen für deinen Alltag
+IT: Herbal Medicine per la Sua vita quotidiana
+
+DE: Heilpflanzen verstehen, sicher anwenden, selbst zubereiten. Pflanzen begleiten Menschen seit Jahrhunderten. Aber welcher Tee passt zu dir, worauf achtest du bei Qualität und Zubereitung, und was verträgt sich mit Medikamenten oder Nahrungsergänzung? Unsere Phytopraktikerin Evelyn Gentsch nimmt sich Zeit für deine Fragen und gibt dir Wissen mit, das du zu Hause direkt umsetzen kannst.
+IT: Capire le piante medicinali, usarle in sicurezza, prepararle da sé. Le piante accompagnano le persone da secoli. Ma quale tisana fa per Lei, a cosa fare attenzione per qualità e preparazione, e cosa è compatibile con farmaci o integratori? La nostra fitopratica Evelyn Gentsch si prende tempo per le Sue domande e Le trasmette conoscenze da mettere subito in pratica a casa.
+
+DE: Beratung buchen
+IT: Prenotare una consulenza
+
+DE: Themen
+IT: Temi
+
+DE: Worüber wir sprechen können
+IT: Di cosa possiamo parlare
+
+DE: Pflanzenwissen für die Wechseljahre
+IT: Herbal Medicine per la menopausa
+
+DE: Welche Pflanzen in dieser Lebensphase traditionell verwendet werden, was die Forschung dazu sagt und wie du sie in deinen Alltag einbaust.
+IT: Quali piante si usano tradizionalmente in questa fase della vita, cosa dice la ricerca e come integrarle nella Sua quotidianità.
+
+DE: Gut durch Herbst und Winter
+IT: Bene attraverso autunno e inverno
+
+DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
+IT: Tisane, erbe aromatiche e abitudini per la stagione fredda.
+
+DE: Frühjahrskur mit Kräutern
+IT: Cura di primavera con le erbe
+
+DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
+IT: Sostanze amare, erbe selvatiche e una cucina primaverile leggera.
+
+DE: Ruhig schlafen, gelassen bleiben
+IT: Dormire tranquilli, restare sereni
+
+DE: Pflanzen und Rituale für den Abend.
+IT: Piante e rituali per la sera.
+
+DE: Familie und Kinder
+IT: Famiglia e bambini
+
+DE: Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört.
+IT: Per i genitori: cosa mettere nella farmacia di casa a base di erbe, quali tisane, impacchi e compresse si sono rivelati utili nella vita familiare e come capire quando il bambino deve andare dal pediatra.
+
+DE: Fragebogen
+IT: Questionario
+
+DE: Du füllst vorab einen kurzen Fragebogen aus.
+IT: Compila prima un breve questionario.
+
+DE: 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.
+IT: 45 o 60 minuti sulle Sue domande, la Sua quotidianità e ciò che Le piace.
+
+DE: Zusammenfassung
+IT: Riepilogo
+
+DE: Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.
+IT: Lo riceve per iscritto, con piante, preparazione e dove acquistarle.
+
+DE: Gut zu wissen
+IT: Buono a sapersi
+
+DE: Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.
+IT: La consulenza è educazione alla salute e non sostituisce una visita o un trattamento medico. Evelyn Gentsch non fa diagnosi e non cura malattie. Se ha disturbi, è in gravidanza o assume regolarmente farmaci, ne parli prima con la nostra dottoressa o con il Suo medico di famiglia. Per i bambini la consulenza non sostituisce la visita dal pediatra.
+
+DE: Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung
+IT: Colloquio Herbal Medicine, 60 min, con riepilogo scritto
+
+DE: Pflanzenwissen-Gespräch, 45 Min.
+IT: Colloquio Herbal Medicine, 45 min
+
+DE: Folgegespräch, 30 Min.
+IT: Colloquio di follow-up, 30 min
+
+DE: Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.
+IT: Prezzi IVA 19 % inclusa. La consulenza non è una prestazione medica e di norma non viene rimborsata dalle casse malattia. Le indichiamo volentieri i costi in anticipo.
+
+DE: Passt gut dazu
+IT: Si abbina bene a
+
+DE: Der
+IT: Il
+
+DE: zeigt, welche Nährstoffe dir fehlen. Der
+IT: mostra quali nutrienti Le mancano. Il
+
+DE: zeigt, wo du gesundheitlich stehst.
+IT: mostra a che punto è con la salute.
+
+DE: Ist das eine Behandlung?
+IT: È un trattamento?
+
+DE: Nein. Die Beratung ist Gesundheitsbildung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Bei Beschwerden sprichst du bitte zuerst mit unserer Ärztin.
+IT: No. La consulenza è educazione alla salute. Evelyn Gentsch non fa diagnosi e non cura malattie. In caso di disturbi ne parli prima con la nostra dottoressa.
+
+DE: Was bringe ich mit?
+IT: Cosa devo portare?
+
+DE: Tees, pflanzliche Präparate oder Nahrungsergänzung, die du schon nimmst, gern auch als Foto der Packung, und eine Liste deiner Medikamente.
+IT: Tisane, preparati vegetali o integratori che già assume (va bene anche una foto della confezione) e un elenco dei Suoi farmaci.
+
+DE: Zahlt die Krankenkasse?
+IT: La cassa malattia paga?
+
+DE: In der Regel nicht. Die Beratung ist keine ärztliche Leistung. Die Kosten nennen wir dir gern vorab.
+IT: Di norma no. La consulenza non è una prestazione medica. Le indichiamo volentieri i costi in anticipo.
+
+DE: › Preise
+IT: › Prezzi
+
+DE: Preise auf einen Blick
+IT: Prezzi in sintesi
+
+DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
+IT: Tutti i prezzi sono costi indicativi secondo il tariffario medico tedesco (GOÄ). Ci chieda pure in anticipo, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto. Da noi non ci sono sconti, ma prezzi chiari.

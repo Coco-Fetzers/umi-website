@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infusioni a Stoccarda: Infusion Menu · UMI</title>
+<meta name="description" content="Infusion Menu presso UMI Stoccarda: 17 infusioni da Winter a NAD+, con un breve colloquio medico, senza modulo preliminare. Da circa 55 €.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/it/longevity/infusions/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/infusionen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/infusions/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/infusions/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/infusions/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/infusionen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Infusioni a Stoccarda: Infusion Menu · UMI">
+<meta property="og:description" content="Infusion Menu presso UMI Stoccarda: 17 infusioni da Winter a NAD+, con un breve colloquio medico, senza modulo preliminare. Da circa 55 €.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "C’è un colloquio medico prima di ogni infusione?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Siamo uno studio medico, quindi prima di ogni infusione c’è un breve colloquio medico. Non vi si può rinunciare. È compreso nel prezzo."}}, {"@type": "Question", "name": "Per quali infusioni il colloquio è più approfondito?", "acceptedAnswer": {"@type": "Answer", "text": "Per il NAD+. Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito, per cui al primo appuntamento prevediamo più tempo. Anche questo è compreso nel prezzo."}}, {"@type": "Question", "name": "Devo compilare un modulo prima?", "acceptedAnswer": {"@type": "Answer", "text": "No. Venga semplicemente 10 minuti prima. Il breve questionario sanitario lo compila da noi."}}, {"@type": "Question", "name": "Cosa significa «Plus»?", "acceptedAnswer": {"@type": "Answer", "text": "Le varianti Plus e Premium hanno una formula estesa con preparati più elaborati."}}, {"@type": "Question", "name": "Perché la stessa infusione entro 4 settimane costa meno?", "acceptedAnswer": {"@type": "Answer", "text": "Perché secondo la GOÄ il colloquio medico può essere addebitato solo una volta entro 4 settimane. Non è uno sconto: semplicemente viene meno una prestazione."}}, {"@type": "Question", "name": "Quanto costa un ciclo?", "acceptedAnswer": {"@type": "Answer", "text": "Un ciclo costa la somma delle singole infusioni. Da noi non ci sono sconti."}}]}</script>
+</head>
+<body class="lon" data-seite="it/longevity/infusions">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie e statistiche</h2>
+<p class="einw-text" id="einw-text">Vorremmo capire come viene utilizzato il nostro sito e quali annunci portano da noi pazienti. A questo scopo, e solo con il Suo consenso, utilizziamo Google Analytics e Google Ads. Può modificare la Sua scelta in qualsiasi momento in fondo alla pagina alla voce «Impostazioni cookie». Maggiori informazioni nella nostra <a href="../../privacy/#cookies">informativa sulla privacy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accetta tutti</button>
+<button type="button" class="btn small" data-einw="notwendig">Solo necessari</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Impostazioni</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessari:</b> salva solo la Sua scelta su questo dispositivo. Sempre attivo.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiche</b> (Google Analytics)<small>Ci mostra quali pagine vengono visitate e dove ci si orienta con difficoltà.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, misurazione degli annunci, senza pubblicità personalizzata)<small>Ci mostra se le visite tramite i nostri annunci Google portano a chiamate, prenotazioni o acquisti di buoni regalo.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Salva la selezione</button>
+</div>
+</div>
+<div class="preview-bar">Anteprima del nuovo sito · non pubblica</div><nav class="sprachleiste" aria-label="Lingua"><div class="wrap"><a href="../../../longevity/infusionen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/infusions/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/infusions/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><b aria-current="true" lang="it"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></b><a href="../../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, pagina iniziale"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principale"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">Aferesi H.E.L.P.</a><a href="../">Longevità</a><a href="../../internal-medicine/">Check-up</a><a href="../../vouchers/" class="hl">Buoni regalo</a><a href="../../your-visit/" class="mob-only">La Sua visita</a><a href="../../contact/" class="mob-only">Appuntamenti e contatti</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Percorso di navigazione"><a href="../../">Home</a> › <a href="../">UMI Longevity</a> › Infusion Menu</nav><span class="eyebrow">Fare il pieno · UMI Longevity</span>
+<h1>Infusion Menu a Stoccarda</h1>
+<p class="lead">17 infusioni con ingredienti chiari. Prima di ogni infusione parla brevemente con la nostra dottoressa, è compreso nel prezzo. Senza modulo preliminare.</p><p class="price-line"><b>Infusioni da ca.&nbsp;55 €<sup><a href="#sterne" style="text-decoration:none">*</a></sup></b> · colloquio medico compreso · secondo la GOÄ</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prenotare un’infusione</a><a href="#menue" class="btn ghost">Al menu</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/infusion.jpg" alt="Donna in accappatoio che si rilassa durante un’infusione" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="menue"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">Il menu</span><h2>Tutte le infusioni</h2><div class="table-wrap"><table class="price-table"><tr><th>Infusione</th><th>Contenuto</th><th>Prezzo<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr><tr><td><b>Winter</b></td><td style="font-weight:400;white-space:normal">Vitamina C 7,5 g, zinco, lisina</td><td style="white-space:nowrap">ca.&nbsp;79 €</td></tr><tr><td><b>Winter Plus</b></td><td style="font-weight:400;white-space:normal">Eumetabol Immun: preparato pronto con vitamine, oligoelementi e aminoacidi</td><td style="white-space:nowrap">ca.&nbsp;169 €</td></tr><tr><td><b>Infusione di Myers</b></td><td style="font-weight:400;white-space:normal">Vitamina C, vitamine del gruppo B, acido folico</td><td style="white-space:nowrap">ca.&nbsp;139 €</td></tr><tr><td><b>Recharge</b></td><td style="font-weight:400;white-space:normal">Formula di micronutrienti come preparato pronto</td><td style="white-space:nowrap">ca.&nbsp;79 €</td></tr><tr><td><b>Recharge Plus</b></td><td style="font-weight:400;white-space:normal">formula di micronutrienti estesa secondo il protocollo dello studio</td><td style="white-space:nowrap">ca.&nbsp;139 €</td></tr><tr><td><b>Recharge Premium</b></td><td style="font-weight:400;white-space:normal">Eumetabol Fatigue: preparato pronto con micronutrienti</td><td style="white-space:nowrap">ca.&nbsp;169 €</td></tr><tr><td><b>Sport</b></td><td style="font-weight:400;white-space:normal">quattro aminoacidi</td><td style="white-space:nowrap">ca.&nbsp;55 €</td></tr><tr><td><b>Sport Plus</b></td><td style="font-weight:400;white-space:normal">L-carnitina, glutatione, minerali, vitamina C, vitamine del gruppo B ecc.</td><td style="white-space:nowrap">ca.&nbsp;135 €</td></tr><tr><td><b>Night Out</b></td><td style="font-weight:400;white-space:normal">Elettroliti, glucosio, magnesio · meglio prima della serata</td><td style="white-space:nowrap">ca.&nbsp;60 €</td></tr><tr><td><b>Longevity</b></td><td style="font-weight:400;white-space:normal">Eumetabol Detox: preparato pronto con micronutrienti</td><td style="white-space:nowrap">ca.&nbsp;139 €</td></tr><tr><td><b>Longevity Plus</b></td><td style="font-weight:400;white-space:normal">con spermidina</td><td style="white-space:nowrap">ca.&nbsp;179 €</td></tr><tr><td><b>Longevity Premium</b></td><td style="font-weight:400;white-space:normal">con polifenoli dell’oliva (Oliphenolia)</td><td style="white-space:nowrap">ca.&nbsp;219 €</td></tr><tr><td><b>Glow</b></td><td style="font-weight:400;white-space:normal">Formula per pelle e capelli</td><td style="white-space:nowrap">ca.&nbsp;55 €</td></tr><tr><td><b>Glow Plus</b></td><td style="font-weight:400;white-space:normal">Formula per pelle e capelli con spermidina</td><td style="white-space:nowrap">ca.&nbsp;185 €</td></tr><tr><td><b>Mito</b></td><td style="font-weight:400;white-space:normal">Formula per i mitocondri</td><td style="white-space:nowrap">ca.&nbsp;109 €</td></tr><tr><td><b>Mito Plus</b></td><td style="font-weight:400;white-space:normal">Formula per i mitocondri con spermidina</td><td style="white-space:nowrap">ca.&nbsp;239 €</td></tr><tr><td><b><a href="../nad-infusion/">NAD+</a></b><sup><a href="#sterne" style="text-decoration:none">**</a></sup></td><td style="font-weight:400;white-space:normal">NAD+ 250 mg, lentamente in circa 3 ore</td><td style="white-space:nowrap">ca.&nbsp;349 €</td></tr></table></div><div class="btns" style="margin-top:20px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prenotare un’infusione</a></div></div>
+<div class="box"><h3>Come funziona</h3><ol class="steps"><li><b>Prenotare</b> online o per telefono, senza modulo.</li><li><b>Arrivare 10 minuti prima</b> e compilare il breve questionario sanitario.</li><li><b>Breve colloquio medico</b> prima di ogni infusione: come sta, l’infusione va bene oggi? Per il NAD+ la dottoressa svolge un colloquio informativo approfondito prima della prima infusione.**</li><li><b>Infusione</b> con calma, sotto sorveglianza.</li></ol></div>
+</div></div></section>
+
+<section class="tight" id="sterne"><div class="wrap"><div class="note"><p style="margin:0 0 8px"><b>*</b> Ogni prezzo comprende un breve colloquio medico prima dell’infusione. Se riceve la stessa infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca.&nbsp;10 € in meno, il NAD+ ca.&nbsp;30 € in meno. Fatturazione secondo la GOÄ, dopo il trattamento.</p><p style="margin:0"><b>**</b> Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito. È compreso nel prezzo.</p></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g2">
+<div class="box"><h3>Perché con il medico?</h3><p>Nel 2026 l’Istituto federale tedesco per i farmaci ha messo in guardia contro le infusioni non controllate nei drip bar. Da noi ogni infusione si riceve solo dopo un colloquio medico, con verifica delle controindicazioni e sotto sorveglianza. Non promettiamo alcun effetto.</p></div>
+<div class="box"><h3>Costi</h3><p>Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ), anche se paga di tasca propria. Il prezzo indicato è quindi un importo previsto. Ci chieda pure: Le diciamo apertamente in anticipo cosa aspettarsi. Su richiesta riceve un preventivo scritto. Di norma le assicurazioni sanitarie private non rimborsano le prestazioni di prevenzione.</p><p>Ogni prezzo comprende il breve colloquio medico prima dell’infusione. Un ciclo costa la somma delle singole infusioni.</p><p style="margin:0"><a href="../../costs/">Maggiori informazioni su costi e rimborso</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Chi si prende cura di Lei</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Direzione medica, medico specialista in medicina interna" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Direzione medica, medico specialista in medicina interna</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, naturopata (Heilpraktikerin), terapeuta del rilassamento" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Naturopata (Heilpraktikerin), terapeuta del rilassamento</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Conosca tutto il team</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Domande e risposte</h2><details><summary>C’è un colloquio medico prima di ogni infusione?</summary><div>Sì. Siamo uno studio medico, quindi prima di ogni infusione c’è un breve colloquio medico. Non vi si può rinunciare. È compreso nel prezzo.</div></details><details><summary>Per quali infusioni il colloquio è più approfondito?</summary><div>Per il NAD+. Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito, per cui al primo appuntamento prevediamo più tempo. Anche questo è compreso nel prezzo.</div></details><details><summary>Devo compilare un modulo prima?</summary><div>No. Venga semplicemente 10 minuti prima. Il breve questionario sanitario lo compila da noi.</div></details><details><summary>Cosa significa «Plus»?</summary><div>Le varianti Plus e Premium hanno una formula estesa con preparati più elaborati.</div></details><details><summary>Perché la stessa infusione entro 4 settimane costa meno?</summary><div>Perché secondo la GOÄ il colloquio medico può essere addebitato solo una volta entro 4 settimane. Non è uno sconto: semplicemente viene meno una prestazione.</div></details><details><summary>Quanto costa un ciclo?</summary><div>Un ciclo costa la somma delle singole infusioni. Da noi non ci sono sconti.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Desidera regalare a qualcuno del tempo per la salute? I nostri buoni regalo partono da 50 € e sono utilizzabili per tutte le prestazioni.</p><a href="../../vouchers/" class="btn ghost small">Ai buoni regalo</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Istituto di medicina ambientale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germania</p>
+<p class="small">Telefono <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicina</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">Aferesi H.E.L.P.</a></li>
+<li><a href="../../internal-medicine/">Medicina interna e check-up</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">Panoramica</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>Studio</h4><ul>
+<li><a href="../../contact/">Appuntamenti e contatti</a></li><li><a href="../../your-visit/">La Sua visita</a></li>
+<li><a href="../../vouchers/">Buoni regalo</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Recensioni su Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Orari di apertura: Dal lunedì al venerdì, dalle 8:30 alle 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Note legali</a> · <a href="../../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Impostazioni cookie</button></span> · <a href="../../voucher-terms/">Condizioni dei buoni</a> · <a href="../../withdrawal/" class="widerruf-link">Recedere da un contratto</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Chiama</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

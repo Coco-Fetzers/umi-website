@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostica di laboratorio privata a Stoccarda · UMI Medicina</title>
+<meta name="description" content="Diagnostica di laboratorio presso UMI Stoccarda con circa 500 parametri: stato immunitario, infiammazione, energia cellulare, micronutrienti, metalli pesanti, analisi del SNA. Scelti dalla dottoressa dopo la prima visita.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/it/laboratory-diagnostics/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/labordiagnostik/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/laboratory-diagnostics/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/laboratory-diagnostics/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/labordiagnostik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Diagnostica di laboratorio privata a Stoccarda · UMI Medicina">
+<meta property="og:description" content="Diagnostica di laboratorio presso UMI Stoccarda con circa 500 parametri: stato immunitario, infiammazione, energia cellulare, micronutrienti, metalli pesanti, analisi del SNA. Scelti dalla dottoressa dopo la prima visita.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso ordinare singoli valori di laboratorio?", "acceptedAnswer": {"@type": "Answer", "text": "Abbiamo a disposizione circa 500 parametri. I nostri UMI Lab Profiles sono combinazioni collaudate, ma durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi. In medicina componiamo la diagnostica dopo il colloquio, così si fa solo ciò che aiuta."}}, {"@type": "Question", "name": "Quanto costa il laboratorio?", "acceptedAnswer": {"@type": "Answer", "text": "I costi di laboratorio dipendono dai valori scelti e sono calcolati secondo la GOÄ. Li indichiamo sempre separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi, perché l’importo esatto dipende dall’entità effettiva."}}, {"@type": "Question", "name": "Chi fattura il laboratorio?", "acceptedAnswer": {"@type": "Answer", "text": "Le strade sono due: il laboratorio specializzato fattura direttamente a Lei, oppure riceve i costi di laboratorio tramite UMI. Le diciamo in anticipo quale vale nel Suo caso. Indichiamo sempre i costi di laboratorio separatamente dalle nostre prestazioni mediche."}}]}</script>
+</head>
+<body class="med" data-seite="it/laboratory-diagnostics">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie e statistiche</h2>
+<p class="einw-text" id="einw-text">Vorremmo capire come viene utilizzato il nostro sito e quali annunci portano da noi pazienti. A questo scopo, e solo con il Suo consenso, utilizziamo Google Analytics e Google Ads. Può modificare la Sua scelta in qualsiasi momento in fondo alla pagina alla voce «Impostazioni cookie». Maggiori informazioni nella nostra <a href="../privacy/#cookies">informativa sulla privacy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accetta tutti</button>
+<button type="button" class="btn small" data-einw="notwendig">Solo necessari</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Impostazioni</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessari:</b> salva solo la Sua scelta su questo dispositivo. Sempre attivo.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiche</b> (Google Analytics)<small>Ci mostra quali pagine vengono visitate e dove ci si orienta con difficoltà.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, misurazione degli annunci, senza pubblicità personalizzata)<small>Ci mostra se le visite tramite i nostri annunci Google portano a chiamate, prenotazioni o acquisti di buoni regalo.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Salva la selezione</button>
+</div>
+</div>
+<div class="preview-bar">Anteprima del nuovo sito · non pubblica</div><nav class="sprachleiste" aria-label="Lingua"><div class="wrap"><a href="../../labordiagnostik/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/laboratory-diagnostics/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/laboratory-diagnostics/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><b aria-current="true" lang="it"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></b><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, pagina iniziale"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principale"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Aferesi H.E.L.P.</a><a href="../longevity/">Longevità</a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Buoni regalo</a><a href="../your-visit/" class="mob-only">La Sua visita</a><a href="../contact/" class="mob-only">Appuntamenti e contatti</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Percorso di navigazione"><a href="../">Home</a> › <a href="../medicine/">UMI Medicina</a> › Diagnostica</nav><span class="eyebrow">Diagnostica · UMI Medicina</span>
+<h1>Diagnostica di laboratorio a Stoccarda: guardare da vicino</h1>
+<p class="lead">Da sangue, urine, saliva e feci fino alla genetica. Dopo la prima visita, la nostra dottoressa sceglie i moduli utili nel Suo caso. Per conoscerci c’è il <a href="../internal-medicine/#pakete">UMI Compass Start</a>, con laboratorio come UMI Compass Plus e Vital.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17491181&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a><a href="../energy-check/" class="btn ghost">Energy Compass</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/labor-mikroskop.jpg" alt="Microscopio in laboratorio" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">Trovare le cause invece di vedere solo i sintomi.</h2><p style="margin:0">Ciò riesce solo con una diagnostica approfondita, a cui da UMI diamo particolare importanza. Per questo misuriamo spesso più valori del solito, sempre in modo mirato e con spiegazione. Abbiamo a disposizione circa 500 parametri.</p></div></div></section>
+<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">UMI Lab Profiles</span><h2>I nostri profili di laboratorio: combinazioni collaudate</h2>
+<p class="muted" style="max-width:760px">I profili si basano l’uno sull’altro. La base è l’UMI Core Profile, su cui si fondano il Vital Profile in medicina e il Cell Profile presso UMI Longevity. Per domande specifiche esistono profili mirati.</p>
+<div class="hint" style="margin-top:16px"><p><b>Circa 500 parametri di laboratorio disponibili.</b> I nostri profili sono proposte. Durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi, se ha senso dal punto di vista medico o se lo desidera.</p></div>
+<div class="profil-baum" style="margin-top:24px"><div class="profil p1" id="umi-kernprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Livello 1 · base per entrambe le linee</span><h3>UMI Core Profile</h3><p class="treppe-labor" style="margin:0"><b>circa 35 parametri di laboratorio</b></p><p class="small">Una solida panoramica di formazione del sangue, organi, metabolismo, ferro, vitamina D e infiammazione silente.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Emocromo completo con formula leucocitaria</li><li>Valori renali: creatinina, urea, cistatina C, acido urico</li><li>Valori epatici: GGT, AST (GOT), ALT (GPT), bilirubina, ALP, CHE</li><li>Sodio, potassio, calcio, magnesio</li><li>Vitamina D (25-OH)</li><li>Colesterolo, HDL, LDL, trigliceridi</li><li>HbA1c (glicemia a lungo termine)</li><li>PCR ad alta sensibilità (infiammazione silente)</li><li>Ferritina (riserve di ferro)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../internal-medicine/#pakete">UMI Compass Plus</a></p></div>
+<div class="profil-aeste"><div class="profil-ast"><span class="profil-linie">UMI Medicina</span><div class="profil p2" id="umi-vitalprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Livello 2 · UMI Medicina</span><h3>UMI Vital Profile</h3><p class="treppe-labor" style="margin:0"><b>circa 50 parametri di laboratorio</b></p><p class="small">Core Profile più stato delle vitamine del gruppo B, Omega-3 Index e oligoelementi, oltre a indizi di rischio vascolare e stress ossidativo.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>tutti i valori dell’UMI Core Profile</li><li>Lipoprotein(a)</li><li>Vitamine B1, B2, B6, B12 e acido folico</li><li>Indice omega-3</li><li>Selenio, zinco, rame, manganese</li><li>Malondialdeide (MDA) e LDL ossidate</li><li>Saturazione della transferrina</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../internal-medicine/#pakete">UMI Compass Vital</a>, <a href="../medicine/regeneration-programmes/#pakete">UMI Restart</a></p></div></div>
+<div class="profil-ast"><span class="profil-linie">UMI Longevity</span><div class="profil p2" id="umi-zellprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Livello 2 · UMI Longevity</span><h3>UMI Cell Profile</h3><p class="treppe-labor" style="margin:0"><b>circa 45 parametri di laboratorio</b></p><p class="small">Core Profile più il livello cellulare: energia cellulare, protezione cellulare, infiammazione silente e insulino-resistenza iniziale.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>tutti i valori dell’UMI Core Profile</li><li>Indice HOMA (insulino-resistenza)</li><li>Funzione mitocondriale</li><li>Coenzima Q10</li><li>Glutatione (ossidato e ridotto)</li><li>Interleuchina-6</li><li>Nitrotirosina</li><li>Perossidazione lipidica e LDL ossidate</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../longevity/check/">Longevity Compass</a></p></div><span class="profil-pfeil">↓ in più metalli pesanti</span><div class="profil p3" id="umi-zellprofil-plus" style="scroll-margin-top:110px"><span class="treppe-stufe">Livello 3 · UMI Longevity</span><h3>UMI Cell Profile Plus</h3><p class="treppe-labor" style="margin:0"><b>circa 45 parametri di laboratorio + metalli pesanti</b></p><p class="small">Integra il livello cellulare con l’esposizione ai metalli pesanti.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>tutti i valori dell’UMI Cell Profile</li><li>Metalli pesanti</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../longevity/check/#pakete">Longevity Compass Plus, Kickstart e 365</a></p></div></div></div></div>
+<h3 style="margin-top:40px">Profili mirati</h3>
+<div class="grid g3" style="margin-top:16px"><div class="profil pf" id="umi-fokus-mikronährstoffe" style="scroll-margin-top:110px"><span class="treppe-stufe">Profilo mirato</span><h3>UMI Focus Micronutrients</h3><p class="small">Stato di minerali, vitamine, Omega-3 Index e aminoacidi come base per un’integrazione mirata.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Sodio, potassio, calcio, magnesio</li><li>Vitamina D, B1, B2, B6, acido folico, B12</li><li>Indice omega-3</li><li>Profilo degli aminoacidi</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../longevity/supplement-analysis/">Nutrient Compass</a></p></div><div class="profil pf" id="umi-fokus-energie" style="scroll-margin-top:110px"><span class="treppe-stufe">Profilo mirato</span><h3>UMI Focus Energy</h3><p class="small">Cerca le cause della mancanza di energia: nutrienti, energia cellulare, tiroide, ormoni dello stress.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Minerali, vitamina D e vitamine del gruppo B</li><li>Indice omega-3</li><li>Funzione mitocondriale e coenzima Q10</li><li>Tiroide: TSH, fT3, fT4</li><li>Profilo di neurostress (saliva e urine)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../energy-check/">Energy Compass</a></p></div><div class="profil pf" id="umi-fokus-stress" style="scroll-margin-top:110px"><span class="treppe-stufe">Profilo mirato</span><h3>UMI Focus Stress</h3><p class="small">Mostra come lo stress cronico si riflette su energia cellulare, infiammazione e ormoni dello stress.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Funzione mitocondriale e coenzima Q10</li><li>Tiroide: TSH, fT3, fT4</li><li>Glutatione (ossidato e ridotto)</li><li>hs-CRP, interleuchina-6, nitrotirosina</li><li>Profilo di neurostress (saliva e urine)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../sub-health-syndrome/#pakete">Stress Reset</a></p></div><div class="profil pf" id="umi-fokus-darm" style="scroll-margin-top:110px"><span class="treppe-stufe">Profilo mirato</span><h3>UMI Focus Gut</h3><p class="small">Quadro della flora intestinale, della barriera mucosa, dell’infiammazione e del carico di istamina.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Analisi del microbioma con sequenziamento</li><li>Indice di endotossine</li><li>Calprotectina</li><li>Alfa-1-antitripsina</li><li>Istamina nelle feci</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../gut-health/#pakete">Gut Balance</a></p></div><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">Profilo mirato</span><h3>UMI Focus Environment</h3><p class="small">Esposizione a sostanze ambientali, mirata alla Sua domanda.</p><details class="labor"><summary>Valori in dettaglio</summary><ul class="checklist"><li>Metalli pesanti nel sangue intero o nelle urine</li><li>Muffa</li><li>Microplastiche</li><li>Entità a seconda della domanda</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Contenuto in: <a href="../environmental-medicine/#pakete">Environmental Compass</a></p></div></div>
+<p class="small muted" style="margin-top:16px">Indichiamo sempre i costi di laboratorio separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi secondo la GOÄ.</p>
+</div></section>
+<section class="tight"><div class="wrap"><h2 style="margin:0">Tutti i moduli di laboratorio</h2><p class="muted" style="max-width:760px;margin-bottom:0">Oltre ai profili utilizziamo singoli moduli in modo mirato. Abbiamo a disposizione circa 500 parametri, da sangue, urine, saliva e feci.</p></div></section>
+<section class="" id="basisdiagnostik"><div class="wrap"><h2>Diagnostica di base</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Stato immunitario</h3><p class="small">Immunoglobuline IgG, IgA, IgM, IL-6, opzionale profilo linfocitario, equilibrio Th1/Th2 e cellule NK</p></div><div class="card"><h3>Stato infiammatorio</h3><p class="small">hsCRP, IL-6, opzionale TNF-α, perossidazione lipidica e nitrotirosina</p></div><div class="card"><h3>Screening delle esposizioni</h3><p class="small">stress ossidativo, glutatione, Q10, opzionale metalli pesanti e funzione mitocondriale</p></div><div class="card"><h3>Screening degli organi</h3><p class="small">Fegato, reni, tiroide</p></div><div class="card"><h3>Microscopia in campo oscuro<sup>*</sup></h3><p class="small">Osservazione di una goccia di sangue fresco al microscopio. Disponibile da inizio 2027.</p></div></div></div></section><section class="bg-white" id="erweitertediagnostik"><div class="wrap"><h2>Diagnostica estesa</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Analisi del microbioma</h3><p class="small">Flora intestinale, equilibrio batterico, infiammazione e funzione di barriera</p></div><div class="card"><h3>Intolleranze alimentari</h3><p class="small">test mirati, in base ai Suoi disturbi</p></div><div class="card"><h3>Vitamine</h3><p class="small">ad es. vitamina D, complesso B, folato, B12</p></div><div class="card"><h3>Minerali e oligoelementi</h3><p class="small">ad es. magnesio, zinco, selenio</p></div><div class="card"><h3>Profilo degli aminoacidi</h3><p class="small"></p></div><div class="card"><h3>Energia cellulare</h3><p class="small">stress ossidativo e mitocondri, ad es. glutatione, Q10, lattato/piruvato</p></div><div class="card"><h3>Indice omega-3</h3><p class="small">Rapporto degli acidi grassi nel sangue (AA/EPA)</p></div><div class="card"><h3>Stato ormonale</h3><p class="small">Assi ormonali, in base alla Sua domanda</p></div><div class="card"><h3>Profilo di neurostress</h3><p class="small">Ormoni dello stress e neurotrasmettitori</p></div><div class="card"><h3>Profili neurologici e autoimmuni</h3><p class="small">profili speciali di anticorpi e neurotrasmettitori, ad es. in caso di esaurimento persistente dopo infezioni</p></div><div class="card"><h3>Analisi del SNA</h3><p class="small">Misurazione del sistema nervoso autonomo</p></div><div class="card"><h3>Laboratorio esteso</h3><p class="small">Coagulazione, assi ormonali, istamina e mastociti</p></div></div></div></section><section class="" id="umwelt"><div class="wrap"><h2>Medicina ambientale</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Metalli pesanti</h3><p class="small">ad es. alluminio, piombo, cadmio, mercurio, arsenico, nel sangue, nelle urine o nell’eluato</p></div><div class="card"><h3>Esposizioni ambientali</h3><p class="small">ad es. pesticidi e PFAS selezionati, nel sangue, nelle urine o nell’eluato</p></div><div class="card"><h3>Analisi dell’eluato</h3><p class="small">Analisi dei residui filtrati dopo l’INUSpheresis®, facoltativa, ca.&nbsp;81 €–925 € a seconda dell’entità</p></div><div class="card"><h3>Medicina ambientale</h3><p class="small">Anamnesi, misurazione e valutazione: <a href="../environmental-medicine/">all’area</a></p></div></div></div></section><section class="bg-white" id="untersuchungen"><div class="wrap"><h2>Esami nello studio</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Esame obiettivo</h3><p class="small">con anamnesi approfondita</p></div><div class="card"><h3>ECG a riposo</h3><p class="small"></p></div><div class="card"><h3>Ecografia</h3><p class="small">Addome superiore (fegato, cistifellea, pancreas, reni)</p></div><div class="card"><h3>Pressione e circolazione</h3><p class="small">Analisi della pressione, polso, saturazione di ossigeno</p></div><div class="card"><h3>Funzione cardiopolmonare</h3><p class="small">Funzione polmonare e pulsossimetria</p></div><div class="card"><h3>Urine e feci</h3><p class="small">a seconda della domanda</p></div></div></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Domande e risposte</h2><details><summary>Posso ordinare singoli valori di laboratorio?</summary><div>Abbiamo a disposizione circa 500 parametri. I nostri UMI Lab Profiles sono combinazioni collaudate, ma durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi. In medicina componiamo la diagnostica dopo il colloquio, così si fa solo ciò che aiuta.</div></details><details><summary>Quanto costa il laboratorio?</summary><div>I costi di laboratorio dipendono dai valori scelti e sono calcolati secondo la GOÄ. Li indichiamo sempre separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi, perché l’importo esatto dipende dall’entità effettiva.</div></details><details><summary>Chi fattura il laboratorio?</summary><div>Le strade sono due: il laboratorio specializzato fattura direttamente a Lei, oppure riceve i costi di laboratorio tramite UMI. Le diciamo in anticipo quale vale nel Suo caso. Indichiamo sempre i costi di laboratorio separatamente dalle nostre prestazioni mediche.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Istituto di medicina ambientale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germania</p>
+<p class="small">Telefono <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicina</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Aferesi H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Medicina interna e check-up</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Panoramica</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Studio</h4><ul>
+<li><a href="../contact/">Appuntamenti e contatti</a></li><li><a href="../your-visit/">La Sua visita</a></li>
+<li><a href="../vouchers/">Buoni regalo</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Recensioni su Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Orari di apertura: Dal lunedì al venerdì, dalle 8:30 alle 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Note legali</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Impostazioni cookie</button></span> · <a href="../voucher-terms/">Condizioni dei buoni</a> · <a href="../withdrawal/" class="widerruf-link">Recedere da un contratto</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Chiama</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

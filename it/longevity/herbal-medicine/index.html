@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herbal Medicine: consulenza sulle piante medicinali a Stoccarda · UMI Longevity</title>
+<meta name="description" content="Capire le piante medicinali, usarle in sicurezza, prepararle da sé: consulenza con la nostra fitopratica Evelyn Gentsch, anche per la menopausa. UMI Stoccarda.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/it/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Herbal Medicine: consulenza sulle piante medicinali a Stoccarda · UMI Longevity">
+<meta property="og:description" content="Capire le piante medicinali, usarle in sicurezza, prepararle da sé: consulenza con la nostra fitopratica Evelyn Gentsch, anche per la menopausa. UMI Stoccarda.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "È un trattamento?", "acceptedAnswer": {"@type": "Answer", "text": "No. La consulenza è educazione alla salute. Evelyn Gentsch non fa diagnosi e non cura malattie. In caso di disturbi ne parli prima con la nostra dottoressa."}}, {"@type": "Question", "name": "Cosa devo portare?", "acceptedAnswer": {"@type": "Answer", "text": "Tisane, preparati vegetali o integratori che già assume (va bene anche una foto della confezione) e un elenco dei Suoi farmaci."}}, {"@type": "Question", "name": "La cassa malattia paga?", "acceptedAnswer": {"@type": "Answer", "text": "Di norma no. La consulenza non è una prestazione medica. Le indichiamo volentieri i costi in anticipo."}}]}</script>
+</head>
+<body class="lon" data-seite="it/longevity/herbal-medicine">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie e statistiche</h2>
+<p class="einw-text" id="einw-text">Vorremmo capire come viene utilizzato il nostro sito e quali annunci portano da noi pazienti. A questo scopo, e solo con il Suo consenso, utilizziamo Google Analytics e Google Ads. Può modificare la Sua scelta in qualsiasi momento in fondo alla pagina alla voce «Impostazioni cookie». Maggiori informazioni nella nostra <a href="../../privacy/#cookies">informativa sulla privacy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accetta tutti</button>
+<button type="button" class="btn small" data-einw="notwendig">Solo necessari</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Impostazioni</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessari:</b> salva solo la Sua scelta su questo dispositivo. Sempre attivo.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiche</b> (Google Analytics)<small>Ci mostra quali pagine vengono visitate e dove ci si orienta con difficoltà.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, misurazione degli annunci, senza pubblicità personalizzata)<small>Ci mostra se le visite tramite i nostri annunci Google portano a chiamate, prenotazioni o acquisti di buoni regalo.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Salva la selezione</button>
+</div>
+</div>
+<div class="preview-bar">Anteprima del nuovo sito · non pubblica</div><nav class="sprachleiste" aria-label="Lingua"><div class="wrap"><a href="../../../longevity/pflanzenwissen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/herbal-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/herbal-medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><b aria-current="true" lang="it"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></b><a href="../../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, pagina iniziale"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principale"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">Aferesi H.E.L.P.</a><a href="../">Longevità</a><a href="../../internal-medicine/">Check-up</a><a href="../../vouchers/" class="hl">Buoni regalo</a><a href="../../your-visit/" class="mob-only">La Sua visita</a><a href="../../contact/" class="mob-only">Appuntamenti e contatti</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Percorso di navigazione"><a href="../../">Home</a> › <a href="../">UMI Longevity</a> › Herbal Medicine</nav><span class="eyebrow">Integrare · UMI Longevity</span>
+<h1>Herbal Medicine per la Sua vita quotidiana</h1>
+<p class="lead">Capire le piante medicinali, usarle in sicurezza, prepararle da sé. Le piante accompagnano le persone da secoli. Ma quale tisana fa per Lei, a cosa fare attenzione per qualità e preparazione, e cosa è compatibile con farmaci o integratori? La nostra fitopratica Evelyn Gentsch si prende tempo per le Sue domande e Le trasmette conoscenze da mettere subito in pratica a casa.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenotare una consulenza</a><a class="btn ghost" href="tel:+4971140795002">Chiama</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="themen"><div class="wrap"><span class="eyebrow">Temi</span><h2>Di cosa possiamo parlare</h2>
+<div class="grid g3" style="margin-top:24px"><div class="card"><h3>Herbal Medicine per la menopausa</h3><p>Quali piante si usano tradizionalmente in questa fase della vita, cosa dice la ricerca e come integrarle nella Sua quotidianità.</p></div><div class="card"><h3>Bene attraverso autunno e inverno</h3><p>Tisane, erbe aromatiche e abitudini per la stagione fredda.</p></div><div class="card"><h3>Cura di primavera con le erbe</h3><p>Sostanze amare, erbe selvatiche e una cucina primaverile leggera.</p></div><div class="card"><h3>Dormire tranquilli, restare sereni</h3><p>Piante e rituali per la sera.</p></div><div class="card"><h3>Famiglia e bambini</h3><p>Per i genitori: cosa mettere nella farmacia di casa a base di erbe, quali tisane, impacchi e compresse si sono rivelati utili nella vita familiare e come capire quando il bambino deve andare dal pediatra.</p></div></div></div></section>
+<section id="wechseljahre"><div class="wrap"><div style="max-width:760px"><p><b>Accompagnare la menopausa con Herbal Medicine.</b> Vampate di calore, notti agitate, umore altalenante: molte donne vogliono sapere cosa possono fare da sé in questo periodo. Durante la formazione come Phytopraktikerin (consulente in fitoterapia), Evelyn Gentsch ha approfondito le piante in menopausa. Spiega quali piante vengono usate tradizionalmente, cosa se ne sa e a cosa fare attenzione per qualità e interazioni.</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Come funziona</h2><ol class="steps"><li><b>Questionario</b> Compila prima un breve questionario.</li><li><b>Colloquio</b> 45 o 60 minuti sulle Sue domande, la Sua quotidianità e ciò che Le piace.</li><li><b>Riepilogo</b> Lo riceve per iscritto, con piante, preparazione e dove acquistarle.</li></ol></div>
+<div class="box"><h3>Buono a sapersi</h3><p style="margin:0">La consulenza è educazione alla salute e non sostituisce una visita o un trattamento medico. Evelyn Gentsch non fa diagnosi e non cura malattie. Se ha disturbi, è in gravidanza o assume regolarmente farmaci, ne parli prima con la nostra dottoressa o con il Suo medico di famiglia. Per i bambini la consulenza non sostituisce la visita dal pediatra.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="grid g2">
+<div class="box"><h3>Costi</h3><table class="price-table">
+<tr><td style="white-space:normal;font-weight:400">Colloquio Herbal Medicine, 60 min, con riepilogo scritto</td><td>89 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Colloquio Herbal Medicine, 45 min</td><td>69 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Colloquio di follow-up, 30 min</td><td>49 €</td></tr></table>
+<p class="small muted" style="margin:12px 0 0">Prezzi IVA 19 % inclusa. La consulenza non è una prestazione medica e di norma non viene rimborsata dalle casse malattia. Le indichiamo volentieri i costi in anticipo.</p></div>
+<div class="box"><h3>Si abbina bene a</h3><p>Il <a href="../supplement-analysis/">Nutrient Compass</a> mostra quali nutrienti Le mancano. Il <a href="../check/">Longevity Compass</a> mostra a che punto è con la salute.</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Chi si prende cura di Lei</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Infermiera pediatrica diplomata, Phytopraktikerin (consulente in fitoterapia)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>Infermiera pediatrica diplomata, Phytopraktikerin (consulente in fitoterapia)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Conosca tutto il team</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Domande e risposte</h2><details><summary>È un trattamento?</summary><div>No. La consulenza è educazione alla salute. Evelyn Gentsch non fa diagnosi e non cura malattie. In caso di disturbi ne parli prima con la nostra dottoressa.</div></details><details><summary>Cosa devo portare?</summary><div>Tisane, preparati vegetali o integratori che già assume (va bene anche una foto della confezione) e un elenco dei Suoi farmaci.</div></details><details><summary>La cassa malattia paga?</summary><div>Di norma no. La consulenza non è una prestazione medica. Le indichiamo volentieri i costi in anticipo.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Desidera regalare a qualcuno del tempo per la salute? I nostri buoni regalo partono da 50 € e sono utilizzabili per tutte le prestazioni.</p><a href="../../vouchers/" class="btn ghost small">Ai buoni regalo</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Istituto di medicina ambientale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germania</p>
+<p class="small">Telefono <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicina</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">Aferesi H.E.L.P.</a></li>
+<li><a href="../../internal-medicine/">Medicina interna e check-up</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">Panoramica</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>Studio</h4><ul>
+<li><a href="../../contact/">Appuntamenti e contatti</a></li><li><a href="../../your-visit/">La Sua visita</a></li>
+<li><a href="../../vouchers/">Buoni regalo</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Recensioni su Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Orari di apertura: Dal lunedì al venerdì, dalle 8:30 alle 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Note legali</a> · <a href="../../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Impostazioni cookie</button></span> · <a href="../../voucher-terms/">Condizioni dei buoni</a> · <a href="../../withdrawal/" class="widerruf-link">Recedere da un contratto</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Chiama</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

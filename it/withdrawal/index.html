@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recedere da un contratto · UMI Stoccarda</title>
+<meta name="description" content="Recedere da un buono acquistato online presso UMI Stoccarda: modulo con conferma di ricezione, entro 14 giorni senza indicarne i motivi.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/it/withdrawal/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/widerruf/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/withdrawal/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/withdrawal/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/withdrawal/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/widerruf/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Recedere da un contratto · UMI Stoccarda">
+<meta property="og:description" content="Recedere da un buono acquistato online presso UMI Stoccarda: modulo con conferma di ricezione, entro 14 giorni senza indicarne i motivi.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="it/withdrawal">
+<a class="skip" href="#inhalt">Vai al contenuto</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie e statistiche</h2>
+<p class="einw-text" id="einw-text">Vorremmo capire come viene utilizzato il nostro sito e quali annunci portano da noi pazienti. A questo scopo, e solo con il Suo consenso, utilizziamo Google Analytics e Google Ads. Può modificare la Sua scelta in qualsiasi momento in fondo alla pagina alla voce «Impostazioni cookie». Maggiori informazioni nella nostra <a href="../privacy/#cookies">informativa sulla privacy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accetta tutti</button>
+<button type="button" class="btn small" data-einw="notwendig">Solo necessari</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Impostazioni</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessari:</b> salva solo la Sua scelta su questo dispositivo. Sempre attivo.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiche</b> (Google Analytics)<small>Ci mostra quali pagine vengono visitate e dove ci si orienta con difficoltà.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, misurazione degli annunci, senza pubblicità personalizzata)<small>Ci mostra se le visite tramite i nostri annunci Google portano a chiamate, prenotazioni o acquisti di buoni regalo.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Salva la selezione</button>
+</div>
+</div>
+<div class="preview-bar">Anteprima del nuovo sito · non pubblica</div><nav class="sprachleiste" aria-label="Lingua"><div class="wrap"><a href="../../widerruf/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/withdrawal/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/withdrawal/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><b aria-current="true" lang="it"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></b><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, pagina iniziale"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principale"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Aferesi H.E.L.P.</a><a href="../longevity/">Longevità</a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Buoni regalo</a><a href="../your-visit/" class="mob-only">La Sua visita</a><a href="../contact/" class="mob-only">Appuntamenti e contatti</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+</div></header>
+<main id="inhalt">
+<style>
+.wf{max-width:620px}
+.wf label{display:block;font-weight:600;margin:16px 0 6px}
+.wf label small{font-weight:400;color:var(--muted)}
+.wf input,.wf textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid #cfc6ba;border-radius:10px;background:#fff;box-sizing:border-box}
+.wf textarea{height:90px}
+.wf .btn{margin-top:20px}
+.wf-ok{border:1px solid var(--flax);background:var(--white);border-radius:var(--radius);padding:20px 22px;margin-top:20px}
+.wf-ok[hidden]{display:none}
+.wf-ok dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:12px 0}
+.wf-ok dt{color:var(--muted)}
+@media print{body>*:not(main),main>*:not(.wf-druck){display:none!important}}
+</style><section><div class="wrap narrow legal-text"><nav class="crumbs" aria-label="Percorso di navigazione"><a href="../">Home</a> › <a href="../vouchers/">Buoni regalo</a> › Recedere da un contratto</nav>
+<h1>Recedere da un contratto</h1>
+<p>Ha acquistato online un buono presso UMI Stuttgart e desidera recedere dall’acquisto? È possibile entro 14 giorni dall’acquisto senza indicarne i motivi. Compili i tre campi e clicchi su «Conferma recesso». Rimborsiamo l’importo con lo stesso mezzo di pagamento, al più tardi entro 14 giorni. Dettagli nell’ <a href="../voucher-terms/#widerruf">informativa sul recesso</a>.</p>
+<form class="wf" id="wf" novalidate>
+<label for="wf-name">Il Suo nome</label><input id="wf-name" name="name" required autocomplete="name" maxlength="120">
+<label for="wf-vertrag">Quale acquisto? <small>(numero del buono, data di acquisto o importo)</small></label><input id="wf-vertrag" name="vertrag" required maxlength="200" placeholder="ad es. UMI-2026-0012 oppure 300 € del 10.12.2026">
+<label for="wf-email">Indirizzo e-mail per la conferma di ricezione</label><input id="wf-email" name="email" type="email" required autocomplete="email" maxlength="200">
+<label for="wf-nachricht">Messaggio <small>(facoltativo)</small></label><textarea id="wf-nachricht" name="nachricht" maxlength="1000"></textarea>
+<input type="hidden" name="zeit" value="">
+<button class="btn" type="submit">Conferma recesso</button>
+</form>
+<div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Il Suo recesso</h2>
+<dl><dt>Nome</dt><dd id="wf-n"></dd><dt>Acquisto</dt><dd id="wf-v"></dd><dt>E-mail</dt><dd id="wf-m"></dd><dt>Data e ora</dt><dd id="wf-z"></dd></dl>
+<p>Il Suo programma di posta si è aperto con il Suo recesso. <b>Invii l’e-mail.</b> Confermiamo la ricezione senza indugio per e-mail. Se non si è aperto nessun programma di posta: <a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">clicchi qui</a> oppure invii il recesso a verwaltung@umi-stuttgart.de.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Stampa questi dati</button></p></div>
+<p class="small muted" style="margin-top:28px">Può recedere anche per posta (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania) o per e-mail a <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> . Usiamo i Suoi dati solo per gestire il recesso.</p>
+</div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<script>
+(function(){
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ if(!f)return;
+ f.addEventListener('submit',function(e){
+  var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();
+  if(!n||!v||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){e.preventDefault();f.reportValidity();return;}
+  var t=new Date(),zeit=t.toLocaleDateString('de-DE')+', '+t.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr';
+  f.querySelector('[name=zeit]').value=t.toISOString();
+  if(EP)return; // Formular geht an das Skript, das die Eingangsbestätigung schickt
+  e.preventDefault();
+  var text='Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins.\n\nName: '+n+'\nVertrag (Gutscheinnummer, Kaufdatum oder Betrag): '+v+'\nE-Mail für die Eingangsbestätigung: '+m+((d.get('nachricht')||'').trim()?'\nNachricht: '+d.get('nachricht').trim():'')+'\n\nAbgesendet über umi-stuttgart.de/widerruf am '+zeit;
+  document.getElementById('wf-n').textContent=n;document.getElementById('wf-v').textContent=v;document.getElementById('wf-m').textContent=m;document.getElementById('wf-z').textContent=zeit;
+  var href='mailto:'+MAIL+'?subject='+encodeURIComponent('Widerruf Gutscheinkauf – '+n)+'&body='+encodeURIComponent(text);
+  document.getElementById('wf-mail').href=href;ok.hidden=false;ok.scrollIntoView({behavior:'smooth'});location.href=href;
+ });
+})();
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicina</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Istituto di medicina ambientale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germania</p>
+<p class="small">Telefono <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicina</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Aferesi H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Medicina interna e check-up</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Panoramica</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Studio</h4><ul>
+<li><a href="../contact/">Appuntamenti e contatti</a></li><li><a href="../your-visit/">La Sua visita</a></li>
+<li><a href="../vouchers/">Buoni regalo</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Recensioni su Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Orari di apertura: Dal lunedì al venerdì, dalle 8:30 alle 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Note legali</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Impostazioni cookie</button></span> · <a href="../voucher-terms/">Condizioni dei buoni</a> · <a href="./" class="widerruf-link">Recedere da un contratto</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Chiama</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prenota un appuntamento</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>
