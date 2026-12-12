@@ -507,7 +507,7 @@ def _alternativen(de_pfad):
 def gutschein_hinweis(page):
     """Kleiner Gutschein-Hinweis (versteckt; umi.js blendet ihn ein). Nur deutsche Seiten."""
     g = getattr(C, "GUTSCHEIN_HINWEIS", None)
-    if not g or page.path in g["ohne"]:
+    if not g or page.path in g["ohne"] or (LIVE and not g.get("live")):
         return ""
     import datetime
     if datetime.date.today().isoformat() >= g["bis"]:

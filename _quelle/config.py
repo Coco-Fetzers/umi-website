@@ -254,6 +254,7 @@ if not APHERESE_RESET_AKTIV:
 # einmal pro Besuch, nur deutsche Seiten, nicht auf INUSpherese/H.E.L.P. und Gutschein-/Rechtsseiten.
 # Läuft am Tag "bis" automatisch aus (Prüfung im Browser, auch ohne neuen Bau). None = aus.
 GUTSCHEIN_HINWEIS = {
+    "live": False,  # False = nur Vorschau; True erst nach CoCos Live-Freigabe
     "bis": "2026-12-24",
     "titel": "Gutscheine zu Weihnachten",
     "text": "Bis 23.12., 12 Uhr bestellen, Gutschein als PDF innerhalb von 24 Stunden.",
