@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>العلاج الطبيعي للأطفال في شتوتغارت · UMI الطب</title>
+<meta name="description" content="مرافقة الأطفال بالعلاج الطبيعي لدى Heilpraktikerin ‏Aurelia Bürgler في UMI شتوتغارت-فايهنغن: وقت للحديث، المعالجة المثلية، أزهار باخ، إعادة بناء الأمعاء، رحلات الخيال.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/medicine/children/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/kinder/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/children/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/children/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/children/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/children/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/children/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/children/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/kinder/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="العلاج الطبيعي للأطفال في شتوتغارت · UMI الطب">
+<meta property="og:description" content="مرافقة الأطفال بالعلاج الطبيعي لدى Heilpraktikerin ‏Aurelia Bürgler في UMI شتوتغارت-فايهنغن: وقت للحديث، المعالجة المثلية، أزهار باخ، إعادة بناء الأمعاء، رحلات الخيال.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل يغني ذلك عن زيارة طبيب الأطفال؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. عند الشكاوى الحادة أو الشديدة أو غير الواضحة يجب أن يذهب طفلكم أولًا إلى طبيب الأطفال. المرافقة بالعلاج الطبيعي خدمة مكمّلة، بالتنسيق مع العلاج الطبي."}}, {"@type": "Question", "name": "من أي عمر يمكنني إحضار طفلي؟", "acceptedAnswer": {"@type": "Answer", "text": "نرافق الأطفال من جميع الأعمار. مع الأطفال الأصغر سنًا يحضر أحد الوالدين دائمًا، ومع المراهقين نناقش معًا ما يناسب الجميع."}}, {"@type": "Question", "name": "كيف يجري الموعد الأول؟", "acceptedAnswer": {"@type": "Answer", "text": "نخصص وقتًا للحديث معكم ومع طفلكم: ما الذي يشغله، كيف ينام ويأكل، ماذا حدث مؤخرًا؟ بعد ذلك نناقش المرافقة المناسبة."}}, {"@type": "Question", "name": "من يدفع ذلك؟", "acceptedAnswer": {"@type": "Answer", "text": "تُحتسب خدمات Heilpraktikerin وفق جدول أتعاب Heilpraktiker ‏(GebüH) وهي خدمات على نفقة المريض. بعض التأمينات الخاصة التكميلية تعوّض جزءًا. تعرفون التكاليف مسبقًا."}}]}</script>
+</head>
+<body class="med" data-seite="ar/medicine/children">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../../medizin/kinder/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/medicine/children/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/medicine/children/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/medicine/children/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/medicine/children/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/medicine/children/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../../inuspherese/">INUSpheresis®‎</a><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../../longevity/">طول العمر</a><a href="../../internal-medicine/">الفحوصات الشاملة</a><a href="../../vouchers/" class="hl">قسائم الهدايا</a><a href="../../your-visit/" class="mob-only">زيارتكم</a><a href="../../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a> › <a href="../">UMI الطب</a> › الأطفال</nav><span class="eyebrow">UMI الطب · لدى Heilpraktikerin لدينا</span>
+<h1>الأطفال ليسوا بالغين صغارًا.</h1>
+<p class="lead">أعلى، أسرع، أبعد: حتى الأطفال اليوم عالقون بين الشاشة وضغط الأداء وجدول مزدحم. وغالبًا لا يبقى لروح الطفل وقت كافٍ لتنمو بإيقاعها الخاص. ترافق Heilpraktikerin لدينا Aurelia Bürgler الأطفال وآباءهم بأساليب العلاج الطبيعي، بلطف ومع الكثير من الوقت.</p>
+<div class="btns"><a class="btn" href="tel:+4971140795002">اتصال: ‎+49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/kinder.jpg" alt="طفلان مستلقيان باسترخاء على العشب" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note"><b>إذا كنتم مهتمين يُرجى الاتصال بنا هاتفيًا.</b> نناقش معكم كيف يمكننا مرافقة طفلكم.</div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>متى يأتي الآباء إلينا</h2>
+<p>الوسائط الإلكترونية، الضغط في المدرسة، تغيّرات في العائلة، قلة الحركة أو تغذية غير متوازنة: يشعر الأطفال بكثير من ذلك حتى لو لم يستطيعوا قوله. يأتي الآباء إلينا عندما يكون طفلهم مثلًا</p>
+<ul class="checklist"><li>يجد صعوبة في النوم أو يستيقظ كثيرًا</li><li>قلقًا أو مضطربًا</li><li>يجد صعوبة في التركيز</li><li>يعاني كثيرًا من آلام البطن أو مشاكل الهضم</li><li>معرّضًا للطفح الجلدي</li><li>يُصاب بالعدوى كثيرًا</li><li>يشكو من الصداع</li></ul>
+<p class="small">يُرجى عرض مثل هذه الشكاوى أولًا على طبيب الأطفال. نحن نرافق بشكل مكمّل.</p></div>
+<div><h2>كيف نرافق</h2>
+<ol class="steps"><li><b>الاستشارة</b> معكم ومع طفلكم، بهدوء وعلى قدم المساواة.</li><li><b>خطة مشتركة</b> تناسب العمر والحياة اليومية وما يحبه طفلكم.</li><li><b>المتابعة</b> بأساليب علاج طبيعي لطيفة وتمارين يمكن لطفلكم القيام بها في المنزل أيضًا.</li></ol>
+</div></div></div></section>
+<section id="methoden"><div class="wrap">
+<span class="eyebrow">العلاج الطبيعي للأطفال</span><h2>بماذا نعمل</h2>
+<div class="grid g4" style="margin-top:24px">
+<div class="card"><span class="tag">العلاج الطبيعي</span><h3>المعالجة المثلية</h3><p>تُختار بعد حديث مفصّل عن طفلكم.</p></div>
+<div class="card"><span class="tag">العلاج الطبيعي</span><h3>أزهار باخ</h3><p>كمرافقة لطيفة في المراحل الصعبة على طفلكم حاليًا.</p></div>
+<div class="card"><span class="tag">الأمعاء</span><h3>إعادة بناء فلورا الأمعاء</h3><p>مثلًا بعد علاج بالمضادات الحيوية، مع نصائح غذائية للحياة العائلية.</p></div>
+<div class="card"><span class="tag">المشاركة</span><h3>تمارين الأصابع ورحلات الخيال</h3><p>محبوبة جدًا لدى الأطفال: هكذا يشاركون بنشاط في مرافقتهم.</p></div>
+</div>
+<p class="small" style="margin-top:20px">لا يوجد للمعالجة المثلية وأزهار باخ دليل علمي على الفعالية بمفهوم الطب التقليدي. نستخدمها بشكل مكمّل ونخبركم بصراحة بما يمكنها فعله وما لا يمكنها.</p>
+</div></section>
+<section class="bg-white"><div class="wrap narrow"><div class="claim"><p>«بصفتي معالجة وأمًّا أرى كم يحب الأطفال المشاركة في الأساليب اللطيفة. الأطفال كائنات حساسة. يستحقون كل الوقت وكل الحب، خاصة في هذا العالم السريع.»</p><p class="small">Aurelia Bürgler، Heilpraktikerin (ممارِسة صحية غير طبيبة، مرخّصة من الدولة)</p></div></div></section>
+<section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler، Heilpraktikerin، معالجة استرخاء" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Heilpraktikerin، معالجة استرخاء</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">تعرّفوا على الفريق كاملًا</a></p></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>هل يغني ذلك عن زيارة طبيب الأطفال؟</summary><div>لا. عند الشكاوى الحادة أو الشديدة أو غير الواضحة يجب أن يذهب طفلكم أولًا إلى طبيب الأطفال. المرافقة بالعلاج الطبيعي خدمة مكمّلة، بالتنسيق مع العلاج الطبي.</div></details><details><summary>من أي عمر يمكنني إحضار طفلي؟</summary><div>نرافق الأطفال من جميع الأعمار. مع الأطفال الأصغر سنًا يحضر أحد الوالدين دائمًا، ومع المراهقين نناقش معًا ما يناسب الجميع.</div></details><details><summary>كيف يجري الموعد الأول؟</summary><div>نخصص وقتًا للحديث معكم ومع طفلكم: ما الذي يشغله، كيف ينام ويأكل، ماذا حدث مؤخرًا؟ بعد ذلك نناقش المرافقة المناسبة.</div></details><details><summary>من يدفع ذلك؟</summary><div>تُحتسب خدمات Heilpraktikerin وفق جدول أتعاب Heilpraktiker ‏(GebüH) وهي خدمات على نفقة المريض. بعض التأمينات الخاصة التكميلية تعوّض جزءًا. تعرفون التكاليف مسبقًا.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من 50 € وهي صالحة لجميع الخدمات.</p><a href="../../vouchers/" class="btn ghost small">إلى قسائم الهدايا</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®‎</a></li><li><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">نظرة عامة</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../../contact/">المواعيد والتواصل</a></li><li><a href="../../your-visit/">زيارتكم</a></li>
+<li><a href="../../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">البيانات القانونية</a> · <a href="../../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../voucher-terms/">شروط القسائم</a> · <a href="../../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>
