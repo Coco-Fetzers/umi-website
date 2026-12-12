@@ -412,7 +412,7 @@ h1 em,h2 em{color:var(--muted)}
 .door:has(.slot) p{margin-top:auto;max-width:460px}
 .door:has(.slot) .go{margin-top:0}
 /* Startseite: großes Foto über die ganze Breite, Kopfzeile darüber durchsichtig */
-.hero-start{position:relative;overflow:hidden;color:#fff;margin-top:-77px;min-height:min(860px,calc(100svh - 34px));padding:150px 0 72px;display:flex;background:var(--slate-deep)}
+.hero-start{position:relative;overflow:hidden;color:#fff;margin-top:-84px;min-height:min(860px,calc(100svh - 34px));padding:150px 0 72px;display:flex;background:var(--slate-deep)}
 .hero-start .slot{left:30%;width:70%;object-position:60% 50%;-webkit-mask:linear-gradient(90deg,transparent 0,#000 30%);mask:linear-gradient(90deg,transparent 0,#000 30%)}
 .hero-start::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,52,58,.6) 0%,rgba(46,52,58,.35) 40%,rgba(46,52,58,0) 65%),linear-gradient(180deg,rgba(46,52,58,.55) 0%,rgba(46,52,58,0) 22%)}
 .hero-start .wrap{display:flex!important;gap:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;width:100%;position:relative;z-index:2}
@@ -613,10 +613,10 @@ details.profil-auf ul.punkte li::before{content:none}
 @media (min-width:1061px) and (max-width:1240px){.head-actions .tel{display:none}}
 @media (max-width:760px){.head-actions .tel{display:none}}
 .legal .widerruf-link{font-weight:700;text-decoration:underline}
-/* Sprachen (ab 11.12.2026): Umschalter im Kopf, Hinweis auf übersetzten Seiten */
-.lang-switch{font-size:13px;font-weight:600;letter-spacing:.08em;text-decoration:none;color:inherit;border:1.5px solid currentColor;border-radius:999px;padding:3px 9px;line-height:1.2;opacity:.8;white-space:nowrap;flex-shrink:0}
-.lang-switch:hover,.lang-switch:focus-visible{opacity:1}
-.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .lang-switch{color:#fff}
-@media (max-width:1060px){.head-actions .lang-switch{margin-left:4px}}
+/* Sprachen (ab 11.12.2026): Leiste ganz oben (CoCo 12.12.), Hinweis auf übersetzten Seiten */
+.sprachleiste{background:var(--flax);font-size:13px;line-height:1.2}
+.sprachleiste .wrap{display:flex;justify-content:flex-end;gap:16px;padding-top:6px;padding-bottom:6px}
+.sprachleiste a{color:inherit}
+.sprachleiste span{font-weight:600}
 .sprach-hinweis{background:var(--flax);font-size:15px;padding:12px 0;line-height:1.5}
 .sprach-hinweis a{font-weight:600}

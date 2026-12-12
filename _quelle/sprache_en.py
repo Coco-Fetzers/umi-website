@@ -70,7 +70,7 @@ NAV = [
 ]
 
 
-def kopf(page, rel, preview, umschalter, mark, tel, book):
+def kopf(page, rel, preview, mark, tel, book):
     hier = SEITEN[page.path][0] + "/"
     items = []
     for t, label in NAV:
@@ -82,7 +82,7 @@ def kopf(page, rel, preview, umschalter, mark, tel, book):
 <a class="brand" href="{rel('en/')}" aria-label="UMI Stuttgart, home page">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
 <nav class="nav" id="hauptmenue" aria-label="Main menu">{''.join(items)}<a href="{rel('en/your-visit/')}" class="mob-only">Your visit</a><a href="{rel('en/contact/')}" class="mob-only">Appointments and contact</a></nav>
-<div class="head-actions">{umschalter}{tel('tel', C.TEL_INTL)}{book('Book appointment', 'btn small')}</div>
+<div class="head-actions">{tel('tel', C.TEL_INTL)}{book('Book appointment', 'btn small')}</div>
 </div></header>"""
 
 

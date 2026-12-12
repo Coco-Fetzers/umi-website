@@ -366,7 +366,7 @@ def header(page):
 <a class="brand" href="{rel('')}" aria-label="UMI Stuttgart, zur Startseite">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
 <button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
 <nav class="nav" id="hauptmenue" aria-label="Hauptmenü">{''.join(items)}<a href="{rel('ueber-uns/')}" class="mob-only">Über uns</a><a href="{rel('terminvereinbarung/')}" class="mob-only">Termin und Kontakt</a></nav>
-<div class="head-actions">{sprachumschalter(page, 'de')}{tel('tel')}{book('Termin buchen', 'btn small')}</div>
+<div class="head-actions">{tel('tel')}{book('Termin buchen', 'btn small')}</div>
 </div></header>"""
 
 
@@ -504,20 +504,25 @@ def _alternativen(de_pfad):
     return "\n".join(zeilen) + "\n"
 
 
-def sprachumschalter(page, lang):
-    """Kleiner Umschalter im Kopf: auf deutschen Seiten zu den Sprachfassungen, sonst zurück auf Deutsch."""
+def sprachleiste(page, lang):
+    """Schmale Leiste ganz oben auf jeder Seite (CoCo 12.12.2026): Deutsch | English. Läuft beim Scrollen mit weg."""
     import sprachen
-    links = []
-    if lang == "de":
-        for l in sprachen.aktiv():
-            ziel = _ALT.get(page.path, {}).get(l, sprachen.modul(l).START)
-            m = sprachen.modul(l)
-            links.append(f'<a class="lang-switch" href="{rel(ziel + "/" if ziel else "")}" hreflang="{l}" lang="{l}" '
-                         f'title="{m.NAME}" aria-label="{m.NAME}">{l.upper()}</a>')
-    else:
-        links.append(f'<a class="lang-switch" href="{rel(page.path + "/" if page.path else "")}" hreflang="de" lang="de" '
-                     f'title="Deutsch" aria-label="Deutsch">DE</a>')
-    return "".join(links)
+    aktiv = sprachen.aktiv()
+    if not aktiv:
+        return ""
+    eintraege = [("de", "Deutsch", page.path if lang != "de" else None)]
+    for l in aktiv:
+        m = sprachen.modul(l)
+        ziel = _ALT.get(page.path, {}).get(l, m.START)
+        eintraege.append((l, m.NAME, ziel if l != lang else None))
+    teile = []
+    for l, name, ziel in eintraege:
+        if ziel is None:
+            teile.append(f'<span aria-current="true" lang="{l}">{name}</span>')
+        else:
+            teile.append(f'<a href="{rel(ziel + "/" if ziel else "")}" hreflang="{l}" lang="{l}">{name}</a>')
+    label = "Sprache" if lang == "de" else "Language"
+    return f'<nav class="sprachleiste" aria-label="{label}"><div class="wrap">{"".join(teile)}</div></nav>\n'
 
 
 def _dokument(page, body, lds, lang, ziel):
@@ -547,7 +552,7 @@ def _dokument(page, body, lds, lang, ziel):
     banner = einwilligung_banner()
     if m:
         banner = sprachen.uebersetze(banner, lang, ziel, ziel, rel) if banner else ""
-        kopf, fuss = m.kopf(page, rel, PREVIEW, sprachumschalter(page, lang), mark, tel, book), m.fuss(rel, mark, tel, book, einwilligung_fusslink)
+        kopf, fuss = m.kopf(page, rel, PREVIEW, mark, tel, book), m.fuss(rel, mark, tel, book, einwilligung_fusslink)
         skip, richtung = m.SKIP, f' dir="{m.RICHTUNG}"' if getattr(m, "RICHTUNG", "ltr") != "ltr" else ""
         locale = m.LOCALE
     else:
@@ -576,7 +581,7 @@ def _dokument(page, body, lds, lang, ziel):
 </head>
 <body class="{page.line}{' home' if page.path == '' else ''}"{einw_seite}>
 <a class="skip" href="#inhalt">{skip}</a>
-{banner}{kopf}
+{banner}{kopf.replace('<header class="site-header">', sprachleiste(page, lang) + '<header class="site-header">', 1)}
 <main id="inhalt">
 {body}
 </main>
