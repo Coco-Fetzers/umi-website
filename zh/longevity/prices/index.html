@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>价格 · UMI Longevity Stuttgart</title>
+<meta name="description" content="UMI Longevity 全部价格一览：Longevity Compass、NAD+、输液、疗程和 INUSpheresis®。按 GOÄ 的预计费用。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/longevity/prices/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/preise/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/prices/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/prices/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/prices/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/prices/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/prices/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/prices/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/longevity/prices/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/preise/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="价格 · UMI Longevity Stuttgart">
+<meta property="og:description" content="UMI Longevity 全部价格一览：Longevity Compass、NAD+、输液、疗程和 INUSpheresis®。按 GOÄ 的预计费用。">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="lon" data-seite="zh/longevity/prices">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../../longevity/preise/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/prices/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/prices/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/prices/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/prices/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/prices/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/longevity/prices/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">H.E.L.P. 血液分离</a><a href="../">长寿健康</a><a href="../../internal-medicine/">健康检查</a><a href="../../vouchers/" class="hl">礼券</a><a href="../../your-visit/" class="mob-only">您的来访</a><a href="../../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../../">首页</a> › <a href="../">UMI Longevity</a> › 价格</nav><span class="eyebrow">UMI Longevity</span>
+<h1>价格一览</h1>
+<p class="lead">所有价格均为按德国医师收费标准（GOÄ）的预计费用。欢迎提前询问，我们会透明告知。如您希望，可获得书面费用估算。我们不提供折扣，但价格清晰。</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a><a href="../../costs/" class="btn ghost">费用与报销</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+<section class="bg-white" id="laborprofile"><div class="wrap narrow"><span class="eyebrow">1 · 实验室</span><h2>UMI 实验室套餐</h2><p class="muted">可检测约 500 项实验室指标，咨询时也可选择其他指标。实验室费用按 GOÄ 计算，由实验室直接或经 UMI 收取。</p><table class="price-table" style="margin-top:16px"><tr><th>项目</th><th>价格</th></tr><tr><td><a href="../../laboratory-diagnostics/#umi-kernprofil">UMI Core Profile</a><br><span class="small muted">约 35 项实验室指标，两条业务线的基础</span></td><td>约 €136</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-vitalprofil">UMI Vital Profile</a><br><span class="small muted">约 50 项实验室指标，UMI 医学</span></td><td>约 €631</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-zellprofil">UMI Cell Profile</a><br><span class="small muted">约 45 项实验室指标，UMI Longevity</span></td><td>约 €442</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-zellprofil-plus">UMI Cell Profile Plus</a><br><span class="small muted">UMI Cell Profile 加重金属</span></td><td>约 €566</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-fokus-mikronährstoffe">UMI Focus Micronutrients</a><br><span class="small muted">专项套餐</span></td><td>约 €335</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-fokus-energie">UMI Focus Energy</a><br><span class="small muted">专项套餐</span></td><td>约 €688</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-fokus-stress">UMI Focus Stress</a><br><span class="small muted">专项套餐</span></td><td>约 €527</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-fokus-darm">UMI Focus Gut</a><br><span class="small muted">专项套餐</span></td><td>约 €222</td></tr><tr><td><a href="../../laboratory-diagnostics/#umi-fokus-umwelt">UMI Focus Environment</a><br><span class="small muted">专项套餐</span></td><td>€63 起，视具体问题而定</td></tr></table></div></section>
+<section id="checkups"><div class="wrap narrow"><span class="eyebrow">2 · 体检</span><h2>UMI 体检</h2><p class="muted">我们的 Compass 套餐：咨询、测量和实验室检测一次完成。实验室费用分别列在下方。</p><table class="price-table" style="margin-top:16px"><tr><th>项目</th><th>价格</th></tr><tr><td><a href="../../internal-medicine/#pakete">UMI Compass Start</a><br><span class="small muted">医生咨询、自主神经系统分析和结果解读，不含实验室</span></td><td>约 €280</td></tr><tr><td><a href="../../internal-medicine/#pakete">UMI Compass Plus</a><br><span class="small muted">同 Start，含 UMI Core Profile</span></td><td>约 €416<span class="preis-davon">（含 UMI Core Profile 化验约 €136）</span></td></tr><tr><td><a href="../../internal-medicine/#pakete">UMI Compass Vital</a><br><span class="small muted">同 Start，含 UMI Vital Profile</span></td><td>约 €910<span class="preis-davon">（含 UMI Vital Profile 化验约 €631）</span></td></tr><tr><td><a href="../check/">Longevity Compass</a><br><span class="small muted">咨询、UMI Cell Profile、自主神经系统分析、超声、结果解读</span></td><td>约 €782<span class="preis-davon">（含 UMI Cell Profile 化验约 €442）</span></td></tr><tr><td><a href="../check/#pakete">Longevity Compass Plus</a><br><span class="small muted">同 Longevity Compass，含 UMI Cell Profile Plus</span></td><td>约 €906<span class="preis-davon">（含 UMI Cell Profile Plus 化验约 €566）</span></td></tr><tr><td><a href="../supplement-analysis/">Nutrient Compass</a><br><span class="small muted">实验室检测微量营养素、检查正在服用的补充剂、书面方案</span></td><td>约 €560<span class="preis-davon">（含 UMI Focus Micronutrients 化验约 €335）</span></td></tr><tr><td><a href="../../energy-check/">Energy Compass</a><br><span class="small muted">寻找精力不足的原因</span></td><td>约 €913<span class="preis-davon">（含 UMI Focus Energy 化验约 €688）</span></td></tr><tr><td><a href="../../environmental-medicine/#pakete">Environmental Compass</a><br><span class="small muted">检查环境负荷，实验室检测视具体问题而定</span></td><td>约 €225，另加实验室费用<span class="preis-davon">（实验室 UMI Focus Environment €63 起，视具体问题而定）</span></td></tr></table></div></section>
+<section class="bg-white" id="infusionen"><div class="wrap narrow"><span class="eyebrow">3 · 输液</span><h2>输液</h2><p class="muted">每项价格均包含输液前的简短医生咨询。4 周内再次输同一种液约便宜 €10，NAD+ 约便宜 €30，因为咨询不再重复计费。首次 NAD+ 输液前有详细的知情告知咨询，已含在价格中。疗程费用为各次输液之和。</p><table class="price-table" style="margin-top:16px"><tr><th>项目</th><th>价格</th></tr><tr><td><a href="../infusions/">Winter</a><br><span class="small muted">维生素 C 7.5 克、锌、赖氨酸</span></td><td>约 €79</td></tr><tr><td><a href="../infusions/">Winter Plus</a><br><span class="small muted">Eumetabol Immun：含维生素、微量元素和氨基酸的成品制剂</span></td><td>约 €169</td></tr><tr><td><a href="../infusions/">Myers 输液</a><br><span class="small muted">维生素 C、B 族维生素、叶酸</span></td><td>约 €139</td></tr><tr><td><a href="../infusions/">Recharge</a><br><span class="small muted">微量营养素配方成品制剂</span></td><td>约 €79</td></tr><tr><td><a href="../infusions/">Recharge Plus</a><br><span class="small muted">按诊所方案的扩展微量营养素配方</span></td><td>约 €139</td></tr><tr><td><a href="../infusions/">Recharge Premium</a><br><span class="small muted">Eumetabol Fatigue：含微量营养素的成品制剂</span></td><td>约 €169</td></tr><tr><td><a href="../infusions/">Sport</a><br><span class="small muted">四种氨基酸</span></td><td>约 €55</td></tr><tr><td><a href="../infusions/">Sport Plus</a><br><span class="small muted">左旋肉碱、谷胱甘肽、矿物质、维生素 C、B 族维生素等</span></td><td>约 €135</td></tr><tr><td><a href="../infusions/">Night Out</a><br><span class="small muted">电解质、葡萄糖、镁 · 最好在晚间活动前</span></td><td>约 €60</td></tr><tr><td><a href="../infusions/">Longevity</a><br><span class="small muted">Eumetabol Detox：含微量营养素的成品制剂</span></td><td>约 €139</td></tr><tr><td><a href="../infusions/">Longevity Plus</a><br><span class="small muted">含亚精胺</span></td><td>约 €179</td></tr><tr><td><a href="../infusions/">Longevity Premium</a><br><span class="small muted">含橄榄多酚（Oliphenolia）</span></td><td>约 €219</td></tr><tr><td><a href="../infusions/">Glow</a><br><span class="small muted">皮肤和头发配方</span></td><td>约 €55</td></tr><tr><td><a href="../infusions/">Glow Plus</a><br><span class="small muted">含亚精胺的皮肤和头发配方</span></td><td>约 €185</td></tr><tr><td><a href="../infusions/">Mito</a><br><span class="small muted">线粒体配方</span></td><td>约 €109</td></tr><tr><td><a href="../infusions/">Mito Plus</a><br><span class="small muted">含亚精胺的线粒体配方</span></td><td>约 €239</td></tr><tr><td><a href="../nad-infusion/">NAD+</a><br><span class="small muted">NAD+ 250 毫克，缓慢输注约 3 小时</span></td><td>约 €349</td></tr></table></div></section>
+<section id="therapien"><div class="wrap narrow"><span class="eyebrow">4 · 疗法</span><h2>疗法</h2><p class="muted">单次治疗和疗程。INUSpheresis® 的辅助输液已含在价格中。</p><table class="price-table" style="margin-top:16px"><tr><th>项目</th><th>价格</th></tr><tr><td><a href="../../inuspherese/">INUSpheresis®，知情告知咨询</a><br><span class="small muted">一次性</span></td><td>约 €185</td></tr><tr><td><a href="../../inuspherese/">INUSpheresis®，两次治疗</a><br><span class="small muted">3 至 4 天内完成，含辅助输液</span></td><td>约 €5,150</td></tr><tr><td><a href="../../inuspherese/">INUSpheresis®，后续治疗</a><br><span class="small muted">每次治疗，含辅助输液</span></td><td>约 €2,575</td></tr><tr><td><a href="../../help-apheresis/">H.E.L.P. 血液分离，知情告知咨询</a><br><span class="small muted">2027 年初起提供</span></td><td>约 €185</td></tr><tr><td><a href="../../help-apheresis/">H.E.L.P. 血液分离，每次</a><br><span class="small muted">2027 年初起提供，每次</span></td><td>约 €2,050</td></tr><tr><td><a href="../../whole-body-hyperthermia/">全身热疗</a><br><span class="small muted">每次</span></td><td>约 €350</td></tr><tr><td><a href="../../medicine/regeneration-programmes/">静脉氧疗</a><br><span class="small muted">12 次疗程</span></td><td>约 €810</td></tr><tr><td><a href="../../medicine/regeneration-programmes/">彩色激光</a><br><span class="small muted">12 次疗程</span></td><td>约 €1,290</td></tr><tr><td><a href="../../medicine/#heilpraktikerin">针灸</a><br><span class="small muted">由我们的 Heilpraktikerin 提供，每次</span></td><td>€90</td></tr><tr><td><a href="../herbal-medicine/">Herbal Medicine</a><br><span class="small muted">植物疗法顾问咨询，30、45 或 60 分钟</span></td><td>€49 / €69 / €89</td></tr></table></div></section>
+<section class="bg-white" id="behandlungspakete"><div class="wrap narrow"><span class="eyebrow">5 · 治疗套餐</span><h2>治疗套餐</h2><p class="muted">诊断与治疗合为一个套餐。价格适用于整个套餐。</p><table class="price-table" style="margin-top:16px"><tr><th>项目</th><th>价格</th></tr><tr><td><a href="../../gut-health/#pakete">Gut Balance</a><br><span class="small muted">肠道菌群与黏膜：分析及辅助治疗。</span></td><td>约 €556<span class="preis-davon">（其中含实验室 UMI Focus Gut 约 €222）</span></td></tr><tr><td><a href="../../sub-health-syndrome/#pakete">Stress Reset</a><br><span class="small muted">了解压力与疲惫。</span></td><td>约 €916<span class="preis-davon">（其中含实验室 UMI Focus Stress 约 €527）</span></td></tr><tr><td><a href="../../medicine/regeneration-programmes/#pakete">UMI Restart</a><br><span class="small muted">含 UMI Vital Profile 的健康检查，加 Regeneration Programme。</span></td><td>约 €5,140<span class="preis-davon">（含 UMI Vital Profile 化验约 €631）</span></td></tr><tr><td><a href="../../inuspherese/#pakete">INUSpheresis</a><br><span class="small muted">3 至 4 天内两次治疗，前后均有辅助诊断。</span></td><td>约 €5,340</td></tr><tr><td><a href="../../inuspherese/#pakete">INUSpheresis +</a><br><span class="small muted">INUSpheresis® 套餐，另加一次全身热疗。</span></td><td>约 €5,710</td></tr><tr><td><a href="../../inuspherese/#pakete">INUSpheresis ++</a><br><span class="small muted">六周后进行第二轮。</span></td><td>约 €8,990</td></tr><tr><td><a href="../../help-apheresis/#pakete">H.E.L.P. 血液分离</a><br><span class="small muted">H.E.L.P. 血液分离配合伴随诊断，2027 年初起提供。</span></td><td>约 €6,335</td></tr><tr><td><a href="../#pakete">Longevity Kickstart</a><br><span class="small muted">全面诊断，另加一次输液和两次热疗。</span></td><td>约 €1,880<span class="preis-davon">（含 UMI Cell Profile Plus 化验约 €566）</span></td></tr><tr><td><a href="../#pakete">Longevity 365</a><br><span class="small muted">为期一年的医疗陪伴，包括全面诊断和多种疗法。</span></td><td>约 €23,330<span class="preis-davon">（含 UMI Cell Profile Plus 化验 2 次约 €1,131）</span></td></tr></table></div></section>
+<section class="tight"><div class="wrap narrow"><p class="small muted">所有价格均为按德国医师收费标准（GOÄ）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ 服务。预防性服务通常不由私人医疗保险报销。</p></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p>想送给别人一份关注健康的时间吗？我们的礼券 €50 起，适用于所有服务。</p><a href="../../vouchers/" class="btn ghost small">前往礼券</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">概览</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../../contact/">预约与联系</a></li><li><a href="../../your-visit/">您的来访</a></li>
+<li><a href="../../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">法律声明</a> · <a href="../../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../../voucher-terms/">礼券条款</a> · <a href="../../withdrawal/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

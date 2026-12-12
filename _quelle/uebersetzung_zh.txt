@@ -2411,3 +2411,3029 @@ ZH: 检查之后：有针对性地补充能量。
 
 DE: Zur NAD+-Kur
 ZH: 前往 NAD+ 疗程
+
+# --- Weitere Seiten (12.12.2026) ---
+
+DE: Gutscheine
+ZH: 礼券
+
+DE: › Wunschbetrag
+ZH: › 自选金额
+
+DE: Gutschein · Wunschbetrag
+ZH: 礼券 · 自选金额
+
+DE: Ihr Wunschbetrag
+ZH: 您的自选金额
+
+DE: Wählen Sie Motiv und Betrag ab {€}. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.
+ZH: 请选择图案和金额（{€} 起）。购买后，您的金额会自动显示在可打印的礼券上。
+
+DE: Wertgutschein ab {€}
+ZH: {€} 起的金额礼券
+
+DE: Motiv
+ZH: 图案
+
+DE: Motiv Gesundheit
+ZH: 健康图案
+
+DE: Motiv Longevity
+ZH: Longevity 图案
+
+DE: Ihr Betrag in Euro, mindestens {€}
+ZH: 您的金额（欧元），至少 {€}
+
+DE: Bitte geben Sie einen Betrag ab {€} ein.
+ZH: 请输入 {€} 起的金额。
+
+DE: Weiter zur sicheren Zahlung
+ZH: 前往安全支付
+
+DE: Sie zahlen über unseren Zahlungsanbieter Stripe. Ihr Betrag ist dort schon eingetragen, bitte ändern Sie ihn dort nicht mehr. Danach steht er automatisch auf dem Gutschein zum Ausdrucken.
+ZH: 您将通过我们的支付服务商 Stripe 付款。金额已预先填好，请勿在该页面修改。付款后，金额会自动显示在可打印的礼券上。
+
+DE: › Einlösen
+ZH: › 兑换
+
+DE: Sie haben einen Gutschein von UMI Stuttgart bekommen?
+ZH: 您收到了 UMI Stuttgart 的礼券？
+
+DE: Schön, dass Sie da sind. Der Gutschein gilt für alle unsere Leistungen. So einfach geht es:
+ZH: 欢迎您。礼券适用于我们的所有服务。操作非常简单：
+
+DE: online über Doctolib oder telefonisch. Sagen Sie uns gern dazu, dass Sie einen Gutschein haben.
+ZH: 通过 Doctolib 在线预约或致电预约。欢迎告诉我们您持有礼券。
+
+DE: Gutschein mitbringen
+ZH: 携带礼券
+
+DE: ausgedruckt oder auf dem Handy. Wichtig ist die Gutscheinnummer.
+ZH: 打印版或手机上的均可。重要的是礼券编号。
+
+DE: Im Gespräch klären, was passt
+ZH: 在咨询中确定适合的服务
+
+DE: Unsere Ärztin bespricht mit Ihnen, welche Leistung sinnvoll ist. Zu den Kosten geben wir Ihnen gern Auskunft, auf Wunsch auch schriftlich als Kostenvoranschlag.
+ZH: 我们的医生会与您讨论哪项服务合适。我们乐意告知费用，如您希望，也可提供书面费用估算。
+
+DE: Verrechnen
+ZH: 抵扣
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Rest bleibt als Guthaben für später.
+ZH: 礼券金额将从账单中抵扣。余额保留，供日后使用。
+
+DE: Ursachen finden, gründlich und ärztlich.
+ZH: 寻找病因，细致且由医生主导。
+
+DE: Zu UMI Medizin →
+ZH: 前往 UMI 医学 →
+
+DE: Wissen, wo du stehst. Gezielt etwas tun.
+ZH: 了解自己的状况。有针对性地行动。
+
+DE: Zu UMI Longevity →
+ZH: 前往 UMI Longevity →
+
+DE: Gültigkeit, Restwert und alle Regeln:
+ZH: 有效期、余额及所有规则：
+
+DE: › Vertrag widerrufen
+ZH: › 撤销合同
+
+DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
+ZH: 您在 UMI Stuttgart 在线购买了礼券并希望撤销购买？您可在购买后 14 天内无需说明理由撤销。请填写三个字段并点击“确认撤销”。我们将通过原支付方式退款，最迟在 14 天内完成。详情请见
+
+DE: Widerrufsbelehrung
+ZH: 撤销须知
+
+DE: Ihr Name
+ZH: 您的姓名
+
+DE: Welcher Kauf?
+ZH: 哪一笔购买？
+
+DE: (Gutscheinnummer, Kaufdatum oder Betrag)
+ZH: （礼券编号、购买日期或金额）
+
+DE: z. B. UMI-2026-0012 oder {€} vom 10.12.2026
+ZH: 例如 UMI-2026-0012 或 2026年12月10日的 {€}
+
+DE: E-Mail-Adresse für die Eingangsbestätigung
+ZH: 用于接收确认的电子邮箱
+
+DE: Nachricht
+ZH: 留言
+
+DE: (optional)
+ZH: （选填）
+
+DE: Widerruf bestätigen
+ZH: 确认撤销
+
+DE: Ihr Widerruf
+ZH: 您的撤销
+
+DE: Name
+ZH: 姓名
+
+DE: Kauf
+ZH: 购买
+
+DE: Zeitpunkt
+ZH: 时间
+
+DE: Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet.
+ZH: 您的邮件程序已打开撤销邮件。
+
+DE: Bitte senden Sie die E-Mail ab.
+ZH: 请发送该邮件。
+
+DE: Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat:
+ZH: 我们会立即通过电子邮件确认收到。如果邮件程序没有打开：
+
+DE: hier klicken
+ZH: 点击这里
+
+DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
+ZH: 或将撤销声明发送至 verwaltung@umi-stuttgart.de。
+
+DE: Diese Angaben drucken
+ZH: 打印这些信息
+
+DE: Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an
+ZH: 您也可以通过邮寄（UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart）或发送电子邮件至
+
+DE: verwaltung@umi-stuttgart.de
+ZH: verwaltung@umi-stuttgart.de
+
+DE: widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.
+ZH: 撤销。您的信息仅用于处理撤销。
+
+DE: › Bedingungen
+ZH: › 条款
+
+DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
+ZH: 礼券为所标金额的金额礼券，可用于 UMI Stuttgart 诊所的所有服务。
+
+DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
+ZH: 有效期至购买后第三年的 12 月 31 日。2026 年购买的礼券有效期至 2029 年 12 月 31 日。
+
+DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kann eine gewünschte Leistung aus medizinischen Gründen nicht erbracht werden, ist der Gutschein für andere Leistungen einlösbar. Ist das nicht möglich, erstatten wir den Restwert.
+ZH: 哪项服务合适，由医生咨询决定。如因医学原因无法提供所需服务，礼券可用于其他服务。如仍不可行，我们将退还余额。
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
+ZH: 医疗服务按德国医师收费标准（GOÄ）计费。礼券金额从账单中抵扣。余额作为结余保留，超出部分正常支付。
+
+DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
+ZH: 除第 3 条另有规定外，不支付现金。
+
+DE: Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).
+ZH: 礼券可转让。如遗失，凭购买证明（礼券编号）补发。
+
+DE: Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.
+ZH: 礼券仅按面值出售。不提供折扣、赠品或指定治疗的礼券。
+
+DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
+ZH: 在线购买的礼券通过支付服务商 Stripe 付款。收到付款后，我们会制作带编号的礼券，并以 PDF 发送至您填写的电子邮箱，通常在 24 小时内，周末则在下一个工作日。
+
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
+ZH: 私人医疗保险或 Beihilfe（公务员医疗补助）的报销以其条款为准。预防性服务通常不予报销。
+
+DE: Widerrufsbelehrung für online gekaufte Gutscheine
+ZH: 在线购买礼券的撤销须知
+
+DE: Widerrufsrecht
+ZH: 撤销权
+
+DE: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+ZH: 您有权在十四天内无需说明理由撤销本合同。撤销期限为自合同订立之日起十四天。
+
+DE: Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+ZH: 如需行使撤销权，您须通过明确的声明（例如邮寄信件或电子邮件）将撤销本合同的决定告知我们（UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart，电话
+
+DE: ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter
+ZH: ）。您可以使用下方的撤销表格范本，但并非强制。您也可以在线行使撤销权：
+
+DE: umi-stuttgart.de/widerruf
+ZH: umi-stuttgart.de/widerruf
+
+DE: („Vertrag widerrufen“) ausüben.
+ZH: （“撤销合同”）。
+
+DE: Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+ZH: 只要在撤销期限届满前发出行使撤销权的通知，即视为遵守了期限。
+
+DE: Folgen des Widerrufs
+ZH: 撤销的后果
+
+DE: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+ZH: 如您撤销本合同，我们须立即退还已收到的您的全部付款，最迟不超过收到您撤销通知之日起十四天。退款将使用您原交易所用的同一支付方式，除非与您另有明确约定；在任何情况下，您都不会因退款而被收取费用。
+
+DE: Muster-Widerrufsformular
+ZH: 撤销表格范本
+
+DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+ZH: （如您希望撤销合同，请填写本表格并寄回。）
+
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
+ZH: 致 UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart，电子邮件 verwaltung@umi-stuttgart.de：
+
+DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
+ZH: 本人/我们（*）特此撤销本人/我们（*）所订立的购买以下金额礼券的合同（礼券编号或金额）：
+
+DE: Bestellt am (*):
+ZH: 订购日期（*）：
+
+DE: Name des/der Verbraucher(s):
+ZH: 消费者姓名：
+
+DE: Anschrift des/der Verbraucher(s):
+ZH: 消费者地址：
+
+DE: Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+ZH: 消费者签名（仅限纸质通知）：
+
+DE: Datum:
+ZH: 日期：
+
+DE: (*) Unzutreffendes streichen.
+ZH: （*）请划去不适用项。
+
+DE: Verkäufer
+ZH: 卖方
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+ZH: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · 电话
+
+DE: › Kosten und Erstattung
+ZH: › 费用与报销
+
+DE: Was kostet eine Behandlung bei UMI Stuttgart?
+ZH: 在 UMI Stuttgart 治疗需要多少费用？
+
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
+ZH: 我们是私人诊所，按德国医师收费标准（GOÄ）计费。欢迎提前询问费用，我们会透明地告知。如您希望，可获得书面费用估算。
+
+DE: Vorgespräch buchen
+ZH: 预约初步咨询
+
+DE: 1 · Labor
+ZH: 1 · 实验室
+
+DE: UMI Laborprofile
+ZH: UMI 实验室套餐
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
+ZH: 可检测约 500 项实验室指标，咨询时也可选择其他指标。实验室费用按 GOÄ 计算，由实验室直接或经 UMI 收取。
+
+DE: Angebot
+ZH: 项目
+
+DE: Preis
+ZH: 价格
+
+DE: rund 35 Laborwerte, Grundlage für beide Linien
+ZH: 约 35 项实验室指标，两条业务线的基础
+
+DE: UMI Vitalprofil
+ZH: UMI Vital Profile
+
+DE: rund 50 Laborwerte, UMI Medizin
+ZH: 约 50 项实验室指标，UMI 医学
+
+DE: rund 45 Laborwerte, UMI Longevity
+ZH: 约 45 项实验室指标，UMI Longevity
+
+DE: UMI Zellprofil plus Schwermetalle
+ZH: UMI Cell Profile 加重金属
+
+DE: UMI Fokus Mikronährstoffe
+ZH: UMI Focus Micronutrients
+
+DE: Fokusprofil
+ZH: 专项套餐
+
+DE: UMI Fokus Energie
+ZH: UMI Focus Energy
+
+DE: UMI Fokus Stress
+ZH: UMI Focus Stress
+
+DE: UMI Fokus Darm
+ZH: UMI Focus Gut
+
+DE: UMI Fokus Umwelt
+ZH: UMI Focus Environment
+
+DE: ab {€}, je nach Fragestellung
+ZH: {€} 起，视具体问题而定
+
+DE: 2 · Check-ups
+ZH: 2 · 体检
+
+DE: UMI Check-ups
+ZH: UMI 体检
+
+DE: Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.
+ZH: 我们的 Compass 套餐：咨询、测量和实验室检测一次完成。实验室费用分别列在下方。
+
+DE: Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor
+ZH: 医生咨询、自主神经系统分析和结果解读，不含实验室
+
+DE: wie Start, mit UMI Kernprofil
+ZH: 同 Start，含 UMI Core Profile
+
+DE: wie Start, mit UMI Vitalprofil
+ZH: 同 Start，含 UMI Vital Profile
+
+DE: Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung
+ZH: 咨询、UMI Cell Profile、自主神经系统分析、超声、结果解读
+
+DE: wie Longevity Kompass, mit UMI Zellprofil Plus
+ZH: 同 Longevity Compass，含 UMI Cell Profile Plus
+
+DE: Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan
+ZH: 实验室检测微量营养素、检查正在服用的补充剂、书面方案
+
+DE: Ursachen von Energiemangel finden
+ZH: 寻找精力不足的原因
+
+DE: Umwelt-Kompass
+ZH: Environmental Compass
+
+DE: Umweltbelastung prüfen, Labor je nach Fragestellung
+ZH: 检查环境负荷，实验室检测视具体问题而定
+
+DE: ca. {€} zzgl. Labor
+ZH: 约 {€}，另加实验室费用
+
+DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
+ZH: （实验室 UMI Focus Environment {€} 起，视具体问题而定）
+
+DE: 3 · Infusionen
+ZH: 3 · 输液
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
+ZH: 每项价格均包含输液前的简短医生咨询。4 周内再次输同一种液约便宜 {€}，NAD+ 约便宜 {€}，因为咨询不再重复计费。首次 NAD+ 输液前有详细的知情告知咨询，已含在价格中。疗程费用为各次输液之和。
+
+DE: Winter
+ZH: Winter
+
+DE: Vitamin C 7,5 g, Zink, Lysin
+ZH: 维生素 C 7.5 克、锌、赖氨酸
+
+DE: Winter Plus
+ZH: Winter Plus
+
+DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren
+ZH: Eumetabol Immun：含维生素、微量元素和氨基酸的成品制剂
+
+DE: Myers-Infusion
+ZH: Myers 输液
+
+DE: Vitamin C, B-Vitamine, Folsäure
+ZH: 维生素 C、B 族维生素、叶酸
+
+DE: Recharge
+ZH: Recharge
+
+DE: Mikronährstoff-Rezeptur als Fertigpräparat
+ZH: 微量营养素配方成品制剂
+
+DE: Recharge Plus
+ZH: Recharge Plus
+
+DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
+ZH: 按诊所方案的扩展微量营养素配方
+
+DE: Recharge Premium
+ZH: Recharge Premium
+
+DE: Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen
+ZH: Eumetabol Fatigue：含微量营养素的成品制剂
+
+DE: Sport
+ZH: Sport
+
+DE: vier Aminosäuren
+ZH: 四种氨基酸
+
+DE: Sport Plus
+ZH: Sport Plus
+
+DE: L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.
+ZH: 左旋肉碱、谷胱甘肽、矿物质、维生素 C、B 族维生素等
+
+DE: Night Out
+ZH: Night Out
+
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
+ZH: 电解质、葡萄糖、镁 · 最好在晚间活动前
+
+DE: Longevity
+ZH: Longevity
+
+DE: Eumetabol Detox: Fertigpräparat mit Mikronährstoffen
+ZH: Eumetabol Detox：含微量营养素的成品制剂
+
+DE: Longevity Plus
+ZH: Longevity Plus
+
+DE: mit Spermidin
+ZH: 含亚精胺
+
+DE: Longevity Premium
+ZH: Longevity Premium
+
+DE: mit Polyphenolen aus der Olive (Oliphenolia)
+ZH: 含橄榄多酚（Oliphenolia）
+
+DE: Glow
+ZH: Glow
+
+DE: Rezeptur für Haut und Haar
+ZH: 皮肤和头发配方
+
+DE: Glow Plus
+ZH: Glow Plus
+
+DE: Rezeptur für Haut und Haar mit Spermidin
+ZH: 含亚精胺的皮肤和头发配方
+
+DE: Mito
+ZH: Mito
+
+DE: Mitochondrien-Rezeptur
+ZH: 线粒体配方
+
+DE: Mito Plus
+ZH: Mito Plus
+
+DE: Mitochondrien-Rezeptur mit Spermidin
+ZH: 含亚精胺的线粒体配方
+
+DE: NAD+
+ZH: NAD+
+
+DE: NAD+ 250 mg, langsam über etwa 3 Stunden
+ZH: NAD+ 250 毫克，缓慢输注约 3 小时
+
+DE: 4 · Therapien
+ZH: 4 · 疗法
+
+DE: Therapien
+ZH: 疗法
+
+DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
+ZH: 单次治疗和疗程。INUSpheresis® 的辅助输液已含在价格中。
+
+DE: INUSpherese, Aufklärungsgespräch
+ZH: INUSpheresis®，知情告知咨询
+
+DE: einmalig
+ZH: 一次性
+
+DE: INUSpherese, zwei Behandlungen
+ZH: INUSpheresis®，两次治疗
+
+DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
+ZH: 3 至 4 天内完成，含辅助输液
+
+DE: INUSpherese, Folgebehandlung
+ZH: INUSpheresis®，后续治疗
+
+DE: je Behandlung, mit Begleitinfusion
+ZH: 每次治疗，含辅助输液
+
+DE: H.E.L.P.-Apherese, Aufklärungsgespräch
+ZH: H.E.L.P. 血液分离，知情告知咨询
+
+DE: H.E.L.P.-Apherese, Sitzung
+ZH: H.E.L.P. 血液分离，每次
+
+DE: verfügbar ab Anfang 2027, je Sitzung
+ZH: 2027 年初起提供，每次
+
+DE: je Sitzung
+ZH: 每次
+
+DE: Oxyvenierung
+ZH: 静脉氧疗
+
+DE: Kur mit 12 Sitzungen
+ZH: 12 次疗程
+
+DE: Farblaser
+ZH: 彩色激光
+
+DE: Akupunktur
+ZH: 针灸
+
+DE: bei unserer Heilpraktikerin, je Sitzung
+ZH: 由我们的 Heilpraktikerin 提供，每次
+
+DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
+ZH: 植物疗法顾问咨询，30、45 或 60 分钟
+
+DE: 5 · Behandlungspakete
+ZH: 5 · 治疗套餐
+
+DE: Behandlungspakete
+ZH: 治疗套餐
+
+DE: Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.
+ZH: 诊断与治疗合为一个套餐。价格适用于整个套餐。
+
+DE: Darm-Balance
+ZH: Gut Balance
+
+DE: Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.
+ZH: 肠道菌群与黏膜：分析及辅助治疗。
+
+DE: (darin enthalten Labor UMI Fokus Darm ca. {€})
+ZH: （其中含实验室 UMI Focus Gut 约 {€}）
+
+DE: Stress-Neustart
+ZH: Stress Reset
+
+DE: Stress und Erschöpfung verstehen.
+ZH: 了解压力与疲惫。
+
+DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
+ZH: （其中含实验室 UMI Focus Stress 约 {€}）
+
+DE: UMI Neustart
+ZH: UMI Restart
+
+DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
+ZH: 含 UMI Vital Profile 的健康检查，加 Regeneration Programme。
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
+ZH: 3 至 4 天内两次治疗，前后均有辅助诊断。
+
+DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
+ZH: INUSpheresis® 套餐，另加一次全身热疗。
+
+DE: Mit einer zweiten Runde nach sechs Wochen.
+ZH: 六周后进行第二轮。
+
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
+ZH: 所有价格均为按德国医师收费标准（GOÄ）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ 服务。预防性服务通常不由私人医疗保险报销。
+
+DE: Kostenvoranschlag auf Wunsch
+ZH: 按需提供费用估算
+
+DE: Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.
+ZH: 治疗前欢迎询问预计费用。我们会透明告知。如需书面形式，例如提交给保险公司，我们可为您出具费用估算。
+
+DE: Hilfe beim Erstattungsantrag
+ZH: 协助报销申请
+
+DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
+ZH: 我们会为您的私人医疗保险或 Beihilfe 整理所需材料，并说明需提交哪些文件。
+
+DE: Gesetzlich versichert?
+ZH: 参加法定医疗保险？
+
+DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.
+ZH: 欢迎您作为自费患者就诊。我们会事先坦诚说明费用。
+
+DE: Was kostet eine Blutwäsche (Apherese)?
+ZH: 血液净化（血液分离）需要多少费用？
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+ZH: 按 GOÄ 计算的 INUSpheresis®：知情告知咨询约 {€}，3 至 4 天内两次治疗约 {€}，后续治疗每次约 {€}。如您希望，可事先获得费用估算。
+
+DE: Zahlt die private Krankenversicherung?
+ZH: 私人医疗保险会支付吗？
+
+DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+ZH: 这取决于您的保险条款和医学理由。因疾病进行的治疗，保险公司和 Beihilfe 常会报销一部分。预防和 Longevity 服务通常不报销。最好事先向您的保险公司咨询。如您希望，我们可为此出具费用估算。
+
+DE: Behandeln Sie gesetzlich Versicherte?
+ZH: 你们接诊法定医保患者吗？
+
+DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
+ZH: 接诊，作为自费患者。我们是私人诊所，不与法定医疗保险结算。
+
+DE: Warum steht „voraussichtlich“ vor den Preisen?
+ZH: 为什么价格前写着“预计”？
+
+DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
+ZH: 医疗服务必须按 GOÄ 计费。准确金额取决于实际提供的服务。我们的价格说明一个套餐通常的费用。
+
+DE: Gibt es Rabatte?
+ZH: 有折扣吗？
+
+DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
+ZH: 没有。医生不得对治疗打折。如您在 4 周内再次接受同一种输液，费用会略低，因为按 GOÄ 医生咨询不再重复计费。
+
+DE: › Über uns
+ZH: › 关于我们
+
+DE: Über UMI Stuttgart
+ZH: 关于 UMI Stuttgart
+
+DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
+ZH: Umweltmedizinisches Institut Stuttgart（斯图加特环境医学研究所），简称 UMI，自 2023 年起是位于斯图加特-法伊欣根的私人诊所。我们的理念：我们不仅询问您有哪些不适，也询问其可能的来源，例如环境、饮食、代谢或生活方式。
+
+DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
+ZH: 在 UMI Stuttgart 旗下，两个领域协同合作。
+
+DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region.
+ZH: 代表医生主导的诊断与治疗，重点包括内科、环境医学和再生疗法。其中包括我们的 INUSpheresis® 中心，这是该地区为数不多的中心之一。
+
+DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
+ZH: 面向健康并希望保持健康的人群，提供体检、输液和咨询。
+
+DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
+ZH: 我们由医生、注册护士和诊所管理组成的小团队会为您留出时间。我们通过详细的咨询、现代实验室诊断以及我们向您坦诚、清楚解释的方法开展工作。
+
+DE: Unsere Räume
+ZH: 我们的空间
+
+DE: Patientenwartezimmer in der Praxis
+ZH: 诊所内的患者候诊室
+
+DE: Das Team von UMI Stuttgart
+ZH: UMI Stuttgart 团队
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
+ZH: 医生、Heilpraktikerin 和在透析与血液分离方面拥有多年经验的注册护士。我们留出时间、倾听，并解释我们在做什么。
+
+DE: Namrata Kafle, Ärztin für Innere Medizin
+ZH: Namrata Kafle，内科医生
+
+DE: Ärztin für Innere Medizin
+ZH: 内科医生
+
+DE: Werdegang
+ZH: 履历
+
+DE: 2011 Bachelor Medizin, Bangladesch
+ZH: 2011 年 医学学士，孟加拉国
+
+DE: 2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal
+ZH: 2013 年 急诊与内科住院医生，加德满都，尼泊尔
+
+DE: 2017 Assistenzärztin, AMEOS Gruppe Halberstadt
+ZH: 2017 年 住院医生，AMEOS 集团 哈尔伯施塔特
+
+DE: 2019 Approbation in Deutschland
+ZH: 2019 年 获得德国行医执照
+
+DE: 2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen
+ZH: 2022 年 内科住院医生，RKH Bietigheim-Bissingen
+
+DE: 2023 Assistenzärztin, Filderklinik Stuttgart
+ZH: 2023 年 住院医生，Filderklinik Stuttgart
+
+DE: Naturheilkunde
+ZH: 自然疗法
+
+DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
+ZH: Aurelia Bürgler，Heilpraktikerin，放松治疗师
+
+DE: Heilpraktikerin, Entspannungstherapeutin
+ZH: Heilpraktikerin，放松治疗师
+
+DE: 2012 Entspannungstherapeutin, Stuttgart
+ZH: 2012 年 放松治疗师，斯图加特
+
+DE: 2015 Zulassung als Heilpraktikerin, Tübingen
+ZH: 2015 年 获得 Heilpraktikerin 资格，图宾根
+
+DE: seit 2015 eigene Praxis
+ZH: 2015 年起 自营诊所
+
+DE: 2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen
+ZH: 2023 年至 2026 年 Börner Lebenswerk 治疗师，图宾根
+
+DE: INUSpherese-Zentrum und Pflege
+ZH: INUSpheresis® 中心与护理
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+ZH: Michaela Gusic，INUSpheresis® 中心负责人，注册护士，肾脏病专业
+
+DE: Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+ZH: INUSpheresis® 中心负责人，注册护士，肾脏病专业
+
+DE: 1998 examinierte Krankenschwester
+ZH: 1998 年 注册护士
+
+DE: 1998 Dialyse, Klinikum Stuttgart
+ZH: 1998 年 透析，Klinikum Stuttgart
+
+DE: 2017 Leitung Dialysestation, Klinikum Stuttgart
+ZH: 2017 年 透析室负责人，Klinikum Stuttgart
+
+DE: seit 2021 zertifizierte Qualitätsmanagement-Beauftragte
+ZH: 2021 年起 认证质量管理专员
+
+DE: 1999 examinierte Kinderkrankenschwester
+ZH: 1999 年 注册儿科护士
+
+DE: 2001 Kinderchirurgie, Schwäbisch Hall
+ZH: 2001 年 小儿外科，施韦比施哈尔
+
+DE: 2004 Kinderdialyse, Universitätsklinikum Tübingen
+ZH: 2004 年 儿童透析，图宾根大学医院
+
+DE: 2019 Hausarztpraxis Herrenberg
+ZH: 2019 年 家庭医生诊所，黑伦贝格
+
+DE: 2025 Ausbildung Heilpflanzenkunde und Phytotherapie
+ZH: 2025 年 药用植物学与植物疗法培训
+
+DE: Verwaltung
+ZH: 行政
+
+DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
+ZH: Bini Göller，诊所管理，企业管理学位（Dipl.-Betriebswirtin FH）
+
+DE: Bini Göller
+ZH: Bini Göller
+
+DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
+ZH: 诊所管理，企业管理学位（Dipl.-Betriebswirtin FH）
+
+DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
+ZH: 2003 年 企业管理学位（FH），罗伊特林根
+
+DE: Vertrieb und Controlling bei Bosch und der Daimler AG
+ZH: 在 Bosch 和 Daimler AG 从事销售与财务管控
+
+DE: 2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart
+ZH: 2018 年 秘书处负责人，DPG 斯图加特精神分析研究所
+
+DE: Was Patientinnen und Patienten über uns sagen,
+ZH: 患者对我们的评价，
+
+DE: lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.
+ZH: 请在我们的 Google 评价中查看。评价来自 Google 用户，我们无法影响其内容。
+
+DE: Bewertungen auf Google
+ZH: Google 上的评价
+
+DE: Wir suchen Verstärkung
+ZH: 我们正在招聘
+
+DE: für Pflege und Ärzteteam.
+ZH: 护理及医生团队成员。
+
+DE: Zu den Stellen
+ZH: 查看职位
+
+DE: Über uns
+ZH: 关于我们
+
+DE: › Unsere Räume
+ZH: › 我们的空间
+
+DE: Ruhige Räume für Gespräch und Behandlung
+ZH: 安静的咨询与治疗空间
+
+DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
+ZH: 我们位于斯图加特-法伊欣根的诊所设有专门用于咨询、输液、热疗和血液分离的房间。以下是初步印象。
+
+DE: Empfang
+ZH: 前台
+
+DE: Patientenwartezimmer mit Stühlen und Tisch
+ZH: 配有椅子和桌子的患者候诊室
+
+DE: Patientenwartezimmer
+ZH: 患者候诊室
+
+DE: Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze
+ZH: 明亮的诊室，配有办公桌、访客椅和绿植
+
+DE: Sprechzimmer
+ZH: 诊室
+
+DE: Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege
+ZH: 配有办公桌、书架和检查床的诊室
+
+DE: Heller Flur mit Bildern und Sitzgelegenheiten
+ZH: 挂有画作并设有座位的明亮走廊
+
+DE: Flur
+ZH: 走廊
+
+DE: Behandlungsraum mit Apherese-Geräten und Liegen
+ZH: 配有血液分离设备和治疗床的治疗室
+
+DE: Apherese-Raum
+ZH: 血液分离室
+
+DE: Liege für die Ganzkörperhyperthermie
+ZH: 全身热疗床
+
+DE: Hyperthermie
+ZH: 热疗
+
+DE: › Karriere
+ZH: › 职业机会
+
+DE: Karriere
+ZH: 职业机会
+
+DE: Werden Sie Teil unseres Teams
+ZH: 加入我们的团队
+
+DE: Gestalten Sie mit uns Medizin, die den Menschen in den Mittelpunkt stellt. Ein kleines Team, eine besondere Therapie und Zeit für Patientinnen und Patienten.
+ZH: 与我们一起打造以人为本的医学。小团队、特色疗法，以及为患者留出的时间。
+
+DE: Jetzt bewerben
+ZH: 立即申请
+
+DE: Voll- oder Teilzeit
+ZH: 全职或兼职
+
+DE: Dialyse- oder Apheresefachkraft (m/w/d)
+ZH: 透析或血液分离专业护理人员（男/女/多元）
+
+DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
+ZH: 您负责 INUSpheresis® 和 H.E.L.P. 血液分离患者的护理。您受过护理专业培训，最好有透析经验。我们提供规律的工作时间，无传统医院轮班。
+
+DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
+ZH: 对环境医学和整体医学感兴趣的医生（男/女/多元）
+
+DE: Sie haben eine Approbation und möchten Patientinnen und Patienten gründlich und mit Zeit betreuen. Wir behandeln Privatversicherte und Selbstzahler.
+ZH: 您拥有行医执照，希望细致、从容地照护患者。我们接诊私人保险患者和自费患者。
+
+DE: angestellt oder auf Honorarbasis
+ZH: 正式雇用或按酬劳合作
+
+DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
+ZH: 作为固定代班的住院医生或专科医生（男/女/多元）
+
+DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
+ZH: 在我们斯图加特-法伊欣根的诊所于休假、进修和病假期间代班。包含 INUSpheresis® 培训。
+
+DE: auf Honorarbasis
+ZH: 按酬劳合作
+
+DE: Ärztin oder Arzt im Ruhestand als regelmäßige Vertretung (m/w/d)
+ZH: 作为固定代班的退休医生（男/女/多元）
+
+DE: Wie oben, für erfahrene Kolleginnen und Kollegen, die weiter in einem kleinen Team arbeiten möchten.
+ZH: 同上，面向希望继续在小团队中工作的资深同行。
+
+DE: Bewerbungen bitte per E-Mail an
+ZH: 请将申请材料通过电子邮件发送至
+
+DE: Behandlungsraum für die INUSpherese
+ZH: INUSpheresis® 治疗室
+
+DE: › Studien
+ZH: › 研究
+
+DE: Forschung · Apherese
+ZH: 研究 · 血液分离
+
+DE: Was Studien zeigen
+ZH: 研究显示了什么
+
+DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
+ZH: 大多数关于 INUSpheresis® 及相关血液分离方法的研究比较的是治疗前后的数值。我们按测量指标进行了整理，并在每项研究旁注明其局限。某种方法是否适合您，由我们的医生在个人咨询中判断。
+
+DE: Umweltstoffe: PFAS und Mikroplastik
+ZH: 环境物质：PFAS 和微塑料
+
+DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
+ZH: 与血液中蛋白质和脂肪结合的环境物质能否通过血液分离方法减少，近年来一直在研究中。
+
+DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
+ZH: Bornstein SR 等 · Brain Health 2026 · TU Dresden
+
+DE: Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)
+ZH: 34 人的实验性研究，每人两次双重过滤（INUSpheresis®）
+
+DE: Ergebnis:
+ZH: 结果：
+
+DE: PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.
+ZH: 两次治疗后血液中 PFAS 降低最多 25%（14 人亚组）。4 人的聚乙烯颗粒测得较低。
+
+DE: Grenzen:
+ZH: 局限：
+
+DE: Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.
+ZH: 亚组较小，无对照组。作者与该方法联系密切。
+
+DE: Zur Studie
+ZH: 查看研究
+
+DE: Liu WS u. a. · Bioengineering 2023 · Taiwan
+ZH: Liu WS 等 · Bioengineering 2023 · 台湾
+
+DE: Vorher-nachher-Studie zur Doppelfiltration (DFPP)
+ZH: 双重过滤（DFPP）前后对照研究
+
+DE: Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.
+ZH: 双重过滤后，常见的 PFAS 物质 PFOS 和血液炎症指标均较低。
+
+DE: Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.
+ZH: 无对照组。与 INUSpheresis® 生产商无关。
+
+DE: Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne
+ZH: Gasiorowski R 等 · JAMA Network Open 2022 · 墨尔本
+
+DE: Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate
+ZH: 对 285 名消防员进行的为期 12 个月的随机研究
+
+DE: Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.
+ZH: 每六周定期献血浆使血液中 PFAS 水平降低约 30%，明显多于对照组。
+
+DE: Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.
+ZH: 方法不同（献血浆），但表明 PFAS 可以通过血浆减少。
+
+DE: Journal of Clinical Apheresis 2025
+ZH: Journal of Clinical Apheresis 2025
+
+DE: Fallserie zur Doppelfiltration
+ZH: 双重过滤病例系列
+
+DE: Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.
+ZH: 在过滤器（洗脱液）中发现了重金属、挥发性有机物和其他环境物质。含量差异很大。
+
+DE: Kleine Fallzahl.
+ZH: 病例数较少。
+
+DE: Scholkmann F, Gatti AM · Compounds 2022
+ZH: Scholkmann F, Gatti AM · Compounds 2022
+
+DE: Fallbericht, eine Person
+ZH: 病例报告，一人
+
+DE: Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.
+ZH: 用电子显微镜在一次双重过滤的洗脱液中检测到微米和纳米颗粒。
+
+DE: Einzelfall, keine Aussage über die Menge im Körper.
+ZH: 单一病例，不能说明体内含量。
+
+DE: ClinicalTrials.gov NCT07658443 · laufend
+ZH: ClinicalTrials.gov NCT07658443 · 进行中
+
+DE: Registrierte Studie zur Doppelfiltration (DFPP)
+ZH: 双重过滤（DFPP）注册研究
+
+DE: Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.
+ZH: 研究双重过滤是否能减少血液中的微塑料和 PFAS。
+
+DE: Ergebnisse liegen noch nicht vor.
+ZH: 尚无结果。
+
+DE: Entzündungswerte und Gerinnungseiweiße
+ZH: 炎症指标和凝血蛋白
+
+DE: Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.
+ZH: CRP 等炎症指标和纤维蛋白原等凝血蛋白是大分子，因此会被过滤器截留。
+
+DE: CRP und Fibrinogen waren nach den Behandlungen niedriger.
+ZH: 治疗后 CRP 和纤维蛋白原较低。
+
+DE: Ohne Kontrollgruppe, Messung kurz nach der Behandlung.
+ZH: 无对照组，在治疗后不久测量。
+
+DE: Studie 2025 · retrospektive Auswertung
+ZH: 2025 年研究 · 回顾性分析
+
+DE: Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten
+ZH: 双重过滤（DFPP），分析现有治疗数据
+
+DE: Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.
+ZH: 由血常规计算的炎症指数在双重过滤后较低。
+
+DE: Rückblickende Auswertung, ohne Kontrollgruppe.
+ZH: 回顾性分析，无对照组。
+
+DE: Blutfette und Lipoprotein(a)
+ZH: 血脂和脂蛋白(a)
+
+DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
+ZH: 针对 Lp(a) 显著升高的脂蛋白分离是血液分离研究最充分的应用领域。
+
+DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
+ZH: 每次治疗后 LDL 胆固醇和 Lp(a) 均较低。
+
+DE: Ohne Kontrollgruppe.
+ZH: 无对照组。
+
+DE: Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+ZH: Klingel R 等（Pro(a)LiFe）· Clinical Research in Cardiology 2017
+
+DE: Langzeitbeobachtung mit 170 Personen über fünf Jahre
+ZH: 对 170 人进行的五年长期观察
+
+DE: Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.
+ZH: 脂蛋白分离每次使 Lp(a) 降低约三分之二。严重心血管事件从每年 0.41 次降至 0.06 次。
+
+DE: Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.
+ZH: 无对照组的前后对比，采用脂蛋白分离而非 INUSpheresis®。
+
+DE: Yin X u. a. · Thieme 2022
+ZH: Yin X 等 · Thieme 2022
+
+DE: Fachartikel zur Präzisionsmedizin in der Apherese
+ZH: 关于血液分离中精准医学的专业文章
+
+DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
+ZH: 介绍在治疗性血液分离中可测量并有针对性降低的血脂和代谢指标。
+
+DE: Übersicht, keine eigene Behandlungsstudie.
+ZH: 综述，非自身治疗研究。
+
+DE: Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023
+ZH: Connelly-Smith L 等 · Journal of Clinical Apheresis 2023
+
+DE: Leitlinie der American Society for Apheresis (ASFA)
+ZH: 美国血液分离学会（ASFA）指南
+
+DE: Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.
+ZH: 对每种血液分离方法和应用领域的证据质量进行评估。
+
+DE: Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.
+ZH: 指南，主要评估 INUSpheresis® 以外的血液分离方法。
+
+DE: Biologisches Altern: aktuelle Forschung
+ZH: 生物衰老：最新研究
+
+DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
+ZH: 血液分离方法是否会影响与衰老相关的指标，是一个新兴研究领域。不能据此作出任何承诺。
+
+DE: Buck Institute u. a. · Aging Cell 2025 · USA
+ZH: Buck Institute 等 · Aging Cell 2025 · 美国
+
+DE: Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende
+ZH: 设对照组的随机盲法研究，42 名参与者
+
+DE: Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.
+ZH: 血浆置换后，多项生物年龄的表观遗传测量平均值低于此前。
+
+DE: Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.
+ZH: 方法不同（以白蛋白置换血浆）。是否能改善健康尚不清楚。
+
+DE: Studie 2025 · TU Dresden
+ZH: 2025 年研究 · TU Dresden
+
+DE: Vorher-nachher-Studie mit 12 Personen nach INUSpherese®
+ZH: 12 人在 INUSpheresis® 后的前后对照研究
+
+DE: Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.
+ZH: 某些与衰老相关的蛋白质在治疗后发生了变化。
+
+DE: Sehr kleine Gruppe, ohne Kontrollgruppe.
+ZH: 样本很小，无对照组。
+
+DE: Hintergrund: Wie Mikroplastik in den Körper gelangt
+ZH: 背景：微塑料如何进入人体
+
+DE: Qian N u. a. · PNAS 2024:
+ZH: Qian N 等 · PNAS 2024：
+
+DE: In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.
+ZH: 瓶装水中每升发现超过 100,000 个塑料颗粒，其中大多数为纳米塑料。
+
+DE: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+ZH: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022：
+
+DE: Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.
+ZH: 综述微塑料如何从水体经食物进入人体，以及由此引发的健康问题。
+
+DE: Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.
+ZH: 检索截至：2026 年 12 月。链接指向专业期刊、PubMed 或研究注册库中的原始文献。本页面不能替代医生咨询。
+
+DE: Fragen zur Studienlage?
+ZH: 对研究现状有疑问？
+
+DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
+ZH: 欢迎在 INUSpheresis® 知情告知咨询中与我们讨论。
+
+DE: Zur INUSpherese®
+ZH: 前往 INUSpheresis®
+
+DE: › UMI Medizin
+ZH: › UMI 医学
+
+DE: Ursachen finden.
+ZH: 寻找病因。
+
+DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+ZH: 面向长期不适、寻求全面检查以及斯图加特罕见疗法的人群。我们将常规医学诊断与环境医学、血液分离和自然疗法相结合。
+
+DE: Ärztliches Gespräch am Schreibtisch
+ZH: 医生在办公桌前问诊
+
+DE: Schwerpunkte
+ZH: 重点领域
+
+DE: Wo fangen wir an?
+ZH: 我们从哪里开始？
+
+DE: In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.
+ZH: 在每个重点领域，治疗都从详细的首诊开始。随后进行诊断并制定方案。我们随时告知费用，如您希望，可提供费用估算。
+
+DE: Schwerpunkt
+ZH: 重点领域
+
+DE: Ganzheitliche Medizin
+ZH: 整体医学
+
+DE: Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.
+ZH: 适合不知道该去哪里就诊的人。我们了解您的完整经历，寻找其中的关联。
+
+DE: Innere Medizin
+ZH: 内科
+
+DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
+ZH: 通过实验室、心电图和超声检查。也可作为预防性检查。
+
+DE: Erschöpfung und Energie
+ZH: 疲惫与精力
+
+DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
+ZH: 总是疲惫，但各项指标正常？我们会更仔细地查看。
+
+DE: Beschwerden nach Infektionen
+ZH: 感染后的不适
+
+DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
+ZH: 当感染或接种疫苗后不适持续存在。全面检查与陪伴。
+
+DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
+ZH: 重金属、溶剂、PFAS：我们询问您的生活环境并进行针对性检测。
+
+DE: Darm und Verdauung
+ZH: 肠道与消化
+
+DE: Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.
+ZH: 腹胀、不耐受、肚子总不安宁？通过微生物组分析制定方案。
+
+DE: Klare Abläufe, voraussichtliche Kosten vorab
+ZH: 流程清晰，预计费用提前告知
+
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
+ZH: 为了便于了解，我们也以套餐形式提供诊断和疗法。当然，在与我们的医生协商后，您随时也可以单独接受所有检查和治疗。
+
+DE: Paket
+ZH: 套餐
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+ZH: 3 至 4 天内两次治疗，前后进行测量并配合辅助输液。另加一次性知情告知咨询，约 {€}。
+
+DE: Zum Paket →
+ZH: 查看套餐 →
+
+DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
+ZH: 针对长期疲惫的全面检查，含结果解读和治疗方案。
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
+ZH: 全身热疗、静脉氧疗或彩色激光，按固定流程作为疗程进行。
+
+DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
+ZH: 所有价格均为按 GOÄ 的约数，金额以实际范围为准。实验室费用单独列出。
+
+DE: Was wir in der Praxis anbieten
+ZH: 我们在诊所提供的服务
+
+DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
+ZH: 哪种疗法适合您，我们在首诊和诊断后共同决定。
+
+DE: Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.
+ZH: 在体外过滤血浆，并进行洗脱液分析。斯图加特地区唯一的提供者。
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung.
+ZH: 超适应症（off-label）使用，仅在医生评估后进行。
+
+DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
+ZH: 在医生监护下对身体进行受控加温。
+
+DE: Infusionstherapie
+ZH: 输液治疗
+
+DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
+ZH: 遵医嘱，根据您的检查结果调整。
+
+DE: Oxyvenierung nach Regelsberger
+ZH: Regelsberger 静脉氧疗
+
+DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
+ZH: 通过静脉输入少量氧气，作为疗程。
+
+DE: Intravasale Farblasertherapie
+ZH: 血管内彩色激光疗法
+
+DE: Licht über eine feine Faser in der Vene, als Kur.
+ZH: 通过静脉内的细光纤导入光线，作为疗程。
+
+DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
+ZH: 用极细的针进行耳针，例如作为疼痛的辅助治疗。通常几乎没有感觉，怕针的人也适合。每次 {€}，由我们的 Heilpraktikerin 提供。
+
+DE: Neuraltherapie
+ZH: 神经疗法
+
+DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
+ZH: 使用局部麻醉剂进行针对性注射，由我们的 Heilpraktikerin 提供。
+
+DE: Labordiagnostik
+ZH: 实验室诊断
+
+DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.
+ZH: 约 500 项实验室指标：免疫状态、炎症、微生物组、微量营养素、环境物质等。
+
+DE: Bei unserer Heilpraktikerin
+ZH: 由我们的 Heilpraktikerin 提供
+
+DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
+ZH: Aurelia Bürgler 以自然疗法陪伴您，也可作为医生治疗的补充。主题：
+
+DE: Akupunktur und Schmerzbegleitung
+ZH: 针灸与疼痛陪伴
+
+DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
+ZH: 长期与疼痛相伴的人往往多年服用止痛药。Aurelia Bürgler 辅助使用极细针进行耳针，并根据不适结合脉动按摩。同时也值得关注病因，因为疼痛是一种信号。例如在神经痛或偏头痛中，微量营养素缺乏可能起作用，这可通过
+
+DE: Blutuntersuchung
+ZH: 血液检查
+
+DE: zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.
+ZH: 发现。请仅在与您的医生商量后调整药物。
+
+DE: Akupunktur: {€} je Sitzung.
+ZH: 针灸：每次 {€}。
+
+DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
+ZH: Huneke 神经疗法是将局部麻醉剂有针对性地注射到受影响部位，目的是通过植物神经系统使受刺激的结构平静下来。该方法将自然疗法思维与常规医学技术相结合，通常疼痛很轻。
+
+DE: Segmenttherapie:
+ZH: 节段疗法：
+
+DE: kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.
+ZH: 在不适所在的身体部位进行小剂量注射或浸润。
+
+DE: Störfeldtherapie:
+ZH: 干扰灶疗法：
+
+DE: kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.
+ZH: 在节段疗法无效时考虑，例如在疤痕处。
+
+DE: Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.
+ZH: 常见应用领域包括疼痛性肌肉硬结、受刺激的韧带、肌腱和肌肉附着点、背痛和关节痛以及疤痕。神经疗法是否适合您，我们会在咨询中说明。
+
+DE: Stress und Entspannung
+ZH: 压力与放松
+
+DE: Frauengesundheit
+ZH: 女性健康
+
+DE: Kindergesundheit
+ZH: 儿童健康
+
+DE: Naturheilkunde und ganzheitliche Begleitung
+ZH: 自然疗法与整体陪伴
+
+DE: Begleitung bei anhaltender Erschöpfung
+ZH: 长期疲惫的陪伴
+
+DE: Bei Interesse melden Sie sich bitte telefonisch.
+ZH: 如有兴趣，请致电联系我们。
+
+DE: Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.
+ZH: UMI 中的“U”（Umwelt，环境）：我们询问居住、工作和日常生活情况，并在有意义时检测体内的环境物质，如重金属、农药或特定 PFAS。
+
+DE: Für Angehörige
+ZH: 致家属
+
+DE: Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im
+ZH: 您在为母亲、父亲或伴侣寻求帮助？在
+
+DE: klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.
+ZH: 中，我们会解答您的问题，包括负担、流程和交通。您也可以为他人预约。
+
+DE: Noch unsicher?
+ZH: 仍有疑虑？
+
+DE: Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.
+ZH: 在初步咨询中，我们会确认能否帮助您。居住在巴登-符腾堡州以外的人也可通过电话或视频进行。
+
+DE: › Kinder
+ZH: › 儿童
+
+DE: UMI Medizin · bei unserer Heilpraktikerin
+ZH: UMI 医学 · 由我们的 Heilpraktikerin 提供
+
+DE: Kinder sind keine kleinen Erwachsenen.
+ZH: 孩子不是小大人。
+
+DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
+ZH: 更高、更快、更远：如今连孩子也被屏幕、成绩压力和满满的日程包围。孩子的心灵常常没有足够的时间按照自己的节奏成长。我们的 Heilpraktikerin Aurelia Bürgler 以自然疗法温和、耐心地陪伴孩子和家长。
+
+DE: Zwei Kinder liegen entspannt im Gras
+ZH: 两个孩子放松地躺在草地上
+
+DE: Wir besprechen mit Ihnen, wie wir Ihr Kind begleiten können.
+ZH: 我们会与您讨论如何陪伴您的孩子。
+
+DE: Wann Eltern zu uns kommen
+ZH: 家长何时来找我们
+
+DE: Elektronische Medien, Druck in der Schule, Veränderungen in der Familie, zu wenig Bewegung oder unausgewogenes Essen: Vieles davon spüren Kinder, auch wenn sie es nicht sagen können. Eltern kommen zu uns, wenn ihr Kind zum Beispiel
+ZH: 电子媒体、学业压力、家庭变化、缺乏运动或饮食不均衡：孩子会感受到其中许多，即使他们说不出来。家长来找我们，例如当孩子
+
+DE: schlecht ein- oder durchschläft
+ZH: 入睡困难或夜间易醒
+
+DE: ängstlich oder unruhig ist
+ZH: 焦虑或不安
+
+DE: sich schwer konzentrieren kann
+ZH: 难以集中注意力
+
+DE: oft Bauchweh oder Verdauungsprobleme hat
+ZH: 经常肚子痛或有消化问题
+
+DE: zu Hautausschlägen neigt
+ZH: 容易出皮疹
+
+DE: sich häufig Infekte einfängt
+ZH: 经常感染
+
+DE: über Kopfschmerzen klagt
+ZH: 抱怨头痛
+
+DE: Bitte lassen Sie solche Beschwerden zuerst kinderärztlich abklären. Wir begleiten ergänzend.
+ZH: 请先让儿科医生检查此类不适。我们提供补充性的陪伴。
+
+DE: Wie wir begleiten
+ZH: 我们如何陪伴
+
+DE: mit Ihnen und Ihrem Kind, in Ruhe und auf Augenhöhe.
+ZH: 与您和您的孩子一起，从容且平等地交流。
+
+DE: Gemeinsamer Plan
+ZH: 共同方案
+
+DE: passend zum Alter, zum Alltag und zu dem, was Ihr Kind mag.
+ZH: 符合孩子的年龄、日常生活和喜好。
+
+DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu Hause machen kann.
+ZH: 采用温和的自然疗法和孩子在家也能做的练习。
+
+DE: Naturheilkunde für Kinder
+ZH: 儿童自然疗法
+
+DE: Womit wir arbeiten
+ZH: 我们使用的方法
+
+DE: Homöopathie
+ZH: 顺势疗法
+
+DE: Ausgewählt nach einem ausführlichen Gespräch über Ihr Kind.
+ZH: 在详细了解您的孩子后选择。
+
+DE: Bachblüten
+ZH: 巴赫花疗法
+
+DE: Als sanfte Begleitung in Phasen, die für Ihr Kind gerade schwer sind.
+ZH: 在孩子正经历困难的阶段，作为温和的陪伴。
+
+DE: Darm
+ZH: 肠道
+
+DE: Darmaufbau
+ZH: 肠道菌群重建
+
+DE: Zum Beispiel nach einer Antibiotikatherapie, mit Ernährungstipps für den Familienalltag.
+ZH: 例如在抗生素治疗后，并提供适合家庭日常的饮食建议。
+
+DE: Mitmachen
+ZH: 参与
+
+DE: Fingerübungen und Fantasiereisen
+ZH: 手指练习和想象之旅
+
+DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mit.
+ZH: 深受孩子喜爱：让他们主动参与到陪伴中。
+
+DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
+ZH: 顺势疗法和巴赫花疗法在常规医学意义上没有科学的疗效证据。我们将其作为补充使用，并坦诚告诉您它们能做什么、不能做什么。
+
+DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
+ZH: “作为治疗师和母亲，我看到孩子们多么乐意参与温和的方法。孩子是敏感的。他们应该得到所有的时间和所有的爱，尤其是在这个快节奏的世界里。”
+
+DE: Ersetzt das den Besuch beim Kinderarzt?
+ZH: 这能代替看儿科医生吗？
+
+DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
+ZH: 不能。如有急性、严重或不明原因的不适，请先带孩子看儿科医生。自然疗法陪伴是一项补充服务，需与医疗治疗协调。
+
+DE: Ab welchem Alter kann ich mein Kind bringen?
+ZH: 孩子多大可以带来？
+
+DE: Wir begleiten Kinder jeden Alters. Bei jüngeren Kindern ist ein Elternteil immer dabei, bei Jugendlichen besprechen wir gemeinsam, wie es für alle passt.
+ZH: 我们陪伴各个年龄段的孩子。年幼的孩子总有一位家长陪同，青少年则一起商量怎样对大家都合适。
+
+DE: Wie läuft der erste Termin ab?
+ZH: 第一次就诊是怎样的？
+
+DE: Wir nehmen uns Zeit für das Gespräch mit Ihnen und Ihrem Kind: Was beschäftigt es, wie schläft und isst es, was ist in letzter Zeit passiert? Danach besprechen wir, welche Begleitung infrage kommt.
+ZH: 我们会留出时间与您和孩子交谈：孩子在想什么、睡眠和饮食如何、最近发生了什么？之后我们讨论适合的陪伴方式。
+
+DE: Wer bezahlt das?
+ZH: 费用由谁承担？
+
+DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
+ZH: Heilpraktikerin 的服务按 Heilpraktiker 收费目录（GebüH）计费，属于自费项目。部分私人补充保险会报销一部分。费用会事先告知。
+
+DE: › Ganzheitliche Medizin
+ZH: › 整体医学
+
+DE: Ganzheitliche Medizin in Stuttgart
+ZH: 斯图加特的整体医学
+
+DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
+ZH: 许多不适无法简单归类。在整体医学领域，我们会为您的完整经历留出时间，并将常规医学诊断与自然疗法相结合。
+
+DE: Ärztin fühlt den Puls am Handgelenk
+ZH: 医生在手腕处把脉
+
+DE: Sie haben mehrere Beschwerden und bisher keine Erklärung gefunden
+ZH: 您有多种不适，至今未找到解释
+
+DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
+ZH: 您希望医生能倾听并寻找关联
+
+DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
+ZH: 您希望结合常规医学与自然疗法
+
+DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
+ZH: 您不确定哪个重点领域适合自己
+
+DE: Erstgespräch
+ZH: 首诊
+
+DE: Ausführliche Anamnese und körperliche Untersuchung, etwa 45 bis 60 Minuten.
+ZH: 详细病史和体格检查，约 45 至 60 分钟。
+
+DE: Gezielte Laboruntersuchungen und Messungen, je nach Fragestellung.
+ZH: 根据具体问题进行有针对性的实验室检查和测量。
+
+DE: Wir erklären die Ergebnisse und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+ZH: 我们解释结果并提出方案，如您希望，附费用估算。
+
+DE: Therapie und Folgetermine, mit festen Ansprechpartnerinnen.
+ZH: 治疗和复诊，有固定的联系人。
+
+DE: Weiter
+ZH: 进一步了解
+
+DE: Welche Laborbausteine wir einsetzen und wofür.
+ZH: 我们使用哪些实验室项目，以及用途。
+
+DE: Zur Diagnostik →
+ZH: 前往诊断 →
+
+DE: Was ist der Unterschied zur Inneren Medizin?
+ZH: 与内科有什么区别？
+
+DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
+ZH: 内科针对性地检查器官和代谢。整体医学是更广的切入点，会考虑生活状况、环境和自然疗法。
+
+DE: Bringe ich Vorbefunde mit?
+ZH: 需要带以往的检查结果吗？
+
+DE: Ja, bitte. Arztbriefe, Laborwerte und eine Liste Ihrer Medikamente helfen uns, nichts doppelt zu machen.
+ZH: 需要，请带上。医生报告、实验室数值和用药清单能帮助我们避免重复检查。
+
+DE: Wie lange dauert das Erstgespräch?
+ZH: 首诊需要多长时间？
+
+DE: In der Regel 45 bis 60 Minuten.
+ZH: 通常 45 至 60 分钟。
+
+DE: › Umweltmedizin
+ZH: › 环境医学
+
+DE: Umweltmedizin in Stuttgart
+ZH: 斯图加特的环境医学
+
+DE: Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.
+ZH: 来自环境的物质，例如金属、农药或增塑剂，可能给身体带来负担。在 UMI，这个问题是我们寻找病因的固定部分：我们会查看此类负荷是否可能与您的不适有关，并在血液、尿液或洗脱液中进行针对性检测。UMI 中的“U”正代表这一点。
+
+DE: Einzelner Baum im Morgenlicht
+ZH: 晨光中的一棵树
+
+DE: Wichtig:
+ZH: 重要：
+
+DE: Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.
+ZH: 我们检查的是人，而不是住所。现场测量室内空气、霉菌或建材属于建筑生物学，不在我们的服务范围内。如有必要，我们会告诉您。
+
+DE: Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte
+ZH: 您有长期不适，想知道是否与生活环境有关
+
+DE: Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt
+ZH: 您在工作或生活中接触过金属、溶剂或农药
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere
+ZH: 您对香料、化学品或挥发物比别人更敏感
+
+DE: Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen
+ZH: 您想知道血液、尿液或洗脱液中能否测出环境物质，以及哪些
+
+DE: Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen.
+ZH: 详细的环境医学病史：住所、工作场所、爱好、饮食、牙科材料、既往接触。
+
+DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie.
+ZH: 针对性检测，例如血液、尿液或洗脱液中的重金属、农药和特定 PFAS，以及氧化应激和细胞能量。
+
+DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
+ZH: 我们解读数值，并坦诚告诉您其意义与局限。
+
+DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
+ZH: 识别并减少日常负荷，辅助营养治疗，如合适可采用其他方法。如您希望，附费用估算。
+
+DE: Woher Belastungen kommen können
+ZH: 负荷可能来自哪里
+
+DE: Was wir im Gespräch erfragen
+ZH: 我们在咨询中询问什么
+
+DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
+ZH: 在首诊中，我们会询问您可能接触过哪些物质。这有助于我们决定哪些实验室指标有意义。
+
+DE: Wohnung
+ZH: 住所
+
+DE: Zuhause
+ZH: 家中
+
+DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
+ZH: 可能来源的线索，例如装修、木材防护剂或潮湿。这些信息会用于选择实验室指标。
+
+DE: Beruf
+ZH: 职业
+
+DE: Arbeitsplatz
+ZH: 工作场所
+
+DE: Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.
+ZH: 金属、溶剂、农药或粉尘，包括以前的工作。
+
+DE: Alltag
+ZH: 日常
+
+DE: Produkte
+ZH: 产品
+
+DE: Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.
+ZH: 涂层锅具、包装、纺织品和化妆品，例如含 PFAS 的产品。
+
+DE: Ernährung
+ZH: 饮食
+
+DE: Wasser und Nahrung
+ZH: 水和食物
+
+DE: Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.
+ZH: 食品、鱼类、饮用水和旧管道中的残留物。
+
+DE: Was wir messen können
+ZH: 我们可以检测什么
+
+DE: Je nach Fragestellung in Blut, Urin oder Eluat.
+ZH: 根据具体问题在血液、尿液或洗脱液中检测。
+
+DE: Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen
+ZH: 重金属，例如铝、铅、镉、汞、砷
+
+DE: Pestizide und ausgewählte PFAS
+ZH: 农药和特定 PFAS
+
+DE: Oxidativer Stress, Glutathion, Q10
+ZH: 氧化应激、谷胱甘肽、Q10
+
+DE: Zellenergie und Mitochondrienfunktion
+ZH: 细胞能量和线粒体功能
+
+DE: Entzündungs- und Immunstatus
+ZH: 炎症和免疫状态
+
+DE: Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht
+ZH: 身体应对负荷所需的微量营养素
+
+DE: Belastungsquellen im Alltag erkennen und verringern
+ZH: 识别并减少日常负荷来源
+
+DE: Orthomolekulare und funktionelle Nährstofftherapie
+ZH: 正分子与功能性营养治疗
+
+DE: Ernährung, Darm und Lebensstil
+ZH: 饮食、肠道与生活方式
+
+DE: Wenn es passt: Ganzkörperhyperthermie oder
+ZH: 如合适：全身热疗或
+
+DE: , jeweils nach ärztlicher Prüfung
+ZH: ，均需医生评估
+
+DE: Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.
+ZH: 我们不承诺“排毒”。我们检测、解读，并共同规划有意义的措施。
+
+DE: UMI Fokusprofil
+ZH: UMI 专项套餐
+
+DE: Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.
+ZH: 环境物质负荷，根据您的问题针对性检测。
+
+DE: Werte im Detail
+ZH: 指标详情
+
+DE: Schwermetalle in Vollblut oder Urin
+ZH: 全血或尿液中的重金属
+
+DE: Schimmel
+ZH: 霉菌
+
+DE: Mikroplastik
+ZH: 微塑料
+
+DE: Umfang je nach Fragestellung
+ZH: 范围视具体问题而定
+
+DE: Enthalten in:
+ZH: 包含于：
+
+DE: Paket zur Umweltmedizin
+ZH: 环境医学套餐
+
+DE: Umweltbelastung prüfen: Welchen Stoffen bin ich ausgesetzt?
+ZH: 检查环境负荷：我接触了哪些物质？
+
+DE: Ärztliches Gespräch
+ZH: 医生咨询
+
+DE: Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik
+ZH: 针对重金属、霉菌或微塑料等环境负荷的实验室诊断
+
+DE: Befundbesprechung
+ZH: 结果解读
+
+DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
+ZH: 诊断范围和价格根据您的不适而定
+
+DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
+ZH: 环境医学研究环境中的物质如何作用于人体。在 UMI，它是医生寻找病因的一部分：我们询问可能的负荷，检测体内的特定物质，并结合您的不适解读数值。
+
+DE: Messen Sie auch Schadstoffe in meiner Wohnung?
+ZH: 你们也检测我家里的有害物质吗？
+
+DE: Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner.
+ZH: 不检测。我们检查的是体内能否检出相关物质。室内测量请联系建筑生物学家或专业鉴定人员。
+
+DE: Kann man Umweltstoffe im Körper messen?
+ZH: 体内的环境物质可以检测吗？
+
+DE: Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft.
+ZH: 很多可以，例如重金属、某些农药和特定 PFAS，视物质而定在血液、尿液或洗脱液中检测。洗脱液是 INUSpheresis® 时留在过滤器中的残留物。我们会在首诊后确定适合您的检测，只做有帮助的项目。
+
+DE: Wie lässt sich eine Schwermetallbelastung testen?
+ZH: 如何检测重金属负荷？
+
+DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
+ZH: 根据金属种类和具体问题，通过全血或尿液的实验室检查。哪些金属有意义，我们在首诊中确定。我们的 UMI Focus Environment 套餐（见本页下方）汇总了最常见的指标，并加入霉菌和微塑料。之后我们会与您讨论结果。
+
+DE: Was ist, wenn erhöhte Werte gefunden werden?
+ZH: 如果发现数值升高怎么办？
+
+DE: Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam.
+ZH: 我们首先讨论负荷可能来自哪里，以及您如何在日常中减少它。之后共同决定哪些进一步措施有意义。
+
+DE: Gehört die INUSpherese® dazu?
+ZH: INUSpheresis® 也包括在内吗？
+
+DE: Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch.
+ZH: 它是多种选择之一。是否适合您，我们会在单独的医生咨询中说明。
+
+DE: Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.
+ZH: 环境医学诊断大多为自费项目。私人保险根据条款和原因报销。我们乐意事先告知费用，如您希望，可提供费用估算。
+
+DE: › Darm und Verdauung
+ZH: › 肠道与消化
+
+DE: Darm und Verdauung: Mikrobiom verstehen
+ZH: 肠道与消化：了解微生物组
+
+DE: Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.
+ZH: 腹胀、排便不规律、肚子总不安宁，或突然不耐受某些食物：肠道常常轻声却持续地发出信号。我们进行全面检查，查看您的微生物组，并据此制定方案。
+
+DE: Hände formen ein Herz auf dem Bauch
+ZH: 双手在腹部比出心形
+
+DE: Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung
+ZH: 您长期有消化不适，却没有明确解释
+
+DE: Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen
+ZH: 您怀疑自己不耐受某些食物
+
+DE: Sie möchten wissen, wie es um Ihre Darmflora steht
+ZH: 您想了解自己的肠道菌群状况
+
+DE: Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt
+ZH: 您已经尝试过很多方法，正在寻找符合自身数值的方案
+
+DE: Beschwerden, Ernährung, Medikamente, Vorbefunde, körperliche Untersuchung.
+ZH: 不适、饮食、用药、以往结果、体格检查。
+
+DE: Mikrobiom-Analyse aus dem Stuhl, Tests auf Nahrungsmittelunverträglichkeiten, Labor nach Bedarf, Ultraschall des Bauches.
+ZH: 粪便微生物组分析、食物不耐受检测、按需实验室检查、腹部超声。
+
+DE: Wir erklären die Ergebnisse verständlich und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+ZH: 我们以易懂的方式解释结果并提出方案，如您希望，附费用估算。
+
+DE: Darmaufbau und Mikrobiom-Management, Ernährung und Nährstoffe, mit Kontrolle nach einigen Monaten.
+ZH: 肠道重建和微生物组管理、饮食与营养素，几个月后复查。
+
+DE: Mikrobiom-Analyse
+ZH: 微生物组分析
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion, aus einer Stuhlprobe.
+ZH: 通过粪便样本检测肠道菌群、细菌平衡、炎症和屏障功能。
+
+DE: Klären
+ZH: 明确
+
+DE: Unverträglichkeiten
+ZH: 不耐受
+
+DE: Gezielte Tests auf Nahrungsmittelunverträglichkeiten, dazu bei Bedarf Histamin und Mastzellen.
+ZH: 针对性的食物不耐受检测，必要时检测组胺和肥大细胞。
+
+DE: Begleiten
+ZH: 陪伴
+
+DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgestimmt auf Ihre Befunde.
+ZH: 根据您的检查结果进行微生物组管理、饮食和功能性营养治疗。
+
+DE: Infusion Darmgesundheit:
+ZH: 肠道健康输液：
+
+DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
+ZH: 作为肠道重建一部分的营养输液，在诊断后并经医生建议。约 {€}
+
+DE: je Infusion, inklusive ärztlichem Gespräch.
+ZH: 每次输液，含医生咨询。
+
+DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+ZH: * 首次输液前，我们的医生会进行详细的知情告知咨询，已含在价格中。如您在 4 周内再次输液，咨询不再计费，输液约便宜 {€}。按 GOÄ 在治疗后计费。
+
+DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
+ZH: 作为医疗照护的补充，我们的植物疗法顾问 Evelyn Gentsch 提供日常药用植物咨询，例如制备方法或相互作用。这不能代替治疗。
+
+DE: Mehr zum Pflanzenwissen
+ZH: 了解 Herbal Medicine
+
+DE: Mikrobiom und mehr
+ZH: 微生物组及更多
+
+DE: Alle Laborbausteine im Überblick.
+ZH: 所有实验室项目一览。
+
+DE: Paket für Darm und Verdauung
+ZH: 肠道与消化套餐
+
+DE: Histamin im Stuhl
+ZH: 粪便组胺
+
+DE: Empfehlung zu Nahrungsergänzung je nach Befund
+ZH: 根据结果提供补充剂建议
+
+DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
+ZH: 经医生建议的 1 次肠道健康输液
+
+DE: Diagnostik im Detail
+ZH: 诊断详情
+
+DE: Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)
+ZH: 测序微生物组分析（lab4gut NGS advanced）
+
+DE: Endotoxin-Index
+ZH: 内毒素指数
+
+DE: Calprotectin
+ZH: 钙卫蛋白
+
+DE: Alpha-1-Antitrypsin
+ZH: α1-抗胰蛋白酶
+
+DE: Was zeigt eine Mikrobiom-Analyse?
+ZH: 微生物组分析能显示什么？
+
+DE: Welche Bakterien in Ihrem Darm leben und in welchem Verhältnis, dazu Hinweise auf Entzündung und die Barrierefunktion der Darmschleimhaut. Was das für Sie bedeutet, besprechen wir im Befundgespräch.
+ZH: 您的肠道中生活着哪些细菌、比例如何，以及炎症和肠黏膜屏障功能的线索。这对您意味着什么，我们会在结果解读时讨论。
+
+DE: Muss ich dafür zur Darmspiegelung?
+ZH: 需要做肠镜吗？
+
+DE: Nein. Die Mikrobiom-Analyse wird aus einer Stuhlprobe gemacht, die Sie zu Hause nehmen. Ob zusätzlich eine Darmspiegelung sinnvoll ist, klären wir mit Ihnen und Ihrer Hausärztin oder Ihrem Hausarzt.
+ZH: 不需要。微生物组分析使用您在家采集的粪便样本。是否另需肠镜，我们会与您和您的家庭医生商定。
+
+DE: Verkaufen Sie Präparate?
+ZH: 你们销售补充剂吗？
+
+DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher Dosis. Kaufen können Sie sie, wo Sie möchten.
+ZH: 不销售。如果补充剂有意义，我们会告诉您用哪些、剂量多少。您可以在任何地方购买。
+
+DE: › Erschöpfung und Energie
+ZH: › 疲惫与精力
+
+DE: Erschöpfung und Energie: wenn Sie ständig müde sind
+ZH: 疲惫与精力：当您总是感到疲倦
+
+DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+ZH: 许多人尽管常规指标正常，却长期感到疲惫。我们认真对待这些介于检查结果之间的不适，有针对性地寻找原因，例如细胞能量、微量营养素、激素和压力调节。
+
+DE: Erschöpfte Frau liegt im Bett
+ZH: 躺在床上的疲惫女性
+
+DE: Sie sind seit Monaten müde und erschöpft
+ZH: 您几个月来一直疲倦、精疲力竭
+
+DE: Die Werte beim Hausarzt sind „normal“
+ZH: 家庭医生处的指标“正常”
+
+DE: Schlaf und Urlaub bringen keine Erholung mehr
+ZH: 睡眠和假期已无法让您恢复
+
+DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
+ZH: 在服用任何东西之前，您想先弄清原因
+
+DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
+ZH: 了解压力与疲惫：咨询、神经压力检测、微量营养素、HRV 测量、结果解读和一次输液。
+
+DE: Paket bei Stress und Erschöpfung
+ZH: 压力与疲惫套餐
+
+DE: Neurostress-Profil
+ZH: 神经压力检测
+
+DE: Diagnostik der Mikronährstoffe
+ZH: 微量营养素诊断
+
+DE: 1 Infusion mit Mitochondrien-Rezeptur
+ZH: 1 次线粒体配方输液
+
+DE: Neurostress-Profil (Speichel und Urin)
+ZH: 神经压力检测（唾液和尿液）
+
+DE: Schilddrüsenhormone
+ZH: 甲状腺激素
+
+DE: hs-CRP und Interleukin-6
+ZH: hs-CRP 和白细胞介素-6
+
+DE: Früher hieß das Sub-Health-Sprechstunde?
+ZH: 这以前叫 Sub-Health 门诊吗？
+
+DE: Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.
+ZH: 是的。内容相同，新名称更能说明重点。
+
+DE: › Beschwerden nach Infektionen
+ZH: › 感染后的不适
+
+DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
+ZH: 有些不适在感染或接种疫苗后会持续数周至数月，例如疲惫、注意力难以集中或无法耐受负荷。我们进行全面检查，并按照适合您承受能力的方案陪伴您。
+
+DE: Zwei Hände halten sich
+ZH: 两只手握在一起
+
+DE: Ihre Beschwerden bestehen seit einer Infektion oder Impfung
+ZH: 您的不适始于一次感染或接种疫苗
+
+DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
+ZH: 您已做过许多检查，却没有得到解释
+
+DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
+ZH: 您在寻找熟悉长期疲惫的诊所
+
+DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
+ZH: 您想知道血液分离是否适合您
+
+DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
+ZH: 在诊所进行；居住在巴登-符腾堡州以外者也可通过电话或视频。
+
+DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
+ZH: 详细病史、检查、查阅您以往的结果。
+
+DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung.
+ZH: 根据情况检测免疫状态、炎症指标、细胞能量、神经系统。
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
+ZH: 温和且循序渐进，如您希望，附费用估算。血液分离是否可能有意义，我们会坦诚讨论。
+
+DE: Therapie
+ZH: 治疗
+
+DE: Wie INUSpherese und H.E.L.P. funktionieren.
+ZH: INUSpheresis® 和 H.E.L.P. 的原理。
+
+DE: Zur Apherese →
+ZH: 前往血液分离 →
+
+DE: Behandeln Sie Long-COVID und Post-Vac?
+ZH: 你们治疗长新冠和疫苗后综合征吗？
+
+DE: Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen.
+ZH: 我们照护感染和接种疫苗后有持续不适的人。在您的情况下哪些诊断和治疗有意义，我们会在首诊中说明。我们无法承诺治愈。
+
+DE: Kann ich das Gespräch per Video führen?
+ZH: 可以通过视频咨询吗？
+
+DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.
+ZH: 可以，居住在巴登-符腾堡州以外的患者可通过电话或视频进行初步咨询。
+
+DE: Was ist mit der Apherese?
+ZH: 血液分离呢？
+
+DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
+ZH: 血液分离是多种选择之一。是否适合您，我们会在咨询中评估。它在某些用途上未获批准。我们会事先向您说明。
+
+DE: › Energie-Kompass
+ZH: › Energy Compass
+
+DE: Paket · UMI Medizin
+ZH: 套餐 · UMI 医学
+
+DE: Energie-Kompass: wenn Sie immer müde sind
+ZH: Energy Compass：当您总是疲倦
+
+DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
+ZH: 适合尽管常规指标正常却长期感到疲惫的人。Energy Compass 关注压力调节、细胞能量、微量营养素和甲状腺，最后给出治疗方案。
+
+DE: Müder Mann fasst sich an die Stirn
+ZH: 扶着额头的疲惫男子
+
+DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
+ZH: 疲惫与精力领域的首诊
+
+DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
+ZH: ：神经压力、细胞能量、微量营养素和甲状腺
+
+DE: Mineralstoffe, Vitamin D und B-Vitamine
+ZH: 矿物质、维生素 D 和 B 族维生素
+
+DE: Mitochondrienfunktion und Coenzym Q10
+ZH: 线粒体功能和辅酶 Q10
+
+DE: Schilddrüse: TSH, fT3, fT4
+ZH: 甲状腺：TSH、fT3、fT4
+
+DE: Befundgespräch mit Therapieplan
+ZH: 含治疗方案的结果解读
+
+DE: Auf Wunsch Nervensystem-Messung (VNS)
+ZH: 可选神经系统测量（VNS）
+
+DE: Ausführliche Anamnese, etwa 45 Minuten.
+ZH: 详细病史，约 45 分钟。
+
+DE: Labor und VNS-Messung
+ZH: 实验室与 VNS 测量
+
+DE: Blutabnahme und Messung, am selben Tag möglich.
+ZH: 抽血和测量，可在同一天完成。
+
+DE: Die Ergebnisse liegen meist nach zwei bis drei Wochen vor.
+ZH: 结果通常在两到三周后出来。
+
+DE: Ergebnisse verstehen, Plan festlegen.
+ZH: 理解结果，确定方案。
+
+DE: Sie sind seit Monaten erschöpft
+ZH: 您几个月来一直精疲力竭
+
+DE: Ihre Werte beim Hausarzt sind unauffällig
+ZH: 您在家庭医生处的指标正常
+
+DE: Sie wollen wissen, woran es liegt
+ZH: 您想知道原因
+
+DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
+ZH: 您有需要尽快检查的急性不适
+
+DE: Sie suchen nur eine einzelne Infusion
+ZH: 您只想要一次输液
+
+DE: Ist der Energie-Kompass auch für gesunde Menschen?
+ZH: Energy Compass 也适合健康人吗？
+
+DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig.
+ZH: 它面向有不适的人群。没有不适、想要预防的人适合选择 Longevity Compass。
+
+DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
+ZH: 根据结果，我们可能建议例如有针对性的微量营养素、输液、压力训练或 Regeneration Programme。
+
+DE: Gesund, aber neugierig auf Ihre Werte?
+ZH: 身体健康，但对自己的指标好奇？
+
+DE: Zum Longevity Kompass
+ZH: 前往 Longevity Compass
+
+DE: › Regenerationskuren
+ZH: › Regeneration Programmes
+
+DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
+ZH: 三种方法，均以固定流程和预计价格作为疗程进行：全身热疗、静脉氧疗和血管内彩色激光。每个疗程都从医生咨询开始，我们会评估它是否适合您。
+
+DE: Hyperthermie-Liege in der Praxis
+ZH: 诊所内的热疗床
+
+DE: einzeln buchbar
+ZH: 可单次预约
+
+DE: Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase.
+ZH: 使用水过滤红外线 A（von Ardenne 设备）将全身受控加温至约 38.5 至 40.5 °C，在医生监护下进行。每次约 1.5 至 3 小时，含休息阶段。
+
+DE: ca. {€} je Sitzung
+ZH: 每次约 {€}
+
+DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+ZH: 另加一次性知情告知约 {€}。需要多少次，我们共同商定。
+
+DE: nach Regelsberger, 12 Sitzungen
+ZH: Regelsberger 法，12 次
+
+DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten.
+ZH: 使用专门设计的设备，将医用氧气分小份缓慢经静脉输入。输氧约需 10 至 30 分钟。
+
+DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
+ZH: 单次约 {€}，另加一次性知情告知约 {€}（已含在疗程价格中）
+
+DE: Oxyvenierung buchen
+ZH: 预约静脉氧疗
+
+DE: intravasale Farblasertherapie, 12 Sitzungen
+ZH: 血管内彩色激光疗法，12 次
+
+DE: Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten.
+ZH: 通过无菌光纤将特定波长的激光直接导入静脉（Weber Medical 设备）。每次约 20 至 60 分钟。
+
+DE: Farblaser buchen
+ZH: 预约彩色激光
+
+DE: Alles zur Ganzkörperhyperthermie
+ZH: 全身热疗详解
+
+DE: Die Verfahren im Detail
+ZH: 方法详解
+
+DE: So funktionieren Oxyvenierung und Farblaser
+ZH: 静脉氧疗和彩色激光的原理
+
+DE: Oxyvenierung nach Dr. Regelsberger
+ZH: Dr. Regelsberger 静脉氧疗
+
+DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
+ZH: 静脉氧疗又称静脉氧气疗法，由专用设备将医用氧气以极小份量经静脉通路缓慢输入静脉。细小的氧气泡在血液中分布并被吸收。按照 Dr. Regelsberger 的治疗理念，其目的是调节血管和最细小的血管（微循环）。治疗期间您舒适地躺着，全程有人照护。
+
+DE: Dauer:
+ZH: 时长：
+
+DE: Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.
+ZH: 输氧约需 10 至 30 分钟。通常在数周内每周进行数次。
+
+DE: Wann wir nicht behandeln:
+ZH: 以下情况我们不进行治疗：
+
+DE: akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall
+ZH: 急性严重疾病，如新近心肌梗死或中风
+
+DE: akute Infektion mit hohem Fieber oder Lungenentzündung
+ZH: 伴高热的急性感染或肺炎
+
+DE: Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)
+ZH: 心脏间隔缺损，包括卵圆孔未闭（PFO）
+
+DE: Morbus Osler
+ZH: 遗传性出血性毛细血管扩张症（Osler 病）
+
+DE: Schwangerschaft
+ZH: 妊娠
+
+DE: nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung
+ZH: 肺栓塞后以及其他心肺疾病，仅在医生仔细评估后进行
+
+DE: Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.
+ZH: 血管内激光疗法又称激光血液照射，通过静脉通路置入无菌的极细光纤。光纤将特定波长的激光直接照射到流经的血液，根据程序为蓝、绿、黄、红或近红外光。该方法属于光生物调节：特定波长的光旨在激发细胞内依赖光的过程。我们使用 Weber Medical 的设备。
+
+DE: Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.
+ZH: 每次约 20 至 60 分钟。通常进行一系列治疗，间隔一天到数天。
+
+DE: Entzündung, Infektion oder Verletzung an der Einstichstelle
+ZH: 穿刺部位有炎症、感染或损伤
+
+DE: erhöhte Blutungsneigung oder Gerinnungsstörung
+ZH: 出血倾向增加或凝血障碍
+
+DE: Unverträglichkeit gegenüber Materialien des Zugangs
+ZH: 对通路材料不耐受
+
+DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
+ZH: 会提高光敏性的药物，我们会事先检查
+
+DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.
+ZH: 某种方法是否适合您、需要多少次以及有哪些禁忌，我们的医生会在首次治疗前逐一评估。
+
+DE: So läuft eine Kur ab
+ZH: 疗程如何进行
+
+DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
+ZH: 我们确认是否适合以及适合哪种疗程，并排除禁忌症。
+
+DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
+ZH: 我们告知预计价格，如您希望，以书面费用估算形式提供。
+
+DE: Termine
+ZH: 预约
+
+DE: Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.
+ZH: 数周内的固定预约，可方便地在线或在前台安排。
+
+DE: Abschluss
+ZH: 总结
+
+DE: Gespräch zum Verlauf und zu weiteren Schritten.
+ZH: 关于治疗过程和后续步骤的谈话。
+
+DE: Alle drei Kuren in einem Paket
+ZH: 三种疗程合为一个套餐
+
+DE: UMI Vitalprofil · rund 50 Werte
+ZH: UMI Vital Profile · 约 50 项指标
+
+DE: Labordiagnostik: UMI Vitalprofil
+ZH: 实验室诊断：UMI Vital Profile
+
+DE: Ganzkörperhyperthermie, 6 Sitzungen
+ZH: 全身热疗，6 次
+
+DE: Oxyvenierung, 12 Sitzungen
+ZH: 静脉氧疗，12 次
+
+DE: Farblaser, 12 Sitzungen
+ZH: 彩色激光，12 次
+
+DE: Welche Kur passt zu mir?
+ZH: 哪种疗程适合我？
+
+DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
+ZH: 我们会在首诊中讨论。重要的是您的不适、既往病史以及您有多少时间。
+
+DE: Kann ich Kuren kombinieren?
+ZH: 可以组合疗程吗？
+
+DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
+ZH: 可以，例如与输液组合。我们会与您协调流程。
+
+DE: Wie oft komme ich?
+ZH: 我需要多久来一次？
+
+DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
+ZH: 全身热疗按次预约，次数共同商定，通常间隔数天到数周。静脉氧疗和彩色激光各 12 次，通常在数周内每周数次。具体方案我们共同确定。
+
+DE: › Ganzkörperhyperthermie
+ZH: › 全身热疗
+
+DE: Hyperthermie · UMI Medizin
+ZH: 热疗 · UMI 医学
+
+DE: Ganzkörperhyperthermie in Stuttgart
+ZH: 斯图加特的全身热疗
+
+DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
+ZH: 全身热疗是在受控条件下加温身体，类似发烧。我们使用 von Ardenne 的 IRATHERM 1000M 和水过滤红外线 A（wIRA），温和加温至约 40.5 °C，并由医生监护。全程测量体温，并持续调整供热。许多人也称其为“发热床”或“发热疗法”。
+
+DE: Je Sitzung ca. {€}
+ZH: 每次约 {€}
+
+DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
+ZH: ，另加一次性知情告知约 {€} · 按 GOÄ
+
+DE: Zu den Regenerationskuren
+ZH: 前往 Regeneration Programmes
+
+DE: Wie läuft eine Sitzung ab?
+ZH: 一次治疗如何进行？
+
+DE: Vorgespräch und Aufklärung
+ZH: 初步咨询与知情告知
+
+DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
+ZH: 医生检查，排除禁忌症。
+
+DE: Vorbereitung
+ZH: 准备
+
+DE: In einem eigenen Raum, Metallschmuck ablegen.
+ZH: 在单独的房间内，摘下金属饰品。
+
+DE: Erwärmung
+ZH: 加温
+
+DE: Langsamer Anstieg der Körpertemperatur unter Überwachung von Temperatur, Puls und Sauerstoff.
+ZH: 在监测体温、脉搏和血氧的情况下缓慢提高体温。
+
+DE: Plateauphase
+ZH: 平台期
+
+DE: Die Zieltemperatur wird für eine festgelegte Zeit gehalten.
+ZH: 目标温度保持一段设定的时间。
+
+DE: Ruhephase
+ZH: 休息期
+
+DE: 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.
+ZH: 休息 15 至 30 分钟，如需要可用温水淋浴。
+
+DE: Milde und moderate Hyperthermie
+ZH: 轻度和中度热疗
+
+DE: Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.
+ZH: 轻度热疗时体温升至约 38.5 °C，中度时最高升至 40.5 °C。哪种适合您，由医生决定。
+
+DE: Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.
+ZH: 受热后血管扩张，循环和代谢的反应类似发烧。
+
+DE: Wann wir keine Hyperthermie machen
+ZH: 以下情况我们不进行热疗
+
+DE: akute Infektion, Fieber oder akute Entzündung
+ZH: 急性感染、发烧或急性炎症
+
+DE: höhergradige Herzschwäche oder relevante Herzrhythmusstörungen
+ZH: 较严重的心力衰竭或明显的心律失常
+
+DE: schwere arterielle Durchblutungsstörungen
+ZH: 严重的动脉循环障碍
+
+DE: schwere Organschwäche
+ZH: 严重的器官功能不全
+
+DE: nicht eingestellter Bluthochdruck oder instabiler Kreislauf
+ZH: 未控制的高血压或循环不稳定
+
+DE: nicht eingestellte Schilddrüsenüberfunktion
+ZH: 未控制的甲状腺功能亢进
+
+DE: starker Flüssigkeitsmangel
+ZH: 严重缺水
+
+DE: gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können
+ZH: 体温调节障碍或无法表达热感
+
+DE: Epilepsie und andere Anfallsleiden
+ZH: 癫痫和其他发作性疾病
+
+DE: Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.
+ZH: 癌症后仅在初始治疗结束后，并与主治医生协商后进行。
+
+DE: Auch bei UMI Longevity
+ZH: UMI Longevity 也提供
+
+DE: Ganzkörperhyperthermie zur Erholung
+ZH: 用于休养的全身热疗
+
+DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
+ZH: 适合有意识地为恢复留出时间的健康人。
+
+DE: Zu Longevity →
+ZH: 前往 Longevity →
+
+DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
+ZH: 全身热疗是什么感觉？
+
+DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
+ZH: 像人工发烧：身体变热，会出汗。许多人觉得之后的休息阶段非常放松舒适。
+
+DE: Wie lange dauert eine Sitzung?
+ZH: 一次治疗需要多长时间？
+
+DE: Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf.
+ZH: 包括加温、保持和休息阶段，总共约 1.5 至 3 小时，视目标温度和流程而定。
+
+DE: Was soll ich vorher beachten?
+ZH: 治疗前需要注意什么？
+
+DE: Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen.
+ZH: 充分饮水，清淡饮食，金属饰品留在家中。带上舒适的替换衣物。
+
+DE: Wie wird überwacht?
+ZH: 如何监护？
+
+DE: Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen.
+ZH: 整个治疗过程中测量体温、脉搏和血氧饱和度。
+
+DE: Wie viele Sitzungen sind sinnvoll?
+ZH: 多少次比较合适？
+
+DE: Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen.
+ZH: 这取决于原因。您按次预约，通常是间隔数天到数周的多次治疗。关键在于您对热的耐受程度。
+
+DE: Kann ich danach Auto fahren?
+ZH: 治疗后可以开车吗？
+
+DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen.
+ZH: 我们建议请人接送或乘坐公共交通。
+
+DE: Was kostet eine Ganzkörperhyperthermie?
+ZH: 全身热疗需要多少费用？
+
+DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+ZH: 每次约 {€}，另加一次性知情告知约 {€}。需要多少次，我们共同商定。
+
+DE: › Diagnostik
+ZH: › 诊断
+
+DE: Diagnostik · UMI Medizin
+ZH: 诊断 · UMI 医学
+
+DE: Labordiagnostik in Stuttgart: genau hinschauen
+ZH: 斯图加特的实验室诊断：仔细查看
+
+DE: Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den
+ZH: 从血液、尿液、唾液和粪便，直至基因检测。首诊后，我们的医生会选择对您有帮助的项目。初次了解可选择
+
+DE: , mit Labor als UMI Kompass Plus und Vital.
+ZH: ，含实验室检测的为 UMI Compass Plus 和 Vital。
+
+DE: Mikroskop im Labor
+ZH: 实验室中的显微镜
+
+DE: Ursachen finden statt nur Symptome sehen.
+ZH: 寻找病因，而不只是看症状。
+
+DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
+ZH: 只有通过全面的诊断才能做到，这是 UMI 特别重视的。因此我们常常比一般检测更多指标，始终有针对性并附解释。为此我们可检测约 500 项实验室指标。
+
+DE: Unsere Laborprofile: bewährte Zusammenstellungen
+ZH: 我们的实验室套餐：经过验证的组合
+
+DE: Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.
+ZH: 各套餐层层递进。基础是 UMI Core Profile，医学方面在此基础上为 Vital Profile，UMI Longevity 为 Cell Profile。针对特定问题另有专项套餐。
+
+DE: Rund 500 Laborwerte verfügbar.
+ZH: 可检测约 500 项实验室指标。
+
+DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
+ZH: 我们的套餐只是建议。如在医学上有意义或您有需要，咨询时我们也乐意选择其他或额外的指标。
+
+DE: Stufe 1 · Grundlage für beide Linien
+ZH: 第 1 级 · 两条业务线的基础
+
+DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.
+ZH: 全面了解造血、器官、代谢、铁、维生素 D 和隐性炎症。
+
+DE: Stufe 2 · UMI Medizin
+ZH: 第 2 级 · UMI 医学
+
+DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
+ZH: Core Profile 加 B 族维生素、Omega-3 指数和微量元素状况，以及血管风险和氧化应激的线索。
+
+DE: Stufe 2 · UMI Longevity
+ZH: 第 2 级 · UMI Longevity
+
+DE: Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.
+ZH: Core Profile 加细胞层面：细胞能量、细胞保护、隐性炎症和早期胰岛素抵抗。
+
+DE: ↓ zusätzlich Schwermetalle
+ZH: ↓ 另加重金属
+
+DE: Stufe 3 · UMI Longevity
+ZH: 第 3 级 · UMI Longevity
+
+DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
+ZH: 在细胞层面基础上增加重金属负荷检测。
+
+DE: alle Werte aus dem UMI Zellprofil
+ZH: UMI Cell Profile 的全部指标
+
+DE: Longevity Kompass Plus, Aufbruch und 365
+ZH: Longevity Compass Plus、Kickstart 和 365
+
+DE: Fokusprofile
+ZH: 专项套餐
+
+DE: Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.
+ZH: 矿物质、维生素、Omega-3 指数和氨基酸的状况，作为有针对性补充的依据。
+
+DE: Vitamin D, B1, B2, B6, Folsäure, B12
+ZH: 维生素 D、B1、B2、B6、叶酸、B12
+
+DE: Aminosäureprofil
+ZH: 氨基酸谱
+
+DE: Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.
+ZH: 寻找精力不足的原因：营养素、细胞能量、甲状腺、压力激素。
+
+DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.
+ZH: 显示长期压力如何反映在细胞能量、炎症和压力激素上。
+
+DE: hs-CRP, Interleukin-6, Nitrotyrosin
+ZH: hs-CRP、白细胞介素-6、硝基酪氨酸
+
+DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
+ZH: 肠道菌群、黏膜屏障、炎症和组胺负荷的全貌。
+
+DE: Mikrobiom-Analyse mit Sequenzierung
+ZH: 测序微生物组分析
+
+DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
+ZH: 实验室费用始终与医疗服务分开列出。所有价格均为按 GOÄ 的约数。
+
+DE: Alle Laborbausteine
+ZH: 所有实验室项目
+
+DE: Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.
+ZH: 除套餐外，我们还会有针对性地使用单项检测。我们可从血液、尿液、唾液和粪便中检测约 500 项实验室指标。
+
+DE: Basisdiagnostik
+ZH: 基础诊断
+
+DE: Immunstatus
+ZH: 免疫状态
+
+DE: Immunglobuline IgG, IgA, IgM, IL-6, optional Lymphozytenprofil, Th1/Th2-Balance und NK-Zellen
+ZH: 免疫球蛋白 IgG、IgA、IgM、IL-6，可选淋巴细胞谱、Th1/Th2 平衡和 NK 细胞
+
+DE: Entzündungsstatus
+ZH: 炎症状态
+
+DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
+ZH: hsCRP、IL-6，可选 TNF-α、脂质过氧化和硝基酪氨酸
+
+DE: Belastungsscreening
+ZH: 负荷筛查
+
+DE: oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion
+ZH: 氧化应激、谷胱甘肽、Q10，可选重金属和线粒体功能
+
+DE: Organscreening
+ZH: 器官筛查
+
+DE: Leber, Niere, Schilddrüse
+ZH: 肝、肾、甲状腺
+
+DE: Dunkelfeldmikroskopie
+ZH: 暗视野显微镜检查
+
+DE: Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.
+ZH: 在显微镜下观察一滴新鲜血液。2027 年初起提供。
+
+DE: Erweiterte Diagnostik
+ZH: 扩展诊断
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion
+ZH: 肠道菌群、细菌平衡、炎症和屏障功能
+
+DE: Nahrungsmittelunverträglichkeiten
+ZH: 食物不耐受
+
+DE: gezielte Tests, abgestimmt auf Ihre Beschwerden
+ZH: 根据您的不适进行针对性检测
+
+DE: Vitamine
+ZH: 维生素
+
+DE: z. B. Vitamin D, B-Komplex, Folat, B12
+ZH: 例如维生素 D、B 族复合物、叶酸盐、B12
+
+DE: Mineralstoffe und Spurenelemente
+ZH: 矿物质和微量元素
+
+DE: z. B. Magnesium, Zink, Selen
+ZH: 例如镁、锌、硒
+
+DE: Aminosäurenprofil
+ZH: 氨基酸谱
+
+DE: Zellenergie
+ZH: 细胞能量
+
+DE: oxidativer Stress und Mitochondrien, z. B. Glutathion, Q10, Laktat/Pyruvat
+ZH: 氧化应激和线粒体，例如谷胱甘肽、Q10、乳酸/丙酮酸
+
+DE: Verhältnis der Fettsäuren im Blut (AA/EPA)
+ZH: 血液中脂肪酸的比例（AA/EPA）
+
+DE: Hormonstatus
+ZH: 激素状态
+
+DE: Hormonachsen, abgestimmt auf Ihre Fragestellung
+ZH: 根据您的问题检测激素轴
+
+DE: Stresshormone und Botenstoffe
+ZH: 压力激素和神经递质
+
+DE: Neuro- und Autoimmunprofile
+ZH: 神经与自身免疫检测
+
+DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
+ZH: 特殊抗体和信使物质检测，例如感染后长期疲惫时
+
+DE: VNS-Analyse
+ZH: 自主神经系统分析（VNS）
+
+DE: Messung des vegetativen Nervensystems
+ZH: 测量植物神经系统
+
+DE: Erweitertes Labor
+ZH: 扩展实验室检查
+
+DE: Blutgerinnung, Hormonachsen, Histamin und Mastzellen
+ZH: 凝血、激素轴、组胺和肥大细胞
+
+DE: z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat
+ZH: 例如铝、铅、镉、汞、砷，在血液、尿液或洗脱液中
+
+DE: Umweltbelastungen
+ZH: 环境负荷
+
+DE: z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat
+ZH: 例如农药和特定 PFAS，在血液、尿液或洗脱液中
+
+DE: Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. {€} bis {€} je nach Umfang
+ZH: INUSpheresis® 后对滤出残留物的分析，可选，视范围约 {€} 至 {€}
+
+DE: Anamnese, Messung und Einordnung:
+ZH: 病史、测量与解读：
+
+DE: zum Schwerpunkt
+ZH: 前往重点领域
+
+DE: Untersuchungen in der Praxis
+ZH: 诊所内的检查
+
+DE: Körperliche Untersuchung
+ZH: 体格检查
+
+DE: mit ausführlicher Anamnese
+ZH: 含详细病史
+
+DE: Ruhe-EKG
+ZH: 静息心电图
+
+DE: Ultraschall
+ZH: 超声
+
+DE: Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+ZH: 上腹部（肝、胆囊、胰腺、肾）
+
+DE: Blutdruck und Kreislauf
+ZH: 血压与循环
+
+DE: Blutdruckanalyse, Puls, Sauerstoffsättigung
+ZH: 血压分析、脉搏、血氧饱和度
+
+DE: Herz-Lungen-Funktion
+ZH: 心肺功能
+
+DE: Lungenfunktion und Pulsoxymetrie
+ZH: 肺功能和脉搏血氧测定
+
+DE: Urin und Stuhl
+ZH: 尿液和粪便
+
+DE: je nach Fragestellung
+ZH: 视具体问题而定
+
+DE: Kann ich einzelne Laborwerte bestellen?
+ZH: 可以只检测个别实验室指标吗？
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
+ZH: 我们可检测约 500 项实验室指标。UMI 实验室套餐是经过验证的组合，但咨询时我们也乐意选择其他或额外的指标。在医学方面，我们会在咨询后制定诊断方案，只做有帮助的检查。
+
+DE: Was kostet das Labor?
+ZH: 实验室检测需要多少费用？
+
+DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
+ZH: 实验室费用取决于所选指标，按 GOÄ 计算。我们始终将其与医疗服务分开列出。所有价格均为约数，因为准确金额以实际范围为准。
+
+DE: Wer rechnet das Labor ab?
+ZH: 实验室费用由谁收取？
+
+DE: Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus.
+ZH: 有两种方式：由专业实验室直接向您收费，或通过 UMI 收取实验室费用。适用哪种方式，我们会事先告知。实验室费用始终与我们的医疗服务分开列出。
+
+DE: › NAD+
+ZH: › NAD+
+
+DE: Infusion · UMI Longevity
+ZH: 输液 · UMI Longevity
+
+DE: NAD+-Infusion und NAD+-Kur in Stuttgart
+ZH: 斯图加特的 NAD+ 输液和 NAD+ 疗程
+
+DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
+ZH: NAD+ 是一种辅酶，参与每个细胞的能量代谢。在 UMI，您可接受 250 毫克 NAD+ 输液，缓慢输注约 3 小时。首次输液前，医生会与您进行详细的知情告知咨询。可单次进行，也可作为 5 次或 10 次的疗程。
+
+DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
+ZH: 价格：每次输液约 {€}，含医生咨询
+
+DE: Hinweise zum Preis
+ZH: 价格说明
+
+DE: Frau entspannt sich mit einer Tasse Tee
+ZH: 端着一杯茶放松的女性
+
+DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
+ZH: 首次输液前进行详细的知情告知咨询，评估 NAD+ 是否适合您；之后每次输液前进行简短咨询
+
+DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
+ZH: 在安静的环境中输注 NAD+ 250 毫克，缓慢约 3 小时
+
+DE: Überwachung durch unser Team
+ZH: 由我们的团队监护
+
+DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
+ZH: 疗程：5 次或 10 次输液，价格 = 各次输液之和
+
+DE: Gesundheitsbogen und Gespräch
+ZH: 健康问卷和咨询
+
+DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
+ZH: 提前 10 分钟到达，填写问卷，然后与医生咨询。
+
+DE: Erste Infusion
+ZH: 首次输液
+
+DE: langsam, damit du sie gut verträgst.
+ZH: 缓慢输注，以便您良好耐受。
+
+DE: Weitere Termine
+ZH: 后续预约
+
+DE: bei einer Kur meist ein- bis zweimal pro Woche.
+ZH: 疗程中通常每周一到两次。
+
+DE: Wie ging es dir, wie geht es weiter?
+ZH: 感觉如何，下一步怎么做？
+
+DE: du gesund bist und deine Regeneration unterstützen willst
+ZH: 您身体健康，希望支持身体的恢复
+
+DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
+ZH: 您在寻找医生陪同的输液，而不是输液吧
+
+DE: du schwanger bist oder stillst
+ZH: 您正在怀孕或哺乳
+
+DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
+ZH: 您受反兴奋剂规则约束（该规则禁止超过 100 毫升的输液）
+
+DE: du eine schnelle Wirkung erwartest
+ZH: 您期待快速见效
+
+DE: Wie lange dauert eine NAD+-Infusion?
+ZH: NAD+ 输液需要多长时间？
+
+DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
+ZH: 250 毫克约 3 小时。输注过快会不适，所以我们不赶时间。
+
+DE: Was ist im Preis enthalten?
+ZH: 价格包含哪些内容？
+
+DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
+ZH: 医生咨询（首次为详细咨询）、输液本身和监护。如您在 4 周内再次接受 NAD+，咨询不再计费，输液约便宜 {€}。这不是折扣，只是少了一项服务。
+
+DE: Ist NAD+ sicher?
+ZH: NAD+ 安全吗？
+
+DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
+ZH: 输液是一种医疗干预。NAD+ 输注过快时，常见压迫感、恶心或循环反应。因此在我们这里，NAD+ 仅在医生咨询后、缓慢并在监护下输注。
+
+DE: Wie viele Infusionen brauche ich?
+ZH: 我需要输几次？
+
+DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+ZH: 我们会在首次输液前讨论。许多人从一次输液开始。疗程费用为各次输液之和。
+
+DE: Noch mehr wissen?
+ZH: 想了解更多？
+
+DE: Zum Infusionsmenü
+ZH: 前往 Infusion Menu
+
+DE: › Infusionsmenü
+ZH: › Infusion Menu
+
+DE: Auftanken · UMI Longevity
+ZH: 补充能量 · UMI Longevity
+
+DE: Infusionsmenü in Stuttgart
+ZH: 斯图加特的 Infusion Menu
+
+DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+ZH: 17 种成分清晰的输液。每次输液前，您都会与我们的医生简短交谈，费用已含在价格中。无需事先填表。
+
+DE: Infusionen ab ca. {€}
+ZH: 输液约 {€} 起
+
+DE: · inklusive ärztlichem Gespräch · nach GOÄ
+ZH: · 含医生咨询 · 按 GOÄ
+
+DE: Infusion buchen
+ZH: 预约输液
+
+DE: Zum Menü
+ZH: 查看菜单
+
+DE: Frau im Bademantel entspannt bei einer Infusion
+ZH: 穿浴袍的女性在输液时放松
+
+DE: Das Menü
+ZH: 菜单
+
+DE: Alle Infusionen
+ZH: 全部输液
+
+DE: Inhalt
+ZH: 成分
+
+DE: Buchen
+ZH: 预约
+
+DE: online oder am Telefon, ohne Formular.
+ZH: 在线或电话预约，无需填表。
+
+DE: 10 Minuten früher kommen
+ZH: 提前 10 分钟到达
+
+DE: und den kurzen Gesundheitsbogen ausfüllen.
+ZH: 并填写简短的健康问卷。
+
+DE: Kurzes ärztliches Gespräch
+ZH: 简短的医生咨询
+
+DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
+ZH: 每次输液前：您感觉如何，今天适合输液吗？NAD+ 首次输液前，医生会进行详细的知情告知咨询。**
+
+DE: in Ruhe, unter Aufsicht.
+ZH: 安静地、在监护下进行。
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+ZH: 每项价格均包含输液前的简短医生咨询。如您在 4 周内再次接受同一种输液，咨询不再计费，输液约便宜 {€}，NAD+ 约便宜 {€}。按 GOÄ 在治疗后计费。
+
+DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
+ZH: 首次输液前，我们的医生会进行详细的知情告知咨询。已含在价格中。
+
+DE: Warum ärztlich?
+ZH: 为什么由医生主导？
+
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+ZH: 德国联邦药品研究所于 2026 年警告了输液吧中不受控制的输液。在我们这里，每次输液都只在医生咨询、排除禁忌症后并在监护下进行。我们不承诺任何效果。
+
+DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+ZH: 每项价格均包含输液前的简短医生咨询。疗程费用为各次输液之和。
+
+DE: Gibt es vor jeder Infusion ein Arztgespräch?
+ZH: 每次输液前都有医生咨询吗？
+
+DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
+ZH: 是的。我们是医生诊所，因此每次输液前都有简短的医生咨询，不能省略。费用已含在价格中。
+
+DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
+ZH: 哪些输液的咨询更详细？
+
+DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
+ZH: NAD+。首次输液前，我们的医生会进行详细的知情告知咨询，因此首次预约会安排更多时间。这也已含在价格中。
+
+DE: Muss ich vorher ein Formular ausfüllen?
+ZH: 需要事先填表吗？
+
+DE: Nein. Komm einfach 10 Minuten früher. Den kurzen Gesundheitsbogen füllst du bei uns aus.
+ZH: 不需要。只需提前 10 分钟到达，在我们这里填写简短的健康问卷。
+
+DE: Was bedeutet „Plus“?
+ZH: “Plus”是什么意思？
+
+DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendigeren Präparaten.
+ZH: Plus 和 Premium 版本采用含更高级制剂的扩展配方。
+
+DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
+ZH: 为什么 4 周内同一种输液更便宜？
+
+DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
+ZH: 因为按 GOÄ，医生咨询在 4 周内只能计费一次。这不是折扣，只是少了一项服务。
+
+DE: Was kostet eine Kur?
+ZH: 疗程需要多少费用？
+
+DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
+ZH: 疗程费用为各次输液之和。我们不提供折扣。
+
+DE: Regenerationskuren: Zeit für Erholung
+ZH: Regeneration Programmes：留出恢复的时间
+
+DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
+ZH: 为自己预留的固定时间。全身热疗、静脉氧疗或彩色激光，均按固定流程作为疗程，并在医生初步咨询后进行。
+
+DE: Mehr zur Hyperthermie
+ZH: 了解热疗
+
+DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
+ZH: 疗程适合您吗？有禁忌症吗？
+
+DE: über einige Wochen, ein- bis zweimal pro Woche.
+ZH: 数周内，每周一到两次。
+
+DE: Wie ging es dir, was machst du weiter?
+ZH: 感觉如何，接下来做什么？
+
+DE: › Nährstoff-Kompass
+ZH: › Nutrient Compass
+
+DE: Ergänzen · UMI Longevity
+ZH: 补充 · UMI Longevity
+
+DE: Nährstoff-Kompass: was du wirklich brauchst
+ZH: Nutrient Compass：您真正需要什么
+
+DE: Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.
+ZH: 很多人凭感觉服用补充剂。Nutrient Compass 检测您的微量营养素状况，检查您的补充剂，并据此制定书面方案。
+
+DE: Ärztin notiert Werte auf einem Klemmbrett
+ZH: 医生在写字板上记录数值
+
+DE: Gespräch zu Ernährung und bisherigen Präparaten
+ZH: 关于饮食和现有补充剂的谈话
+
+DE: : Vitamine, Mineralstoffe, Omega-3 und Aminosäuren
+ZH: ：维生素、矿物质、Omega-3 和氨基酸
+
+DE: Prüfung der Präparate, die du schon nimmst
+ZH: 检查您正在服用的补充剂
+
+DE: Schriftlicher Plan
+ZH: 书面方案
+
+DE: Bring deine Präparate oder Fotos der Packungen mit.
+ZH: 请带上您的补充剂或包装照片。
+
+DE: Blutabnahme
+ZH: 抽血
+
+DE: am selben Termin.
+ZH: 在同一次预约中进行。
+
+DE: Was weg kann, was fehlt, in welcher Dosis.
+ZH: 哪些可以停，缺什么，剂量多少。
+
+DE: du Nahrungsergänzung nimmst oder nehmen willst
+ZH: 您正在服用或打算服用补充剂
+
+DE: du wissen willst, ob sie sinnvoll ist
+ZH: 您想知道它们是否有意义
+
+DE: du vegan oder vegetarisch lebst
+ZH: 您是纯素或素食者
+
+DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
+ZH: 您希望检查不适，那么 UMI 医学是更好的起点
+
+DE: Verkauft ihr Supplemente?
+ZH: 你们销售补充剂吗？
+
+DE: Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst.
+ZH: 不销售。我们推荐有意义的产品，您可以在任何地方购买。
+
+DE: Brauche ich vorher den Longevity Kompass?
+ZH: 需要先做 Longevity Compass 吗？
+
+DE: Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.
+ZH: 不需要，Nutrient Compass 可以单独进行。两者结合效果更好。
+
+DE: Mehr als Mikronährstoffe messen?
+ZH: 想检测的不只是微量营养素？
+
+DE: › Pflanzenwissen
+ZH: › Herbal Medicine
+
+DE: Pflanzenwissen für deinen Alltag
+ZH: 融入日常生活的 Herbal Medicine
+
+DE: Heilpflanzen verstehen, sicher anwenden, selbst zubereiten. Pflanzen begleiten Menschen seit Jahrhunderten. Aber welcher Tee passt zu dir, worauf achtest du bei Qualität und Zubereitung, und was verträgt sich mit Medikamenten oder Nahrungsergänzung? Unsere Phytopraktikerin Evelyn Gentsch nimmt sich Zeit für deine Fragen und gibt dir Wissen mit, das du zu Hause direkt umsetzen kannst.
+ZH: 了解药用植物，安全使用，亲手制备。植物伴随人类已有数百年。但哪种茶适合您，在品质和制备上要注意什么，哪些与药物或补充剂相容？我们的植物疗法顾问 Evelyn Gentsch 会为您的问题留出时间，并传授您回家就能直接运用的知识。
+
+DE: Beratung buchen
+ZH: 预约咨询
+
+DE: Themen
+ZH: 主题
+
+DE: Worüber wir sprechen können
+ZH: 我们可以聊些什么
+
+DE: Pflanzenwissen für die Wechseljahre
+ZH: 更年期的 Herbal Medicine
+
+DE: Welche Pflanzen in dieser Lebensphase traditionell verwendet werden, was die Forschung dazu sagt und wie du sie in deinen Alltag einbaust.
+ZH: 这一人生阶段传统上使用哪些植物，研究对此有何结论，以及如何将它们融入日常生活。
+
+DE: Gut durch Herbst und Winter
+ZH: 舒适度过秋冬
+
+DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
+ZH: 适合寒冷季节的茶饮、厨房香草和习惯。
+
+DE: Frühjahrskur mit Kräutern
+ZH: 春季草本调养
+
+DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
+ZH: 苦味物质、野生香草和清淡的春季饮食。
+
+DE: Ruhig schlafen, gelassen bleiben
+ZH: 安稳入睡，保持从容
+
+DE: Pflanzen und Rituale für den Abend.
+ZH: 适合夜晚的植物和仪式。
+
+DE: Familie und Kinder
+ZH: 家庭与儿童
+
+DE: Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört.
+ZH: 面向家长：家庭草本药箱里应备些什么，哪些茶饮、敷裹和湿敷在家庭日常中行之有效，以及如何判断孩子何时需要看儿科医生。
+
+DE: Fragebogen
+ZH: 问卷
+
+DE: Du füllst vorab einen kurzen Fragebogen aus.
+ZH: 您需要事先填写一份简短的问卷。
+
+DE: 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.
+ZH: 45 或 60 分钟，围绕您的问题、日常生活和口味偏好。
+
+DE: Zusammenfassung
+ZH: 总结
+
+DE: Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.
+ZH: 您将获得书面总结，包括植物、制备方法和购买渠道。
+
+DE: Gut zu wissen
+ZH: 须知
+
+DE: Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.
+ZH: 咨询属于健康教育，不能代替医疗检查或治疗。Evelyn Gentsch 不作诊断，也不治疗疾病。如果您有不适、正在怀孕或经常服药，请先与我们的医生或您的家庭医生沟通。对于儿童，咨询不能代替看儿科医生。
+
+DE: Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung
+ZH: Herbal Medicine 咨询，60 分钟，附书面总结
+
+DE: Pflanzenwissen-Gespräch, 45 Min.
+ZH: Herbal Medicine 咨询，45 分钟
+
+DE: Folgegespräch, 30 Min.
+ZH: 复诊咨询，30 分钟
+
+DE: Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.
+ZH: 价格含 19% 增值税。咨询不属于医疗服务，通常不由医疗保险报销。我们乐意事先告知费用。
+
+DE: Passt gut dazu
+ZH: 搭配推荐
+
+DE: Der
+ZH: 
+
+DE: zeigt, welche Nährstoffe dir fehlen. Der
+ZH: 显示您缺少哪些营养素。
+
+DE: zeigt, wo du gesundheitlich stehst.
+ZH: 显示您的健康状况。
+
+DE: Ist das eine Behandlung?
+ZH: 这是治疗吗？
+
+DE: Nein. Die Beratung ist Gesundheitsbildung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Bei Beschwerden sprichst du bitte zuerst mit unserer Ärztin.
+ZH: 不是。咨询属于健康教育。Evelyn Gentsch 不作诊断，也不治疗疾病。如有不适，请先与我们的医生沟通。
+
+DE: Was bringe ich mit?
+ZH: 需要带什么？
+
+DE: Tees, pflanzliche Präparate oder Nahrungsergänzung, die du schon nimmst, gern auch als Foto der Packung, und eine Liste deiner Medikamente.
+ZH: 您正在饮用的茶、植物制剂或补充剂（也可带包装照片），以及您的用药清单。
+
+DE: Zahlt die Krankenkasse?
+ZH: 医疗保险会支付吗？
+
+DE: In der Regel nicht. Die Beratung ist keine ärztliche Leistung. Die Kosten nennen wir dir gern vorab.
+ZH: 通常不会。咨询不属于医疗服务。我们乐意事先告知费用。
+
+DE: › Preise
+ZH: › 价格
+
+DE: Preise auf einen Blick
+ZH: 价格一览
+
+DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
+ZH: 所有价格均为按德国医师收费标准（GOÄ）的预计费用。欢迎提前询问，我们会透明告知。如您希望，可获得书面费用估算。我们不提供折扣，但价格清晰。

@@ -136,7 +136,7 @@
 <a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">购买 €450</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="放大查看礼券“Health as You Wish”，自选金额 €50 起"><span class="vzoom"><span class="t">查看 </span>⤢</span>
 <div><div class="vname">Health as You Wish</div><div class="vline">金额完全由您决定。</div></div>
 <div class="amount wunsch">自选金额<span class="ab">€50 起</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
-<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=gesundheit">选择金额</a></div></div>
+<a class="btn small" href="custom-amount/?motiv=gesundheit">选择金额</a></div></div>
 <div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="放大查看礼券“Insight” €150"><span class="vzoom"><span class="t">查看 </span>⤢</span>
 <div><div class="vname">Insight</div><div class="vline">送给未来自己的礼物。</div></div>
 <div class="amount">€150</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
@@ -149,7 +149,7 @@
 <a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">购买 €450</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="放大查看礼券“Kickstart”，自选金额 €50 起"><span class="vzoom"><span class="t">查看 </span>⤢</span>
 <div><div class="vname">Kickstart</div><div class="vline">送给未来自己的礼物。</div></div>
 <div class="amount wunsch">自选金额<span class="ab">€50 起</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
-<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=longevity">选择金额</a></div></div></div>
+<a class="btn small" href="custom-amount/?motiv=longevity">选择金额</a></div></div></div>
 <dialog class="gk-lightbox" id="gk-lightbox" aria-label="查看礼券">
 <div class="gkl-kopf"><h2 id="gkl-titel">礼券</h2><button type="button" class="gk-zu" aria-label="关闭" onclick="this.closest('dialog').close()">×</button></div>
 <p class="small muted" style="margin:0 0 8px">正面</p><img id="gkl-vorne" alt="礼券正面" width="1191" height="561">
@@ -167,14 +167,14 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</scrip
 <div><h2>可用于哪些服务</h2>
 <p>我们提供的一切服务。以下是不同金额可涵盖内容的几个示例：</p>
 <table class="price-table"><tr><th>金额</th><th>例如</th></tr>
-<tr><td>€150</td><td style="white-space:normal;font-weight:400">一次输液，详见 <a href="../../longevity/infusionen/">Infusion Menu</a> 或一次预先咨询</td></tr>
-<tr><td>€300</td><td style="white-space:normal;font-weight:400">多次 <a href="../../longevity/infusionen/">输液</a> 或一次小型 <a href="../internal-medicine/#pakete">健康检查</a></td></tr>
-<tr><td>€450</td><td style="white-space:normal;font-weight:400">一次 <a href="../internal-medicine/#pakete">健康检查</a>、一次 <a href="../../longevity/nad-infusion/">NAD+ 输液</a> 或一次 <a href="../../ganzkoerperhyperthermie/">全身热疗</a></td></tr>
-<tr><td>自选金额</td><td style="white-space:normal;font-weight:400">€50 起的任意金额，例如作为小小心意、作为补贴，或用于较大的项目，如 <a href="../../longevity/nad-infusion/">NAD+ 疗程</a> 或 <a href="../inuspherese/">血液分离</a></td></tr></table>
+<tr><td>€150</td><td style="white-space:normal;font-weight:400">一次输液，详见 <a href="../longevity/infusions/">Infusion Menu</a> 或一次预先咨询</td></tr>
+<tr><td>€300</td><td style="white-space:normal;font-weight:400">多次 <a href="../longevity/infusions/">输液</a> 或一次小型 <a href="../internal-medicine/#pakete">健康检查</a></td></tr>
+<tr><td>€450</td><td style="white-space:normal;font-weight:400">一次 <a href="../internal-medicine/#pakete">健康检查</a>、一次 <a href="../longevity/nad-infusion/">NAD+ 输液</a> 或一次 <a href="../whole-body-hyperthermia/">全身热疗</a></td></tr>
+<tr><td>自选金额</td><td style="white-space:normal;font-weight:400">€50 起的任意金额，例如作为小小心意、作为补贴，或用于较大的项目，如 <a href="../longevity/nad-infusion/">NAD+ 疗程</a> 或 <a href="../inuspherese/">血液分离</a></td></tr></table>
 <p class="small muted" style="margin-top:12px">适合哪项服务，我们会在医生咨询中从容商定。</p></div>
 <div id="kaufen"><h2>购买方式</h2>
 <ol class="steps"><li><b>在线</b> 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。我们会制作带编号的礼券，并在 24 小时内（周末则在下一个工作日）以 PDF 形式通过电子邮件发送给您。</li><li><b>在诊所</b> 在前台选择金额和图案并当场付款，周一至周五 8:30–16:30。我们会通过电子邮件将 PDF 发送给您。</li><li><b>电话</b> 请致电 <a href="tel:+4971140795002">0711 40 79 50 02</a>。我们会以 PDF 形式通过电子邮件发送礼券。</li></ol>
-<p class="small muted" style="margin-top:14px">每张礼券都有编号、金额和签发日期。适用我们的 <a href="../../gutscheinbedingungen/">礼券条款</a>.</p>
+<p class="small muted" style="margin-top:14px">每张礼券都有编号、金额和签发日期。适用我们的 <a href="../voucher-terms/">礼券条款</a>.</p>
 </div></div></div></section>
 
 <section class="bg-white"><div class="wrap"><div class="grid g3">
@@ -183,8 +183,8 @@ d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</scrip
 <div class="box"><h3>医生指导</h3><p>每项治疗都从咨询开始。不适合您的，我们不会做。</p></div>
 </div></div></section>
 
-<section class="tight"><div class="wrap"><div class="hint"><p><b>收到礼券了吗？</b> 兑换方法如下。</p><a href="../../einloesen/" class="btn ghost small">兑换礼券</a></div></div></section>
-<section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>礼券可用于哪些服务？</summary><div>适用于 UMI Stuttgart 的所有服务，包括 UMI 医学和 UMI Longevity。适合哪项服务，我们会在医生咨询中与收礼人从容商定。</div></details><details><summary>礼券有效期多长？</summary><div>至购买后第三年的 12 月 31 日。因此，2026 年购买的礼券有效期至 2029 年 12 月 31 日。</div></details><details><summary>我如何收到礼券？</summary><div>无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，并在 24 小时内（周末则在下一个工作日）发送。您可直接打印或转发。</div></details><details><summary>如何付款？</summary><div>通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。</div></details><details><summary>在线购买的礼券可以撤销吗？</summary><div>可以，购买后 14 天内无需说明理由。最简便的方式是通过 <a href="../../widerruf/">撤销合同</a>，您会收到收件确认。我们将通过原支付方式退款。</div></details><details><summary>如果治疗费用高于或低于礼券金额怎么办？</summary><div>礼券金额从账单中抵扣。剩余金额作为余额保留；超出部分照常支付。</div></details><details><summary>我可以自己选择金额吗？</summary><div>可以，选择自选金额，€50 起。点击“选择金额”后选择金额，金额会自动显示在礼券上。</div></details><details><summary>有折扣或针对特定治疗的礼券吗？</summary><div>没有。作为医疗诊所，我们只提供全额价值礼券。哪种治疗合适，只能在医生咨询中决定。</div></details><details><summary>礼券可以转赠吗？</summary><div>可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可补发。</div></details><details><summary>医疗保险会报销用礼券支付的服务吗？</summary><div>这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>收到礼券了吗？</b> 兑换方法如下。</p><a href="../redeem/" class="btn ghost small">兑换礼券</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>礼券可用于哪些服务？</summary><div>适用于 UMI Stuttgart 的所有服务，包括 UMI 医学和 UMI Longevity。适合哪项服务，我们会在医生咨询中与收礼人从容商定。</div></details><details><summary>礼券有效期多长？</summary><div>至购买后第三年的 12 月 31 日。因此，2026 年购买的礼券有效期至 2029 年 12 月 31 日。</div></details><details><summary>我如何收到礼券？</summary><div>无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，并在 24 小时内（周末则在下一个工作日）发送。您可直接打印或转发。</div></details><details><summary>如何付款？</summary><div>通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。</div></details><details><summary>在线购买的礼券可以撤销吗？</summary><div>可以，购买后 14 天内无需说明理由。最简便的方式是通过 <a href="../withdrawal/">撤销合同</a>，您会收到收件确认。我们将通过原支付方式退款。</div></details><details><summary>如果治疗费用高于或低于礼券金额怎么办？</summary><div>礼券金额从账单中抵扣。剩余金额作为余额保留；超出部分照常支付。</div></details><details><summary>我可以自己选择金额吗？</summary><div>可以，选择自选金额，€50 起。点击“选择金额”后选择金额，金额会自动显示在礼券上。</div></details><details><summary>有折扣或针对特定治疗的礼券吗？</summary><div>没有。作为医疗诊所，我们只提供全额价值礼券。哪种治疗合适，只能在医生咨询中决定。</div></details><details><summary>礼券可以转赠吗？</summary><div>可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可补发。</div></details><details><summary>医疗保险会报销用礼券支付的服务吗？</summary><div>这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。</div></details></div></section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
