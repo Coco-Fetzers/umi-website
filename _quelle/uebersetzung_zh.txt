@@ -1,0 +1,2413 @@
+# Chinesische (vereinfachte) Übersetzung der Website UMI Stuttgart (Stand 12.12.2026)
+#
+# Aufbau: je Textbaustein "DE:" (deutscher Text wie auf der Seite) und darunter "ZH:".
+# "ZH: =" heißt: bleibt gleich. {€} = Betrag aus config.py, wird automatisch eingesetzt.
+# Fehlende Bausteine: python3 _quelle/build.py --fehlend zh
+# HWG: nur freigegebene deutsche Aussagen übersetzen, nichts hinzufügen oder zuspitzen.
+# Vor dem Livegang von einer Muttersprachlerin / einem Muttersprachler gegenlesen lassen.
+
+DE: Termin buchen
+ZH: 预约
+
+DE: Anrufen
+ZH: 致电
+
+DE: Telefon
+ZH: 电话
+
+DE: E-Mail
+ZH: 电子邮件
+
+DE: Home
+ZH: =
+
+DE: Brotkrumen
+ZH: 导航路径
+
+DE: UMI Medizin
+ZH: UMI 医学
+
+DE: UMI Longevity
+ZH: =
+
+DE: Kosten
+ZH: 费用
+
+DE: Kosten und Erstattung
+ZH: 费用与报销（德语）
+
+DE: Mehr zu Kosten und Erstattung
+ZH: 更多费用与报销信息（德语）
+
+DE: Fragen und Antworten
+ZH: 问与答
+
+DE: Pakete
+ZH: 套餐
+
+DE: Labor
+ZH: 实验室检查
+
+DE: Plan
+ZH: 计划
+
+DE: Plus
+ZH: =
+
+DE: Vital
+ZH: =
+
+DE: Kompass
+ZH: =
+
+DE: Kompass Plus
+ZH: =
+
+DE: Gespräch
+ZH: 咨询
+
+DE: Diagnostik
+ZH: 诊断
+
+DE: Begleitung
+ZH: 陪伴
+
+DE: Auswertung
+ZH: 评估
+
+DE: Behandlung
+ZH: 治疗
+
+DE: Messen
+ZH: 测量
+
+DE: Check-in
+ZH: 复查
+
+DE: Mehr erfahren →
+ZH: 了解更多（德语）→
+
+DE: Vereinfachte Darstellung
+ZH: 简化示意图
+
+DE: verfügbar ab Anfang 2027
+ZH: 2027 年初起提供
+
+DE: Verfügbar ab Anfang 2027
+ZH: 2027 年初起提供
+
+DE: ab Anfang 2027
+ZH: 2027 年初起
+
+DE: ja
+ZH: 是
+
+DE: nein
+ZH: 否
+
+DE: + zusätzlich
+ZH: + 另加
+
+DE: Cookies und Statistik
+ZH: Cookie 与统计
+
+DE: Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der
+ZH: 我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的
+
+DE: Datenschutzerklärung
+ZH: 隐私政策
+
+DE: Alle akzeptieren
+ZH: 全部接受
+
+DE: Nur notwendige
+ZH: 仅必要
+
+DE: Einstellungen
+ZH: 设置
+
+DE: Notwendig:
+ZH: 必要：
+
+DE: speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.
+ZH: 仅在此设备上保存您的选择。始终启用。
+
+DE: Statistik
+ZH: 统计
+
+DE: (Google Analytics)
+ZH: =
+
+DE: Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.
+ZH: 让我们了解哪些页面被访问，以及哪里不易找到方向。
+
+DE: Marketing
+ZH: 营销
+
+DE: (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)
+ZH: （Google Ads，广告效果衡量，不含个性化广告）
+
+DE: Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.
+ZH: 让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。
+
+DE: Auswahl speichern
+ZH: 保存选择
+
+DE: Namrata Kafle
+ZH: =
+
+DE: Aurelia Bürgler
+ZH: =
+
+DE: Michaela Gusic
+ZH: =
+
+DE: Evelyn Gentsch
+ZH: =
+
+DE: Namrata Kafle, Ärztliche Leitung, Innere Medizin
+ZH: Namrata Kafle，医疗主任，内科
+
+DE: Ärztliche Leitung, Innere Medizin
+ZH: 医疗主任，内科
+
+DE: Aurelia Bürgler, Heilpraktikerin
+ZH: Aurelia Bürgler，Heilpraktikerin（经国家许可的非医师自然疗法从业者）
+
+DE: Heilpraktikerin
+ZH: Heilpraktikerin（经国家许可的非医师自然疗法从业者）
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum
+ZH: Michaela Gusic，INUSpherese® 中心负责人
+
+DE: Leitung INUSpherese-Zentrum
+ZH: INUSpherese® 中心负责人
+
+DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
+ZH: Evelyn Gentsch，注册儿科护士，Phytopraktikerin（植物疗法顾问）
+
+DE: Examinierte Kinderkrankenschwester, Phytopraktikerin
+ZH: 注册儿科护士，Phytopraktikerin（植物疗法顾问）
+
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin
+ZH: Namrata Kafle，医疗主任，内科医生
+
+DE: Ärztliche Leitung, Ärztin für Innere Medizin
+ZH: 医疗主任，内科医生
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+ZH: Michaela Gusic，INUSpherese® 中心负责人，肾内科护士
+
+DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+ZH: INUSpherese® 中心负责人，肾内科护士
+
+DE: Wer Sie betreut
+ZH: 为您服务的团队
+
+DE: Wer dich betreut
+ZH: 为您服务的团队
+
+DE: Das ganze Team kennenlernen
+ZH: 认识整个团队（德语）
+
+DE: Alle im Team kennenlernen
+ZH: 认识整个团队（德语）
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+ZH: 医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
+ZH: 即使您自费，医疗服务也按照德国医生收费标准（GOÄ）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险通常不报销预防性服务。
+
+DE: Unsere Pakete sind Vorschläge.
+ZH: 我们的套餐仅为建议。
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.
+ZH: 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder du es wünschst. Den Umfang besprechen wir vorab mit dir.
+ZH: 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+ZH: 所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
+ZH: 所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
+
+DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
+ZH: 可提供约 500 项实验室指标。咨询时也乐意选择其他指标。
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.
+ZH: 可提供约 500 项实验室指标，咨询时也可按需选择其他指标。
+
+DE: Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+ZH: 想送给别人一份关注健康的时间吗？我们的礼券 {€} 起，适用于所有服务。
+
+DE: Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+ZH: 想送给别人一份关注健康的时间吗？我们的礼券 {€} 起，适用于所有服务。
+
+DE: Zu den Gutscheinen
+ZH: 前往礼券
+
+DE: ca. {€}
+ZH: 约 {€}
+
+DE: ab ca. {€}
+ZH: 约 {€} 起
+
+DE: ca. {€} je Infusion
+ZH: 每次输液约 {€}
+
+DE: Preis: ca. {€}
+ZH: 价格：约 {€}
+
+DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
+ZH: · 按 GOÄ 计费，可应要求提供费用估算
+
+DE: Zahlen in der Tabelle: Anzahl im Paket.
+ZH: 表中数字：套餐内包含的次数。
+
+DE: Im Paket enthalten
+ZH: 套餐包含
+
+DE: Alle Laborwerte im Detail
+ZH: 全部实验室指标详情
+
+DE: Und danach
+ZH: 之后
+
+DE: Der nächste Schritt
+ZH: 下一步
+
+DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
+ZH: 斯图加特环境医学研究所 · 位于法伊欣根的私人诊所与 INUSpherese® 中心
+
+DE: Medizin, die nach Ursachen sucht.
+ZH: 寻找病因的医学。
+
+DE: Prävention für langfristige Gesundheit.
+ZH: 为长期健康而预防。
+
+DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+ZH: UMI Stuttgart 将全面诊断与本地区少有的治疗方法相结合。面向长期不适的人群，以及所有希望保持健康的人。我们将常规医学诊断与环境医学、血液分离和自然疗法相结合。
+
+DE: Team kennenlernen
+ZH: 认识团队（德语）
+
+DE: Ich habe Beschwerden
+ZH: 我有不适症状
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
+ZH: 当检查结果正常但您仍感觉不适时，进行全面的查因。配合血液分离、热疗和自然疗法。
+
+DE: Ursachen finden →
+ZH: 寻找病因（德语）→
+
+DE: Ich will gesund bleiben
+ZH: 我想保持健康
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.
+ZH: 测量、了解、有针对性地行动。在医生指导下，不作承诺，并配以适合您日常生活的计划。
+
+DE: Wissen, wo du stehst →
+ZH: 了解您的健康状况 →
+
+DE: Wertgutscheine ab {€}
+ZH: 礼券 {€} 起
+
+DE: Schenken Sie Zeit für Gesundheit.
+ZH: 送出关注健康的时间。
+
+DE: Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.
+ZH: 适用于所有服务，有效期三年。以 PDF 形式通过电子邮件发送。
+
+DE: Gutschein wählen
+ZH: 选择礼券
+
+DE: Immer müde, aber die Werte sind normal?
+ZH: 总是疲惫，但检查结果正常？
+
+DE: Der Energie-Kompass schaut genauer hin.
+ZH: Energie-Kompass 会更仔细地查看。
+
+DE: Zum Energie-Kompass
+ZH: 前往 Energie-Kompass（德语）
+
+DE: Umweltmedizin
+ZH: 环境医学
+
+DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nicht in unseren Körper: Sie stehen im Verdacht, viele moderne Zivilisationskrankheiten wie beispielsweise viele neurodegenerative Erkrankungen zu begünstigen.
+ZH: 微塑料、PFAS、农药和重金属等环境毒素不应存在于我们体内：它们被怀疑会促进许多现代文明病，例如许多神经退行性疾病。
+
+DE: Was die Studien zeigen
+ZH: 研究结果（德语）
+
+DE: Mehr zur Umweltmedizin
+ZH: 更多环境医学信息（德语）
+
+DE: Apherese in Stuttgart
+ZH: 斯图加特的血液分离
+
+DE: INUSpherese und H.E.L.P.-Apherese
+ZH: INUSpherese® 与 H.E.L.P. 血液分离
+
+DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
+ZH: 血液分离是在体外过滤血浆，俗称“洗血”。UMI Stuttgart 提供这两种方法。作为认证的 INUS 合作伙伴，我们是斯图加特地区唯一提供 INUSpherese® 的机构。
+
+DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
+ZH: 照护您的团队拥有多年透析经验。如您希望，洗脱液分析可显示从您的血浆中过滤出了什么。
+
+DE: Mehr zur Apherese
+ZH: 更多血液分离信息
+
+DE: Was kostet das?
+ZH: 费用多少？
+
+DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
+ZH: INUSpherese® 循环：抽取血液，分离血浆与血细胞，血浆在过滤器中净化后与血细胞一起回输。留在过滤器中的物质可应要求作为洗脱液在实验室检测。
+
+DE: Sie
+ZH: 您
+
+DE: liegen bequem
+ZH: 舒适地躺着
+
+DE: Trennung
+ZH: 分离
+
+DE: Plasma und Blutzellen
+ZH: 血浆与血细胞
+
+DE: Filter
+ZH: 过滤器
+
+DE: INUSpherese® TKM58
+ZH: =
+
+DE: Eluat
+ZH: 洗脱液
+
+DE: auf Wunsch
+ZH: 应要求
+
+DE: Analyse im Labor
+ZH: 实验室分析
+
+DE: mit Begleitinfusion
+ZH: 配合伴随输液
+
+DE: Blut
+ZH: 血液
+
+DE: Plasma
+ZH: 血浆
+
+DE: Blutzellen
+ZH: 血细胞
+
+DE: gereinigtes Plasma
+ZH: 净化后的血浆
+
+DE: zurück in den Körper
+ZH: 回输体内
+
+DE: So arbeiten wir
+ZH: 我们的工作方式
+
+DE: Zuhören, genau hinschauen, gemeinsam planen
+ZH: 倾听、仔细查看、共同规划
+
+DE: Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.
+ZH: 详细深入，留出时间听您讲述并解答问题。
+
+DE: Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.
+ZH: 约 500 项实验室指标，以及超出常规体检的检查和测量。
+
+DE: Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.
+ZH: 一份书面计划，如您希望附费用估算。您可从容决定。
+
+DE: Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.
+ZH: 治疗、复查和随访预约，由固定的联系人负责。
+
+DE: Unser Team
+ZH: 我们的团队
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
+ZH: 一位医生、一位 Heilpraktikerin 以及具有血液分离经验的注册护士
+
+DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
+ZH: 前台的 Umweltmedizinisches Institut Stuttgart 标牌
+
+DE: Behandlungsraum für Apherese
+ZH: 血液分离治疗室
+
+DE: Heller Flur mit Bildern
+ZH: 挂有画作的明亮走廊
+
+DE: Unsere Räume ansehen
+ZH: 参观我们的诊室（德语）
+
+DE: Ihr Besuch bei uns
+ZH: 您的来访
+
+DE: Mitten in Stuttgart-Vaihingen
+ZH: 位于斯图加特-法伊欣根中心
+
+DE: Schulze-Delitzsch-Str. 38
+ZH: =
+
+DE: 70565 Stuttgart
+ZH: 70565 Stuttgart，德国
+
+DE: Montag bis Freitag, 8:30 bis 16:30 Uhr
+ZH: 周一至周五 8:30–16:30
+
+DE: info@umi-stuttgart.de
+ZH: =
+
+DE: Anfahrt und Ablauf
+ZH: 交通与流程
+
+DE: Sprechzimmer der Praxis
+ZH: 诊所诊室
+
+DE: Wir sind eine Privatpraxis
+ZH: 我们是一家私人诊所
+
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
+ZH: 我们接诊私人保险患者、享有 Beihilfe 的患者和自费患者。我们乐意事先告知费用，如您希望，也可提供书面费用估算。
+
+DE: › Gutscheine
+ZH: › 礼券
+
+DE: Wertgutscheine von UMI Stuttgart
+ZH: UMI Stuttgart 礼券
+
+DE: Schenken Sie
+ZH: 送出
+
+DE: Zeit für Gesundheit.
+ZH: 关注健康的时间。
+
+DE: Wertgutscheine zu 150, 300 und {€} oder als Wunschbetrag ab {€}, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.
+ZH: 面值 €150、€300 和 {€} 的礼券，或 {€} 起的自选金额，适用于 UMI Stuttgart 的所有服务，有效期三年。在线购买、安全支付，以 PDF 形式通过电子邮件接收，可打印或转发。礼券本身为德语。
+
+DE: Gutschein auswählen
+ZH: 选择礼券
+
+DE: So kaufen Sie
+ZH: 购买方式
+
+DE: Wertgutscheine
+ZH: 礼券
+
+DE: Drei feste Werte und ein Wunschbetrag
+ZH: 三种固定金额和一种自选金额
+
+DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
+ZH: 金额固定；收礼人之后与我们的医生一起选择服务。只需选择您最喜欢的图案。
+
+DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
+ZH: 放大查看礼券“Kleine Gesundheitspause” {€}
+
+DE: Ansehen
+ZH: 查看
+
+DE: Kleine Gesundheitspause
+ZH: =
+
+DE: Eine Pause nur für dich und deine Gesundheit.
+ZH: 一段只属于您和您健康的休憩时光。
+
+DE: {€} kaufen
+ZH: 购买 {€}
+
+DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
+ZH: 放大查看礼券“Zeit für deine Gesundheit” {€}
+
+DE: Zeit für deine Gesundheit
+ZH: =
+
+DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+ZH: 静下心来关注自己健康的时间。
+
+DE: Gutschein Gesundheit im Blick {€} groß ansehen
+ZH: 放大查看礼券“Gesundheit im Blick” {€}
+
+DE: Gesundheit im Blick
+ZH: =
+
+DE: Wissen, wo du stehst, und was du selbst tun kannst.
+ZH: 了解自己的状况，以及自己能做些什么。
+
+DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
+ZH: 放大查看礼券“Gesundheit nach Wunsch”，自选金额 {€} 起
+
+DE: Gesundheit nach Wunsch
+ZH: =
+
+DE: Ein Wert ganz nach deinem Wunsch.
+ZH: 金额完全由您决定。
+
+DE: Wunschbetrag
+ZH: 自选金额
+
+DE: ab {€}
+ZH: {€} 起
+
+DE: Betrag wählen
+ZH: 选择金额
+
+DE: Gutschein Insight {€} groß ansehen
+ZH: 放大查看礼券“Insight” {€}
+
+DE: Insight
+ZH: =
+
+DE: Ein Geschenk an dein zukünftiges Ich.
+ZH: 送给未来自己的礼物。
+
+DE: Gutschein Atempause {€} groß ansehen
+ZH: 放大查看礼券“Atempause” {€}
+
+DE: Atempause
+ZH: =
+
+DE: Gutschein Fokus {€} groß ansehen
+ZH: 放大查看礼券“Fokus” {€}
+
+DE: Fokus
+ZH: =
+
+DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
+ZH: 放大查看礼券“Aufbruch”，自选金额 {€} 起
+
+DE: Aufbruch
+ZH: =
+
+DE: Gutschein ansehen
+ZH: 查看礼券
+
+DE: Gutschein
+ZH: 礼券
+
+DE: Schließen
+ZH: 关闭
+
+DE: Vorderseite
+ZH: 正面
+
+DE: Vorderseite des Gutscheins
+ZH: 礼券正面
+
+DE: Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein
+ZH: 背面：我们会为您填写姓名、您的留言和礼券编号
+
+DE: Rückseite des Gutscheins
+ZH: 礼券背面
+
+DE: Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab {€}. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.
+ZH: 选择自选金额时，您可在下一步自行确定金额，{€} 起。金额随后会自动显示在可打印的礼券上。卡片上的示例仅供参考，并不代表可兑换特定服务。
+
+DE: Was man damit buchen kann
+ZH: 可用于哪些服务
+
+DE: Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:
+ZH: 我们提供的一切服务。以下是不同金额可涵盖内容的几个示例：
+
+DE: Wert
+ZH: 金额
+
+DE: zum Beispiel
+ZH: 例如
+
+DE: eine Infusion aus dem
+ZH: 一次输液，详见
+
+DE: Infusionsmenü
+ZH: 输液菜单（德语）
+
+DE: oder ein Vorgespräch
+ZH: 或一次预先咨询
+
+DE: mehrere
+ZH: 多次
+
+DE: Infusionen
+ZH: 输液（德语）
+
+DE: oder einen kleinen
+ZH: 或一次小型
+
+DE: Gesundheitscheck
+ZH: 健康检查
+
+DE: einen
+ZH: 一次
+
+DE: , eine
+ZH: 、一次
+
+DE: NAD+-Infusion
+ZH: NAD+ 输液（德语）
+
+DE: oder eine Sitzung
+ZH: 或一次
+
+DE: Ganzkörperhyperthermie
+ZH: 全身热疗（德语）
+
+DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
+ZH: {€} 起的任意金额，例如作为小小心意、作为补贴，或用于较大的项目，如
+
+DE: NAD+-Kur
+ZH: NAD+ 疗程（德语）
+
+DE: oder die
+ZH: 或
+
+DE: Apherese
+ZH: 血液分离
+
+DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
+ZH: 适合哪项服务，我们会在医生咨询中从容商定。
+
+DE: Online
+ZH: 在线
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
+ZH: 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。我们会制作带编号的礼券，并在 24 小时内（周末则在下一个工作日）以 PDF 形式通过电子邮件发送给您。
+
+DE: In der Praxis
+ZH: 在诊所
+
+DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
+ZH: 在前台选择金额和图案并当场付款，周一至周五 8:30–16:30。我们会通过电子邮件将 PDF 发送给您。
+
+DE: Am Telefon
+ZH: 电话
+
+DE: Rufen Sie uns an unter
+ZH: 请致电
+
+DE: . Wir schicken Ihnen den Gutschein als PDF per E-Mail.
+ZH: 。我们会以 PDF 形式通过电子邮件发送礼券。
+
+DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere
+ZH: 每张礼券都有编号、金额和签发日期。适用我们的
+
+DE: Gutscheinbedingungen
+ZH: 礼券条款（德语）
+
+DE: Drei Jahre gültig
+ZH: 有效期三年
+
+DE: Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.
+ZH: 有效期至购买后第三年的 12 月 31 日。有充足时间安排预约。
+
+DE: Für alle Leistungen
+ZH: 适用于所有服务
+
+DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
+ZH: UMI 医学与 UMI Longevity。余额会保留。
+
+DE: Ärztlich begleitet
+ZH: 医生指导
+
+DE: Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.
+ZH: 每项治疗都从咨询开始。不适合您的，我们不会做。
+
+DE: Sie haben einen Gutschein bekommen?
+ZH: 收到礼券了吗？
+
+DE: So lösen Sie ihn ein.
+ZH: 兑换方法如下。
+
+DE: Gutschein einlösen
+ZH: 兑换礼券（德语）
+
+DE: Wofür kann man den Gutschein einlösen?
+ZH: 礼券可用于哪些服务？
+
+DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
+ZH: 适用于 UMI Stuttgart 的所有服务，包括 UMI 医学和 UMI Longevity。适合哪项服务，我们会在医生咨询中与收礼人从容商定。
+
+DE: Wie lange gilt der Gutschein?
+ZH: 礼券有效期多长？
+
+DE: Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.
+ZH: 至购买后第三年的 12 月 31 日。因此，2026 年购买的礼券有效期至 2029 年 12 月 31 日。
+
+DE: Wie bekomme ich den Gutschein?
+ZH: 我如何收到礼券？
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
+ZH: 无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，并在 24 小时内（周末则在下一个工作日）发送。您可直接打印或转发。
+
+DE: Wie kann ich bezahlen?
+ZH: 如何付款？
+
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+ZH: 通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。
+
+DE: Kann ich einen online gekauften Gutschein widerrufen?
+ZH: 在线购买的礼券可以撤销吗？
+
+DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über
+ZH: 可以，购买后 14 天内无需说明理由。最简便的方式是通过
+
+DE: Vertrag widerrufen
+ZH: 撤销合同（德语）
+
+DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
+ZH: ，您会收到收件确认。我们将通过原支付方式退款。
+
+DE: Was passiert, wenn eine Behandlung mehr oder weniger kostet?
+ZH: 如果治疗费用高于或低于礼券金额怎么办？
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.
+ZH: 礼券金额从账单中抵扣。剩余金额作为余额保留；超出部分照常支付。
+
+DE: Kann ich den Betrag selbst wählen?
+ZH: 我可以自己选择金额吗？
+
+DE: Ja, beim Wunschbetrag, ab {€}. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.
+ZH: 可以，选择自选金额，{€} 起。点击“选择金额”后选择金额，金额会自动显示在礼券上。
+
+DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
+ZH: 有折扣或针对特定治疗的礼券吗？
+
+DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
+ZH: 没有。作为医疗诊所，我们只提供全额价值礼券。哪种治疗合适，只能在医生咨询中决定。
+
+DE: Kann ich den Gutschein weiterschenken?
+ZH: 礼券可以转赠吗？
+
+DE: Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.
+ZH: 可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可补发。
+
+DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
+ZH: 医疗保险会报销用礼券支付的服务吗？
+
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
+ZH: 这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。
+
+DE: › Termin und Kontakt
+ZH: › 预约与联系
+
+DE: Termin und Kontakt
+ZH: 预约与联系
+
+DE: Termin vereinbaren
+ZH: 预约
+
+DE: Am schnellsten online über Doctolib. Sie erreichen uns auch telefonisch oder per E-Mail, wir melden uns schnellstmöglich zurück.
+ZH: 最快捷的方式是通过 Doctolib 在线预约。您也可以通过电话或电子邮件联系我们，我们会尽快回复。
+
+DE: Online buchen bei Doctolib
+ZH: 通过 Doctolib 在线预约
+
+DE: Anrufen: 0711 40 79 50 02
+ZH: 致电：+49 711 40795002
+
+DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
+ZH: 首诊、长寿健康咨询、预先咨询和复诊均可通过 Doctolib（德语网站）全天候预约。也可为家属预约。
+
+DE: Zu Doctolib
+ZH: 前往 Doctolib
+
+DE: Fax 0711 40 18 92 96
+ZH: 传真 +49 711 40189296
+
+DE: Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+ZH: 请勿通过未加密的电子邮件发送医疗报告。就诊时带来即可。
+
+DE: Noch unsicher, was passt?
+ZH: 还不确定什么适合您？
+
+DE: Im
+ZH: 在
+
+DE: Vorgespräch
+ZH: 预先咨询
+
+DE: klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.
+ZH: 中，我们会明确是否以及如何能够帮助您。居住在巴登-符腾堡州以外的患者也可通过电话或视频进行。
+
+DE: Für Angehörige bieten wir ein eigenes
+ZH: 我们为家属提供专门的
+
+DE: Angehörigengespräch
+ZH: 家属咨询
+
+DE: an.
+ZH: 。
+
+DE: Adresse
+ZH: 地址
+
+DE: UMI Stuttgart – Umweltmedizinisches Institut
+ZH: UMI Stuttgart – 环境医学研究所
+
+DE: Anfahrt, Parken und Ablauf
+ZH: 交通、停车与流程
+
+DE: › Ihr Besuch bei uns
+ZH: › 您的来访
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.
+ZH: 我们位于斯图加特-法伊欣根 Schulze-Delitzsch-Str. 38。患者来自整个斯图加特地区及更远的地方。
+
+DE: Heller Flur mit Bildern in der Praxis
+ZH: 诊所内挂有画作的明亮走廊
+
+DE: In Google Maps öffnen
+ZH: 在 Google 地图中打开
+
+DE: Mit Bus und Bahn
+ZH: 公共交通
+
+DE: Angaben zu Haltestelle und Fußweg folgen.
+ZH: 最近车站及步行路线信息将陆续补充。
+
+DE: Mit dem Auto
+ZH: 自驾
+
+DE: Angaben zum Parken folgen.
+ZH: 停车信息将陆续补充。
+
+DE: Heller Flur mit Bildern und Sesseln
+ZH: 挂有画作和扶手椅的明亮走廊
+
+DE: So läuft Ihr erster Termin
+ZH: 您的首次就诊
+
+DE: Ankommen
+ZH: 到达
+
+DE: Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.
+ZH: 我们会在前台登记您的信息。请提前约 10 分钟到达。
+
+DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
+ZH: 由我们的医生进行详细问诊和检查。
+
+DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
+ZH: 抽血和测量，视就诊原因通常可在当天完成。
+
+DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
+ZH: 您会收到一份建议，如您希望附费用估算，然后从容决定。
+
+DE: Am Behandlungstag
+ZH: 治疗当天
+
+DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
+ZH: 血液分离、全身热疗和输液请预留充足时间。一次血液分离约需两到三小时，全身热疗含休息阶段约需两小时。事前请充分饮水并清淡饮食。
+
+DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
+ZH: 如您从较远的地方前来，我们乐意推荐附近的住宿。
+
+DE: Kann ich eine Begleitperson mitbringen?
+ZH: 我可以带人陪同吗？
+
+DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
+ZH: 当然可以。对于血液分离等较长时间的治疗，最好有人陪您回家。
+
+DE: Darf ich nach der Behandlung selbst Auto fahren?
+ZH: 治疗后我可以自己开车吗？
+
+DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
+ZH: 血液分离和全身热疗后，我们建议您不要自己开车。我们会事先与您沟通。
+
+DE: Was soll ich zum ersten Termin mitbringen?
+ZH: 首次就诊需要带什么？
+
+DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrungsergänzungen und, falls vorhanden, Ihren Gutschein.
+ZH: 既往检查结果、医生信函、化验结果、您的药物和补充剂清单，以及礼券（如有）。
+
+DE: Ist die Praxis barrierefrei?
+ZH: 诊所是否无障碍？
+
+DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
+ZH: 请先致电，我们一起商量如何为您的来访做好准备。
+
+DE: › Impressum
+ZH: › 法律声明
+
+DE: Impressum
+ZH: 法律声明（Impressum）
+
+DE: Angaben gemäß § 5 DDG
+ZH: 依据德国《数字服务法》（DDG）第 5 条提供的信息。本译文仅供参考，以德语版本为准。
+
+DE: UMI Stuttgart GmbH
+ZH: =
+
+DE: Umweltmedizinisches Institut Stuttgart
+ZH: Umweltmedizinisches Institut Stuttgart（斯图加特环境医学研究所）
+
+DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
+ZH: 商业登记：HRB 788067，斯图加特地方法院（Amtsgericht Stuttgart）
+
+DE: Umsatzsteuer-Identifikationsnummer: DE359171405
+ZH: 增值税识别号：DE359171405
+
+DE: Vertreten durch die Geschäftsführung: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+ZH: 法定代表（总经理）：Andreas Braig、Bettina Fetzer、Dirk Fetzer
+
+DE: Kontakt
+ZH: 联系方式
+
+DE: Telefon:
+ZH: 电话：
+
+DE: Fax: 0711 40 18 92 96
+ZH: 传真：+49 711 40189296
+
+DE: E-Mail:
+ZH: 电子邮件：
+
+DE: Ärztliche Leitung
+ZH: 医疗主任
+
+DE: Namrata Kafle, Ärztin
+ZH: Namrata Kafle，医生
+
+DE: Berufsrechtliche Angaben
+ZH: 职业规定
+
+DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
+ZH: 法定职业称谓：Ärztin/Arzt（医生），于德意志联邦共和国授予。
+
+DE: Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597 Stuttgart,
+ZH: 主管医师协会：Landesärztekammer Baden-Württemberg（州医师协会），Jahnstraße 40, 70597 Stuttgart，
+
+DE: www.aerztekammer-bw.de
+ZH: =
+
+DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
+ZH: 适用 Landesärztekammer Baden-Württemberg 的职业规范、巴登-符腾堡州《卫生职业协会法》（Heilberufe-Kammergesetz）以及德国医生收费标准（GOÄ）。相关规定可在州医师协会网站查阅。
+
+DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
+ZH: Heilpraktikerin：Aurelia Bürgler。职业称谓 Heilpraktikerin，依据德国《Heilpraktiker 法》（Heilpraktikergesetz）获得许可。按 Heilpraktiker 收费标准（GebüH）计费。
+
+DE: Berufshaftpflichtversicherung
+ZH: 职业责任保险
+
+DE: Allianz, Reutlingen. Räumlicher Geltungsbereich: Deutschland.
+ZH: Allianz，Reutlingen。适用地域：德国。
+
+DE: Verantwortlich für den Inhalt
+ZH: 内容负责人
+
+DE: Andreas Braig, UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart
+ZH: =
+
+DE: Verbraucherstreitbeilegung
+ZH: 消费者争议解决
+
+DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+ZH: 我们既不愿意也无义务参加消费者调解机构的争议解决程序。
+
+DE: Haftung für Inhalte und Links
+ZH: 内容与链接责任
+
+DE: Wir erstellen die Inhalte dieser Website mit Sorgfalt. Sie ersetzen keine ärztliche Beratung. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.
+ZH: 我们用心编写本网站的内容。内容不能替代医疗建议。我们链接的外部网站由其运营方对内容负责。一旦获悉违法情况，我们将立即删除相关链接。
+
+DE: Urheberrecht
+ZH: 版权
+
+DE: Texte, Bilder und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer Zustimmung.
+ZH: 本网站的文字、图片和设计受版权保护。超出版权法许可范围的任何使用均需征得我们的同意。
+
+DE: › Datenschutz
+ZH: › 隐私
+
+DE: Datenschutz
+ZH: 隐私政策
+
+DE: Stand: Dezember 2026
+ZH: 版本：2026 年 12 月。本译文仅供参考，以德语版本为准。
+
+DE: 1. Verantwortlich
+ZH: 1. 数据控制者
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+ZH: UMI Stuttgart GmbH，Schulze-Delitzsch-Str. 38，70565 Stuttgart，德国，电话
+
+DE: , E-Mail
+ZH: ，电子邮件
+
+DE: 2. Aufruf der Website
+ZH: 2. 访问网站
+
+DE: Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.
+ZH: 您访问网站时，我们的托管服务商（Host Europe GmbH）会在服务器日志中保存技术上必要的数据：IP 地址、日期和时间、访问的页面、浏览器和操作系统。这用于网站的安全运行（GDPR 第 6 条第 1 款 f 项）。日志会在短时间后删除。我们已与该服务商签订数据处理协议。
+
+DE: 3. Cookies, Statistik und Anzeigenmessung
+ZH: 3. Cookie、统计与广告效果衡量
+
+DE: 3.1 Ihre Einwilligung
+ZH: 3.1 您的同意
+
+DE: Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.
+ZH: 只有当您通过“Cookie 与统计”提示表示同意后，我们才会使用统计和营销服务（TDDDG 第 25 条第 1 款，GDPR 第 6 条第 1 款 a 项）。未经同意，网站不会加载任何来自 Google 的内容。字体从我们自己的服务器加载。
+
+DE: Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.
+ZH: 我们将您的选择保存在浏览器的本地存储中（选择、提示版本和日期）。这在技术上是必要的，以便我们遵从您的决定（TDDDG 第 25 条第 2 款第 2 项）。12 个月后，或当用途或所用服务发生变化时，我们会再次询问。您可随时通过页面底部的“Cookie 设置”链接更改或撤回同意，对将来生效。撤回后，我们会删除您浏览器中本网站的 Google Cookie（_ga、_gid、_gcl）。如您同意了统计或营销，在购买礼券后我们还会保存购买编号的简短校验值及日期，以免重复计算购买。该数据在 30 天内被考虑。
+
+DE: 3.2 Google Tag Manager
+ZH: =
+
+DE: Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.
+ZH: 获得您的同意后，我们会加载由 Google Ireland Limited（Gordon House, Barrow Street, Dublin 4, 爱尔兰，“Google”）提供的 Google Tag Manager。它控制加载下列哪些服务，本身不设置 Cookie。在此过程中，您的 IP 地址会传输给 Google。
+
+DE: 3.3 Statistik mit Google Analytics
+ZH: 3.3 使用 Google Analytics 进行统计
+
+DE: Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.
+ZH: 仅在您同意“统计”后。我们希望了解网站的使用情况，例如访问了哪些页面，以及是否点击了预约链接、电话号码或电子邮件地址。为此，Google Analytics 会设置 Cookie（_ga 及带 ID 的 _ga_，最长保存 2 年），并处理有关您的设备和浏览器、大致位置以及网站使用情况的信息。据 Google 称，Google Analytics 不保存 IP 地址。我们不使用 Google Signals。数据在 14 个月后删除。除所选礼券金额外，我们不传输任何表单输入。
+
+DE: 3.4 Anzeigenmessung mit Google Ads
+ZH: 3.4 使用 Google Ads 衡量广告效果
+
+DE: Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.
+ZH: 仅在您同意“营销”后。我们在 Google 上投放广告，并衡量广告是否带来了访问、对预约链接或电话号码的点击，或礼券购买。为此，Google 会设置 Cookie（例如 _gcl_au，最长保存 90 天）。我们不使用个性化广告或再营销。
+
+DE: 3.5 Google Consent Mode
+ZH: =
+
+DE: Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.
+ZH: 我们使用 Google 的同意模式（Consent Mode）。它告知 Google 服务您是否以及为何种目的表示了同意，以便其相应处理。
+
+DE: 3.6 Verantwortung und Übermittlung in die USA
+ZH: 3.6 责任与向美国传输
+
+DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
+ZH: 对于 Google Analytics，Google 代表我们处理数据（GDPR 第 28 条）。对于使用 Google Ads 的广告效果衡量，Google 部分承担自身责任，适用 Google Ads 数据保护条款。Google 可能将数据传输至美国的 Google LLC。Google LLC 已根据欧盟-美国数据隐私框架（Data Privacy Framework）获得认证。欧盟委员会已就此类传输作出充分性认定（GDPR 第 45 条）。更多信息：
+
+DE: Datenschutzerklärung von Google
+ZH: Google 隐私政策
+
+DE: 4. Kontakt per Telefon und E-Mail
+ZH: 4. 通过电话和电子邮件联系
+
+DE: Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.
+ZH: 当您致电或写信给我们时，我们会处理您的信息以答复您的询问（GDPR 第 6 条第 1 款 b 项，健康数据适用 GDPR 第 9 条第 2 款 h 项）。请勿通过未加密的电子邮件发送医疗报告。
+
+DE: 5. Terminbuchung über Doctolib
+ZH: 5. 通过 Doctolib 预约
+
+DE: Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.
+ZH: 在线预约时我们链接至 Doctolib。只有点击链接后您才会离开我们的网站。在该处的数据处理适用 Doctolib 的隐私政策。
+
+DE: 6. Gutscheinkauf
+ZH: 6. 购买礼券
+
+DE: Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.
+ZH: 在线购买礼券时，我们会将您转至 Stripe 的支付页面（Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, 爱尔兰）。您在该处填写电子邮件地址、支付信息，并可自愿填写收礼人姓名和个人留言。Stripe 处理付款；我们收到姓名、电子邮件地址、金额和礼券信息，用于制作和发送礼券（GDPR 第 6 条第 1 款 b 项）。我们按照法定保存期限保存账单数据（GDPR 第 6 条第 1 款 c 项）。Stripe 的数据处理另适用 Stripe 的隐私政策。购买礼券时我们不询问健康数据。
+
+DE: 7. Links zu sozialen Netzwerken
+ZH: 7. 社交网络链接
+
+DE: Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.
+ZH: 我们链接到我们在 Instagram 和 Facebook 上的页面。这些只是简单链接，点击前不会传输任何数据。
+
+DE: 8. Ihre Rechte
+ZH: 8. 您的权利
+
+DE: Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+ZH: 您享有访问、更正、删除、限制处理、数据可携带和反对的权利，以及向监管机构投诉的权利，例如巴登-符腾堡州数据保护与信息自由专员。
+
+DE: › Innere Medizin
+ZH: › 内科
+
+DE: Schwerpunkt · UMI Medizin
+ZH: 专业方向 · UMI 医学
+
+DE: Innere Medizin in Stuttgart-Vaihingen
+ZH: 斯图加特-法伊欣根内科
+
+DE: Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.
+ZH: 全面的内科检查，包括化验、静息心电图和上腹部超声。用于查明不适原因，也可作为全面的预防性检查。
+
+DE: Erstgespräch buchen
+ZH: 预约首诊
+
+DE: EKG-Kurve auf Papier
+ZH: 纸上的心电图曲线
+
+DE: Für wen dieser Schwerpunkt da ist
+ZH: 适合人群
+
+DE: Sie möchten Beschwerden internistisch abklären lassen
+ZH: 您希望由内科医生评估您的不适
+
+DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
+ZH: 您作为私人保险或自费患者希望进行全面的预防性检查
+
+DE: Sie suchen eine zweite Meinung zu Befunden
+ZH: 您希望就检查结果获得第二意见
+
+DE: So gehen wir vor
+ZH: 我们的流程
+
+DE: Erstgespräch und Untersuchung
+ZH: 首诊与检查
+
+DE: Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung.
+ZH: 问诊、体格检查、血压、脉搏和血氧饱和度。
+
+DE: Technische Untersuchungen
+ZH: 仪器检查
+
+DE: Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf.
+ZH: 静息心电图、上腹部超声（肝、胆囊、胰腺、肾），必要时做肺功能检查。
+
+DE: Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung.
+ZH: 筛查肝、肾和甲状腺功能，并根据问题扩展。
+
+DE: Befundgespräch
+ZH: 结果咨询
+
+DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
+ZH: 结果、建议，必要时制定治疗计划。
+
+DE: Untersuchungszimmer mit Liege
+ZH: 带检查床的检查室
+
+DE: Passend dazu
+ZH: 相关内容
+
+DE: Energie-Kompass
+ZH: =
+
+DE: Bei anhaltender Erschöpfung ohne klaren Befund.
+ZH: 适用于无明确病因的长期疲惫。
+
+DE: Zum Energie-Kompass →
+ZH: 前往 Energie-Kompass（德语）→
+
+DE: UMI Kompass: Start, Plus und Vital
+ZH: UMI Kompass：Start、Plus 和 Vital
+
+DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
+ZH: 循序渐进的三个级别：从带测量的咨询到全面的实验室套餐。
+
+DE: Stufe 1
+ZH: 第 1 级
+
+DE: Stufe 2
+ZH: 第 2 级
+
+DE: Stufe 3
+ZH: 第 3 级
+
+DE: UMI Kompass Start
+ZH: =
+
+DE: UMI Kompass Plus
+ZH: =
+
+DE: UMI Kompass Vital
+ZH: =
+
+DE: ohne Labor
+ZH: 不含化验
+
+DE: Gesundheitscheck mit Arztgespräch und VNS-Analyse.
+ZH: 包含医生咨询和自主神经系统（ANS）分析的健康检查。
+
+DE: rund 35 Laborwerte
+ZH: 约 35 项实验室指标
+
+DE: rund 50 Laborwerte
+ZH: 约 50 项实验室指标
+
+DE: Gesundheitscheck mit UMI Kernprofil.
+ZH: 包含 UMI Kernprofil（基础套餐）的健康检查。
+
+DE: Gesundheitscheck mit UMI Vitalprofil.
+ZH: 包含 UMI Vitalprofil 的健康检查。
+
+DE: (darin enthalten Labor UMI Kernprofil ca. {€})
+ZH: （含 UMI Kernprofil 化验约 {€}）
+
+DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
+ZH: （含 UMI Vitalprofil 化验约 {€}）
+
+DE: Start
+ZH: Start
+
+DE: Ärztliches Gespräch (ca. 60 Minuten)
+ZH: 医生咨询（约 60 分钟）
+
+DE: Messung des vegetativen Nervensystems (VNS)
+ZH: 自主神经系统（ANS）测量
+
+DE: Blutgasanalyse (BGA)
+ZH: 血气分析（BGA）
+
+DE: Befundbesprechung (ca. 30 Minuten)
+ZH: 结果咨询（约 30 分钟）
+
+DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
+ZH: UMI Kernprofil：血常规、肾功能和肝功能指标、矿物质、维生素 D、血脂、HbA1c、超敏 C 反应蛋白、铁蛋白
+
+DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
+ZH: UMI Vitalprofil 另含：Lp(a)、B 族维生素和叶酸、Omega-3 指数、微量元素、氧化应激、转铁蛋白饱和度
+
+DE: UMI Kernprofil
+ZH: =
+
+DE: Großes Blutbild
+ZH: 全血细胞计数及分类
+
+DE: Nieren- und Leberwerte
+ZH: 肾功能和肝功能指标
+
+DE: Natrium, Kalium, Calcium, Magnesium
+ZH: 钠、钾、钙、镁
+
+DE: Vitamin D
+ZH: 维生素 D
+
+DE: Cholesterin, HDL, LDL, Triglyceride
+ZH: 胆固醇、HDL、LDL、甘油三酯
+
+DE: HbA1c (Langzeitzucker)
+ZH: HbA1c（长期血糖）
+
+DE: hs-CRP
+ZH: 超敏 C 反应蛋白（hs-CRP）
+
+DE: Ferritin
+ZH: 铁蛋白
+
+DE: UMI Vitalprofil, zusätzlich
+ZH: UMI Vitalprofil 另含
+
+DE: Lipoprotein(a)
+ZH: 脂蛋白(a)
+
+DE: Vitamine B1, B2, B6, B12 und Folsäure
+ZH: 维生素 B1、B2、B6、B12 和叶酸
+
+DE: Omega-3-Index
+ZH: Omega-3 指数
+
+DE: Selen, Zink, Kupfer, Mangan
+ZH: 硒、锌、铜、锰
+
+DE: Malondialdehyd (MDA) und oxidiertes LDL
+ZH: 丙二醛（MDA）和氧化 LDL
+
+DE: Transferrinsättigung
+ZH: 转铁蛋白饱和度
+
+DE: Ersetzt das den Hausarzt?
+ZH: 这能代替我的家庭医生吗？
+
+DE: Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht.
+ZH: 不能。我们乐意与您的家庭医生合作，如您希望，会把检查报告发送给他/她。
+
+DE: Wird die Untersuchung erstattet?
+ZH: 检查费用可以报销吗？
+
+DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
+ZH: 如有医学原因，私人保险和 Beihilfe 通常按其条款报销。纯预防性检查往往只能部分报销。
+
+DE: › Apherese
+ZH: › 血液分离
+
+DE: Apherese in Stuttgart · INUSpherese-Zentrum
+ZH: 斯图加特血液分离 · INUSpherese® 中心
+
+DE: INUSpherese®-Zentrum Stuttgart
+ZH: 斯图加特 INUSpherese® 中心
+
+DE: Blutplasma filtern, Belastungsstoffe reduzieren
+ZH: 过滤血浆，减少有害物质
+
+DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
+ZH: INUSpherese® 俗称“洗血”，您的血浆在体外通过精细的特殊过滤器后再回输。过滤器会截留大分子蛋白、脂肪及与之结合的物质。留在过滤器中的物质可在实验室检测。我们是斯图加特地区唯一提供 INUSpherese® 的机构。
+
+DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
+ZH: 过滤您自己的血浆，无需置换液
+
+DE: Ambulant, etwa 2 bis 3 Stunden
+ZH: 门诊治疗，约 2 至 3 小时
+
+DE: Wichtige Eiweiße und Elektrolyte bleiben erhalten
+ZH: 重要的蛋白质和电解质得以保留
+
+DE: Preise und Pakete ansehen ↓
+ZH: 查看价格和套餐 ↓
+
+DE: Erstgespräch vereinbaren
+ZH: 预约首诊
+
+DE: Info-Abend am 13. Januar
+ZH: 1 月 13 日信息说明会（德语）
+
+DE: Patientin entspannt während einer Apherese-Behandlung
+ZH: 患者在血液分离治疗中放松
+
+DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
+ZH: 自 2023 年起为认证 INUS 合作伙伴。斯图加特地区唯一的 INUSpherese® 中心，与研发该方法的 Cham 的 INUS Medical Center 密切合作。
+
+DE: Behandlungsraum für die INUSpherese mit Liegesesseln
+ZH: 配有躺椅的 INUSpherese® 治疗室
+
+DE: Teil 1
+ZH: 第 1 部分
+
+DE: Teil 2
+ZH: 第 2 部分
+
+DE: Teil 3
+ZH: 第 3 部分
+
+DE: Was sich im Blut ansammeln kann
+ZH: 血液中可能积累什么
+
+DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
+ZH: 我们的血液不仅运输营养和氧气。随着时间推移，通过食物、水、空气和日常用品摄入的物质，或身体自身产生的物质，也可能在血液中积累。概览：
+
+DE: Entzündungsbotenstoffe
+ZH: 炎症信使
+
+DE: z. B. Interleukine, CRP
+ZH: 例如白细胞介素、CRP
+
+DE: Woher:
+ZH: 来源：
+
+DE: Der Körper bildet sie selbst, wenn das Immunsystem aktiv ist.
+ZH: 免疫系统活跃时由身体自身产生。
+
+DE: Was man weiß:
+ZH: 已知情况：
+
+DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
+ZH: 如果它们长期轻度升高，研究人员称之为“隐性炎症”。这与长期疲惫以及关节和肌肉不适有关。
+
+DE: Autoantikörper
+ZH: 自身抗体
+
+DE: fehlgeleitete Antikörper
+ZH: 方向错误的抗体
+
+DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
+ZH: 免疫系统产生针对身体自身结构的抗体。
+
+DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
+ZH: 自身抗体在自身免疫性疾病中起作用。其中一些与神经系统和循环系统不适以及疲惫有关。
+
+DE: Umweltstoffe
+ZH: 环境物质
+
+DE: PFAS, Mikroplastik, Schwermetalle
+ZH: PFAS、微塑料、重金属
+
+DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
+ZH: 来自包装、涂层锅具、衣物、水、空气和食物。身体对其中许多物质的分解非常缓慢。
+
+DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
+ZH: 如今每个人的血液中都带有它们的痕迹。哪些物质以及多少剂量对健康有影响，是深入研究的课题。
+
+DE: Blutfette
+ZH: 血脂
+
+DE: Fette im Blut
+ZH: 血液中的脂肪
+
+DE: Teils aus der Ernährung, teils erblich bedingt.
+ZH: 部分来自饮食，部分为遗传。
+
+DE: Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.
+ZH: 血脂升高是公认的血管狭窄和心血管疾病风险因素。
+
+DE: Fibrinogen
+ZH: 纤维蛋白原
+
+DE: Gerinnungseiweiß
+ZH: 凝血蛋白
+
+DE: Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.
+ZH: 身体产生的一种蛋白质，对血液凝固很重要。
+
+DE: Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.
+ZH: 水平升高会使血液更黏稠，并与循环障碍和较高的心血管风险有关。
+
+DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur im Einzelfall beurteilen. Ein Teil davon lässt sich im Blut messen.
+ZH: 这些物质是否以及在多大程度上对您有影响，只能个别评估。其中一些可在血液中测量。
+
+DE: Was die INUSpherese® aus dem Plasma filtert
+ZH: INUSpherese® 从血浆中过滤什么
+
+DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
+ZH: 血液中的许多物质并非自由漂浮，而是与大分子蛋白和脂肪结合。过滤器正是在此发挥作用。它让水、盐和大多数营养物质等小成分通过，截留较大的分子，以及与之结合的大部分物质。
+
+DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
+ZH: 与血浆置换不同，您不会损失大量电解质或重要蛋白质。
+
+DE: Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.
+ZH: 技术上：血液首先被分离为血细胞和血浆。只有血浆流经带选择性膜的 TKM58 二级过滤器，然后再与血细胞合并。
+
+DE: Prinzip des Filters: Kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe gehen durch den Filter, große Eiweiße und Fette und daran gebundene Stoffe bleiben zurück.
+ZH: 过滤器原理：水、盐和大多数营养物质等小成分可通过过滤器；大分子蛋白、脂肪及与之结合的物质被截留。
+
+DE: Plasma vor dem Filter
+ZH: 过滤前的血浆
+
+DE: Gereinigtes Plasma, zurück zu Ihnen
+ZH: 净化后的血浆，回输给您
+
+DE: große Eiweiße und Fette
+ZH: 大分子蛋白和脂肪
+
+DE: daran gebundene Stoffe
+ZH: 与之结合的物质
+
+DE: Wasser, Salze, die meisten Nährstoffe
+ZH: 水、盐、大多数营养物质
+
+DE: In Studien gemessen
+ZH: 研究中的测量结果
+
+DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
+ZH: 治疗后白细胞介素-6 和 CRP 明显降低。
+
+DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
+ZH: 治疗后某些自身抗体降低。
+
+DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
+ZH: 在初步的小型研究中，血浆中的 PFAS 降低。在滤液中发现了微塑料痕迹。
+
+DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
+ZH: 治疗后血脂明显降低。
+
+DE: Fibrinogen war nach der Behandlung deutlich niedriger.
+ZH: 治疗后纤维蛋白原明显降低。
+
+DE: Was der Filter außerdem zurückhalten kann
+ZH: 过滤器还能截留什么
+
+DE: Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:
+ZH: 如果其他物质与大分子蛋白或脂肪结合，过滤器也能截留它们：
+
+DE: Chemikalien wie Pestizide und organische Lösemittel
+ZH: 农药和有机溶剂等化学物质
+
+DE: Schwermetalle und an Metalle gebundene Stoffe
+ZH: 重金属及与金属结合的物质
+
+DE: Entzündungsbotenstoffe wie Zytokine
+ZH: 细胞因子等炎症信使
+
+DE: Immunkomplexe, Autoantikörper und Allergene
+ZH: 免疫复合物、自身抗体和过敏原
+
+DE: an Eiweiße oder Fette gebundene Stoffwechselprodukte
+ZH: 与蛋白质或脂肪结合的代谢产物
+
+DE: Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.
+ZH: 这些来自个别病例报告和测量，或制造商提供的信息。目前尚无较大规模的长期研究。
+
+DE: Zur Studienlage:
+ZH: 关于证据现状：
+
+DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
+ZH: 研究表明，这些数值在治疗后立即明显降低。这是否以及如何影响个人的不适症状，尚未在大型对照研究中得到检验。
+
+DE: Alle Studien mit Quellen und Grenzen
+ZH: 全部研究及来源与局限（德语）
+
+DE: Eluat-Analyse
+ZH: 洗脱液分析
+
+DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
+ZH: 治疗前的数值。治疗后的数值。以及两者之间留在过滤器中的物质。
+
+DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
+ZH: 过滤器截留的物质可由实验室检测。这样您就能白纸黑字地看到从您的血浆中过滤出了什么。我们会记录结果，以便比较变化并有针对性地规划后续治疗。
+
+DE: Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. {€} bis {€}.
+ZH: 洗脱液分析为可选项，视检测项目费用约 {€} 至 {€}。
+
+DE: Erkennen Sie sich wieder?
+ZH: 这些情况您熟悉吗？
+
+DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
+ZH: INUSpherese® 并非适合所有人，也不能替代任何必要的治疗。但可以考虑作为补充。也许以下某一点适用于您：
+
+DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
+ZH: 您的炎症指标反复轻度升高，却找不到明确原因？
+
+DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
+ZH: 您长期感到疲惫，常规检查却无法给出解释？
+
+DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
+ZH: 您患有自身免疫性疾病，正在寻找当前治疗的补充？
+
+DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösungsmitteln, Metallen oder PFAS?
+ZH: 您在工作或生活中接触过环境物质，例如溶剂、金属或 PFAS？
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
+ZH: 您对香味、化学品或烟气的反应比别人更敏感？
+
+DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
+ZH: 您有可能与炎症相关的长期关节或肌肉不适？
+
+DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen, bei denen Antikörper oder Umweltstoffe eine Rolle spielen könnten?
+ZH: 您手脚有刺痛或麻木等感觉异常，可能与抗体或环境物质有关？
+
+DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
+ZH: 我们会在首诊时明确 INUSpherese® 是否适合您。
+
+DE: Sie müssen das nicht selbst einschätzen.
+ZH: 您不必自己判断。
+
+DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
+ZH: 在首诊中，我们会查看您的病史和化验结果，并坦诚告诉您 INUSpherese® 是否适合您，或其他方法是否更合适。
+
+DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
+ZH: 有其他不适？也请与我们联系：
+
+DE: So läuft es ab
+ZH: 流程
+
+DE: Aufklärungsgespräch
+ZH: 知情告知咨询
+
+DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
+ZH: 病史、不适、目标及可能的禁忌症。医生咨询至少在首次治疗前 24 小时进行，远道而来者可通过电话进行。
+
+DE: Labor vorher (optional)
+ZH: 事先化验（可选）
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
+ZH: 我们测量对您而言重要的指标。
+
+DE: Zwei Behandlungen
+ZH: 两次治疗
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
+ZH: 您舒适地躺着，双臂肘窝各留置一个通路。约 2 至 3 小时，我们的团队全程陪伴。通常两次治疗间隔两到三天。
+
+DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
+ZH: 比较治疗前后的数值，如您希望可做洗脱液分析。
+
+DE: Was dazugehört
+ZH: 包含内容
+
+DE: Ausführliche Anamnese vor dem ersten Termin
+ZH: 首次就诊前的详细问诊
+
+DE: Körperliche Untersuchung und Arztgespräch vor jeder Behandlung
+ZH: 每次治疗前的体格检查和医生咨询
+
+DE: Überwachung von Kreislauf und Vitalwerten während der Behandlung
+ZH: 治疗期间监测循环和生命体征
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten
+ZH: 每次治疗配合一次含维生素 C、谷胱甘肽和 B 族维生素的伴随输液，已含在价格中
+
+DE: Auf Wunsch Analyse des Eluats in einem externen Labor, ca. {€} bis {€} je nach Umfang
+ZH: 应要求在外部实验室进行洗脱液分析，视范围约 {€} 至 {€}
+
+DE: Nachgespräch
+ZH: 复查咨询
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
+ZH: 3 至 4 天内两次治疗
+
+DE: Folgebehandlungen je
+ZH: 后续治疗，每次
+
+DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
+ZH: 按 GOÄ 计算的预计费用，可应要求提供费用估算
+
+DE: Als festes Paket:
+ZH: 固定套餐：
+
+DE: INUSpherese-Pakete
+ZH: INUSpherese® 套餐
+
+DE: Wann wir keine INUSpherese® machen
+ZH: 何时不进行 INUSpherese®
+
+DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
+ZH: 每次治疗前，我们的医生会检查是否存在禁忌。例如：
+
+DE: instabiler Kreislauf oder eine schwere akute Erkrankung
+ZH: 循环不稳定或严重的急性疾病
+
+DE: eine aktive schwere Infektion
+ZH: 活动性严重感染
+
+DE: ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung
+ZH: 明显的凝血障碍或出血倾向增加
+
+DE: Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen
+ZH: 对所用抗凝剂不耐受
+
+DE: schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen
+ZH: 静脉条件差或存在相关心血管疾病
+
+DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.
+ZH: 请携带您的药物清单。部分药物（例如治疗高血压的 ACE 抑制剂）需事先检查。
+
+DE: INUSpherese, H.E.L.P. und andere Verfahren
+ZH: INUSpherese®、H.E.L.P. 及其他方法
+
+DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
+ZH: 血液分离是在体外处理血液后再回输的各种方法的统称。它们的区别在于从血液中过滤什么。我们会在咨询中明确哪种方法适合您。
+
+DE: Verfahren
+ZH: 方法
+
+DE: Kurz erklärt
+ZH: 简述
+
+DE: Bei UMI
+ZH: UMI 提供
+
+DE: INUSpherese®
+ZH: =
+
+DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
+ZH: 血浆双重过滤截留与蛋白质和脂肪结合的物质，如 PFAS 和重金属
+
+DE: H.E.L.P.-Apherese
+ZH: H.E.L.P. 血液分离
+
+DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
+ZH: 滤除可能参与形成微小血凝块（微血栓）的血脂和凝血蛋白
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
+ZH: 超适应症使用，仅在医生评估后 ·
+
+DE: Mehr zur H.E.L.P.-Apherese
+ZH: 更多 H.E.L.P. 血液分离信息
+
+DE: Lipidapherese
+ZH: 脂质分离
+
+DE: Sammelbegriff für Verfahren, die vor allem Blutfette senken
+ZH: 主要降低血脂的方法的统称
+
+DE: Immunadsorption
+ZH: 免疫吸附
+
+DE: bindet gezielt Antikörper an eine Säule
+ZH: 将抗体选择性地结合到吸附柱上
+
+DE: Plasmaaustausch
+ZH: 血浆置换
+
+DE: Plasma wird verworfen und durch eine Lösung ersetzt
+ZH: 弃去血浆并以溶液替代
+
+DE: Dialyse
+ZH: 透析
+
+DE: ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut
+ZH: 替代肾功能，从血液中滤除通常经尿液排出的小分子物质
+
+DE: Unser Team und Ihre Sicherheit
+ZH: 我们的团队与您的安全
+
+DE: Ihre INUSpherese® betreut unsere Ärztin
+ZH: 您的 INUSpherese® 由我们的医生
+
+DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+ZH: （内科医生）与两名注册护士共同负责。
+
+DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
+ZH: 负责我们的 INUSpherese® 中心，拥有 25 年以上透析经验，最近担任 Klinikum Stuttgart 透析科负责人。
+
+DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
+ZH: 是注册儿科护士，在图宾根大学医院儿童透析领域拥有多年经验。
+
+DE: Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.
+ZH: 她们共同陪伴您从预先咨询到结果评估。
+
+DE: Kostenloser Info-Abend
+ZH: 免费信息说明会（德语）
+
+DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
+ZH: 2027 年 1 月 13 日（周三）17:00
+
+DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
+ZH: 欢迎了解我们：我们将介绍 INUSpherese® 的原理、实验室检测哪些指标以及可能适合哪些人。约 45 分钟讲解，随后 30 分钟答疑。说明会以德语进行。
+
+DE: Zum Info-Abend anmelden
+ZH: 报名参加信息说明会
+
+DE: Anmelden per Telefon
+ZH: 电话报名
+
+DE: Programm
+ZH: 日程
+
+DE: Vorstellung Praxis und Team
+ZH: 介绍诊所和团队
+
+DE: Was ist Umweltmedizin?
+ZH: 什么是环境医学？
+
+DE: So funktioniert die INUSpherese®
+ZH: INUSpherese® 的原理
+
+DE: Was ergänzend möglich ist
+ZH: 还有哪些可能
+
+DE: Pakete zur INUSpherese
+ZH: INUSpherese® 套餐
+
+DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
+ZH: 套餐层层递进。每个价格涵盖整个套餐。
+
+DE: INUSpherese ++
+ZH: =
+
+DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
+ZH: 包含 INUSpherese + 的全部内容，另加六周后的第二轮。
+
+DE: INUSpherese +
+ZH: =
+
+DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
+ZH: 包含 INUSpherese 的全部内容，另加一次全身热疗。
+
+DE: INUSpherese
+ZH: =
+
+DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
+ZH: 起点：3 至 4 天内两次治疗，配合伴随诊断。
+
+DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
+ZH: 事先知情告知咨询（{€}，已含在套餐价格中）
+
+DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
+ZH: 3 至 4 天内 2 次 INUSpherese® 治疗
+
+DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
+ZH: 2 次含维生素 C、谷胱甘肽和 B 族维生素的伴随输液，每次治疗一次（已含在价格中）
+
+DE: Dunkelfeldmikroskopie vorher und nachher
+ZH: 治疗前后暗视野显微镜检查
+
+DE: Blutgasanalyse (BGA) vorher und nachher
+ZH: 治疗前后血气分析（BGA）
+
+DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpreis enthalten)
+ZH: 洗脱液分析可选，视范围约 {€} 至 {€}（不含在套餐价格中）
+
+DE: 1 Sitzung Ganzkörperhyperthermie
+ZH: 1 次全身热疗
+
+DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
+ZH: 再加 1 次全身热疗（共 2 次）
+
+DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
+ZH: 6 周后：再加 1 次 INUSpherese®、1 次伴随输液和 1 次全身热疗
+
+DE: Ist das eine Dialyse?
+ZH: 这是透析吗？
+
+DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
+ZH: 不是。透析替代肾功能，从全血中滤除小分子物质。INUSpherese® 则从血浆中选择性地滤除大分子。
+
+DE: Ist die INUSpherese® eine Blutwäsche?
+ZH: INUSpherese® 是“洗血”吗？
+
+DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
+ZH: 俗称如此。严格来说并不是清洗全血：您的血浆与血细胞分离，通过精细的特殊过滤器后与血细胞一起回输。该方法的专业名称是双重过滤血液分离。
+
+DE: Bekomme ich fremdes Plasma?
+ZH: 我会输入别人的血浆吗？
+
+DE: Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig.
+ZH: 不会。过滤并回输的是您自己的血浆，无需置换液。
+
+DE: Tut das weh und ist es gut verträglich?
+ZH: 会疼吗？耐受性如何？
+
+DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
+ZH: 您主要会感到肘窝处的针刺；治疗本身疼痛很轻。与所有涉及循环的治疗一样，可能出现头晕或淤青等副作用。我们会事先详细告知。
+
+DE: Wie viele Behandlungen brauche ich?
+ZH: 我需要多少次治疗？
+
+DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+ZH: 这取决于您的数值和目标。我们通常从间隔两到三天的两次治疗开始。是否需要进一步治疗，根据您的数值和变化决定。
+
+DE: Was kostet die INUSpherese®?
+ZH: INUSpherese® 费用多少？
+
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+ZH: 预计费用：知情告知咨询 {€}，3 至 4 天内两次治疗 {€}，后续治疗每次 {€}。两次治疗包括检查、监测和伴随输液。您不需要的项目不收费。如您希望，可事先获得书面费用估算。
+
+DE: Zahlt das meine Krankenkasse?
+ZH: 医疗保险会支付吗？
+
+DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
+ZH: 通常不会：在我们诊所，INUSpherese® 为自费服务。视保险条款和原因，私人保险和 Beihilfe 在个别情况下会报销部分费用。我们为您提供咨询，并准备申请所需文件。
+
+DE: Kann ich auch nur eine Sitzung buchen?
+ZH: 可以只预约一次吗？
+
+DE: Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten.
+ZH: 可以，单次治疗可行。我们会事先告知费用。套餐适合希望有固定框架并配合诊断的人。
+
+DE: Muss ich in Stuttgart übernachten?
+ZH: 我需要在斯图加特过夜吗？
+
+DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe.
+ZH: 不一定。如您从较远的地方前来，我们可推荐附近的住宿。
+
+DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
+ZH: INUSpherese® 是否适合您，由我们共同决定，
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
+ZH: 在医生咨询之后，并结合您的数值。
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
+ZH: 在医生咨询之后，并结合您的数值。电话
+
+DE: › H.E.L.P.-Apherese
+ZH: › H.E.L.P. 血液分离
+
+DE: Apherese · UMI Medizin
+ZH: 血液分离 · UMI 医学
+
+DE: H.E.L.P.-Apherese in Stuttgart
+ZH: 斯图加特 H.E.L.P. 血液分离
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
+ZH: 超适应症使用，仅在医生评估后
+
+DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+ZH: H.E.L.P. 血液分离是一种已应用 30 多年的血液分离方法。您的血浆在体外处理：可能参与形成微小血凝块（微血栓）的血脂和凝血蛋白被沉淀并滤除。之后血浆回输给您。
+
+DE: Nur nach ärztlicher Prüfung
+ZH: 仅在医生评估后
+
+DE: Aufklärungsgespräch vereinbaren
+ZH: 预约知情告知咨询
+
+DE: Vergleich der Verfahren
+ZH: 方法比较
+
+DE: Behandlungsraum für Apherese bei UMI Stuttgart
+ZH: UMI Stuttgart 的血液分离治疗室
+
+DE: So funktioniert es
+ZH: 原理
+
+DE: Ausfällen statt nur filtern
+ZH: 沉淀，而不只是过滤
+
+DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
+ZH: 血液首先被分离为血细胞和血浆。向血浆中加入肝素和酸性缓冲液。由此 pH 值改变，血脂和凝血蛋白（例如纤维蛋白原）等某些成分会沉淀出来，并被过滤器截留。这些蛋白质可能参与形成微小血凝块（微血栓）。
+
+DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
+ZH: 随后血浆被重新中和，与您的血细胞合并，经另一侧手臂的静脉回输。
+
+DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
+ZH: H.E.L.P. 血液分离循环：抽取血液，分离血浆与血细胞，血浆在过滤器中净化后与血细胞一起回输。
+
+DE: H.E.L.P.
+ZH: =
+
+DE: Was ausgefällt wird
+ZH: 沉淀的物质
+
+DE: Welche Bestandteile das Verfahren erfasst
+ZH: 该方法针对的成分
+
+DE: CRP
+ZH: =
+
+DE: ein Entzündungswert
+ZH: 一种炎症指标
+
+DE: ein Gerinnungseiweiß
+ZH: 一种凝血蛋白
+
+DE: Microclots
+ZH: 微血栓
+
+DE: kleinste Gerinnsel im Blut
+ZH: 血液中的微小血凝块
+
+DE: Inflammatorische Mediatoren
+ZH: 炎症介质
+
+DE: Botenstoffe, die an Entzündungen beteiligt sind
+ZH: 参与炎症的信使物质
+
+DE: bestimmte Fette im Blut
+ZH: 血液中的某些脂肪
+
+DE: Nur als Off-Label-Anwendung:
+ZH: 仅作超适应症使用：
+
+DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
+ZH: 我们仅在个别情况下于批准适应症之外使用 H.E.L.P. 血液分离。是否适合您以及有哪些风险，我们会在医生咨询中详细讨论。
+
+DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
+ZH: 病史、化验结果、禁忌症。我们会检查 H.E.L.P. 血液分离是否适合您，并详细告知。
+
+DE: Labor vorher
+ZH: 事先化验
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.
+ZH: 血脂、纤维蛋白原、炎症指标和凝血。
+
+DE: Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.
+ZH: 躺卧，约 2 至 3 小时，由我们的团队持续监测。
+
+DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.
+ZH: 比较治疗前后的数值，并判断是否需要进一步治疗。
+
+DE: Die H.E.L.P.-Apherese ist
+ZH: H.E.L.P. 血液分离将于
+
+DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
+ZH: 提供。按 GOÄ 计算的预计费用：
+
+DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
+ZH: 几天内两次治疗，含知情告知咨询
+
+DE: Jede weitere Sitzung
+ZH: 每增加一次治疗
+
+DE: Kostenvoranschlag auf Wunsch.
+ZH: 可应要求提供费用估算。
+
+DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+ZH: 您的私人医疗保险或 Beihilfe 是否报销，取决于保险条款和原因。保险公司通常不报销超适应症使用。
+
+DE: Paket zur H.E.L.P.-Apherese
+ZH: H.E.L.P. 血液分离套餐
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
+ZH: H.E.L.P. 血液分离配合伴随诊断，2027 年初起提供。
+
+DE: Beratungsgespräch
+ZH: 咨询
+
+DE: 3 Sitzungen H.E.L.P.-Apherese
+ZH: 3 次 H.E.L.P. 血液分离
+
+DE: Was ist der Unterschied zur INUSpherese®?
+ZH: 与 INUSpherese® 有何区别？
+
+DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
+ZH: 两种方法都在体外处理血浆。INUSpherese® 按分子大小过滤。H.E.L.P. 血液分离则用肝素和酸性缓冲液使某些成分沉淀，再将其滤除。它主要滤除血脂和纤维蛋白原等凝血蛋白，这些物质可能参与形成微小血凝块（微血栓）。
+
+DE: Was bedeutet „außerhalb der Zulassung“?
+ZH: “批准适应症之外”（超适应症，off-label）是什么意思？
+
+DE: Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.
+ZH: 某种方法被用于未明确获批的目的。这在医学上是允许的，但需要对个案进行仔细的医学评估，并向患者详细说明。我们会与您坦诚沟通。
+
+DE: Wie lange dauert eine Behandlung?
+ZH: 一次治疗需要多长时间？
+
+DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
+ZH: 约两到三小时。您舒适地躺着，我们的团队全程监测您的循环和各项数值。
+
+DE: Ist die Behandlung gut verträglich?
+ZH: 治疗耐受性好吗？
+
+DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
+ZH: 与所有涉及循环的治疗一样，可能出现副作用，例如头晕或淤青。由于使用肝素，我们还会事先检查您的凝血功能。我们会事先详细告知所有风险。
+
+DE: Was kostet die H.E.L.P.-Apherese?
+ZH: H.E.L.P. 血液分离费用多少？
+
+DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+ZH: 我们将从 2027 年初起提供 H.E.L.P. 血液分离。按 GOÄ 计算的预计费用：知情告知咨询约 {€}，几天内两次治疗（含知情告知咨询）约 {€}，每增加一次约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。
+
+DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
+ZH: H.E.L.P. 血液分离是否适合您，由我们共同决定，
+
+DE: › UMI Longevity
+ZH: › UMI Longevity
+
+DE: Wissen, wo du stehst.
+ZH: 了解您的状况。
+
+DE: Gezielt etwas tun.
+ZH: 有针对性地行动。
+
+DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
+ZH: 面向希望了解自身健康状况并坚持下去的健康人群。在医生指导下，以测量代替承诺，并配以适合您日常生活的计划。
+
+DE: Longevity-Gespräch buchen
+ZH: 预约长寿健康咨询
+
+DE: Alle Preise
+ZH: 全部价格（德语）
+
+DE: Frau steht mit ausgebreiteten Armen in der Natur
+ZH: 在大自然中张开双臂站立的女性
+
+DE: Longevity-Gespräch
+ZH: 长寿健康咨询
+
+DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
+ZH: 与我们的医生一起：您的目标、您的经历、您已经在做的事。
+
+DE: Labor und Messungen, die über den Routine-Check hinausgehen.
+ZH: 超出常规体检的化验和测量。
+
+DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
+ZH: 我们解释各项数值，并制定适合您日常生活的计划。
+
+DE: Nach einigen Monaten wird nachgemessen.
+ZH: 几个月后再次测量。
+
+DE: Besprechungsecke mit Orchidee
+ZH: 摆有兰花的咨询角
+
+DE: Wissen, wo du stehst
+ZH: 了解您的状况
+
+DE: Supplements?
+ZH: 补充剂？
+
+DE: Nährstoff-Kompass
+ZH: =
+
+DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
+ZH: 您缺什么、已经在服用什么、其中哪些有意义。附书面计划。
+
+DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
+ZH: （含 UMI Fokus Mikronährstoffe 化验约 {€}）
+
+DE: Immer müde?
+ZH: 总是疲惫？
+
+DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
+ZH: 如果您总感到精疲力竭，我们的医疗团队会仔细查看。
+
+DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
+ZH: （含 UMI Fokus Energie 化验约 {€}）
+
+DE: Start hier
+ZH: 从这里开始
+
+DE: Longevity Kompass
+ZH: =
+
+DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
+ZH: 长寿健康咨询、UMI Zellprofil 化验（约 45 项：细胞能量、细胞保护、隐性炎症）、ANS 测量、超声检查以及附个人计划的评估。
+
+DE: (darin enthalten Labor UMI Zellprofil ca. {€})
+ZH: （含 UMI Zellprofil 化验约 {€}）
+
+DE: Mehr messen
+ZH: 测得更多
+
+DE: Longevity Kompass Plus
+ZH: =
+
+DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
+ZH: 使用 UMI Zellprofil Plus 的检查：另加重金属。
+
+DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
+ZH: （含 UMI Zellprofil Plus 化验约 {€}）
+
+DE: Auftanken
+ZH: 补充能量
+
+DE: Infusionen und Regeneration
+ZH: 输液与恢复
+
+DE: Menü
+ZH: 菜单
+
+DE: 17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.
+ZH: 17 种配方清晰的输液，从 Winter、Night Out 到 NAD+。无需事先填表，配有简短的医生咨询。
+
+DE: Infusion
+ZH: 输液
+
+DE: NAD+-Infusion und NAD+-Kur
+ZH: NAD+ 输液与 NAD+ 疗程
+
+DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
+ZH: NAD+ 250 mg，单次或 5 次、10 次输液疗程，首次输液前进行医生咨询。
+
+DE: Kur
+ZH: 疗程
+
+DE: Regenerationskuren
+ZH: 恢复疗程
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
+ZH: 全身热疗、氧气静脉疗法或彩色激光：为恢复预留的固定预约。
+
+DE: Check-up · Messen
+ZH: 检查 · 测量
+
+DE: Longevity Kompass: messen, wo du stehst
+ZH: Longevity Kompass：测量您的状况
+
+DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
+ZH: 两个测量级别：您现在处于什么状况，身体需要什么？包括实验室套餐、超声检查和详细的结果咨询。
+
+DE: rund 45 Laborwerte
+ZH: 约 45 项实验室指标
+
+DE: Longevity-Check mit UMI Zellprofil.
+ZH: 使用 UMI Zellprofil 的长寿健康检查。
+
+DE: rund 45 Laborwerte + Schwermetalle
+ZH: 约 45 项实验室指标 + 重金属
+
+DE: Longevity-Check mit UMI Zellprofil Plus.
+ZH: 使用 UMI Zellprofil Plus 的长寿健康检查。
+
+DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+ZH: 上腹部超声（肝、胆囊、胰腺、肾）
+
+DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
+ZH: UMI Zellprofil：基础套餐加细胞能量、细胞保护、隐性炎症、HOMA 指数
+
+DE: Schwermetalle (UMI Zellprofil Plus)
+ZH: 重金属（UMI Zellprofil Plus）
+
+DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
+ZH: 选择 Longevity Kompass Plus，可应要求另付费用在 6 个月后复查。
+
+DE: UMI Zellprofil
+ZH: =
+
+DE: alle Werte aus dem UMI Kernprofil
+ZH: UMI Kernprofil 的全部指标
+
+DE: HOMA-Index (Insulinresistenz)
+ZH: HOMA 指数（胰岛素抵抗）
+
+DE: Mitochondrienfunktion
+ZH: 线粒体功能
+
+DE: Coenzym Q10
+ZH: 辅酶 Q10
+
+DE: Glutathion (oxidiert und reduziert)
+ZH: 谷胱甘肽（氧化型和还原型）
+
+DE: Interleukin-6
+ZH: 白细胞介素-6
+
+DE: Nitrotyrosin
+ZH: 硝基酪氨酸
+
+DE: Lipidperoxidation und oxidiertes LDL
+ZH: 脂质过氧化和氧化 LDL
+
+DE: UMI Zellprofil Plus, zusätzlich
+ZH: UMI Zellprofil Plus 另含
+
+DE: Schwermetalle
+ZH: 重金属
+
+DE: Behandlungspakete · Messen und behandeln
+ZH: 治疗套餐 · 测量与治疗
+
+DE: Longevity Behandlungspakete
+ZH: 长寿健康治疗套餐
+
+DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
+ZH: 两个套餐都从 Longevity Kompass Plus 开始，将测量与有针对性的治疗相结合。每个价格涵盖整个套餐。
+
+DE: Behandlungspaket
+ZH: 治疗套餐
+
+DE: Longevity Aufbruch
+ZH: =
+
+DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
+ZH: 全面诊断，另加一次输液和两次热疗。
+
+DE: Jahresbegleitung
+ZH: 全年陪伴
+
+DE: Longevity 365
+ZH: =
+
+DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
+ZH: 为期一年的医疗陪伴，包括全面诊断和多种疗法。
+
+DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
+ZH: （含 UMI Zellprofil Plus 化验 2 次约 {€}）
+
+DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
+ZH: Longevity Kompass Plus（咨询、ANS 分析、超声、
+
+DE: UMI Zellprofil Plus
+ZH: =
+
+DE: mit Schwermetallen, Befundbesprechung)
+ZH: 含重金属、结果咨询）
+
+DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
+ZH: Mito Plus 输液（含亚精胺的线粒体配方）
+
+DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
+ZH: INUSpherese® 配合伴随输液（维生素 C、谷胱甘肽、B 族维生素）
+
+DE: Beratung
+ZH: 咨询
+
+DE: Pflanzenwissen
+ZH: 植物知识
+
+DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
+ZH: 与我们的 Phytopraktikerin（植物疗法顾问）一起了解药用植物并安全使用。也涉及更年期。
+
+DE: › Longevity Kompass
+ZH: › Longevity Kompass
+
+DE: Paket · UMI Longevity
+ZH: 套餐 · UMI Longevity
+
+DE: Longevity Kompass: dein Longevity-Check in Stuttgart
+ZH: Longevity Kompass：您在斯图加特的长寿健康检查
+
+DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
+ZH: 了解您的状况。Longevity Kompass 测量对健康老龄化重要的内容：炎症、血糖、血脂、微量营养素和您的神经系统。之后您会获得一份个人计划。
+
+DE: Entspannte Frau auf dem Sofa
+ZH: 在沙发上放松的女性
+
+DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
+ZH: 这些实验室指标属于 Longevity Kompass（UMI Zellprofil）
+
+DE: Alle UMI Laborprofile
+ZH: 全部 UMI 实验室套餐（德语）
+
+DE: Longevity Kompass Plus (UMI Zellprofil Plus)
+ZH: =
+
+DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
+ZH: 另加重金属，可应要求另付费用在 6 个月后复查。价格约 {€}（含 UMI Zellprofil Plus 化验约 {€}）。
+
+DE: Die Wechseljahre mit Pflanzenwissen begleiten.
+ZH: 用植物知识陪伴更年期。
+
+DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
+ZH: 潮热、夜不安眠、情绪起伏：许多女性想知道自己在这一阶段能做些什么。Evelyn Gentsch 在接受 Phytopraktikerin（植物疗法顾问）培训期间深入研究了更年期相关植物。她会介绍哪些植物在传统上被使用、目前对它们有哪些了解，以及在质量和相互作用方面需要注意什么。
+
+DE: Zur Beratung Pflanzenwissen
+ZH: 前往植物知识咨询（德语）
+
+DE: Sprechzimmer der Praxis UMI Stuttgart
+ZH: UMI Stuttgart 诊室
+
+DE: Was enthalten ist
+ZH: 包含内容
+
+DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
+ZH: 与医生进行长寿健康咨询（约 45 分钟）
+
+DE: Laborprofil
+ZH: 实验室套餐
+
+DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
+ZH: ：约 45 项指标，基础套餐加细胞能量、细胞保护、隐性炎症和 HOMA 指数
+
+DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
+ZH: 肾功能指标：肌酐、尿素、胱抑素 C、尿酸
+
+DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
+ZH: 肝功能指标：GGT、AST（GOT）、ALT（GPT）、胆红素、ALP、CHE
+
+DE: Vitamin D (25-OH)
+ZH: 维生素 D（25-OH）
+
+DE: hs-CRP (stille Entzündung)
+ZH: 超敏 C 反应蛋白（隐性炎症）
+
+DE: Ferritin (Eisenspeicher)
+ZH: 铁蛋白（铁储备）
+
+DE: Alle UMI Laborprofile →
+ZH: 全部 UMI 实验室套餐（德语）→
+
+DE: Nervensystem-Messung (VNS)
+ZH: 神经系统测量（ANS）
+
+DE: Auswertung mit persönlichem Plan
+ZH: 附个人计划的评估
+
+DE: Ziele, Vorgeschichte, Lebensstil.
+ZH: 目标、病史、生活方式。
+
+DE: Blutabnahme und VNS-Messung
+ZH: 抽血和 ANS 测量
+
+DE: am selben Termin, nüchtern.
+ZH: 同一次就诊，空腹。
+
+DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+ZH: 约两到三周后在诊所进行。如您居住在巴登-符腾堡州以外，也可通过电话或视频进行。
+
+DE: nach 3 oder 6 Monaten, wenn du magst.
+ZH: 如您愿意，3 或 6 个月后。
+
+DE: Passt zu dir, wenn …
+ZH: 适合您，如果……
+
+DE: Passt zu Ihnen, wenn …
+ZH: 适合您，如果……
+
+DE: du gesund bist und wissen willst, wo du stehst
+ZH: 您身体健康，想了解自己的状况
+
+DE: du gezielt etwas tun willst statt zu raten
+ZH: 您希望有针对性地行动，而不是猜测
+
+DE: du Wert auf eine ärztliche Einordnung legst
+ZH: 您重视医学评估
+
+DE: Eher nicht, wenn …
+ZH: 不太适合，如果……
+
+DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
+ZH: 您有急性不适；此时更适合 Energie-Kompass 或 UMI 医学的首诊
+
+DE: du nur einzelne Werte ohne Gespräch willst
+ZH: 您只想要个别指标而不需要咨询
+
+DE: Muss ich nüchtern kommen?
+ZH: 需要空腹来吗？
+
+DE: Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt.
+ZH: 是的，抽血请空腹前来。可以喝水。
+
+DE: Zahlt die Krankenversicherung?
+ZH: 医疗保险会支付吗？
+
+DE: Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+ZH: 无不适症状的预防性检查通常不予报销。我们乐意事先告知费用，如您希望，也可提供费用估算。
+
+DE: Was passiert nach dem Check?
+ZH: 检查之后会怎样？
+
+DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
+ZH: 您会获得一份计划。视结果而定，可能涉及营养、运动、微量营养素、输液，或只是六个月后的一次复查。
+
+DE: Nach dem Check: gezielt auftanken.
+ZH: 检查之后：有针对性地补充能量。
+
+DE: Zur NAD+-Kur
+ZH: 前往 NAD+ 疗程（德语）

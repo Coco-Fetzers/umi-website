@@ -19,7 +19,7 @@ import posixpath
 import re
 import sys
 
-SPRACHEN = ["en", "fr", "it", "tr", "ru", "ar"]  # Reihenfolge = Reihenfolge im Sprachumschalter
+SPRACHEN = ["en", "fr", "it", "tr", "ru", "ar", "zh"]  # Reihenfolge = Reihenfolge im Sprachumschalter
 
 
 def aktiv():

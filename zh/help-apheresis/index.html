@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斯图加特 H.E.L.P. 血液分离 · UMI 医学</title>
+<meta name="description" content="UMI Stuttgart 的 H.E.L.P. 血液分离：仅在医生评估后作超适应症使用。原理、流程与预计费用。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/help-apheresis/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/help-apheresis/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/help-apheresis/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/help-apheresis/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/help-apheresis/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/help-apheresis/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/help-apheresis/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/help-apheresis/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="斯图加特 H.E.L.P. 血液分离 · UMI 医学">
+<meta property="og:description" content="UMI Stuttgart 的 H.E.L.P. 血液分离：仅在医生评估后作超适应症使用。原理、流程与预计费用。">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "与 INUSpherese® 有何区别？", "acceptedAnswer": {"@type": "Answer", "text": "两种方法都在体外处理血浆。INUSpherese® 按分子大小过滤。H.E.L.P. 血液分离则用肝素和酸性缓冲液使某些成分沉淀，再将其滤除。它主要滤除血脂和纤维蛋白原等凝血蛋白，这些物质可能参与形成微小血凝块（微血栓）。"}}, {"@type": "Question", "name": "“批准适应症之外”（超适应症，off-label）是什么意思？", "acceptedAnswer": {"@type": "Answer", "text": "某种方法被用于未明确获批的目的。这在医学上是允许的，但需要对个案进行仔细的医学评估，并向患者详细说明。我们会与您坦诚沟通。"}}, {"@type": "Question", "name": "一次治疗需要多长时间？", "acceptedAnswer": {"@type": "Answer", "text": "约两到三小时。您舒适地躺着，我们的团队全程监测您的循环和各项数值。"}}, {"@type": "Question", "name": "治疗耐受性好吗？", "acceptedAnswer": {"@type": "Answer", "text": "与所有涉及循环的治疗一样，可能出现副作用，例如头晕或淤青。由于使用肝素，我们还会事先检查您的凝血功能。我们会事先详细告知所有风险。"}}, {"@type": "Question", "name": "H.E.L.P. 血液分离费用多少？", "acceptedAnswer": {"@type": "Answer", "text": "我们将从 2027 年初起提供 H.E.L.P. 血液分离。按 GOÄ 计算的预计费用：知情告知咨询约 €185，几天内两次治疗（含知情告知咨询）约 €4,285，每增加一次约 €2,050。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。"}}]}</script>
+</head>
+<body class="med" data-seite="zh/help-apheresis">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../medizin/help-apherese/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/help-apheresis/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/help-apheresis/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/help-apheresis/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/help-apheresis/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/help-apheresis/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/help-apheresis/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../inuspherese/">INUSpherese®</a><a href="./" aria-current="page">H.E.L.P. 血液分离</a><a href="../longevity/">长寿健康</a><a href="../internal-medicine/">健康检查</a><a href="../vouchers/" class="hl">礼券</a><a href="../your-visit/" class="mob-only">您的来访</a><a href="../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../">首页</a> › <a href="../../medizin/">UMI 医学</a> › H.E.L.P. 血液分离</nav><span class="eyebrow">血液分离 · UMI 医学</span>
+<h1>斯图加特 H.E.L.P. 血液分离<span class="h1-sub">超适应症使用，仅在医生评估后</span></h1>
+<p class="lead">H.E.L.P. 血液分离是一种已应用 30 多年的血液分离方法。您的血浆在体外处理：可能参与形成微小血凝块（微血栓）的血脂和凝血蛋白被沉淀并滤除。之后血浆回输给您。</p><ul class="pills"><li>过滤您自己的血浆，无需置换液</li><li>门诊治疗，约 2 至 3 小时</li><li>仅在医生评估后</li><li>2027 年初起提供</li></ul>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约知情告知咨询</a><a href="../inuspherese/#verfahren" class="btn ghost">方法比较</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-apherese-raum-help.jpg" alt="UMI Stuttgart 的血液分离治疗室" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+
+<section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
+<div><span class="eyebrow">原理</span><h2>沉淀，而不只是过滤</h2>
+<p>血液首先被分离为血细胞和血浆。向血浆中加入肝素和酸性缓冲液。由此 pH 值改变，血脂和凝血蛋白（例如纤维蛋白原）等某些成分会沉淀出来，并被过滤器截留。这些蛋白质可能参与形成微小血凝块（微血栓）。</p>
+<p>随后血浆被重新中和，与您的血细胞合并，经另一侧手臂的静脉回输。</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="H.E.L.P. 血液分离循环：抽取血液，分离血浆与血细胞，血浆在过滤器中净化后与血细胞一起回输。" style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pfh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pfh)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pfh)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pfh)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pfh)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">您</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">舒适地躺着</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">分离</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">血浆与血细胞</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">过滤器</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">H.E.L.P.</text>
+
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">血液</text><text x="375" y="62">血浆</text>
+<text x="300" y="215">血细胞</text><text x="330" y="334">净化后的血浆</text><text x="30" y="384">回输体内</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">简化示意图</text></svg></div></div></div></section>
+
+<section id="werte"><div class="wrap">
+<span class="eyebrow">沉淀的物质</span><h2>该方法针对的成分</h2>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>CRP</h3><p class="sub">一种炎症指标</p></div><div class="stoff filter"><span class="nr">2</span><h3>纤维蛋白原</h3><p class="sub">一种凝血蛋白</p></div><div class="stoff filter"><span class="nr">3</span><h3>微血栓</h3><p class="sub">血液中的微小血凝块</p></div><div class="stoff filter"><span class="nr">4</span><h3>炎症介质</h3><p class="sub">参与炎症的信使物质</p></div><div class="stoff filter"><span class="nr">5</span><h3>血脂</h3><p class="sub">血液中的某些脂肪</p></div></div>
+<div class="note" style="font-size:17px;margin-top:28px"><b>仅作超适应症使用：</b> 我们仅在个别情况下于批准适应症之外使用 H.E.L.P. 血液分离。是否适合您以及有哪些风险，我们会在医生咨询中详细讨论。</div>
+</div></section>
+
+<section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
+<div><h2>流程</h2><ol class="steps"><li><b>知情告知咨询</b> 病史、化验结果、禁忌症。我们会检查 H.E.L.P. 血液分离是否适合您，并详细告知。</li><li><b>事先化验</b> 血脂、纤维蛋白原、炎症指标和凝血。</li><li><b>治疗</b> 躺卧，约 2 至 3 小时，由我们的团队持续监测。</li><li><b>评估</b> 比较治疗前后的数值，并判断是否需要进一步治疗。</li></ol></div>
+<div class="box"><h3>费用</h3><p>H.E.L.P. 血液分离将于 <b>2027 年初起</b> 提供。按 GOÄ 计算的预计费用：</p>
+<table class="price-table" style="margin:0 0 8px"><tr><td>知情告知咨询</td><td>约 €185</td></tr><tr><td>几天内两次治疗，含知情告知咨询</td><td>约 €4,285</td></tr><tr><td>每增加一次治疗</td><td>约 €2,050</td></tr></table>
+<p class="small muted">可应要求提供费用估算。</p>
+<p>您的私人医疗保险或 Beihilfe 是否报销，取决于保险条款和原因。保险公司通常不报销超适应症使用。</p>
+<p style="margin:0"><a href="../../kosten/">更多费用与报销信息（德语）</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>为您服务的团队</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科医生" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科医生</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic，INUSpherese® 中心负责人，肾内科护士" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>INUSpherese® 中心负责人，肾内科护士</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch，注册儿科护士，Phytopraktikerin（植物疗法顾问）" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>注册儿科护士，Phytopraktikerin（植物疗法顾问）</p></div></div></div>
+<p style="margin-top:20px"><a href="../../ueber-uns/">认识整个团队（德语）</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">套餐</span><h2>H.E.L.P. 血液分离套餐</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>H.E.L.P. 血液分离</h3><p>H.E.L.P. 血液分离配合伴随诊断，2027 年初起提供。</p><ul class="checklist"><li>咨询</li><li>3 次 H.E.L.P. 血液分离</li><li>治疗前后暗视野显微镜检查<sup class="stern">*</sup></li><li>治疗前后血气分析（BGA）<sup class="stern">*</sup></li></ul><p class="price">约 €6,335</p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> 2027 年初起提供</p><div class="hint" style="margin-top:20px"><p><b>我们的套餐仅为建议。</b> 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。</p></div><p class="small muted" style="margin-top:16px">所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>与 INUSpherese® 有何区别？</summary><div>两种方法都在体外处理血浆。INUSpherese® 按分子大小过滤。H.E.L.P. 血液分离则用肝素和酸性缓冲液使某些成分沉淀，再将其滤除。它主要滤除血脂和纤维蛋白原等凝血蛋白，这些物质可能参与形成微小血凝块（微血栓）。</div></details><details><summary>“批准适应症之外”（超适应症，off-label）是什么意思？</summary><div>某种方法被用于未明确获批的目的。这在医学上是允许的，但需要对个案进行仔细的医学评估，并向患者详细说明。我们会与您坦诚沟通。</div></details><details><summary>一次治疗需要多长时间？</summary><div>约两到三小时。您舒适地躺着，我们的团队全程监测您的循环和各项数值。</div></details><details><summary>治疗耐受性好吗？</summary><div>与所有涉及循环的治疗一样，可能出现副作用，例如头晕或淤青。由于使用肝素，我们还会事先检查您的凝血功能。我们会事先详细告知所有风险。</div></details><details><summary>H.E.L.P. 血液分离费用多少？</summary><div>我们将从 2027 年初起提供 H.E.L.P. 血液分离。按 GOÄ 计算的预计费用：知情告知咨询约 €185，几天内两次治疗（含知情告知咨询）约 €4,285，每增加一次约 €2,050。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>H.E.L.P. 血液分离是否适合您，由我们共同决定，</b> 在医生咨询之后，并结合您的数值。电话 <a href="tel:+4971140795002">0711 40 79 50 02</a></p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约知情告知咨询</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="./">H.E.L.P. 血液分离</a></li>
+<li><a href="../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">概览</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../contact/">预约与联系</a></li><li><a href="../your-visit/">您的来访</a></li>
+<li><a href="../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">法律声明</a> · <a href="../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../../gutscheinbedingungen/">礼券条款（德语）</a> · <a href="../../widerruf/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

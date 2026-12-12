@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斯图加特健康礼券 · UMI</title>
+<meta name="description" content="UMI Stuttgart 礼券 50 € 起，适用于所有服务，有效期三年。以 PDF 形式通过电子邮件发送。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/vouchers/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/vouchers/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/vouchers/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/vouchers/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/vouchers/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="斯图加特健康礼券 · UMI">
+<meta property="og:description" content="UMI Stuttgart 礼券 50 € 起，适用于所有服务，有效期三年。以 PDF 形式通过电子邮件发送。">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "礼券可用于哪些服务？", "acceptedAnswer": {"@type": "Answer", "text": "适用于 UMI Stuttgart 的所有服务，包括 UMI 医学和 UMI Longevity。适合哪项服务，我们会在医生咨询中与收礼人从容商定。"}}, {"@type": "Question", "name": "礼券有效期多长？", "acceptedAnswer": {"@type": "Answer", "text": "至购买后第三年的 12 月 31 日。因此，2026 年购买的礼券有效期至 2029 年 12 月 31 日。"}}, {"@type": "Question", "name": "我如何收到礼券？", "acceptedAnswer": {"@type": "Answer", "text": "无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，并在 24 小时内（周末则在下一个工作日）发送。您可直接打印或转发。"}}, {"@type": "Question", "name": "如何付款？", "acceptedAnswer": {"@type": "Answer", "text": "通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。"}}, {"@type": "Question", "name": "在线购买的礼券可以撤销吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，购买后 14 天内无需说明理由。最简便的方式是通过 撤销合同（德语），您会收到收件确认。我们将通过原支付方式退款。"}}, {"@type": "Question", "name": "如果治疗费用高于或低于礼券金额怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "礼券金额从账单中抵扣。剩余金额作为余额保留；超出部分照常支付。"}}, {"@type": "Question", "name": "我可以自己选择金额吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，选择自选金额，€50 起。点击“选择金额”后选择金额，金额会自动显示在礼券上。"}}, {"@type": "Question", "name": "有折扣或针对特定治疗的礼券吗？", "acceptedAnswer": {"@type": "Answer", "text": "没有。作为医疗诊所，我们只提供全额价值礼券。哪种治疗合适，只能在医生咨询中决定。"}}, {"@type": "Question", "name": "礼券可以转赠吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可补发。"}}, {"@type": "Question", "name": "医疗保险会报销用礼券支付的服务吗？", "acceptedAnswer": {"@type": "Answer", "text": "这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。"}}]}</script>
+</head>
+<body class="dach" data-seite="zh/vouchers">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../gutscheine/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/vouchers/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/vouchers/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/vouchers/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/vouchers/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/vouchers/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/vouchers/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">H.E.L.P. 血液分离</a><a href="../longevity/">长寿健康</a><a href="../internal-medicine/">健康检查</a><a href="./" aria-current="page" class="hl">礼券</a><a href="../your-visit/" class="mob-only">您的来访</a><a href="../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../">首页</a> › 礼券</nav><span class="eyebrow">UMI Stuttgart 礼券</span>
+<h1>送出 <em>关注健康的时间。</em></h1>
+<p class="lead">面值 €150、€300 和 €450 的礼券，或 €50 起的自选金额，适用于 UMI Stuttgart 的所有服务，有效期三年。在线购买、安全支付，以 PDF 形式通过电子邮件接收，可打印或转发。礼券本身为德语。</p>
+<div class="btns"><a href="#werte" class="btn">选择礼券</a><a href="#kaufen" class="btn ghost">购买方式</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div></div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+
+<section class="bg-white" id="werte"><div class="wrap">
+<span class="eyebrow">礼券</span>
+<h2>三种固定金额和一种自选金额</h2>
+<p class="lead" style="margin-bottom:28px">金额固定；收礼人之后与我们的医生一起选择服务。只需选择您最喜欢的图案。</p>
+<div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="g-150" data-titel="Kleine Gesundheitspause" aria-label="放大查看礼券“Kleine Gesundheitspause” €150"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Kleine Gesundheitspause</div><div class="vline">一段只属于您和您健康的休憩时光。</div></div>
+<div class="amount">€150</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=gesundheit-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'gesundheit',t:Date.now()}))}catch(e){}">购买 €150</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="g-300" data-titel="Zeit für deine Gesundheit" aria-label="放大查看礼券“Zeit für deine Gesundheit” €300"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Zeit für deine Gesundheit</div><div class="vline">静下心来关注自己健康的时间。</div></div>
+<div class="amount">€300</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=gesundheit-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'gesundheit',t:Date.now()}))}catch(e){}">购买 €300</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="g-450" data-titel="Gesundheit im Blick" aria-label="放大查看礼券“Gesundheit im Blick” €450"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Gesundheit im Blick</div><div class="vline">了解自己的状况，以及自己能做些什么。</div></div>
+<div class="amount">€450</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">购买 €450</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="放大查看礼券“Gesundheit nach Wunsch”，自选金额 €50 起"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Gesundheit nach Wunsch</div><div class="vline">金额完全由您决定。</div></div>
+<div class="amount wunsch">自选金额<span class="ab">€50 起</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=gesundheit">选择金额</a></div></div>
+<div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="放大查看礼券“Insight” €150"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Insight</div><div class="vline">送给未来自己的礼物。</div></div>
+<div class="amount">€150</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=longevity-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'longevity',t:Date.now()}))}catch(e){}">购买 €150</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="l-300" data-titel="Atempause" aria-label="放大查看礼券“Atempause” €300"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Atempause</div><div class="vline">送给未来自己的礼物。</div></div>
+<div class="amount">€300</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=longevity-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'longevity',t:Date.now()}))}catch(e){}">购买 €300</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="l-450" data-titel="Fokus" aria-label="放大查看礼券“Fokus” €450"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Fokus</div><div class="vline">送给未来自己的礼物。</div></div>
+<div class="amount">€450</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">购买 €450</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="放大查看礼券“Aufbruch”，自选金额 €50 起"><span class="vzoom"><span class="t">查看 </span>⤢</span>
+<div><div class="vname">Aufbruch</div><div class="vline">送给未来自己的礼物。</div></div>
+<div class="amount wunsch">自选金额<span class="ab">€50 起</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=longevity">选择金额</a></div></div></div>
+<dialog class="gk-lightbox" id="gk-lightbox" aria-label="查看礼券">
+<div class="gkl-kopf"><h2 id="gkl-titel">礼券</h2><button type="button" class="gk-zu" aria-label="关闭" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">正面</p><img id="gkl-vorne" alt="礼券正面" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">背面：我们会为您填写姓名、您的留言和礼券编号</p><img id="gkl-hinten" alt="礼券背面" width="1191" height="561">
+</dialog>
+<script>(function(){var d=document.getElementById('gk-lightbox');var base="../assets/img/gutschein-vorschau/";
+function zeig(v){document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){v.addEventListener('click',function(){zeig(v)});v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zeig(v)}});});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+<p class="voucher-meta muted">选择自选金额时，您可在下一步自行确定金额，€50 起。金额随后会自动显示在可打印的礼券上。卡片上的示例仅供参考，并不代表可兑换特定服务。</p>
+
+</div></section>
+
+<section><div class="wrap"><div class="split">
+<div><h2>可用于哪些服务</h2>
+<p>我们提供的一切服务。以下是不同金额可涵盖内容的几个示例：</p>
+<table class="price-table"><tr><th>金额</th><th>例如</th></tr>
+<tr><td>€150</td><td style="white-space:normal;font-weight:400">一次输液，详见 <a href="../../longevity/infusionen/">输液菜单（德语）</a> 或一次预先咨询</td></tr>
+<tr><td>€300</td><td style="white-space:normal;font-weight:400">多次 <a href="../../longevity/infusionen/">输液（德语）</a> 或一次小型 <a href="../internal-medicine/#pakete">健康检查</a></td></tr>
+<tr><td>€450</td><td style="white-space:normal;font-weight:400">一次 <a href="../internal-medicine/#pakete">健康检查</a>、一次 <a href="../../longevity/nad-infusion/">NAD+ 输液（德语）</a> 或一次 <a href="../../ganzkoerperhyperthermie/">全身热疗（德语）</a></td></tr>
+<tr><td>自选金额</td><td style="white-space:normal;font-weight:400">€50 起的任意金额，例如作为小小心意、作为补贴，或用于较大的项目，如 <a href="../../longevity/nad-infusion/">NAD+ 疗程（德语）</a> 或 <a href="../inuspherese/">血液分离</a></td></tr></table>
+<p class="small muted" style="margin-top:12px">适合哪项服务，我们会在医生咨询中从容商定。</p></div>
+<div id="kaufen"><h2>购买方式</h2>
+<ol class="steps"><li><b>在线</b> 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。我们会制作带编号的礼券，并在 24 小时内（周末则在下一个工作日）以 PDF 形式通过电子邮件发送给您。</li><li><b>在诊所</b> 在前台选择金额和图案并当场付款，周一至周五 8:30–16:30。我们会通过电子邮件将 PDF 发送给您。</li><li><b>电话</b> 请致电 <a href="tel:+4971140795002">0711 40 79 50 02</a>。我们会以 PDF 形式通过电子邮件发送礼券。</li></ol>
+<p class="small muted" style="margin-top:14px">每张礼券都有编号、金额和签发日期。适用我们的 <a href="../../gutscheinbedingungen/">礼券条款（德语）</a>.</p>
+</div></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>有效期三年</h3><p>有效期至购买后第三年的 12 月 31 日。有充足时间安排预约。</p></div>
+<div class="box"><h3>适用于所有服务</h3><p>UMI 医学与 UMI Longevity。余额会保留。</p></div>
+<div class="box"><h3>医生指导</h3><p>每项治疗都从咨询开始。不适合您的，我们不会做。</p></div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>收到礼券了吗？</b> 兑换方法如下。</p><a href="../../einloesen/" class="btn ghost small">兑换礼券（德语）</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>礼券可用于哪些服务？</summary><div>适用于 UMI Stuttgart 的所有服务，包括 UMI 医学和 UMI Longevity。适合哪项服务，我们会在医生咨询中与收礼人从容商定。</div></details><details><summary>礼券有效期多长？</summary><div>至购买后第三年的 12 月 31 日。因此，2026 年购买的礼券有效期至 2029 年 12 月 31 日。</div></details><details><summary>我如何收到礼券？</summary><div>无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，并在 24 小时内（周末则在下一个工作日）发送。您可直接打印或转发。</div></details><details><summary>如何付款？</summary><div>通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。</div></details><details><summary>在线购买的礼券可以撤销吗？</summary><div>可以，购买后 14 天内无需说明理由。最简便的方式是通过 <a href="../../widerruf/">撤销合同（德语）</a>，您会收到收件确认。我们将通过原支付方式退款。</div></details><details><summary>如果治疗费用高于或低于礼券金额怎么办？</summary><div>礼券金额从账单中抵扣。剩余金额作为余额保留；超出部分照常支付。</div></details><details><summary>我可以自己选择金额吗？</summary><div>可以，选择自选金额，€50 起。点击“选择金额”后选择金额，金额会自动显示在礼券上。</div></details><details><summary>有折扣或针对特定治疗的礼券吗？</summary><div>没有。作为医疗诊所，我们只提供全额价值礼券。哪种治疗合适，只能在医生咨询中决定。</div></details><details><summary>礼券可以转赠吗？</summary><div>可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可补发。</div></details><details><summary>医疗保险会报销用礼券支付的服务吗？</summary><div>这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">概览</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../contact/">预约与联系</a></li><li><a href="../your-visit/">您的来访</a></li>
+<li><a href="./">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">法律声明</a> · <a href="../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../../gutscheinbedingungen/">礼券条款（德语）</a> · <a href="../../widerruf/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

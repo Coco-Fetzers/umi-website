@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMI Stuttgart · 环境医学与 INUSpherese® 中心</title>
+<meta name="description" content="位于斯图加特-法伊欣根的私人诊所：全面诊断、环境医学、INUSpherese® 与 H.E.L.P. 血液分离、医生指导下的长寿健康。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="UMI Stuttgart · 环境医学与 INUSpherese® 中心">
+<meta property="og:description" content="位于斯图加特-法伊欣根的私人诊所：全面诊断、环境医学、INUSpherese® 与 H.E.L.P. 血液分离、医生指导下的长寿健康。">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "UMI Stuttgart", "alternateName": "UMI Stuttgart – Umweltmedizinisches Institut", "url": "https://umi-stuttgart.de/", "telephone": "+49 711 40795002", "email": "info@umi-stuttgart.de", "address": {"@type": "PostalAddress", "streetAddress": "Schulze-Delitzsch-Str. 38", "postalCode": "70565", "addressLocality": "Stuttgart", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "openingHours": "Mo-Fr 08:30-16:30", "medicalSpecialty": ["Umweltmedizin", "Innere Medizin"], "availableService": [{"@type": "MedicalTherapy", "name": "INUSpherese", "alternateName": "Blutwäsche"}, {"@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese"}, {"@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie", "alternateName": ["Fieberbett", "Fiebertherapie"]}], "sameAs": ["https://www.instagram.com/umistuttgart/", "https://www.facebook.com/umistuttgart/", "https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart"]}</script>
+</head>
+<body class="dach home" data-seite="zh">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../en/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../fr/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../it/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="./" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="inuspherese/">INUSpherese®</a><a href="help-apheresis/">H.E.L.P. 血液分离</a><a href="longevity/">长寿健康</a><a href="internal-medicine/">健康检查</a><a href="vouchers/" class="hl">礼券</a><a href="your-visit/" class="mob-only">您的来访</a><a href="contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero hero-start"><img class="slot" src="../assets/img/fotos/praxis-empfang-schild-gross.jpg" alt="" width="1200" height="800" fetchpriority="high"><div class="wrap">
+<span class="eyebrow nur-desktop">斯图加特环境医学研究所 · 位于法伊欣根的私人诊所与 INUSpherese® 中心</span>
+<h1>寻找病因的医学。 <em>为长期健康而预防。</em></h1>
+<p class="lead">UMI Stuttgart 将全面诊断与本地区少有的治疗方法相结合。面向长期不适的人群，以及所有希望保持健康的人。我们将常规医学诊断与环境医学、血液分离和自然疗法相结合。</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a><a href="../ueber-uns/" class="btn ghost">认识团队（德语）</a></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+
+<section><div class="wrap"><div class="doors" style="margin-top:0">
+<a class="door med" href="../medizin/"><img class="slot" src="../assets/img/fotos/arztgespraech.jpg" alt="" width="1200" height="800" loading="lazy"><span class="line-name">UMI 医学</span><h2>我有不适症状</h2>
+<p>当检查结果正常但您仍感觉不适时，进行全面的查因。配合血液分离、热疗和自然疗法。</p><span class="go">寻找病因（德语）→</span></a>
+<a class="door lon" href="longevity/"><img class="slot" src="../assets/img/fotos/longevity-weite.jpg" alt="" width="1200" height="800" loading="lazy"><span class="line-name">UMI Longevity</span><h2>我想保持健康</h2>
+<p>测量、了解、有针对性地行动。在医生指导下，不作承诺，并配以适合您日常生活的计划。</p><span class="go">了解您的健康状况 →</span></a>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="banner">
+<div><span class="eyebrow">礼券 €50 起</span><h2>送出关注健康的时间。</h2>
+<p style="margin:0">适用于所有服务，有效期三年。以 PDF 形式通过电子邮件发送。</p></div>
+<div><a href="vouchers/" class="btn">选择礼券</a></div></div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>总是疲惫，但检查结果正常？</b> Energie-Kompass 会更仔细地查看。</p><a href="../energie-check/" class="btn ghost small">前往 Energie-Kompass（德语）</a></div></div></section>
+
+<section class="tight bg-dark" id="umweltgifte"><div class="wrap">
+<span class="eyebrow" style="color:var(--mist)">环境医学</span>
+<p class="claim">微塑料、PFAS、农药和重金属等环境毒素不应存在于我们体内：它们被怀疑会促进许多现代文明病，例如许多神经退行性疾病。</p>
+<div class="btns" style="margin-top:24px"><a href="inuspherese/#im-blut" class="btn light">研究结果（德语）</a><a href="../umweltmedizin/" class="btn ghost light">更多环境医学信息（德语）</a></div>
+</div></section>
+
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><span class="eyebrow">斯图加特的血液分离</span><h2>INUSpherese® 与 H.E.L.P. 血液分离</h2>
+<p>血液分离是在体外过滤血浆，俗称“洗血”。UMI Stuttgart 提供这两种方法。作为认证的 INUS 合作伙伴，我们是斯图加特地区唯一提供 INUSpherese® 的机构。</p>
+<p>照护您的团队拥有多年透析经验。如您希望，洗脱液分析可显示从您的血浆中过滤出了什么。</p>
+<div class="btns"><a href="inuspherese/" class="btn">更多血液分离信息</a><a href="../kosten/" class="btn ghost">费用多少？</a></div></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="INUSpherese® 循环：抽取血液，分离血浆与血细胞，血浆在过滤器中净化后与血细胞一起回输。留在过滤器中的物质可应要求作为洗脱液在实验室检测。" style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pf)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pf)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pf)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pf)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">您</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">舒适地躺着</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">分离</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">血浆与血细胞</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">过滤器</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">INUSpherese® TKM58</text>
+<path d="M570 120 V196" stroke="#5F6770" stroke-dasharray="4 5" stroke-width="2" fill="none"/><rect x="520" y="200" width="100" height="56" rx="12" fill="#3E454D"/><text x="570.0" y="234.0" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">洗脱液</text><text x="520" y="278" font-size="13" fill="#5F6770">应要求</text><text x="520" y="295" font-size="13" fill="#5F6770">实验室分析</text><text x="122" y="300" font-size="13" fill="#6F806E">配合伴随输液</text>
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">血液</text><text x="375" y="62">血浆</text>
+<text x="300" y="215">血细胞</text><text x="330" y="334">净化后的血浆</text><text x="30" y="384">回输体内</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">简化示意图</text></svg></div></div></div></section>
+
+<section><div class="wrap"><span class="eyebrow">我们的工作方式</span><h2>倾听、仔细查看、共同规划</h2>
+<div class="grid g4" style="margin-top:28px">
+<div class="card"><span class="tag">01</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 8h26v18H18l-7 7v-7H6z"/><path d="M38 18h4v18h-5v6l-6-6H20v-4"/></svg><h3>咨询</h3><p>详细深入，留出时间听您讲述并解答问题。</p><div class="foto"><img class="slot" src="../assets/img/fotos/praxis-sprechzimmer-1.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">02</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M17 5h14M20 5v13L9 39a3 3 0 0 0 3 4h24a3 3 0 0 0 3-4L28 18V5"/><path d="M14 31h20"/></svg><h3>诊断</h3><p>约 500 项实验室指标，以及超出常规体检的检查和测量。</p><div class="foto"><img class="slot" src="../assets/img/fotos/labor-mikroskop.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">03</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 5h20l8 8v30H10z"/><path d="M30 5v8h8M17 22h14M17 29h14M17 36h8"/></svg><h3>计划</h3><p>一份书面计划，如您希望附费用估算。您可从容决定。</p><div class="foto"><img class="slot" src="../assets/img/fotos/aerztin-notizen.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">04</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="17" cy="13" r="6"/><circle cx="34" cy="16" r="5"/><path d="M5 42V33a11 11 0 0 1 24 0v9M33 27a9 9 0 0 1 11 8v7"/></svg><h3>陪伴</h3><p>治疗、复查和随访预约，由固定的联系人负责。</p><div class="foto"><img class="slot" src="../assets/img/fotos/infusion.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+</div></div></section>
+
+<section class="bg-white"><div class="wrap"><span class="eyebrow">我们的团队</span><h2>一位医生、一位 Heilpraktikerin 以及具有血液分离经验的注册护士</h2>
+<div class="team" style="margin-top:28px"><div class="person"><div class="ph"><img src="../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler，Heilpraktikerin（经国家许可的非医师自然疗法从业者）" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Aurelia Bürgler</h3><p>Heilpraktikerin（经国家许可的非医师自然疗法从业者）</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic，INUSpherese® 中心负责人" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Michaela Gusic</h3><p>INUSpherese® 中心负责人</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch，注册儿科护士，Phytopraktikerin（植物疗法顾问）" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Evelyn Gentsch</h3><p>注册儿科护士，Phytopraktikerin（植物疗法顾问）</p></div></div></div>
+<p style="margin-top:20px"><a href="../ueber-uns/">认识整个团队（德语）</a></p></div></section>
+
+<section class="tight"><div class="wrap"><div class="foto-band">
+<img src="../assets/img/fotos/praxis-empfang-schild.jpg" alt="前台的 Umweltmedizinisches Institut Stuttgart 标牌" loading="lazy" width="1200" height="800">
+<img src="../assets/img/fotos/praxis-inuspherese-raum.jpg" alt="血液分离治疗室" loading="lazy" width="1200" height="800">
+<img src="../assets/img/fotos/praxis-flur.jpg" alt="挂有画作的明亮走廊" loading="lazy" width="1200" height="800"></div>
+<p style="margin-top:16px"><a href="../praxis/">参观我们的诊室（德语）</a></p></div></section>
+
+<section><div class="wrap"><div class="split">
+<div><span class="eyebrow">您的来访</span><h2>位于斯图加特-法伊欣根中心</h2>
+<p>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart，德国</p><p>周一至周五 8:30–16:30</p>
+<p>电话 <a href="tel:+4971140795002">0711 40 79 50 02</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p>
+<div class="btns"><a href="your-visit/" class="btn ghost">交通与流程</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div></div>
+<div><div class="foto"><img class="slot" src="../assets/img/fotos/praxis-sprechzimmer-2.jpg" alt="诊所诊室" width="1200" height="800" loading="lazy"></div><div class="box"><h3>我们是一家私人诊所</h3><p>我们接诊私人保险患者、享有 Beihilfe 的患者和自费患者。我们乐意事先告知费用，如您希望，也可提供书面费用估算。</p><p style="margin:0"><a href="../kosten/">费用与报销（德语）</a></p></div></div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="./" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="inuspherese/">INUSpherese®</a></li><li><a href="help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="longevity/">概览</a></li><li><a href="longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="contact/">预约与联系</a></li><li><a href="your-visit/">您的来访</a></li>
+<li><a href="vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="legal-notice/">法律声明</a> · <a href="privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../gutscheinbedingungen/">礼券条款（德语）</a> · <a href="../widerruf/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>
