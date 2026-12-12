@@ -193,7 +193,7 @@ def bidi(html):
     return "".join(teile)
 
 
-_MARKEN_I = re.compile(r"(?<![\w>])(Longevity|Insight|Vitalprofil|Vital|Zellprofil|Kernprofil|Mikronährstoffe|Energie|Winter|Mito|Recharge|Night Out|Phytopraktikerin|Heilpraktikerin|Fokus Energie)(?![\w<])")
+_MARKEN_I = re.compile(r"(?<![\w>])(Regeneration Programmes|Environmental Compass|A Little Health Break|Time for Your Health|Focus Micronutrients|Supplement Analysis|Health as You Wish|Focus Environment|Phytopraktikerin|Nutrient Compass|Mikronährstoffe|Heilpraktikerin|Herbal Medicine|Health in Focus|Energy Compass|Fokus Energie|Vital Profile|Infusion Menu|Compass Vital|INUSpheresis|Cell Profile|Core Profile|Focus Energy|Focus Stress|Stress Reset|Vitalprofil|UMI Restart|Gut Balance|Zellprofil|Kernprofil|Longevity|Night Out|Kickstart|Focus Gut|Recharge|Breather|Insight|Energie|Winter|Vital|Mito)(?![\w<])")
 
 
 def marken_lateinisch(html):

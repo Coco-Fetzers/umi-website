@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herbal Medicine: Stuttgart’ta şifalı bitki danışmanlığı · UMI Longevity</title>
+<meta name="description" content="Şifalı bitkileri anlamak, güvenle kullanmak, kendiniz hazırlamak: fitopratisyenimiz Evelyn Gentsch ile danışmanlık, menopoz için de. UMI Stuttgart.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Herbal Medicine: Stuttgart’ta şifalı bitki danışmanlığı · UMI Longevity">
+<meta property="og:description" content="Şifalı bitkileri anlamak, güvenle kullanmak, kendiniz hazırlamak: fitopratisyenimiz Evelyn Gentsch ile danışmanlık, menopoz için de. UMI Stuttgart.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bu bir tedavi mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Danışmanlık sağlık eğitimidir. Evelyn Gentsch teşhis koymaz ve hastalık tedavi etmez. Şikâyetleriniz varsa lütfen önce hekimimizle görüşün."}}, {"@type": "Question", "name": "Yanımda ne getirmeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "Zaten kullandığınız çaylar, bitkisel preparatlar veya besin takviyeleri, ambalajın fotoğrafı da olur, ve ilaçlarınızın listesi."}}, {"@type": "Question", "name": "Sağlık sigortası öder mi?", "acceptedAnswer": {"@type": "Answer", "text": "Genellikle hayır. Danışmanlık bir hekim hizmeti değildir. Maliyetleri size önceden memnuniyetle söyleriz."}}]}</script>
+</head>
+<body class="lon" data-seite="tr/longevity/herbal-medicine">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="../../privacy/#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../../../longevity/pflanzenwissen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/herbal-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/herbal-medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/herbal-medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="../../inuspherese/"><span lang="en">INUSpheresis</span>®</a><a href="../../help-apheresis/">H.E.L.P. Aferezi</a><a href="../"><span lang="en">Longevity</span></a><a href="../../internal-medicine/">Check-up</a><a href="../../vouchers/" class="hl">Hediye çekleri</a><a href="../../your-visit/" class="mob-only">Ziyaretiniz</a><a href="../../contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Sayfa yolu"><a href="../../">Ana sayfa</a> › <a href="../">UMI <span lang="en">Longevity</span></a> › <span lang="en">Herbal Medicine</span></nav><span class="eyebrow">Takviye · UMI <span lang="en">Longevity</span></span>
+<h1>Günlük yaşamınız için <span lang="en">Herbal Medicine</span></h1>
+<p class="lead">Şifalı bitkileri anlamak, güvenle kullanmak, kendiniz hazırlamak. Bitkiler yüzyıllardır insanlara eşlik ediyor. Ama hangi çay size uygun, kalite ve hazırlamada nelere dikkat etmelisiniz ve ilaçlar veya besin takviyeleriyle ne uyumludur? Fitopratisyenimiz Evelyn Gentsch sorularınıza zaman ayırır ve evde hemen uygulayabileceğiniz bilgiler verir.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Danışmanlık için randevu al</a><a class="btn ghost" href="tel:+4971140795002">Ara</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+<section class="bg-white" id="themen"><div class="wrap"><span class="eyebrow">Konular</span><h2>Neler hakkında konuşabiliriz</h2>
+<div class="grid g3" style="margin-top:24px"><div class="card"><h3>Menopoz için <span lang="en">Herbal Medicine</span></h3><p>Bu yaşam döneminde geleneksel olarak hangi bitkilerin kullanıldığı, araştırmaların bu konuda ne söylediği ve bunları günlük yaşamınıza nasıl katacağınız.</p></div><div class="card"><h3>Sonbahar ve kışı iyi geçirmek</h3><p>Soğuk mevsim için çaylar, mutfak otları ve alışkanlıklar.</p></div><div class="card"><h3>Bitkilerle bahar kürü</h3><p>Acı maddeler, yabani otlar ve hafif bir bahar mutfağı.</p></div><div class="card"><h3>Sakin uyumak, dingin kalmak</h3><p>Akşam için bitkiler ve ritüeller.</p></div><div class="card"><h3>Aile ve çocuklar</h3><p>Ebeveynler için: bitkisel ev eczanesinde neler bulunmalı, aile hayatında hangi çaylar, sargılar ve kompresler işe yaramış ve çocuğunuzun ne zaman çocuk doktoruna gitmesi gerektiğini nasıl anlarsınız.</p></div></div></div></section>
+<section id="wechseljahre"><div class="wrap"><div style="max-width:760px"><p><b>Menopoza <span lang="en">Herbal Medicine</span> ile eşlik etmek.</b> Sıcak basmaları, huzursuz geceler, değişen ruh hâli: Birçok kadın bu dönemde kendisinin neler yapabileceğini bilmek ister. Evelyn Gentsch, <span lang="en">Phytopraktikerin</span> (bitkisel danışman) eğitimi sırasında menopozda kullanılan bitkileri derinlemesine incelemiştir. Hangi bitkilerin geleneksel olarak kullanıldığını, bunlar hakkında neler bilindiğini ve kalite ile etkileşimler konusunda nelere dikkat edilmesi gerektiğini anlatır.</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Süreç nasıl işler</h2><ol class="steps"><li><b>Anket</b> Önceden kısa bir anket doldurursunuz.</li><li><b>Görüşme</b> Sorularınız, günlük yaşamınız ve damak zevkiniz hakkında 45 veya 60 dakika.</li><li><b>Özet</b> Bitkiler, hazırlanışları ve tedarik kaynaklarıyla birlikte yazılı olarak alırsınız.</li></ol></div>
+<div class="box"><h3>Bilmekte fayda var</h3><p style="margin:0">Danışmanlık sağlık eğitimidir ve hekim muayenesinin veya tedavisinin yerini tutmaz. Evelyn Gentsch teşhis koymaz ve hastalık tedavi etmez. Şikâyetleriniz varsa, hamileyseniz veya düzenli ilaç kullanıyorsanız lütfen önce hekimimizle veya aile hekiminizle görüşün. Çocuklarda danışmanlık, çocuk doktoru ziyaretinin yerini tutmaz.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="grid g2">
+<div class="box"><h3>Maliyetler</h3><table class="price-table">
+<tr><td style="white-space:normal;font-weight:400"><span lang="en">Herbal Medicine</span> görüşmesi, 60 dk., yazılı özet ile</td><td>89 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400"><span lang="en">Herbal Medicine</span> görüşmesi, 45 dk.</td><td>69 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400">Takip görüşmesi, 30 dk.</td><td>49 €</td></tr></table>
+<p class="small muted" style="margin:12px 0 0">Fiyatlara %19 KDV dahildir. Danışmanlık bir hekim hizmeti değildir ve genellikle sağlık sigortaları tarafından geri ödenmez. Maliyetleri size önceden memnuniyetle söyleriz.</p></div>
+<div class="box"><h3>Buna iyi uyar</h3><p> <a href="../supplement-analysis/"><span lang="en">Nutrient Compass</span></a> hangi besin öğelerinin eksik olduğunu gösterir. <a href="../check/"><span lang="en">Longevity</span> Compass</a> sağlık açısından nerede durduğunuzu gösterir.</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Sizinle kim ilgilenir</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Diplomalı Çocuk Hemşiresi, Phytopraktikerin (bitkisel danışman)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>Diplomalı Çocuk Hemşiresi, <span lang="en">Phytopraktikerin</span> (bitkisel danışman)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Tüm ekibi tanıyın</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Sorular ve cevaplar</h2><details><summary>Bu bir tedavi mi?</summary><div>Hayır. Danışmanlık sağlık eğitimidir. Evelyn Gentsch teşhis koymaz ve hastalık tedavi etmez. Şikâyetleriniz varsa lütfen önce hekimimizle görüşün.</div></details><details><summary>Yanımda ne getirmeliyim?</summary><div>Zaten kullandığınız çaylar, bitkisel preparatlar veya besin takviyeleri, ambalajın fotoğrafı da olur, ve ilaçlarınızın listesi.</div></details><details><summary>Sağlık sigortası öder mi?</summary><div>Genellikle hayır. Danışmanlık bir hekim hizmeti değildir. Maliyetleri size önceden memnuniyetle söyleriz.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Birine sağlığı için zaman hediye etmek ister misiniz? Hediye çeklerimiz 50 €’dan başlar ve tüm hizmetlerde kullanılabilir.</p><a href="../../vouchers/" class="btn ghost small">Hediye çeklerine git</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="../../inuspherese/"><span lang="en">INUSpheresis</span>®</a></li><li><a href="../../help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="../../internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="../">Genel bakış</a></li><li><a href="../check/"><span lang="en">Longevity</span> Compass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="../../contact/">Randevu ve iletişim</a></li><li><a href="../../your-visit/">Ziyaretiniz</a></li>
+<li><a href="../../vouchers/">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Künye</a> · <a href="../../privacy/">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../../voucher-terms/">Hediye çeki koşulları</a> · <a href="../../withdrawal/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

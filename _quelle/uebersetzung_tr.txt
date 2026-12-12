@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 TR: bir infüzyon, seçenekler:
 
 DE: Infusionsmenü
-TR: infüzyon menüsü
+TR: Infusion Menu
 
 DE: oder ein Vorgespräch
 TR: veya bir ön görüşme
@@ -2149,7 +2149,7 @@ DE: Kur
 TR: Kür
 
 DE: Regenerationskuren
-TR: Yenilenme kürleri
+TR: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 TR: Tüm vücut hipertermisi, oksivenasyon veya renkli lazer: dinlenmeye ayırdığınız sabit randevular.
@@ -2269,7 +2269,7 @@ DE: Beratung
 TR: Danışmanlık
 
 DE: Pflanzenwissen
-TR: Bitki bilgisi
+TR: Herbal Medicine
 
 DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
 TR: Phytopraktikerin’imizle (bitkisel danışman) şifalı bitkileri anlamak ve güvenle kullanmak. Menopoz döneminde de.
@@ -2302,13 +2302,13 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 TR: Ek olarak ağır metaller, istek üzerine ek ücretle 6 ay sonra kontrol. Fiyat yakl. {€} (UMI Cell Profile Plus laboratuvarı dahil, yakl. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-TR: Menopoza bitki bilgisiyle eşlik etmek.
+TR: Menopoza Herbal Medicine ile eşlik etmek.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 TR: Sıcak basmaları, huzursuz geceler, değişen ruh hâli: Birçok kadın bu dönemde kendisinin neler yapabileceğini bilmek ister. Evelyn Gentsch, Phytopraktikerin (bitkisel danışman) eğitimi sırasında menopozda kullanılan bitkileri derinlemesine incelemiştir. Hangi bitkilerin geleneksel olarak kullanıldığını, bunlar hakkında neler bilindiğini ve kalite ile etkileşimler konusunda nelere dikkat edilmesi gerektiğini anlatır.
 
 DE: Zur Beratung Pflanzenwissen
-TR: Bitki bilgisi danışmanlığına git (Almanca)
+TR: Herbal Medicine danışmanlığına git
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 TR: UMI Stuttgart’ta görüşme odası
@@ -2411,3 +2411,3029 @@ TR: Check-up’tan sonra: hedefli enerji toplayın.
 
 DE: Zur NAD+-Kur
 TR: NAD+ kürüne git
+
+# --- Weitere Seiten (12.12.2026) ---
+
+DE: Gutscheine
+TR: Hediye çekleri
+
+DE: › Wunschbetrag
+TR: › İstediğiniz tutar
+
+DE: Gutschein · Wunschbetrag
+TR: Hediye çeki · İstediğiniz tutar
+
+DE: Ihr Wunschbetrag
+TR: İstediğiniz tutar
+
+DE: Wählen Sie Motiv und Betrag ab {€}. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.
+TR: Motifi ve {€} üzerindeki tutarı seçin. Tutarınız satın alma sonrasında yazdırılabilir hediye çekine otomatik olarak yazılır.
+
+DE: Wertgutschein ab {€}
+TR: {€} üzerinden değer çeki
+
+DE: Motiv
+TR: Motif
+
+DE: Motiv Gesundheit
+TR: Motif Sağlık
+
+DE: Motiv Longevity
+TR: Motif Longevity
+
+DE: Ihr Betrag in Euro, mindestens {€}
+TR: Euro cinsinden tutarınız, en az {€}
+
+DE: Bitte geben Sie einen Betrag ab {€} ein.
+TR: Lütfen en az {€} tutarında bir değer girin.
+
+DE: Weiter zur sicheren Zahlung
+TR: Güvenli ödemeye devam et
+
+DE: Sie zahlen über unseren Zahlungsanbieter Stripe. Ihr Betrag ist dort schon eingetragen, bitte ändern Sie ihn dort nicht mehr. Danach steht er automatisch auf dem Gutschein zum Ausdrucken.
+TR: Ödemeyi ödeme hizmeti sağlayıcımız Stripe üzerinden yaparsınız. Tutarınız orada zaten girilmiştir, lütfen orada değiştirmeyin. Ardından yazdırılabilir hediye çekine otomatik olarak yazılır.
+
+DE: › Einlösen
+TR: › Kullanma
+
+DE: Sie haben einen Gutschein von UMI Stuttgart bekommen?
+TR: UMI Stuttgart’tan bir hediye çeki mi aldınız?
+
+DE: Schön, dass Sie da sind. Der Gutschein gilt für alle unsere Leistungen. So einfach geht es:
+TR: Hoş geldiniz. Hediye çeki tüm hizmetlerimiz için geçerlidir. Bu kadar kolay:
+
+DE: online über Doctolib oder telefonisch. Sagen Sie uns gern dazu, dass Sie einen Gutschein haben.
+TR: Doctolib üzerinden online veya telefonla. Hediye çekiniz olduğunu da belirtebilirsiniz.
+
+DE: Gutschein mitbringen
+TR: Hediye çekini getirin
+
+DE: ausgedruckt oder auf dem Handy. Wichtig ist die Gutscheinnummer.
+TR: yazdırılmış veya telefonda. Önemli olan hediye çeki numarasıdır.
+
+DE: Im Gespräch klären, was passt
+TR: Görüşmede neyin uygun olduğunu belirleyin
+
+DE: Unsere Ärztin bespricht mit Ihnen, welche Leistung sinnvoll ist. Zu den Kosten geben wir Ihnen gern Auskunft, auf Wunsch auch schriftlich als Kostenvoranschlag.
+TR: Hekimimiz hangi hizmetin anlamlı olduğunu sizinle görüşür. Maliyetler hakkında memnuniyetle bilgi veririz, isterseniz yazılı maliyet tahmini olarak da.
+
+DE: Verrechnen
+TR: Mahsup
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Rest bleibt als Guthaben für später.
+TR: Hediye çeki faturaya mahsup edilir. Kalan tutar daha sonrası için bakiye olarak kalır.
+
+DE: Ursachen finden, gründlich und ärztlich.
+TR: Nedenleri bulmak, titizlikle ve hekim eşliğinde.
+
+DE: Zu UMI Medizin →
+TR: UMI Tıp’a git →
+
+DE: Wissen, wo du stehst. Gezielt etwas tun.
+TR: Nerede durduğunuzu bilin. Hedefli bir şey yapın.
+
+DE: Zu UMI Longevity →
+TR: UMI Longevity’ye git →
+
+DE: Gültigkeit, Restwert und alle Regeln:
+TR: Geçerlilik, kalan değer ve tüm kurallar:
+
+DE: › Vertrag widerrufen
+TR: › Sözleşmeden cayma
+
+DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
+TR: UMI Stuttgart’tan online bir hediye çeki satın aldınız ve satın almadan cayma hakkınızı kullanmak mı istiyorsunuz? Bu, satın almadan sonraki 14 gün içinde gerekçe göstermeden mümkündür. Lütfen üç alanı doldurun ve „Caymayı onayla“ düğmesine tıklayın. Tutarı aynı ödeme aracıyla, en geç 14 gün içinde iade ederiz. Ayrıntılar
+
+DE: Widerrufsbelehrung
+TR: Cayma bildirimi
+
+DE: Ihr Name
+TR: Adınız
+
+DE: Welcher Kauf?
+TR: Hangi satın alma?
+
+DE: (Gutscheinnummer, Kaufdatum oder Betrag)
+TR: (hediye çeki numarası, satın alma tarihi veya tutar)
+
+DE: z. B. UMI-2026-0012 oder {€} vom 10.12.2026
+TR: örn. UMI-2026-0012 veya 10.12.2026 tarihli {€}
+
+DE: E-Mail-Adresse für die Eingangsbestätigung
+TR: Alındı onayı için e-posta adresi
+
+DE: Nachricht
+TR: Mesaj
+
+DE: (optional)
+TR: (isteğe bağlı)
+
+DE: Widerruf bestätigen
+TR: Caymayı onayla
+
+DE: Ihr Widerruf
+TR: Cayma beyanınız
+
+DE: Name
+TR: Ad
+
+DE: Kauf
+TR: Satın alma
+
+DE: Zeitpunkt
+TR: Zaman
+
+DE: Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet.
+TR: E-posta programınız cayma beyanınızla açıldı.
+
+DE: Bitte senden Sie die E-Mail ab.
+TR: Lütfen e-postayı gönderin.
+
+DE: Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat:
+TR: Alındığını e-posta ile gecikmeden onaylarız. E-posta programı açılmadıysa:
+
+DE: hier klicken
+TR: buraya tıklayın
+
+DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
+TR: veya cayma beyanını verwaltung@umi-stuttgart.de adresine gönderin.
+
+DE: Diese Angaben drucken
+TR: Bu bilgileri yazdır
+
+DE: Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an
+TR: Cayma beyanınızı posta yoluyla (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) veya e-posta ile şu adrese de iletebilirsiniz:
+
+DE: verwaltung@umi-stuttgart.de
+TR: verwaltung@umi-stuttgart.de
+
+DE: widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.
+TR: . Bilgilerinizi yalnızca cayma işleminin yürütülmesi için kullanırız.
+
+DE: › Bedingungen
+TR: › Koşullar
+
+DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
+TR: Hediye çeki, belirtilen tutar üzerinden bir değer çekidir. UMI Stuttgart muayenehanesinin tüm hizmetleri için kullanılabilir.
+
+DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
+TR: Satın alma tarihinden sonraki üçüncü yılın 31 Aralık tarihine kadar geçerlidir. 2026’da satın alınan bir hediye çeki 31.12.2029’a kadar geçerlidir.
+
+DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kann eine gewünschte Leistung aus medizinischen Gründen nicht erbracht werden, ist der Gutschein für andere Leistungen einlösbar. Ist das nicht möglich, erstatten wir den Restwert.
+TR: Hangi hizmetin anlamlı olduğuna hekim görüşmesinde karar verilir. İstenen bir hizmet tıbbi nedenlerle uygulanamazsa, hediye çeki başka hizmetler için kullanılabilir. Bu mümkün değilse kalan değeri iade ederiz.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
+TR: Hekim hizmetleri Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Hediye çeki faturaya mahsup edilir. Kalan değer bakiye olarak korunur, aşan tutar normal şekilde ödenir.
+
+DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
+TR: Madde 3’te aksi düzenlenmedikçe nakit ödeme yapılmaz.
+
+DE: Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).
+TR: Hediye çeki devredilebilir. Kaybolması halinde satın alma kanıtı (hediye çeki numarası) karşılığında yenisini veririz.
+
+DE: Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.
+TR: Hediye çekleri yalnızca nominal değerinden satılır. İndirim, ek hediye veya belirli bir tedavi için hediye çeki yoktur.
+
+DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
+TR: Online satın alınan hediye çeklerini ödeme hizmeti sağlayıcısı Stripe üzerinden ödersiniz. Ödeme alındıktan sonra hediye çekini numarasıyla hazırlar ve PDF olarak belirtilen e-posta adresine, genellikle 24 saat içinde, hafta sonu ise bir sonraki iş günü göndeririz.
+
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
+TR: Özel sağlık sigortaları veya Beihilfe (memur yardımı) tarafından geri ödeme, onların koşullarına bağlıdır. Koruyucu hizmetler çoğunlukla geri ödenmez.
+
+DE: Widerrufsbelehrung für online gekaufte Gutscheine
+TR: Online satın alınan hediye çekleri için cayma bildirimi
+
+DE: Widerrufsrecht
+TR: Cayma hakkı
+
+DE: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+TR: Bu sözleşmeden on dört gün içinde gerekçe göstermeden cayma hakkına sahipsiniz. Cayma süresi, sözleşmenin kurulduğu günden itibaren on dört gündür.
+
+DE: Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+TR: Cayma hakkınızı kullanmak için bizi (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, telefon
+
+DE: ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter
+TR: ) bu sözleşmeden cayma kararınız hakkında açık bir beyanla (örn. posta ile gönderilen bir mektup veya bir e-posta) bilgilendirmeniz gerekir. Bunun için aşağıdaki örnek cayma formunu kullanabilirsiniz, ancak bu zorunlu değildir. Cayma hakkınızı online olarak da
+
+DE: umi-stuttgart.de/widerruf
+TR: umi-stuttgart.de/widerruf
+
+DE: („Vertrag widerrufen“) ausüben.
+TR: („Sözleşmeden cayma“) adresinde kullanabilirsiniz.
+
+DE: Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+TR: Cayma süresine uyulması için, cayma hakkının kullanıldığına dair bildirimi cayma süresi dolmadan göndermeniz yeterlidir.
+
+DE: Folgen des Widerrufs
+TR: Caymanın sonuçları
+
+DE: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+TR: Bu sözleşmeden cayarsanız, sizden aldığımız tüm ödemeleri gecikmeksizin ve en geç cayma bildiriminizin bize ulaştığı günden itibaren on dört gün içinde iade ederiz. Bu iade için, sizinle açıkça başka bir şey kararlaştırılmadıkça, ilk işlemde kullandığınız ödeme aracını kullanırız; bu iade nedeniyle sizden hiçbir durumda ücret alınmaz.
+
+DE: Muster-Widerrufsformular
+TR: Örnek cayma formu
+
+DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+TR: (Sözleşmeden caymak istiyorsanız lütfen bu formu doldurup geri gönderin.)
+
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
+TR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, e-posta verwaltung@umi-stuttgart.de adresine:
+
+DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
+TR: İşbu beyanla, benim/bizim (*) tarafımdan/tarafımızdan (*) yapılan aşağıdaki değer çekinin satın alımına ilişkin sözleşmeden cayıyorum/cayıyoruz (*) (hediye çeki numarası veya tutar):
+
+DE: Bestellt am (*):
+TR: Sipariş tarihi (*):
+
+DE: Name des/der Verbraucher(s):
+TR: Tüketici(ler)in adı:
+
+DE: Anschrift des/der Verbraucher(s):
+TR: Tüketici(ler)in adresi:
+
+DE: Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+TR: Tüketici(ler)in imzası (yalnızca kâğıt üzerinde bildirimde):
+
+DE: Datum:
+TR: Tarih:
+
+DE: (*) Unzutreffendes streichen.
+TR: (*) Uygun olmayanı çiziniz.
+
+DE: Verkäufer
+TR: Satıcı
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+TR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+
+DE: › Kosten und Erstattung
+TR: › Maliyetler ve geri ödeme
+
+DE: Was kostet eine Behandlung bei UMI Stuttgart?
+TR: UMI Stuttgart’ta bir tedavi ne kadar tutar?
+
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
+TR: Özel bir muayenehaneyiz ve Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız. Maliyetleri önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız.
+
+DE: Vorgespräch buchen
+TR: Ön görüşme için randevu al
+
+DE: 1 · Labor
+TR: 1 · Laboratuvar
+
+DE: UMI Laborprofile
+TR: UMI laboratuvar profilleri
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
+TR: Yaklaşık 500 laboratuvar değeri mevcut, danışmanlıkta başka değerler de memnuniyetle. Laboratuvar maliyetleri GOÄ’ye göre, doğrudan laboratuvar veya UMI üzerinden faturalandırılır.
+
+DE: Angebot
+TR: Hizmet
+
+DE: Preis
+TR: Fiyat
+
+DE: rund 35 Laborwerte, Grundlage für beide Linien
+TR: yaklaşık 35 laboratuvar değeri, her iki hat için temel
+
+DE: UMI Vitalprofil
+TR: UMI Vital Profile
+
+DE: rund 50 Laborwerte, UMI Medizin
+TR: yaklaşık 50 laboratuvar değeri, UMI Tıp
+
+DE: rund 45 Laborwerte, UMI Longevity
+TR: yaklaşık 45 laboratuvar değeri, UMI Longevity
+
+DE: UMI Zellprofil plus Schwermetalle
+TR: UMI Cell Profile artı ağır metaller
+
+DE: UMI Fokus Mikronährstoffe
+TR: UMI Focus Micronutrients
+
+DE: Fokusprofil
+TR: Odak profili
+
+DE: UMI Fokus Energie
+TR: UMI Focus Energy
+
+DE: UMI Fokus Stress
+TR: UMI Focus Stress
+
+DE: UMI Fokus Darm
+TR: UMI Focus Gut
+
+DE: UMI Fokus Umwelt
+TR: UMI Focus Environment
+
+DE: ab {€}, je nach Fragestellung
+TR: {€} itibaren, soruya göre
+
+DE: 2 · Check-ups
+TR: 2 · Check-up’lar
+
+DE: UMI Check-ups
+TR: UMI Check-up’lar
+
+DE: Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.
+TR: Compass paketlerimiz: görüşme, ölçümler ve laboratuvar tek bir akışta. Laboratuvar payı her birinin altında yer alır.
+
+DE: Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor
+TR: Hekim görüşmesi, VNS analizi ve sonuç görüşmesi, laboratuvarsız
+
+DE: wie Start, mit UMI Kernprofil
+TR: Start gibi, UMI Core Profile ile
+
+DE: wie Start, mit UMI Vitalprofil
+TR: Start gibi, UMI Vital Profile ile
+
+DE: Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung
+TR: Görüşme, UMI Cell Profile, VNS analizi, ultrason, sonuç görüşmesi
+
+DE: wie Longevity Kompass, mit UMI Zellprofil Plus
+TR: Longevity Compass gibi, UMI Cell Profile Plus ile
+
+DE: Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan
+TR: Laboratuvarda mikro besinler, kullanılan preparatların kontrolü, yazılı plan
+
+DE: Ursachen von Energiemangel finden
+TR: Enerji eksikliğinin nedenlerini bulmak
+
+DE: Umwelt-Kompass
+TR: Environmental Compass
+
+DE: Umweltbelastung prüfen, Labor je nach Fragestellung
+TR: Çevresel yükü kontrol etmek, laboratuvar soruya göre
+
+DE: ca. {€} zzgl. Labor
+TR: yakl. {€} artı laboratuvar
+
+DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
+TR: (Laboratuvar UMI Focus Environment {€} itibaren, soruya göre)
+
+DE: 3 · Infusionen
+TR: 3 · İnfüzyonlar
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
+TR: Her fiyat, infüzyondan önce kısa bir hekim görüşmesini içerir. Aynı infüzyonun 4 hafta içinde tekrarı yakl. {€} daha ucuzdur, NAD+ yakl. {€} daha ucuz, çünkü görüşme o zaman tekrar faturalandırılmaz. İlk NAD+ infüzyonundan önce ayrıntılı bir bilgilendirme görüşmesi yapılır, fiyata dahildir. Bir kür, tek infüzyonların toplamına mal olur.
+
+DE: Winter
+TR: Winter
+
+DE: Vitamin C 7,5 g, Zink, Lysin
+TR: C vitamini 7,5 g, çinko, lizin
+
+DE: Winter Plus
+TR: Winter Plus
+
+DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren
+TR: Eumetabol Immun: vitaminler, eser elementler ve amino asitler içeren hazır preparat
+
+DE: Myers-Infusion
+TR: Myers infüzyonu
+
+DE: Vitamin C, B-Vitamine, Folsäure
+TR: C vitamini, B vitaminleri, folik asit
+
+DE: Recharge
+TR: Recharge
+
+DE: Mikronährstoff-Rezeptur als Fertigpräparat
+TR: Hazır preparat olarak mikro besin formülü
+
+DE: Recharge Plus
+TR: Recharge Plus
+
+DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
+TR: muayenehane protokolüne göre genişletilmiş mikro besin formülü
+
+DE: Recharge Premium
+TR: Recharge Premium
+
+DE: Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen
+TR: Eumetabol Fatigue: mikro besinler içeren hazır preparat
+
+DE: Sport
+TR: Sport
+
+DE: vier Aminosäuren
+TR: dört amino asit
+
+DE: Sport Plus
+TR: Sport Plus
+
+DE: L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.
+TR: L-karnitin, glutatyon, mineraller, C vitamini, B vitaminleri vb.
+
+DE: Night Out
+TR: Night Out
+
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
+TR: Elektrolitler, glikoz, magnezyum · en iyisi akşamdan önce
+
+DE: Longevity
+TR: Longevity
+
+DE: Eumetabol Detox: Fertigpräparat mit Mikronährstoffen
+TR: Eumetabol Detox: mikro besinler içeren hazır preparat
+
+DE: Longevity Plus
+TR: Longevity Plus
+
+DE: mit Spermidin
+TR: spermidin ile
+
+DE: Longevity Premium
+TR: Longevity Premium
+
+DE: mit Polyphenolen aus der Olive (Oliphenolia)
+TR: zeytin polifenolleri ile (Oliphenolia)
+
+DE: Glow
+TR: Glow
+
+DE: Rezeptur für Haut und Haar
+TR: Cilt ve saç için formül
+
+DE: Glow Plus
+TR: Glow Plus
+
+DE: Rezeptur für Haut und Haar mit Spermidin
+TR: Spermidinli cilt ve saç formülü
+
+DE: Mito
+TR: Mito
+
+DE: Mitochondrien-Rezeptur
+TR: Mitokondri formülü
+
+DE: Mito Plus
+TR: Mito Plus
+
+DE: Mitochondrien-Rezeptur mit Spermidin
+TR: Spermidinli mitokondri formülü
+
+DE: NAD+
+TR: NAD+
+
+DE: NAD+ 250 mg, langsam über etwa 3 Stunden
+TR: NAD+ 250 mg, yaklaşık 3 saat boyunca yavaşça
+
+DE: 4 · Therapien
+TR: 4 · Tedaviler
+
+DE: Therapien
+TR: Tedaviler
+
+DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
+TR: Tek tedaviler ve kürler. INUSpheresis®’te eşlik eden infüzyonlar fiyata dahildir.
+
+DE: INUSpherese, Aufklärungsgespräch
+TR: INUSpheresis®, bilgilendirme görüşmesi
+
+DE: einmalig
+TR: bir kez
+
+DE: INUSpherese, zwei Behandlungen
+TR: INUSpheresis®, iki tedavi
+
+DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
+TR: 3 ila 4 gün içinde, eşlik eden infüzyonlarla
+
+DE: INUSpherese, Folgebehandlung
+TR: INUSpheresis®, takip tedavisi
+
+DE: je Behandlung, mit Begleitinfusion
+TR: tedavi başına, eşlik eden infüzyonla
+
+DE: H.E.L.P.-Apherese, Aufklärungsgespräch
+TR: H.E.L.P. aferezi, bilgilendirme görüşmesi
+
+DE: H.E.L.P.-Apherese, Sitzung
+TR: H.E.L.P. aferezi, seans
+
+DE: verfügbar ab Anfang 2027, je Sitzung
+TR: 2027 başından itibaren, seans başına
+
+DE: je Sitzung
+TR: seans başına
+
+DE: Oxyvenierung
+TR: Oksivenasyon
+
+DE: Kur mit 12 Sitzungen
+TR: 12 seanslık kür
+
+DE: Farblaser
+TR: Renkli lazer
+
+DE: Akupunktur
+TR: Akupunktur
+
+DE: bei unserer Heilpraktikerin, je Sitzung
+TR: Heilpraktikerin’imizde, seans başına
+
+DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
+TR: Fitopratisyenimizde danışmanlık, 30, 45 veya 60 dakika
+
+DE: 5 · Behandlungspakete
+TR: 5 · Tedavi paketleri
+
+DE: Behandlungspakete
+TR: Tedavi paketleri
+
+DE: Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.
+TR: Teşhis ve tedaviler tek pakette. Fiyat tüm paket için geçerlidir.
+
+DE: Darm-Balance
+TR: Gut Balance
+
+DE: Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.
+TR: Bağırsak florası ve mukoza: analiz ve eşlik eden tedaviler.
+
+DE: (darin enthalten Labor UMI Fokus Darm ca. {€})
+TR: (laboratuvar UMI Focus Gut yakl. {€} dahil)
+
+DE: Stress-Neustart
+TR: Stress Reset
+
+DE: Stress und Erschöpfung verstehen.
+TR: Stresi ve tükenmişliği anlamak.
+
+DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
+TR: (laboratuvar UMI Focus Stress yakl. {€} dahil)
+
+DE: UMI Neustart
+TR: UMI Restart
+
+DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
+TR: UMI Vital Profile ile sağlık kontrolü artı Regeneration Programme.
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
+TR: 3 ila 4 gün içinde iki tedavi, öncesinde ve sonrasında eşlik eden teşhis ile.
+
+DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
+TR: Tüm vücut hipertermisi ile tamamlanan INUSpheresis® paketi.
+
+DE: Mit einer zweiten Runde nach sechs Wochen.
+TR: Altı hafta sonra ikinci bir tur ile.
+
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
+TR: Tüm fiyatlar Alman Hekim Ücret Tarifesi’ne (GOÄ) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Herbal Medicine danışmanlığı KDV dahil, GOÄ hizmeti değildir. Koruyucu hizmetler özel sağlık sigortaları tarafından genellikle geri ödenmez.
+
+DE: Kostenvoranschlag auf Wunsch
+TR: İsteğe bağlı maliyet tahmini
+
+DE: Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.
+TR: Tedaviden önce muhtemel maliyetini bize sorun. Şeffaf bilgi veririz. Yazılı olarak isterseniz, örneğin sigortanız için, size bir maliyet tahmini hazırlarız.
+
+DE: Hilfe beim Erstattungsantrag
+TR: Geri ödeme başvurusunda yardım
+
+DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
+TR: Özel sağlık sigortanız veya Beihilfe için gerekli belgeleri hazırlar ve neyi sunacağınızı açıklarız.
+
+DE: Gesetzlich versichert?
+TR: Yasal sağlık sigortalı mısınız?
+
+DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.
+TR: Kendi ödeyen hasta olarak memnuniyetle bekleriz. Maliyetler konusunda sizi önceden açıkça bilgilendiririz.
+
+DE: Was kostet eine Blutwäsche (Apherese)?
+TR: Kan yıkama (aferez) ne kadar tutar?
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+TR: GOÄ’ye göre INUSpheresis®: bilgilendirme görüşmesi yakl. {€}, 3 ila 4 gün içinde iki tedavi yakl. {€}, takip tedavileri her biri yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
+
+DE: Zahlt die private Krankenversicherung?
+TR: Özel sağlık sigortası öder mi?
+
+DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+TR: Bu, tarifenize ve tıbbi gerekçeye bağlıdır. Bir hastalık nedeniyle yapılan tedavilerde sigortalar ve Beihilfe çoğu zaman bir kısmını öder. Koruyucu ve Longevity hizmetleri genellikle geri ödenmez. En iyisi önceden sigortanıza sorun. Bu sorgu için isterseniz size bir maliyet tahmini hazırlarız.
+
+DE: Behandeln Sie gesetzlich Versicherte?
+TR: Yasal sigortalıları tedavi ediyor musunuz?
+
+DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
+TR: Evet, kendi ödeyen hasta olarak. Özel bir muayenehaneyiz ve yasal sağlık sigortası ile faturalandırma yapmayız.
+
+DE: Warum steht „voraussichtlich“ vor den Preisen?
+TR: Fiyatların önünde neden „muhtemelen“ yazıyor?
+
+DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
+TR: Hekim hizmetleri GOÄ’ye göre faturalandırılmalıdır. Kesin tutar, fiilen verilen hizmetlerden ortaya çıkar. Fiyatlarımız, bir paketin genellikle ne kadar tuttuğunu gösterir.
+
+DE: Gibt es Rabatte?
+TR: İndirim var mı?
+
+DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
+TR: Hayır. Hekimler tedavilerde indirim yapamaz. Aynı infüzyonu 4 hafta içinde tekrar alırsanız biraz daha ucuzdur, çünkü hekim görüşmesi GOÄ’ye göre o zaman tekrar faturalandırılmaz.
+
+DE: › Über uns
+TR: › Hakkımızda
+
+DE: Über UMI Stuttgart
+TR: UMI Stuttgart hakkında
+
+DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
+TR: Umweltmedizinisches Institut Stuttgart (Stuttgart Çevre Tıbbı Enstitüsü), kısaca UMI, 2023’ten beri Stuttgart-Vaihingen’de özel bir muayenehanedir. Yaklaşımımız: Yalnızca hangi şikâyetleriniz olduğunu değil, bunların nereden kaynaklanabileceğini de soruyoruz; örneğin çevre, beslenme, metabolizma veya yaşam tarzı.
+
+DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
+TR: UMI Stuttgart çatısı altında iki alan birlikte çalışır.
+
+DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region.
+TR: hekim teşhisi ve tedavisini temsil eder; iç hastalıkları, çevre tıbbı ve yenilenme yöntemleri gibi odak alanlarıyla. Buna, bölgedeki az sayıdaki merkezden biri olan INUSpheresis® Merkezimiz de dahildir.
+
+DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
+TR: sağlıklı olan ve sağlıklı kalmak isteyen kişilere yöneliktir; check-up’lar, infüzyonlar ve danışmanlık ile.
+
+DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
+TR: Hekim, diplomalı hemşireler ve muayenehane yönetiminden oluşan küçük ekibimiz size zaman ayırır. Ayrıntılı görüşmeler, modern laboratuvar teşhisi ve size açık ve anlaşılır biçimde açıkladığımız yöntemlerle çalışırız.
+
+DE: Unsere Räume
+TR: Mekânlarımız
+
+DE: Patientenwartezimmer in der Praxis
+TR: Muayenehanede hasta bekleme odası
+
+DE: Das Team von UMI Stuttgart
+TR: UMI Stuttgart ekibi
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
+TR: Diyaliz ve aferezde uzun yıllara dayanan deneyime sahip hekim, Heilpraktikerin ve diplomalı hemşireler. Size zaman ayırır, dinler ve ne yaptığımızı açıklarız.
+
+DE: Namrata Kafle, Ärztin für Innere Medizin
+TR: Namrata Kafle, iç hastalıkları hekimi
+
+DE: Ärztin für Innere Medizin
+TR: İç hastalıkları hekimi
+
+DE: Werdegang
+TR: Kariyer
+
+DE: 2011 Bachelor Medizin, Bangladesch
+TR: 2011 Tıp lisansı, Bangladeş
+
+DE: 2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal
+TR: 2013 Asistan hekim, acil ve iç hastalıkları, Katmandu, Nepal
+
+DE: 2017 Assistenzärztin, AMEOS Gruppe Halberstadt
+TR: 2017 Asistan hekim, AMEOS Grubu Halberstadt
+
+DE: 2019 Approbation in Deutschland
+TR: 2019 Almanya’da hekimlik ruhsatı
+
+DE: 2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen
+TR: 2022 Asistan hekim, iç hastalıkları, RKH Bietigheim-Bissingen
+
+DE: 2023 Assistenzärztin, Filderklinik Stuttgart
+TR: 2023 Asistan hekim, Filderklinik Stuttgart
+
+DE: Naturheilkunde
+TR: Doğal tedavi
+
+DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
+TR: Aurelia Bürgler, Heilpraktikerin, gevşeme terapisti
+
+DE: Heilpraktikerin, Entspannungstherapeutin
+TR: Heilpraktikerin, gevşeme terapisti
+
+DE: 2012 Entspannungstherapeutin, Stuttgart
+TR: 2012 Gevşeme terapisti, Stuttgart
+
+DE: 2015 Zulassung als Heilpraktikerin, Tübingen
+TR: 2015 Heilpraktikerin olarak izin, Tübingen
+
+DE: seit 2015 eigene Praxis
+TR: 2015’ten beri kendi muayenehanesi
+
+DE: 2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen
+TR: 2023–2026 Börner Lebenswerk’te terapist, Tübingen
+
+DE: INUSpherese-Zentrum und Pflege
+TR: INUSpheresis® Merkezi ve bakım
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+TR: Michaela Gusic, INUSpheresis® Merkezi sorumlusu, diplomalı hemşire, nefroloji alanı
+
+DE: Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+TR: INUSpheresis® Merkezi sorumlusu, diplomalı hemşire, nefroloji alanı
+
+DE: 1998 examinierte Krankenschwester
+TR: 1998 Diplomalı hemşire
+
+DE: 1998 Dialyse, Klinikum Stuttgart
+TR: 1998 Diyaliz, Klinikum Stuttgart
+
+DE: 2017 Leitung Dialysestation, Klinikum Stuttgart
+TR: 2017 Diyaliz ünitesi sorumlusu, Klinikum Stuttgart
+
+DE: seit 2021 zertifizierte Qualitätsmanagement-Beauftragte
+TR: 2021’den beri sertifikalı kalite yönetimi sorumlusu
+
+DE: 1999 examinierte Kinderkrankenschwester
+TR: 1999 Diplomalı çocuk hemşiresi
+
+DE: 2001 Kinderchirurgie, Schwäbisch Hall
+TR: 2001 Çocuk cerrahisi, Schwäbisch Hall
+
+DE: 2004 Kinderdialyse, Universitätsklinikum Tübingen
+TR: 2004 Çocuk diyalizi, Tübingen Üniversite Hastanesi
+
+DE: 2019 Hausarztpraxis Herrenberg
+TR: 2019 Aile hekimliği muayenehanesi, Herrenberg
+
+DE: 2025 Ausbildung Heilpflanzenkunde und Phytotherapie
+TR: 2025 Şifalı bitkiler ve fitoterapi eğitimi
+
+DE: Verwaltung
+TR: İdare
+
+DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
+TR: Bini Göller, muayenehane yönetimi, işletme mezunu (Dipl.-Betriebswirtin FH)
+
+DE: Bini Göller
+TR: Bini Göller
+
+DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
+TR: Muayenehane yönetimi, işletme mezunu (Dipl.-Betriebswirtin FH)
+
+DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
+TR: 2003 İşletme diploması (FH), Reutlingen
+
+DE: Vertrieb und Controlling bei Bosch und der Daimler AG
+TR: Bosch ve Daimler AG’de satış ve kontrol
+
+DE: 2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart
+TR: 2018 Sekreterlik sorumlusu, DPG Stuttgart Psikanaliz Enstitüsü
+
+DE: Was Patientinnen und Patienten über uns sagen,
+TR: Hastaların bizim hakkımızda ne söylediğini
+
+DE: lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.
+TR: Google’daki değerlendirmelerimizde okuyabilirsiniz. Değerlendirmeler Google kullanıcılarına aittir, içerikleri üzerinde etkimiz yoktur.
+
+DE: Bewertungen auf Google
+TR: Google’daki değerlendirmeler
+
+DE: Wir suchen Verstärkung
+TR: Ekibimizi güçlendirecek kişiler arıyoruz
+
+DE: für Pflege und Ärzteteam.
+TR: bakım ve hekim ekibi için.
+
+DE: Zu den Stellen
+TR: İş ilanlarına git
+
+DE: Über uns
+TR: Hakkımızda
+
+DE: › Unsere Räume
+TR: › Mekânlarımız
+
+DE: Ruhige Räume für Gespräch und Behandlung
+TR: Görüşme ve tedavi için sakin mekânlar
+
+DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
+TR: Stuttgart-Vaihingen’deki muayenehanemizde görüşmeler, infüzyonlar, ısı tedavisi ve aferez için ayrı odalar bulunur. İşte ilk bir izlenim.
+
+DE: Empfang
+TR: Resepsiyon
+
+DE: Patientenwartezimmer mit Stühlen und Tisch
+TR: Sandalyeler ve masa bulunan hasta bekleme odası
+
+DE: Patientenwartezimmer
+TR: Hasta bekleme odası
+
+DE: Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze
+TR: Masa, ziyaretçi sandalyeleri ve bitki bulunan aydınlık muayene odası
+
+DE: Sprechzimmer
+TR: Muayene odası
+
+DE: Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege
+TR: Masa, raf ve muayene sedyesi bulunan muayene odası
+
+DE: Heller Flur mit Bildern und Sitzgelegenheiten
+TR: Tablolar ve oturma yerleri bulunan aydınlık koridor
+
+DE: Flur
+TR: Koridor
+
+DE: Behandlungsraum mit Apherese-Geräten und Liegen
+TR: Aferez cihazları ve sedyeler bulunan tedavi odası
+
+DE: Apherese-Raum
+TR: Aferez odası
+
+DE: Liege für die Ganzkörperhyperthermie
+TR: Tüm vücut hipertermisi için sedye
+
+DE: Hyperthermie
+TR: Hipertermi
+
+DE: › Karriere
+TR: › Kariyer
+
+DE: Karriere
+TR: Kariyer
+
+DE: Werden Sie Teil unseres Teams
+TR: Ekibimizin bir parçası olun
+
+DE: Gestalten Sie mit uns Medizin, die den Menschen in den Mittelpunkt stellt. Ein kleines Team, eine besondere Therapie und Zeit für Patientinnen und Patienten.
+TR: İnsanı merkeze koyan bir tıbbı bizimle birlikte şekillendirin. Küçük bir ekip, özel bir tedavi ve hastalar için zaman.
+
+DE: Jetzt bewerben
+TR: Hemen başvurun
+
+DE: Voll- oder Teilzeit
+TR: Tam veya yarı zamanlı
+
+DE: Dialyse- oder Apheresefachkraft (m/w/d)
+TR: Diyaliz veya aferez uzmanı (k/e/d)
+
+DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
+TR: INUSpheresis® ve H.E.L.P. aferezinde hastalara bakarsınız. Hemşirelik eğitiminiz var, ideal olarak diyaliz deneyiminiz. Klasik klinik nöbetleri olmadan düzenli çalışma saatleri sunuyoruz.
+
+DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
+TR: Çevre tıbbı ve bütüncül tıbba ilgi duyan hekim (k/e/d)
+
+DE: Sie haben eine Approbation und möchten Patientinnen und Patienten gründlich und mit Zeit betreuen. Wir behandeln Privatversicherte und Selbstzahler.
+TR: Hekimlik ruhsatınız var ve hastalara titizlikle ve zaman ayırarak bakmak istiyorsunuz. Özel sigortalıları ve kendi ödeyen hastaları tedavi ediyoruz.
+
+DE: angestellt oder auf Honorarbasis
+TR: kadrolu veya serbest çalışan olarak
+
+DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
+TR: Düzenli vekil olarak asistan veya uzman hekim (k/e/d)
+
+DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
+TR: Stuttgart-Vaihingen’deki muayenehanemizde tatil, eğitim ve hastalık durumlarında vekillik. INUSpheresis® eğitimi dahildir.
+
+DE: auf Honorarbasis
+TR: serbest çalışan olarak
+
+DE: Ärztin oder Arzt im Ruhestand als regelmäßige Vertretung (m/w/d)
+TR: Düzenli vekil olarak emekli hekim (k/e/d)
+
+DE: Wie oben, für erfahrene Kolleginnen und Kollegen, die weiter in einem kleinen Team arbeiten möchten.
+TR: Yukarıdaki gibi, küçük bir ekipte çalışmaya devam etmek isteyen deneyimli meslektaşlar için.
+
+DE: Bewerbungen bitte per E-Mail an
+TR: Başvurularınızı lütfen e-posta ile şu adrese gönderin:
+
+DE: Behandlungsraum für die INUSpherese
+TR: INUSpheresis® için tedavi odası
+
+DE: › Studien
+TR: › Çalışmalar
+
+DE: Forschung · Apherese
+TR: Araştırma · Aferez
+
+DE: Was Studien zeigen
+TR: Çalışmalar ne gösteriyor
+
+DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
+TR: INUSpheresis® ve benzer aferez yöntemleri üzerine yapılan çalışmaların çoğu, tedavi öncesi ve sonrası değerleri karşılaştırır. Bunları ölçülen değerlere göre sıraladık ve her çalışmanın sınırlarını yanına yazdık. Bir yöntemin sizin için uygun olup olmadığını hekimimiz kişisel görüşmede netleştirir.
+
+DE: Umweltstoffe: PFAS und Mikroplastik
+TR: Çevresel maddeler: PFAS ve mikroplastik
+
+DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
+TR: Kandaki proteinlere ve yağlara bağlı çevresel maddelerin aferez yöntemleriyle azaltılıp azaltılamayacağı birkaç yıldır araştırılmaktadır.
+
+DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
+TR: Bornstein SR ve ark. · Brain Health 2026 · TU Dresden
+
+DE: Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)
+TR: 34 kişiyle deneysel çalışma, her birine iki çift filtrasyon (INUSpheresis®)
+
+DE: Ergebnis:
+TR: Sonuç:
+
+DE: PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.
+TR: İki seanstan sonra kandaki PFAS %25’e kadar daha düşük (14 kişilik alt grup). Polietilen partikülleri 4 kişide daha düşük ölçüldü.
+
+DE: Grenzen:
+TR: Sınırlar:
+
+DE: Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.
+TR: Küçük alt gruplar, kontrol grubu yok. Yazarlar yöntemle yakın çalışmaktadır.
+
+DE: Zur Studie
+TR: Çalışmaya git
+
+DE: Liu WS u. a. · Bioengineering 2023 · Taiwan
+TR: Liu WS ve ark. · Bioengineering 2023 · Tayvan
+
+DE: Vorher-nachher-Studie zur Doppelfiltration (DFPP)
+TR: Çift filtrasyon (DFPP) üzerine öncesi-sonrası çalışması
+
+DE: Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.
+TR: Çift filtrasyondan sonra yaygın bir PFAS maddesi olan PFOS ve kandaki inflamasyon değerleri daha düşüktü.
+
+DE: Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.
+TR: Kontrol grubu yok. INUSpheresis® üreticisinden bağımsız.
+
+DE: Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne
+TR: Gasiorowski R ve ark. · JAMA Network Open 2022 · Melbourne
+
+DE: Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate
+TR: 285 itfaiyeciyle 12 ay süren randomize çalışma
+
+DE: Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.
+TR: Altı haftada bir düzenli plazma bağışı, kandaki PFAS düzeylerini yaklaşık %30 düşürdü; kontrol grubundan belirgin şekilde daha fazla.
+
+DE: Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.
+TR: Farklı yöntem (plazma bağışı), ancak PFAS’ın plazma yoluyla azaltılabileceğini gösteriyor.
+
+DE: Journal of Clinical Apheresis 2025
+TR: Journal of Clinical Apheresis 2025
+
+DE: Fallserie zur Doppelfiltration
+TR: Çift filtrasyon üzerine vaka serisi
+
+DE: Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.
+TR: Filtrede (eluat) ağır metaller, uçucu organik maddeler ve diğer çevresel maddeler bulundu. Miktarlar büyük ölçüde değişkendi.
+
+DE: Kleine Fallzahl.
+TR: Az sayıda vaka.
+
+DE: Scholkmann F, Gatti AM · Compounds 2022
+TR: Scholkmann F, Gatti AM · Compounds 2022
+
+DE: Fallbericht, eine Person
+TR: Vaka raporu, bir kişi
+
+DE: Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.
+TR: Bir çift filtrasyonun eluatında elektron mikroskobuyla mikro ve nano partiküller tespit edildi.
+
+DE: Einzelfall, keine Aussage über die Menge im Körper.
+TR: Tek vaka, vücuttaki miktar hakkında bilgi vermez.
+
+DE: ClinicalTrials.gov NCT07658443 · laufend
+TR: ClinicalTrials.gov NCT07658443 · devam ediyor
+
+DE: Registrierte Studie zur Doppelfiltration (DFPP)
+TR: Çift filtrasyon (DFPP) üzerine kayıtlı çalışma
+
+DE: Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.
+TR: Çift filtrasyonun kandaki mikroplastik ve PFAS’ı azaltıp azaltmadığını inceliyor.
+
+DE: Ergebnisse liegen noch nicht vor.
+TR: Sonuçlar henüz yok.
+
+DE: Entzündungswerte und Gerinnungseiweiße
+TR: İnflamasyon değerleri ve pıhtılaşma proteinleri
+
+DE: Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.
+TR: CRP gibi inflamasyon değerleri ve fibrinojen gibi pıhtılaşma proteinleri büyük moleküllerdir ve bu nedenle filtrede tutulur.
+
+DE: CRP und Fibrinogen waren nach den Behandlungen niedriger.
+TR: Tedavilerden sonra CRP ve fibrinojen daha düşüktü.
+
+DE: Ohne Kontrollgruppe, Messung kurz nach der Behandlung.
+TR: Kontrol grubu yok, ölçüm tedaviden kısa süre sonra.
+
+DE: Studie 2025 · retrospektive Auswertung
+TR: Çalışma 2025 · retrospektif değerlendirme
+
+DE: Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten
+TR: Çift filtrasyon (DFPP), mevcut tedavi verilerinin değerlendirilmesi
+
+DE: Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.
+TR: Kan sayımından hesaplanan inflamasyon indeksleri çift filtrasyondan sonra daha düşüktü.
+
+DE: Rückblickende Auswertung, ohne Kontrollgruppe.
+TR: Geriye dönük değerlendirme, kontrol grubu yok.
+
+DE: Blutfette und Lipoprotein(a)
+TR: Kan yağları ve lipoprotein(a)
+
+DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
+TR: Belirgin şekilde yüksek Lp(a)’da lipoprotein aferezi, aferezin en iyi araştırılmış kullanım alanıdır.
+
+DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
+TR: LDL kolesterol ve Lp(a) her seanstan sonra daha düşüktü.
+
+DE: Ohne Kontrollgruppe.
+TR: Kontrol grubu yok.
+
+DE: Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+TR: Klingel R ve ark. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+
+DE: Langzeitbeobachtung mit 170 Personen über fünf Jahre
+TR: 170 kişiyle beş yıl süren uzun dönem gözlem
+
+DE: Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.
+TR: Lipoprotein aferezi Lp(a)’yı seans başına yaklaşık üçte iki oranında düşürdü. Ağır kalp-damar olayları yılda 0,41’den 0,06’ya geriledi.
+
+DE: Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.
+TR: Kontrol grubu olmadan öncesi-sonrası karşılaştırma, INUSpheresis® yerine lipoprotein aferezi.
+
+DE: Yin X u. a. · Thieme 2022
+TR: Yin X ve ark. · Thieme 2022
+
+DE: Fachartikel zur Präzisionsmedizin in der Apherese
+TR: Aferezde hassas tıp üzerine uzman makalesi
+
+DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
+TR: Terapötik aferezde hangi kan yağı ve metabolizma değerlerinin ölçülebileceğini ve hedefli olarak düşürülebileceğini anlatıyor.
+
+DE: Übersicht, keine eigene Behandlungsstudie.
+TR: Derleme, kendi tedavi çalışması değil.
+
+DE: Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023
+TR: Connelly-Smith L ve ark. · Journal of Clinical Apheresis 2023
+
+DE: Leitlinie der American Society for Apheresis (ASFA)
+TR: American Society for Apheresis (ASFA) kılavuzu
+
+DE: Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.
+TR: Her aferez yöntemi ve kullanım alanı için kanıtların ne kadar iyi olduğunu değerlendirir.
+
+DE: Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.
+TR: Kılavuz, özellikle INUSpheresis® dışındaki aferez yöntemlerini değerlendirir.
+
+DE: Biologisches Altern: aktuelle Forschung
+TR: Biyolojik yaşlanma: güncel araştırmalar
+
+DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
+TR: Aferez yöntemlerinin yaşlanmayla ilişkili değerleri etkileyip etkilemediği genç bir araştırma alanıdır. Bundan bir vaat çıkarılamaz.
+
+DE: Buck Institute u. a. · Aging Cell 2025 · USA
+TR: Buck Institute ve ark. · Aging Cell 2025 · ABD
+
+DE: Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende
+TR: Karşılaştırma gruplu randomize, kör çalışma, 42 katılımcı
+
+DE: Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.
+TR: Plazma değişiminden sonra biyolojik yaşın birkaç epigenetik ölçümü ortalamada öncesine göre daha düşük değerler gösterdi.
+
+DE: Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.
+TR: Farklı yöntem (albümine karşı plazma değişimi). Bunun sağlığı iyileştirip iyileştirmediği belirsiz.
+
+DE: Studie 2025 · TU Dresden
+TR: Çalışma 2025 · TU Dresden
+
+DE: Vorher-nachher-Studie mit 12 Personen nach INUSpherese®
+TR: INUSpheresis® sonrası 12 kişiyle öncesi-sonrası çalışması
+
+DE: Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.
+TR: Yaşlanmayla ilişkilendirilen belirli proteinler tedaviden sonra değişmişti.
+
+DE: Sehr kleine Gruppe, ohne Kontrollgruppe.
+TR: Çok küçük grup, kontrol grubu yok.
+
+DE: Hintergrund: Wie Mikroplastik in den Körper gelangt
+TR: Arka plan: Mikroplastik vücuda nasıl girer
+
+DE: Qian N u. a. · PNAS 2024:
+TR: Qian N ve ark. · PNAS 2024:
+
+DE: In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.
+TR: Şişe suyunda litre başına 100.000’den fazla plastik parçacık bulundu, çoğu nanoplastik.
+
+DE: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+TR: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+
+DE: Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.
+TR: Mikroplastiğin sulardan gıdalar yoluyla insana nasıl ulaştığına ve bunun hangi sağlık sorularını doğurduğuna dair derleme.
+
+DE: Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.
+TR: Araştırma durumu: Aralık 2026. Bağlantılar, bilimsel dergilerdeki, PubMed’deki veya çalışma kayıt sistemindeki orijinal yayınlara yönlendirir. Bu sayfa hekim danışmanlığının yerini tutmaz.
+
+DE: Fragen zur Studienlage?
+TR: Çalışmalarla ilgili sorularınız mı var?
+
+DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
+TR: INUSpheresis® bilgilendirme görüşmesinde memnuniyetle konuşuruz.
+
+DE: Zur INUSpherese®
+TR: INUSpheresis®’e git
+
+DE: › UMI Medizin
+TR: › UMI Tıp
+
+DE: Ursachen finden.
+TR: Nedenleri bulmak.
+
+DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+TR: Kalıcı şikâyetleri olan, kapsamlı bir değerlendirme ve Stuttgart’ta başka yerde pek bulunmayan bir tedavi arayan kişiler için. Konvansiyonel tıbbi teşhisi çevre tıbbı, aferez ve doğal tedavi ile birleştiriyoruz.
+
+DE: Ärztliches Gespräch am Schreibtisch
+TR: Masa başında hekim görüşmesi
+
+DE: Schwerpunkte
+TR: Odak alanları
+
+DE: Wo fangen wir an?
+TR: Nereden başlıyoruz?
+
+DE: In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.
+TR: Her odak alanında tedavi ayrıntılı bir ilk görüşmeyle başlar. Ardından teşhis ve bir plan gelir. Maliyetler hakkında size her zaman bilgi veririz, isterseniz maliyet tahmini olarak.
+
+DE: Schwerpunkt
+TR: Odak alanı
+
+DE: Ganzheitliche Medizin
+TR: Bütüncül tıp
+
+DE: Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.
+TR: Nereye gideceğini bilmeyen herkes için. Tüm geçmişinizi dinler ve bağlantıları ararız.
+
+DE: Innere Medizin
+TR: İç hastalıkları
+
+DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
+TR: Laboratuvar, EKG ve ultrason ile değerlendirme. Koruyucu muayene olarak da.
+
+DE: Erschöpfung und Energie
+TR: Tükenmişlik ve enerji
+
+DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
+TR: Hep yorgun ama değerler normal mi? Daha yakından bakıyoruz.
+
+DE: Beschwerden nach Infektionen
+TR: Enfeksiyon sonrası şikâyetler
+
+DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
+TR: Bir enfeksiyon veya aşı sonrasında şikâyetler devam ediyorsa. Kapsamlı değerlendirme ve eşlik.
+
+DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
+TR: Ağır metaller, çözücüler, PFAS: Çevrenizi sorar ve hedefli ölçüm yaparız.
+
+DE: Darm und Verdauung
+TR: Bağırsak ve sindirim
+
+DE: Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.
+TR: Şişkinlik, intoleranslar, bir türlü sakinleşmeyen bir karın mı? Mikrobiyom analizi ve plan ile.
+
+DE: Klare Abläufe, voraussichtliche Kosten vorab
+TR: Net süreçler, muhtemel maliyetler önceden
+
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
+TR: Daha iyi bir genel bakış için teşhis ve tedavilerimizi paketler halinde de sunuyoruz. Elbette hekimimizle görüşerek tüm muayeneleri ve tedavileri istediğiniz zaman tek tek de alabilirsiniz.
+
+DE: Paket
+TR: Paket
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+TR: 3 ila 4 gün içinde öncesi ve sonrası ölçümler ile eşlik eden infüzyonlarla iki tedavi. Buna ek olarak bir kerelik yakl. {€} tutarında bilgilendirme görüşmesi.
+
+DE: Zum Paket →
+TR: Pakete git →
+
+DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
+TR: Kalıcı tükenmişlikte kapsamlı değerlendirme, sonuç görüşmesi ve tedavi planı ile.
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
+TR: Tüm vücut hipertermisi, oksivenasyon veya renkli lazer, sabit akışlı kür olarak.
+
+DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
+TR: Tüm fiyatlar GOÄ’ye göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Laboratuvar maliyetlerini ayrıca gösteririz.
+
+DE: Was wir in der Praxis anbieten
+TR: Muayenehanede sunduklarımız
+
+DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
+TR: Hangi tedavinin sizin için uygun olduğuna ilk görüşme ve teşhisten sonra birlikte karar veririz.
+
+DE: Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.
+TR: Kan plazmasını vücut dışında filtrelemek, eluat analizi ile. Stuttgart bölgesinde tek sağlayıcı.
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung.
+TR: Endikasyon dışı (off-label) kullanım, yalnızca hekim değerlendirmesinden sonra.
+
+DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
+TR: Vücudun kontrollü ısıtılması, hekim gözetiminde.
+
+DE: Infusionstherapie
+TR: İnfüzyon tedavisi
+
+DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
+TR: Hekim reçetesine göre, bulgularınıza uygun olarak.
+
+DE: Oxyvenierung nach Regelsberger
+TR: Regelsberger’e göre oksivenasyon
+
+DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
+TR: Damar yoluyla az miktarda oksijen, kür olarak.
+
+DE: Intravasale Farblasertherapie
+TR: İntravasküler renkli lazer tedavisi
+
+DE: Licht über eine feine Faser in der Vene, als Kur.
+TR: Damar içindeki ince bir fiber üzerinden ışık, kür olarak.
+
+DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
+TR: Çok ince iğnelerle kulak akupunkturu, örneğin ağrılarda destekleyici olarak. Çoğunlukla neredeyse hissedilmez, iğneden korkan kişiler için de. Seans başına {€}, Heilpraktikerin’imizde.
+
+DE: Neuraltherapie
+TR: Nöralterapi
+
+DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
+TR: Lokal anestezik ile hedefli enjeksiyonlar, Heilpraktikerin’imizde.
+
+DE: Labordiagnostik
+TR: Laboratuvar teşhisi
+
+DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.
+TR: Yaklaşık 500 laboratuvar değeri: bağışıklık durumu, inflamasyon, mikrobiyom, mikro besinler, çevresel maddeler ve daha fazlası.
+
+DE: Bei unserer Heilpraktikerin
+TR: Heilpraktikerin’imizde
+
+DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
+TR: Aurelia Bürgler size doğal tedavi yöntemleriyle, hekim tedavisine tamamlayıcı olarak da eşlik eder. Konular:
+
+DE: Akupunktur und Schmerzbegleitung
+TR: Akupunktur ve ağrıda eşlik
+
+DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
+TR: Uzun süre ağrıyla yaşayan kişiler çoğu zaman yıllarca ağrı kesici kullanır. Aurelia Bürgler destekleyici olarak çok ince iğnelerle kulak akupunkturu uygular, şikâyetlere göre bir pulsasyon masajıyla birleştirerek. Aynı zamanda nedene bakmak da önemlidir, çünkü ağrı bir sinyaldir. Örneğin sinir ağrılarında veya migrende, bir
+
+DE: Blutuntersuchung
+TR: kan tahlilinin
+
+DE: zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.
+TR: gösterdiği mikro besin eksikliği rol oynayabilir. İlaçlarınızı lütfen yalnızca hekiminizle görüşerek değiştirin.
+
+DE: Akupunktur: {€} je Sitzung.
+TR: Akupunktur: seans başına {€}.
+
+DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
+TR: Huneke’ye göre nöralterapide, etkilenen bölgeye hedefli olarak lokal anestezik enjekte edilir. Amaç, otonom sinir sistemi üzerinden tahriş olmuş yapıları sakinleştirmektir. Yöntem, doğal tedavi düşüncesini konvansiyonel tıbbi bir teknikle birleştirir ve çoğunlukla az ağrılıdır.
+
+DE: Segmenttherapie:
+TR: Segment tedavisi:
+
+DE: kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.
+TR: şikâyetlerin bulunduğu vücut bölümüne küçük enjeksiyonlar veya infiltrasyonlar.
+
+DE: Störfeldtherapie:
+TR: Bozucu alan tedavisi:
+
+DE: kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.
+TR: segment tedavisi yanıt vermediğinde, örneğin yara izlerinde, söz konusu olur.
+
+DE: Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.
+TR: Sık kullanım alanları ağrılı kas sertlikleri, tahriş olmuş bağlar, tendonlar ve kas bağlantı noktaları, sırt ve eklem ağrıları ile yara izleridir. Nöralterapinin sizin için uygun olup olmadığını görüşmede netleştiririz.
+
+DE: Stress und Entspannung
+TR: Stres ve gevşeme
+
+DE: Frauengesundheit
+TR: Kadın sağlığı
+
+DE: Kindergesundheit
+TR: Çocuk sağlığı
+
+DE: Naturheilkunde und ganzheitliche Begleitung
+TR: Doğal tedavi ve bütüncül eşlik
+
+DE: Begleitung bei anhaltender Erschöpfung
+TR: Kalıcı tükenmişlikte eşlik
+
+DE: Bei Interesse melden Sie sich bitte telefonisch.
+TR: İlgileniyorsanız lütfen telefonla bize ulaşın.
+
+DE: Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.
+TR: UMI’deki „U“ (Umwelt = çevre): Ev, meslek ve günlük yaşam hakkında sorar, anlamlı olduğu durumlarda vücutta ağır metaller, pestisitler veya seçilmiş PFAS gibi çevresel maddeleri ölçeriz.
+
+DE: Für Angehörige
+TR: Yakınlar için
+
+DE: Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im
+TR: Anneniz, babanız veya partneriniz için yardım mı arıyorsunuz?
+
+DE: klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.
+TR: sorularınızı, yük, süreç ve ulaşım konusunda da netleştiririz. Randevuyu başka bir kişi için de alabilirsiniz.
+
+DE: Noch unsicher?
+TR: Hâlâ emin değil misiniz?
+
+DE: Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.
+TR: Ön görüşmede size yardımcı olup olamayacağımızı netleştiririz. Baden-Württemberg dışında yaşayanlar bunu telefonla veya video ile de yapabilir.
+
+DE: › Kinder
+TR: › Çocuklar
+
+DE: UMI Medizin · bei unserer Heilpraktikerin
+TR: UMI Tıp · Heilpraktikerin’imizde
+
+DE: Kinder sind keine kleinen Erwachsenen.
+TR: Çocuklar küçük yetişkinler değildir.
+
+DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
+TR: Daha yüksek, daha hızlı, daha uzak: Bugün çocuklar bile ekran, performans baskısı ve dolu bir takvim arasında kalıyor. Çocuk ruhunun kendi temposunda büyümesine çoğu zaman yeterli zaman kalmıyor. Heilpraktikerin’imiz Aurelia Bürgler çocuklara ve ebeveynlerine doğal tedavi yöntemleriyle, nazikçe ve bolca zaman ayırarak eşlik eder.
+
+DE: Zwei Kinder liegen entspannt im Gras
+TR: Çimenlerde rahatça uzanan iki çocuk
+
+DE: Wir besprechen mit Ihnen, wie wir Ihr Kind begleiten können.
+TR: Çocuğunuza nasıl eşlik edebileceğimizi sizinle konuşuruz.
+
+DE: Wann Eltern zu uns kommen
+TR: Ebeveynler bize ne zaman gelir
+
+DE: Elektronische Medien, Druck in der Schule, Veränderungen in der Familie, zu wenig Bewegung oder unausgewogenes Essen: Vieles davon spüren Kinder, auch wenn sie es nicht sagen können. Eltern kommen zu uns, wenn ihr Kind zum Beispiel
+TR: Elektronik medya, okulda baskı, ailedeki değişiklikler, az hareket veya dengesiz beslenme: Çocuklar bunların çoğunu, söyleyemeseler de hisseder. Ebeveynler bize, çocukları örneğin şu durumlarda gelir:
+
+DE: schlecht ein- oder durchschläft
+TR: uykuya dalmakta veya uykuyu sürdürmekte zorlanıyorsa
+
+DE: ängstlich oder unruhig ist
+TR: kaygılı veya huzursuzsa
+
+DE: sich schwer konzentrieren kann
+TR: konsantre olmakta zorlanıyorsa
+
+DE: oft Bauchweh oder Verdauungsprobleme hat
+TR: sık sık karın ağrısı veya sindirim sorunları yaşıyorsa
+
+DE: zu Hautausschlägen neigt
+TR: cilt döküntülerine eğilimliyse
+
+DE: sich häufig Infekte einfängt
+TR: sık sık enfeksiyon kapıyorsa
+
+DE: über Kopfschmerzen klagt
+TR: baş ağrısından yakınıyorsa
+
+DE: Bitte lassen Sie solche Beschwerden zuerst kinderärztlich abklären. Wir begleiten ergänzend.
+TR: Lütfen bu tür şikâyetleri önce çocuk doktoruna değerlendirtin. Biz tamamlayıcı olarak eşlik ederiz.
+
+DE: Wie wir begleiten
+TR: Nasıl eşlik ediyoruz
+
+DE: mit Ihnen und Ihrem Kind, in Ruhe und auf Augenhöhe.
+TR: sizinle ve çocuğunuzla, sakin bir ortamda ve eşit düzeyde.
+
+DE: Gemeinsamer Plan
+TR: Ortak plan
+
+DE: passend zum Alter, zum Alltag und zu dem, was Ihr Kind mag.
+TR: yaşa, günlük yaşama ve çocuğunuzun sevdiklerine uygun.
+
+DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu Hause machen kann.
+TR: nazik doğal tedavi yöntemleri ve çocuğunuzun evde de yapabileceği egzersizlerle.
+
+DE: Naturheilkunde für Kinder
+TR: Çocuklar için doğal tedavi
+
+DE: Womit wir arbeiten
+TR: Neyle çalışıyoruz
+
+DE: Homöopathie
+TR: Homeopati
+
+DE: Ausgewählt nach einem ausführlichen Gespräch über Ihr Kind.
+TR: Çocuğunuz hakkında ayrıntılı bir görüşmeden sonra seçilir.
+
+DE: Bachblüten
+TR: Bach çiçekleri
+
+DE: Als sanfte Begleitung in Phasen, die für Ihr Kind gerade schwer sind.
+TR: Çocuğunuz için şu an zor olan dönemlerde nazik bir eşlik olarak.
+
+DE: Darm
+TR: Bağırsak
+
+DE: Darmaufbau
+TR: Bağırsak florasının yeniden yapılandırılması
+
+DE: Zum Beispiel nach einer Antibiotikatherapie, mit Ernährungstipps für den Familienalltag.
+TR: Örneğin bir antibiyotik tedavisinden sonra, aile hayatı için beslenme önerileriyle.
+
+DE: Mitmachen
+TR: Katılım
+
+DE: Fingerübungen und Fantasiereisen
+TR: Parmak egzersizleri ve hayal yolculukları
+
+DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mit.
+TR: Çocukların çok sevdiği: Böylece kendi süreçlerine aktif olarak katılırlar.
+
+DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
+TR: Homeopati ve Bach çiçekleri için konvansiyonel tıp anlamında bilimsel bir etkinlik kanıtı yoktur. Bunları tamamlayıcı olarak kullanır ve neyi sağlayıp neyi sağlayamayacaklarını size açıkça söyleriz.
+
+DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
+TR: „Terapist ve anne olarak, çocukların nazik yöntemlere ne kadar istekle katıldığını görüyorum. Çocuklar hassas varlıklardır. Özellikle bu hızlı dünyada tüm zamanı ve tüm sevgiyi hak ederler.“
+
+DE: Ersetzt das den Besuch beim Kinderarzt?
+TR: Bu, çocuk doktoru ziyaretinin yerini tutar mı?
+
+DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
+TR: Hayır. Akut, şiddetli veya belirsiz şikâyetlerde çocuğunuz önce çocuk doktoruna gitmelidir. Doğal tedavi eşliği, hekim tedavisiyle uyumlu tamamlayıcı bir hizmettir.
+
+DE: Ab welchem Alter kann ich mein Kind bringen?
+TR: Çocuğumu hangi yaştan itibaren getirebilirim?
+
+DE: Wir begleiten Kinder jeden Alters. Bei jüngeren Kindern ist ein Elternteil immer dabei, bei Jugendlichen besprechen wir gemeinsam, wie es für alle passt.
+TR: Her yaştan çocuğa eşlik ediyoruz. Küçük çocuklarda bir ebeveyn her zaman yanındadır, gençlerde herkese uygun olanı birlikte konuşuruz.
+
+DE: Wie läuft der erste Termin ab?
+TR: İlk randevu nasıl geçer?
+
+DE: Wir nehmen uns Zeit für das Gespräch mit Ihnen und Ihrem Kind: Was beschäftigt es, wie schläft und isst es, was ist in letzter Zeit passiert? Danach besprechen wir, welche Begleitung infrage kommt.
+TR: Sizinle ve çocuğunuzla görüşmeye zaman ayırırız: Onu ne meşgul ediyor, nasıl uyuyor ve yiyor, son zamanlarda ne oldu? Ardından hangi eşliğin uygun olduğunu konuşuruz.
+
+DE: Wer bezahlt das?
+TR: Bunu kim öder?
+
+DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
+TR: Heilpraktikerin hizmetleri Heilpraktiker ücret tarifesine (GebüH) göre faturalandırılır ve kendi ödenen hizmetlerdir. Bazı özel tamamlayıcı sigortalar bir kısmını öder. Maliyetleri önceden öğrenirsiniz.
+
+DE: › Ganzheitliche Medizin
+TR: › Bütüncül tıp
+
+DE: Ganzheitliche Medizin in Stuttgart
+TR: Stuttgart’ta bütüncül tıp
+
+DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
+TR: Birçok şikâyet hiçbir kalıba uymaz. Bütüncül tıp odak alanında tüm geçmişinize zaman ayırır ve konvansiyonel tıbbi teşhisi doğal tedavi yöntemleriyle birleştiririz.
+
+DE: Ärztin fühlt den Puls am Handgelenk
+TR: Hekim bilekten nabız ölçüyor
+
+DE: Sie haben mehrere Beschwerden und bisher keine Erklärung gefunden
+TR: Birden fazla şikâyetiniz var ve şimdiye kadar bir açıklama bulamadınız
+
+DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
+TR: Dinleyen ve bağlantıları arayan bir hekim istiyorsunuz
+
+DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
+TR: Konvansiyonel tıp ile doğal tedaviyi birleştirmek istiyorsunuz
+
+DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
+TR: Hangi odak alanının doğru olduğunu bilmiyorsunuz
+
+DE: Erstgespräch
+TR: İlk görüşme
+
+DE: Ausführliche Anamnese und körperliche Untersuchung, etwa 45 bis 60 Minuten.
+TR: Ayrıntılı anamnez ve fizik muayene, yaklaşık 45 ila 60 dakika.
+
+DE: Gezielte Laboruntersuchungen und Messungen, je nach Fragestellung.
+TR: Soruya göre hedefli laboratuvar tetkikleri ve ölçümler.
+
+DE: Wir erklären die Ergebnisse und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+TR: Sonuçları açıklar ve bir plan öneririz, isterseniz maliyet tahmini ile.
+
+DE: Therapie und Folgetermine, mit festen Ansprechpartnerinnen.
+TR: Tedavi ve takip randevuları, sabit muhataplarla.
+
+DE: Weiter
+TR: Devam
+
+DE: Welche Laborbausteine wir einsetzen und wofür.
+TR: Hangi laboratuvar modüllerini ve ne için kullanıyoruz.
+
+DE: Zur Diagnostik →
+TR: Teşhise git →
+
+DE: Was ist der Unterschied zur Inneren Medizin?
+TR: İç hastalıklarından farkı nedir?
+
+DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
+TR: İç hastalıkları organları ve metabolizmayı hedefli olarak değerlendirir. Bütüncül tıp daha geniş bir başlangıçtır ve yaşam koşullarını, çevreyi ve doğal tedaviyi de kapsar.
+
+DE: Bringe ich Vorbefunde mit?
+TR: Önceki bulgularımı getirmeli miyim?
+
+DE: Ja, bitte. Arztbriefe, Laborwerte und eine Liste Ihrer Medikamente helfen uns, nichts doppelt zu machen.
+TR: Evet, lütfen. Hekim raporları, laboratuvar değerleri ve ilaçlarınızın listesi, hiçbir şeyi iki kez yapmamamıza yardımcı olur.
+
+DE: Wie lange dauert das Erstgespräch?
+TR: İlk görüşme ne kadar sürer?
+
+DE: In der Regel 45 bis 60 Minuten.
+TR: Genellikle 45 ila 60 dakika.
+
+DE: › Umweltmedizin
+TR: › Çevre tıbbı
+
+DE: Umweltmedizin in Stuttgart
+TR: Stuttgart’ta çevre tıbbı
+
+DE: Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.
+TR: Çevreden gelen maddeler, örneğin metaller, pestisitler veya plastikleştiriciler vücuda yük olabilir. UMI’de bu soru, neden araştırmamızın sabit bir parçasıdır: Bu tür yüklerin şikâyetlerinizde rol oynayıp oynamadığına bakar ve bunu kanda, idrarda veya eluatta hedefli olarak inceleriz. UMI’deki „U“ tam olarak bunu ifade eder.
+
+DE: Einzelner Baum im Morgenlicht
+TR: Sabah ışığında tek bir ağaç
+
+DE: Wichtig:
+TR: Önemli:
+
+DE: Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.
+TR: Evi değil, insanı inceliyoruz. Yerinde iç hava, küf veya yapı malzemesi ölçümleri yapı biyolojisinin konusudur ve bizim hizmetimiz değildir. Bu anlamlı görünürse size söyleriz.
+
+DE: Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte
+TR: Kalıcı şikâyetleriniz var ve çevrenizin bununla ilgisi olup olmadığını merak ediyorsunuz
+
+DE: Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt
+TR: Mesleki veya özel olarak metallere, çözücülere veya pestisitlere maruz kaldınız
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere
+TR: Kokulara, kimyasallara veya buharlara başkalarından daha hassas tepki veriyorsunuz
+
+DE: Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen
+TR: Kanda, idrarda veya eluatta hangi çevresel maddelerin ölçülebileceğini öğrenmek istiyorsunuz
+
+DE: Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen.
+TR: Ayrıntılı çevre tıbbı anamnezi: ev, iş yeri, hobiler, beslenme, diş malzemeleri, geçmişteki maruziyetler.
+
+DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie.
+TR: Hedefli ölçümler, örneğin kanda, idrarda veya eluatta ağır metaller, pestisitler ve seçilmiş PFAS, ayrıca oksidatif stres ve hücre enerjisi.
+
+DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
+TR: Değerleri yorumlar ve size ne anlama gelip gelmediklerini açıkça söyleriz.
+
+DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
+TR: Günlük yaşamdaki yükleri tanımak ve azaltmak, eşlik eden besin tedavisi ve uygunsa başka yöntemler. İsterseniz maliyet tahmini ile.
+
+DE: Woher Belastungen kommen können
+TR: Yükler nereden gelebilir
+
+DE: Was wir im Gespräch erfragen
+TR: Görüşmede neleri soruyoruz
+
+DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
+TR: İlk görüşmede hangi maddelerle temas etmiş olabileceğinizi sorarız. Bu, hangi laboratuvar değerlerinin anlamlı olduğuna karar vermemize yardımcı olur.
+
+DE: Wohnung
+TR: Ev
+
+DE: Zuhause
+TR: Evde
+
+DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
+TR: Olası kaynaklara dair ipuçları, örneğin tadilatlar, ahşap koruyucular veya nem. Bu bilgiler laboratuvar değerlerinin seçimine yansır.
+
+DE: Beruf
+TR: Meslek
+
+DE: Arbeitsplatz
+TR: İş yeri
+
+DE: Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.
+TR: Metaller, çözücüler, pestisitler veya tozlar, önceki işlerden de.
+
+DE: Alltag
+TR: Günlük yaşam
+
+DE: Produkte
+TR: Ürünler
+
+DE: Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.
+TR: Kaplamalı tavalar, ambalajlar, tekstiller ve kozmetik, örneğin PFAS içeren.
+
+DE: Ernährung
+TR: Beslenme
+
+DE: Wasser und Nahrung
+TR: Su ve gıda
+
+DE: Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.
+TR: Gıdalarda, balıkta, içme suyunda ve eski borularda kalıntılar.
+
+DE: Was wir messen können
+TR: Neleri ölçebiliriz
+
+DE: Je nach Fragestellung in Blut, Urin oder Eluat.
+TR: Soruya göre kanda, idrarda veya eluatta.
+
+DE: Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen
+TR: Ağır metaller, örn. alüminyum, kurşun, kadmiyum, cıva, arsenik
+
+DE: Pestizide und ausgewählte PFAS
+TR: Pestisitler ve seçilmiş PFAS
+
+DE: Oxidativer Stress, Glutathion, Q10
+TR: Oksidatif stres, glutatyon, Q10
+
+DE: Zellenergie und Mitochondrienfunktion
+TR: Hücre enerjisi ve mitokondri fonksiyonu
+
+DE: Entzündungs- und Immunstatus
+TR: İnflamasyon ve bağışıklık durumu
+
+DE: Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht
+TR: Vücudun yüklerle başa çıkmak için ihtiyaç duyduğu mikro besinler
+
+DE: Belastungsquellen im Alltag erkennen und verringern
+TR: Günlük yaşamdaki yük kaynaklarını tanımak ve azaltmak
+
+DE: Orthomolekulare und funktionelle Nährstofftherapie
+TR: Ortomoleküler ve fonksiyonel besin tedavisi
+
+DE: Ernährung, Darm und Lebensstil
+TR: Beslenme, bağırsak ve yaşam tarzı
+
+DE: Wenn es passt: Ganzkörperhyperthermie oder
+TR: Uygunsa: tüm vücut hipertermisi veya
+
+DE: , jeweils nach ärztlicher Prüfung
+TR: , her biri hekim değerlendirmesinden sonra
+
+DE: Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.
+TR: „Detoks“ vaat etmiyoruz. Ölçer, yorumlar ve neyin anlamlı olduğunu birlikte planlarız.
+
+DE: UMI Fokusprofil
+TR: UMI odak profili
+
+DE: Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.
+TR: Çevresel madde yükü, sorunuza göre hedefli olarak.
+
+DE: Werte im Detail
+TR: Değerler ayrıntılı
+
+DE: Schwermetalle in Vollblut oder Urin
+TR: Tam kanda veya idrarda ağır metaller
+
+DE: Schimmel
+TR: Küf
+
+DE: Mikroplastik
+TR: Mikroplastik
+
+DE: Umfang je nach Fragestellung
+TR: Kapsam soruya göre
+
+DE: Enthalten in:
+TR: İçeriği:
+
+DE: Paket zur Umweltmedizin
+TR: Çevre tıbbı paketi
+
+DE: Umweltbelastung prüfen: Welchen Stoffen bin ich ausgesetzt?
+TR: Çevresel yükü kontrol etmek: Hangi maddelere maruz kalıyorum?
+
+DE: Ärztliches Gespräch
+TR: Hekim görüşmesi
+
+DE: Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik
+TR: Ağır metaller, küf veya mikroplastik gibi çevresel yükler için laboratuvar teşhisi
+
+DE: Befundbesprechung
+TR: Sonuç görüşmesi
+
+DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
+TR: Teşhisin kapsamı ve fiyat şikâyetlerinize göre belirlenir
+
+DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
+TR: Çevre tıbbı, çevreden gelen maddelerin vücudu nasıl etkileyebileceğiyle ilgilenir. UMI’de hekim neden araştırmasının bir parçasıdır: Olası yükleri sorar, vücuttaki seçilmiş maddeleri ölçer ve değerleri şikâyetlerinizle birlikte yorumlarız.
+
+DE: Messen Sie auch Schadstoffe in meiner Wohnung?
+TR: Evimdeki zararlı maddeleri de ölçüyor musunuz?
+
+DE: Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner.
+TR: Hayır. Maddelerin vücutta tespit edilip edilemeyeceğini inceliyoruz. İç mekân ölçümleri için yapı biyologları veya bilirkişiler doğru muhataplardır.
+
+DE: Kann man Umweltstoffe im Körper messen?
+TR: Çevresel maddeler vücutta ölçülebilir mi?
+
+DE: Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft.
+TR: Birçoğu evet, örneğin ağır metaller, belirli pestisitler ve seçilmiş PFAS, maddeye göre kanda, idrarda veya eluatta. Eluat, bir INUSpheresis® sırasında filtrede kalan kalıntılardır. Sizin durumunuzda hangi ölçümlerin anlamlı olduğunu ilk görüşmeden sonra belirleriz, böylece yalnızca işe yarayan yapılır.
+
+DE: Wie lässt sich eine Schwermetallbelastung testen?
+TR: Ağır metal yükü nasıl test edilir?
+
+DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
+TR: Metale ve soruya göre tam kan veya idrar laboratuvar tetkikiyle. Hangi metallerin anlamlı olduğunu ilk görüşmede belirleriz. UMI Focus Environment profilimiz (bu sayfanın altında) en sık değerleri, küf ve mikroplastik ile tamamlanmış olarak bir araya getirir. Değerleri ardından sizinle konuşuruz.
+
+DE: Was ist, wenn erhöhte Werte gefunden werden?
+TR: Yüksek değerler bulunursa ne olur?
+
+DE: Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam.
+TR: O zaman önce yükün nereden gelebileceğini ve günlük yaşamda nasıl azaltabileceğinizi konuşuruz. Hangi ek adımların anlamlı olduğuna birlikte karar veririz.
+
+DE: Gehört die INUSpherese® dazu?
+TR: INUSpheresis® de buna dahil mi?
+
+DE: Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch.
+TR: Birkaç seçenekten biridir. Sizin için uygun olup olmadığını ayrı bir hekim görüşmesinde netleştiririz.
+
+DE: Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.
+TR: Çevre tıbbı teşhisi çoğunlukla kendi ödenen bir hizmettir. Özel sigortalar tarifeye ve nedene göre öder. Maliyetler hakkında önceden memnuniyetle bilgi veririz, isterseniz maliyet tahmini olarak.
+
+DE: › Darm und Verdauung
+TR: › Bağırsak ve sindirim
+
+DE: Darm und Verdauung: Mikrobiom verstehen
+TR: Bağırsak ve sindirim: mikrobiyomu anlamak
+
+DE: Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.
+TR: Şişkinlik, değişken dışkılama, bir türlü sakinleşmeyen bir karın veya birden tolere edemediğiniz gıdalar: Bağırsak çoğu zaman sessizce ama ısrarla kendini belli eder. Kapsamlı değerlendirir, mikrobiyomunuza bakar ve bundan bir plan çıkarırız.
+
+DE: Hände formen ein Herz auf dem Bauch
+TR: Karın üzerinde kalp şekli yapan eller
+
+DE: Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung
+TR: Uzun süredir net bir açıklaması olmayan sindirim şikâyetleriniz var
+
+DE: Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen
+TR: Belirli gıdaları tolere edemediğinizden şüpheleniyorsunuz
+
+DE: Sie möchten wissen, wie es um Ihre Darmflora steht
+TR: Bağırsak floranızın durumunu öğrenmek istiyorsunuz
+
+DE: Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt
+TR: Birçok şey denediniz ve değerlerinize uygun bir plan arıyorsunuz
+
+DE: Beschwerden, Ernährung, Medikamente, Vorbefunde, körperliche Untersuchung.
+TR: Şikâyetler, beslenme, ilaçlar, önceki bulgular, fizik muayene.
+
+DE: Mikrobiom-Analyse aus dem Stuhl, Tests auf Nahrungsmittelunverträglichkeiten, Labor nach Bedarf, Ultraschall des Bauches.
+TR: Dışkıdan mikrobiyom analizi, gıda intoleransı testleri, ihtiyaca göre laboratuvar, karın ultrasonu.
+
+DE: Wir erklären die Ergebnisse verständlich und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+TR: Sonuçları anlaşılır biçimde açıklar ve bir plan öneririz, isterseniz maliyet tahmini ile.
+
+DE: Darmaufbau und Mikrobiom-Management, Ernährung und Nährstoffe, mit Kontrolle nach einigen Monaten.
+TR: Bağırsak florasının yeniden yapılandırılması ve mikrobiyom yönetimi, beslenme ve besin öğeleri, birkaç ay sonra kontrol ile.
+
+DE: Mikrobiom-Analyse
+TR: Mikrobiyom analizi
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion, aus einer Stuhlprobe.
+TR: Bağırsak florası, bakteri dengesi, inflamasyon ve bariyer fonksiyonu, bir dışkı örneğinden.
+
+DE: Klären
+TR: Netleştirmek
+
+DE: Unverträglichkeiten
+TR: İntoleranslar
+
+DE: Gezielte Tests auf Nahrungsmittelunverträglichkeiten, dazu bei Bedarf Histamin und Mastzellen.
+TR: Gıda intoleransları için hedefli testler, gerekirse histamin ve mast hücreleri.
+
+DE: Begleiten
+TR: Eşlik etmek
+
+DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgestimmt auf Ihre Befunde.
+TR: Bulgularınıza göre mikrobiyom yönetimi, beslenme ve fonksiyonel besin tedavisi.
+
+DE: Infusion Darmgesundheit:
+TR: Bağırsak sağlığı infüzyonu:
+
+DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
+TR: bağırsak florasının yeniden yapılandırılmasının bir parçası olarak besin infüzyonu, teşhis ve hekim önerisinden sonra. Yakl. {€}
+
+DE: je Infusion, inklusive ärztlichem Gespräch.
+TR: infüzyon başına, hekim görüşmesi dahil.
+
+DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+TR: * İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar, fiyata dahildir. İnfüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz ve infüzyon yakl. {€} daha ucuzdur. Faturalandırma GOÄ’ye göre, tedaviden sonra yapılır.
+
+DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
+TR: Hekim bakımına tamamlayıcı olarak fitopratisyenimiz Evelyn Gentsch, günlük yaşamda şifalı bitkiler hakkında, örneğin hazırlanışı veya etkileşimleri konusunda danışmanlık sunar. Bir tedavinin yerini tutmaz.
+
+DE: Mehr zum Pflanzenwissen
+TR: Herbal Medicine hakkında daha fazlası
+
+DE: Mikrobiom und mehr
+TR: Mikrobiyom ve daha fazlası
+
+DE: Alle Laborbausteine im Überblick.
+TR: Tüm laboratuvar modüllerine genel bakış.
+
+DE: Paket für Darm und Verdauung
+TR: Bağırsak ve sindirim paketi
+
+DE: Histamin im Stuhl
+TR: Dışkıda histamin
+
+DE: Empfehlung zu Nahrungsergänzung je nach Befund
+TR: Bulguya göre takviye önerisi
+
+DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
+TR: Hekim önerisine göre 1 bağırsak sağlığı infüzyonu
+
+DE: Diagnostik im Detail
+TR: Teşhis ayrıntılı
+
+DE: Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)
+TR: Dizileme ile mikrobiyom analizi (lab4gut NGS advanced)
+
+DE: Endotoxin-Index
+TR: Endotoksin indeksi
+
+DE: Calprotectin
+TR: Kalprotektin
+
+DE: Alpha-1-Antitrypsin
+TR: Alfa-1-antitripsin
+
+DE: Was zeigt eine Mikrobiom-Analyse?
+TR: Bir mikrobiyom analizi neyi gösterir?
+
+DE: Welche Bakterien in Ihrem Darm leben und in welchem Verhältnis, dazu Hinweise auf Entzündung und die Barrierefunktion der Darmschleimhaut. Was das für Sie bedeutet, besprechen wir im Befundgespräch.
+TR: Bağırsağınızda hangi bakterilerin hangi oranda yaşadığını, ayrıca inflamasyon ve bağırsak mukozasının bariyer fonksiyonu hakkında ipuçlarını. Bunun sizin için ne anlama geldiğini sonuç görüşmesinde konuşuruz.
+
+DE: Muss ich dafür zur Darmspiegelung?
+TR: Bunun için kolonoskopi gerekir mi?
+
+DE: Nein. Die Mikrobiom-Analyse wird aus einer Stuhlprobe gemacht, die Sie zu Hause nehmen. Ob zusätzlich eine Darmspiegelung sinnvoll ist, klären wir mit Ihnen und Ihrer Hausärztin oder Ihrem Hausarzt.
+TR: Hayır. Mikrobiyom analizi evde aldığınız bir dışkı örneğinden yapılır. Ek olarak kolonoskopinin anlamlı olup olmadığını sizinle ve aile hekiminizle netleştiririz.
+
+DE: Verkaufen Sie Präparate?
+TR: Ürün satıyor musunuz?
+
+DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher Dosis. Kaufen können Sie sie, wo Sie möchten.
+TR: Hayır. Preparatlar anlamlıysa hangilerini ve hangi dozda olduğunu söyleriz. İstediğiniz yerden satın alabilirsiniz.
+
+DE: › Erschöpfung und Energie
+TR: › Tükenmişlik ve enerji
+
+DE: Erschöpfung und Energie: wenn Sie ständig müde sind
+TR: Tükenmişlik ve enerji: sürekli yorgun olduğunuzda
+
+DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+TR: Birçok kişi, rutin değerleri normal olmasına rağmen kendini sürekli tükenmiş hisseder. Bulgular arasında kalan bu şikâyetleri ciddiye alırız. Hücre enerjisi, mikro besinler, hormonlar ve stres düzenlemesi gibi alanlarda nedenleri hedefli olarak ararız.
+
+DE: Erschöpfte Frau liegt im Bett
+TR: Yatakta uzanan yorgun kadın
+
+DE: Sie sind seit Monaten müde und erschöpft
+TR: Aylardır yorgun ve tükenmişsiniz
+
+DE: Die Werte beim Hausarzt sind „normal“
+TR: Aile hekimindeki değerler „normal“
+
+DE: Schlaf und Urlaub bringen keine Erholung mehr
+TR: Uyku ve tatil artık dinlendirmiyor
+
+DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
+TR: Bir şey almadan önce nedenini anlamak istiyorsunuz
+
+DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
+TR: Stresi ve tükenmişliği anlamak: görüşme, nörostres profili, mikro besinler, HRV ölçümü, sonuç görüşmesi ve bir infüzyon.
+
+DE: Paket bei Stress und Erschöpfung
+TR: Stres ve tükenmişlik paketi
+
+DE: Neurostress-Profil
+TR: Nörostres profili
+
+DE: Diagnostik der Mikronährstoffe
+TR: Mikro besin teşhisi
+
+DE: 1 Infusion mit Mitochondrien-Rezeptur
+TR: Mitokondri formüllü 1 infüzyon
+
+DE: Neurostress-Profil (Speichel und Urin)
+TR: Nörostres profili (tükürük ve idrar)
+
+DE: Schilddrüsenhormone
+TR: Tiroid hormonları
+
+DE: hs-CRP und Interleukin-6
+TR: hs-CRP ve interlökin-6
+
+DE: Früher hieß das Sub-Health-Sprechstunde?
+TR: Bunun eski adı Sub-Health muayenesi miydi?
+
+DE: Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.
+TR: Evet. İçerik olarak aynıdır, yeni ad konuyu daha iyi anlatıyor.
+
+DE: › Beschwerden nach Infektionen
+TR: › Enfeksiyon sonrası şikâyetler
+
+DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
+TR: Bazı şikâyetler bir enfeksiyon veya aşıdan sonra haftalarca ve aylarca sürer, örneğin tükenmişlik, konsantrasyon sorunları veya efor intoleransı. Kapsamlı değerlendirir ve dayanıklılığınıza uygun bir planla size eşlik ederiz.
+
+DE: Zwei Hände halten sich
+TR: Birbirini tutan iki el
+
+DE: Ihre Beschwerden bestehen seit einer Infektion oder Impfung
+TR: Şikâyetleriniz bir enfeksiyon veya aşıdan beri devam ediyor
+
+DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
+TR: Açıklama bulunmadan birçok muayeneden geçtiniz
+
+DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
+TR: Kalıcı tükenmişlik konusunda deneyimli bir muayenehane arıyorsunuz
+
+DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
+TR: Aferezin sizin için uygun olup olmadığını öğrenmek istiyorsunuz
+
+DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
+TR: Muayenehanede, Baden-Württemberg dışında yaşıyorsanız telefonla veya video ile de.
+
+DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
+TR: Ayrıntılı anamnez, muayene, önceki bulgularınızın incelenmesi.
+
+DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung.
+TR: Tabloya göre bağışıklık durumu, inflamasyon değerleri, hücre enerjisi, sinir sistemi ölçümü.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
+TR: Nazik ve adım adım, isterseniz maliyet tahmini ile. Aferezin anlamlı olup olamayacağını açıkça konuşuruz.
+
+DE: Therapie
+TR: Tedavi
+
+DE: Wie INUSpherese und H.E.L.P. funktionieren.
+TR: INUSpheresis® ve H.E.L.P. nasıl işler.
+
+DE: Zur Apherese →
+TR: Afereze git →
+
+DE: Behandeln Sie Long-COVID und Post-Vac?
+TR: Long COVID ve Post-Vac tedavi ediyor musunuz?
+
+DE: Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen.
+TR: Enfeksiyon ve aşı sonrası kalıcı şikâyetleri olan kişilere bakıyoruz. Sizin durumunuzda hangi teşhis ve tedavinin anlamlı olduğunu ilk görüşmede netleştiririz. İyileşme vaat edemeyiz.
+
+DE: Kann ich das Gespräch per Video führen?
+TR: Görüşmeyi video ile yapabilir miyim?
+
+DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.
+TR: Evet, Baden-Württemberg dışında yaşayan hastalar için ön görüşme telefonla veya video ile mümkündür.
+
+DE: Was ist mit der Apherese?
+TR: Aferez ne olacak?
+
+DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
+TR: Aferez birkaç seçenekten biridir. Sizin için uygun olup olmadığını danışmanlık görüşmesinde değerlendiririz. Bazı kullanımlar için onaylı değildir. Bu konuda sizi önceden bilgilendiririz.
+
+DE: › Energie-Kompass
+TR: › Energy Compass
+
+DE: Paket · UMI Medizin
+TR: Paket · UMI Tıp
+
+DE: Energie-Kompass: wenn Sie immer müde sind
+TR: Energy Compass: hep yorgun olduğunuzda
+
+DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
+TR: Rutin değerleri normal olmasına rağmen uzun süredir kendini tükenmiş hisseden herkes için. Energy Compass stres düzenlemesine, hücre enerjisine, mikro besinlere ve tiroide bakar ve bir tedavi planıyla sona erer.
+
+DE: Müder Mann fasst sich an die Stirn
+TR: Alnını tutan yorgun adam
+
+DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
+TR: Tükenmişlik ve enerji odak alanında ilk görüşme
+
+DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
+TR: : nörostres, hücre enerjisi, mikro besinler ve tiroid
+
+DE: Mineralstoffe, Vitamin D und B-Vitamine
+TR: Mineraller, D vitamini ve B vitaminleri
+
+DE: Mitochondrienfunktion und Coenzym Q10
+TR: Mitokondri fonksiyonu ve koenzim Q10
+
+DE: Schilddrüse: TSH, fT3, fT4
+TR: Tiroid: TSH, fT3, fT4
+
+DE: Befundgespräch mit Therapieplan
+TR: Tedavi planıyla sonuç görüşmesi
+
+DE: Auf Wunsch Nervensystem-Messung (VNS)
+TR: İsteğe bağlı sinir sistemi ölçümü (VNS)
+
+DE: Ausführliche Anamnese, etwa 45 Minuten.
+TR: Ayrıntılı anamnez, yaklaşık 45 dakika.
+
+DE: Labor und VNS-Messung
+TR: Laboratuvar ve VNS ölçümü
+
+DE: Blutabnahme und Messung, am selben Tag möglich.
+TR: Kan alma ve ölçüm, aynı gün mümkün.
+
+DE: Die Ergebnisse liegen meist nach zwei bis drei Wochen vor.
+TR: Sonuçlar genellikle iki ila üç hafta sonra hazır olur.
+
+DE: Ergebnisse verstehen, Plan festlegen.
+TR: Sonuçları anlamak, planı belirlemek.
+
+DE: Sie sind seit Monaten erschöpft
+TR: Aylardır tükenmişsiniz
+
+DE: Ihre Werte beim Hausarzt sind unauffällig
+TR: Aile hekimindeki değerleriniz normal
+
+DE: Sie wollen wissen, woran es liegt
+TR: Nedenini öğrenmek istiyorsunuz
+
+DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
+TR: Hızla değerlendirilmesi gereken akut şikâyetleriniz var
+
+DE: Sie suchen nur eine einzelne Infusion
+TR: Yalnızca tek bir infüzyon arıyorsunuz
+
+DE: Ist der Energie-Kompass auch für gesunde Menschen?
+TR: Energy Compass sağlıklı kişiler için de uygun mu?
+
+DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig.
+TR: Şikâyeti olan kişiler için tasarlanmıştır. Şikâyet olmadan önlem almak isteyenler için Longevity Compass doğru seçimdir.
+
+DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
+TR: Sonuca göre örneğin hedefli mikro besinler, infüzyonlar, stres eğitimi veya bir Regeneration Programme öneririz.
+
+DE: Gesund, aber neugierig auf Ihre Werte?
+TR: Sağlıklı ama değerlerinizi merak mı ediyorsunuz?
+
+DE: Zum Longevity Kompass
+TR: Longevity Compass’a git
+
+DE: › Regenerationskuren
+TR: › Regeneration Programmes
+
+DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
+TR: Her biri sabit akışlı ve muhtemel fiyatlı kür olarak üç yöntem: tüm vücut hipertermisi, oksivenasyon ve intravasküler renkli lazer. Her kür, size uygun olup olmadığını değerlendirdiğimiz bir hekim görüşmesiyle başlar.
+
+DE: Hyperthermie-Liege in der Praxis
+TR: Muayenehanede hipertermi sedyesi
+
+DE: einzeln buchbar
+TR: tek tek randevu alınabilir
+
+DE: Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase.
+TR: Tüm vücudun su filtreli kızılötesi-A ışınımıyla (von Ardenne cihazı) yaklaşık 38,5 ila 40,5 °C’ye kontrollü ısıtılması, hekim gözetiminde. Seans başına dinlenme aşamasıyla birlikte yaklaşık 1,5 ila 3 saat.
+
+DE: ca. {€} je Sitzung
+TR: seans başına yakl. {€}
+
+DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+TR: artı bir kerelik yakl. {€} bilgilendirme. Kaç seansın anlamlı olduğunu birlikte konuşuruz.
+
+DE: nach Regelsberger, 12 Sitzungen
+TR: Regelsberger’e göre, 12 seans
+
+DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten.
+TR: Tıbbi oksijen, bu amaçla özel olarak üretilmiş bir cihazla küçük porsiyonlar halinde yavaşça damar yoluyla verilir. Oksijen verilmesi yaklaşık 10 ila 30 dakika sürer.
+
+DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
+TR: Tek seans yakl. {€}, artı bir kerelik yakl. {€} bilgilendirme (kür fiyatına dahil)
+
+DE: Oxyvenierung buchen
+TR: Oksivenasyon için randevu al
+
+DE: intravasale Farblasertherapie, 12 Sitzungen
+TR: intravasküler renkli lazer tedavisi, 12 seans
+
+DE: Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten.
+TR: Belirli dalga boylarındaki lazer ışığı, steril bir ışık fiberi aracılığıyla doğrudan damar içinde verilir (Weber Medical cihazı). Bir seans yaklaşık 20 ila 60 dakika sürer.
+
+DE: Farblaser buchen
+TR: Renkli lazer için randevu al
+
+DE: Alles zur Ganzkörperhyperthermie
+TR: Tüm vücut hipertermisi hakkında her şey
+
+DE: Die Verfahren im Detail
+TR: Yöntemler ayrıntılı
+
+DE: So funktionieren Oxyvenierung und Farblaser
+TR: Oksivenasyon ve renkli lazer nasıl işler
+
+DE: Oxyvenierung nach Dr. Regelsberger
+TR: Dr. Regelsberger’e göre oksivenasyon
+
+DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
+TR: İntravenöz oksijen tedavisi olarak da adlandırılan oksivenasyonda, özel bir cihaz tıbbi oksijeni çok küçük porsiyonlar halinde bir damar yolu üzerinden yavaşça damara verir. Orada ince oksijen kabarcıkları dağılır ve kan tarafından emilir. Dr. Regelsberger’in tedavi konseptine göre burada amaç, damarların ve en ince kan damarlarının (mikrosirkülasyon) düzenlenmesidir. Bu sırada rahatça uzanırsınız ve tüm süre boyunca gözetim altındasınız.
+
+DE: Dauer:
+TR: Süre:
+
+DE: Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.
+TR: Oksijen verilmesi yaklaşık 10 ila 30 dakika sürer. Birkaç hafta boyunca haftada birkaç seans olağandır.
+
+DE: Wann wir nicht behandeln:
+TR: Ne zaman tedavi etmiyoruz:
+
+DE: akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall
+TR: yeni geçirilmiş kalp krizi veya inme gibi akut ağır hastalıklar
+
+DE: akute Infektion mit hohem Fieber oder Lungenentzündung
+TR: yüksek ateşli akut enfeksiyon veya zatürre
+
+DE: Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)
+TR: kalp duvarında delik, açık foramen ovale (PFO) dahil
+
+DE: Morbus Osler
+TR: Osler hastalığı
+
+DE: Schwangerschaft
+TR: Gebelik
+
+DE: nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung
+TR: akciğer emboli sonrasında ve diğer kalp veya akciğer hastalıklarında yalnızca dikkatli hekim değerlendirmesinden sonra
+
+DE: Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.
+TR: Lazerle kan ışınlaması olarak da adlandırılan intravasküler lazer tedavisinde, steril ve çok ince bir ışık fiberi bir damar yolu üzerinden yerleştirilir. Fiber aracılığıyla belirli bir dalga boyundaki lazer ışığı, programa göre mavi, yeşil, sarı, kırmızı veya yakın kızılötesi olarak, doğrudan akan kana verilir. Yöntem fotobiyomodülasyona aittir: Belirli dalga boylarındaki ışığın hücrelerdeki ışığa bağlı süreçleri uyarması amaçlanır. Weber Medical cihazıyla çalışıyoruz.
+
+DE: Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.
+TR: Bir seans yaklaşık 20 ila 60 dakika sürer. Bir ila birkaç gün arayla bir seri seans olağandır.
+
+DE: Entzündung, Infektion oder Verletzung an der Einstichstelle
+TR: Giriş yerinde inflamasyon, enfeksiyon veya yaralanma
+
+DE: erhöhte Blutungsneigung oder Gerinnungsstörung
+TR: artmış kanama eğilimi veya pıhtılaşma bozukluğu
+
+DE: Unverträglichkeit gegenüber Materialien des Zugangs
+TR: Damar yolu malzemelerine karşı intolerans
+
+DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
+TR: Işığa duyarlılık yapan ilaçları önceden kontrol ederiz
+
+DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.
+TR: Bir yöntemin size uygun olup olmadığını, kaç seansın anlamlı olduğunu ve neyin buna engel olduğunu hekimimiz ilk tedaviden önce her zaman bireysel olarak değerlendirir.
+
+DE: So läuft eine Kur ab
+TR: Bir kür nasıl ilerler
+
+DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
+TR: Hangi kürün uygun olup olmadığını netleştirir ve kontrendikasyonları dışlarız.
+
+DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
+TR: Size muhtemel fiyatı söyleriz, isterseniz yazılı maliyet tahmini olarak.
+
+DE: Termine
+TR: Randevular
+
+DE: Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.
+TR: Birkaç hafta boyunca sabit randevular, rahatça online veya resepsiyonda ayarlanır.
+
+DE: Abschluss
+TR: Kapanış
+
+DE: Gespräch zum Verlauf und zu weiteren Schritten.
+TR: Süreç ve sonraki adımlar hakkında görüşme.
+
+DE: Alle drei Kuren in einem Paket
+TR: Üç kürün hepsi tek pakette
+
+DE: UMI Vitalprofil · rund 50 Werte
+TR: UMI Vital Profile · yaklaşık 50 değer
+
+DE: Labordiagnostik: UMI Vitalprofil
+TR: Laboratuvar teşhisi: UMI Vital Profile
+
+DE: Ganzkörperhyperthermie, 6 Sitzungen
+TR: Tüm vücut hipertermisi, 6 seans
+
+DE: Oxyvenierung, 12 Sitzungen
+TR: Oksivenasyon, 12 seans
+
+DE: Farblaser, 12 Sitzungen
+TR: Renkli lazer, 12 seans
+
+DE: Welche Kur passt zu mir?
+TR: Hangi kür bana uygun?
+
+DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
+TR: Bunu ilk görüşmede konuşuruz. Şikâyetleriniz, önceki hastalıklarınız ve ne kadar zamanınız olduğu önemlidir.
+
+DE: Kann ich Kuren kombinieren?
+TR: Kürleri birleştirebilir miyim?
+
+DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
+TR: Evet, örneğin infüzyonlarla. Akışı sizinle birlikte planlarız.
+
+DE: Wie oft komme ich?
+TR: Ne sıklıkla gelirim?
+
+DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
+TR: Tüm vücut hipertermisi için tek tek randevu alırsınız, seans sayısını birlikte konuşuruz, çoğunlukla birkaç gün ila birkaç hafta arayla. Oksivenasyon ve renkli lazerin her birinde 12 randevu vardır, çoğunlukla birkaç hafta boyunca haftada birkaç kez. Kesin planı birlikte belirleriz.
+
+DE: › Ganzkörperhyperthermie
+TR: › Tüm vücut hipertermisi
+
+DE: Hyperthermie · UMI Medizin
+TR: Hipertermi · UMI Tıp
+
+DE: Ganzkörperhyperthermie in Stuttgart
+TR: Stuttgart’ta tüm vücut hipertermisi
+
+DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
+TR: Tüm vücut hipertermisinde vücut, ateşe benzer şekilde kontrollü olarak ısıtılır. von Ardenne’in IRATHERM 1000M cihazı ve su filtreli kızılötesi-A ışınımı (wIRA) ile, yaklaşık 40,5 °C’ye kadar orta düzeyde ve hekim gözetiminde çalışıyoruz. Sıcaklık tüm süre boyunca ölçülür, ısı verilmesini sürekli ayarlarız. Birçok kişi bu yöntemi „ateş yatağı“ veya „ateş tedavisi“ olarak da bilir.
+
+DE: Je Sitzung ca. {€}
+TR: Seans başına yakl. {€}
+
+DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
+TR: , artı bir kerelik yakl. {€} bilgilendirme · GOÄ’ye göre
+
+DE: Zu den Regenerationskuren
+TR: Regeneration Programmes’a git
+
+DE: Wie läuft eine Sitzung ab?
+TR: Bir seans nasıl geçer?
+
+DE: Vorgespräch und Aufklärung
+TR: Ön görüşme ve bilgilendirme
+
+DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
+TR: Hekim muayenesi, kontrendikasyonları dışlamak.
+
+DE: Vorbereitung
+TR: Hazırlık
+
+DE: In einem eigenen Raum, Metallschmuck ablegen.
+TR: Ayrı bir odada, metal takıları çıkarmak.
+
+DE: Erwärmung
+TR: Isıtma
+
+DE: Langsamer Anstieg der Körpertemperatur unter Überwachung von Temperatur, Puls und Sauerstoff.
+TR: Sıcaklık, nabız ve oksijen izlenerek vücut sıcaklığının yavaşça yükselmesi.
+
+DE: Plateauphase
+TR: Plato aşaması
+
+DE: Die Zieltemperatur wird für eine festgelegte Zeit gehalten.
+TR: Hedef sıcaklık belirlenen bir süre boyunca korunur.
+
+DE: Ruhephase
+TR: Dinlenme aşaması
+
+DE: 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.
+TR: 15 ila 30 dakika dinlenme, isterseniz ılık duş.
+
+DE: Milde und moderate Hyperthermie
+TR: Hafif ve orta düzey hipertermi
+
+DE: Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.
+TR: Hafif formda vücut sıcaklığı yaklaşık 38,5 °C’ye, orta düzeyde 40,5 °C’ye kadar yükselir. Hangi formun size uygun olduğunu hekim belirler.
+
+DE: Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.
+TR: Isı sayesinde kan damarları genişler, dolaşım ve metabolizma ateşe benzer şekilde tepki verir.
+
+DE: Wann wir keine Hyperthermie machen
+TR: Ne zaman hipertermi yapmıyoruz
+
+DE: akute Infektion, Fieber oder akute Entzündung
+TR: akut enfeksiyon, ateş veya akut inflamasyon
+
+DE: höhergradige Herzschwäche oder relevante Herzrhythmusstörungen
+TR: ileri derecede kalp yetmezliği veya önemli kalp ritim bozuklukları
+
+DE: schwere arterielle Durchblutungsstörungen
+TR: ağır arteriyel dolaşım bozuklukları
+
+DE: schwere Organschwäche
+TR: ağır organ yetmezliği
+
+DE: nicht eingestellter Bluthochdruck oder instabiler Kreislauf
+TR: kontrol altına alınmamış yüksek tansiyon veya dengesiz dolaşım
+
+DE: nicht eingestellte Schilddrüsenüberfunktion
+TR: kontrol altına alınmamış tiroid fazla çalışması
+
+DE: starker Flüssigkeitsmangel
+TR: ciddi sıvı eksikliği
+
+DE: gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können
+TR: bozulmuş sıcaklık düzenlemesi veya sıcaklığı ifade edemediğiniz durumlar
+
+DE: Epilepsie und andere Anfallsleiden
+TR: Epilepsi ve diğer nöbet bozuklukları
+
+DE: Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.
+TR: Bir kanser hastalığından sonra yalnızca ilk tedavi tamamlandıktan sonra ve tedavi eden hekimlerle görüşerek.
+
+DE: Auch bei UMI Longevity
+TR: UMI Longevity’de de
+
+DE: Ganzkörperhyperthermie zur Erholung
+TR: Dinlenme için tüm vücut hipertermisi
+
+DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
+TR: Yenilenmeye bilinçli olarak zaman ayıran sağlıklı kişiler için.
+
+DE: Zu Longevity →
+TR: Longevity’ye git →
+
+DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
+TR: Tüm vücut hipertermisi nasıl hissettirir?
+
+DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
+TR: Yapay bir ateş gibi: Isınırsınız, terlersiniz. Birçok kişi sonraki dinlenme aşamasını hoş ve rahatlatıcı bulur.
+
+DE: Wie lange dauert eine Sitzung?
+TR: Bir seans ne kadar sürer?
+
+DE: Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf.
+TR: Hedef sıcaklığa ve akışa göre ısıtma, tutma ve dinlenme aşamasıyla toplam yaklaşık 1,5 ila 3 saat.
+
+DE: Was soll ich vorher beachten?
+TR: Önceden nelere dikkat etmeliyim?
+
+DE: Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen.
+TR: Yeterince su için, hafif yiyin, metal takıları evde bırakın. Değiştirmek için rahat giysiler getirin.
+
+DE: Wie wird überwacht?
+TR: Nasıl izleniyor?
+
+DE: Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen.
+TR: Sıcaklık, nabız ve oksijen satürasyonu tüm tedavi boyunca ölçülür.
+
+DE: Wie viele Sitzungen sind sinnvoll?
+TR: Kaç seans anlamlıdır?
+
+DE: Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen.
+TR: Bu, nedene bağlıdır. Tek tek randevu alırsınız, çoğu zaman birkaç gün ila birkaç hafta arayla birkaç seans olur. Belirleyici olan, ısıyı ne kadar iyi tolere ettiğinizdir.
+
+DE: Kann ich danach Auto fahren?
+TR: Sonrasında araba kullanabilir miyim?
+
+DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen.
+TR: Birinin sizi almasını veya toplu taşıma kullanmanızı öneririz.
+
+DE: Was kostet eine Ganzkörperhyperthermie?
+TR: Tüm vücut hipertermisi ne kadar tutar?
+
+DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+TR: Bir seans yakl. {€} tutar, buna ek olarak bilgilendirme için bir kerelik yakl. {€}. Kaç seansın anlamlı olduğunu birlikte konuşuruz.
+
+DE: › Diagnostik
+TR: › Teşhis
+
+DE: Diagnostik · UMI Medizin
+TR: Teşhis · UMI Tıp
+
+DE: Labordiagnostik in Stuttgart: genau hinschauen
+TR: Stuttgart’ta laboratuvar teşhisi: yakından bakmak
+
+DE: Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den
+TR: Kan, idrar, tükürük ve dışkıdan genetiğe kadar. İlk görüşmeden sonra hekimimiz sizin durumunuzda işe yarayacak modülleri seçer. Tanışmak için
+
+DE: , mit Labor als UMI Kompass Plus und Vital.
+TR: vardır, laboratuvarlı olarak UMI Compass Plus ve Vital.
+
+DE: Mikroskop im Labor
+TR: Laboratuvarda mikroskop
+
+DE: Ursachen finden statt nur Symptome sehen.
+TR: Yalnızca belirtileri görmek yerine nedenleri bulmak.
+
+DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
+TR: Bu ancak kapsamlı bir teşhisle mümkündür ve UMI’de buna özellikle önem veririz. Bu yüzden çoğu zaman olağandan daha fazla değer ölçeriz, her zaman hedefli ve açıklamalı. Bunun için yaklaşık 500 laboratuvar değeri elimizdedir.
+
+DE: Unsere Laborprofile: bewährte Zusammenstellungen
+TR: Laboratuvar profillerimiz: kanıtlanmış kombinasyonlar
+
+DE: Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.
+TR: Profiller birbirinin üzerine kurulur. Temel UMI Core Profile’dır; tıpta Vital Profile ve UMI Longevity’de Cell Profile bunun üzerine kurulur. Belirli sorular için odak profilleri vardır.
+
+DE: Rund 500 Laborwerte verfügbar.
+TR: Yaklaşık 500 laboratuvar değeri mevcut.
+
+DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
+TR: Profillerimiz önerilerdir. Tıbben anlamlıysa veya siz isterseniz danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz.
+
+DE: Stufe 1 · Grundlage für beide Linien
+TR: Aşama 1 · Her iki hat için temel
+
+DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.
+TR: Kan yapımı, organlar, metabolizma, demir, D vitamini ve sessiz inflamasyon hakkında sağlam bir genel bakış.
+
+DE: Stufe 2 · UMI Medizin
+TR: Aşama 2 · UMI Tıp
+
+DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
+TR: Core Profile artı B vitaminleri, omega-3 indeksi ve eser elementlerle beslenme durumu, ayrıca damar riski ve oksidatif strese dair ipuçları.
+
+DE: Stufe 2 · UMI Longevity
+TR: Aşama 2 · UMI Longevity
+
+DE: Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.
+TR: Core Profile artı hücre düzeyi: hücre enerjisi, hücre koruması, sessiz inflamasyon ve başlangıç aşamasındaki insülin direnci.
+
+DE: ↓ zusätzlich Schwermetalle
+TR: ↓ ek olarak ağır metaller
+
+DE: Stufe 3 · UMI Longevity
+TR: Aşama 3 · UMI Longevity
+
+DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
+TR: Hücre düzeyini ağır metal yükü ile tamamlar.
+
+DE: alle Werte aus dem UMI Zellprofil
+TR: UMI Cell Profile’ın tüm değerleri
+
+DE: Longevity Kompass Plus, Aufbruch und 365
+TR: Longevity Compass Plus, Kickstart ve 365
+
+DE: Fokusprofile
+TR: Odak profilleri
+
+DE: Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.
+TR: Hedefli takviye için temel olarak mineraller, vitaminler, omega-3 indeksi ve amino asitlerle beslenme durumu.
+
+DE: Vitamin D, B1, B2, B6, Folsäure, B12
+TR: D vitamini, B1, B2, B6, folik asit, B12
+
+DE: Aminosäureprofil
+TR: Amino asit profili
+
+DE: Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.
+TR: Enerji eksikliğinin nedenlerini arar: besin öğeleri, hücre enerjisi, tiroid, stres hormonları.
+
+DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.
+TR: Sürekli stresin hücre enerjisine, inflamasyona ve stres hormonlarına nasıl yansıdığını gösterir.
+
+DE: hs-CRP, Interleukin-6, Nitrotyrosin
+TR: hs-CRP, interlökin-6, nitrotirozin
+
+DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
+TR: Bağırsak florası, mukoza bariyeri, inflamasyon ve histamin yükünün tablosu.
+
+DE: Mikrobiom-Analyse mit Sequenzierung
+TR: Dizileme ile mikrobiyom analizi
+
+DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
+TR: Laboratuvar maliyetlerini her zaman hekim hizmetlerinden ayrı gösteririz. Tüm fiyatlar GOÄ’ye göre yaklaşık fiyatlardır.
+
+DE: Alle Laborbausteine
+TR: Tüm laboratuvar modülleri
+
+DE: Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.
+TR: Profillerin yanı sıra tek tek modülleri hedefli olarak kullanırız. Kan, idrar, tükürük ve dışkıdan yaklaşık 500 laboratuvar değeri elimizdedir.
+
+DE: Basisdiagnostik
+TR: Temel teşhis
+
+DE: Immunstatus
+TR: Bağışıklık durumu
+
+DE: Immunglobuline IgG, IgA, IgM, IL-6, optional Lymphozytenprofil, Th1/Th2-Balance und NK-Zellen
+TR: İmmünoglobulinler IgG, IgA, IgM, IL-6, isteğe bağlı lenfosit profili, Th1/Th2 dengesi ve NK hücreleri
+
+DE: Entzündungsstatus
+TR: İnflamasyon durumu
+
+DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
+TR: hsCRP, IL-6, isteğe bağlı TNF-α, lipid peroksidasyonu ve nitrotirozin
+
+DE: Belastungsscreening
+TR: Yük taraması
+
+DE: oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion
+TR: oksidatif stres, glutatyon, Q10, isteğe bağlı ağır metaller ve mitokondri fonksiyonu
+
+DE: Organscreening
+TR: Organ taraması
+
+DE: Leber, Niere, Schilddrüse
+TR: Karaciğer, böbrek, tiroid
+
+DE: Dunkelfeldmikroskopie
+TR: Karanlık alan mikroskopisi
+
+DE: Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.
+TR: Taze bir kan damlasının mikroskop altında incelenmesi. 2027 başından itibaren mevcut.
+
+DE: Erweiterte Diagnostik
+TR: Genişletilmiş teşhis
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion
+TR: Bağırsak florası, bakteri dengesi, inflamasyon ve bariyer fonksiyonu
+
+DE: Nahrungsmittelunverträglichkeiten
+TR: Gıda intoleransları
+
+DE: gezielte Tests, abgestimmt auf Ihre Beschwerden
+TR: şikâyetlerinize göre hedefli testler
+
+DE: Vitamine
+TR: Vitaminler
+
+DE: z. B. Vitamin D, B-Komplex, Folat, B12
+TR: örn. D vitamini, B kompleksi, folat, B12
+
+DE: Mineralstoffe und Spurenelemente
+TR: Mineraller ve eser elementler
+
+DE: z. B. Magnesium, Zink, Selen
+TR: örn. magnezyum, çinko, selenyum
+
+DE: Aminosäurenprofil
+TR: Amino asit profili
+
+DE: Zellenergie
+TR: Hücre enerjisi
+
+DE: oxidativer Stress und Mitochondrien, z. B. Glutathion, Q10, Laktat/Pyruvat
+TR: oksidatif stres ve mitokondriler, örn. glutatyon, Q10, laktat/piruvat
+
+DE: Verhältnis der Fettsäuren im Blut (AA/EPA)
+TR: Kandaki yağ asitlerinin oranı (AA/EPA)
+
+DE: Hormonstatus
+TR: Hormon durumu
+
+DE: Hormonachsen, abgestimmt auf Ihre Fragestellung
+TR: Sorunuza göre hormon eksenleri
+
+DE: Stresshormone und Botenstoffe
+TR: Stres hormonları ve haberci maddeler
+
+DE: Neuro- und Autoimmunprofile
+TR: Nöro ve otoimmün profiller
+
+DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
+TR: özel antikor ve haberci madde profilleri, örn. enfeksiyon sonrası kalıcı tükenmişlikte
+
+DE: VNS-Analyse
+TR: VNS analizi
+
+DE: Messung des vegetativen Nervensystems
+TR: Otonom sinir sisteminin ölçümü
+
+DE: Erweitertes Labor
+TR: Genişletilmiş laboratuvar
+
+DE: Blutgerinnung, Hormonachsen, Histamin und Mastzellen
+TR: Kan pıhtılaşması, hormon eksenleri, histamin ve mast hücreleri
+
+DE: z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat
+TR: örn. alüminyum, kurşun, kadmiyum, cıva, arsenik, kanda, idrarda veya eluatta
+
+DE: Umweltbelastungen
+TR: Çevresel yükler
+
+DE: z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat
+TR: örn. pestisitler ve seçilmiş PFAS, kanda, idrarda veya eluatta
+
+DE: Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. {€} bis {€} je nach Umfang
+TR: INUSpheresis® sonrasında filtrelenen kalıntıların analizi, isteğe bağlı, kapsama göre yakl. {€} ila {€}
+
+DE: Anamnese, Messung und Einordnung:
+TR: Anamnez, ölçüm ve yorum:
+
+DE: zum Schwerpunkt
+TR: odak alanına
+
+DE: Untersuchungen in der Praxis
+TR: Muayenehanede yapılan muayeneler
+
+DE: Körperliche Untersuchung
+TR: Fizik muayene
+
+DE: mit ausführlicher Anamnese
+TR: ayrıntılı anamnez ile
+
+DE: Ruhe-EKG
+TR: İstirahat EKG’si
+
+DE: Ultraschall
+TR: Ultrason
+
+DE: Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+TR: Üst karın (karaciğer, safra kesesi, pankreas, böbrekler)
+
+DE: Blutdruck und Kreislauf
+TR: Tansiyon ve dolaşım
+
+DE: Blutdruckanalyse, Puls, Sauerstoffsättigung
+TR: Tansiyon analizi, nabız, oksijen satürasyonu
+
+DE: Herz-Lungen-Funktion
+TR: Kalp-akciğer fonksiyonu
+
+DE: Lungenfunktion und Pulsoxymetrie
+TR: Akciğer fonksiyonu ve nabız oksimetrisi
+
+DE: Urin und Stuhl
+TR: İdrar ve dışkı
+
+DE: je nach Fragestellung
+TR: soruya göre
+
+DE: Kann ich einzelne Laborwerte bestellen?
+TR: Tek tek laboratuvar değerleri isteyebilir miyim?
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
+TR: Yaklaşık 500 laboratuvar değeri elimizdedir. UMI laboratuvar profillerimiz kanıtlanmış kombinasyonlardır, ancak danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz. Tıpta teşhisi görüşmeden sonra oluştururuz, böylece yalnızca işe yarayan yapılır.
+
+DE: Was kostet das Labor?
+TR: Laboratuvar ne kadar tutar?
+
+DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
+TR: Laboratuvar maliyetleri seçilen değerlere bağlıdır ve GOÄ’ye göre hesaplanır. Bunları her zaman hekim hizmetlerinden ayrı belirtiriz. Tüm fiyatlar yaklaşık fiyatlardır, çünkü kesin tutar fiilî kapsama göre belirlenir.
+
+DE: Wer rechnet das Labor ab?
+TR: Laboratuvarı kim faturalandırır?
+
+DE: Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus.
+TR: Bu iki şekilde mümkündür: Ya uzman laboratuvar doğrudan sizi faturalandırır ya da laboratuvar maliyetlerini UMI üzerinden alırsınız. Sizin durumunuzda hangi yolun geçerli olduğunu önceden söyleriz. Laboratuvar maliyetlerini her zaman hekim hizmetlerimizden ayrı gösteririz.
+
+DE: › NAD+
+TR: › NAD+
+
+DE: Infusion · UMI Longevity
+TR: İnfüzyon · UMI Longevity
+
+DE: NAD+-Infusion und NAD+-Kur in Stuttgart
+TR: Stuttgart’ta NAD+ infüzyonu ve NAD+ kürü
+
+DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
+TR: NAD+, her hücrede enerji metabolizmasına katılan bir koenzimdir. UMI’de NAD+’yı 250 mg infüzyon olarak, yaklaşık 3 saat boyunca yavaşça alırsınız. İlk infüzyondan önce hekim sizinle ayrıntılı bir bilgilendirme görüşmesi yapar. Tek tek veya 5 ya da 10 infüzyonluk kür olarak.
+
+DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
+TR: Fiyat: infüzyon başına yakl. {€}, hekim görüşmesi dahil
+
+DE: Hinweise zum Preis
+TR: Fiyatla ilgili notlar
+
+DE: Frau entspannt sich mit einer Tasse Tee
+TR: Bir fincan çayla dinlenen kadın
+
+DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
+TR: İlk infüzyondan önce NAD+’nın size uygun olup olmadığının değerlendirildiği ayrıntılı bilgilendirme görüşmesi, sonraki her infüzyondan önce kısa görüşme
+
+DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
+TR: Sakin bir ortamda NAD+ 250 mg, yaklaşık 3 saat boyunca yavaşça
+
+DE: Überwachung durch unser Team
+TR: Ekibimiz tarafından izlenme
+
+DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
+TR: Kür: 5 veya 10 infüzyon, fiyat = tek infüzyonların toplamı
+
+DE: Gesundheitsbogen und Gespräch
+TR: Sağlık formu ve görüşme
+
+DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
+TR: 10 dakika erken gelin, formu doldurun, ardından hekimle görüşme.
+
+DE: Erste Infusion
+TR: İlk infüzyon
+
+DE: langsam, damit du sie gut verträgst.
+TR: yavaşça, iyi tolere edebilmeniz için.
+
+DE: Weitere Termine
+TR: Sonraki randevular
+
+DE: bei einer Kur meist ein- bis zweimal pro Woche.
+TR: kürde çoğunlukla haftada bir ila iki kez.
+
+DE: Wie ging es dir, wie geht es weiter?
+TR: Nasıldınız, nasıl devam ediyoruz?
+
+DE: du gesund bist und deine Regeneration unterstützen willst
+TR: sağlıklıysanız ve yenilenmenizi desteklemek istiyorsanız
+
+DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
+TR: bir drip bar değil, hekim eşliğinde bir infüzyon arıyorsanız
+
+DE: du schwanger bist oder stillst
+TR: hamileyseniz veya emziriyorsanız
+
+DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
+TR: doping karşıtı kurallara tabiyseniz (orada 100 ml üzerindeki infüzyonlar yasaktır)
+
+DE: du eine schnelle Wirkung erwartest
+TR: hızlı bir etki bekliyorsanız
+
+DE: Wie lange dauert eine NAD+-Infusion?
+TR: Bir NAD+ infüzyonu ne kadar sürer?
+
+DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
+TR: 250 mg için yaklaşık 3 saat. Çok hızlı verilmesi rahatsız edicidir, bu yüzden acele etmeyiz.
+
+DE: Was ist im Preis enthalten?
+TR: Fiyata neler dahil?
+
+DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
+TR: Hekim görüşmesi (ilk seferde ayrıntılı), infüzyonun kendisi ve izlenme. NAD+’yı 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz. İnfüzyon o zaman yakl. {€} daha ucuzdur. Bu bir indirim değildir, bir hizmet düşer.
+
+DE: Ist NAD+ sicher?
+TR: NAD+ güvenli mi?
+
+DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
+TR: İnfüzyonlar tıbbi bir müdahaledir. NAD+ çok hızlı verildiğinde baskı hissi, bulantı veya dolaşım tepkileri sık görülür. Bu yüzden NAD+’yı bizde yalnızca hekim görüşmesinden sonra, yavaşça ve gözetim altında alırsınız.
+
+DE: Wie viele Infusionen brauche ich?
+TR: Kaç infüzyona ihtiyacım var?
+
+DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+TR: Bunu ilk infüzyondan önce konuşuruz. Birçok kişi tek bir infüzyonla başlar. Bir kür, tek infüzyonların toplamına mal olur.
+
+DE: Noch mehr wissen?
+TR: Daha fazlasını mı öğrenmek istiyorsunuz?
+
+DE: Zum Infusionsmenü
+TR: Infusion Menu’ya git
+
+DE: › Infusionsmenü
+TR: › Infusion Menu
+
+DE: Auftanken · UMI Longevity
+TR: Enerji depolamak · UMI Longevity
+
+DE: Infusionsmenü in Stuttgart
+TR: Stuttgart’ta Infusion Menu
+
+DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+TR: İçeriği net 17 infüzyon. Her infüzyondan önce hekimimizle kısaca görüşürsünüz, bu fiyata dahildir. Önceden form yok.
+
+DE: Infusionen ab ca. {€}
+TR: İnfüzyonlar yakl. {€} itibaren
+
+DE: · inklusive ärztlichem Gespräch · nach GOÄ
+TR: · hekim görüşmesi dahil · GOÄ’ye göre
+
+DE: Infusion buchen
+TR: İnfüzyon için randevu al
+
+DE: Zum Menü
+TR: Menüye git
+
+DE: Frau im Bademantel entspannt bei einer Infusion
+TR: Bornozlu kadın infüzyon sırasında dinleniyor
+
+DE: Das Menü
+TR: Menü
+
+DE: Alle Infusionen
+TR: Tüm infüzyonlar
+
+DE: Inhalt
+TR: İçerik
+
+DE: Buchen
+TR: Randevu almak
+
+DE: online oder am Telefon, ohne Formular.
+TR: online veya telefonla, form olmadan.
+
+DE: 10 Minuten früher kommen
+TR: 10 dakika erken gelin
+
+DE: und den kurzen Gesundheitsbogen ausfüllen.
+TR: ve kısa sağlık formunu doldurun.
+
+DE: Kurzes ärztliches Gespräch
+TR: Kısa hekim görüşmesi
+
+DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
+TR: her infüzyondan önce: Nasılsınız, infüzyon bugün uygun mu? NAD+’da hekim ilk infüzyondan önce ayrıntılı bir bilgilendirme görüşmesi yapar.**
+
+DE: in Ruhe, unter Aufsicht.
+TR: sakin bir şekilde, gözetim altında.
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+TR: Her fiyat, infüzyondan önce kısa bir hekim görüşmesini içerir. Aynı infüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz. İnfüzyon o zaman yakl. {€} daha ucuzdur, NAD+’da yakl. {€} daha ucuz. Faturalandırma GOÄ’ye göre, tedaviden sonra yapılır.
+
+DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
+TR: İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar. Bu fiyata dahildir.
+
+DE: Warum ärztlich?
+TR: Neden hekim eşliğinde?
+
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+TR: Alman Federal İlaç Enstitüsü 2026’da drip bar’lardaki kontrolsüz infüzyonlara karşı uyardı. Bizde her infüzyon yalnızca hekim görüşmesinden sonra, kontrendikasyonlar değerlendirilerek ve gözetim altında yapılır. Bir etki vaat etmiyoruz.
+
+DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+TR: Her fiyat, infüzyondan önceki kısa hekim görüşmesini içerir. Bir kür, tek infüzyonların toplamına mal olur.
+
+DE: Gibt es vor jeder Infusion ein Arztgespräch?
+TR: Her infüzyondan önce hekim görüşmesi var mı?
+
+DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
+TR: Evet. Bir hekim muayenehanesiyiz, bu yüzden her infüzyondan önce kısa bir hekim görüşmesi yapılır. Bundan vazgeçilemez. Fiyata dahildir.
+
+DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
+TR: Hangi infüzyonlarda görüşme daha ayrıntılıdır?
+
+DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
+TR: NAD+’da. İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar, bunun için ilk randevuda daha fazla zaman planlarız. Bu da fiyata dahildir.
+
+DE: Muss ich vorher ein Formular ausfüllen?
+TR: Önceden bir form doldurmam gerekir mi?
+
+DE: Nein. Komm einfach 10 Minuten früher. Den kurzen Gesundheitsbogen füllst du bei uns aus.
+TR: Hayır. Sadece 10 dakika erken gelin. Kısa sağlık formunu bizde doldurursunuz.
+
+DE: Was bedeutet „Plus“?
+TR: „Plus“ ne anlama gelir?
+
+DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendigeren Präparaten.
+TR: Plus ve Premium varyantları, daha özenli preparatlarla genişletilmiş bir formüle sahiptir.
+
+DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
+TR: Aynı infüzyon 4 hafta içinde neden daha ucuz?
+
+DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
+TR: Çünkü hekim görüşmesi GOÄ’ye göre 4 hafta içinde yalnızca bir kez faturalandırılabilir. Bu bir indirim değildir, sadece bir hizmet düşer.
+
+DE: Was kostet eine Kur?
+TR: Bir kür ne kadar tutar?
+
+DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
+TR: Bir kür, tek infüzyonların toplamına mal olur. Bizde indirim yoktur.
+
+DE: Regenerationskuren: Zeit für Erholung
+TR: Regeneration Programmes: dinlenmeye zaman
+
+DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
+TR: Kendinize ayırdığınız sabit randevular. Tüm vücut hipertermisi, oksivenasyon veya renkli lazer, her biri sabit akışlı kür olarak ve hekimle ön görüşmeden sonra.
+
+DE: Mehr zur Hyperthermie
+TR: Hipertermi hakkında daha fazlası
+
+DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
+TR: Kür size uygun mu? Kontrendikasyon var mı?
+
+DE: über einige Wochen, ein- bis zweimal pro Woche.
+TR: birkaç hafta boyunca, haftada bir ila iki kez.
+
+DE: Wie ging es dir, was machst du weiter?
+TR: Nasıldınız, nasıl devam ediyorsunuz?
+
+DE: › Nährstoff-Kompass
+TR: › Nutrient Compass
+
+DE: Ergänzen · UMI Longevity
+TR: Takviye · UMI Longevity
+
+DE: Nährstoff-Kompass: was du wirklich brauchst
+TR: Nutrient Compass: gerçekten neye ihtiyacınız var
+
+DE: Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.
+TR: Birçok kişi besin takviyelerini hissiyata göre alır. Nutrient Compass mikro besin durumunuzu ölçer, preparatlarınızı kontrol eder ve bundan yazılı bir plan çıkarır.
+
+DE: Ärztin notiert Werte auf einem Klemmbrett
+TR: Hekim bir klipsli panoya değerleri not ediyor
+
+DE: Gespräch zu Ernährung und bisherigen Präparaten
+TR: Beslenme ve şimdiye kadarki preparatlar hakkında görüşme
+
+DE: : Vitamine, Mineralstoffe, Omega-3 und Aminosäuren
+TR: : vitaminler, mineraller, omega-3 ve amino asitler
+
+DE: Prüfung der Präparate, die du schon nimmst
+TR: Zaten kullandığınız preparatların kontrolü
+
+DE: Schriftlicher Plan
+TR: Yazılı plan
+
+DE: Bring deine Präparate oder Fotos der Packungen mit.
+TR: Preparatlarınızı veya ambalajlarının fotoğraflarını getirin.
+
+DE: Blutabnahme
+TR: Kan alma
+
+DE: am selben Termin.
+TR: aynı randevuda.
+
+DE: Was weg kann, was fehlt, in welcher Dosis.
+TR: Neyi bırakabilirsiniz, ne eksik, hangi dozda.
+
+DE: du Nahrungsergänzung nimmst oder nehmen willst
+TR: besin takviyesi alıyorsanız veya almak istiyorsanız
+
+DE: du wissen willst, ob sie sinnvoll ist
+TR: anlamlı olup olmadığını öğrenmek istiyorsanız
+
+DE: du vegan oder vegetarisch lebst
+TR: vegan veya vejetaryen yaşıyorsanız
+
+DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
+TR: şikâyetlerinizi değerlendirtmek istiyorsanız; o zaman UMI Tıp daha iyi bir başlangıçtır
+
+DE: Verkauft ihr Supplemente?
+TR: Takviye satıyor musunuz?
+
+DE: Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst.
+TR: Hayır. Anlamlı olanı öneririz, istediğiniz yerden satın alırsınız.
+
+DE: Brauche ich vorher den Longevity Kompass?
+TR: Önce Longevity Compass gerekir mi?
+
+DE: Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.
+TR: Hayır, Nutrient Compass tek başına da yapılabilir. İkisi birlikte iyi tamamlar.
+
+DE: Mehr als Mikronährstoffe messen?
+TR: Mikro besinlerden fazlasını mı ölçmek istiyorsunuz?
+
+DE: › Pflanzenwissen
+TR: › Herbal Medicine
+
+DE: Pflanzenwissen für deinen Alltag
+TR: Günlük yaşamınız için Herbal Medicine
+
+DE: Heilpflanzen verstehen, sicher anwenden, selbst zubereiten. Pflanzen begleiten Menschen seit Jahrhunderten. Aber welcher Tee passt zu dir, worauf achtest du bei Qualität und Zubereitung, und was verträgt sich mit Medikamenten oder Nahrungsergänzung? Unsere Phytopraktikerin Evelyn Gentsch nimmt sich Zeit für deine Fragen und gibt dir Wissen mit, das du zu Hause direkt umsetzen kannst.
+TR: Şifalı bitkileri anlamak, güvenle kullanmak, kendiniz hazırlamak. Bitkiler yüzyıllardır insanlara eşlik ediyor. Ama hangi çay size uygun, kalite ve hazırlamada nelere dikkat etmelisiniz ve ilaçlar veya besin takviyeleriyle ne uyumludur? Fitopratisyenimiz Evelyn Gentsch sorularınıza zaman ayırır ve evde hemen uygulayabileceğiniz bilgiler verir.
+
+DE: Beratung buchen
+TR: Danışmanlık için randevu al
+
+DE: Themen
+TR: Konular
+
+DE: Worüber wir sprechen können
+TR: Neler hakkında konuşabiliriz
+
+DE: Pflanzenwissen für die Wechseljahre
+TR: Menopoz için Herbal Medicine
+
+DE: Welche Pflanzen in dieser Lebensphase traditionell verwendet werden, was die Forschung dazu sagt und wie du sie in deinen Alltag einbaust.
+TR: Bu yaşam döneminde geleneksel olarak hangi bitkilerin kullanıldığı, araştırmaların bu konuda ne söylediği ve bunları günlük yaşamınıza nasıl katacağınız.
+
+DE: Gut durch Herbst und Winter
+TR: Sonbahar ve kışı iyi geçirmek
+
+DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
+TR: Soğuk mevsim için çaylar, mutfak otları ve alışkanlıklar.
+
+DE: Frühjahrskur mit Kräutern
+TR: Bitkilerle bahar kürü
+
+DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
+TR: Acı maddeler, yabani otlar ve hafif bir bahar mutfağı.
+
+DE: Ruhig schlafen, gelassen bleiben
+TR: Sakin uyumak, dingin kalmak
+
+DE: Pflanzen und Rituale für den Abend.
+TR: Akşam için bitkiler ve ritüeller.
+
+DE: Familie und Kinder
+TR: Aile ve çocuklar
+
+DE: Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört.
+TR: Ebeveynler için: bitkisel ev eczanesinde neler bulunmalı, aile hayatında hangi çaylar, sargılar ve kompresler işe yaramış ve çocuğunuzun ne zaman çocuk doktoruna gitmesi gerektiğini nasıl anlarsınız.
+
+DE: Fragebogen
+TR: Anket
+
+DE: Du füllst vorab einen kurzen Fragebogen aus.
+TR: Önceden kısa bir anket doldurursunuz.
+
+DE: 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.
+TR: Sorularınız, günlük yaşamınız ve damak zevkiniz hakkında 45 veya 60 dakika.
+
+DE: Zusammenfassung
+TR: Özet
+
+DE: Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.
+TR: Bitkiler, hazırlanışları ve tedarik kaynaklarıyla birlikte yazılı olarak alırsınız.
+
+DE: Gut zu wissen
+TR: Bilmekte fayda var
+
+DE: Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.
+TR: Danışmanlık sağlık eğitimidir ve hekim muayenesinin veya tedavisinin yerini tutmaz. Evelyn Gentsch teşhis koymaz ve hastalık tedavi etmez. Şikâyetleriniz varsa, hamileyseniz veya düzenli ilaç kullanıyorsanız lütfen önce hekimimizle veya aile hekiminizle görüşün. Çocuklarda danışmanlık, çocuk doktoru ziyaretinin yerini tutmaz.
+
+DE: Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung
+TR: Herbal Medicine görüşmesi, 60 dk., yazılı özet ile
+
+DE: Pflanzenwissen-Gespräch, 45 Min.
+TR: Herbal Medicine görüşmesi, 45 dk.
+
+DE: Folgegespräch, 30 Min.
+TR: Takip görüşmesi, 30 dk.
+
+DE: Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.
+TR: Fiyatlara %19 KDV dahildir. Danışmanlık bir hekim hizmeti değildir ve genellikle sağlık sigortaları tarafından geri ödenmez. Maliyetleri size önceden memnuniyetle söyleriz.
+
+DE: Passt gut dazu
+TR: Buna iyi uyar
+
+DE: Der
+TR: 
+
+DE: zeigt, welche Nährstoffe dir fehlen. Der
+TR: hangi besin öğelerinin eksik olduğunu gösterir.
+
+DE: zeigt, wo du gesundheitlich stehst.
+TR: sağlık açısından nerede durduğunuzu gösterir.
+
+DE: Ist das eine Behandlung?
+TR: Bu bir tedavi mi?
+
+DE: Nein. Die Beratung ist Gesundheitsbildung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Bei Beschwerden sprichst du bitte zuerst mit unserer Ärztin.
+TR: Hayır. Danışmanlık sağlık eğitimidir. Evelyn Gentsch teşhis koymaz ve hastalık tedavi etmez. Şikâyetleriniz varsa lütfen önce hekimimizle görüşün.
+
+DE: Was bringe ich mit?
+TR: Yanımda ne getirmeliyim?
+
+DE: Tees, pflanzliche Präparate oder Nahrungsergänzung, die du schon nimmst, gern auch als Foto der Packung, und eine Liste deiner Medikamente.
+TR: Zaten kullandığınız çaylar, bitkisel preparatlar veya besin takviyeleri, ambalajın fotoğrafı da olur, ve ilaçlarınızın listesi.
+
+DE: Zahlt die Krankenkasse?
+TR: Sağlık sigortası öder mi?
+
+DE: In der Regel nicht. Die Beratung ist keine ärztliche Leistung. Die Kosten nennen wir dir gern vorab.
+TR: Genellikle hayır. Danışmanlık bir hekim hizmeti değildir. Maliyetleri size önceden memnuniyetle söyleriz.
+
+DE: › Preise
+TR: › Fiyatlar
+
+DE: Preise auf einen Blick
+TR: Fiyatlara genel bakış
+
+DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
+TR: Tüm fiyatlar Alman Hekim Ücret Tarifesi’ne (GOÄ) göre muhtemel maliyetlerdir. Önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız. Bizde indirim yoktur, bunun yerine net fiyatlar vardır.

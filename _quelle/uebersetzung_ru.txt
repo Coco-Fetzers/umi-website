@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 RU: инфузия из
 
 DE: Infusionsmenü
-RU: меню инфузий
+RU: Infusion Menu
 
 DE: oder ein Vorgespräch
 RU: или предварительная консультация
@@ -2149,7 +2149,7 @@ DE: Kur
 RU: Курс
 
 DE: Regenerationskuren
-RU: Восстановительные курсы
+RU: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 RU: Общая гипертермия, оксивенация или цветной лазер: фиксированные даты, которые Вы освобождаете для восстановления.
@@ -2269,7 +2269,7 @@ DE: Beratung
 RU: Консультация
 
 DE: Pflanzenwissen
-RU: Знания о растениях
+RU: Herbal Medicine
 
 DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
 RU: Понимать лекарственные растения и безопасно их применять — с нашей Phytopraktikerin (консультант по фитотерапии). В том числе в период менопаузы.
@@ -2302,13 +2302,13 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 RU: Дополнительно тяжёлые металлы, по желанию за доплату контроль через 6 месяцев. Цена ок. {€} (в том числе лаборатория UMI Cell Profile Plus ок. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-RU: Поддержка в менопаузе с помощью знаний о растениях.
+RU: Поддержка в менопаузе с Herbal Medicine.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 RU: Приливы, беспокойные ночи, перепады настроения: многие женщины хотят знать, что они могут сделать сами в этот период. Evelyn Gentsch во время обучения на Phytopraktikerin (консультант по фитотерапии) подробно изучила растения, применяемые в менопаузе. Она рассказывает, какие растения традиционно используются, что о них известно и на что обращать внимание в отношении качества и взаимодействий.
 
 DE: Zur Beratung Pflanzenwissen
-RU: К консультации по растениям
+RU: К консультации Herbal Medicine
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 RU: Кабинет врача в UMI Stuttgart

@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 ZH: 一次输液，详见
 
 DE: Infusionsmenü
-ZH: 输液菜单
+ZH: Infusion Menu
 
 DE: oder ein Vorgespräch
 ZH: 或一次预先咨询
@@ -2149,7 +2149,7 @@ DE: Kur
 ZH: 疗程
 
 DE: Regenerationskuren
-ZH: 恢复疗程
+ZH: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 ZH: 全身热疗、氧气静脉疗法或彩色激光：为恢复预留的固定预约。
@@ -2269,7 +2269,7 @@ DE: Beratung
 ZH: 咨询
 
 DE: Pflanzenwissen
-ZH: 植物知识
+ZH: Herbal Medicine
 
 DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
 ZH: 与我们的 Phytopraktikerin（植物疗法顾问）一起了解药用植物并安全使用。也涉及更年期。
@@ -2302,13 +2302,13 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 ZH: 另加重金属，可应要求另付费用在 6 个月后复查。价格约 {€}（含 UMI Cell Profile Plus 化验约 {€}）。
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-ZH: 用植物知识陪伴更年期。
+ZH: 以 Herbal Medicine 陪伴更年期。
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 ZH: 潮热、夜不安眠、情绪起伏：许多女性想知道自己在这一阶段能做些什么。Evelyn Gentsch 在接受 Phytopraktikerin（植物疗法顾问）培训期间深入研究了更年期相关植物。她会介绍哪些植物在传统上被使用、目前对它们有哪些了解，以及在质量和相互作用方面需要注意什么。
 
 DE: Zur Beratung Pflanzenwissen
-ZH: 前往植物知识咨询
+ZH: 前往 Herbal Medicine 咨询
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 ZH: UMI Stuttgart 诊室

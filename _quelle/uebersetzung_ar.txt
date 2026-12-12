@@ -625,7 +625,7 @@ DE: eine Infusion aus dem
 AR: تسريب وريدي من
 
 DE: Infusionsmenü
-AR: قائمة التسريبات الوريدية
+AR: Infusion Menu
 
 DE: oder ein Vorgespräch
 AR: أو استشارة تمهيدية
@@ -2149,7 +2149,7 @@ DE: Kur
 AR: كورس
 
 DE: Regenerationskuren
-AR: كورسات التجدّد
+AR: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
 AR: فرط الحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن: مواعيد ثابتة تخصّصونها للتعافي.
@@ -2269,7 +2269,7 @@ DE: Beratung
 AR: استشارة
 
 DE: Pflanzenwissen
-AR: معرفة النباتات
+AR: Herbal Medicine
 
 DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
 AR: فهم النباتات الطبية واستخدامها بأمان، مع Phytopraktikerin لدينا (مستشارة في طب الأعشاب). وكذلك في سن اليأس.
@@ -2302,13 +2302,13 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 AR: إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو {€} (يشمل مختبر UMI Cell Profile Plus بنحو {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-AR: مرافقة سن اليأس بمعرفة النباتات.
+AR: مرافقة سن اليأس مع Herbal Medicine.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 AR: هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.
 
 DE: Zur Beratung Pflanzenwissen
-AR: إلى استشارة معرفة النباتات
+AR: إلى استشارة Herbal Medicine
 
 DE: Sprechzimmer der Praxis UMI Stuttgart
 AR: غرفة الاستشارة في UMI Stuttgart
