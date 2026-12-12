@@ -178,10 +178,10 @@ DE: Heilpraktikerin
 FR: Heilpraktikerin (praticienne de santé non médecin, agréée par l’État)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-FR: Michaela Gusic, Responsable du centre INUSpherese®
+FR: Michaela Gusic, Responsable du centre INUSpheresis®
 
 DE: Leitung INUSpherese-Zentrum
-FR: Responsable du centre INUSpherese®
+FR: Responsable du centre INUSpheresis®
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 FR: Evelyn Gentsch, Infirmière puéricultrice diplômée d’État, Phytopraktikerin (conseillère en phytothérapie)
@@ -196,10 +196,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 FR: Direction médicale, médecin spécialiste en médecine interne
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-FR: Michaela Gusic, Responsable du centre INUSpherese®, infirmière en néphrologie
+FR: Michaela Gusic, Responsable du centre INUSpheresis®, infirmière en néphrologie
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-FR: Responsable du centre INUSpherese®, infirmière en néphrologie
+FR: Responsable du centre INUSpheresis®, infirmière en néphrologie
 
 DE: Wer Sie betreut
 FR: Qui s’occupe de vous
@@ -280,7 +280,7 @@ DE: Der nächste Schritt
 FR: L’étape suivante
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-FR: Institut de médecine environnementale de Stuttgart · Cabinet privé et centre INUSpherese® à Vaihingen
+FR: Institut de médecine environnementale de Stuttgart · Cabinet privé et centre INUSpheresis® à Vaihingen
 
 DE: Medizin, die nach Ursachen sucht.
 FR: Une médecine qui cherche les causes.
@@ -349,10 +349,10 @@ DE: Apherese in Stuttgart
 FR: Aphérèse à Stuttgart
 
 DE: INUSpherese und H.E.L.P.-Apherese
-FR: INUSpherese® et aphérèse H.E.L.P.
+FR: INUSpheresis® et aphérèse H.E.L.P.
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-FR: Lors d’une aphérèse, le plasma sanguin est filtré à l’extérieur du corps ; on parle souvent familièrement de « lavage du sang ». UMI Stuttgart propose les deux procédés. En tant que partenaire INUS certifié, nous sommes le seul prestataire de l’INUSpherese® dans la région de Stuttgart.
+FR: Lors d’une aphérèse, le plasma sanguin est filtré à l’extérieur du corps ; on parle souvent familièrement de « lavage du sang ». UMI Stuttgart propose les deux procédés. En tant que partenaire INUS certifié, nous sommes le seul prestataire de l’INUSpheresis® dans la région de Stuttgart.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 FR: Vous êtes pris(e) en charge par une équipe forte de longues années d’expérience en dialyse. Si vous le souhaitez, l’analyse de l’éluat montre ce qui a pu être filtré de votre plasma.
@@ -364,7 +364,7 @@ DE: Was kostet das?
 FR: Combien cela coûte-t-il ?
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-FR: Le circuit de l’INUSpherese® : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines. Ce qui reste dans le filtre peut, sur demande, être analysé en laboratoire sous forme d’éluat.
+FR: Le circuit de l’INUSpheresis® : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines. Ce qui reste dans le filtre peut, sur demande, être analysé en laboratoire sous forme d’éluat.
 
 DE: Sie
 FR: Vous
@@ -382,7 +382,7 @@ DE: Filter
 FR: Filtre
 
 DE: INUSpherese® TKM58
-FR: =
+FR: INUSpheresis® TKM58
 
 DE: Eluat
 FR: Éluat
@@ -1321,16 +1321,16 @@ DE: › Apherese
 FR: › Aphérèse
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-FR: Aphérèse à Stuttgart · Centre INUSpherese®
+FR: Aphérèse à Stuttgart · Centre INUSpheresis®
 
 DE: INUSpherese®-Zentrum Stuttgart
-FR: Centre INUSpherese® Stuttgart
+FR: Centre INUSpheresis® Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 FR: Filtrer le plasma sanguin, réduire les substances nocives
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-FR: Lors de l’INUSpherese®, souvent appelée familièrement « lavage du sang », votre plasma sanguin passe à l’extérieur du corps par un filtre spécial très fin, puis vous est restitué. Le filtre retient les grosses protéines, les graisses et les substances qui y sont liées. Ce qui reste dans le filtre peut être analysé en laboratoire. Nous sommes le seul prestataire de l’INUSpherese® dans la région de Stuttgart.
+FR: Lors de l’INUSpheresis®, souvent appelée familièrement « lavage du sang », votre plasma sanguin passe à l’extérieur du corps par un filtre spécial très fin, puis vous est restitué. Le filtre retient les grosses protéines, les graisses et les substances qui y sont liées. Ce qui reste dans le filtre peut être analysé en laboratoire. Nous sommes le seul prestataire de l’INUSpheresis® dans la région de Stuttgart.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 FR: Filtration de votre propre plasma, sans liquide de substitution
@@ -1354,10 +1354,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 FR: Patiente se détendant pendant une aphérèse
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-FR: Partenaire INUS certifié depuis 2023. Seul centre INUSpherese® de la région de Stuttgart, en étroite collaboration avec l’INUS Medical Center de Cham, où le procédé a été développé.
+FR: Partenaire INUS certifié depuis 2023. Seul centre INUSpheresis® de la région de Stuttgart, en étroite collaboration avec l’INUS Medical Center de Cham, où le procédé a été développé.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-FR: Salle de traitement INUSpherese® avec fauteuils inclinables
+FR: Salle de traitement INUSpheresis® avec fauteuils inclinables
 
 DE: Teil 1
 FR: Partie 1
@@ -1444,7 +1444,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 FR: Si et dans quelle mesure de telles substances jouent un rôle chez vous ne peut être évalué qu’au cas par cas. Certaines peuvent être mesurées dans le sang.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-FR: Ce que l’INUSpherese® filtre du plasma
+FR: Ce que l’INUSpheresis® filtre du plasma
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 FR: De nombreuses substances du sang ne circulent pas librement, mais sont liées à de grosses protéines et à des graisses. C’est précisément là qu’intervient le filtre. Il laisse passer les petits composants comme l’eau, les sels et la plupart des nutriments, et retient les molécules plus grosses, et avec elles une grande partie de ce qui y est lié.
@@ -1540,7 +1540,7 @@ DE: Erkennen Sie sich wieder?
 FR: Cela vous parle ?
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-FR: L’INUSpherese® n’est pas un traitement pour tout le monde et ne remplace aucune thérapie nécessaire. Elle peut toutefois être envisagée en complément. Peut-être l’un de ces points vous concerne-t-il :
+FR: L’INUSpheresis® n’est pas un traitement pour tout le monde et ne remplace aucune thérapie nécessaire. Elle peut toutefois être envisagée en complément. Peut-être l’un de ces points vous concerne-t-il :
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 FR: Vos marqueurs d’inflammation sont régulièrement légèrement élevés sans qu’une cause claire ait été trouvée ?
@@ -1564,13 +1564,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 FR: Vous avez des sensations anormales comme des fourmillements ou un engourdissement des mains et des pieds, dans lesquelles des anticorps ou des substances environnementales pourraient jouer un rôle ?
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-FR: Lors de la première consultation, nous examinons si l’INUSpherese® est envisageable pour vous.
+FR: Lors de la première consultation, nous examinons si l’INUSpheresis® est envisageable pour vous.
 
 DE: Sie müssen das nicht selbst einschätzen.
 FR: Vous n’avez pas à en juger vous-même.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-FR: Lors de la première consultation, nous examinons vos antécédents et vos résultats d’analyses et vous disons franchement si l’INUSpherese® est envisageable pour vous ou si autre chose serait plus adapté.
+FR: Lors de la première consultation, nous examinons vos antécédents et vos résultats d’analyses et vous disons franchement si l’INUSpheresis® est envisageable pour vous ou si autre chose serait plus adapté.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 FR: D’autres troubles ? N’hésitez pas à nous contacter :
@@ -1633,10 +1633,10 @@ DE: Als festes Paket:
 FR: En forfait fixe :
 
 DE: INUSpherese-Pakete
-FR: Forfaits INUSpherese®
+FR: Forfaits INUSpheresis®
 
 DE: Wann wir keine INUSpherese® machen
-FR: Quand nous ne pratiquons pas l’INUSpherese®
+FR: Quand nous ne pratiquons pas l’INUSpheresis®
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 FR: Avant chaque traitement, notre médecin vérifie que rien ne s’y oppose. Par exemple :
@@ -1660,7 +1660,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 FR: Merci d’apporter une liste de vos médicaments. Certains, par exemple les inhibiteurs de l’ECA contre l’hypertension, doivent être vérifiés au préalable.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-FR: INUSpherese®, H.E.L.P. et autres procédés
+FR: INUSpheresis®, H.E.L.P. et autres procédés
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 FR: L’aphérèse est le terme générique désignant les procédés dans lesquels le sang est traité à l’extérieur du corps puis restitué. Ils se distinguent par ce qu’ils filtrent du sang. Nous déterminons lors d’une consultation lequel est envisageable pour vous.
@@ -1675,7 +1675,7 @@ DE: Bei UMI
 FR: Chez UMI
 
 DE: INUSpherese®
-FR: =
+FR: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 FR: La double filtration du plasma retient les substances liées aux protéines et aux graisses, comme les PFAS et les métaux lourds
@@ -1720,13 +1720,13 @@ DE: Unser Team und Ihre Sicherheit
 FR: Notre équipe et votre sécurité
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-FR: Votre INUSpherese® est encadrée par notre médecin
+FR: Votre INUSpheresis® est encadrée par notre médecin
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 FR: , médecin spécialiste en médecine interne, avec deux infirmières diplômées d’État.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-FR: dirige notre centre INUSpherese® et possède plus de 25 ans d’expérience en dialyse, en dernier lieu comme responsable du service de dialyse du Klinikum Stuttgart.
+FR: dirige notre centre INUSpheresis® et possède plus de 25 ans d’expérience en dialyse, en dernier lieu comme responsable du service de dialyse du Klinikum Stuttgart.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 FR: est infirmière puéricultrice diplômée d’État et possède de longues années d’expérience en dialyse pédiatrique au CHU de Tübingen.
@@ -1741,7 +1741,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 FR: Mercredi 13 janvier 2027, 17 h
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-FR: Faites notre connaissance : nous expliquons le fonctionnement de l’INUSpherese®, ce qui est mesuré en laboratoire et à qui elle pourrait convenir. Environ 45 minutes d’exposé, puis 30 minutes pour vos questions. La soirée se déroule en allemand.
+FR: Faites notre connaissance : nous expliquons le fonctionnement de l’INUSpheresis®, ce qui est mesuré en laboratoire et à qui elle pourrait convenir. Environ 45 minutes d’exposé, puis 30 minutes pour vos questions. La soirée se déroule en allemand.
 
 DE: Zum Info-Abend anmelden
 FR: S’inscrire à la soirée d’information
@@ -1759,31 +1759,31 @@ DE: Was ist Umweltmedizin?
 FR: Qu’est-ce que la médecine environnementale ?
 
 DE: So funktioniert die INUSpherese®
-FR: Comment fonctionne l’INUSpherese®
+FR: Comment fonctionne l’INUSpheresis®
 
 DE: Was ergänzend möglich ist
 FR: Quelles autres possibilités existent
 
 DE: Pakete zur INUSpherese
-FR: Forfaits INUSpherese®
+FR: Forfaits INUSpheresis®
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 FR: Les forfaits sont progressifs. Chaque prix couvre l’ensemble du forfait.
 
 DE: INUSpherese ++
-FR: =
+FR: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-FR: Tout ce que comprend INUSpherese +, plus une deuxième série après six semaines.
+FR: Tout ce que comprend INUSpheresis +, plus une deuxième série après six semaines.
 
 DE: INUSpherese +
-FR: =
+FR: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-FR: Tout ce que comprend INUSpherese, plus une séance d’hyperthermie corps entier.
+FR: Tout ce que comprend INUSpheresis, plus une séance d’hyperthermie corps entier.
 
 DE: INUSpherese
-FR: =
+FR: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 FR: Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.
@@ -1792,7 +1792,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 FR: Consultation d’information préalable ({€}, comprise dans le prix du forfait)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-FR: 2 traitements INUSpherese® en 3 à 4 jours
+FR: 2 traitements INUSpheresis® en 3 à 4 jours
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 FR: 2 perfusions d’accompagnement avec vitamine C, glutathion et complexe de vitamines B, une par traitement (comprises dans le prix)
@@ -1813,16 +1813,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 FR: 1 séance supplémentaire d’hyperthermie corps entier (2 au total)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-FR: Après 6 semaines : 1 séance supplémentaire d’INUSpherese®, 1 perfusion d’accompagnement et 1 séance d’hyperthermie corps entier
+FR: Après 6 semaines : 1 séance supplémentaire d’INUSpheresis®, 1 perfusion d’accompagnement et 1 séance d’hyperthermie corps entier
 
 DE: Ist das eine Dialyse?
 FR: Est-ce une dialyse ?
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-FR: Non. La dialyse remplace la fonction rénale et filtre les petites substances du sang total. L’INUSpherese® filtre de manière sélective les grosses molécules du plasma.
+FR: Non. La dialyse remplace la fonction rénale et filtre les petites substances du sang total. L’INUSpheresis® filtre de manière sélective les grosses molécules du plasma.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-FR: L’INUSpherese® est-elle un « lavage du sang » ?
+FR: L’INUSpheresis® est-elle un « lavage du sang » ?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 FR: On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration.
@@ -1846,7 +1846,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 FR: Cela dépend de vos valeurs et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos valeurs et de l’évolution.
 
 DE: Was kostet die INUSpherese®?
-FR: Combien coûte l’INUSpherese® ?
+FR: Combien coûte l’INUSpheresis® ?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 FR: Coûts prévisionnels : consultation d’information {€}, deux traitements en 3 à 4 jours {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
@@ -1855,7 +1855,7 @@ DE: Zahlt das meine Krankenkasse?
 FR: Mon assurance maladie prend-elle en charge les frais ?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-FR: En règle générale, non : dans notre cabinet, l’INUSpherese® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.
+FR: En règle générale, non : dans notre cabinet, l’INUSpheresis® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 FR: Puis-je réserver une seule séance ?
@@ -1870,7 +1870,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 FR: Pas nécessairement. Si vous venez de loin, nous pouvons vous recommander des hébergements à proximité.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-FR: Nous décidons ensemble si l’INUSpherese® vous convient,
+FR: Nous décidons ensemble si l’INUSpheresis® vous convient,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 FR: après une consultation médicale et au regard de vos valeurs.
@@ -2005,10 +2005,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 FR: 3 séances d’aphérèse H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
-FR: Quelle est la différence avec l’INUSpherese® ?
+FR: Quelle est la différence avec l’INUSpheresis® ?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-FR: Les deux procédés traitent le plasma sanguin à l’extérieur du corps. L’INUSpherese® filtre selon la taille des molécules. Dans l’aphérèse H.E.L.P., certains composants sont précipités avec de l’héparine et un tampon acide, puis filtrés. Elle filtre principalement les lipides sanguins et les protéines de la coagulation comme le fibrinogène, qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).
+FR: Les deux procédés traitent le plasma sanguin à l’extérieur du corps. L’INUSpheresis® filtre selon la taille des molécules. Dans l’aphérèse H.E.L.P., certains composants sont précipités avec de l’héparine et un tampon acide, puis filtrés. Elle filtre principalement les lipides sanguins et les protéines de la coagulation comme le fibrinogène, qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 FR: Que signifie « en dehors de l’indication autorisée » (hors AMM) ?
@@ -2263,7 +2263,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 FR: Perfusion Mito Plus (formule mitochondries avec spermidine)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-FR: INUSpherese® avec perfusion d’accompagnement (vitamine C, glutathion, complexe B)
+FR: INUSpheresis® avec perfusion d’accompagnement (vitamine C, glutathion, complexe B)
 
 DE: Beratung
 FR: Conseil

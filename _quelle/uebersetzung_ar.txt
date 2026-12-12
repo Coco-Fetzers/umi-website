@@ -178,10 +178,10 @@ DE: Heilpraktikerin
 AR: Heilpraktikerin (ممارِسة صحية غير طبيبة، مرخّصة من الدولة)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-AR: Michaela Gusic، رئيسة مركز INUSpherese®
+AR: Michaela Gusic، رئيسة مركز INUSpheresis®
 
 DE: Leitung INUSpherese-Zentrum
-AR: رئيسة مركز INUSpherese®
+AR: رئيسة مركز INUSpheresis®
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 AR: Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)
@@ -196,10 +196,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 AR: المديرة الطبية، طبيبة الطب الباطني
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-AR: Michaela Gusic، رئيسة مركز INUSpherese®، ممرضة أمراض الكلى
+AR: Michaela Gusic، رئيسة مركز INUSpheresis®، ممرضة أمراض الكلى
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-AR: رئيسة مركز INUSpherese®، ممرضة أمراض الكلى
+AR: رئيسة مركز INUSpheresis®، ممرضة أمراض الكلى
 
 DE: Wer Sie betreut
 AR: من يعتني بكم
@@ -280,7 +280,7 @@ DE: Der nächste Schritt
 AR: الخطوة التالية
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-AR: معهد الطب البيئي في شتوتغارت · عيادة خاصة ومركز INUSpherese® في فايهنغن
+AR: معهد الطب البيئي في شتوتغارت · عيادة خاصة ومركز INUSpheresis® في فايهنغن
 
 DE: Medizin, die nach Ursachen sucht.
 AR: طبّ يبحث عن الأسباب.
@@ -349,10 +349,10 @@ DE: Apherese in Stuttgart
 AR: الفصادة في شتوتغارت
 
 DE: INUSpherese und H.E.L.P.-Apherese
-AR: INUSpherese® وفصادة H.E.L.P.
+AR: INUSpheresis® وفصادة H.E.L.P.
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-AR: في الفصادة تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpherese® في منطقة شتوتغارت.
+AR: في الفصادة تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 AR: يعتني بكم فريق ذو خبرة طويلة في غسيل الكلى. وإن رغبتم، يُظهر تحليل الإيلوات ما أمكن ترشيحه من البلازما لديكم.
@@ -364,7 +364,7 @@ DE: Was kostet das?
 AR: كم يكلّف ذلك؟
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-AR: دورة INUSpherese®: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم. ما يبقى في المرشّح يمكن عند الطلب فحصه في المختبر بوصفه إيلوات.
+AR: دورة INUSpheresis®: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم. ما يبقى في المرشّح يمكن عند الطلب فحصه في المختبر بوصفه إيلوات.
 
 DE: Sie
 AR: أنتم
@@ -382,7 +382,7 @@ DE: Filter
 AR: المرشّح
 
 DE: INUSpherese® TKM58
-AR: =
+AR: INUSpheresis® TKM58
 
 DE: Eluat
 AR: الإيلوات
@@ -1321,16 +1321,16 @@ DE: › Apherese
 AR: › الفصادة
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-AR: الفصادة في شتوتغارت · مركز INUSpherese®
+AR: الفصادة في شتوتغارت · مركز INUSpheresis®
 
 DE: INUSpherese®-Zentrum Stuttgart
-AR: مركز INUSpherese® في شتوتغارت
+AR: مركز INUSpheresis® في شتوتغارت
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 AR: ترشيح بلازما الدم وتقليل المواد الضارة
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-AR: في INUSpherese®، التي تُسمّى في اللغة الدارجة غالبًا «غسيل الدم»، تُمرَّر بلازما دمكم خارج الجسم عبر مرشّح خاص دقيق ثم تُعاد إليكم. يحتجز المرشّح البروتينات الكبيرة والدهون والمواد المرتبطة بها. ويمكن فحص ما يبقى في المرشّح في المختبر. نحن المزوّد الوحيد لـ INUSpherese® في منطقة شتوتغارت.
+AR: في INUSpheresis®، التي تُسمّى في اللغة الدارجة غالبًا «غسيل الدم»، تُمرَّر بلازما دمكم خارج الجسم عبر مرشّح خاص دقيق ثم تُعاد إليكم. يحتجز المرشّح البروتينات الكبيرة والدهون والمواد المرتبطة بها. ويمكن فحص ما يبقى في المرشّح في المختبر. نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 AR: ترشيح البلازما الخاصة بكم، دون سائل تعويضي
@@ -1354,10 +1354,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 AR: مريضة تسترخي أثناء علاج بالفصادة
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-AR: شريك معتمد لـ INUS منذ 2023. المركز الوحيد لـ INUSpherese® في منطقة شتوتغارت، بتعاون وثيق مع INUS Medical Center في مدينة كام، حيث طُوِّر الإجراء.
+AR: شريك معتمد لـ INUS منذ 2023. المركز الوحيد لـ INUSpheresis® في منطقة شتوتغارت، بتعاون وثيق مع INUS Medical Center في مدينة كام، حيث طُوِّر الإجراء.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-AR: غرفة علاج INUSpherese® مع مقاعد قابلة للإمالة
+AR: غرفة علاج INUSpheresis® مع مقاعد قابلة للإمالة
 
 DE: Teil 1
 AR: الجزء 1
@@ -1444,7 +1444,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 AR: لا يمكن تقييم ما إذا كانت هذه المواد تؤدي دورًا لديكم وإلى أي حد إلا بشكل فردي. ويمكن قياس بعضها في الدم.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-AR: ما الذي ترشّحه INUSpherese® من البلازما
+AR: ما الذي ترشّحه INUSpheresis® من البلازما
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 AR: كثير من المواد في الدم لا تسبح حرّة، بل ترتبط بالبروتينات الكبيرة والدهون. وهنا تحديدًا يعمل المرشّح. فهو يسمح بمرور المكوّنات الصغيرة مثل الماء والأملاح ومعظم العناصر الغذائية، ويحتجز الجزيئات الأكبر، ومعها جزءًا كبيرًا مما يرتبط بها.
@@ -1540,7 +1540,7 @@ DE: Erkennen Sie sich wieder?
 AR: هل يبدو لكم هذا مألوفًا؟
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-AR: INUSpherese® ليست علاجًا للجميع، ولا تحلّ محلّ أي علاج ضروري. لكن يمكن النظر فيها كعلاج مكمّل. ربما تنطبق عليكم إحدى هذه النقاط:
+AR: INUSpheresis® ليست علاجًا للجميع، ولا تحلّ محلّ أي علاج ضروري. لكن يمكن النظر فيها كعلاج مكمّل. ربما تنطبق عليكم إحدى هذه النقاط:
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 AR: مؤشرات الالتهاب لديكم مرتفعة قليلًا مرارًا دون العثور على سبب واضح؟
@@ -1564,13 +1564,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 AR: لديكم اضطرابات في الإحساس مثل الوخز أو التنميل في اليدين والقدمين، قد تؤدي فيها الأجسام المضادة أو المواد البيئية دورًا؟
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-AR: نوضّح في الاستشارة الأولى ما إذا كانت INUSpherese® خيارًا مناسبًا لكم.
+AR: نوضّح في الاستشارة الأولى ما إذا كانت INUSpheresis® خيارًا مناسبًا لكم.
 
 DE: Sie müssen das nicht selbst einschätzen.
 AR: لا يتعيّن عليكم الحكم على ذلك بأنفسكم.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-AR: في الاستشارة الأولى ننظر في تاريخكم المرضي ونتائج تحاليلكم، ونخبركم بصراحة ما إذا كانت INUSpherese® خيارًا لكم أو ما إذا كان شيء آخر أنسب.
+AR: في الاستشارة الأولى ننظر في تاريخكم المرضي ونتائج تحاليلكم، ونخبركم بصراحة ما إذا كانت INUSpheresis® خيارًا لكم أو ما إذا كان شيء آخر أنسب.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 AR: شكاوى أخرى؟ تواصلوا معنا على أي حال:
@@ -1633,10 +1633,10 @@ DE: Als festes Paket:
 AR: كباقة ثابتة:
 
 DE: INUSpherese-Pakete
-AR: باقات INUSpherese®
+AR: باقات INUSpheresis®
 
 DE: Wann wir keine INUSpherese® machen
-AR: متى لا نُجري INUSpherese®
+AR: متى لا نُجري INUSpheresis®
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 AR: قبل كل علاج تتحقق طبيبتنا من عدم وجود ما يمنع ذلك. على سبيل المثال:
@@ -1660,7 +1660,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 AR: يُرجى إحضار قائمة بأدويتكم. بعضها، مثل مثبطات الإنزيم المحوّل للأنجيوتنسين لعلاج ارتفاع ضغط الدم، يجب التحقق منه مسبقًا.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-AR: INUSpherese® وH.E.L.P. وإجراءات أخرى
+AR: INUSpheresis® وH.E.L.P. وإجراءات أخرى
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 AR: الفصادة مصطلح جامع للإجراءات التي يُعالَج فيها الدم خارج الجسم ثم يُعاد إليه. وتختلف بحسب ما ترشّحه من الدم. نوضّح في استشارة أيّها خيار مناسب لكم.
@@ -1675,7 +1675,7 @@ DE: Bei UMI
 AR: لدى UMI
 
 DE: INUSpherese®
-AR: =
+AR: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 AR: الترشيح المزدوج للبلازما يحتجز المواد المرتبطة بالبروتينات والدهون، مثل PFAS والمعادن الثقيلة
@@ -1720,13 +1720,13 @@ DE: Unser Team und Ihre Sicherheit
 AR: فريقنا وسلامتكم
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-AR: تشرف على علاج INUSpherese® لديكم طبيبتنا
+AR: تشرف على علاج INUSpheresis® لديكم طبيبتنا
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 AR: ، طبيبة الطب الباطني، مع ممرضتين مُجازتين.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-AR: تدير مركز INUSpherese® لدينا، ولديها أكثر من 25 عامًا من الخبرة في غسيل الكلى، وآخرها رئيسة لوحدة غسيل الكلى في Klinikum Stuttgart.
+AR: تدير مركز INUSpheresis® لدينا، ولديها أكثر من 25 عامًا من الخبرة في غسيل الكلى، وآخرها رئيسة لوحدة غسيل الكلى في Klinikum Stuttgart.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 AR: ممرضة أطفال مُجازة ذات خبرة طويلة في غسيل الكلى للأطفال في المستشفى الجامعي في توبنغن.
@@ -1741,7 +1741,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 AR: الأربعاء 13 يناير 2027، الساعة 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-AR: تعرّفوا علينا: نشرح كيف تعمل INUSpherese® وما الذي يُقاس في المختبر ولمن قد تكون مناسبة. نحو 45 دقيقة من العرض، ثم 30 دقيقة لأسئلتكم. تُعقد الأمسية باللغة الألمانية.
+AR: تعرّفوا علينا: نشرح كيف تعمل INUSpheresis® وما الذي يُقاس في المختبر ولمن قد تكون مناسبة. نحو 45 دقيقة من العرض، ثم 30 دقيقة لأسئلتكم. تُعقد الأمسية باللغة الألمانية.
 
 DE: Zum Info-Abend anmelden
 AR: التسجيل في الأمسية الإعلامية
@@ -1759,31 +1759,31 @@ DE: Was ist Umweltmedizin?
 AR: ما هو الطب البيئي؟
 
 DE: So funktioniert die INUSpherese®
-AR: كيف تعمل INUSpherese®
+AR: كيف تعمل INUSpheresis®
 
 DE: Was ergänzend möglich ist
 AR: ما الذي يمكن فعله أيضًا
 
 DE: Pakete zur INUSpherese
-AR: باقات INUSpherese®
+AR: باقات INUSpheresis®
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 AR: الباقات متدرّجة، وكل سعر يشمل الباقة بأكملها.
 
 DE: INUSpherese ++
-AR: =
+AR: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-AR: كل ما في INUSpherese +، إضافةً إلى جولة ثانية بعد ستة أسابيع.
+AR: كل ما في INUSpheresis +، إضافةً إلى جولة ثانية بعد ستة أسابيع.
 
 DE: INUSpherese +
-AR: =
+AR: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-AR: كل ما في INUSpherese، إضافةً إلى جلسة فرط حرارة لكامل الجسم.
+AR: كل ما في INUSpheresis، إضافةً إلى جلسة فرط حرارة لكامل الجسم.
 
 DE: INUSpherese
-AR: =
+AR: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 AR: نقطة البداية: علاجان خلال 3 إلى 4 أيام مع تشخيص مرافق.
@@ -1792,7 +1792,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 AR: استشارة توعية مسبقة ({€}، مشمولة في سعر الباقة)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-AR: علاجان بـ INUSpherese® خلال 3 إلى 4 أيام
+AR: علاجان بـ INUSpheresis® خلال 3 إلى 4 أيام
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 AR: تسريبان وريديان مرافقان بفيتامين C والغلوتاثيون ومركّب فيتامين B، واحد لكل علاج (مشمولان في السعر)
@@ -1813,16 +1813,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 AR: جلسة إضافية لفرط الحرارة لكامل الجسم (2 إجمالًا)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-AR: بعد 6 أسابيع: جلسة INUSpherese® إضافية وتسريب وريدي مرافق وجلسة فرط حرارة لكامل الجسم
+AR: بعد 6 أسابيع: جلسة INUSpheresis® إضافية وتسريب وريدي مرافق وجلسة فرط حرارة لكامل الجسم
 
 DE: Ist das eine Dialyse?
 AR: هل هذا غسيل كلى؟
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-AR: لا. غسيل الكلى يحلّ محلّ وظيفة الكلى ويرشّح المواد الصغيرة من الدم الكامل. أما INUSpherese® فترشّح الجزيئات الكبيرة من البلازما بشكل انتقائي.
+AR: لا. غسيل الكلى يحلّ محلّ وظيفة الكلى ويرشّح المواد الصغيرة من الدم الكامل. أما INUSpheresis® فترشّح الجزيئات الكبيرة من البلازما بشكل انتقائي.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-AR: هل INUSpherese® «غسيل للدم»؟
+AR: هل INUSpheresis® «غسيل للدم»؟
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 AR: كثيرًا ما تُسمّى كذلك في اللغة الدارجة. لكن بدقة لا يُغسل الدم الكامل: تُفصل البلازما عن خلايا الدم، وتُمرَّر عبر مرشّح خاص دقيق، ثم تُعاد مع خلايا الدم. والمصطلح العلمي للإجراء هو الفصادة بالترشيح المزدوج.
@@ -1846,7 +1846,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 AR: يتوقف ذلك على قيمكم وأهدافكم. نبدأ عادةً بعلاجين بفاصل يومين إلى ثلاثة أيام. ويُقرَّر ما إذا كانت علاجات إضافية مفيدة بناءً على قيمكم ومسار التطور.
 
 DE: Was kostet die INUSpherese®?
-AR: كم تكلّف INUSpherese®؟
+AR: كم تكلّف INUSpheresis®؟
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 AR: التكاليف المتوقعة: استشارة التوعية {€}، وعلاجان خلال 3 إلى 4 أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
@@ -1855,7 +1855,7 @@ DE: Zahlt das meine Krankenkasse?
 AR: هل يدفع تأميني الصحي التكاليف؟
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-AR: كقاعدة عامة لا: في عيادتنا تُعدّ INUSpherese® خدمة يدفعها المريض بنفسه. وبحسب العقد والسبب، تعوّض شركات التأمين الخاص والـ Beihilfe جزءًا من التكاليف في حالات فردية. نقدّم لكم المشورة ونجهّز الوثائق لطلبكم.
+AR: كقاعدة عامة لا: في عيادتنا تُعدّ INUSpheresis® خدمة يدفعها المريض بنفسه. وبحسب العقد والسبب، تعوّض شركات التأمين الخاص والـ Beihilfe جزءًا من التكاليف في حالات فردية. نقدّم لكم المشورة ونجهّز الوثائق لطلبكم.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 AR: هل يمكنني حجز جلسة واحدة فقط؟
@@ -1870,7 +1870,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 AR: ليس بالضرورة. إذا كنتم قادمين من مكان بعيد، يمكننا أن نوصي بأماكن إقامة قريبة.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-AR: نقرّر معًا ما إذا كانت INUSpherese® مناسبة لكم،
+AR: نقرّر معًا ما إذا كانت INUSpheresis® مناسبة لكم،
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 AR: بعد استشارة طبية ومع مراعاة قيمكم.
@@ -2005,10 +2005,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 AR: 3 جلسات فصادة H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
-AR: ما الفرق عن INUSpherese®؟
+AR: ما الفرق عن INUSpheresis®؟
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-AR: يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpherese® بحسب حجم الجزيئات. أما في فصادة H.E.L.P. فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
+AR: يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpheresis® بحسب حجم الجزيئات. أما في فصادة H.E.L.P. فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 AR: ماذا يعني «خارج دواعي الاستعمال المعتمدة» (off-label)؟
@@ -2263,7 +2263,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 AR: تسريب Mito Plus (تركيبة للميتوكوندريا مع السبيرميدين)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-AR: INUSpherese® مع تسريب وريدي مرافق (فيتامين C، الغلوتاثيون، مركّب B)
+AR: INUSpheresis® مع تسريب وريدي مرافق (فيتامين C، الغلوتاثيون، مركّب B)
 
 DE: Beratung
 AR: استشارة

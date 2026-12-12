@@ -6,10 +6,10 @@ Ansprache: vous.
 import sprache_basis as B
 
 TITEL = {
-    "": ("UMI Stuttgart · Médecine environnementale et centre INUSpherese®",
-         "Cabinet privé à Stuttgart-Vaihingen : diagnostic approfondi, médecine environnementale, INUSpherese® et aphérèse H.E.L.P., longévité avec suivi médical."),
-    "inuspherese-zentrum-stuttgart": ("Centre INUSpherese® Stuttgart : filtration du plasma sanguin (aphérèse) · UMI",
-         "INUSpherese® à Stuttgart : votre plasma sanguin est filtré à l’extérieur du corps puis restitué. Seul prestataire INUSpherese® de la région de Stuttgart. Déroulement, équipe et prix."),
+    "": ("UMI Stuttgart · Médecine environnementale et centre INUSpheresis®",
+         "Cabinet privé à Stuttgart-Vaihingen : diagnostic approfondi, médecine environnementale, INUSpheresis® et aphérèse H.E.L.P., longévité avec suivi médical."),
+    "inuspherese-zentrum-stuttgart": ("Centre INUSpheresis® Stuttgart : filtration du plasma sanguin (aphérèse) · UMI",
+         "INUSpheresis® à Stuttgart : votre plasma sanguin est filtré à l’extérieur du corps puis restitué. Seul prestataire INUSpheresis® de la région de Stuttgart. Déroulement, équipe et prix."),
     "medizin/help-apherese": ("Aphérèse H.E.L.P. à Stuttgart · UMI Médecine",
          "Aphérèse H.E.L.P. chez UMI Stuttgart : usage hors AMM uniquement après évaluation médicale. Fonctionnement, déroulement et coûts prévisionnels."),
     "longevity": ("Longévité à Stuttgart avec suivi médical · UMI Longevity",
@@ -32,7 +32,7 @@ TITEL = {
 UI = dict(
     skip="Aller au contenu", sprache="Langue", home="Accueil", preview="Aperçu du nouveau site · non public",
     brand_aria="UMI Stuttgart, page d’accueil", medicine="Médecine", medicine_lang="Médecine", menu="Menu",
-    menu_aria="Menu principal", nav_inus="INUSpherese®", nav_help="Aphérèse H.E.L.P.", nav_longevity="Longévité",
+    menu_aria="Menu principal", nav_inus="INUSpheresis®", nav_help="Aphérèse H.E.L.P.", nav_longevity="Longévité",
     nav_checkups="Bilans de santé", nav_vouchers="Bons cadeaux", your_visit="Votre visite",
     contact="Rendez-vous et contact", book="Prendre rendez-vous", call="Appeler", phone="Téléphone", email="E-mail",
     institut="UMI Stuttgart – Institut de médecine environnementale", land="Allemagne",

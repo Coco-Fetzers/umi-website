@@ -178,10 +178,10 @@ DE: Heilpraktikerin
 TR: Heilpraktikerin (devlet onaylı, hekim olmayan sağlık uygulayıcısı)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-TR: Michaela Gusic, INUSpherese® Merkezi Sorumlusu
+TR: Michaela Gusic, INUSpheresis® Merkezi Sorumlusu
 
 DE: Leitung INUSpherese-Zentrum
-TR: INUSpherese® Merkezi Sorumlusu
+TR: INUSpheresis® Merkezi Sorumlusu
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 TR: Evelyn Gentsch, Diplomalı Çocuk Hemşiresi, Phytopraktikerin (bitkisel danışman)
@@ -196,10 +196,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 TR: Tıbbi Direktör, İç Hastalıkları Hekimi
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-TR: Michaela Gusic, INUSpherese® Merkezi Sorumlusu, Nefroloji Hemşiresi
+TR: Michaela Gusic, INUSpheresis® Merkezi Sorumlusu, Nefroloji Hemşiresi
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-TR: INUSpherese® Merkezi Sorumlusu, Nefroloji Hemşiresi
+TR: INUSpheresis® Merkezi Sorumlusu, Nefroloji Hemşiresi
 
 DE: Wer Sie betreut
 TR: Sizinle kim ilgilenir
@@ -280,7 +280,7 @@ DE: Der nächste Schritt
 TR: Bir sonraki adım
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-TR: Stuttgart Çevre Hekimliği Enstitüsü · Vaihingen’de özel muayenehane ve INUSpherese® merkezi
+TR: Stuttgart Çevre Hekimliği Enstitüsü · Vaihingen’de özel muayenehane ve INUSpheresis® merkezi
 
 DE: Medizin, die nach Ursachen sucht.
 TR: Nedenleri arayan tıp.
@@ -349,10 +349,10 @@ DE: Apherese in Stuttgart
 TR: Stuttgart’ta aferez
 
 DE: INUSpherese und H.E.L.P.-Apherese
-TR: INUSpherese® ve H.E.L.P. aferezi
+TR: INUSpheresis® ve H.E.L.P. aferezi
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-TR: Aferezde kan plazması vücut dışında filtrelenir; halk arasında sıklıkla “kan yıkama” denir. UMI Stuttgart her iki yöntemi de sunar. Sertifikalı INUS ortağı olarak Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.
+TR: Aferezde kan plazması vücut dışında filtrelenir; halk arasında sıklıkla “kan yıkama” denir. UMI Stuttgart her iki yöntemi de sunar. Sertifikalı INUS ortağı olarak Stuttgart bölgesinde INUSpheresis®’in tek sağlayıcısıyız.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 TR: Uzun yıllık diyaliz deneyimine sahip bir ekip sizinle ilgilenir. İsterseniz eluat analizi, plazmanızdan nelerin filtrelenebildiğini gösterir.
@@ -364,7 +364,7 @@ DE: Was kostet das?
 TR: Ücreti ne kadar?
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-TR: INUSpherese® döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir. Filtrede kalanlar istek üzerine eluat olarak laboratuvarda incelenebilir.
+TR: INUSpheresis® döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir. Filtrede kalanlar istek üzerine eluat olarak laboratuvarda incelenebilir.
 
 DE: Sie
 TR: Siz
@@ -382,7 +382,7 @@ DE: Filter
 TR: Filtre
 
 DE: INUSpherese® TKM58
-TR: =
+TR: INUSpheresis® TKM58
 
 DE: Eluat
 TR: Eluat
@@ -1321,16 +1321,16 @@ DE: › Apherese
 TR: › Aferez
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-TR: Stuttgart’ta aferez · INUSpherese® merkezi
+TR: Stuttgart’ta aferez · INUSpheresis® merkezi
 
 DE: INUSpherese®-Zentrum Stuttgart
-TR: INUSpherese® Merkezi Stuttgart
+TR: INUSpheresis® Merkezi Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 TR: Kan plazmasını filtrelemek, zararlı maddeleri azaltmak
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-TR: Halk arasında sıklıkla “kan yıkama” denen INUSpherese®’de kan plazmanız vücut dışında ince bir özel filtreden geçirilir ve ardından geri verilir. Filtre büyük proteinleri, yağları ve bunlara bağlı maddeleri tutar. Filtrede kalanlar laboratuvarda incelenebilir. Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.
+TR: Halk arasında sıklıkla “kan yıkama” denen INUSpheresis®’de kan plazmanız vücut dışında ince bir özel filtreden geçirilir ve ardından geri verilir. Filtre büyük proteinleri, yağları ve bunlara bağlı maddeleri tutar. Filtrede kalanlar laboratuvarda incelenebilir. Stuttgart bölgesinde INUSpheresis®’in tek sağlayıcısıyız.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 TR: Kendi plazmanızın filtrelenmesi, yerine koyma sıvısı yok
@@ -1354,10 +1354,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 TR: Aferez tedavisi sırasında dinlenen hasta
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-TR: 2023’ten beri sertifikalı INUS ortağı. Stuttgart bölgesindeki tek INUSpherese® merkezi; yöntemin geliştirildiği Cham’daki INUS Medical Center ile yakın iş birliği içinde.
+TR: 2023’ten beri sertifikalı INUS ortağı. Stuttgart bölgesindeki tek INUSpheresis® merkezi; yöntemin geliştirildiği Cham’daki INUS Medical Center ile yakın iş birliği içinde.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-TR: Yatar koltuklu INUSpherese® tedavi odası
+TR: Yatar koltuklu INUSpheresis® tedavi odası
 
 DE: Teil 1
 TR: Bölüm 1
@@ -1444,7 +1444,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 TR: Bu tür maddelerin sizde rol oynayıp oynamadığı ve ne ölçüde oynadığı ancak bireysel olarak değerlendirilebilir. Bazıları kanda ölçülebilir.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-TR: INUSpherese® plazmadan neleri filtreler
+TR: INUSpheresis® plazmadan neleri filtreler
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 TR: Kandaki pek çok madde serbest dolaşmaz, büyük proteinlere ve yağlara bağlıdır. Filtre tam da burada devreye girer. Su, tuzlar ve besinlerin çoğu gibi küçük bileşenleri geçirir; daha büyük molekülleri ve onlarla birlikte bunlara bağlı olanların büyük kısmını tutar.
@@ -1540,7 +1540,7 @@ DE: Erkennen Sie sich wieder?
 TR: Bu size tanıdık geliyor mu?
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-TR: INUSpherese® herkese uygun bir tedavi değildir ve gerekli hiçbir tedavinin yerini tutmaz. Ancak tamamlayıcı olarak düşünülebilir. Belki şu noktalardan biri size uyuyordur:
+TR: INUSpheresis® herkese uygun bir tedavi değildir ve gerekli hiçbir tedavinin yerini tutmaz. Ancak tamamlayıcı olarak düşünülebilir. Belki şu noktalardan biri size uyuyordur:
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 TR: İltihap değerleriniz, belirgin bir neden bulunmadan tekrar tekrar hafif yüksek mi çıkıyor?
@@ -1564,13 +1564,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 TR: Ellerinizde ve ayaklarınızda karıncalanma veya uyuşma gibi, antikorların ya da çevresel maddelerin rol oynayabileceği his bozuklukları mı yaşıyorsunuz?
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-TR: INUSpherese®’in sizin için bir seçenek olup olmadığını ilk görüşmede netleştiririz.
+TR: INUSpheresis®’in sizin için bir seçenek olup olmadığını ilk görüşmede netleştiririz.
 
 DE: Sie müssen das nicht selbst einschätzen.
 TR: Bunu kendiniz değerlendirmek zorunda değilsiniz.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-TR: İlk görüşmede tıbbi geçmişinize ve laboratuvar değerlerinize bakar ve INUSpherese®’in sizin için bir seçenek olup olmadığını ya da başka bir şeyin daha uygun olup olmayacağını açıkça söyleriz.
+TR: İlk görüşmede tıbbi geçmişinize ve laboratuvar değerlerinize bakar ve INUSpheresis®’in sizin için bir seçenek olup olmadığını ya da başka bir şeyin daha uygun olup olmayacağını açıkça söyleriz.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 TR: Başka şikâyetleriniz mi var? Yine de bize ulaşın:
@@ -1633,10 +1633,10 @@ DE: Als festes Paket:
 TR: Sabit paket olarak:
 
 DE: INUSpherese-Pakete
-TR: INUSpherese® paketleri
+TR: INUSpheresis® paketleri
 
 DE: Wann wir keine INUSpherese® machen
-TR: INUSpherese®’i ne zaman uygulamayız
+TR: INUSpheresis®’i ne zaman uygulamayız
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 TR: Hekimimiz her tedaviden önce engel bir durum olup olmadığını kontrol eder. Örneğin:
@@ -1660,7 +1660,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 TR: Lütfen ilaçlarınızın bir listesini getirin. Bazılarının, örneğin yüksek tansiyon için ACE inhibitörlerinin, önceden kontrol edilmesi gerekir.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-TR: INUSpherese®, H.E.L.P. ve diğer yöntemler
+TR: INUSpheresis®, H.E.L.P. ve diğer yöntemler
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 TR: Aferez, kanın vücut dışında işlenip geri verildiği yöntemlerin genel adıdır. Kandan neyi filtrelediklerine göre farklılık gösterirler. Hangisinin sizin için bir seçenek olduğunu bir görüşmede netleştiririz.
@@ -1675,7 +1675,7 @@ DE: Bei UMI
 TR: UMI’de
 
 DE: INUSpherese®
-TR: =
+TR: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 TR: Plazmanın çift filtrasyonu, PFAS ve ağır metaller gibi protein ve yağa bağlı maddeleri tutar
@@ -1720,13 +1720,13 @@ DE: Unser Team und Ihre Sicherheit
 TR: Ekibimiz ve güvenliğiniz
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-TR: INUSpherese® tedavinizi hekimimiz
+TR: INUSpheresis® tedavinizi hekimimiz
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 TR: , iç hastalıkları hekimi, iki diplomalı hemşireyle birlikte yürütür.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-TR: INUSpherese® merkezimizi yönetiyor ve en son Klinikum Stuttgart’ta diyaliz ünitesi sorumlusu olarak olmak üzere 25 yılı aşkın diyaliz deneyimine sahip.
+TR: INUSpheresis® merkezimizi yönetiyor ve en son Klinikum Stuttgart’ta diyaliz ünitesi sorumlusu olarak olmak üzere 25 yılı aşkın diyaliz deneyimine sahip.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 TR: diplomalı çocuk hemşiresidir ve Tübingen Üniversite Hastanesi’nde çocuk diyalizinde uzun yıllık deneyime sahiptir.
@@ -1741,7 +1741,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 TR: Çarşamba, 13 Ocak 2027, saat 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-TR: Bizi tanıyın: INUSpherese®’in nasıl çalıştığını, laboratuvarda neyin ölçüldüğünü ve kimler için uygun olabileceğini anlatıyoruz. Yaklaşık 45 dakikalık sunum, ardından sorularınız için 30 dakika. Akşam Almanca yapılır.
+TR: Bizi tanıyın: INUSpheresis®’in nasıl çalıştığını, laboratuvarda neyin ölçüldüğünü ve kimler için uygun olabileceğini anlatıyoruz. Yaklaşık 45 dakikalık sunum, ardından sorularınız için 30 dakika. Akşam Almanca yapılır.
 
 DE: Zum Info-Abend anmelden
 TR: Bilgilendirme akşamına kaydolun
@@ -1759,31 +1759,31 @@ DE: Was ist Umweltmedizin?
 TR: Çevre hekimliği nedir?
 
 DE: So funktioniert die INUSpherese®
-TR: INUSpherese® nasıl çalışır
+TR: INUSpheresis® nasıl çalışır
 
 DE: Was ergänzend möglich ist
 TR: Başka neler mümkün
 
 DE: Pakete zur INUSpherese
-TR: INUSpherese® paketleri
+TR: INUSpheresis® paketleri
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 TR: Paketler birbiri üzerine kuruludur. Her fiyat paketin tamamını kapsar.
 
 DE: INUSpherese ++
-TR: =
+TR: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-TR: INUSpherese + içindeki her şey, artı altı hafta sonra ikinci bir tur.
+TR: INUSpheresis + içindeki her şey, artı altı hafta sonra ikinci bir tur.
 
 DE: INUSpherese +
-TR: =
+TR: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-TR: INUSpherese içindeki her şey, artı bir tüm vücut hipertermisi seansı.
+TR: INUSpheresis içindeki her şey, artı bir tüm vücut hipertermisi seansı.
 
 DE: INUSpherese
-TR: =
+TR: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 TR: Başlangıç noktası: 3–4 gün içinde eşlik eden tanıyla iki tedavi.
@@ -1792,7 +1792,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 TR: Öncesinde bilgilendirme görüşmesi ({€}, paket fiyatına dahil)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-TR: 3–4 gün içinde 2 INUSpherese® tedavisi
+TR: 3–4 gün içinde 2 INUSpheresis® tedavisi
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 TR: C vitamini, glutatyon ve B vitamini kompleksi içeren 2 eşlik eden infüzyon, tedavi başına bir (fiyata dahil)
@@ -1813,16 +1813,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 TR: 1 ek tüm vücut hipertermisi seansı (toplam 2)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-TR: 6 hafta sonra: 1 ek INUSpherese® seansı, 1 eşlik eden infüzyon ve 1 tüm vücut hipertermisi seansı
+TR: 6 hafta sonra: 1 ek INUSpheresis® seansı, 1 eşlik eden infüzyon ve 1 tüm vücut hipertermisi seansı
 
 DE: Ist das eine Dialyse?
 TR: Bu diyaliz mi?
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-TR: Hayır. Diyaliz böbrek fonksiyonunun yerini alır ve tam kandan küçük maddeleri süzer. INUSpherese® plazmadan büyük molekülleri seçici olarak süzer.
+TR: Hayır. Diyaliz böbrek fonksiyonunun yerini alır ve tam kandan küçük maddeleri süzer. INUSpheresis® plazmadan büyük molekülleri seçici olarak süzer.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-TR: INUSpherese® “kan yıkama” mı?
+TR: INUSpheresis® “kan yıkama” mı?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 TR: Halk arasında sıklıkla böyle denir. Aslında tam kan yıkanmaz: Plazmanız kan hücrelerinden ayrılır, ince bir özel filtreden geçirilir ve kan hücreleriyle birlikte geri verilir. Yöntemin teknik adı çift filtrasyon aferezidir.
@@ -1846,7 +1846,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 TR: Bu değerlerinize ve hedeflerinize bağlıdır. Genellikle iki ila üç gün arayla iki tedaviyle başlarız. Ek tedavilerin anlamlı olup olmadığına değerleriniz ve seyre göre karar verilir.
 
 DE: Was kostet die INUSpherese®?
-TR: INUSpherese®’in maliyeti nedir?
+TR: INUSpheresis®’in maliyeti nedir?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 TR: Tahmini maliyetler: bilgilendirme görüşmesi {€}, 3–4 gün içinde iki tedavi {€}, takip tedavileri her biri {€}. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
@@ -1855,7 +1855,7 @@ DE: Zahlt das meine Krankenkasse?
 TR: Sağlık sigortam bunu karşılar mı?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-TR: Kural olarak hayır: Muayenehanemizde INUSpherese® ücreti hastanın ödediği bir hizmettir. Poliçeye ve nedene bağlı olarak özel sigortalar ve Beihilfe tekil durumlarda maliyetin bir kısmını karşılar. Sizi bu konuda bilgilendirir ve başvurunuz için belgeleri hazırlarız.
+TR: Kural olarak hayır: Muayenehanemizde INUSpheresis® ücreti hastanın ödediği bir hizmettir. Poliçeye ve nedene bağlı olarak özel sigortalar ve Beihilfe tekil durumlarda maliyetin bir kısmını karşılar. Sizi bu konuda bilgilendirir ve başvurunuz için belgeleri hazırlarız.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 TR: Yalnızca tek bir seans alabilir miyim?
@@ -1870,7 +1870,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 TR: Şart değil. Uzaktan geliyorsanız yakındaki konaklama yerlerini önerebiliriz.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-TR: INUSpherese®’in size uygun olup olmadığına birlikte karar veririz,
+TR: INUSpheresis®’in size uygun olup olmadığına birlikte karar veririz,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 TR: bir hekim görüşmesinden sonra ve değerlerinizi göz önünde bulundurarak.
@@ -2005,10 +2005,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 TR: 3 H.E.L.P. aferezi seansı
 
 DE: Was ist der Unterschied zur INUSpherese®?
-TR: INUSpherese®’den farkı nedir?
+TR: INUSpheresis®’den farkı nedir?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-TR: Her iki yöntem de kan plazmasını vücut dışında işler. INUSpherese® molekül büyüklüğüne göre filtreler. H.E.L.P. aferezinde belirli bileşenler heparin ve asidik bir tamponla çöktürülür ve ardından süzülür. Esas olarak, küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağlarını ve fibrinojen gibi pıhtılaşma proteinlerini süzer.
+TR: Her iki yöntem de kan plazmasını vücut dışında işler. INUSpheresis® molekül büyüklüğüne göre filtreler. H.E.L.P. aferezinde belirli bileşenler heparin ve asidik bir tamponla çöktürülür ve ardından süzülür. Esas olarak, küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağlarını ve fibrinojen gibi pıhtılaşma proteinlerini süzer.
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 TR: “Onaylı endikasyonun dışında” (endikasyon dışı, off-label) ne demektir?
@@ -2263,7 +2263,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 TR: Mito Plus infüzyonu (spermidinli mitokondri formülü)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-TR: Eşlik eden infüzyonla INUSpherese® (C vitamini, glutatyon, B kompleksi)
+TR: Eşlik eden infüzyonla INUSpheresis® (C vitamini, glutatyon, B kompleksi)
 
 DE: Beratung
 TR: Danışmanlık

@@ -62,10 +62,10 @@ DE: Vital
 EN: =
 
 DE: Kompass
-EN: =
+EN: Compass
 
 DE: Kompass Plus
-EN: =
+EN: Compass Plus
 
 DE: Gespräch
 EN: Consultation
@@ -184,10 +184,10 @@ DE: Heilpraktikerin
 EN: Heilpraktikerin (state-licensed non-medical practitioner)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-EN: Michaela Gusic, Head of the INUSpherese® Centre
+EN: Michaela Gusic, Head of the INUSpheresis® Centre
 
 DE: Leitung INUSpherese-Zentrum
-EN: Head of the INUSpherese® Centre
+EN: Head of the INUSpheresis® Centre
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 EN: Evelyn Gentsch, Registered Paediatric Nurse, Phytopraktikerin (herbal consultant)
@@ -202,10 +202,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 EN: Medical Director, physician for internal medicine
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-EN: Michaela Gusic, Head of the INUSpherese® Centre, nephrology nurse
+EN: Michaela Gusic, Head of the INUSpheresis® Centre, nephrology nurse
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-EN: Head of the INUSpherese® Centre, nephrology nurse
+EN: Head of the INUSpheresis® Centre, nephrology nurse
 
 DE: Wer Sie betreut
 EN: Who will look after you
@@ -290,7 +290,7 @@ EN: The next step
 # ------------------------------------------------------------------ Startseite
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-EN: Institute for Environmental Medicine Stuttgart · Private practice and INUSpherese® centre in Vaihingen
+EN: Institute for Environmental Medicine Stuttgart · Private practice and INUSpheresis® centre in Vaihingen
 
 DE: Medizin, die nach Ursachen sucht.
 EN: Medicine that looks for causes.
@@ -338,10 +338,10 @@ DE: Immer müde, aber die Werte sind normal?
 EN: Always tired, but your results are normal?
 
 DE: Der Energie-Kompass schaut genauer hin.
-EN: The Energie-Kompass takes a closer look.
+EN: The Energy Compass takes a closer look.
 
 DE: Zum Energie-Kompass
-EN: To the Energie-Kompass (German)
+EN: To the Energy Compass (German)
 
 DE: Umweltmedizin
 EN: Environmental medicine
@@ -359,10 +359,10 @@ DE: Apherese in Stuttgart
 EN: Apheresis in Stuttgart
 
 DE: INUSpherese und H.E.L.P.-Apherese
-EN: INUSpherese® and H.E.L.P. apheresis
+EN: INUSpheresis® and H.E.L.P. apheresis
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-EN: In apheresis, the blood plasma is filtered outside the body; it is often colloquially called “blood washing”. UMI Stuttgart offers both procedures. As a certified INUS partner, we are the only provider of INUSpherese® in the Stuttgart region.
+EN: In apheresis, the blood plasma is filtered outside the body; it is often colloquially called “blood washing”. UMI Stuttgart offers both procedures. As a certified INUS partner, we are the only provider of INUSpheresis® in the Stuttgart region.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 EN: You will be looked after by a team with many years of dialysis experience. If you wish, the eluate analysis shows what was filtered from your plasma.
@@ -374,7 +374,7 @@ DE: Was kostet das?
 EN: What does it cost?
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-EN: The INUSpherese® circuit: blood is drawn, plasma and blood cells are separated, the plasma is cleaned in the filter and returned together with the blood cells. What remains in the filter can be examined in the lab as an eluate if you wish.
+EN: The INUSpheresis® circuit: blood is drawn, plasma and blood cells are separated, the plasma is cleaned in the filter and returned together with the blood cells. What remains in the filter can be examined in the lab as an eluate if you wish.
 
 DE: Sie
 EN: You
@@ -392,7 +392,7 @@ DE: Filter
 EN: =
 
 DE: INUSpherese® TKM58
-EN: =
+EN: INUSpheresis® TKM58
 
 DE: Eluat
 EN: Eluate
@@ -520,13 +520,13 @@ DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst,
 EN: The amount is fixed; the recipient chooses the service later, together with our physician. Simply pick the design you like best.
 
 DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
-EN: View voucher “Kleine Gesundheitspause” {€} in large
+EN: View voucher “A Little Health Break” {€} in large
 
 DE: Ansehen
 EN: View
 
 DE: Kleine Gesundheitspause
-EN: =
+EN: A Little Health Break
 
 DE: Eine Pause nur für dich und deine Gesundheit.
 EN: A break just for you and your health.
@@ -535,28 +535,28 @@ DE: {€} kaufen
 EN: Buy {€}
 
 DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
-EN: View voucher “Zeit für deine Gesundheit” {€} in large
+EN: View voucher “Time for Your Health” {€} in large
 
 DE: Zeit für deine Gesundheit
-EN: =
+EN: Time for Your Health
 
 DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
 EN: Time to take a calm look at your health.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
-EN: View voucher “Gesundheit im Blick” {€} in large
+EN: View voucher “Health in Focus” {€} in large
 
 DE: Gesundheit im Blick
-EN: =
+EN: Health in Focus
 
 DE: Wissen, wo du stehst, und was du selbst tun kannst.
 EN: Know where you stand and what you can do yourself.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
-EN: View voucher “Gesundheit nach Wunsch”, amount of your choice from {€}, in large
+EN: View voucher “Health as You Wish”, amount of your choice from {€}, in large
 
 DE: Gesundheit nach Wunsch
-EN: =
+EN: Health as You Wish
 
 DE: Ein Wert ganz nach deinem Wunsch.
 EN: An amount entirely of your choosing.
@@ -580,22 +580,22 @@ DE: Ein Geschenk an dein zukünftiges Ich.
 EN: A gift to your future self.
 
 DE: Gutschein Atempause {€} groß ansehen
-EN: View voucher “Atempause” {€} in large
+EN: View voucher “Breather” {€} in large
 
 DE: Atempause
-EN: =
+EN: Breather
 
 DE: Gutschein Fokus {€} groß ansehen
-EN: View voucher “Fokus” {€} in large
+EN: View voucher “Focus” {€} in large
 
 DE: Fokus
-EN: =
+EN: Focus
 
 DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
-EN: View voucher “Aufbruch”, amount of your choice from {€}, in large
+EN: View voucher “Kickstart”, amount of your choice from {€}, in large
 
 DE: Aufbruch
-EN: =
+EN: Kickstart
 
 DE: Gutschein ansehen
 EN: View voucher
@@ -1202,16 +1202,16 @@ DE: Passend dazu
 EN: Related
 
 DE: Energie-Kompass
-EN: =
+EN: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
 EN: For persistent exhaustion without a clear finding.
 
 DE: Zum Energie-Kompass →
-EN: To the Energie-Kompass (German) →
+EN: To the Energy Compass (German) →
 
 DE: UMI Kompass: Start, Plus und Vital
-EN: UMI Kompass: Start, Plus and Vital
+EN: UMI Compass: Start, Plus and Vital
 
 DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
 EN: Three levels that build on each other: from a consultation with measurement to a comprehensive lab profile.
@@ -1226,13 +1226,13 @@ DE: Stufe 3
 EN: Level 3
 
 DE: UMI Kompass Start
-EN: =
+EN: UMI Compass Start
 
 DE: UMI Kompass Plus
-EN: =
+EN: UMI Compass Plus
 
 DE: UMI Kompass Vital
-EN: =
+EN: UMI Compass Vital
 
 DE: ohne Labor
 EN: without lab tests
@@ -1247,16 +1247,16 @@ DE: rund 50 Laborwerte
 EN: around 50 lab values
 
 DE: Gesundheitscheck mit UMI Kernprofil.
-EN: Health check with the UMI Kernprofil (core profile).
+EN: Health check with the UMI Core Profile (core profile).
 
 DE: Gesundheitscheck mit UMI Vitalprofil.
-EN: Health check with the UMI Vitalprofil.
+EN: Health check with the UMI Vital Profile.
 
 DE: (darin enthalten Labor UMI Kernprofil ca. {€})
-EN: (includes lab UMI Kernprofil approx. {€})
+EN: (includes lab UMI Core Profile approx. {€})
 
 DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
-EN: (includes lab UMI Vitalprofil approx. {€})
+EN: (includes lab UMI Vital Profile approx. {€})
 
 DE: Start
 EN: =
@@ -1274,13 +1274,13 @@ DE: Befundbesprechung (ca. 30 Minuten)
 EN: Results consultation (approx. 30 minutes)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-EN: UMI Kernprofil: blood count, kidney and liver values, minerals, vitamin D, blood lipids, HbA1c, hs-CRP, ferritin
+EN: UMI Core Profile: blood count, kidney and liver values, minerals, vitamin D, blood lipids, HbA1c, hs-CRP, ferritin
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
-EN: UMI Vitalprofil additionally: Lp(a), B vitamins and folic acid, omega-3 index, trace elements, oxidative stress, transferrin saturation
+EN: UMI Vital Profile additionally: Lp(a), B vitamins and folic acid, omega-3 index, trace elements, oxidative stress, transferrin saturation
 
 DE: UMI Kernprofil
-EN: =
+EN: UMI Core Profile
 
 DE: Großes Blutbild
 EN: Full blood count with differential
@@ -1307,7 +1307,7 @@ DE: Ferritin
 EN: =
 
 DE: UMI Vitalprofil, zusätzlich
-EN: UMI Vitalprofil, additionally
+EN: UMI Vital Profile, additionally
 
 DE: Lipoprotein(a)
 EN: =
@@ -1345,16 +1345,16 @@ DE: › Apherese
 EN: › Apheresis
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-EN: Apheresis in Stuttgart · INUSpherese® centre
+EN: Apheresis in Stuttgart · INUSpheresis® centre
 
 DE: INUSpherese®-Zentrum Stuttgart
-EN: INUSpherese® Centre Stuttgart
+EN: INUSpheresis® Centre Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 EN: Filtering blood plasma, reducing harmful substances
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-EN: In INUSpherese®, often colloquially called “blood washing”, your blood plasma is passed through a fine special filter outside the body and then returned. The filter retains large proteins, fats and substances bound to them. What remains in the filter can be examined in the lab. We are the only provider of INUSpherese® in the Stuttgart region.
+EN: In INUSpheresis®, often colloquially called “blood washing”, your blood plasma is passed through a fine special filter outside the body and then returned. The filter retains large proteins, fats and substances bound to them. What remains in the filter can be examined in the lab. We are the only provider of INUSpheresis® in the Stuttgart region.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 EN: Filtration of your own plasma, no replacement fluid
@@ -1378,10 +1378,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 EN: Patient relaxing during an apheresis treatment
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-EN: Certified INUS partner since 2023. The only INUSpherese® centre in the Stuttgart region, working closely with the INUS Medical Center in Cham, where the procedure was developed.
+EN: Certified INUS partner since 2023. The only INUSpheresis® centre in the Stuttgart region, working closely with the INUS Medical Center in Cham, where the procedure was developed.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-EN: Treatment room for INUSpherese® with reclining chairs
+EN: Treatment room for INUSpheresis® with reclining chairs
 
 DE: Teil 1
 EN: Part 1
@@ -1468,7 +1468,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 EN: Whether and to what extent such substances play a role for you can only be assessed individually. Some of them can be measured in the blood.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-EN: What INUSpherese® filters from the plasma
+EN: What INUSpheresis® filters from the plasma
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 EN: Many substances in the blood do not float freely but are bound to large proteins and fats. This is exactly where the filter comes in. It lets small components such as water, salts and most nutrients pass through and retains larger molecules, and with them much of what is bound to them.
@@ -1564,7 +1564,7 @@ DE: Erkennen Sie sich wieder?
 EN: Does this sound familiar?
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-EN: INUSpherese® is not a treatment for everyone and does not replace any necessary therapy. It may, however, be considered as a complement. Perhaps one of these points applies to you:
+EN: INUSpheresis® is not a treatment for everyone and does not replace any necessary therapy. It may, however, be considered as a complement. Perhaps one of these points applies to you:
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 EN: Your inflammation markers are repeatedly slightly elevated without a clear reason being found?
@@ -1588,13 +1588,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 EN: You have abnormal sensations such as tingling or numbness in your hands and feet, in which antibodies or environmental substances could play a role?
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-EN: We clarify in the initial consultation whether INUSpherese® is an option for you.
+EN: We clarify in the initial consultation whether INUSpheresis® is an option for you.
 
 DE: Sie müssen das nicht selbst einschätzen.
 EN: You don’t have to judge this yourself.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-EN: In the initial consultation we look at your medical history and your lab results and tell you openly whether INUSpherese® is an option for you or whether something else would be more suitable.
+EN: In the initial consultation we look at your medical history and your lab results and tell you openly whether INUSpheresis® is an option for you or whether something else would be more suitable.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 EN: Other complaints? Please get in touch anyway:
@@ -1657,10 +1657,10 @@ DE: Als festes Paket:
 EN: As a fixed package:
 
 DE: INUSpherese-Pakete
-EN: INUSpherese® packages
+EN: INUSpheresis® packages
 
 DE: Wann wir keine INUSpherese® machen
-EN: When we do not perform INUSpherese®
+EN: When we do not perform INUSpheresis®
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 EN: Before every treatment, our physician checks whether anything speaks against it. For example:
@@ -1684,7 +1684,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 EN: Please bring a list of your medications. Some, for example ACE inhibitors for high blood pressure, need to be checked beforehand.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-EN: INUSpherese®, H.E.L.P. and other procedures
+EN: INUSpheresis®, H.E.L.P. and other procedures
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 EN: Apheresis is the umbrella term for procedures in which blood is treated outside the body and then returned. They differ in what they filter from the blood. We clarify in a consultation which one is an option for you.
@@ -1699,7 +1699,7 @@ DE: Bei UMI
 EN: At UMI
 
 DE: INUSpherese®
-EN: =
+EN: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 EN: Double filtration of the plasma retains protein- and lipid-bound substances, such as PFAS and heavy metals
@@ -1744,13 +1744,13 @@ DE: Unser Team und Ihre Sicherheit
 EN: Our team and your safety
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-EN: Your INUSpherese® is supervised by our physician
+EN: Your INUSpheresis® is supervised by our physician
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 EN: , physician for internal medicine, together with two registered nurses.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-EN: heads our INUSpherese® centre and has more than 25 years of experience in dialysis, most recently as head of the dialysis unit at Klinikum Stuttgart.
+EN: heads our INUSpheresis® centre and has more than 25 years of experience in dialysis, most recently as head of the dialysis unit at Klinikum Stuttgart.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 EN: is a registered paediatric nurse with many years of experience in paediatric dialysis at Tübingen University Hospital.
@@ -1765,7 +1765,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 EN: Wednesday, 13 January 2027, 5:00 pm
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-EN: Get to know us: we explain how INUSpherese® works, what is measured in the lab and who it might be suitable for. About 45 minutes of talk, followed by 30 minutes for your questions. The evening is held in German.
+EN: Get to know us: we explain how INUSpheresis® works, what is measured in the lab and who it might be suitable for. About 45 minutes of talk, followed by 30 minutes for your questions. The evening is held in German.
 
 DE: Zum Info-Abend anmelden
 EN: Register for the information evening
@@ -1783,31 +1783,31 @@ DE: Was ist Umweltmedizin?
 EN: What is environmental medicine?
 
 DE: So funktioniert die INUSpherese®
-EN: How INUSpherese® works
+EN: How INUSpheresis® works
 
 DE: Was ergänzend möglich ist
 EN: What else is possible
 
 DE: Pakete zur INUSpherese
-EN: INUSpherese® packages
+EN: INUSpheresis® packages
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 EN: The packages build on each other. Each price covers the whole package.
 
 DE: INUSpherese ++
-EN: =
+EN: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-EN: Everything in INUSpherese +, plus a second round after six weeks.
+EN: Everything in INUSpheresis +, plus a second round after six weeks.
 
 DE: INUSpherese +
-EN: =
+EN: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-EN: Everything in INUSpherese, plus one whole-body hyperthermia session.
+EN: Everything in INUSpheresis, plus one whole-body hyperthermia session.
 
 DE: INUSpherese
-EN: =
+EN: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 EN: The starting point: two treatments within 3 to 4 days, with accompanying diagnostics.
@@ -1816,7 +1816,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 EN: Informed consent consultation beforehand ({€}, included in the package price)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-EN: 2 INUSpherese® treatments within 3 to 4 days
+EN: 2 INUSpheresis® treatments within 3 to 4 days
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 EN: 2 accompanying infusions with vitamin C, glutathione and vitamin B complex, one per treatment (included in the price)
@@ -1837,16 +1837,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 EN: 1 further whole-body hyperthermia session (2 in total)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-EN: After 6 weeks: 1 further INUSpherese® session, 1 accompanying infusion and 1 whole-body hyperthermia session
+EN: After 6 weeks: 1 further INUSpheresis® session, 1 accompanying infusion and 1 whole-body hyperthermia session
 
 DE: Ist das eine Dialyse?
 EN: Is this dialysis?
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-EN: No. Dialysis replaces kidney function and filters small substances from whole blood. INUSpherese® selectively filters large molecules from the plasma.
+EN: No. Dialysis replaces kidney function and filters small substances from whole blood. INUSpheresis® selectively filters large molecules from the plasma.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-EN: Is INUSpherese® “blood washing”?
+EN: Is INUSpheresis® “blood washing”?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 EN: It is often colloquially called that. Strictly speaking, the whole blood is not washed: your plasma is separated from the blood cells, passed through a fine special filter and returned together with the blood cells. The technical term for the procedure is double filtration apheresis.
@@ -1870,7 +1870,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 EN: That depends on your values and goals. We usually start with two treatments two to three days apart. Whether further treatments make sense is decided based on your values and how things develop.
 
 DE: Was kostet die INUSpherese®?
-EN: How much does INUSpherese® cost?
+EN: How much does INUSpheresis® cost?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 EN: Expected costs: informed consent consultation {€}, two treatments within 3 to 4 days {€}, follow-up treatments {€} each. The two treatments include examinations, monitoring and accompanying infusions. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
@@ -1879,7 +1879,7 @@ DE: Zahlt das meine Krankenkasse?
 EN: Will my health insurance pay for it?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-EN: As a rule, no: at our practice INUSpherese® is a self-pay service. Depending on the plan and the reason, private insurers and Beihilfe reimburse part of the cost in individual cases. We advise you on this and put together the documents for your application.
+EN: As a rule, no: at our practice INUSpheresis® is a self-pay service. Depending on the plan and the reason, private insurers and Beihilfe reimburse part of the cost in individual cases. We advise you on this and put together the documents for your application.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 EN: Can I book just one session?
@@ -1894,7 +1894,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 EN: Not necessarily. If you are travelling from far away, we can recommend accommodation nearby.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-EN: We decide together whether INUSpherese® is right for you,
+EN: We decide together whether INUSpheresis® is right for you,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 EN: after a medical consultation and with a view to your values.
@@ -2031,10 +2031,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 EN: 3 H.E.L.P. apheresis sessions
 
 DE: Was ist der Unterschied zur INUSpherese®?
-EN: What is the difference from INUSpherese®?
+EN: What is the difference from INUSpheresis®?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-EN: Both procedures treat the blood plasma outside the body. INUSpherese® filters by molecule size. In H.E.L.P. apheresis, certain components are precipitated with heparin and an acidic buffer and then filtered out. It mainly filters out blood lipids and clotting proteins such as fibrinogen, which may be involved in the formation of tiny blood clots (microclots).
+EN: Both procedures treat the blood plasma outside the body. INUSpheresis® filters by molecule size. In H.E.L.P. apheresis, certain components are precipitated with heparin and an acidic buffer and then filtered out. It mainly filters out blood lipids and clotting proteins such as fibrinogen, which may be involved in the formation of tiny blood clots (microclots).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 EN: What does “outside the approved indication” (off-label) mean?
@@ -2111,13 +2111,13 @@ DE: Supplements?
 EN: =
 
 DE: Nährstoff-Kompass
-EN: =
+EN: Nutrient Compass
 
 DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
 EN: What you are lacking, what you already take and what of it makes sense. With a written plan.
 
 DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
-EN: (includes lab UMI Fokus Mikronährstoffe approx. {€})
+EN: (includes lab UMI Focus Micronutrients approx. {€})
 
 DE: Immer müde?
 EN: Always tired?
@@ -2126,31 +2126,31 @@ DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer
 EN: If you constantly feel exhausted, our medical team takes a closer look.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
-EN: (includes lab UMI Fokus Energie approx. {€})
+EN: (includes lab UMI Focus Energy approx. {€})
 
 DE: Start hier
 EN: Start here
 
 DE: Longevity Kompass
-EN: =
+EN: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-EN: Longevity consultation, lab tests with the UMI Zellprofil (around 45 values: cellular energy, cell protection, silent inflammation), ANS measurement, ultrasound and evaluation with a personal plan.
+EN: Longevity consultation, lab tests with the UMI Cell Profile (around 45 values: cellular energy, cell protection, silent inflammation), ANS measurement, ultrasound and evaluation with a personal plan.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
-EN: (includes lab UMI Zellprofil approx. {€})
+EN: (includes lab UMI Cell Profile approx. {€})
 
 DE: Mehr messen
 EN: Measure more
 
 DE: Longevity Kompass Plus
-EN: =
+EN: Longevity Compass Plus
 
 DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
-EN: The check-up with the UMI Zellprofil Plus: heavy metals in addition.
+EN: The check-up with the UMI Cell Profile Plus: heavy metals in addition.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
-EN: (includes lab UMI Zellprofil Plus approx. {€})
+EN: (includes lab UMI Cell Profile Plus approx. {€})
 
 DE: Auftanken
 EN: Recharge
@@ -2186,7 +2186,7 @@ DE: Check-up · Messen
 EN: Check-up · Measure
 
 DE: Longevity Kompass: messen, wo du stehst
-EN: Longevity Kompass: measure where you stand
+EN: Longevity Compass: measure where you stand
 
 DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
 EN: Two levels of measurement: where do you stand, and what does your body need? With lab profile, ultrasound and a detailed results consultation.
@@ -2195,31 +2195,31 @@ DE: rund 45 Laborwerte
 EN: around 45 lab values
 
 DE: Longevity-Check mit UMI Zellprofil.
-EN: Longevity check-up with the UMI Zellprofil.
+EN: Longevity check-up with the UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 EN: around 45 lab values + heavy metals
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-EN: Longevity check-up with the UMI Zellprofil Plus.
+EN: Longevity check-up with the UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 EN: Upper abdominal ultrasound (liver, gallbladder, pancreas, kidneys)
 
 DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
-EN: UMI Zellprofil: core profile plus cellular energy, cell protection, silent inflammation, HOMA index
+EN: UMI Cell Profile: core profile plus cellular energy, cell protection, silent inflammation, HOMA index
 
 DE: Schwermetalle (UMI Zellprofil Plus)
-EN: Heavy metals (UMI Zellprofil Plus)
+EN: Heavy metals (UMI Cell Profile Plus)
 
 DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
-EN: With the Longevity Kompass Plus, a follow-up check after 6 months is available on request for an extra charge.
+EN: With the Longevity Compass Plus, a follow-up check after 6 months is available on request for an extra charge.
 
 DE: UMI Zellprofil
-EN: =
+EN: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-EN: all values from the UMI Kernprofil
+EN: all values from the UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 EN: HOMA index (insulin resistance)
@@ -2243,7 +2243,7 @@ DE: Lipidperoxidation und oxidiertes LDL
 EN: Lipid peroxidation and oxidised LDL
 
 DE: UMI Zellprofil Plus, zusätzlich
-EN: UMI Zellprofil Plus, additionally
+EN: UMI Cell Profile Plus, additionally
 
 DE: Schwermetalle
 EN: Heavy metals
@@ -2255,13 +2255,13 @@ DE: Longevity Behandlungspakete
 EN: Longevity treatment packages
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
-EN: Both packages start with the Longevity Kompass Plus and combine measurement with targeted treatments. Each price covers the whole package.
+EN: Both packages start with the Longevity Compass Plus and combine measurement with targeted treatments. Each price covers the whole package.
 
 DE: Behandlungspaket
 EN: Treatment package
 
 DE: Longevity Aufbruch
-EN: =
+EN: Longevity Kickstart
 
 DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 EN: Comprehensive diagnostics plus an infusion and two hyperthermia sessions.
@@ -2276,13 +2276,13 @@ DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Th
 EN: A year of medical support with comprehensive diagnostics and various therapies.
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
-EN: (includes lab UMI Zellprofil Plus 2× approx. {€})
+EN: (includes lab UMI Cell Profile Plus 2× approx. {€})
 
 DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
-EN: Longevity Kompass Plus (consultation, ANS analysis, ultrasound,
+EN: Longevity Compass Plus (consultation, ANS analysis, ultrasound,
 
 DE: UMI Zellprofil Plus
-EN: =
+EN: UMI Cell Profile Plus
 
 DE: mit Schwermetallen, Befundbesprechung)
 EN: with heavy metals, results consultation)
@@ -2291,7 +2291,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 EN: Mito Plus infusion (mitochondria formulation with spermidine)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-EN: INUSpherese® with accompanying infusion (vitamin C, glutathione, B complex)
+EN: INUSpheresis® with accompanying infusion (vitamin C, glutathione, B complex)
 
 DE: Beratung
 EN: Advice
@@ -2305,31 +2305,31 @@ EN: Understand medicinal plants and use them safely, with our Phytopraktikerin (
 # ------------------------------------------------------------------ Longevity Kompass (Seite)
 
 DE: › Longevity Kompass
-EN: › Longevity Kompass
+EN: › Longevity Compass
 
 DE: Paket · UMI Longevity
 EN: Package · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-EN: Longevity Kompass: your longevity check-up in Stuttgart
+EN: Longevity Compass: your longevity check-up in Stuttgart
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-EN: Know where you stand. The Longevity Kompass measures what matters for healthy ageing: inflammation, blood sugar, blood lipids, micronutrients and your nervous system. Afterwards you receive a personal plan.
+EN: Know where you stand. The Longevity Compass measures what matters for healthy ageing: inflammation, blood sugar, blood lipids, micronutrients and your nervous system. Afterwards you receive a personal plan.
 
 DE: Entspannte Frau auf dem Sofa
 EN: Relaxed woman on a sofa
 
 DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
-EN: These lab values are part of the Longevity Kompass (UMI Zellprofil)
+EN: These lab values are part of the Longevity Compass (UMI Cell Profile)
 
 DE: Alle UMI Laborprofile
 EN: All UMI lab profiles (German)
 
 DE: Longevity Kompass Plus (UMI Zellprofil Plus)
-EN: =
+EN: Longevity Compass Plus (UMI Cell Profile Plus)
 
 DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
-EN: Heavy metals in addition, with a follow-up check after 6 months on request for an extra charge. Price approx. {€} (includes lab UMI Zellprofil Plus approx. {€}).
+EN: Heavy metals in addition, with a follow-up check after 6 months on request for an extra charge. Price approx. {€} (includes lab UMI Cell Profile Plus approx. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
 EN: Supporting the menopause with plant knowledge.
@@ -2413,7 +2413,7 @@ DE: Eher nicht, wenn …
 EN: Less suitable if …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-EN: you have acute complaints; then the Energie-Kompass or an initial consultation in UMI Medicine is better
+EN: you have acute complaints; then the Energy Compass or an initial consultation in UMI Medicine is better
 
 DE: du nur einzelne Werte ohne Gespräch willst
 EN: you only want individual values without a consultation
@@ -2441,3 +2441,3029 @@ EN: After the check-up: recharge in a targeted way.
 
 DE: Zur NAD+-Kur
 EN: To the NAD+ course (German)
+
+# --- Weitere Seiten (12.12.2026) ---
+
+DE: Gutscheine
+EN: Vouchers
+
+DE: › Wunschbetrag
+EN: › Amount of your choice
+
+DE: Gutschein · Wunschbetrag
+EN: Voucher · amount of your choice
+
+DE: Ihr Wunschbetrag
+EN: Your amount
+
+DE: Wählen Sie Motiv und Betrag ab {€}. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.
+EN: Choose a design and an amount from {€}. After purchase, your amount appears automatically on the voucher for printing.
+
+DE: Wertgutschein ab {€}
+EN: Value voucher from {€}
+
+DE: Motiv
+EN: Design
+
+DE: Motiv Gesundheit
+EN: Health design
+
+DE: Motiv Longevity
+EN: Longevity design
+
+DE: Ihr Betrag in Euro, mindestens {€}
+EN: Your amount in euros, at least {€}
+
+DE: Bitte geben Sie einen Betrag ab {€} ein.
+EN: Please enter an amount of {€} or more.
+
+DE: Weiter zur sicheren Zahlung
+EN: Continue to secure payment
+
+DE: Sie zahlen über unseren Zahlungsanbieter Stripe. Ihr Betrag ist dort schon eingetragen, bitte ändern Sie ihn dort nicht mehr. Danach steht er automatisch auf dem Gutschein zum Ausdrucken.
+EN: You pay via our payment provider Stripe. Your amount is already entered there, please do not change it. It will then appear automatically on the voucher for printing.
+
+DE: › Einlösen
+EN: › Redeem
+
+DE: Sie haben einen Gutschein von UMI Stuttgart bekommen?
+EN: Have you received a voucher from UMI Stuttgart?
+
+DE: Schön, dass Sie da sind. Der Gutschein gilt für alle unsere Leistungen. So einfach geht es:
+EN: We are glad you are here. The voucher is valid for all our services. It is very simple:
+
+DE: online über Doctolib oder telefonisch. Sagen Sie uns gern dazu, dass Sie einen Gutschein haben.
+EN: online via Doctolib or by phone. Feel free to tell us that you have a voucher.
+
+DE: Gutschein mitbringen
+EN: Bring your voucher
+
+DE: ausgedruckt oder auf dem Handy. Wichtig ist die Gutscheinnummer.
+EN: printed or on your phone. The voucher number is what matters.
+
+DE: Im Gespräch klären, was passt
+EN: Decide together what suits you
+
+DE: Unsere Ärztin bespricht mit Ihnen, welche Leistung sinnvoll ist. Zu den Kosten geben wir Ihnen gern Auskunft, auf Wunsch auch schriftlich als Kostenvoranschlag.
+EN: Our doctor discusses with you which service makes sense. We are happy to tell you about the costs, and on request we provide a written cost estimate.
+
+DE: Verrechnen
+EN: Settlement
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Rest bleibt als Guthaben für später.
+EN: The voucher is credited against your invoice. Any remaining amount stays as credit for later.
+
+DE: Ursachen finden, gründlich und ärztlich.
+EN: Finding causes, thoroughly and medically.
+
+DE: Zu UMI Medizin →
+EN: To UMI Medicine →
+
+DE: Wissen, wo du stehst. Gezielt etwas tun.
+EN: Know where you stand. Take targeted action.
+
+DE: Zu UMI Longevity →
+EN: To UMI Longevity →
+
+DE: Gültigkeit, Restwert und alle Regeln:
+EN: Validity, remaining value and all rules:
+
+DE: › Vertrag widerrufen
+EN: › Withdraw from a contract
+
+DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
+EN: Have you bought a voucher from UMI Stuttgart online and would like to withdraw from the purchase? You can do so within 14 days of purchase without giving reasons. Please fill in the three fields and click “Confirm withdrawal”. We refund the amount using the same means of payment, at the latest within 14 days. Details in the
+
+DE: Widerrufsbelehrung
+EN: cancellation policy
+
+DE: Ihr Name
+EN: Your name
+
+DE: Welcher Kauf?
+EN: Which purchase?
+
+DE: (Gutscheinnummer, Kaufdatum oder Betrag)
+EN: (voucher number, date of purchase or amount)
+
+DE: z. B. UMI-2026-0012 oder {€} vom 10.12.2026
+EN: e.g. UMI-2026-0012 or {€} on 10.12.2026
+
+DE: E-Mail-Adresse für die Eingangsbestätigung
+EN: E-mail address for the confirmation of receipt
+
+DE: Nachricht
+EN: Message
+
+DE: (optional)
+EN: (optional)
+
+DE: Widerruf bestätigen
+EN: Confirm withdrawal
+
+DE: Ihr Widerruf
+EN: Your withdrawal
+
+DE: Name
+EN: Name
+
+DE: Kauf
+EN: Purchase
+
+DE: Zeitpunkt
+EN: Time
+
+DE: Ihr E-Mail-Programm hat sich mit Ihrem Widerruf geöffnet.
+EN: Your e-mail program has opened with your withdrawal.
+
+DE: Bitte senden Sie die E-Mail ab.
+EN: Please send the e-mail.
+
+DE: Wir bestätigen den Eingang unverzüglich per E-Mail. Falls sich kein E-Mail-Programm geöffnet hat:
+EN: We will confirm receipt by e-mail without delay. If no e-mail program opened:
+
+DE: hier klicken
+EN: click here
+
+DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
+EN: or send the withdrawal to verwaltung@umi-stuttgart.de.
+
+DE: Diese Angaben drucken
+EN: Print these details
+
+DE: Sie können auch per Post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) oder per E-Mail an
+EN: You can also withdraw by post (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Germany) or by e-mail to
+
+DE: verwaltung@umi-stuttgart.de
+EN: =
+
+DE: widerrufen. Ihre Angaben verwenden wir nur zur Bearbeitung des Widerrufs.
+EN: . We use your details only to process the withdrawal.
+
+DE: › Bedingungen
+EN: › Terms
+
+DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
+EN: The voucher is a value voucher for the stated amount. It can be redeemed for all services of the UMI Stuttgart practice.
+
+DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
+EN: It is valid until 31 December of the third year after purchase. A voucher bought in 2026 is valid until 31.12.2029.
+
+DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kann eine gewünschte Leistung aus medizinischen Gründen nicht erbracht werden, ist der Gutschein für andere Leistungen einlösbar. Ist das nicht möglich, erstatten wir den Restwert.
+EN: Which service makes sense is decided in the medical consultation. If a requested service cannot be provided for medical reasons, the voucher can be redeemed for other services. If that is not possible, we refund the remaining value.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
+EN: Medical services are charged according to the German fee schedule for physicians (GOÄ). The voucher is credited against the invoice. Any remaining value is kept as credit; any additional amount is paid as usual.
+
+DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
+EN: Cash payment is excluded unless otherwise provided in point 3.
+
+DE: Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).
+EN: The voucher is transferable. If it is lost, we replace it on proof of purchase (voucher number).
+
+DE: Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.
+EN: Vouchers are only sold at face value. There are no discounts, extras or vouchers for a specific treatment.
+
+DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
+EN: You pay for vouchers bought online via the payment provider Stripe. Once payment has been received, we create the voucher with a voucher number and send it as a PDF to the e-mail address provided, usually within 24 hours, at weekends on the next working day.
+
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
+EN: Reimbursement by private health insurers or government allowance schemes (Beihilfe) depends on their terms. Preventive services are usually not reimbursed.
+
+DE: Widerrufsbelehrung für online gekaufte Gutscheine
+EN: Cancellation policy for vouchers bought online
+
+DE: Widerrufsrecht
+EN: Right of withdrawal
+
+DE: Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.
+EN: You have the right to withdraw from this contract within fourteen days without giving any reason. The withdrawal period is fourteen days from the day the contract was concluded.
+
+DE: Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+EN: To exercise your right of withdrawal, you must inform us (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Germany, phone
+
+DE: ) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist. Sie können Ihr Widerrufsrecht auch online unter
+EN: ) of your decision to withdraw from this contract by means of a clear statement (e.g. a letter sent by post or an e-mail). You may use the model withdrawal form below, but this is not mandatory. You can also exercise your right of withdrawal online at
+
+DE: umi-stuttgart.de/widerruf
+EN: =
+
+DE: („Vertrag widerrufen“) ausüben.
+EN: (“Withdraw from a contract”).
+
+DE: Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.
+EN: To meet the withdrawal deadline, it is sufficient to send your notice of exercising the right of withdrawal before the withdrawal period has expired.
+
+DE: Folgen des Widerrufs
+EN: Effects of withdrawal
+
+DE: Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.
+EN: If you withdraw from this contract, we shall reimburse all payments received from you without undue delay and at the latest within fourteen days from the day on which we received notice of your withdrawal from this contract. We will use the same means of payment that you used for the original transaction, unless expressly agreed otherwise with you; in no case will you be charged any fees for this reimbursement.
+
+DE: Muster-Widerrufsformular
+EN: Model withdrawal form
+
+DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
+EN: (If you wish to withdraw from the contract, please complete this form and return it.)
+
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
+EN: To UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Germany, e-mail verwaltung@umi-stuttgart.de:
+
+DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
+EN: I/we (*) hereby withdraw from the contract concluded by me/us (*) for the purchase of the following value voucher (voucher number or amount):
+
+DE: Bestellt am (*):
+EN: Ordered on (*):
+
+DE: Name des/der Verbraucher(s):
+EN: Name of consumer(s):
+
+DE: Anschrift des/der Verbraucher(s):
+EN: Address of consumer(s):
+
+DE: Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier):
+EN: Signature of consumer(s) (only if this form is notified on paper):
+
+DE: Datum:
+EN: Date:
+
+DE: (*) Unzutreffendes streichen.
+EN: (*) Delete as appropriate.
+
+DE: Verkäufer
+EN: Seller
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart · Telefon
+EN: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Germany · phone
+
+DE: › Kosten und Erstattung
+EN: › Costs and reimbursement
+
+DE: Was kostet eine Behandlung bei UMI Stuttgart?
+EN: What does treatment at UMI Stuttgart cost?
+
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
+EN: We are a private practice and charge according to the German fee schedule for physicians (GOÄ). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate.
+
+DE: Vorgespräch buchen
+EN: Book a preliminary consultation
+
+DE: 1 · Labor
+EN: 1 · Laboratory
+
+DE: UMI Laborprofile
+EN: UMI Lab Profiles
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
+EN: Around 500 lab values available, and other values on request in the consultation. Laboratory costs under the GOÄ, billed directly by the laboratory or via UMI.
+
+DE: Angebot
+EN: Service
+
+DE: Preis
+EN: Price
+
+DE: rund 35 Laborwerte, Grundlage für beide Linien
+EN: around 35 lab values, the basis for both lines
+
+DE: UMI Vitalprofil
+EN: UMI Vital Profile
+
+DE: rund 50 Laborwerte, UMI Medizin
+EN: around 50 lab values, UMI Medicine
+
+DE: rund 45 Laborwerte, UMI Longevity
+EN: around 45 lab values, UMI Longevity
+
+DE: UMI Zellprofil plus Schwermetalle
+EN: UMI Cell Profile plus heavy metals
+
+DE: UMI Fokus Mikronährstoffe
+EN: UMI Focus Micronutrients
+
+DE: Fokusprofil
+EN: Focus profile
+
+DE: UMI Fokus Energie
+EN: UMI Focus Energy
+
+DE: UMI Fokus Stress
+EN: UMI Focus Stress
+
+DE: UMI Fokus Darm
+EN: UMI Focus Gut
+
+DE: UMI Fokus Umwelt
+EN: UMI Focus Environment
+
+DE: ab {€}, je nach Fragestellung
+EN: from {€}, depending on the question
+
+DE: 2 · Check-ups
+EN: 2 · Check-ups
+
+DE: UMI Check-ups
+EN: UMI Check-ups
+
+DE: Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.
+EN: Our Compass packages: consultation, measurements and laboratory in one process. The laboratory share is shown below each one.
+
+DE: Arztgespräch, VNS-Analyse und Befundbesprechung, ohne Labor
+EN: Medical consultation, ANS analysis and discussion of results, without laboratory
+
+DE: wie Start, mit UMI Kernprofil
+EN: like Start, with UMI Core Profile
+
+DE: wie Start, mit UMI Vitalprofil
+EN: like Start, with UMI Vital Profile
+
+DE: Gespräch, UMI Zellprofil, VNS-Analyse, Ultraschall, Befundbesprechung
+EN: Consultation, UMI Cell Profile, ANS analysis, ultrasound, discussion of results
+
+DE: wie Longevity Kompass, mit UMI Zellprofil Plus
+EN: like Longevity Compass, with UMI Cell Profile Plus
+
+DE: Mikronährstoffe im Labor, Prüfung der eingenommenen Präparate, schriftlicher Plan
+EN: Micronutrients in the laboratory, review of the supplements you take, written plan
+
+DE: Ursachen von Energiemangel finden
+EN: Finding the causes of low energy
+
+DE: Umwelt-Kompass
+EN: Environmental Compass
+
+DE: Umweltbelastung prüfen, Labor je nach Fragestellung
+EN: Checking environmental exposure, laboratory depending on the question
+
+DE: ca. {€} zzgl. Labor
+EN: approx. {€} plus laboratory
+
+DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
+EN: (laboratory UMI Focus Environment from {€}, depending on the question)
+
+DE: 3 · Infusionen
+EN: 3 · Infusions
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
+EN: Every price includes a short medical consultation before the infusion. The same infusion again within 4 weeks costs approx. {€} less, NAD+ approx. {€} less, because the consultation is then not charged again. Before the first NAD+ infusion there is a detailed information consultation, included in the price. A course costs the sum of the individual infusions.
+
+DE: Winter
+EN: =
+
+DE: Vitamin C 7,5 g, Zink, Lysin
+EN: Vitamin C 7.5 g, zinc, lysine
+
+DE: Winter Plus
+EN: =
+
+DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosäuren
+EN: Eumetabol Immun: ready-made preparation with vitamins, trace elements and amino acids
+
+DE: Myers-Infusion
+EN: Myers infusion
+
+DE: Vitamin C, B-Vitamine, Folsäure
+EN: Vitamin C, B vitamins, folic acid
+
+DE: Recharge
+EN: =
+
+DE: Mikronährstoff-Rezeptur als Fertigpräparat
+EN: Micronutrient formula as a ready-made preparation
+
+DE: Recharge Plus
+EN: =
+
+DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
+EN: extended micronutrient formula according to the practice protocol
+
+DE: Recharge Premium
+EN: =
+
+DE: Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen
+EN: Eumetabol Fatigue: ready-made preparation with micronutrients
+
+DE: Sport
+EN: =
+
+DE: vier Aminosäuren
+EN: four amino acids
+
+DE: Sport Plus
+EN: =
+
+DE: L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.
+EN: L-carnitine, glutathione, minerals, vitamin C, B vitamins, etc.
+
+DE: Night Out
+EN: =
+
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
+EN: Electrolytes, glucose, magnesium · best before the evening
+
+DE: Longevity
+EN: =
+
+DE: Eumetabol Detox: Fertigpräparat mit Mikronährstoffen
+EN: Eumetabol Detox: ready-made preparation with micronutrients
+
+DE: Longevity Plus
+EN: =
+
+DE: mit Spermidin
+EN: with spermidine
+
+DE: Longevity Premium
+EN: =
+
+DE: mit Polyphenolen aus der Olive (Oliphenolia)
+EN: with polyphenols from olives (Oliphenolia)
+
+DE: Glow
+EN: =
+
+DE: Rezeptur für Haut und Haar
+EN: Formula for skin and hair
+
+DE: Glow Plus
+EN: =
+
+DE: Rezeptur für Haut und Haar mit Spermidin
+EN: Formula for skin and hair with spermidine
+
+DE: Mito
+EN: =
+
+DE: Mitochondrien-Rezeptur
+EN: Mitochondria formula
+
+DE: Mito Plus
+EN: =
+
+DE: Mitochondrien-Rezeptur mit Spermidin
+EN: Mitochondria formula with spermidine
+
+DE: NAD+
+EN: =
+
+DE: NAD+ 250 mg, langsam über etwa 3 Stunden
+EN: NAD+ 250 mg, slowly over about 3 hours
+
+DE: 4 · Therapien
+EN: 4 · Treatments
+
+DE: Therapien
+EN: Treatments
+
+DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
+EN: Individual treatments and courses. Accompanying infusions are included in the price for INUSpheresis®.
+
+DE: INUSpherese, Aufklärungsgespräch
+EN: INUSpheresis®, information consultation
+
+DE: einmalig
+EN: one-off
+
+DE: INUSpherese, zwei Behandlungen
+EN: INUSpheresis®, two treatments
+
+DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
+EN: within 3 to 4 days, with accompanying infusions
+
+DE: INUSpherese, Folgebehandlung
+EN: INUSpheresis®, follow-up treatment
+
+DE: je Behandlung, mit Begleitinfusion
+EN: per treatment, with accompanying infusion
+
+DE: H.E.L.P.-Apherese, Aufklärungsgespräch
+EN: H.E.L.P. apheresis, information consultation
+
+DE: H.E.L.P.-Apherese, Sitzung
+EN: H.E.L.P. apheresis, session
+
+DE: verfügbar ab Anfang 2027, je Sitzung
+EN: available from early 2027, per session
+
+DE: je Sitzung
+EN: per session
+
+DE: Oxyvenierung
+EN: Oxyvenation
+
+DE: Kur mit 12 Sitzungen
+EN: Course of 12 sessions
+
+DE: Farblaser
+EN: Colour laser
+
+DE: Akupunktur
+EN: Acupuncture
+
+DE: bei unserer Heilpraktikerin, je Sitzung
+EN: with our naturopath, per session
+
+DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
+EN: Consultation with our phytopractitioner, 30, 45 or 60 minutes
+
+DE: 5 · Behandlungspakete
+EN: 5 · Treatment packages
+
+DE: Behandlungspakete
+EN: Treatment packages
+
+DE: Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.
+EN: Diagnostics and treatments in one package. The price applies to the whole package.
+
+DE: Darm-Balance
+EN: Gut Balance
+
+DE: Darmflora und Schleimhaut: Analyse und begleitende Behandlungen.
+EN: Gut flora and mucosa: analysis and accompanying treatments.
+
+DE: (darin enthalten Labor UMI Fokus Darm ca. {€})
+EN: (including laboratory UMI Focus Gut approx. {€})
+
+DE: Stress-Neustart
+EN: Stress Reset
+
+DE: Stress und Erschöpfung verstehen.
+EN: Understanding stress and exhaustion.
+
+DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
+EN: (including laboratory UMI Focus Stress approx. {€})
+
+DE: UMI Neustart
+EN: UMI Restart
+
+DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
+EN: Health check with UMI Vital Profile plus a Regeneration Programme.
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
+EN: Two treatments within 3 to 4 days, with accompanying diagnostics before and after.
+
+DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
+EN: The INUSpheresis® package, with an added whole-body hyperthermia session.
+
+DE: Mit einer zweiten Runde nach sechs Wochen.
+EN: With a second round after six weeks.
+
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
+EN: All prices are approximate prices under the German fee schedule for physicians (GOÄ); the amount depends on the actual scope. Plant Wisdom consultation incl. VAT, not a GOÄ service. Preventive services are generally not reimbursed by private health insurers.
+
+DE: Kostenvoranschlag auf Wunsch
+EN: Cost estimate on request
+
+DE: Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.
+EN: Ask us before treatment what it is likely to cost. We will give you transparent information. If you would like it in writing, for example for your insurer, we will prepare a cost estimate for you.
+
+DE: Hilfe beim Erstattungsantrag
+EN: Help with reimbursement claims
+
+DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
+EN: For your private health insurer or government allowance scheme (Beihilfe), we put together the necessary documents and explain what to submit.
+
+DE: Gesetzlich versichert?
+EN: Covered by statutory health insurance?
+
+DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.
+EN: You are very welcome as a self-paying patient. We will advise you openly on the costs beforehand.
+
+DE: Was kostet eine Blutwäsche (Apherese)?
+EN: What does blood purification (apheresis) cost?
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+EN: INUSpheresis® under the GOÄ: information consultation approx. {€}, two treatments within 3 to 4 days approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
+
+DE: Zahlt die private Krankenversicherung?
+EN: Will private health insurance pay?
+
+DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+EN: That depends on your plan and the medical justification. For treatment of an illness, insurers and Beihilfe often reimburse part of the cost. Preventive and longevity services are generally not reimbursed. It is best to ask your insurer in advance. On request, we will prepare a cost estimate for your enquiry.
+
+DE: Behandeln Sie gesetzlich Versicherte?
+EN: Do you treat patients with statutory health insurance?
+
+DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
+EN: Yes, as self-paying patients. We are a private practice and do not bill statutory health insurers.
+
+DE: Warum steht „voraussichtlich“ vor den Preisen?
+EN: Why does “estimated” appear before the prices?
+
+DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
+EN: Medical services must be billed according to the GOÄ. The exact amount depends on the services actually provided. Our prices describe what a package usually costs.
+
+DE: Gibt es Rabatte?
+EN: Are there discounts?
+
+DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
+EN: No. Doctors are not allowed to give discounts on treatments. If you receive the same infusion again within 4 weeks, it costs slightly less because the medical consultation is then not charged again under the GOÄ.
+
+DE: › Über uns
+EN: › About us
+
+DE: Über UMI Stuttgart
+EN: About UMI Stuttgart
+
+DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
+EN: The Umweltmedizinisches Institut Stuttgart (Institute for Environmental Medicine), UMI for short, has been a private practice in Stuttgart-Vaihingen since 2023. Our approach: we ask not only which complaints you have, but also where they may come from, for example the environment, diet, metabolism or lifestyle.
+
+DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
+EN: Under the UMI Stuttgart umbrella, two areas work together.
+
+DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere Medizin, Umweltmedizin und Regenerationsverfahren. Dazu gehört unser INUSpherese®-Zentrum, eines der wenigen in der Region.
+EN: stands for medical diagnostics and therapy, with focus areas such as internal medicine, environmental medicine and regeneration procedures. This includes our INUSpheresis® Center, one of the few in the region.
+
+DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
+EN: is for people who are healthy and want to stay that way, with check-ups, infusions and advice.
+
+DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
+EN: Our small team of doctor, registered nurses and practice management takes time for you. We work with detailed consultations, modern laboratory diagnostics and procedures that we explain to you openly and clearly.
+
+DE: Unsere Räume
+EN: Our rooms
+
+DE: Patientenwartezimmer in der Praxis
+EN: Patient waiting room in the practice
+
+DE: Das Team von UMI Stuttgart
+EN: The UMI Stuttgart team
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
+EN: Doctor, naturopath and registered nurses with many years of experience in dialysis and apheresis. We take time, listen and explain what we do.
+
+DE: Namrata Kafle, Ärztin für Innere Medizin
+EN: Namrata Kafle, physician for internal medicine
+
+DE: Ärztin für Innere Medizin
+EN: Physician for internal medicine
+
+DE: Werdegang
+EN: Career
+
+DE: 2011 Bachelor Medizin, Bangladesch
+EN: 2011 Bachelor of Medicine, Bangladesh
+
+DE: 2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal
+EN: 2013 Junior doctor, emergency and internal medicine, Kathmandu, Nepal
+
+DE: 2017 Assistenzärztin, AMEOS Gruppe Halberstadt
+EN: 2017 Junior doctor, AMEOS Group, Halberstadt
+
+DE: 2019 Approbation in Deutschland
+EN: 2019 Licence to practise medicine in Germany
+
+DE: 2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen
+EN: 2022 Junior doctor, internal medicine, RKH Bietigheim-Bissingen
+
+DE: 2023 Assistenzärztin, Filderklinik Stuttgart
+EN: 2023 Junior doctor, Filderklinik Stuttgart
+
+DE: Naturheilkunde
+EN: Naturopathy
+
+DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
+EN: Aurelia Bürgler, naturopath (Heilpraktikerin), relaxation therapist
+
+DE: Heilpraktikerin, Entspannungstherapeutin
+EN: Naturopath (Heilpraktikerin), relaxation therapist
+
+DE: 2012 Entspannungstherapeutin, Stuttgart
+EN: 2012 Relaxation therapist, Stuttgart
+
+DE: 2015 Zulassung als Heilpraktikerin, Tübingen
+EN: 2015 Licensed as a naturopath (Heilpraktikerin), Tübingen
+
+DE: seit 2015 eigene Praxis
+EN: own practice since 2015
+
+DE: 2023 bis 2026 Therapeutin im Börner Lebenswerk, Tübingen
+EN: 2023 to 2026 therapist at Börner Lebenswerk, Tübingen
+
+DE: INUSpherese-Zentrum und Pflege
+EN: INUSpheresis® Center and nursing
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+EN: Michaela Gusic, head of the INUSpheresis® Center, registered nurse specialising in nephrology
+
+DE: Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie
+EN: Head of the INUSpheresis® Center, registered nurse specialising in nephrology
+
+DE: 1998 examinierte Krankenschwester
+EN: 1998 Registered nurse
+
+DE: 1998 Dialyse, Klinikum Stuttgart
+EN: 1998 Dialysis, Klinikum Stuttgart
+
+DE: 2017 Leitung Dialysestation, Klinikum Stuttgart
+EN: 2017 Head of the dialysis unit, Klinikum Stuttgart
+
+DE: seit 2021 zertifizierte Qualitätsmanagement-Beauftragte
+EN: since 2021 certified quality management officer
+
+DE: 1999 examinierte Kinderkrankenschwester
+EN: 1999 Registered paediatric nurse
+
+DE: 2001 Kinderchirurgie, Schwäbisch Hall
+EN: 2001 Paediatric surgery, Schwäbisch Hall
+
+DE: 2004 Kinderdialyse, Universitätsklinikum Tübingen
+EN: 2004 Paediatric dialysis, Tübingen University Hospital
+
+DE: 2019 Hausarztpraxis Herrenberg
+EN: 2019 General practice, Herrenberg
+
+DE: 2025 Ausbildung Heilpflanzenkunde und Phytotherapie
+EN: 2025 Training in medicinal plants and phytotherapy
+
+DE: Verwaltung
+EN: Administration
+
+DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
+EN: Bini Göller, practice management, graduate in business administration (Dipl.-Betriebswirtin FH)
+
+DE: Bini Göller
+EN: =
+
+DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
+EN: Practice management, graduate in business administration (Dipl.-Betriebswirtin FH)
+
+DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
+EN: 2003 Graduate in business administration (Dipl.-Betriebswirtin FH), Reutlingen
+
+DE: Vertrieb und Controlling bei Bosch und der Daimler AG
+EN: Sales and controlling at Bosch and Daimler AG
+
+DE: 2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart
+EN: 2018 Head of secretariat, Institute for Psychoanalysis of the DPG Stuttgart
+
+DE: Was Patientinnen und Patienten über uns sagen,
+EN: To find out what patients say about us,
+
+DE: lesen Sie in unseren Bewertungen auf Google. Die Bewertungen stammen von Google-Nutzern, auf ihren Inhalt haben wir keinen Einfluss.
+EN: read our reviews on Google. The reviews come from Google users; we have no influence on their content.
+
+DE: Bewertungen auf Google
+EN: Reviews on Google
+
+DE: Wir suchen Verstärkung
+EN: We are hiring
+
+DE: für Pflege und Ärzteteam.
+EN: for our nursing and medical team.
+
+DE: Zu den Stellen
+EN: To the vacancies
+
+DE: Über uns
+EN: About us
+
+DE: › Unsere Räume
+EN: › Our rooms
+
+DE: Ruhige Räume für Gespräch und Behandlung
+EN: Quiet rooms for consultation and treatment
+
+DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
+EN: Our practice in Stuttgart-Vaihingen has its own rooms for consultations, infusions, heat therapy and apheresis. Here is a first impression.
+
+DE: Empfang
+EN: Reception
+
+DE: Patientenwartezimmer mit Stühlen und Tisch
+EN: Patient waiting room with chairs and table
+
+DE: Patientenwartezimmer
+EN: Patient waiting room
+
+DE: Helles Sprechzimmer mit Schreibtisch, Besucherstühlen und Pflanze
+EN: Bright consulting room with desk, visitor chairs and plant
+
+DE: Sprechzimmer
+EN: Consulting room
+
+DE: Sprechzimmer mit Schreibtisch, Regal und Untersuchungsliege
+EN: Consulting room with desk, shelf and examination couch
+
+DE: Heller Flur mit Bildern und Sitzgelegenheiten
+EN: Bright corridor with pictures and seating
+
+DE: Flur
+EN: Corridor
+
+DE: Behandlungsraum mit Apherese-Geräten und Liegen
+EN: Treatment room with apheresis machines and couches
+
+DE: Apherese-Raum
+EN: Apheresis room
+
+DE: Liege für die Ganzkörperhyperthermie
+EN: Couch for whole-body hyperthermia
+
+DE: Hyperthermie
+EN: Hyperthermia
+
+DE: › Karriere
+EN: › Careers
+
+DE: Karriere
+EN: Careers
+
+DE: Werden Sie Teil unseres Teams
+EN: Become part of our team
+
+DE: Gestalten Sie mit uns Medizin, die den Menschen in den Mittelpunkt stellt. Ein kleines Team, eine besondere Therapie und Zeit für Patientinnen und Patienten.
+EN: Help us shape medicine that puts people at the centre. A small team, a special therapy and time for patients.
+
+DE: Jetzt bewerben
+EN: Apply now
+
+DE: Voll- oder Teilzeit
+EN: Full-time or part-time
+
+DE: Dialyse- oder Apheresefachkraft (m/w/d)
+EN: Dialysis or apheresis specialist (m/f/d)
+
+DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
+EN: You care for patients during INUSpheresis® and H.E.L.P. apheresis. You have nursing training, ideally with dialysis experience. We offer regular working hours without classic hospital shifts.
+
+DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
+EN: Doctor (m/f/d) with an interest in environmental and holistic medicine
+
+DE: Sie haben eine Approbation und möchten Patientinnen und Patienten gründlich und mit Zeit betreuen. Wir behandeln Privatversicherte und Selbstzahler.
+EN: You hold a licence to practise medicine and want to care for patients thoroughly and with time. We treat privately insured and self-paying patients.
+
+DE: angestellt oder auf Honorarbasis
+EN: employed or freelance
+
+DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
+EN: Junior or specialist doctor as a regular locum (m/f/d)
+
+DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
+EN: Cover for holidays, training and sickness in our practice in Stuttgart-Vaihingen. Training in INUSpheresis® is included.
+
+DE: auf Honorarbasis
+EN: freelance
+
+DE: Ärztin oder Arzt im Ruhestand als regelmäßige Vertretung (m/w/d)
+EN: Retired doctor as a regular locum (m/f/d)
+
+DE: Wie oben, für erfahrene Kolleginnen und Kollegen, die weiter in einem kleinen Team arbeiten möchten.
+EN: As above, for experienced colleagues who would like to keep working in a small team.
+
+DE: Bewerbungen bitte per E-Mail an
+EN: Please send applications by e-mail to
+
+DE: Behandlungsraum für die INUSpherese
+EN: Treatment room for INUSpheresis®
+
+DE: › Studien
+EN: › Studies
+
+DE: Forschung · Apherese
+EN: Research · apheresis
+
+DE: Was Studien zeigen
+EN: What studies show
+
+DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
+EN: Most studies on INUSpheresis® and related apheresis procedures compare values before and after treatment. We have sorted them by measured values and noted the limits of each study. Whether a procedure is suitable for you is clarified by our doctor in a personal consultation.
+
+DE: Umweltstoffe: PFAS und Mikroplastik
+EN: Environmental substances: PFAS and microplastics
+
+DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
+EN: Whether environmental substances bound to proteins and fats in the blood can be reduced with apheresis procedures has been studied for several years.
+
+DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
+EN: Bornstein SR et al. · Brain Health 2026 · TU Dresden
+
+DE: Experimentelle Studie mit 34 Personen, je zwei Doppelfiltrationen (INUSpherese®)
+EN: Experimental study with 34 people, two double filtrations each (INUSpheresis®)
+
+DE: Ergebnis:
+EN: Result:
+
+DE: PFAS im Blut nach zwei Sitzungen um bis zu 25 % niedriger (Teilgruppe mit 14 Personen). Polyethylen-Partikel bei 4 Personen niedriger gemessen.
+EN: PFAS in the blood up to 25 % lower after two sessions (subgroup of 14 people). Polyethylene particles measured lower in 4 people.
+
+DE: Grenzen:
+EN: Limits:
+
+DE: Kleine Teilgruppen, ohne Kontrollgruppe. Die Autoren arbeiten eng mit dem Verfahren.
+EN: Small subgroups, no control group. The authors work closely with the procedure.
+
+DE: Zur Studie
+EN: To the study
+
+DE: Liu WS u. a. · Bioengineering 2023 · Taiwan
+EN: Liu WS et al. · Bioengineering 2023 · Taiwan
+
+DE: Vorher-nachher-Studie zur Doppelfiltration (DFPP)
+EN: Before-and-after study on double filtration (DFPP)
+
+DE: Nach der Doppelfiltration waren PFOS, ein häufiger PFAS-Stoff, und Entzündungswerte im Blut niedriger.
+EN: After double filtration, PFOS, a common PFAS substance, and inflammation markers in the blood were lower.
+
+DE: Ohne Kontrollgruppe. Unabhängig vom Hersteller der INUSpherese®.
+EN: No control group. Independent of the manufacturer of INUSpheresis®.
+
+DE: Gasiorowski R u. a. · JAMA Network Open 2022 · Melbourne
+EN: Gasiorowski R et al. · JAMA Network Open 2022 · Melbourne
+
+DE: Randomisierte Studie mit 285 Feuerwehrleuten über 12 Monate
+EN: Randomised study with 285 firefighters over 12 months
+
+DE: Regelmäßige Plasmaspende alle sechs Wochen senkte die PFAS-Spiegel im Blut um rund 30 %, deutlich mehr als in der Kontrollgruppe.
+EN: Regular plasma donation every six weeks lowered PFAS levels in the blood by around 30 %, considerably more than in the control group.
+
+DE: Anderes Verfahren (Plasmaspende), zeigt aber, dass sich PFAS über das Plasma verringern lassen.
+EN: A different procedure (plasma donation), but it shows that PFAS can be reduced via the plasma.
+
+DE: Journal of Clinical Apheresis 2025
+EN: =
+
+DE: Fallserie zur Doppelfiltration
+EN: Case series on double filtration
+
+DE: Im Filter (Eluat) fanden sich Schwermetalle, flüchtige organische Stoffe und weitere Umweltstoffe. Die Mengen schwankten stark.
+EN: Heavy metals, volatile organic compounds and other environmental substances were found in the filter (eluate). The amounts varied widely.
+
+DE: Kleine Fallzahl.
+EN: Small number of cases.
+
+DE: Scholkmann F, Gatti AM · Compounds 2022
+EN: =
+
+DE: Fallbericht, eine Person
+EN: Case report, one person
+
+DE: Im Eluat einer Doppelfiltration wurden mit dem Elektronenmikroskop Mikro- und Nanopartikel nachgewiesen.
+EN: Micro- and nanoparticles were detected with an electron microscope in the eluate of a double filtration.
+
+DE: Einzelfall, keine Aussage über die Menge im Körper.
+EN: Single case, no statement about the amount in the body.
+
+DE: ClinicalTrials.gov NCT07658443 · laufend
+EN: ClinicalTrials.gov NCT07658443 · ongoing
+
+DE: Registrierte Studie zur Doppelfiltration (DFPP)
+EN: Registered study on double filtration (DFPP)
+
+DE: Untersucht, ob die Doppelfiltration Mikroplastik und PFAS im Blut verringert.
+EN: Investigates whether double filtration reduces microplastics and PFAS in the blood.
+
+DE: Ergebnisse liegen noch nicht vor.
+EN: No results yet.
+
+DE: Entzündungswerte und Gerinnungseiweiße
+EN: Inflammation markers and clotting proteins
+
+DE: Entzündungswerte wie CRP und Gerinnungseiweiße wie Fibrinogen sind große Moleküle und werden deshalb im Filter zurückgehalten.
+EN: Inflammation markers such as CRP and clotting proteins such as fibrinogen are large molecules and are therefore retained in the filter.
+
+DE: CRP und Fibrinogen waren nach den Behandlungen niedriger.
+EN: CRP and fibrinogen were lower after the treatments.
+
+DE: Ohne Kontrollgruppe, Messung kurz nach der Behandlung.
+EN: No control group, measured shortly after treatment.
+
+DE: Studie 2025 · retrospektive Auswertung
+EN: Study 2025 · retrospective analysis
+
+DE: Doppelfiltration (DFPP), Auswertung vorhandener Behandlungsdaten
+EN: Double filtration (DFPP), analysis of existing treatment data
+
+DE: Aus dem Blutbild berechnete Entzündungsindizes waren nach der Doppelfiltration niedriger.
+EN: Inflammation indices calculated from the blood count were lower after double filtration.
+
+DE: Rückblickende Auswertung, ohne Kontrollgruppe.
+EN: Retrospective analysis, no control group.
+
+DE: Blutfette und Lipoprotein(a)
+EN: Blood lipids and lipoprotein(a)
+
+DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
+EN: Lipoprotein apheresis for greatly elevated Lp(a) is the best-studied field of application of apheresis.
+
+DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
+EN: LDL cholesterol and Lp(a) were lower after each session.
+
+DE: Ohne Kontrollgruppe.
+EN: No control group.
+
+DE: Klingel R u. a. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+EN: Klingel R et al. (Pro(a)LiFe) · Clinical Research in Cardiology 2017
+
+DE: Langzeitbeobachtung mit 170 Personen über fünf Jahre
+EN: Long-term observation of 170 people over five years
+
+DE: Lipoprotein-Apherese senkte Lp(a) je Sitzung um rund zwei Drittel. Schwere Herz-Kreislauf-Ereignisse gingen von 0,41 auf 0,06 pro Jahr zurück.
+EN: Lipoprotein apheresis lowered Lp(a) by around two thirds per session. Serious cardiovascular events fell from 0.41 to 0.06 per year.
+
+DE: Vorher-nachher-Vergleich ohne Kontrollgruppe, Lipoprotein-Apherese statt INUSpherese®.
+EN: Before-and-after comparison without a control group, lipoprotein apheresis instead of INUSpheresis®.
+
+DE: Yin X u. a. · Thieme 2022
+EN: Yin X et al. · Thieme 2022
+
+DE: Fachartikel zur Präzisionsmedizin in der Apherese
+EN: Article on precision medicine in apheresis
+
+DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
+EN: Describes which blood lipid and metabolic values can be measured and specifically lowered in therapeutic apheresis.
+
+DE: Übersicht, keine eigene Behandlungsstudie.
+EN: Review, not a treatment study of its own.
+
+DE: Connelly-Smith L u. a. · Journal of Clinical Apheresis 2023
+EN: Connelly-Smith L et al. · Journal of Clinical Apheresis 2023
+
+DE: Leitlinie der American Society for Apheresis (ASFA)
+EN: Guideline of the American Society for Apheresis (ASFA)
+
+DE: Bewertet für jedes Apherese-Verfahren und Einsatzgebiet, wie gut die Belege sind.
+EN: Rates the quality of evidence for each apheresis procedure and field of application.
+
+DE: Leitlinie, bewertet vor allem andere Apherese-Verfahren als die INUSpherese®.
+EN: Guideline, mainly rates apheresis procedures other than INUSpheresis®.
+
+DE: Biologisches Altern: aktuelle Forschung
+EN: Biological ageing: current research
+
+DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
+EN: Whether apheresis procedures influence values associated with ageing is a young field of research. No promise can be derived from it.
+
+DE: Buck Institute u. a. · Aging Cell 2025 · USA
+EN: Buck Institute et al. · Aging Cell 2025 · USA
+
+DE: Randomisierte, verblindete Studie mit Vergleichsgruppe, 42 Teilnehmende
+EN: Randomised, blinded study with a comparison group, 42 participants
+
+DE: Nach Plasmaaustausch zeigten mehrere epigenetische Messungen des biologischen Alters im Mittel niedrigere Werte als vorher.
+EN: After plasma exchange, several epigenetic measurements of biological age showed lower values on average than before.
+
+DE: Anderes Verfahren (Plasmaaustausch gegen Albumin). Ob das die Gesundheit verbessert, ist offen.
+EN: A different procedure (plasma exchange against albumin). Whether this improves health remains open.
+
+DE: Studie 2025 · TU Dresden
+EN: Study 2025 · TU Dresden
+
+DE: Vorher-nachher-Studie mit 12 Personen nach INUSpherese®
+EN: Before-and-after study with 12 people after INUSpheresis®
+
+DE: Bestimmte Eiweiße, die mit dem Älterwerden in Verbindung gebracht werden, waren nach der Behandlung verändert.
+EN: Certain proteins associated with ageing were changed after treatment.
+
+DE: Sehr kleine Gruppe, ohne Kontrollgruppe.
+EN: Very small group, no control group.
+
+DE: Hintergrund: Wie Mikroplastik in den Körper gelangt
+EN: Background: how microplastics enter the body
+
+DE: Qian N u. a. · PNAS 2024:
+EN: Qian N et al. · PNAS 2024:
+
+DE: In Flaschenwasser fanden sich mehr als 100.000 Plastikteilchen pro Liter, die meisten davon Nanoplastik.
+EN: Bottled water contained more than 100,000 plastic particles per litre, most of them nanoplastics.
+
+DE: Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:
+EN: =
+
+DE: Übersicht, wie Mikroplastik aus Gewässern über Lebensmittel zum Menschen gelangt und welche gesundheitlichen Fragen das aufwirft.
+EN: Review of how microplastics travel from water bodies via food to humans, and the health questions this raises.
+
+DE: Stand der Recherche: Dezember 2026. Die Links führen zu den Originalveröffentlichungen in Fachzeitschriften, bei PubMed oder im Studienregister. Diese Seite ersetzt keine ärztliche Beratung.
+EN: Research status: December 2026. The links lead to the original publications in journals, on PubMed or in the trial registry. This page does not replace medical advice.
+
+DE: Fragen zur Studienlage?
+EN: Questions about the evidence?
+
+DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
+EN: We are happy to discuss them in the information consultation on INUSpheresis®.
+
+DE: Zur INUSpherese®
+EN: To INUSpheresis®
+
+DE: › UMI Medizin
+EN: › UMI Medicine
+
+DE: Ursachen finden.
+EN: Finding causes.
+
+DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+EN: For people with persistent complaints who are looking for a thorough assessment and a therapy that is otherwise hardly available in Stuttgart. We combine conventional diagnostics with environmental medicine, apheresis and naturopathy.
+
+DE: Ärztliches Gespräch am Schreibtisch
+EN: Medical consultation at the desk
+
+DE: Schwerpunkte
+EN: Focus areas
+
+DE: Wo fangen wir an?
+EN: Where do we start?
+
+DE: In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.
+EN: In every focus area, treatment begins with a detailed first consultation, followed by diagnostics and a plan. We will tell you about the costs at any time, as a cost estimate on request.
+
+DE: Schwerpunkt
+EN: Focus area
+
+DE: Ganzheitliche Medizin
+EN: Holistic medicine
+
+DE: Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.
+EN: For anyone who does not know where to turn. We take your whole history and look for connections.
+
+DE: Innere Medizin
+EN: Internal medicine
+
+DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
+EN: Assessment with laboratory, ECG and ultrasound. Also as a preventive check-up.
+
+DE: Erschöpfung und Energie
+EN: Exhaustion and energy
+
+DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
+EN: Always tired, but your results are normal? We take a closer look.
+
+DE: Beschwerden nach Infektionen
+EN: Complaints after infections
+
+DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
+EN: When complaints persist after an infection or vaccination. Thorough assessment and support.
+
+DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
+EN: Heavy metals, solvents, PFAS: we ask about your environment and measure specifically.
+
+DE: Darm und Verdauung
+EN: Gut and digestion
+
+DE: Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.
+EN: Bloating, intolerances, a stomach that never settles? With microbiome analysis and a plan.
+
+DE: Klare Abläufe, voraussichtliche Kosten vorab
+EN: Clear procedures, estimated costs in advance
+
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
+EN: For a better overview, we also offer our diagnostics and therapies as packages. Of course, in consultation with our doctor, you can also receive all examinations and therapies individually at any time.
+
+DE: Paket
+EN: Package
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+EN: Two treatments within 3 to 4 days with measurements before and after and accompanying infusions. Plus a one-off information consultation for approx. {€}.
+
+DE: Zum Paket →
+EN: To the package →
+
+DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
+EN: Thorough assessment of persistent exhaustion, with a results consultation and treatment plan.
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
+EN: Whole-body hyperthermia, oxyvenation or colour laser as a course with a fixed schedule.
+
+DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
+EN: All prices are approximate prices under the GOÄ; the amount depends on the actual scope. Laboratory costs are shown separately.
+
+DE: Was wir in der Praxis anbieten
+EN: What we offer in the practice
+
+DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
+EN: Which therapy is suitable for you is decided together after the first consultation and the diagnostics.
+
+DE: Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.
+EN: Filtering blood plasma outside the body, with eluate analysis. The only provider in the Stuttgart area.
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung.
+EN: Off-label use, only after medical evaluation.
+
+DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
+EN: Controlled warming of the body, medically supervised.
+
+DE: Infusionstherapie
+EN: Infusion therapy
+
+DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
+EN: On medical prescription, tailored to your results.
+
+DE: Oxyvenierung nach Regelsberger
+EN: Oxyvenation according to Regelsberger
+
+DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
+EN: Small amounts of oxygen via the vein, as a course.
+
+DE: Intravasale Farblasertherapie
+EN: Intravascular colour laser therapy
+
+DE: Licht über eine feine Faser in der Vene, als Kur.
+EN: Light through a fine fibre in the vein, as a course.
+
+DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
+EN: Ear acupuncture with very fine needles, for example alongside treatment for pain. Usually barely noticeable, even for people who are afraid of needles. {€} per session, with our naturopath.
+
+DE: Neuraltherapie
+EN: Neural therapy
+
+DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
+EN: Targeted injections with a local anaesthetic, with our naturopath.
+
+DE: Labordiagnostik
+EN: Laboratory diagnostics
+
+DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.
+EN: Around 500 lab values: immune status, inflammation, microbiome, micronutrients, environmental substances and more.
+
+DE: Bei unserer Heilpraktikerin
+EN: With our naturopath
+
+DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
+EN: Aurelia Bürgler supports you with naturopathy, also alongside medical treatment. Topics:
+
+DE: Akupunktur und Schmerzbegleitung
+EN: Acupuncture and pain support
+
+DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
+EN: People who live with pain for a long time often take painkillers for years. Aurelia Bürgler uses ear acupuncture with very fine needles as an accompanying treatment, combined with a pulsation massage depending on the complaints. At the same time, it is worth looking at the cause, because pain is a signal. In nerve pain or migraine, for example, a micronutrient deficiency may play a role, which a
+
+DE: Blutuntersuchung
+EN: blood test
+
+DE: zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.
+EN: can reveal. Please only change your medication in consultation with your doctor.
+
+DE: Akupunktur: {€} je Sitzung.
+EN: Acupuncture: {€} per session.
+
+DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
+EN: In neural therapy according to Huneke, a local anaesthetic is injected specifically into the affected area. The aim is to calm irritated structures via the autonomic nervous system. The procedure combines naturopathic thinking with a conventional medical technique and is usually only slightly painful.
+
+DE: Segmenttherapie:
+EN: Segmental therapy:
+
+DE: kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.
+EN: small injections or infiltrations in the part of the body where the complaints are.
+
+DE: Störfeldtherapie:
+EN: Interference field therapy:
+
+DE: kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.
+EN: may be considered if segmental therapy does not help, for example at scars.
+
+DE: Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.
+EN: Common areas of use are painful muscle tension, irritated ligaments, tendons and muscle attachments, back and joint pain, and scars. Whether neural therapy is suitable for you is clarified in a consultation.
+
+DE: Stress und Entspannung
+EN: Stress and relaxation
+
+DE: Frauengesundheit
+EN: Women’s health
+
+DE: Kindergesundheit
+EN: Children’s health
+
+DE: Naturheilkunde und ganzheitliche Begleitung
+EN: Naturopathy and holistic support
+
+DE: Begleitung bei anhaltender Erschöpfung
+EN: Support for persistent exhaustion
+
+DE: Bei Interesse melden Sie sich bitte telefonisch.
+EN: If you are interested, please contact us by phone.
+
+DE: Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.
+EN: The “U” in UMI (Umwelt, environment): we ask about your home, work and everyday life and, where it makes sense, measure environmental substances in the body such as heavy metals, pesticides or selected PFAS.
+
+DE: Für Angehörige
+EN: For relatives
+
+DE: Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im
+EN: Are you looking for help for your mother, father or partner? In the
+
+DE: klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.
+EN: we clarify your questions, including about the burden, procedure and travel. You can also book appointments for another person.
+
+DE: Noch unsicher?
+EN: Still unsure?
+
+DE: Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.
+EN: In the preliminary consultation we clarify whether we can help you. If you live outside Baden-Württemberg, you can also have it by phone or video.
+
+DE: › Kinder
+EN: › Children
+
+DE: UMI Medizin · bei unserer Heilpraktikerin
+EN: UMI Medicine · with our naturopath
+
+DE: Kinder sind keine kleinen Erwachsenen.
+EN: Children are not small adults.
+
+DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
+EN: Higher, faster, further: even children today are caught between screens, pressure to perform and a full schedule. A child’s soul often has too little time to grow at its own pace. Our naturopath Aurelia Bürgler supports children and their parents with naturopathy, gently and with plenty of time.
+
+DE: Zwei Kinder liegen entspannt im Gras
+EN: Two children lying relaxed in the grass
+
+DE: Wir besprechen mit Ihnen, wie wir Ihr Kind begleiten können.
+EN: We discuss with you how we can support your child.
+
+DE: Wann Eltern zu uns kommen
+EN: When parents come to us
+
+DE: Elektronische Medien, Druck in der Schule, Veränderungen in der Familie, zu wenig Bewegung oder unausgewogenes Essen: Vieles davon spüren Kinder, auch wenn sie es nicht sagen können. Eltern kommen zu uns, wenn ihr Kind zum Beispiel
+EN: Electronic media, pressure at school, changes in the family, too little exercise or an unbalanced diet: children feel much of this, even if they cannot say so. Parents come to us when their child, for example,
+
+DE: schlecht ein- oder durchschläft
+EN: has trouble falling or staying asleep
+
+DE: ängstlich oder unruhig ist
+EN: is anxious or restless
+
+DE: sich schwer konzentrieren kann
+EN: finds it hard to concentrate
+
+DE: oft Bauchweh oder Verdauungsprobleme hat
+EN: often has stomach aches or digestive problems
+
+DE: zu Hautausschlägen neigt
+EN: tends to get skin rashes
+
+DE: sich häufig Infekte einfängt
+EN: often catches infections
+
+DE: über Kopfschmerzen klagt
+EN: complains of headaches
+
+DE: Bitte lassen Sie solche Beschwerden zuerst kinderärztlich abklären. Wir begleiten ergänzend.
+EN: Please have such complaints checked by a paediatrician first. We provide complementary support.
+
+DE: Wie wir begleiten
+EN: How we support
+
+DE: mit Ihnen und Ihrem Kind, in Ruhe und auf Augenhöhe.
+EN: with you and your child, calmly and as equals.
+
+DE: Gemeinsamer Plan
+EN: Joint plan
+
+DE: passend zum Alter, zum Alltag und zu dem, was Ihr Kind mag.
+EN: suited to the age, everyday life and what your child likes.
+
+DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu Hause machen kann.
+EN: with gentle naturopathic methods and exercises your child can also do at home.
+
+DE: Naturheilkunde für Kinder
+EN: Naturopathy for children
+
+DE: Womit wir arbeiten
+EN: What we work with
+
+DE: Homöopathie
+EN: Homeopathy
+
+DE: Ausgewählt nach einem ausführlichen Gespräch über Ihr Kind.
+EN: Selected after a detailed conversation about your child.
+
+DE: Bachblüten
+EN: Bach flowers
+
+DE: Als sanfte Begleitung in Phasen, die für Ihr Kind gerade schwer sind.
+EN: As gentle support in phases that are difficult for your child right now.
+
+DE: Darm
+EN: Gut
+
+DE: Darmaufbau
+EN: Gut restoration
+
+DE: Zum Beispiel nach einer Antibiotikatherapie, mit Ernährungstipps für den Familienalltag.
+EN: For example after antibiotic treatment, with nutrition tips for everyday family life.
+
+DE: Mitmachen
+EN: Taking part
+
+DE: Fingerübungen und Fantasiereisen
+EN: Finger exercises and guided imagery
+
+DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mit.
+EN: Very popular with children: this way they actively take part in their own support.
+
+DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
+EN: There is no scientific proof of efficacy for homeopathy and Bach flowers in the sense of conventional medicine. We use them as a complement and tell you openly what they can and cannot do.
+
+DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
+EN: “As a therapist and a mother, I see how happy children are to take part in gentle methods. Children are sensitive beings. They should be given all the time and all the love, especially in this fast-paced world.”
+
+DE: Ersetzt das den Besuch beim Kinderarzt?
+EN: Does this replace a visit to the paediatrician?
+
+DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
+EN: No. With acute, severe or unclear complaints, your child should see a paediatrician first. Naturopathic support is a complementary service, in consultation with medical treatment.
+
+DE: Ab welchem Alter kann ich mein Kind bringen?
+EN: From what age can I bring my child?
+
+DE: Wir begleiten Kinder jeden Alters. Bei jüngeren Kindern ist ein Elternteil immer dabei, bei Jugendlichen besprechen wir gemeinsam, wie es für alle passt.
+EN: We support children of all ages. With younger children, a parent is always present; with teenagers, we discuss together what works for everyone.
+
+DE: Wie läuft der erste Termin ab?
+EN: What happens at the first appointment?
+
+DE: Wir nehmen uns Zeit für das Gespräch mit Ihnen und Ihrem Kind: Was beschäftigt es, wie schläft und isst es, was ist in letzter Zeit passiert? Danach besprechen wir, welche Begleitung infrage kommt.
+EN: We take time to talk with you and your child: What is on their mind, how do they sleep and eat, what has happened recently? Then we discuss which support may be suitable.
+
+DE: Wer bezahlt das?
+EN: Who pays for it?
+
+DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
+EN: Naturopath services are billed according to the fee schedule for naturopaths (GebüH) and are paid by the patient. Some private supplementary insurance policies reimburse part of the cost. You will know the costs in advance.
+
+DE: › Ganzheitliche Medizin
+EN: › Holistic medicine
+
+DE: Ganzheitliche Medizin in Stuttgart
+EN: Holistic medicine in Stuttgart
+
+DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
+EN: Many complaints do not fit into any category. In our holistic medicine focus area, we take time for your whole history and combine conventional diagnostics with naturopathic procedures.
+
+DE: Ärztin fühlt den Puls am Handgelenk
+EN: Doctor feeling the pulse at the wrist
+
+DE: Sie haben mehrere Beschwerden und bisher keine Erklärung gefunden
+EN: You have several complaints and have not yet found an explanation
+
+DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
+EN: You would like a doctor who listens and looks for connections
+
+DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
+EN: You would like to combine conventional medicine and naturopathy
+
+DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
+EN: You do not know which focus area is the right one
+
+DE: Erstgespräch
+EN: First consultation
+
+DE: Ausführliche Anamnese und körperliche Untersuchung, etwa 45 bis 60 Minuten.
+EN: Detailed medical history and physical examination, about 45 to 60 minutes.
+
+DE: Gezielte Laboruntersuchungen und Messungen, je nach Fragestellung.
+EN: Targeted laboratory tests and measurements, depending on the question.
+
+DE: Wir erklären die Ergebnisse und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+EN: We explain the results and suggest a plan, with a cost estimate on request.
+
+DE: Therapie und Folgetermine, mit festen Ansprechpartnerinnen.
+EN: Therapy and follow-up appointments, with the same contact persons.
+
+DE: Weiter
+EN: Further reading
+
+DE: Welche Laborbausteine wir einsetzen und wofür.
+EN: Which laboratory modules we use and what for.
+
+DE: Zur Diagnostik →
+EN: To diagnostics →
+
+DE: Was ist der Unterschied zur Inneren Medizin?
+EN: What is the difference from internal medicine?
+
+DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
+EN: Internal medicine specifically assesses organs and metabolism. Holistic medicine is the broader entry point and includes living conditions, environment and naturopathy.
+
+DE: Bringe ich Vorbefunde mit?
+EN: Should I bring previous results?
+
+DE: Ja, bitte. Arztbriefe, Laborwerte und eine Liste Ihrer Medikamente helfen uns, nichts doppelt zu machen.
+EN: Yes, please. Doctors’ letters, lab values and a list of your medication help us avoid doing anything twice.
+
+DE: Wie lange dauert das Erstgespräch?
+EN: How long does the first consultation take?
+
+DE: In der Regel 45 bis 60 Minuten.
+EN: Usually 45 to 60 minutes.
+
+DE: › Umweltmedizin
+EN: › Environmental medicine
+
+DE: Umweltmedizin in Stuttgart
+EN: Environmental medicine in Stuttgart
+
+DE: Stoffe aus der Umwelt, zum Beispiel Metalle, Pestizide oder Weichmacher, können den Körper belasten. Bei UMI gehört diese Frage fest zu unserer Ursachensuche: Wir schauen, ob solche Belastungen bei Ihren Beschwerden eine Rolle spielen könnten, und untersuchen das gezielt in Blut, Urin oder Eluat. Das „U“ in UMI steht genau dafür.
+EN: Substances from the environment, such as metals, pesticides or plasticisers, can burden the body. At UMI, this question is a fixed part of our search for causes: we look at whether such exposures could play a role in your complaints and examine this specifically in blood, urine or eluate. That is exactly what the “U” in UMI stands for.
+
+DE: Einzelner Baum im Morgenlicht
+EN: A single tree in the morning light
+
+DE: Wichtig:
+EN: Important:
+
+DE: Wir untersuchen den Menschen, nicht die Wohnung. Messungen von Raumluft, Schimmel oder Baustoffen vor Ort gehören zur Baubiologie und sind nicht unser Angebot. Wenn das sinnvoll erscheint, sagen wir es Ihnen.
+EN: We examine the person, not the home. Measurements of indoor air, mould or building materials on site belong to building biology and are not part of our service. If it seems sensible, we will tell you.
+
+DE: Sie haben anhaltende Beschwerden und fragen sich, ob Ihre Umgebung damit zu tun haben könnte
+EN: You have persistent complaints and wonder whether your environment could be related
+
+DE: Sie waren beruflich oder privat Metallen, Lösungsmitteln oder Pestiziden ausgesetzt
+EN: You have been exposed to metals, solvents or pesticides at work or in private life
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere
+EN: You react more sensitively than others to fragrances, chemicals or fumes
+
+DE: Sie möchten wissen, ob und welche Umweltstoffe sich in Blut, Urin oder Eluat messen lassen
+EN: You would like to know whether and which environmental substances can be measured in blood, urine or eluate
+
+DE: Ausführliche umweltmedizinische Anamnese: Wohnung, Arbeitsplatz, Hobbys, Ernährung, Zahnmaterialien, frühere Belastungen.
+EN: Detailed environmental medical history: home, workplace, hobbies, diet, dental materials, past exposures.
+
+DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte PFAS in Blut, Urin oder Eluat, außerdem oxidativer Stress und Zellenergie.
+EN: Targeted measurements, for example heavy metals, pesticides and selected PFAS in blood, urine or eluate, as well as oxidative stress and cellular energy.
+
+DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
+EN: We interpret the values and tell you openly what they mean and what they do not.
+
+DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
+EN: Recognising and reducing everyday exposures, accompanying nutrient therapy and, where suitable, further procedures. With a cost estimate on request.
+
+DE: Woher Belastungen kommen können
+EN: Where exposures can come from
+
+DE: Was wir im Gespräch erfragen
+EN: What we ask about in the consultation
+
+DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
+EN: In the first consultation we ask which substances you may have come into contact with. This helps us decide which lab values make sense.
+
+DE: Wohnung
+EN: Home
+
+DE: Zuhause
+EN: At home
+
+DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
+EN: Clues to possible sources, such as renovations, wood preservatives or damp. This information feeds into the choice of lab values.
+
+DE: Beruf
+EN: Work
+
+DE: Arbeitsplatz
+EN: Workplace
+
+DE: Metalle, Lösungsmittel, Pestizide oder Stäube, auch aus früheren Jobs.
+EN: Metals, solvents, pesticides or dusts, including from previous jobs.
+
+DE: Alltag
+EN: Everyday life
+
+DE: Produkte
+EN: Products
+
+DE: Beschichtete Pfannen, Verpackungen, Textilien und Kosmetik, zum Beispiel mit PFAS.
+EN: Coated pans, packaging, textiles and cosmetics, for example with PFAS.
+
+DE: Ernährung
+EN: Diet
+
+DE: Wasser und Nahrung
+EN: Water and food
+
+DE: Rückstände in Lebensmitteln, Fisch, Trinkwasser und alten Leitungen.
+EN: Residues in food, fish, drinking water and old pipes.
+
+DE: Was wir messen können
+EN: What we can measure
+
+DE: Je nach Fragestellung in Blut, Urin oder Eluat.
+EN: Depending on the question, in blood, urine or eluate.
+
+DE: Schwermetalle, z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen
+EN: Heavy metals, e.g. aluminium, lead, cadmium, mercury, arsenic
+
+DE: Pestizide und ausgewählte PFAS
+EN: Pesticides and selected PFAS
+
+DE: Oxidativer Stress, Glutathion, Q10
+EN: Oxidative stress, glutathione, Q10
+
+DE: Zellenergie und Mitochondrienfunktion
+EN: Cellular energy and mitochondrial function
+
+DE: Entzündungs- und Immunstatus
+EN: Inflammation and immune status
+
+DE: Mikronährstoffe, die der Körper für den Umgang mit Belastungen braucht
+EN: Micronutrients the body needs to cope with exposures
+
+DE: Belastungsquellen im Alltag erkennen und verringern
+EN: Recognising and reducing sources of exposure in everyday life
+
+DE: Orthomolekulare und funktionelle Nährstofftherapie
+EN: Orthomolecular and functional nutrient therapy
+
+DE: Ernährung, Darm und Lebensstil
+EN: Diet, gut and lifestyle
+
+DE: Wenn es passt: Ganzkörperhyperthermie oder
+EN: Where suitable: whole-body hyperthermia or
+
+DE: , jeweils nach ärztlicher Prüfung
+EN: , each after medical evaluation
+
+DE: Wir versprechen keine „Entgiftung“. Wir messen, ordnen ein und planen gemeinsam, was sinnvoll ist.
+EN: We do not promise “detox”. We measure, interpret and plan together what makes sense.
+
+DE: UMI Fokusprofil
+EN: UMI focus profile
+
+DE: Belastung mit Umweltstoffen, gezielt nach Ihrer Fragestellung.
+EN: Exposure to environmental substances, targeted to your question.
+
+DE: Werte im Detail
+EN: Values in detail
+
+DE: Schwermetalle in Vollblut oder Urin
+EN: Heavy metals in whole blood or urine
+
+DE: Schimmel
+EN: Mould
+
+DE: Mikroplastik
+EN: Microplastics
+
+DE: Umfang je nach Fragestellung
+EN: Scope depending on the question
+
+DE: Enthalten in:
+EN: Included in:
+
+DE: Paket zur Umweltmedizin
+EN: Environmental medicine package
+
+DE: Umweltbelastung prüfen: Welchen Stoffen bin ich ausgesetzt?
+EN: Checking environmental exposure: which substances am I exposed to?
+
+DE: Ärztliches Gespräch
+EN: Medical consultation
+
+DE: Labordiagnostik auf Umweltbelastungen wie Schwermetalle, Schimmel oder Mikroplastik
+EN: Laboratory diagnostics for environmental exposures such as heavy metals, mould or microplastics
+
+DE: Befundbesprechung
+EN: Discussion of results
+
+DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
+EN: The scope of diagnostics and the price depend on your complaints
+
+DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
+EN: Environmental medicine deals with how substances from the environment can affect the body. At UMI it is part of the medical search for causes: we ask about possible exposures, measure selected substances in the body and interpret the values together with your complaints.
+
+DE: Messen Sie auch Schadstoffe in meiner Wohnung?
+EN: Do you also measure pollutants in my home?
+
+DE: Nein. Wir untersuchen, ob sich Stoffe im Körper nachweisen lassen. Für Messungen in Innenräumen sind Baubiologinnen und Baubiologen oder Sachverständige die richtigen Ansprechpartner.
+EN: No. We examine whether substances can be detected in the body. For indoor measurements, building biologists or experts are the right people to contact.
+
+DE: Kann man Umweltstoffe im Körper messen?
+EN: Can environmental substances be measured in the body?
+
+DE: Viele ja, zum Beispiel Schwermetalle, bestimmte Pestizide und ausgewählte PFAS, je nach Stoff in Blut, Urin oder Eluat. Das Eluat sind die Rückstände, die bei einer INUSpherese® im Filter bleiben. Welche Messungen in Ihrem Fall sinnvoll sind, legen wir nach dem Erstgespräch fest, damit nur gemacht wird, was weiterhilft.
+EN: Many can, for example heavy metals, certain pesticides and selected PFAS, depending on the substance in blood, urine or eluate. The eluate is the residue that remains in the filter during INUSpheresis®. Which measurements make sense in your case is decided after the first consultation, so that only what helps is done.
+
+DE: Wie lässt sich eine Schwermetallbelastung testen?
+EN: How can heavy metal exposure be tested?
+
+DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
+EN: With a laboratory test of whole blood or urine, depending on the metal and the question. Which metals make sense is decided in the first consultation. Our UMI Focus Environment profile (further down this page) combines the most common values, plus mould and microplastics. We then discuss the values with you.
+
+DE: Was ist, wenn erhöhte Werte gefunden werden?
+EN: What if elevated values are found?
+
+DE: Dann besprechen wir zuerst, woher die Belastung kommen könnte und wie Sie sie im Alltag verringern. Welche weiteren Schritte sinnvoll sind, entscheiden wir gemeinsam.
+EN: Then we first discuss where the exposure could come from and how you can reduce it in everyday life. We decide together which further steps make sense.
+
+DE: Gehört die INUSpherese® dazu?
+EN: Is INUSpheresis® part of it?
+
+DE: Sie ist eine von mehreren Möglichkeiten. Ob sie für Sie infrage kommt, klären wir in einem eigenen Arztgespräch.
+EN: It is one of several options. Whether it is suitable for you is clarified in a separate medical consultation.
+
+DE: Umweltmedizinische Diagnostik ist meist eine Selbstzahlerleistung. Private Versicherungen erstatten je nach Tarif und Anlass. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch als Kostenvoranschlag.
+EN: Environmental medical diagnostics are usually paid by the patient. Private insurers reimburse depending on the plan and the reason. We are happy to tell you about the costs in advance, as a cost estimate on request.
+
+DE: › Darm und Verdauung
+EN: › Gut and digestion
+
+DE: Darm und Verdauung: Mikrobiom verstehen
+EN: Gut and digestion: understanding the microbiome
+
+DE: Blähungen, wechselnder Stuhlgang, ein Bauch, der nicht zur Ruhe kommt, oder Lebensmittel, die Sie plötzlich nicht mehr vertragen: Der Darm meldet sich oft leise, aber hartnäckig. Wir klären gründlich ab, sehen uns Ihr Mikrobiom an und machen daraus einen Plan.
+EN: Bloating, changing bowel habits, a stomach that never settles, or foods you suddenly no longer tolerate: the gut often speaks quietly but persistently. We carry out a thorough assessment, look at your microbiome and turn it into a plan.
+
+DE: Hände formen ein Herz auf dem Bauch
+EN: Hands forming a heart on the belly
+
+DE: Sie haben seit Längerem Verdauungsbeschwerden ohne klare Erklärung
+EN: You have had digestive complaints for some time without a clear explanation
+
+DE: Sie vermuten, dass Sie bestimmte Lebensmittel nicht vertragen
+EN: You suspect that you do not tolerate certain foods
+
+DE: Sie möchten wissen, wie es um Ihre Darmflora steht
+EN: You would like to know the state of your gut flora
+
+DE: Sie haben schon einiges ausprobiert und suchen einen Plan, der zu Ihren Werten passt
+EN: You have already tried a lot and are looking for a plan that fits your results
+
+DE: Beschwerden, Ernährung, Medikamente, Vorbefunde, körperliche Untersuchung.
+EN: Complaints, diet, medication, previous results, physical examination.
+
+DE: Mikrobiom-Analyse aus dem Stuhl, Tests auf Nahrungsmittelunverträglichkeiten, Labor nach Bedarf, Ultraschall des Bauches.
+EN: Microbiome analysis from stool, tests for food intolerances, laboratory as needed, abdominal ultrasound.
+
+DE: Wir erklären die Ergebnisse verständlich und schlagen einen Plan vor, auf Wunsch mit Kostenvoranschlag.
+EN: We explain the results clearly and suggest a plan, with a cost estimate on request.
+
+DE: Darmaufbau und Mikrobiom-Management, Ernährung und Nährstoffe, mit Kontrolle nach einigen Monaten.
+EN: Gut restoration and microbiome management, diet and nutrients, with a check after a few months.
+
+DE: Mikrobiom-Analyse
+EN: Microbiome analysis
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion, aus einer Stuhlprobe.
+EN: Gut flora, bacterial balance, inflammation and barrier function, from a stool sample.
+
+DE: Klären
+EN: Clarify
+
+DE: Unverträglichkeiten
+EN: Intolerances
+
+DE: Gezielte Tests auf Nahrungsmittelunverträglichkeiten, dazu bei Bedarf Histamin und Mastzellen.
+EN: Targeted tests for food intolerances, plus histamine and mast cells if needed.
+
+DE: Begleiten
+EN: Support
+
+DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgestimmt auf Ihre Befunde.
+EN: Microbiome management, diet and functional nutrient therapy, tailored to your results.
+
+DE: Infusion Darmgesundheit:
+EN: Gut health infusion:
+
+DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
+EN: a nutrient infusion as part of gut restoration, after diagnostics and on medical recommendation. Approx. {€}
+
+DE: je Infusion, inklusive ärztlichem Gespräch.
+EN: per infusion, including a medical consultation.
+
+DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+EN: * Before the first infusion, our doctor holds a detailed information consultation, included in the price. If you receive the infusion again within 4 weeks, the consultation is not charged again and the infusion costs approx. {€} less. Billed under the GOÄ after treatment.
+
+DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
+EN: In addition to medical care, our phytopractitioner Evelyn Gentsch offers advice on medicinal plants in everyday life, for example on preparation or interactions. It does not replace treatment.
+
+DE: Mehr zum Pflanzenwissen
+EN: More about Plant Wisdom
+
+DE: Mikrobiom und mehr
+EN: Microbiome and more
+
+DE: Alle Laborbausteine im Überblick.
+EN: All laboratory modules at a glance.
+
+DE: Paket für Darm und Verdauung
+EN: Package for gut and digestion
+
+DE: Histamin im Stuhl
+EN: Histamine in stool
+
+DE: Empfehlung zu Nahrungsergänzung je nach Befund
+EN: Supplement recommendation depending on results
+
+DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
+EN: 1 gut health infusion on medical recommendation
+
+DE: Diagnostik im Detail
+EN: Diagnostics in detail
+
+DE: Mikrobiom-Analyse mit Sequenzierung (lab4gut NGS advanced)
+EN: Microbiome analysis with sequencing (lab4gut NGS advanced)
+
+DE: Endotoxin-Index
+EN: Endotoxin index
+
+DE: Calprotectin
+EN: =
+
+DE: Alpha-1-Antitrypsin
+EN: Alpha-1 antitrypsin
+
+DE: Was zeigt eine Mikrobiom-Analyse?
+EN: What does a microbiome analysis show?
+
+DE: Welche Bakterien in Ihrem Darm leben und in welchem Verhältnis, dazu Hinweise auf Entzündung und die Barrierefunktion der Darmschleimhaut. Was das für Sie bedeutet, besprechen wir im Befundgespräch.
+EN: Which bacteria live in your gut and in what proportions, plus indications of inflammation and the barrier function of the intestinal mucosa. We discuss what this means for you in the results consultation.
+
+DE: Muss ich dafür zur Darmspiegelung?
+EN: Do I need a colonoscopy for this?
+
+DE: Nein. Die Mikrobiom-Analyse wird aus einer Stuhlprobe gemacht, die Sie zu Hause nehmen. Ob zusätzlich eine Darmspiegelung sinnvoll ist, klären wir mit Ihnen und Ihrer Hausärztin oder Ihrem Hausarzt.
+EN: No. The microbiome analysis is done from a stool sample that you take at home. Whether a colonoscopy also makes sense is clarified with you and your GP.
+
+DE: Verkaufen Sie Präparate?
+EN: Do you sell supplements?
+
+DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher Dosis. Kaufen können Sie sie, wo Sie möchten.
+EN: No. If supplements make sense, we tell you which ones and in what dose. You can buy them wherever you like.
+
+DE: › Erschöpfung und Energie
+EN: › Exhaustion and energy
+
+DE: Erschöpfung und Energie: wenn Sie ständig müde sind
+EN: Exhaustion and energy: when you are always tired
+
+DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+EN: Many people feel permanently exhausted although their routine results are normal. We take these complaints between the findings seriously and look specifically for causes, for example in cellular energy, micronutrients, hormones and stress regulation.
+
+DE: Erschöpfte Frau liegt im Bett
+EN: Exhausted woman lying in bed
+
+DE: Sie sind seit Monaten müde und erschöpft
+EN: You have been tired and exhausted for months
+
+DE: Die Werte beim Hausarzt sind „normal“
+EN: Your GP says your results are “normal”
+
+DE: Schlaf und Urlaub bringen keine Erholung mehr
+EN: Sleep and holidays no longer help you recover
+
+DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
+EN: You want to understand the cause before you take anything
+
+DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
+EN: Understanding stress and exhaustion: consultation, neurostress profile, micronutrients, HRV measurement, discussion of results and one infusion.
+
+DE: Paket bei Stress und Erschöpfung
+EN: Package for stress and exhaustion
+
+DE: Neurostress-Profil
+EN: Neurostress profile
+
+DE: Diagnostik der Mikronährstoffe
+EN: Micronutrient diagnostics
+
+DE: 1 Infusion mit Mitochondrien-Rezeptur
+EN: 1 infusion with mitochondria formula
+
+DE: Neurostress-Profil (Speichel und Urin)
+EN: Neurostress profile (saliva and urine)
+
+DE: Schilddrüsenhormone
+EN: Thyroid hormones
+
+DE: hs-CRP und Interleukin-6
+EN: hs-CRP and interleukin-6
+
+DE: Früher hieß das Sub-Health-Sprechstunde?
+EN: Was this previously called the sub-health consultation?
+
+DE: Ja. Inhaltlich ist es dasselbe, der neue Name sagt besser, worum es geht.
+EN: Yes. The content is the same; the new name says better what it is about.
+
+DE: › Beschwerden nach Infektionen
+EN: › Complaints after infections
+
+DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
+EN: Some complaints persist for weeks and months after an infection or vaccination, such as exhaustion, concentration problems or exercise intolerance. We carry out a thorough assessment and support you with a plan that fits your capacity.
+
+DE: Zwei Hände halten sich
+EN: Two hands holding each other
+
+DE: Ihre Beschwerden bestehen seit einer Infektion oder Impfung
+EN: Your complaints have persisted since an infection or vaccination
+
+DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
+EN: You have already had many examinations without an explanation
+
+DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
+EN: You are looking for a practice experienced with persistent exhaustion
+
+DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
+EN: You would like to know whether apheresis could be an option for you
+
+DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
+EN: In the practice, or by phone or video if you live outside Baden-Württemberg.
+
+DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
+EN: Detailed medical history, examination, review of your previous results.
+
+DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung.
+EN: Depending on the picture, immune status, inflammation markers, cellular energy, nervous system measurement.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
+EN: Gentle and step by step, with a cost estimate on request. We discuss openly whether apheresis could make sense.
+
+DE: Therapie
+EN: Therapy
+
+DE: Wie INUSpherese und H.E.L.P. funktionieren.
+EN: How INUSpheresis® and H.E.L.P. work.
+
+DE: Zur Apherese →
+EN: To apheresis →
+
+DE: Behandeln Sie Long-COVID und Post-Vac?
+EN: Do you treat long COVID and post-vaccination syndrome?
+
+DE: Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen.
+EN: We care for people with persistent complaints after infections and vaccinations. Which diagnostics and treatment make sense in your case is clarified in the first consultation. We cannot promise a cure.
+
+DE: Kann ich das Gespräch per Video führen?
+EN: Can I have the consultation by video?
+
+DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.
+EN: Yes, for patients who live outside Baden-Württemberg, the preliminary consultation is possible by phone or video.
+
+DE: Was ist mit der Apherese?
+EN: What about apheresis?
+
+DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
+EN: Apheresis is one of several options. Whether it is suitable for you is examined in the advisory consultation. It is not approved for some applications. We inform you about this beforehand.
+
+DE: › Energie-Kompass
+EN: › Energy Compass
+
+DE: Paket · UMI Medizin
+EN: Package · UMI Medicine
+
+DE: Energie-Kompass: wenn Sie immer müde sind
+EN: Energy Compass: when you are always tired
+
+DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
+EN: For anyone who has felt exhausted for a long time although their routine results are normal. The Energy Compass looks at stress regulation, cellular energy, micronutrients and the thyroid, and ends with a treatment plan.
+
+DE: Müder Mann fasst sich an die Stirn
+EN: Tired man touching his forehead
+
+DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
+EN: First consultation in the exhaustion and energy focus area
+
+DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
+EN: : neurostress, cellular energy, micronutrients and thyroid
+
+DE: Mineralstoffe, Vitamin D und B-Vitamine
+EN: Minerals, vitamin D and B vitamins
+
+DE: Mitochondrienfunktion und Coenzym Q10
+EN: Mitochondrial function and coenzyme Q10
+
+DE: Schilddrüse: TSH, fT3, fT4
+EN: Thyroid: TSH, fT3, fT4
+
+DE: Befundgespräch mit Therapieplan
+EN: Results consultation with treatment plan
+
+DE: Auf Wunsch Nervensystem-Messung (VNS)
+EN: Nervous system measurement (ANS) on request
+
+DE: Ausführliche Anamnese, etwa 45 Minuten.
+EN: Detailed medical history, about 45 minutes.
+
+DE: Labor und VNS-Messung
+EN: Laboratory and ANS measurement
+
+DE: Blutabnahme und Messung, am selben Tag möglich.
+EN: Blood sample and measurement, possible on the same day.
+
+DE: Die Ergebnisse liegen meist nach zwei bis drei Wochen vor.
+EN: The results are usually available after two to three weeks.
+
+DE: Ergebnisse verstehen, Plan festlegen.
+EN: Understanding the results, agreeing on a plan.
+
+DE: Sie sind seit Monaten erschöpft
+EN: You have been exhausted for months
+
+DE: Ihre Werte beim Hausarzt sind unauffällig
+EN: Your GP’s results are normal
+
+DE: Sie wollen wissen, woran es liegt
+EN: You want to know the cause
+
+DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
+EN: You have acute complaints that need to be clarified quickly
+
+DE: Sie suchen nur eine einzelne Infusion
+EN: You are only looking for a single infusion
+
+DE: Ist der Energie-Kompass auch für gesunde Menschen?
+EN: Is the Energy Compass also for healthy people?
+
+DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen möchte, ist beim Longevity Kompass richtig.
+EN: It is intended for people with complaints. If you want preventive care without complaints, the Longevity Compass is the right choice.
+
+DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
+EN: Depending on the results, we recommend, for example, targeted micronutrients, infusions, stress training or a Regeneration Programme.
+
+DE: Gesund, aber neugierig auf Ihre Werte?
+EN: Healthy, but curious about your values?
+
+DE: Zum Longevity Kompass
+EN: To the Longevity Compass
+
+DE: › Regenerationskuren
+EN: › Regeneration Programmes
+
+DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
+EN: Three procedures, each as a course with a fixed schedule and an estimated price: whole-body hyperthermia, oxyvenation and intravascular colour laser. Every course begins with a medical consultation in which we check whether it suits you.
+
+DE: Hyperthermie-Liege in der Praxis
+EN: Hyperthermia couch in the practice
+
+DE: einzeln buchbar
+EN: bookable individually
+
+DE: Kontrollierte Erwärmung des ganzen Körpers auf etwa 38,5 bis 40,5 °C mit wassergefilterter Infrarot-A-Strahlung (Gerät von Ardenne), ärztlich überwacht. Je Sitzung etwa 1,5 bis 3 Stunden mit Ruhephase.
+EN: Controlled warming of the whole body to about 38.5 to 40.5 °C with water-filtered infrared A radiation (device by von Ardenne), medically supervised. About 1.5 to 3 hours per session including a rest phase.
+
+DE: ca. {€} je Sitzung
+EN: approx. {€} per session
+
+DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+EN: plus a one-off approx. {€} for the information consultation. We decide together how many sessions make sense.
+
+DE: nach Regelsberger, 12 Sitzungen
+EN: according to Regelsberger, 12 sessions
+
+DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene gegeben, mit einem eigens dafür gebauten Gerät. Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten.
+EN: Medical oxygen is given slowly in small portions via a vein, using a purpose-built device. The oxygen administration takes about 10 to 30 minutes.
+
+DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
+EN: Single session approx. {€}, plus a one-off approx. {€} for the information consultation (included in the course price)
+
+DE: Oxyvenierung buchen
+EN: Book oxyvenation
+
+DE: intravasale Farblasertherapie, 12 Sitzungen
+EN: intravascular colour laser therapy, 12 sessions
+
+DE: Laserlicht bestimmter Wellenlängen wird über eine sterile Lichtfaser direkt in der Vene abgegeben (Gerät von Weber Medical). Eine Sitzung dauert etwa 20 bis 60 Minuten.
+EN: Laser light of specific wavelengths is delivered directly into the vein via a sterile light fibre (device by Weber Medical). A session takes about 20 to 60 minutes.
+
+DE: Farblaser buchen
+EN: Book colour laser
+
+DE: Alles zur Ganzkörperhyperthermie
+EN: All about whole-body hyperthermia
+
+DE: Die Verfahren im Detail
+EN: The procedures in detail
+
+DE: So funktionieren Oxyvenierung und Farblaser
+EN: How oxyvenation and colour laser work
+
+DE: Oxyvenierung nach Dr. Regelsberger
+EN: Oxyvenation according to Dr Regelsberger
+
+DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
+EN: In oxyvenation, also called intravenous oxygen therapy, a special device slowly delivers medical oxygen in very small portions via an access into the vein. There, the fine oxygen bubbles spread and are absorbed by the blood. According to Dr Regelsberger’s treatment concept, the aim is the regulation of the vessels and the finest blood vessels (microcirculation). You lie comfortably and are looked after the whole time.
+
+DE: Dauer:
+EN: Duration:
+
+DE: Die Sauerstoffgabe dauert etwa 10 bis 30 Minuten. Üblich sind mehrere Sitzungen pro Woche über einige Wochen.
+EN: The oxygen administration takes about 10 to 30 minutes. Several sessions per week over a few weeks are usual.
+
+DE: Wann wir nicht behandeln:
+EN: When we do not treat:
+
+DE: akute schwere Erkrankungen wie ein frischer Herzinfarkt oder Schlaganfall
+EN: acute serious illnesses such as a recent heart attack or stroke
+
+DE: akute Infektion mit hohem Fieber oder Lungenentzündung
+EN: acute infection with high fever or pneumonia
+
+DE: Loch in der Herzscheidewand, auch ein offenes Foramen ovale (PFO)
+EN: a hole in the cardiac septum, including a patent foramen ovale (PFO)
+
+DE: Morbus Osler
+EN: Osler’s disease
+
+DE: Schwangerschaft
+EN: Pregnancy
+
+DE: nach einer Lungenembolie und bei weiteren Herz- oder Lungenerkrankungen nur nach sorgfältiger ärztlicher Prüfung
+EN: after a pulmonary embolism and with other heart or lung diseases only after careful medical evaluation
+
+DE: Bei der intravasalen Lasertherapie, auch Laserblutbestrahlung genannt, wird eine sterile, sehr feine Lichtfaser über einen Venenzugang eingeführt. Über die Faser wird Laserlicht einer bestimmten Wellenlänge direkt an das vorbeiströmende Blut abgegeben, je nach Programm blau, grün, gelb, rot oder im nahen Infrarot. Das Verfahren gehört zur Photobiomodulation: Licht bestimmter Wellenlängen soll lichtabhängige Vorgänge in den Zellen anregen. Wir arbeiten mit einem Gerät von Weber Medical.
+EN: In intravascular laser therapy, also called laser blood irradiation, a sterile, very fine light fibre is inserted via a venous access. Through the fibre, laser light of a specific wavelength is delivered directly to the blood flowing past, depending on the programme blue, green, yellow, red or near infrared. The procedure belongs to photobiomodulation: light of certain wavelengths is intended to stimulate light-dependent processes in the cells. We work with a device by Weber Medical.
+
+DE: Eine Sitzung dauert etwa 20 bis 60 Minuten. Üblich ist eine Serie von Sitzungen, im Abstand von einem bis mehreren Tagen.
+EN: A session takes about 20 to 60 minutes. A series of sessions is usual, one to several days apart.
+
+DE: Entzündung, Infektion oder Verletzung an der Einstichstelle
+EN: Inflammation, infection or injury at the puncture site
+
+DE: erhöhte Blutungsneigung oder Gerinnungsstörung
+EN: increased bleeding tendency or clotting disorder
+
+DE: Unverträglichkeit gegenüber Materialien des Zugangs
+EN: Intolerance of the materials of the access
+
+DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
+EN: We check beforehand for medication that causes light sensitivity
+
+DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was dagegen spricht, prüft unsere Ärztin immer im Einzelfall vor der ersten Behandlung.
+EN: Whether a procedure suits you, how many sessions make sense and what speaks against it is always checked individually by our doctor before the first treatment.
+
+DE: So läuft eine Kur ab
+EN: How a course works
+
+DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
+EN: We clarify whether and which course is suitable and rule out contraindications.
+
+DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
+EN: We tell you the estimated price, in writing as a cost estimate on request.
+
+DE: Termine
+EN: Appointments
+
+DE: Feste Termine über einige Wochen, bequem online oder am Empfang vereinbart.
+EN: Fixed appointments over a few weeks, conveniently arranged online or at reception.
+
+DE: Abschluss
+EN: Conclusion
+
+DE: Gespräch zum Verlauf und zu weiteren Schritten.
+EN: Consultation on progress and further steps.
+
+DE: Alle drei Kuren in einem Paket
+EN: All three programmes in one package
+
+DE: UMI Vitalprofil · rund 50 Werte
+EN: UMI Vital Profile · around 50 values
+
+DE: Labordiagnostik: UMI Vitalprofil
+EN: Laboratory diagnostics: UMI Vital Profile
+
+DE: Ganzkörperhyperthermie, 6 Sitzungen
+EN: Whole-body hyperthermia, 6 sessions
+
+DE: Oxyvenierung, 12 Sitzungen
+EN: Oxyvenation, 12 sessions
+
+DE: Farblaser, 12 Sitzungen
+EN: Colour laser, 12 sessions
+
+DE: Welche Kur passt zu mir?
+EN: Which programme suits me?
+
+DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
+EN: We discuss this in the first consultation. Your complaints, previous illnesses and how much time you have are important.
+
+DE: Kann ich Kuren kombinieren?
+EN: Can I combine programmes?
+
+DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
+EN: Yes, for example with infusions. We coordinate the schedule with you.
+
+DE: Wie oft komme ich?
+EN: How often do I come?
+
+DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
+EN: Whole-body hyperthermia is booked individually; we decide the number of sessions together, usually a few days to weeks apart. Oxyvenation and colour laser each have 12 appointments, usually several times a week over a few weeks. We set the exact plan together.
+
+DE: › Ganzkörperhyperthermie
+EN: › Whole-body hyperthermia
+
+DE: Hyperthermie · UMI Medizin
+EN: Hyperthermia · UMI Medicine
+
+DE: Ganzkörperhyperthermie in Stuttgart
+EN: Whole-body hyperthermia in Stuttgart
+
+DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
+EN: In whole-body hyperthermia, the body is warmed in a controlled way, similar to a fever. We work with the IRATHERM 1000M by von Ardenne and water-filtered infrared A radiation (wIRA), moderately up to about 40.5 °C and medically supervised. The temperature is measured the whole time and we continuously adjust the heat supply. Many people also know the procedure as a “fever bed” or “fever therapy”.
+
+DE: Je Sitzung ca. {€}
+EN: Per session approx. {€}
+
+DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
+EN: , plus a one-off approx. {€} for the information consultation · under the GOÄ
+
+DE: Zu den Regenerationskuren
+EN: To the Regeneration Programmes
+
+DE: Wie läuft eine Sitzung ab?
+EN: What happens in a session?
+
+DE: Vorgespräch und Aufklärung
+EN: Preliminary consultation and information
+
+DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
+EN: Medical examination, ruling out contraindications.
+
+DE: Vorbereitung
+EN: Preparation
+
+DE: In einem eigenen Raum, Metallschmuck ablegen.
+EN: In a separate room; remove metal jewellery.
+
+DE: Erwärmung
+EN: Warming
+
+DE: Langsamer Anstieg der Körpertemperatur unter Überwachung von Temperatur, Puls und Sauerstoff.
+EN: Slow rise in body temperature with monitoring of temperature, pulse and oxygen.
+
+DE: Plateauphase
+EN: Plateau phase
+
+DE: Die Zieltemperatur wird für eine festgelegte Zeit gehalten.
+EN: The target temperature is held for a set time.
+
+DE: Ruhephase
+EN: Rest phase
+
+DE: 15 bis 30 Minuten nachruhen, auf Wunsch lauwarm duschen.
+EN: 15 to 30 minutes of rest afterwards, a lukewarm shower if you wish.
+
+DE: Milde und moderate Hyperthermie
+EN: Mild and moderate hyperthermia
+
+DE: Bei der milden Form steigt die Körpertemperatur auf etwa 38,5 °C, bei der moderaten auf bis zu 40,5 °C. Welche Form für Sie passt, legt die Ärztin fest.
+EN: In the mild form, body temperature rises to about 38.5 °C; in the moderate form, up to 40.5 °C. The doctor decides which form suits you.
+
+DE: Durch die Wärme weiten sich die Blutgefäße, Kreislauf und Stoffwechsel reagieren ähnlich wie bei Fieber.
+EN: The heat dilates the blood vessels; circulation and metabolism react similarly to a fever.
+
+DE: Wann wir keine Hyperthermie machen
+EN: When we do not perform hyperthermia
+
+DE: akute Infektion, Fieber oder akute Entzündung
+EN: acute infection, fever or acute inflammation
+
+DE: höhergradige Herzschwäche oder relevante Herzrhythmusstörungen
+EN: advanced heart failure or relevant cardiac arrhythmias
+
+DE: schwere arterielle Durchblutungsstörungen
+EN: severe arterial circulatory disorders
+
+DE: schwere Organschwäche
+EN: severe organ insufficiency
+
+DE: nicht eingestellter Bluthochdruck oder instabiler Kreislauf
+EN: uncontrolled high blood pressure or unstable circulation
+
+DE: nicht eingestellte Schilddrüsenüberfunktion
+EN: uncontrolled hyperthyroidism
+
+DE: starker Flüssigkeitsmangel
+EN: severe dehydration
+
+DE: gestörte Temperaturregulation oder wenn Sie Wärme nicht mitteilen können
+EN: impaired temperature regulation or if you cannot communicate how warm you feel
+
+DE: Epilepsie und andere Anfallsleiden
+EN: Epilepsy and other seizure disorders
+
+DE: Nach einer Krebserkrankung nur nach abgeschlossener Erstbehandlung und in Absprache mit den behandelnden Ärzten.
+EN: After cancer only once initial treatment has been completed and in consultation with the treating doctors.
+
+DE: Auch bei UMI Longevity
+EN: Also at UMI Longevity
+
+DE: Ganzkörperhyperthermie zur Erholung
+EN: Whole-body hyperthermia for recovery
+
+DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
+EN: For healthy people who consciously take time for regeneration.
+
+DE: Zu Longevity →
+EN: To Longevity →
+
+DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
+EN: What does whole-body hyperthermia feel like?
+
+DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
+EN: Like an artificial fever: it gets warm and you sweat. Many people find the rest phase afterwards pleasantly relaxing.
+
+DE: Wie lange dauert eine Sitzung?
+EN: How long does a session take?
+
+DE: Insgesamt etwa 1,5 bis 3 Stunden mit Erwärmung, Halte- und Ruhephase, je nach Zieltemperatur und Ablauf.
+EN: About 1.5 to 3 hours in total including warming, holding and rest phase, depending on the target temperature and procedure.
+
+DE: Was soll ich vorher beachten?
+EN: What should I bear in mind beforehand?
+
+DE: Ausreichend trinken, leicht essen, Metallschmuck zu Hause lassen. Bequeme Kleidung zum Wechseln mitbringen.
+EN: Drink enough, eat lightly, leave metal jewellery at home. Bring comfortable clothes to change into.
+
+DE: Wie wird überwacht?
+EN: How is it monitored?
+
+DE: Temperatur, Puls und Sauerstoffsättigung werden während der ganzen Behandlung gemessen.
+EN: Temperature, pulse and oxygen saturation are measured throughout the treatment.
+
+DE: Wie viele Sitzungen sind sinnvoll?
+EN: How many sessions make sense?
+
+DE: Das hängt vom Anlass ab. Sie buchen einzeln, oft sind es mehrere Sitzungen im Abstand von einigen Tagen bis Wochen. Entscheidend ist, wie gut Sie die Wärme vertragen.
+EN: That depends on the reason. You book individually; often there are several sessions a few days to weeks apart. What matters is how well you tolerate the heat.
+
+DE: Kann ich danach Auto fahren?
+EN: Can I drive afterwards?
+
+DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nutzen.
+EN: We recommend having someone pick you up or using public transport.
+
+DE: Was kostet eine Ganzkörperhyperthermie?
+EN: What does whole-body hyperthermia cost?
+
+DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
+EN: A session costs approx. {€}, plus a one-off approx. {€} for the information consultation. We decide together how many sessions make sense.
+
+DE: › Diagnostik
+EN: › Diagnostics
+
+DE: Diagnostik · UMI Medizin
+EN: Diagnostics · UMI Medicine
+
+DE: Labordiagnostik in Stuttgart: genau hinschauen
+EN: Laboratory diagnostics in Stuttgart: taking a close look
+
+DE: Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den
+EN: From blood, urine, saliva and stool, through to genetics. After the first consultation, our doctor selects the modules that will help in your case. To get to know us, there is the
+
+DE: , mit Labor als UMI Kompass Plus und Vital.
+EN: , with laboratory as UMI Compass Plus and Vital.
+
+DE: Mikroskop im Labor
+EN: Microscope in the laboratory
+
+DE: Ursachen finden statt nur Symptome sehen.
+EN: Finding causes instead of only seeing symptoms.
+
+DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
+EN: This is only possible with thorough diagnostics, and at UMI we place particular value on this. That is why we often measure more values than usual, always targeted and with an explanation. Around 500 lab values are available to us for this.
+
+DE: Unsere Laborprofile: bewährte Zusammenstellungen
+EN: Our lab profiles: proven combinations
+
+DE: Die Profile bauen aufeinander auf. Grundlage ist das UMI Kernprofil, darauf setzen das Vitalprofil in der Medizin und das Zellprofil bei UMI Longevity auf. Für bestimmte Fragen gibt es Fokusprofile.
+EN: The profiles build on each other. The basis is the UMI Core Profile, on which the Vital Profile in medicine and the Cell Profile at UMI Longevity build. For specific questions there are focus profiles.
+
+DE: Rund 500 Laborwerte verfügbar.
+EN: Around 500 lab values available.
+
+DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
+EN: Our profiles are suggestions. In the consultation, we are happy to choose other or additional values if it makes medical sense or you wish.
+
+DE: Stufe 1 · Grundlage für beide Linien
+EN: Level 1 · basis for both lines
+
+DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D und stille Entzündung.
+EN: A solid overview of blood formation, organs, metabolism, iron, vitamin D and silent inflammation.
+
+DE: Stufe 2 · UMI Medizin
+EN: Level 2 · UMI Medicine
+
+DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
+EN: Core Profile plus B vitamin status, Omega-3 Index and trace elements, as well as indications of vascular risk and oxidative stress.
+
+DE: Stufe 2 · UMI Longevity
+EN: Level 2 · UMI Longevity
+
+DE: Kernprofil plus Zellebene: Zellenergie, Zellschutz, stille Entzündung und beginnende Insulinresistenz.
+EN: Core Profile plus the cellular level: cellular energy, cell protection, silent inflammation and early insulin resistance.
+
+DE: ↓ zusätzlich Schwermetalle
+EN: ↓ plus heavy metals
+
+DE: Stufe 3 · UMI Longevity
+EN: Level 3 · UMI Longevity
+
+DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
+EN: Adds heavy metal exposure to the cellular level.
+
+DE: alle Werte aus dem UMI Zellprofil
+EN: all values from the UMI Cell Profile
+
+DE: Longevity Kompass Plus, Aufbruch und 365
+EN: Longevity Compass Plus, Kickstart and 365
+
+DE: Fokusprofile
+EN: Focus profiles
+
+DE: Versorgung mit Mineralien, Vitaminen, Omega-3-Index und Aminosäuren als Grundlage für gezieltes Ergänzen.
+EN: Status of minerals, vitamins, Omega-3 Index and amino acids as the basis for targeted supplementation.
+
+DE: Vitamin D, B1, B2, B6, Folsäure, B12
+EN: Vitamin D, B1, B2, B6, folic acid, B12
+
+DE: Aminosäureprofil
+EN: Amino acid profile
+
+DE: Sucht nach Ursachen für Energiemangel: Nährstoffe, Zellenergie, Schilddrüse, Stresshormone.
+EN: Looks for causes of low energy: nutrients, cellular energy, thyroid, stress hormones.
+
+DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen spiegelt.
+EN: Shows how chronic stress is reflected in cellular energy, inflammation and stress hormones.
+
+DE: hs-CRP, Interleukin-6, Nitrotyrosin
+EN: hs-CRP, interleukin-6, nitrotyrosine
+
+DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
+EN: A picture of the gut flora, the mucosal barrier, inflammation and histamine load.
+
+DE: Mikrobiom-Analyse mit Sequenzierung
+EN: Microbiome analysis with sequencing
+
+DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
+EN: We always show laboratory costs separately from medical services. All prices are approximate prices under the GOÄ.
+
+DE: Alle Laborbausteine
+EN: All laboratory modules
+
+DE: Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.
+EN: In addition to the profiles, we use individual modules in a targeted way. Around 500 lab values are available to us, from blood, urine, saliva and stool.
+
+DE: Basisdiagnostik
+EN: Basic diagnostics
+
+DE: Immunstatus
+EN: Immune status
+
+DE: Immunglobuline IgG, IgA, IgM, IL-6, optional Lymphozytenprofil, Th1/Th2-Balance und NK-Zellen
+EN: Immunoglobulins IgG, IgA, IgM, IL-6, optionally lymphocyte profile, Th1/Th2 balance and NK cells
+
+DE: Entzündungsstatus
+EN: Inflammation status
+
+DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
+EN: hsCRP, IL-6, optionally TNF-α, lipid peroxidation and nitrotyrosine
+
+DE: Belastungsscreening
+EN: Exposure screening
+
+DE: oxidativer Stress, Glutathion, Q10, optional Schwermetalle und Mitochondrienfunktion
+EN: oxidative stress, glutathione, Q10, optionally heavy metals and mitochondrial function
+
+DE: Organscreening
+EN: Organ screening
+
+DE: Leber, Niere, Schilddrüse
+EN: Liver, kidneys, thyroid
+
+DE: Dunkelfeldmikroskopie
+EN: Dark-field microscopy
+
+DE: Betrachtung eines frischen Blutstropfens unter dem Mikroskop. Verfügbar ab Anfang 2027.
+EN: Examination of a fresh drop of blood under the microscope. Available from early 2027.
+
+DE: Erweiterte Diagnostik
+EN: Extended diagnostics
+
+DE: Darmflora, Gleichgewicht der Bakterien, Entzündung und Barrierefunktion
+EN: Gut flora, bacterial balance, inflammation and barrier function
+
+DE: Nahrungsmittelunverträglichkeiten
+EN: Food intolerances
+
+DE: gezielte Tests, abgestimmt auf Ihre Beschwerden
+EN: targeted tests, tailored to your complaints
+
+DE: Vitamine
+EN: Vitamins
+
+DE: z. B. Vitamin D, B-Komplex, Folat, B12
+EN: e.g. vitamin D, B complex, folate, B12
+
+DE: Mineralstoffe und Spurenelemente
+EN: Minerals and trace elements
+
+DE: z. B. Magnesium, Zink, Selen
+EN: e.g. magnesium, zinc, selenium
+
+DE: Aminosäurenprofil
+EN: Amino acid profile
+
+DE: Zellenergie
+EN: Cellular energy
+
+DE: oxidativer Stress und Mitochondrien, z. B. Glutathion, Q10, Laktat/Pyruvat
+EN: oxidative stress and mitochondria, e.g. glutathione, Q10, lactate/pyruvate
+
+DE: Verhältnis der Fettsäuren im Blut (AA/EPA)
+EN: Ratio of fatty acids in the blood (AA/EPA)
+
+DE: Hormonstatus
+EN: Hormone status
+
+DE: Hormonachsen, abgestimmt auf Ihre Fragestellung
+EN: Hormone axes, tailored to your question
+
+DE: Stresshormone und Botenstoffe
+EN: Stress hormones and messenger substances
+
+DE: Neuro- und Autoimmunprofile
+EN: Neuro and autoimmune profiles
+
+DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
+EN: special antibody and messenger substance profiles, e.g. for persistent exhaustion after infections
+
+DE: VNS-Analyse
+EN: ANS analysis
+
+DE: Messung des vegetativen Nervensystems
+EN: Measurement of the autonomic nervous system
+
+DE: Erweitertes Labor
+EN: Extended laboratory
+
+DE: Blutgerinnung, Hormonachsen, Histamin und Mastzellen
+EN: Blood clotting, hormone axes, histamine and mast cells
+
+DE: z. B. Aluminium, Blei, Cadmium, Quecksilber, Arsen, in Blut, Urin oder Eluat
+EN: e.g. aluminium, lead, cadmium, mercury, arsenic, in blood, urine or eluate
+
+DE: Umweltbelastungen
+EN: Environmental exposures
+
+DE: z. B. Pestizide und ausgewählte PFAS, in Blut, Urin oder Eluat
+EN: e.g. pesticides and selected PFAS, in blood, urine or eluate
+
+DE: Analyse der abgefilterten Rückstände nach der INUSpherese®, optional, ca. {€} bis {€} je nach Umfang
+EN: Analysis of the filtered residues after INUSpheresis®, optional, approx. {€} to {€} depending on scope
+
+DE: Anamnese, Messung und Einordnung:
+EN: History, measurement and interpretation:
+
+DE: zum Schwerpunkt
+EN: to the focus area
+
+DE: Untersuchungen in der Praxis
+EN: Examinations in the practice
+
+DE: Körperliche Untersuchung
+EN: Physical examination
+
+DE: mit ausführlicher Anamnese
+EN: with a detailed medical history
+
+DE: Ruhe-EKG
+EN: Resting ECG
+
+DE: Ultraschall
+EN: Ultrasound
+
+DE: Oberbauch (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+EN: Upper abdomen (liver, gallbladder, pancreas, kidneys)
+
+DE: Blutdruck und Kreislauf
+EN: Blood pressure and circulation
+
+DE: Blutdruckanalyse, Puls, Sauerstoffsättigung
+EN: Blood pressure analysis, pulse, oxygen saturation
+
+DE: Herz-Lungen-Funktion
+EN: Heart and lung function
+
+DE: Lungenfunktion und Pulsoxymetrie
+EN: Lung function and pulse oximetry
+
+DE: Urin und Stuhl
+EN: Urine and stool
+
+DE: je nach Fragestellung
+EN: depending on the question
+
+DE: Kann ich einzelne Laborwerte bestellen?
+EN: Can I order individual lab values?
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
+EN: Around 500 lab values are available to us. Our UMI Lab Profiles are proven combinations, but in the consultation we are happy to choose other or additional values. In medicine, we put the diagnostics together after the consultation so that only what helps is done.
+
+DE: Was kostet das Labor?
+EN: What does the laboratory cost?
+
+DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
+EN: Laboratory costs depend on the values chosen and are calculated under the GOÄ. We always state them separately from medical services. All prices are approximate, because the exact amount depends on the actual scope.
+
+DE: Wer rechnet das Labor ab?
+EN: Who bills the laboratory?
+
+DE: Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus.
+EN: There are two ways: either the specialist laboratory bills you directly, or you receive the laboratory costs via UMI. We tell you in advance which applies in your case. We always show laboratory costs separately from our medical services.
+
+DE: › NAD+
+EN: › NAD+
+
+DE: Infusion · UMI Longevity
+EN: Infusion · UMI Longevity
+
+DE: NAD+-Infusion und NAD+-Kur in Stuttgart
+EN: NAD+ infusion and NAD+ course in Stuttgart
+
+DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
+EN: NAD+ is a coenzyme involved in energy metabolism in every cell. At UMI you receive 250 mg of NAD+ as an infusion, slowly over about 3 hours. Before the first infusion, the doctor holds a detailed information consultation with you. Individually or as a course of 5 or 10 infusions.
+
+DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
+EN: Price: approx. {€} per infusion, including a medical consultation
+
+DE: Hinweise zum Preis
+EN: Notes on the price
+
+DE: Frau entspannt sich mit einer Tasse Tee
+EN: Woman relaxing with a cup of tea
+
+DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
+EN: Detailed information consultation before the first infusion, checking whether NAD+ suits you, a short consultation before each further one
+
+DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
+EN: NAD+ 250 mg in a calm atmosphere, slowly over about 3 hours
+
+DE: Überwachung durch unser Team
+EN: Monitoring by our team
+
+DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
+EN: Course: 5 or 10 infusions, price = sum of the individual infusions
+
+DE: Gesundheitsbogen und Gespräch
+EN: Health form and consultation
+
+DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
+EN: Arrive 10 minutes early, fill in the form, then talk to the doctor.
+
+DE: Erste Infusion
+EN: First infusion
+
+DE: langsam, damit du sie gut verträgst.
+EN: slowly, so that you tolerate it well.
+
+DE: Weitere Termine
+EN: Further appointments
+
+DE: bei einer Kur meist ein- bis zweimal pro Woche.
+EN: for a course, usually once or twice a week.
+
+DE: Wie ging es dir, wie geht es weiter?
+EN: How did it go, what comes next?
+
+DE: du gesund bist und deine Regeneration unterstützen willst
+EN: you are healthy and want to support your regeneration
+
+DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
+EN: you are looking for a medically supervised infusion, not a drip bar
+
+DE: du schwanger bist oder stillst
+EN: you are pregnant or breastfeeding
+
+DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
+EN: you are subject to anti-doping rules (infusions over 100 ml are prohibited there)
+
+DE: du eine schnelle Wirkung erwartest
+EN: you expect a quick effect
+
+DE: Wie lange dauert eine NAD+-Infusion?
+EN: How long does an NAD+ infusion take?
+
+DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
+EN: About 3 hours for 250 mg. Giving it too fast is unpleasant, so we take our time.
+
+DE: Was ist im Preis enthalten?
+EN: What is included in the price?
+
+DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
+EN: The medical consultation (detailed the first time), the infusion itself and the monitoring. If you receive NAD+ again within 4 weeks, the consultation is not charged again. The infusion then costs approx. {€} less. This is not a discount; one service is simply dropped.
+
+DE: Ist NAD+ sicher?
+EN: Is NAD+ safe?
+
+DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
+EN: Infusions are a medical procedure. A feeling of pressure, nausea or circulatory reactions are common if NAD+ runs too fast. That is why we only give NAD+ after a medical consultation, slowly and under supervision.
+
+DE: Wie viele Infusionen brauche ich?
+EN: How many infusions do I need?
+
+DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+EN: We discuss this before the first infusion. Many start with a single infusion. A course costs the sum of the individual infusions.
+
+DE: Noch mehr wissen?
+EN: Want to know more?
+
+DE: Zum Infusionsmenü
+EN: To the Infusion Menu
+
+DE: › Infusionsmenü
+EN: › Infusion Menu
+
+DE: Auftanken · UMI Longevity
+EN: Recharge · UMI Longevity
+
+DE: Infusionsmenü in Stuttgart
+EN: Infusion Menu in Stuttgart
+
+DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+EN: 17 infusions with clear ingredients. Before each infusion you talk briefly with our doctor; this is included in the price. No form in advance.
+
+DE: Infusionen ab ca. {€}
+EN: Infusions from approx. {€}
+
+DE: · inklusive ärztlichem Gespräch · nach GOÄ
+EN: · including a medical consultation · under the GOÄ
+
+DE: Infusion buchen
+EN: Book an infusion
+
+DE: Zum Menü
+EN: To the menu
+
+DE: Frau im Bademantel entspannt bei einer Infusion
+EN: Woman in a bathrobe relaxing during an infusion
+
+DE: Das Menü
+EN: The menu
+
+DE: Alle Infusionen
+EN: All infusions
+
+DE: Inhalt
+EN: Contents
+
+DE: Buchen
+EN: Book
+
+DE: online oder am Telefon, ohne Formular.
+EN: online or by phone, without a form.
+
+DE: 10 Minuten früher kommen
+EN: Arrive 10 minutes early
+
+DE: und den kurzen Gesundheitsbogen ausfüllen.
+EN: and fill in the short health form.
+
+DE: Kurzes ärztliches Gespräch
+EN: Short medical consultation
+
+DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
+EN: before each infusion: How are you, is the infusion right for you today? For NAD+, the doctor holds a detailed information consultation before the first infusion.**
+
+DE: in Ruhe, unter Aufsicht.
+EN: calmly, under supervision.
+
+DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
+EN: Every price includes a short medical consultation before the infusion. If you receive the same infusion again within 4 weeks, the consultation is not charged again. The infusion then costs approx. {€} less, NAD+ approx. {€} less. Billed under the GOÄ after treatment.
+
+DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
+EN: Before the first infusion, our doctor holds a detailed information consultation. It is included in the price.
+
+DE: Warum ärztlich?
+EN: Why medical?
+
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+EN: In 2026 the German Federal Institute for Drugs and Medical Devices warned against uncontrolled infusions in drip bars. With us, every infusion is given only after a medical consultation, with a check for contraindications and under supervision. We do not promise any effect.
+
+DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
+EN: Every price includes the short medical consultation before the infusion. A course costs the sum of the individual infusions.
+
+DE: Gibt es vor jeder Infusion ein Arztgespräch?
+EN: Is there a medical consultation before every infusion?
+
+DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
+EN: Yes. We are a medical practice, so there is a short medical consultation before every infusion. It cannot be skipped. It is included in the price.
+
+DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
+EN: For which infusions is the consultation more detailed?
+
+DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
+EN: For NAD+. Before the first infusion, our doctor holds a detailed information consultation, so we plan more time for the first appointment. This is also included in the price.
+
+DE: Muss ich vorher ein Formular ausfüllen?
+EN: Do I have to fill in a form beforehand?
+
+DE: Nein. Komm einfach 10 Minuten früher. Den kurzen Gesundheitsbogen füllst du bei uns aus.
+EN: No. Just come 10 minutes early. You fill in the short health form with us.
+
+DE: Was bedeutet „Plus“?
+EN: What does “Plus” mean?
+
+DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendigeren Präparaten.
+EN: The Plus and Premium variants have an extended formula with more elaborate preparations.
+
+DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
+EN: Why does the same infusion cost less within 4 weeks?
+
+DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
+EN: Because under the GOÄ the medical consultation may only be charged once within 4 weeks. This is not a discount; one service is simply dropped.
+
+DE: Was kostet eine Kur?
+EN: What does a course cost?
+
+DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
+EN: A course costs the sum of the individual infusions. We do not give discounts.
+
+DE: Regenerationskuren: Zeit für Erholung
+EN: Regeneration Programmes: time to recover
+
+DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
+EN: Fixed appointments that you keep free for yourself. Whole-body hyperthermia, oxyvenation or colour laser, each as a course with a fixed schedule and after a preliminary medical consultation.
+
+DE: Mehr zur Hyperthermie
+EN: More about hyperthermia
+
+DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
+EN: Does the programme suit you? Are there contraindications?
+
+DE: über einige Wochen, ein- bis zweimal pro Woche.
+EN: over a few weeks, once or twice a week.
+
+DE: Wie ging es dir, was machst du weiter?
+EN: How did it go, what will you do next?
+
+DE: › Nährstoff-Kompass
+EN: › Nutrient Compass
+
+DE: Ergänzen · UMI Longevity
+EN: Supplementing · UMI Longevity
+
+DE: Nährstoff-Kompass: was du wirklich brauchst
+EN: Nutrient Compass: what you really need
+
+DE: Viele nehmen Nahrungsergänzung nach Gefühl. Der Nährstoff-Kompass misst deinen Mikronährstoffstatus, prüft deine Präparate und macht daraus einen schriftlichen Plan.
+EN: Many people take supplements by feel. The Nutrient Compass measures your micronutrient status, checks your supplements and turns this into a written plan.
+
+DE: Ärztin notiert Werte auf einem Klemmbrett
+EN: Doctor noting values on a clipboard
+
+DE: Gespräch zu Ernährung und bisherigen Präparaten
+EN: Consultation on diet and previous supplements
+
+DE: : Vitamine, Mineralstoffe, Omega-3 und Aminosäuren
+EN: : vitamins, minerals, omega-3 and amino acids
+
+DE: Prüfung der Präparate, die du schon nimmst
+EN: Review of the supplements you already take
+
+DE: Schriftlicher Plan
+EN: Written plan
+
+DE: Bring deine Präparate oder Fotos der Packungen mit.
+EN: Bring your supplements or photos of the packs.
+
+DE: Blutabnahme
+EN: Blood sample
+
+DE: am selben Termin.
+EN: at the same appointment.
+
+DE: Was weg kann, was fehlt, in welcher Dosis.
+EN: What can go, what is missing, in what dose.
+
+DE: du Nahrungsergänzung nimmst oder nehmen willst
+EN: you take or want to take supplements
+
+DE: du wissen willst, ob sie sinnvoll ist
+EN: you want to know whether they make sense
+
+DE: du vegan oder vegetarisch lebst
+EN: you are vegan or vegetarian
+
+DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
+EN: you want complaints assessed, in which case UMI Medicine is the better start
+
+DE: Verkauft ihr Supplemente?
+EN: Do you sell supplements?
+
+DE: Nein. Wir empfehlen, was sinnvoll ist, du kaufst, wo du willst.
+EN: No. We recommend what makes sense; you buy wherever you like.
+
+DE: Brauche ich vorher den Longevity Kompass?
+EN: Do I need the Longevity Compass first?
+
+DE: Nein, der Nährstoff-Kompass geht auch allein. Beides zusammen ergänzt sich gut.
+EN: No, the Nutrient Compass also works on its own. The two complement each other well.
+
+DE: Mehr als Mikronährstoffe messen?
+EN: Want to measure more than micronutrients?
+
+DE: › Pflanzenwissen
+EN: › Plant Wisdom
+
+DE: Pflanzenwissen für deinen Alltag
+EN: Plant Wisdom for your everyday life
+
+DE: Heilpflanzen verstehen, sicher anwenden, selbst zubereiten. Pflanzen begleiten Menschen seit Jahrhunderten. Aber welcher Tee passt zu dir, worauf achtest du bei Qualität und Zubereitung, und was verträgt sich mit Medikamenten oder Nahrungsergänzung? Unsere Phytopraktikerin Evelyn Gentsch nimmt sich Zeit für deine Fragen und gibt dir Wissen mit, das du zu Hause direkt umsetzen kannst.
+EN: Understanding medicinal plants, using them safely, preparing them yourself. Plants have accompanied people for centuries. But which tea suits you, what should you look out for in quality and preparation, and what goes well with medication or supplements? Our phytopractitioner Evelyn Gentsch takes time for your questions and gives you knowledge you can put into practice at home straight away.
+
+DE: Beratung buchen
+EN: Book a consultation
+
+DE: Themen
+EN: Topics
+
+DE: Worüber wir sprechen können
+EN: What we can talk about
+
+DE: Pflanzenwissen für die Wechseljahre
+EN: Plant Wisdom for menopause
+
+DE: Welche Pflanzen in dieser Lebensphase traditionell verwendet werden, was die Forschung dazu sagt und wie du sie in deinen Alltag einbaust.
+EN: Which plants are traditionally used in this phase of life, what research says about them and how to build them into your everyday life.
+
+DE: Gut durch Herbst und Winter
+EN: Getting through autumn and winter
+
+DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
+EN: Teas, culinary herbs and habits for the cold season.
+
+DE: Frühjahrskur mit Kräutern
+EN: Spring cure with herbs
+
+DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
+EN: Bitter substances, wild herbs and light spring cooking.
+
+DE: Ruhig schlafen, gelassen bleiben
+EN: Sleeping peacefully, staying calm
+
+DE: Pflanzen und Rituale für den Abend.
+EN: Plants and rituals for the evening.
+
+DE: Familie und Kinder
+EN: Family and children
+
+DE: Für Eltern: was in die Kräuter-Hausapotheke gehört, welche Tees, Wickel und Auflagen sich im Familienalltag bewährt haben, und woran du erkennst, wann dein Kind zur Kinderärztin oder zum Kinderarzt gehört.
+EN: For parents: what belongs in the herbal medicine cabinet, which teas, wraps and compresses have proven themselves in family life, and how to tell when your child needs to see a paediatrician.
+
+DE: Fragebogen
+EN: Questionnaire
+
+DE: Du füllst vorab einen kurzen Fragebogen aus.
+EN: You fill in a short questionnaire in advance.
+
+DE: 45 oder 60 Minuten über deine Fragen, deinen Alltag und das, was dir schmeckt.
+EN: 45 or 60 minutes about your questions, your everyday life and what you like to eat and drink.
+
+DE: Zusammenfassung
+EN: Summary
+
+DE: Du bekommst sie schriftlich, mit Pflanzen, Zubereitung und Bezugsquellen.
+EN: You receive it in writing, with plants, preparation and where to buy them.
+
+DE: Gut zu wissen
+EN: Good to know
+
+DE: Die Beratung ist Gesundheitsbildung und ersetzt keine ärztliche Untersuchung oder Behandlung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Wenn du Beschwerden hast, schwanger bist oder regelmäßig Medikamente nimmst, sprich bitte zuerst mit unserer Ärztin oder deiner Hausärztin. Bei Kindern ersetzt die Beratung nicht den Besuch in der Kinderarztpraxis.
+EN: The consultation is health education and does not replace a medical examination or treatment. Evelyn Gentsch does not make diagnoses or treat illnesses. If you have complaints, are pregnant or take medication regularly, please talk to our doctor or your GP first. For children, the consultation does not replace a visit to the paediatrician.
+
+DE: Pflanzenwissen-Gespräch, 60 Min., mit schriftlicher Zusammenfassung
+EN: Plant Wisdom consultation, 60 min., with written summary
+
+DE: Pflanzenwissen-Gespräch, 45 Min.
+EN: Plant Wisdom consultation, 45 min.
+
+DE: Folgegespräch, 30 Min.
+EN: Follow-up consultation, 30 min.
+
+DE: Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.
+EN: Prices incl. 19 % VAT. The consultation is not a medical service and is generally not reimbursed by health insurers. We are happy to tell you the costs in advance.
+
+DE: Passt gut dazu
+EN: Goes well with
+
+DE: Der
+EN: The
+
+DE: zeigt, welche Nährstoffe dir fehlen. Der
+EN: shows which nutrients you are missing. The
+
+DE: zeigt, wo du gesundheitlich stehst.
+EN: shows where you stand in terms of health.
+
+DE: Ist das eine Behandlung?
+EN: Is this a treatment?
+
+DE: Nein. Die Beratung ist Gesundheitsbildung. Evelyn Gentsch stellt keine Diagnosen und behandelt keine Krankheiten. Bei Beschwerden sprichst du bitte zuerst mit unserer Ärztin.
+EN: No. The consultation is health education. Evelyn Gentsch does not make diagnoses or treat illnesses. If you have complaints, please talk to our doctor first.
+
+DE: Was bringe ich mit?
+EN: What should I bring?
+
+DE: Tees, pflanzliche Präparate oder Nahrungsergänzung, die du schon nimmst, gern auch als Foto der Packung, und eine Liste deiner Medikamente.
+EN: Teas, herbal preparations or supplements you already take (a photo of the pack is fine) and a list of your medication.
+
+DE: Zahlt die Krankenkasse?
+EN: Will health insurance pay?
+
+DE: In der Regel nicht. Die Beratung ist keine ärztliche Leistung. Die Kosten nennen wir dir gern vorab.
+EN: Usually not. The consultation is not a medical service. We are happy to tell you the costs in advance.
+
+DE: › Preise
+EN: › Prices
+
+DE: Preise auf einen Blick
+EN: Prices at a glance
+
+DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
+EN: All prices are estimated costs under the German fee schedule for physicians (GOÄ). Feel free to ask us in advance; we will give you transparent information. On request you will receive a written cost estimate. We do not give discounts, but we do have clear prices.

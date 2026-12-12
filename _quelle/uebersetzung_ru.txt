@@ -178,10 +178,10 @@ DE: Heilpraktikerin
 RU: Heilpraktikerin (лицензированный государством специалист натуропатии, не врач)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-RU: Michaela Gusic, руководитель центра INUSpherese®
+RU: Michaela Gusic, руководитель центра INUSpheresis®
 
 DE: Leitung INUSpherese-Zentrum
-RU: Руководитель центра INUSpherese®
+RU: Руководитель центра INUSpheresis®
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 RU: Evelyn Gentsch, дипломированная детская медсестра, Phytopraktikerin (консультант по фитотерапии)
@@ -196,10 +196,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 RU: Медицинский руководитель, врач-терапевт
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-RU: Michaela Gusic, руководитель центра INUSpherese®, медсестра нефрологии
+RU: Michaela Gusic, руководитель центра INUSpheresis®, медсестра нефрологии
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-RU: Руководитель центра INUSpherese®, медсестра нефрологии
+RU: Руководитель центра INUSpheresis®, медсестра нефрологии
 
 DE: Wer Sie betreut
 RU: Кто о Вас заботится
@@ -280,7 +280,7 @@ DE: Der nächste Schritt
 RU: Следующий шаг
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-RU: Институт экологической медицины Штутгарта · Частная практика и центр INUSpherese® в Файхингене
+RU: Институт экологической медицины Штутгарта · Частная практика и центр INUSpheresis® в Файхингене
 
 DE: Medizin, die nach Ursachen sucht.
 RU: Медицина, которая ищет причины.
@@ -349,10 +349,10 @@ DE: Apherese in Stuttgart
 RU: Аферез в Штутгарте
 
 DE: INUSpherese und H.E.L.P.-Apherese
-RU: INUSpherese® и аферез H.E.L.P.
+RU: INUSpheresis® и аферез H.E.L.P.
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-RU: При аферезе плазма крови фильтруется вне организма; в обиходе это часто называют «очисткой крови». UMI Stuttgart предлагает оба метода. Как сертифицированный партнёр INUS мы единственный центр INUSpherese® в регионе Штутгарта.
+RU: При аферезе плазма крови фильтруется вне организма; в обиходе это часто называют «очисткой крови». UMI Stuttgart предлагает оба метода. Как сертифицированный партнёр INUS мы единственный центр INUSpheresis® в регионе Штутгарта.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 RU: О Вас заботится команда с многолетним опытом в диализе. По желанию анализ элюата покажет, что удалось отфильтровать из Вашей плазмы.
@@ -364,7 +364,7 @@ DE: Was kostet das?
 RU: Сколько это стоит?
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-RU: Контур INUSpherese®: кровь забирается, плазма и клетки крови разделяются, плазма очищается в фильтре и возвращается вместе с клетками крови. То, что остаётся в фильтре, по желанию можно исследовать в лаборатории как элюат.
+RU: Контур INUSpheresis®: кровь забирается, плазма и клетки крови разделяются, плазма очищается в фильтре и возвращается вместе с клетками крови. То, что остаётся в фильтре, по желанию можно исследовать в лаборатории как элюат.
 
 DE: Sie
 RU: Вы
@@ -382,7 +382,7 @@ DE: Filter
 RU: Фильтр
 
 DE: INUSpherese® TKM58
-RU: =
+RU: INUSpheresis® TKM58
 
 DE: Eluat
 RU: Элюат
@@ -1321,16 +1321,16 @@ DE: › Apherese
 RU: › Аферез
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-RU: Аферез в Штутгарте · центр INUSpherese®
+RU: Аферез в Штутгарте · центр INUSpheresis®
 
 DE: INUSpherese®-Zentrum Stuttgart
-RU: Центр INUSpherese® Штутгарт
+RU: Центр INUSpheresis® Штутгарт
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 RU: Фильтровать плазму крови, снижать вредные вещества
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-RU: При INUSpherese®, которую в обиходе часто называют «очисткой крови», Ваша плазма крови пропускается вне организма через тонкий специальный фильтр и затем возвращается. Фильтр задерживает крупные белки, жиры и связанные с ними вещества. То, что остаётся в фильтре, можно исследовать в лаборатории. Мы единственный центр INUSpherese® в регионе Штутгарта.
+RU: При INUSpheresis®, которую в обиходе часто называют «очисткой крови», Ваша плазма крови пропускается вне организма через тонкий специальный фильтр и затем возвращается. Фильтр задерживает крупные белки, жиры и связанные с ними вещества. То, что остаётся в фильтре, можно исследовать в лаборатории. Мы единственный центр INUSpheresis® в регионе Штутгарта.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 RU: Фильтрация собственной плазмы, без замещающей жидкости
@@ -1354,10 +1354,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 RU: Пациентка отдыхает во время процедуры афереза
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-RU: Сертифицированный партнёр INUS с 2023 года. Единственный центр INUSpherese® в регионе Штутгарта, в тесном сотрудничестве с INUS Medical Center в Хаме, где был разработан метод.
+RU: Сертифицированный партнёр INUS с 2023 года. Единственный центр INUSpheresis® в регионе Штутгарта, в тесном сотрудничестве с INUS Medical Center в Хаме, где был разработан метод.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-RU: Процедурный кабинет INUSpherese® с откидными креслами
+RU: Процедурный кабинет INUSpheresis® с откидными креслами
 
 DE: Teil 1
 RU: Часть 1
@@ -1444,7 +1444,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 RU: Играют ли такие вещества роль у Вас и в какой степени, можно оценить только индивидуально. Некоторые из них можно измерить в крови.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-RU: Что INUSpherese® отфильтровывает из плазмы
+RU: Что INUSpheresis® отфильтровывает из плазмы
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 RU: Многие вещества в крови не плавают свободно, а связаны с крупными белками и жирами. Именно здесь работает фильтр. Он пропускает мелкие компоненты, такие как вода, соли и большинство питательных веществ, и задерживает более крупные молекулы, а вместе с ними и многое из того, что с ними связано.
@@ -1540,7 +1540,7 @@ DE: Erkennen Sie sich wieder?
 RU: Вам это знакомо?
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-RU: INUSpherese® подходит не всем и не заменяет необходимого лечения. Однако её можно рассматривать как дополнение. Возможно, Вас касается один из этих пунктов:
+RU: INUSpheresis® подходит не всем и не заменяет необходимого лечения. Однако её можно рассматривать как дополнение. Возможно, Вас касается один из этих пунктов:
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 RU: Ваши маркеры воспаления неоднократно слегка повышены, а ясной причины не найдено?
@@ -1564,13 +1564,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 RU: У Вас есть нарушения чувствительности, например покалывание или онемение в руках и ногах, при которых могут играть роль антитела или вещества из окружающей среды?
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-RU: На первичной консультации мы выясним, подходит ли Вам INUSpherese®.
+RU: На первичной консультации мы выясним, подходит ли Вам INUSpheresis®.
 
 DE: Sie müssen das nicht selbst einschätzen.
 RU: Вам не нужно оценивать это самостоятельно.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-RU: На первичной консультации мы изучим Вашу историю болезни и результаты анализов и откровенно скажем, подходит ли Вам INUSpherese® или лучше подойдёт что-то другое.
+RU: На первичной консультации мы изучим Вашу историю болезни и результаты анализов и откровенно скажем, подходит ли Вам INUSpheresis® или лучше подойдёт что-то другое.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 RU: Другие жалобы? Всё равно свяжитесь с нами:
@@ -1633,10 +1633,10 @@ DE: Als festes Paket:
 RU: Как фиксированный пакет:
 
 DE: INUSpherese-Pakete
-RU: Пакеты INUSpherese®
+RU: Пакеты INUSpheresis®
 
 DE: Wann wir keine INUSpherese® machen
-RU: Когда мы не проводим INUSpherese®
+RU: Когда мы не проводим INUSpheresis®
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 RU: Перед каждой процедурой наш врач проверяет, нет ли противопоказаний. Например:
@@ -1660,7 +1660,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 RU: Пожалуйста, возьмите с собой список Ваших лекарств. Некоторые, например ингибиторы АПФ от повышенного давления, необходимо заранее проверить.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-RU: INUSpherese®, H.E.L.P. и другие методы
+RU: INUSpheresis®, H.E.L.P. и другие методы
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 RU: Аферез — общее название методов, при которых кровь обрабатывается вне организма и затем возвращается. Они различаются тем, что фильтруют из крови. На консультации мы выясним, какой из них Вам подходит.
@@ -1675,7 +1675,7 @@ DE: Bei UMI
 RU: В UMI
 
 DE: INUSpherese®
-RU: =
+RU: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 RU: Двойная фильтрация плазмы задерживает вещества, связанные с белками и жирами, например PFAS и тяжёлые металлы
@@ -1720,13 +1720,13 @@ DE: Unser Team und Ihre Sicherheit
 RU: Наша команда и Ваша безопасность
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-RU: Вашу INUSpherese® проводит наш врач
+RU: Вашу INUSpheresis® проводит наш врач
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 RU: , врач-терапевт, вместе с двумя дипломированными медсёстрами.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-RU: руководит нашим центром INUSpherese® и имеет более 25 лет опыта в диализе, последние годы — как руководитель диализного отделения в Klinikum Stuttgart.
+RU: руководит нашим центром INUSpheresis® и имеет более 25 лет опыта в диализе, последние годы — как руководитель диализного отделения в Klinikum Stuttgart.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 RU: — дипломированная детская медсестра с многолетним опытом в детском диализе в Университетской клинике Тюбингена.
@@ -1741,7 +1741,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 RU: Среда, 13 января 2027 года, 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-RU: Познакомьтесь с нами: мы расскажем, как работает INUSpherese®, что измеряется в лаборатории и кому она может подойти. Около 45 минут доклада, затем 30 минут на Ваши вопросы. Вечер проходит на немецком языке.
+RU: Познакомьтесь с нами: мы расскажем, как работает INUSpheresis®, что измеряется в лаборатории и кому она может подойти. Около 45 минут доклада, затем 30 минут на Ваши вопросы. Вечер проходит на немецком языке.
 
 DE: Zum Info-Abend anmelden
 RU: Зарегистрироваться на информационный вечер
@@ -1759,31 +1759,31 @@ DE: Was ist Umweltmedizin?
 RU: Что такое экологическая медицина?
 
 DE: So funktioniert die INUSpherese®
-RU: Как работает INUSpherese®
+RU: Как работает INUSpheresis®
 
 DE: Was ergänzend möglich ist
 RU: Что ещё возможно
 
 DE: Pakete zur INUSpherese
-RU: Пакеты INUSpherese®
+RU: Пакеты INUSpheresis®
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 RU: Пакеты дополняют друг друга. Каждая цена — за весь пакет.
 
 DE: INUSpherese ++
-RU: =
+RU: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-RU: Всё из INUSpherese +, плюс второй цикл через шесть недель.
+RU: Всё из INUSpheresis +, плюс второй цикл через шесть недель.
 
 DE: INUSpherese +
-RU: =
+RU: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-RU: Всё из INUSpherese, плюс один сеанс общей гипертермии.
+RU: Всё из INUSpheresis, плюс один сеанс общей гипертермии.
 
 DE: INUSpherese
-RU: =
+RU: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 RU: Отправная точка: две процедуры за 3–4 дня с сопутствующей диагностикой.
@@ -1792,7 +1792,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 RU: Предварительная разъяснительная консультация ({€}, входит в цену пакета)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-RU: 2 процедуры INUSpherese® за 3–4 дня
+RU: 2 процедуры INUSpheresis® за 3–4 дня
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 RU: 2 сопроводительные инфузии с витамином C, глутатионом и комплексом витаминов группы B, по одной на процедуру (входят в цену)
@@ -1813,16 +1813,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 RU: 1 дополнительный сеанс общей гипертермии (всего 2)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-RU: Через 6 недель: 1 дополнительный сеанс INUSpherese®, 1 сопроводительная инфузия и 1 сеанс общей гипертермии
+RU: Через 6 недель: 1 дополнительный сеанс INUSpheresis®, 1 сопроводительная инфузия и 1 сеанс общей гипертермии
 
 DE: Ist das eine Dialyse?
 RU: Это диализ?
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-RU: Нет. Диализ заменяет функцию почек и отфильтровывает мелкие вещества из цельной крови. INUSpherese® избирательно отфильтровывает крупные молекулы из плазмы.
+RU: Нет. Диализ заменяет функцию почек и отфильтровывает мелкие вещества из цельной крови. INUSpheresis® избирательно отфильтровывает крупные молекулы из плазмы.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-RU: INUSpherese® — это «очистка крови»?
+RU: INUSpheresis® — это «очистка крови»?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 RU: В обиходе её часто так называют. Строго говоря, цельная кровь не промывается: Ваша плазма отделяется от клеток крови, пропускается через тонкий специальный фильтр и возвращается вместе с клетками крови. Специальный термин — аферез с двойной фильтрацией.
@@ -1846,7 +1846,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 RU: Это зависит от Ваших показателей и целей. Обычно мы начинаем с двух процедур с интервалом в два-три дня. Нужны ли дальнейшие процедуры, решается на основе Ваших показателей и динамики.
 
 DE: Was kostet die INUSpherese®?
-RU: Сколько стоит INUSpherese®?
+RU: Сколько стоит INUSpheresis®?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 RU: Ориентировочная стоимость: разъяснительная консультация {€}, две процедуры за 3–4 дня {€}, последующие процедуры по {€}. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету.
@@ -1855,7 +1855,7 @@ DE: Zahlt das meine Krankenkasse?
 RU: Оплатит ли это моя медицинская страховка?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-RU: Как правило, нет: в нашей практике INUSpherese® — услуга за собственный счёт. В зависимости от тарифа и повода частные страховые компании и Beihilfe в отдельных случаях возмещают часть расходов. Мы консультируем Вас и готовим документы для Вашего заявления.
+RU: Как правило, нет: в нашей практике INUSpheresis® — услуга за собственный счёт. В зависимости от тарифа и повода частные страховые компании и Beihilfe в отдельных случаях возмещают часть расходов. Мы консультируем Вас и готовим документы для Вашего заявления.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 RU: Можно ли записаться только на один сеанс?
@@ -1870,7 +1870,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 RU: Не обязательно. Если Вы приезжаете издалека, мы можем порекомендовать жильё поблизости.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-RU: Подходит ли Вам INUSpherese®, мы решаем вместе,
+RU: Подходит ли Вам INUSpheresis®, мы решаем вместе,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 RU: после консультации врача и с учётом Ваших показателей.
@@ -2005,10 +2005,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 RU: 3 сеанса афереза H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
-RU: Чем он отличается от INUSpherese®?
+RU: Чем он отличается от INUSpheresis®?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-RU: Оба метода обрабатывают плазму крови вне организма. INUSpherese® фильтрует по размеру молекул. При аферезе H.E.L.P. определённые компоненты осаждаются с помощью гепарина и кислого буфера, а затем отфильтровываются. В основном отфильтровываются липиды крови и белки свёртывания, например фибриноген, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов).
+RU: Оба метода обрабатывают плазму крови вне организма. INUSpheresis® фильтрует по размеру молекул. При аферезе H.E.L.P. определённые компоненты осаждаются с помощью гепарина и кислого буфера, а затем отфильтровываются. В основном отфильтровываются липиды крови и белки свёртывания, например фибриноген, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 RU: Что означает «вне зарегистрированных показаний» (off-label)?
@@ -2263,7 +2263,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 RU: Инфузия Mito Plus (состав для митохондрий со спермидином)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-RU: INUSpherese® с сопроводительной инфузией (витамин C, глутатион, комплекс B)
+RU: INUSpheresis® с сопроводительной инфузией (витамин C, глутатион, комплекс B)
 
 DE: Beratung
 RU: Консультация

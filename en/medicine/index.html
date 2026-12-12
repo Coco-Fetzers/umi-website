@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Environmental and holistic medicine in Stuttgart · UMI Medicine</title>
+<meta name="description" content="UMI Medicine in Stuttgart-Vaihingen: finding causes of persistent complaints. Focus areas, apheresis, diagnostics, hyperthermia. Book a first consultation online.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/en/medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Environmental and holistic medicine in Stuttgart · UMI Medicine">
+<meta property="og:description" content="UMI Medicine in Stuttgart-Vaihingen: finding causes of persistent complaints. Focus areas, apheresis, diagnostics, hyperthermia. Book a first consultation online.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="med" data-seite="en/medicine">
+<a class="skip" href="#inhalt">Skip to content</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies and statistics</h2>
+<p class="einw-text" id="einw-text">We would like to understand how our website is used and which ads bring patients to us. For this, and only with your consent, we use Google Analytics and Google Ads. You can change your choice at any time under “Cookie settings” at the bottom of the page. More in our <a href="../privacy/#cookies">privacy policy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accept all</button>
+<button type="button" class="btn small" data-einw="notwendig">Necessary only</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Settings</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessary:</b> only stores your choice on this device. Always active.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistics</b> (Google Analytics)<small>Shows us which pages are visited and where people find it hard to find their way.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, ad measurement, no personalised advertising)<small>Shows us whether visits via our Google ads lead to calls, appointment bookings or voucher purchases.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Save selection</button>
+</div>
+</div>
+<div class="preview-bar">Preview of the new website · not public</div><nav class="sprachleiste" aria-label="Language"><div class="wrap"><a href="../../medizin/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><b aria-current="true" lang="en"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></b><a href="../../fr/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, home page"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Main menu"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">H.E.L.P. Apheresis</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Check-ups</a><a href="../vouchers/" class="hl">Vouchers</a><a href="../your-visit/" class="mob-only">Your visit</a><a href="../contact/" class="mob-only">Appointments and contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../">Home</a> › UMI Medicine</nav><span class="eyebrow">UMI Medicine</span>
+<h1>Finding causes.</h1>
+<p class="lead">For people with persistent complaints who are looking for a thorough assessment and a therapy that is otherwise hardly available in Stuttgart. We combine conventional diagnostics with environmental medicine, apheresis and naturopathy.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Book an initial consultation</a><a class="btn ghost" href="tel:+4971140795002">Call: +49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/arztgespraech.jpg" alt="Medical consultation at the desk" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">This is an English translation of our German website. Our practice team is happy to correspond with you in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="schwerpunkte"><div class="wrap">
+<span class="eyebrow">Focus areas</span><h2>Where do we start?</h2>
+<p class="lead">In every focus area, treatment begins with a detailed first consultation, followed by diagnostics and a plan. We will tell you about the costs at any time, as a cost estimate on request.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../holistic-medicine/" class="card"><span class="tag">Focus area</span><h3>Holistic medicine</h3><p>For anyone who does not know where to turn. We take your whole history and look for connections.</p><span class="more">Learn more (German) →</span></a><a href="../internal-medicine/" class="card"><span class="tag">Focus area</span><h3>Internal medicine</h3><p>Assessment with laboratory, ECG and ultrasound. Also as a preventive check-up.</p><span class="more">Learn more (German) →</span></a><a href="../sub-health-syndrome/" class="card"><span class="tag">Focus area</span><h3>Exhaustion and energy</h3><p>Always tired, but your results are normal? We take a closer look.</p><span class="more">Learn more (German) →</span></a><a href="../after-infections/" class="card"><span class="tag">Focus area</span><h3>Complaints after infections</h3><p>When complaints persist after an infection or vaccination. Thorough assessment and support.</p><span class="more">Learn more (German) →</span></a><a href="../environmental-medicine/" class="card"><span class="tag">Focus area</span><h3>Environmental medicine</h3><p>Heavy metals, solvents, PFAS: we ask about your environment and measure specifically.</p><span class="more">Learn more (German) →</span></a><a href="../gut-health/" class="card"><span class="tag">Focus area</span><h3>Gut and digestion</h3><p>Bloating, intolerances, a stomach that never settles? With microbiome analysis and a plan.</p><span class="more">Learn more (German) →</span></a></div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-sprechzimmer-1.jpg" alt="Consulting room at UMI Stuttgart" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><span class="eyebrow">Packages</span><h2>Clear procedures, estimated costs in advance</h2>
+<p class="lead">For a better overview, we also offer our diagnostics and therapies as packages. Of course, in consultation with our doctor, you can also receive all examinations and therapies individually at any time.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese/#pakete" class="card"><span class="tag">Package</span><h3>INUSpheresis® packages</h3><p>Two treatments within 3 to 4 days with measurements before and after and accompanying infusions. Plus a one-off information consultation for approx. €185.</p><span class="price">approx. €5,150</span><span class="more">To the package →</span></a><a href="../energy-check/" class="card"><span class="tag">Package</span><h3>Energy Compass</h3><p>Thorough assessment of persistent exhaustion, with a results consultation and treatment plan.</p><span class="price">approx. €913<span class="preis-davon">(includes lab UMI Focus Energy approx. €688)</span></span><span class="more">To the package →</span></a><a href="regeneration-programmes/" class="card"><span class="tag">Package</span><h3>Regeneration courses</h3><p>Whole-body hyperthermia, oxyvenation or colour laser as a course with a fixed schedule.</p><span class="price">from approx. €350</span><span class="more">To the package →</span></a></div>
+<p class="small muted" style="margin-top:16px">All prices are approximate prices under the GOÄ; the amount depends on the actual scope. Laboratory costs are shown separately.</p></div></section>
+<section class="bg-white" id="therapien"><div class="wrap">
+<span class="eyebrow">Treatments</span><h2>What we offer in the practice</h2>
+<p class="lead">Which therapy is suitable for you is decided together after the first consultation and the diagnostics.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese/" class="card"><span class="tag">apheresis</span><h3>INUSpheresis®</h3><p>Filtering blood plasma outside the body, with eluate analysis. The only provider in the Stuttgart area.</p><span class="more">Learn more (German) →</span></a><a href="../help-apheresis/" class="card"><span class="tag">apheresis</span><h3>H.E.L.P. apheresis</h3><p>Off-label use, only after medical evaluation.</p><span class="more">Learn more (German) →</span></a><a href="../whole-body-hyperthermia/" class="card"><span class="tag">Hyperthermia</span><h3>whole-body hyperthermia (German)</h3><p>Controlled warming of the body, medically supervised.</p><span class="more">Learn more (German) →</span></a><div class="card"><span class="tag">infusions (German)</span><h3>Infusion therapy</h3><p>On medical prescription, tailored to your results.</p></div><a href="regeneration-programmes/" class="card"><span class="tag">Course</span><h3>Oxyvenation according to Regelsberger</h3><p>Small amounts of oxygen via the vein, as a course.</p><span class="more">Learn more (German) →</span></a><a href="regeneration-programmes/" class="card"><span class="tag">Course</span><h3>Intravascular colour laser therapy</h3><p>Light through a fine fibre in the vein, as a course.</p><span class="more">Learn more (German) →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Naturopathy</span><h3>Acupuncture</h3><p>Ear acupuncture with very fine needles, for example alongside treatment for pain. Usually barely noticeable, even for people who are afraid of needles. €90 per session, with our naturopath.</p><span class="more">Learn more (German) →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Naturopathy</span><h3>Neural therapy</h3><p>Targeted injections with a local anaesthetic, with our naturopath.</p><span class="more">Learn more (German) →</span></a><a href="../laboratory-diagnostics/" class="card"><span class="tag">Diagnostics</span><h3>Laboratory diagnostics</h3><p>Around 500 lab values: immune status, inflammation, microbiome, micronutrients, environmental substances and more.</p><span class="more">Learn more (German) →</span></a></div>
+<div class="split" style="margin-top:48px">
+<div class="box" id="heilpraktikerin"><h3>With our naturopath</h3><p>Aurelia Bürgler supports you with naturopathy, also alongside medical treatment. Topics:</p><ul class="checklist"><li><details class="aufklapp"><summary>Acupuncture and pain support</summary><p style="margin:8px 0 0">People who live with pain for a long time often take painkillers for years. Aurelia Bürgler uses ear acupuncture with very fine needles as an accompanying treatment, combined with a pulsation massage depending on the complaints. At the same time, it is worth looking at the cause, because pain is a signal. In nerve pain or migraine, for example, a micronutrient deficiency may play a role, which a <a href="../laboratory-diagnostics/">blood test</a> can reveal. Please only change your medication in consultation with your doctor.</p><p style="margin:8px 0 0">Acupuncture: €90 per session.</p></details></li><li><details class="aufklapp"><summary>Neural therapy</summary><p style="margin:8px 0 0">In neural therapy according to Huneke, a local anaesthetic is injected specifically into the affected area. The aim is to calm irritated structures via the autonomic nervous system. The procedure combines naturopathic thinking with a conventional medical technique and is usually only slightly painful.</p><p style="margin:8px 0 0"><b>Segmental therapy:</b> small injections or infiltrations in the part of the body where the complaints are.<br><b>Interference field therapy:</b> may be considered if segmental therapy does not help, for example at scars.</p><p style="margin:8px 0 0">Common areas of use are painful muscle tension, irritated ligaments, tendons and muscle attachments, back and joint pain, and scars. Whether neural therapy is suitable for you is clarified in a consultation.</p></details></li><li>Stress and relaxation</li><li>Women’s health</li><li><a href="children/">Children’s health</a></li><li>Naturopathy and holistic support</li><li>Support for persistent exhaustion</li></ul><p style="margin:12px 0 0"><b>If you are interested, please contact us by phone.</b></p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Call: +49 711 40795002</a></div></div>
+<div class="stapel">
+<div class="box"><h3>Environmental medicine</h3><p>The “U” in UMI (Umwelt, environment): we ask about your home, work and everyday life and, where it makes sense, measure environmental substances in the body such as heavy metals, pesticides or selected PFAS.</p><p style="margin:0"><a href="../environmental-medicine/">More on environmental medicine (German)</a></p></div>
+<div class="box"><h3>For relatives</h3><p>Are you looking for help for your mother, father or partner? In the <b>consultation for relatives</b> we clarify your questions, including about the burden, procedure and travel. You can also book appointments for another person.</p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Call</a></div></div>
+</div>
+</div></div></section>
+<section><div class="wrap"><div class="hint"><p><b>Still unsure?</b> In the preliminary consultation we clarify whether we can help you. If you live outside Baden-Württemberg, you can also have it by phone or video.</p><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Book a preliminary consultation</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institute for Environmental Medicine<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germany</p>
+<p class="small">Phone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">H.E.L.P. Apheresis</a></li>
+<li><a href="../internal-medicine/">Internal medicine and check-ups</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Overview</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Practice</h4><ul>
+<li><a href="../contact/">Appointments and contact</a></li><li><a href="../your-visit/">Your visit</a></li>
+<li><a href="../vouchers/">Vouchers</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Opening hours: Monday to Friday, 8:30 am to 4:30 pm</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Legal notice</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie settings</button></span> · <a href="../../gutscheinbedingungen/">Voucher terms (German)</a> · <a href="../../widerruf/" class="widerruf-link">Cancel a contract</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Call</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

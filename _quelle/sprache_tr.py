@@ -6,10 +6,10 @@ Ansprache: siz.
 import sprache_basis as B
 
 TITEL = {
-    "": ("UMI Stuttgart · Çevre Hekimliği ve INUSpherese® Merkezi",
-         "Stuttgart-Vaihingen’de özel muayenehane: kapsamlı tanı, çevre hekimliği, INUSpherese® ve H.E.L.P. aferezi, hekim gözetiminde longevity."),
-    "inuspherese-zentrum-stuttgart": ("INUSpherese® Merkezi Stuttgart: Kan Plazması Filtrasyonu (Aferez) · UMI",
-         "Stuttgart’ta INUSpherese®: kan plazmanız vücut dışında filtrelenir ve geri verilir. Stuttgart bölgesindeki tek INUSpherese® sağlayıcısı. Süreç, ekip ve fiyatlar."),
+    "": ("UMI Stuttgart · Çevre Hekimliği ve INUSpheresis® Merkezi",
+         "Stuttgart-Vaihingen’de özel muayenehane: kapsamlı tanı, çevre hekimliği, INUSpheresis® ve H.E.L.P. aferezi, hekim gözetiminde longevity."),
+    "inuspherese-zentrum-stuttgart": ("INUSpheresis® Merkezi Stuttgart: Kan Plazması Filtrasyonu (Aferez) · UMI",
+         "Stuttgart’ta INUSpheresis®: kan plazmanız vücut dışında filtrelenir ve geri verilir. Stuttgart bölgesindeki tek INUSpheresis® sağlayıcısı. Süreç, ekip ve fiyatlar."),
     "medizin/help-apherese": ("Stuttgart’ta H.E.L.P. Aferezi · UMI Tıp",
          "UMI Stuttgart’ta H.E.L.P. aferezi: endikasyon dışı kullanım yalnızca hekim değerlendirmesinden sonra. İşleyiş, süreç ve tahmini maliyetler."),
     "longevity": ("Stuttgart’ta Hekim Gözetiminde Longevity · UMI Longevity",
@@ -32,7 +32,7 @@ TITEL = {
 UI = dict(
     skip="İçeriğe geç", sprache="Dil", home="Ana sayfa", preview="Yeni web sitesinin önizlemesi · herkese açık değil",
     brand_aria="UMI Stuttgart, ana sayfa", medicine="Tıp", medicine_lang="Tıp", menu="Menü", menu_aria="Ana menü",
-    nav_inus="INUSpherese®", nav_help="H.E.L.P. Aferezi", nav_longevity="Longevity", nav_checkups="Check-up",
+    nav_inus="INUSpheresis®", nav_help="H.E.L.P. Aferezi", nav_longevity="Longevity", nav_checkups="Check-up",
     nav_vouchers="Hediye çekleri", your_visit="Ziyaretiniz", contact="Randevu ve iletişim", book="Randevu al",
     call="Ara", phone="Telefon", email="E-posta", institut="UMI Stuttgart – Çevre Hekimliği Enstitüsü",
     land="Almanya", internal="İç hastalıkları ve check-up", overview="Genel bakış", practice="Muayenehane",

@@ -6,10 +6,10 @@ Ansprache: Вы.
 import sprache_basis as B
 
 TITEL = {
-    "": ("UMI Stuttgart · Экологическая медицина и центр INUSpherese®",
-         "Частная практика в Штутгарте-Файхингене: тщательная диагностика, экологическая медицина, INUSpherese® и аферез H.E.L.P., longevity под врачебным контролем."),
-    "inuspherese-zentrum-stuttgart": ("Центр INUSpherese® Штутгарт: фильтрация плазмы крови (аферез) · UMI",
-         "INUSpherese® в Штутгарте: плазма крови фильтруется вне организма и возвращается обратно. Единственный центр INUSpherese® в регионе Штутгарта. Ход процедуры, команда и цены."),
+    "": ("UMI Stuttgart · Экологическая медицина и центр INUSpheresis®",
+         "Частная практика в Штутгарте-Файхингене: тщательная диагностика, экологическая медицина, INUSpheresis® и аферез H.E.L.P., longevity под врачебным контролем."),
+    "inuspherese-zentrum-stuttgart": ("Центр INUSpheresis® Штутгарт: фильтрация плазмы крови (аферез) · UMI",
+         "INUSpheresis® в Штутгарте: плазма крови фильтруется вне организма и возвращается обратно. Единственный центр INUSpheresis® в регионе Штутгарта. Ход процедуры, команда и цены."),
     "medizin/help-apherese": ("Аферез H.E.L.P. в Штутгарте · UMI Медицина",
          "Аферез H.E.L.P. в UMI Stuttgart: применение вне зарегистрированных показаний только после врачебной оценки. Принцип, ход процедуры и ориентировочные расходы."),
     "longevity": ("Longevity в Штутгарте под врачебным контролем · UMI Longevity",
@@ -32,7 +32,7 @@ TITEL = {
 UI = dict(
     skip="Перейти к содержанию", sprache="Язык", home="Главная", preview="Предпросмотр нового сайта · не опубликован",
     brand_aria="UMI Stuttgart, главная страница", medicine="Медицина", medicine_lang="Медицина", menu="Меню",
-    menu_aria="Главное меню", nav_inus="INUSpherese®", nav_help="Аферез H.E.L.P.", nav_longevity="Longevity",
+    menu_aria="Главное меню", nav_inus="INUSpheresis®", nav_help="Аферез H.E.L.P.", nav_longevity="Longevity",
     nav_checkups="Чек-апы", nav_vouchers="Сертификаты", your_visit="Ваш визит", contact="Запись и контакты",
     book="Записаться", call="Позвонить", phone="Телефон", email="E-mail",
     institut="UMI Stuttgart – Институт экологической медицины", land="Германия",

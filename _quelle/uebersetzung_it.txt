@@ -178,10 +178,10 @@ DE: Heilpraktikerin
 IT: Heilpraktikerin (operatrice sanitaria non medico, abilitata dallo Stato)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
-IT: Michaela Gusic, Responsabile del centro INUSpherese®
+IT: Michaela Gusic, Responsabile del centro INUSpheresis®
 
 DE: Leitung INUSpherese-Zentrum
-IT: Responsabile del centro INUSpherese®
+IT: Responsabile del centro INUSpheresis®
 
 DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
 IT: Evelyn Gentsch, Infermiera pediatrica diplomata, Phytopraktikerin (consulente in fitoterapia)
@@ -196,10 +196,10 @@ DE: Ärztliche Leitung, Ärztin für Innere Medizin
 IT: Direzione medica, medico specialista in medicina interna
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-IT: Michaela Gusic, Responsabile del centro INUSpherese®, infermiera di nefrologia
+IT: Michaela Gusic, Responsabile del centro INUSpheresis®, infermiera di nefrologia
 
 DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
-IT: Responsabile del centro INUSpherese®, infermiera di nefrologia
+IT: Responsabile del centro INUSpheresis®, infermiera di nefrologia
 
 DE: Wer Sie betreut
 IT: Chi si prende cura di Lei
@@ -280,7 +280,7 @@ DE: Der nächste Schritt
 IT: Il passo successivo
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-IT: Istituto di medicina ambientale di Stoccarda · Studio privato e centro INUSpherese® a Vaihingen
+IT: Istituto di medicina ambientale di Stoccarda · Studio privato e centro INUSpheresis® a Vaihingen
 
 DE: Medizin, die nach Ursachen sucht.
 IT: Una medicina che cerca le cause.
@@ -349,10 +349,10 @@ DE: Apherese in Stuttgart
 IT: Aferesi a Stoccarda
 
 DE: INUSpherese und H.E.L.P.-Apherese
-IT: INUSpherese® e aferesi H.E.L.P.
+IT: INUSpheresis® e aferesi H.E.L.P.
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-IT: Nell’aferesi il plasma sanguigno viene filtrato all’esterno del corpo; colloquialmente si parla spesso di «lavaggio del sangue». UMI Stuttgart offre entrambe le procedure. In qualità di partner INUS certificato, siamo l’unico centro che offre l’INUSpherese® nell’area di Stoccarda.
+IT: Nell’aferesi il plasma sanguigno viene filtrato all’esterno del corpo; colloquialmente si parla spesso di «lavaggio del sangue». UMI Stuttgart offre entrambe le procedure. In qualità di partner INUS certificato, siamo l’unico centro che offre l’INUSpheresis® nell’area di Stoccarda.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 IT: Sarà seguito da un team con lunga esperienza in dialisi. Se lo desidera, l’analisi dell’eluato mostra cosa è stato possibile filtrare dal Suo plasma.
@@ -364,7 +364,7 @@ DE: Was kostet das?
 IT: Quanto costa?
 
 DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
-IT: Il circuito dell’INUSpherese®: il sangue viene prelevato, plasma e cellule del sangue vengono separati, il plasma viene depurato nel filtro e restituito insieme alle cellule del sangue. Ciò che resta nel filtro può, su richiesta, essere analizzato in laboratorio come eluato.
+IT: Il circuito dell’INUSpheresis®: il sangue viene prelevato, plasma e cellule del sangue vengono separati, il plasma viene depurato nel filtro e restituito insieme alle cellule del sangue. Ciò che resta nel filtro può, su richiesta, essere analizzato in laboratorio come eluato.
 
 DE: Sie
 IT: Lei
@@ -382,7 +382,7 @@ DE: Filter
 IT: Filtro
 
 DE: INUSpherese® TKM58
-IT: =
+IT: INUSpheresis® TKM58
 
 DE: Eluat
 IT: Eluato
@@ -1321,16 +1321,16 @@ DE: › Apherese
 IT: › Aferesi
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-IT: Aferesi a Stoccarda · Centro INUSpherese®
+IT: Aferesi a Stoccarda · Centro INUSpheresis®
 
 DE: INUSpherese®-Zentrum Stuttgart
-IT: Centro INUSpherese® Stoccarda
+IT: Centro INUSpheresis® Stoccarda
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
 IT: Filtrare il plasma sanguigno, ridurre le sostanze nocive
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-IT: Nell’INUSpherese®, spesso chiamata colloquialmente «lavaggio del sangue», il Suo plasma sanguigno viene fatto passare all’esterno del corpo attraverso un sottile filtro speciale e poi restituito. Il filtro trattiene grandi proteine, grassi e le sostanze legate a essi. Ciò che resta nel filtro può essere analizzato in laboratorio. Siamo l’unico centro che offre l’INUSpherese® nell’area di Stoccarda.
+IT: Nell’INUSpheresis®, spesso chiamata colloquialmente «lavaggio del sangue», il Suo plasma sanguigno viene fatto passare all’esterno del corpo attraverso un sottile filtro speciale e poi restituito. Il filtro trattiene grandi proteine, grassi e le sostanze legate a essi. Ciò che resta nel filtro può essere analizzato in laboratorio. Siamo l’unico centro che offre l’INUSpheresis® nell’area di Stoccarda.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 IT: Filtrazione del proprio plasma, senza liquido sostitutivo
@@ -1354,10 +1354,10 @@ DE: Patientin entspannt während einer Apherese-Behandlung
 IT: Paziente che si rilassa durante un’aferesi
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
-IT: Partner INUS certificato dal 2023. L’unico centro INUSpherese® nell’area di Stoccarda, in stretta collaborazione con l’INUS Medical Center di Cham, dove il procedimento è stato sviluppato.
+IT: Partner INUS certificato dal 2023. L’unico centro INUSpheresis® nell’area di Stoccarda, in stretta collaborazione con l’INUS Medical Center di Cham, dove il procedimento è stato sviluppato.
 
 DE: Behandlungsraum für die INUSpherese mit Liegesesseln
-IT: Sala di trattamento INUSpherese® con poltrone reclinabili
+IT: Sala di trattamento INUSpheresis® con poltrone reclinabili
 
 DE: Teil 1
 IT: Parte 1
@@ -1444,7 +1444,7 @@ DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur
 IT: Se e in che misura tali sostanze abbiano un ruolo nel Suo caso si può valutare solo individualmente. Alcune si possono misurare nel sangue.
 
 DE: Was die INUSpherese® aus dem Plasma filtert
-IT: Cosa filtra l’INUSpherese® dal plasma
+IT: Cosa filtra l’INUSpheresis® dal plasma
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
 IT: Molte sostanze nel sangue non circolano libere, ma sono legate a grandi proteine e grassi. È proprio qui che interviene il filtro. Lascia passare i componenti piccoli come acqua, sali e la maggior parte dei nutrienti e trattiene le molecole più grandi, e con esse gran parte di ciò che vi è legato.
@@ -1540,7 +1540,7 @@ DE: Erkennen Sie sich wieder?
 IT: Le suona familiare?
 
 DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
-IT: L’INUSpherese® non è un trattamento per tutti e non sostituisce alcuna terapia necessaria. Può però essere presa in considerazione come complemento. Forse uno di questi punti La riguarda:
+IT: L’INUSpheresis® non è un trattamento per tutti e non sostituisce alcuna terapia necessaria. Può però essere presa in considerazione come complemento. Forse uno di questi punti La riguarda:
 
 DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
 IT: I Suoi marcatori infiammatori sono ripetutamente lievemente elevati senza che sia stata trovata una causa chiara?
@@ -1564,13 +1564,13 @@ DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen
 IT: Ha sensazioni anomale come formicolio o intorpidimento a mani e piedi, in cui potrebbero avere un ruolo anticorpi o sostanze ambientali?
 
 DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
-IT: Nella prima visita chiariamo se l’INUSpherese® è un’opzione per Lei.
+IT: Nella prima visita chiariamo se l’INUSpheresis® è un’opzione per Lei.
 
 DE: Sie müssen das nicht selbst einschätzen.
 IT: Non deve valutarlo da solo.
 
 DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
-IT: Nella prima visita esaminiamo la Sua storia clinica e i Suoi esami e Le diciamo apertamente se l’INUSpherese® è un’opzione per Lei o se altro sarebbe più adatto.
+IT: Nella prima visita esaminiamo la Sua storia clinica e i Suoi esami e Le diciamo apertamente se l’INUSpheresis® è un’opzione per Lei o se altro sarebbe più adatto.
 
 DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
 IT: Altri disturbi? Ci contatti comunque:
@@ -1633,10 +1633,10 @@ DE: Als festes Paket:
 IT: Come pacchetto fisso:
 
 DE: INUSpherese-Pakete
-IT: Pacchetti INUSpherese®
+IT: Pacchetti INUSpheresis®
 
 DE: Wann wir keine INUSpherese® machen
-IT: Quando non eseguiamo l’INUSpherese®
+IT: Quando non eseguiamo l’INUSpheresis®
 
 DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
 IT: Prima di ogni trattamento la nostra dottoressa verifica che nulla vi si opponga. Ad esempio:
@@ -1660,7 +1660,7 @@ DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE
 IT: La preghiamo di portare un elenco dei Suoi farmaci. Alcuni, ad esempio gli ACE-inibitori per l’ipertensione, vanno verificati prima.
 
 DE: INUSpherese, H.E.L.P. und andere Verfahren
-IT: INUSpherese®, H.E.L.P. e altre procedure
+IT: INUSpheresis®, H.E.L.P. e altre procedure
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
 IT: Aferesi è il termine generico per le procedure in cui il sangue viene trattato fuori dal corpo e poi restituito. Si distinguono per ciò che filtrano dal sangue. In un colloquio chiariamo quale sia un’opzione per Lei.
@@ -1675,7 +1675,7 @@ DE: Bei UMI
 IT: Da UMI
 
 DE: INUSpherese®
-IT: =
+IT: INUSpheresis®
 
 DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
 IT: La doppia filtrazione del plasma trattiene sostanze legate a proteine e grassi, come PFAS e metalli pesanti
@@ -1720,13 +1720,13 @@ DE: Unser Team und Ihre Sicherheit
 IT: Il nostro team e la Sua sicurezza
 
 DE: Ihre INUSpherese® betreut unsere Ärztin
-IT: La Sua INUSpherese® è seguita dalla nostra dottoressa
+IT: La Sua INUSpheresis® è seguita dalla nostra dottoressa
 
 DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
 IT: , specialista in medicina interna, insieme a due infermiere diplomate.
 
 DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
-IT: dirige il nostro centro INUSpherese® e ha oltre 25 anni di esperienza in dialisi, da ultimo come responsabile del reparto di dialisi del Klinikum Stuttgart.
+IT: dirige il nostro centro INUSpheresis® e ha oltre 25 anni di esperienza in dialisi, da ultimo come responsabile del reparto di dialisi del Klinikum Stuttgart.
 
 DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
 IT: è infermiera pediatrica diplomata con lunga esperienza nella dialisi pediatrica presso l’Ospedale universitario di Tubinga.
@@ -1741,7 +1741,7 @@ DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
 IT: Mercoledì 13 gennaio 2027, ore 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
-IT: Ci conosca: spieghiamo come funziona l’INUSpherese®, cosa viene misurato in laboratorio e a chi potrebbe essere adatta. Circa 45 minuti di presentazione, poi 30 minuti per le Sue domande. La serata si svolge in tedesco.
+IT: Ci conosca: spieghiamo come funziona l’INUSpheresis®, cosa viene misurato in laboratorio e a chi potrebbe essere adatta. Circa 45 minuti di presentazione, poi 30 minuti per le Sue domande. La serata si svolge in tedesco.
 
 DE: Zum Info-Abend anmelden
 IT: Iscriviti alla serata informativa
@@ -1759,31 +1759,31 @@ DE: Was ist Umweltmedizin?
 IT: Che cos’è la medicina ambientale?
 
 DE: So funktioniert die INUSpherese®
-IT: Come funziona l’INUSpherese®
+IT: Come funziona l’INUSpheresis®
 
 DE: Was ergänzend möglich ist
 IT: Cos’altro è possibile
 
 DE: Pakete zur INUSpherese
-IT: Pacchetti INUSpherese®
+IT: Pacchetti INUSpheresis®
 
 DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
 IT: I pacchetti sono progressivi. Ogni prezzo vale per l’intero pacchetto.
 
 DE: INUSpherese ++
-IT: =
+IT: INUSpheresis ++
 
 DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
-IT: Tutto quanto in INUSpherese +, più un secondo ciclo dopo sei settimane.
+IT: Tutto quanto in INUSpheresis +, più un secondo ciclo dopo sei settimane.
 
 DE: INUSpherese +
-IT: =
+IT: INUSpheresis +
 
 DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
-IT: Tutto quanto in INUSpherese, più una seduta di ipertermia total body.
+IT: Tutto quanto in INUSpheresis, più una seduta di ipertermia total body.
 
 DE: INUSpherese
-IT: =
+IT: INUSpheresis
 
 DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
 IT: Il punto di partenza: due trattamenti in 3–4 giorni, con diagnostica di accompagnamento.
@@ -1792,7 +1792,7 @@ DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 IT: Colloquio informativo preliminare ({€}, incluso nel prezzo del pacchetto)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-IT: 2 trattamenti INUSpherese® in 3–4 giorni
+IT: 2 trattamenti INUSpheresis® in 3–4 giorni
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 IT: 2 infusioni di accompagnamento con vitamina C, glutatione e complesso di vitamine B, una per trattamento (incluse nel prezzo)
@@ -1813,16 +1813,16 @@ DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
 IT: 1 ulteriore seduta di ipertermia total body (2 in totale)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
-IT: Dopo 6 settimane: 1 ulteriore seduta di INUSpherese®, 1 infusione di accompagnamento e 1 seduta di ipertermia total body
+IT: Dopo 6 settimane: 1 ulteriore seduta di INUSpheresis®, 1 infusione di accompagnamento e 1 seduta di ipertermia total body
 
 DE: Ist das eine Dialyse?
 IT: È una dialisi?
 
 DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
-IT: No. La dialisi sostituisce la funzione renale e filtra piccole sostanze dal sangue intero. L’INUSpherese® filtra in modo selettivo grandi molecole dal plasma.
+IT: No. La dialisi sostituisce la funzione renale e filtra piccole sostanze dal sangue intero. L’INUSpheresis® filtra in modo selettivo grandi molecole dal plasma.
 
 DE: Ist die INUSpherese® eine Blutwäsche?
-IT: L’INUSpherese® è un «lavaggio del sangue»?
+IT: L’INUSpheresis® è un «lavaggio del sangue»?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
 IT: Colloquialmente viene spesso chiamata così. A rigore non viene lavato il sangue intero: il Suo plasma viene separato dalle cellule del sangue, fatto passare attraverso un sottile filtro speciale e restituito insieme alle cellule. Il termine tecnico è aferesi a doppia filtrazione.
@@ -1846,7 +1846,7 @@ DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behan
 IT: Dipende dai Suoi valori e obiettivi. Di solito iniziamo con due trattamenti a distanza di due-tre giorni. Se ulteriori trattamenti abbiano senso si decide in base ai Suoi valori e all’andamento.
 
 DE: Was kostet die INUSpherese®?
-IT: Quanto costa l’INUSpherese®?
+IT: Quanto costa l’INUSpheresis®?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 IT: Costi previsti: colloquio informativo {€}, due trattamenti in 3–4 giorni {€}, trattamenti successivi {€} ciascuno. I due trattamenti comprendono esami, monitoraggio e infusioni di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
@@ -1855,7 +1855,7 @@ DE: Zahlt das meine Krankenkasse?
 IT: La mia assicurazione sanitaria copre i costi?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-IT: Di regola no: nel nostro studio l’INUSpherese® è una prestazione a pagamento. A seconda della polizza e del motivo, le assicurazioni private e la Beihilfe rimborsano in singoli casi una parte dei costi. La consigliamo e prepariamo i documenti per la Sua domanda.
+IT: Di regola no: nel nostro studio l’INUSpheresis® è una prestazione a pagamento. A seconda della polizza e del motivo, le assicurazioni private e la Beihilfe rimborsano in singoli casi una parte dei costi. La consigliamo e prepariamo i documenti per la Sua domanda.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 IT: Posso prenotare una sola seduta?
@@ -1870,7 +1870,7 @@ DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte i
 IT: Non necessariamente. Se arriva da lontano possiamo consigliarLe alloggi nelle vicinanze.
 
 DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
-IT: Decidiamo insieme se l’INUSpherese® fa per Lei,
+IT: Decidiamo insieme se l’INUSpheresis® fa per Lei,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
 IT: dopo un colloquio medico e tenendo conto dei Suoi valori.
@@ -2005,10 +2005,10 @@ DE: 3 Sitzungen H.E.L.P.-Apherese
 IT: 3 sedute di aferesi H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
-IT: Qual è la differenza rispetto all’INUSpherese®?
+IT: Qual è la differenza rispetto all’INUSpheresis®?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-IT: Entrambe le procedure trattano il plasma sanguigno fuori dal corpo. L’INUSpherese® filtra in base alla dimensione delle molecole. Nell’aferesi H.E.L.P. alcuni componenti vengono precipitati con eparina e un tampone acido e poi filtrati. Filtra soprattutto lipidi nel sangue e proteine della coagulazione come il fibrinogeno, che possono partecipare alla formazione di minuscoli coaguli (microcoaguli).
+IT: Entrambe le procedure trattano il plasma sanguigno fuori dal corpo. L’INUSpheresis® filtra in base alla dimensione delle molecole. Nell’aferesi H.E.L.P. alcuni componenti vengono precipitati con eparina e un tampone acido e poi filtrati. Filtra soprattutto lipidi nel sangue e proteine della coagulazione come il fibrinogeno, che possono partecipare alla formazione di minuscoli coaguli (microcoaguli).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 IT: Cosa significa «al di fuori dell’indicazione approvata» (off-label)?
@@ -2263,7 +2263,7 @@ DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
 IT: Infusione Mito Plus (formula per i mitocondri con spermidina)
 
 DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
-IT: INUSpherese® con infusione di accompagnamento (vitamina C, glutatione, complesso B)
+IT: INUSpheresis® con infusione di accompagnamento (vitamina C, glutatione, complesso B)
 
 DE: Beratung
 IT: Consulenza

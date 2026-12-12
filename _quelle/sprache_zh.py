@@ -6,10 +6,10 @@ Ansprache: 您. Schrift: Systemschriften (PingFang, Microsoft YaHei, Noto Sans C
 import sprache_basis as B
 
 TITEL = {
-    "": ("UMI Stuttgart · 环境医学与 INUSpherese® 中心",
-         "位于斯图加特-法伊欣根的私人诊所：全面诊断、环境医学、INUSpherese® 与 H.E.L.P. 血液分离、医生指导下的长寿健康。"),
-    "inuspherese-zentrum-stuttgart": ("斯图加特 INUSpherese® 中心：血浆过滤（血液分离）· UMI",
-         "斯图加特的 INUSpherese®：在体外过滤您的血浆后再回输。斯图加特地区唯一的 INUSpherese® 提供方。流程、团队与价格。"),
+    "": ("UMI Stuttgart · 环境医学与 INUSpheresis® 中心",
+         "位于斯图加特-法伊欣根的私人诊所：全面诊断、环境医学、INUSpheresis® 与 H.E.L.P. 血液分离、医生指导下的长寿健康。"),
+    "inuspherese-zentrum-stuttgart": ("斯图加特 INUSpheresis® 中心：血浆过滤（血液分离）· UMI",
+         "斯图加特的 INUSpheresis®：在体外过滤您的血浆后再回输。斯图加特地区唯一的 INUSpheresis® 提供方。流程、团队与价格。"),
     "medizin/help-apherese": ("斯图加特 H.E.L.P. 血液分离 · UMI 医学",
          "UMI Stuttgart 的 H.E.L.P. 血液分离：仅在医生评估后作超适应症使用。原理、流程与预计费用。"),
     "longevity": ("斯图加特医生指导下的长寿健康 · UMI Longevity",
@@ -32,7 +32,7 @@ TITEL = {
 UI = dict(
     skip="跳至内容", sprache="语言", home="首页", preview="新网站预览 · 未公开",
     brand_aria="UMI Stuttgart，首页", medicine="医学", medicine_lang="医学", menu="菜单", menu_aria="主菜单",
-    nav_inus="INUSpherese®", nav_help="H.E.L.P. 血液分离", nav_longevity="长寿健康", nav_checkups="健康检查",
+    nav_inus="INUSpheresis®", nav_help="H.E.L.P. 血液分离", nav_longevity="长寿健康", nav_checkups="健康检查",
     nav_vouchers="礼券", your_visit="您的来访", contact="预约与联系", book="预约",
     call="致电", phone="电话", email="电子邮件", institut="UMI Stuttgart – 环境医学研究所",
     land="德国", internal="内科与健康检查", overview="概览", practice="诊所",
