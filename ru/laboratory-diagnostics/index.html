@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Частная лабораторная диагностика в Штутгарте · UMI Медицина</title>
+<meta name="description" content="Лабораторная диагностика в UMI Stuttgart: около 500 показателей — иммунный статус, воспаление, клеточная энергия, микронутриенты, тяжёлые металлы, анализ ВНС. Выбор врача после первичной консультации.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/laboratory-diagnostics/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/labordiagnostik/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/laboratory-diagnostics/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/laboratory-diagnostics/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/laboratory-diagnostics/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/labordiagnostik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Частная лабораторная диагностика в Штутгарте · UMI Медицина">
+<meta property="og:description" content="Лабораторная диагностика в UMI Stuttgart: около 500 показателей — иммунный статус, воспаление, клеточная энергия, микронутриенты, тяжёлые металлы, анализ ВНС. Выбор врача после первичной консультации.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли заказать отдельные лабораторные показатели?", "acceptedAnswer": {"@type": "Answer", "text": "У нас есть около 500 лабораторных показателей. Наши лабораторные профили UMI — проверенные наборы, но на консультации мы охотно выбираем и другие или дополнительные показатели. В медицине мы составляем диагностику после беседы, чтобы делалось только то, что помогает."}}, {"@type": "Question", "name": "Сколько стоят анализы?", "acceptedAnswer": {"@type": "Answer", "text": "Стоимость анализов зависит от выбранных показателей и рассчитывается по GOÄ. Мы всегда указываем её отдельно от врачебных услуг. Все цены ориентировочные, потому что точная сумма зависит от фактического объёма."}}, {"@type": "Question", "name": "Кто выставляет счёт за анализы?", "acceptedAnswer": {"@type": "Answer", "text": "Возможны два пути: либо специализированная лаборатория выставляет Вам счёт напрямую, либо Вы получаете стоимость анализов через UMI. Какой путь действует в Вашем случае, мы скажем заранее. Стоимость анализов мы всегда указываем отдельно от наших врачебных услуг."}}]}</script>
+</head>
+<body class="med" data-seite="ru/laboratory-diagnostics">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../labordiagnostik/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/laboratory-diagnostics/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/laboratory-diagnostics/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/laboratory-diagnostics/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/laboratory-diagnostics/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › <a href="../medicine/">UMI Медицина</a> › Диагностика</nav><span class="eyebrow">Диагностика · UMI Медицина</span>
+<h1>Лабораторная диагностика в Штутгарте: смотреть внимательно</h1>
+<p class="lead">Из крови, мочи, слюны и кала, вплоть до генетики. После первичной консультации наш врач выбирает модули, которые помогут в Вашем случае. Для знакомства есть <a href="../internal-medicine/#pakete">UMI Compass Start</a>, с анализами — как UMI Compass Plus и Vital.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17491181&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на приём</a><a href="../energy-check/" class="btn ghost">Energy Compass</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/labor-mikroskop.jpg" alt="Микроскоп в лаборатории" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">Находить причины, а не только видеть симптомы.</h2><p style="margin:0">Это удаётся только при тщательной диагностике, и в UMI мы придаём этому особое значение. Поэтому мы часто измеряем больше показателей, чем обычно, всегда целенаправленно и с объяснением. Для этого у нас есть около 500 лабораторных показателей.</p></div></div></section>
+<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">Лабораторные профили UMI</span><h2>Наши лабораторные профили: проверенные наборы</h2>
+<p class="muted" style="max-width:760px">Профили строятся друг на друге. Основа — UMI Core Profile, на нём строятся Vital Profile в медицине и Cell Profile в UMI Longevity. Для определённых вопросов есть фокусные профили.</p>
+<div class="hint" style="margin-top:16px"><p><b>Доступно около 500 лабораторных показателей.</b> Наши профили — это предложения. На консультации мы охотно выбираем и другие или дополнительные показатели, если это медицински целесообразно или Вы этого хотите.</p></div>
+<div class="profil-baum" style="margin-top:24px"><div class="profil p1" id="umi-kernprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Ступень 1 · основа для обоих направлений</span><h3>UMI Core Profile</h3><p class="treppe-labor" style="margin:0"><b>около 35 лабораторных показателей</b></p><p class="small">Надёжный обзор кроветворения, органов, обмена веществ, железа, витамина D и скрытого воспаления.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Развёрнутый анализ крови с лейкоцитарной формулой</li><li>Почечные показатели: креатинин, мочевина, цистатин C, мочевая кислота</li><li>Печёночные показатели: ГГТ, АСТ (GOT), АЛТ (GPT), билирубин, ЩФ, ХЭ</li><li>Натрий, калий, кальций, магний</li><li>Витамин D (25-OH)</li><li>Холестерин, ЛПВП, ЛПНП, триглицериды</li><li>HbA1c (долгосрочный уровень сахара)</li><li>hs-CRP (скрытое воспаление)</li><li>Ферритин (запасы железа)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../internal-medicine/#pakete">UMI Compass Plus</a></p></div>
+<div class="profil-aeste"><div class="profil-ast"><span class="profil-linie">UMI Медицина</span><div class="profil p2" id="umi-vitalprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Ступень 2 · UMI Медицина</span><h3>UMI Vital Profile</h3><p class="treppe-labor" style="margin:0"><b>около 50 лабораторных показателей</b></p><p class="small">Core Profile плюс обеспеченность витаминами группы B, индекс омега-3 и микроэлементы, а также указания на сосудистый риск и оксидативный стресс.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>все показатели UMI Core Profile</li><li>Липопротеин(a)</li><li>Витамины B1, B2, B6, B12 и фолиевая кислота</li><li>Индекс омега-3</li><li>Селен, цинк, медь, марганец</li><li>Малоновый диальдегид (МДА) и окисленные ЛПНП</li><li>Насыщение трансферрина</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../internal-medicine/#pakete">UMI Compass Vital</a>, <a href="../medicine/regeneration-programmes/#pakete">UMI Restart</a></p></div></div>
+<div class="profil-ast"><span class="profil-linie">UMI Longevity</span><div class="profil p2" id="umi-zellprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Ступень 2 · UMI Longevity</span><h3>UMI Cell Profile</h3><p class="treppe-labor" style="margin:0"><b>около 45 лабораторных показателей</b></p><p class="small">Core Profile плюс клеточный уровень: клеточная энергия, защита клеток, скрытое воспаление и начинающаяся инсулинорезистентность.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>все показатели UMI Core Profile</li><li>Индекс HOMA (инсулинорезистентность)</li><li>Функция митохондрий</li><li>Коэнзим Q10</li><li>Глутатион (окисленный и восстановленный)</li><li>Интерлейкин-6</li><li>Нитротирозин</li><li>Перекисное окисление липидов и окисленные ЛПНП</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../longevity/check/">Longevity Compass</a></p></div><span class="profil-pfeil">↓ дополнительно тяжёлые металлы</span><div class="profil p3" id="umi-zellprofil-plus" style="scroll-margin-top:110px"><span class="treppe-stufe">Ступень 3 · UMI Longevity</span><h3>UMI Cell Profile Plus</h3><p class="treppe-labor" style="margin:0"><b>около 45 лабораторных показателей + тяжёлые металлы</b></p><p class="small">Дополняет клеточный уровень нагрузкой тяжёлыми металлами.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>все показатели UMI Cell Profile</li><li>Тяжёлые металлы</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../longevity/check/#pakete">Longevity Compass Plus, Kickstart и 365</a></p></div></div></div></div>
+<h3 style="margin-top:40px">Фокусные профили</h3>
+<div class="grid g3" style="margin-top:16px"><div class="profil pf" id="umi-fokus-mikronährstoffe" style="scroll-margin-top:110px"><span class="treppe-stufe">Фокусный профиль</span><h3>UMI Focus Micronutrients</h3><p class="small">Обеспеченность минералами, витаминами, индекс омега-3 и аминокислоты как основа для целенаправленного восполнения.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Натрий, калий, кальций, магний</li><li>Витамин D, B1, B2, B6, фолиевая кислота, B12</li><li>Индекс омега-3</li><li>Аминокислотный профиль</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../longevity/supplement-analysis/">Nutrient Compass</a></p></div><div class="profil pf" id="umi-fokus-energie" style="scroll-margin-top:110px"><span class="treppe-stufe">Фокусный профиль</span><h3>UMI Focus Energy</h3><p class="small">Ищет причины нехватки энергии: нутриенты, клеточная энергия, щитовидная железа, гормоны стресса.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Минералы, витамин D и витамины группы B</li><li>Индекс омега-3</li><li>Функция митохондрий и коэнзим Q10</li><li>Щитовидная железа: ТТГ, fT3, fT4</li><li>Нейростресс-профиль (слюна и моча)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../energy-check/">Energy Compass</a></p></div><div class="profil pf" id="umi-fokus-stress" style="scroll-margin-top:110px"><span class="treppe-stufe">Фокусный профиль</span><h3>UMI Focus Stress</h3><p class="small">Показывает, как хронический стресс отражается на клеточной энергии, воспалении и гормонах стресса.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Функция митохондрий и коэнзим Q10</li><li>Щитовидная железа: ТТГ, fT3, fT4</li><li>Глутатион (окисленный и восстановленный)</li><li>hs-CRP, интерлейкин-6, нитротирозин</li><li>Нейростресс-профиль (слюна и моча)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../sub-health-syndrome/#pakete">Stress Reset</a></p></div><div class="profil pf" id="umi-fokus-darm" style="scroll-margin-top:110px"><span class="treppe-stufe">Фокусный профиль</span><h3>UMI Focus Gut</h3><p class="small">Картина кишечной флоры, барьера слизистой, воспаления и гистаминовой нагрузки.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Анализ микробиома с секвенированием</li><li>Индекс эндотоксина</li><li>Кальпротектин</li><li>Альфа-1-антитрипсин</li><li>Гистамин в кале</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../gut-health/#pakete">Gut Balance</a></p></div><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">Фокусный профиль</span><h3>UMI Focus Environment</h3><p class="small">Нагрузка веществами окружающей среды, целенаправленно по Вашему вопросу.</p><details class="labor"><summary>Показатели подробно</summary><ul class="checklist"><li>Тяжёлые металлы в цельной крови или моче</li><li>Плесень</li><li>Микропластик</li><li>Объём в зависимости от вопроса</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">Входит в: <a href="../environmental-medicine/#pakete">Environmental Compass</a></p></div></div>
+<p class="small muted" style="margin-top:16px">Стоимость анализов мы всегда указываем отдельно от врачебных услуг. Все цены — ориентировочные по GOÄ.</p>
+</div></section>
+<section class="tight"><div class="wrap"><h2 style="margin:0">Все лабораторные модули</h2><p class="muted" style="max-width:760px;margin-bottom:0">Помимо профилей мы целенаправленно используем отдельные модули. У нас есть около 500 лабораторных показателей из крови, мочи, слюны и кала.</p></div></section>
+<section class="" id="basisdiagnostik"><div class="wrap"><h2>Базовая диагностика</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Иммунный статус</h3><p class="small">Иммуноглобулины IgG, IgA, IgM, IL-6, опционально профиль лимфоцитов, баланс Th1/Th2 и NK-клетки</p></div><div class="card"><h3>Статус воспаления</h3><p class="small">hsCRP, IL-6, опционально TNF-α, перекисное окисление липидов и нитротирозин</p></div><div class="card"><h3>Скрининг нагрузки</h3><p class="small">оксидативный стресс, глутатион, Q10, опционально тяжёлые металлы и функция митохондрий</p></div><div class="card"><h3>Скрининг органов</h3><p class="small">Печень, почки, щитовидная железа</p></div><div class="card"><h3>Темнопольная микроскопия<sup>*</sup></h3><p class="small">Рассмотрение свежей капли крови под микроскопом. Доступно с начала 2027 года.</p></div></div></div></section><section class="bg-white" id="erweitertediagnostik"><div class="wrap"><h2>Расширенная диагностика</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Анализ микробиома</h3><p class="small">Кишечная флора, баланс бактерий, воспаление и барьерная функция</p></div><div class="card"><h3>Пищевые непереносимости</h3><p class="small">целенаправленные тесты с учётом Ваших жалоб</p></div><div class="card"><h3>Витамины</h3><p class="small">напр. витамин D, комплекс B, фолат, B12</p></div><div class="card"><h3>Минералы и микроэлементы</h3><p class="small">напр. магний, цинк, селен</p></div><div class="card"><h3>Аминокислотный профиль</h3><p class="small"></p></div><div class="card"><h3>Клеточная энергия</h3><p class="small">оксидативный стресс и митохондрии, напр. глутатион, Q10, лактат/пируват</p></div><div class="card"><h3>Индекс омега-3</h3><p class="small">Соотношение жирных кислот в крови (AA/EPA)</p></div><div class="card"><h3>Гормональный статус</h3><p class="small">Гормональные оси с учётом Вашего вопроса</p></div><div class="card"><h3>Нейростресс-профиль</h3><p class="small">Гормоны стресса и нейромедиаторы</p></div><div class="card"><h3>Нейро- и аутоиммунные профили</h3><p class="small">специальные профили антител и медиаторов, напр. при длительном истощении после инфекций</p></div><div class="card"><h3>Анализ ВНС</h3><p class="small">Измерение вегетативной нервной системы</p></div><div class="card"><h3>Расширенные анализы</h3><p class="small">Свёртывание крови, гормональные оси, гистамин и тучные клетки</p></div></div></div></section><section class="" id="umwelt"><div class="wrap"><h2>Экологическая медицина</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Тяжёлые металлы</h3><p class="small">напр. алюминий, свинец, кадмий, ртуть, мышьяк, в крови, моче или элюате</p></div><div class="card"><h3>Экологические нагрузки</h3><p class="small">напр. пестициды и отдельные PFAS, в крови, моче или элюате</p></div><div class="card"><h3>Анализ элюата</h3><p class="small">Анализ отфильтрованных остатков после INUSpheresis®, опционально, ок. от 81 € до 925 € в зависимости от объёма</p></div><div class="card"><h3>Экологическая медицина</h3><p class="small">Анамнез, измерение и интерпретация: <a href="../environmental-medicine/">к направлению</a></p></div></div></div></section><section class="bg-white" id="untersuchungen"><div class="wrap"><h2>Обследования в практике</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Физикальный осмотр</h3><p class="small">с подробным анамнезом</p></div><div class="card"><h3>ЭКГ покоя</h3><p class="small"></p></div><div class="card"><h3>УЗИ</h3><p class="small">Верхний отдел живота (печень, желчный пузырь, поджелудочная железа, почки)</p></div><div class="card"><h3>Давление и кровообращение</h3><p class="small">Анализ давления, пульс, насыщение кислородом</p></div><div class="card"><h3>Функция сердца и лёгких</h3><p class="small">Функция лёгких и пульсоксиметрия</p></div><div class="card"><h3>Моча и кал</h3><p class="small">в зависимости от вопроса</p></div></div></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Можно ли заказать отдельные лабораторные показатели?</summary><div>У нас есть около 500 лабораторных показателей. Наши лабораторные профили UMI — проверенные наборы, но на консультации мы охотно выбираем и другие или дополнительные показатели. В медицине мы составляем диагностику после беседы, чтобы делалось только то, что помогает.</div></details><details><summary>Сколько стоят анализы?</summary><div>Стоимость анализов зависит от выбранных показателей и рассчитывается по GOÄ. Мы всегда указываем её отдельно от врачебных услуг. Все цены ориентировочные, потому что точная сумма зависит от фактического объёма.</div></details><details><summary>Кто выставляет счёт за анализы?</summary><div>Возможны два пути: либо специализированная лаборатория выставляет Вам счёт напрямую, либо Вы получаете стоимость анализов через UMI. Какой путь действует в Вашем случае, мы скажем заранее. Стоимость анализов мы всегда указываем отдельно от наших врачебных услуг.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../voucher-terms/">Условия сертификатов</a> · <a href="../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

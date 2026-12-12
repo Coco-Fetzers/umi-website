@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Стоимость афереза, GOÄ и возмещение · UMI Stuttgart</title>
+<meta name="description" content="Сколько стоят аферез, гипертермия и Longevity Compass? Ориентировочные цены по GOÄ, смета по желанию, помощь с заявлением на возмещение.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/costs/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/kosten/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/costs/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/costs/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/costs/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/costs/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/costs/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/kosten/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Стоимость афереза, GOÄ и возмещение · UMI Stuttgart">
+<meta property="og:description" content="Сколько стоят аферез, гипертермия и Longevity Compass? Ориентировочные цены по GOÄ, смета по желанию, помощь с заявлением на возмещение.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Сколько стоит очищение крови (аферез)?", "acceptedAnswer": {"@type": "Answer", "text": "INUSpheresis® по GOÄ: разъяснительная консультация ок. 185 €, две процедуры в течение 3–4 дней ок. 5 150 €, повторные процедуры ок. 2 575 € каждая. По желанию Вы заранее получите смету."}}, {"@type": "Question", "name": "Платит ли частная медицинская страховка?", "acceptedAnswer": {"@type": "Answer", "text": "Это зависит от Вашего тарифа и медицинского обоснования. При лечении заболевания страховщики и Beihilfe часто возмещают часть. Профилактические и longevity-услуги, как правило, не возмещаются. Лучше заранее уточните в своей страховой компании. Для запроса мы по желанию составим для Вас смету."}}, {"@type": "Question", "name": "Вы лечите застрахованных в государственных кассах?", "acceptedAnswer": {"@type": "Answer", "text": "Да, как самостоятельно оплачивающих пациентов. Мы частная практика и не выставляем счета государственной медицинской кассе."}}, {"@type": "Question", "name": "Почему перед ценами стоит «предположительно»?", "acceptedAnswer": {"@type": "Answer", "text": "Врачебные услуги должны рассчитываться по GOÄ. Точная сумма складывается из фактически оказанных услуг. Наши цены описывают, сколько обычно стоит пакет."}}, {"@type": "Question", "name": "Есть ли скидки?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Врачи не имеют права давать скидки на лечение. Если Вы получаете ту же инфузию повторно в течение 4 недель, она стоит немного меньше, потому что беседа с врачом по GOÄ тогда повторно не оплачивается."}}]}</script>
+</head>
+<body class="dach" data-seite="ru/costs">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../kosten/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/costs/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/costs/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/costs/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/costs/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › Стоимость и возмещение</nav><span class="eyebrow">Стоимость и возмещение</span>
+<h1>Сколько стоит лечение в UMI Stuttgart?</h1>
+<p class="lead">Мы частная практика и выставляем счета по немецкому тарифу врачебных услуг (GOÄ). Спрашивайте нас о стоимости заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на предварительную консультацию</a><a class="btn ghost" href="tel:+4971140795002">Позвонить</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="laborprofile"><div class="wrap narrow"><span class="eyebrow">1 · Лаборатория</span><h2>Лабораторные профили UMI</h2><p class="muted">Доступно около 500 лабораторных показателей, на консультации — охотно и другие. Стоимость анализов по GOÄ, счёт выставляет непосредственно лаборатория или UMI.</p><table class="price-table" style="margin-top:16px"><tr><th>Услуга</th><th>Цена</th></tr><tr><td><a href="../laboratory-diagnostics/#umi-kernprofil">UMI Core Profile</a><br><span class="small muted">около 35 лабораторных показателей, основа для обоих направлений</span></td><td>ок. 136 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-vitalprofil">UMI Vital Profile</a><br><span class="small muted">около 50 лабораторных показателей, UMI Медицина</span></td><td>ок. 631 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-zellprofil">UMI Cell Profile</a><br><span class="small muted">около 45 лабораторных показателей, UMI Longevity</span></td><td>ок. 442 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-zellprofil-plus">UMI Cell Profile Plus</a><br><span class="small muted">UMI Cell Profile плюс тяжёлые металлы</span></td><td>ок. 566 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-mikronährstoffe">UMI Focus Micronutrients</a><br><span class="small muted">Фокусный профиль</span></td><td>ок. 335 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-energie">UMI Focus Energy</a><br><span class="small muted">Фокусный профиль</span></td><td>ок. 688 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-stress">UMI Focus Stress</a><br><span class="small muted">Фокусный профиль</span></td><td>ок. 527 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-darm">UMI Focus Gut</a><br><span class="small muted">Фокусный профиль</span></td><td>ок. 222 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-umwelt">UMI Focus Environment</a><br><span class="small muted">Фокусный профиль</span></td><td>от 63 €, в зависимости от вопроса</td></tr></table></div></section>
+<section id="checkups"><div class="wrap narrow"><span class="eyebrow">2 · Чек-апы</span><h2>Чек-апы UMI</h2><p class="muted">Наши пакеты Compass: беседа, измерения и анализы в одном процессе. Доля лаборатории указана под каждым из них.</p><table class="price-table" style="margin-top:16px"><tr><th>Услуга</th><th>Цена</th></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Start</a><br><span class="small muted">Консультация врача, анализ ВНС и обсуждение результатов, без анализов</span></td><td>ок. 280 €</td></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Plus</a><br><span class="small muted">как Start, с UMI Core Profile</span></td><td>ок. 416 €<span class="preis-davon">(в том числе лаборатория UMI Core Profile ок. 136 €)</span></td></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Vital</a><br><span class="small muted">как Start, с UMI Vital Profile</span></td><td>ок. 910 €<span class="preis-davon">(в том числе лаборатория UMI Vital Profile ок. 631 €)</span></td></tr><tr><td><a href="../longevity/check/">Longevity Compass</a><br><span class="small muted">Беседа, UMI Cell Profile, анализ ВНС, УЗИ, обсуждение результатов</span></td><td>ок. 782 €<span class="preis-davon">(в том числе лаборатория UMI Cell Profile ок. 442 €)</span></td></tr><tr><td><a href="../longevity/check/#pakete">Longevity Compass Plus</a><br><span class="small muted">как Longevity Compass, с UMI Cell Profile Plus</span></td><td>ок. 906 €<span class="preis-davon">(в том числе лаборатория UMI Cell Profile Plus ок. 566 €)</span></td></tr><tr><td><a href="../longevity/supplement-analysis/">Nutrient Compass</a><br><span class="small muted">Микронутриенты в лаборатории, проверка принимаемых препаратов, письменный план</span></td><td>ок. 560 €<span class="preis-davon">(в том числе лаборатория UMI Focus Micronutrients ок. 335 €)</span></td></tr><tr><td><a href="../energy-check/">Energy Compass</a><br><span class="small muted">Найти причины нехватки энергии</span></td><td>ок. 913 €<span class="preis-davon">(в том числе лаборатория UMI Focus Energy ок. 688 €)</span></td></tr><tr><td><a href="../environmental-medicine/#pakete">Environmental Compass</a><br><span class="small muted">Проверить экологическую нагрузку, анализы в зависимости от вопроса</span></td><td>ок. 225 € плюс анализы<span class="preis-davon">(анализы UMI Focus Environment от 63 €, в зависимости от вопроса)</span></td></tr></table></div></section>
+<section class="bg-white" id="infusionen"><div class="wrap narrow"><span class="eyebrow">3 · Инфузии</span><h2>инфузий</h2><p class="muted">Каждая цена включает короткую беседу с врачом перед инфузией. Повторная та же инфузия в течение 4 недель стоит ок. на 10 € меньше, NAD+ ок. на 30 € меньше, потому что беседа повторно не оплачивается. Перед первой инфузией NAD+ проводится подробная разъяснительная консультация, она включена в цену. Курс стоит как сумма отдельных инфузий.</p><table class="price-table" style="margin-top:16px"><tr><th>Услуга</th><th>Цена</th></tr><tr><td><a href="../longevity/infusions/">Winter</a><br><span class="small muted">Витамин C 7,5 г, цинк, лизин</span></td><td>ок. 79 €</td></tr><tr><td><a href="../longevity/infusions/">Winter Plus</a><br><span class="small muted">Eumetabol Immun: готовый препарат с витаминами, микроэлементами и аминокислотами</span></td><td>ок. 169 €</td></tr><tr><td><a href="../longevity/infusions/">Инфузия Майерса</a><br><span class="small muted">Витамин C, витамины группы B, фолиевая кислота</span></td><td>ок. 139 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge</a><br><span class="small muted">Рецептура микронутриентов в виде готового препарата</span></td><td>ок. 79 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge Plus</a><br><span class="small muted">расширенная рецептура микронутриентов по протоколу практики</span></td><td>ок. 139 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge Premium</a><br><span class="small muted">Eumetabol Fatigue: готовый препарат с микронутриентами</span></td><td>ок. 169 €</td></tr><tr><td><a href="../longevity/infusions/">Sport</a><br><span class="small muted">четыре аминокислоты</span></td><td>ок. 55 €</td></tr><tr><td><a href="../longevity/infusions/">Sport Plus</a><br><span class="small muted">L-карнитин, глутатион, минералы, витамин C, витамины группы B и др.</span></td><td>ок. 135 €</td></tr><tr><td><a href="../longevity/infusions/">Night Out</a><br><span class="small muted">Электролиты, глюкоза, магний · лучше всего перед вечером</span></td><td>ок. 60 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity</a><br><span class="small muted">Eumetabol Detox: готовый препарат с микронутриентами</span></td><td>ок. 139 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity Plus</a><br><span class="small muted">со спермидином</span></td><td>ок. 179 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity Premium</a><br><span class="small muted">с полифенолами оливы (Oliphenolia)</span></td><td>ок. 219 €</td></tr><tr><td><a href="../longevity/infusions/">Glow</a><br><span class="small muted">Рецептура для кожи и волос</span></td><td>ок. 55 €</td></tr><tr><td><a href="../longevity/infusions/">Glow Plus</a><br><span class="small muted">Рецептура для кожи и волос со спермидином</span></td><td>ок. 185 €</td></tr><tr><td><a href="../longevity/infusions/">Mito</a><br><span class="small muted">Рецептура для митохондрий</span></td><td>ок. 109 €</td></tr><tr><td><a href="../longevity/infusions/">Mito Plus</a><br><span class="small muted">Рецептура для митохондрий со спермидином</span></td><td>ок. 239 €</td></tr><tr><td><a href="../longevity/nad-infusion/">NAD+</a><br><span class="small muted">NAD+ 250 мг, медленно, около 3 часов</span></td><td>ок. 349 €</td></tr></table></div></section>
+<section id="therapien"><div class="wrap narrow"><span class="eyebrow">4 · Терапии</span><h2>Терапии</h2><p class="muted">Отдельные процедуры и курсы. Сопровождающие инфузии при INUSpheresis® включены в цену.</p><table class="price-table" style="margin-top:16px"><tr><th>Услуга</th><th>Цена</th></tr><tr><td><a href="../inuspherese/">INUSpheresis®, разъяснительная консультация</a><br><span class="small muted">однократно</span></td><td>ок. 185 €</td></tr><tr><td><a href="../inuspherese/">INUSpheresis®, две процедуры</a><br><span class="small muted">в течение 3–4 дней, с сопровождающими инфузиями</span></td><td>ок. 5 150 €</td></tr><tr><td><a href="../inuspherese/">INUSpheresis®, повторная процедура</a><br><span class="small muted">за процедуру, с сопровождающей инфузией</span></td><td>ок. 2 575 €</td></tr><tr><td><a href="../help-apheresis/">H.E.L.P.-аферез, разъяснительная консультация</a><br><span class="small muted">доступно с начала 2027 года</span></td><td>ок. 185 €</td></tr><tr><td><a href="../help-apheresis/">H.E.L.P.-аферез, сеанс</a><br><span class="small muted">доступно с начала 2027 года, за сеанс</span></td><td>ок. 2 050 €</td></tr><tr><td><a href="../whole-body-hyperthermia/">общей гипертермии</a><br><span class="small muted">за сеанс</span></td><td>ок. 350 €</td></tr><tr><td><a href="../medicine/regeneration-programmes/">Оксивенация</a><br><span class="small muted">Курс из 12 сеансов</span></td><td>ок. 810 €</td></tr><tr><td><a href="../medicine/regeneration-programmes/">Цветной лазер</a><br><span class="small muted">Курс из 12 сеансов</span></td><td>ок. 1 290 €</td></tr><tr><td><a href="../medicine/#heilpraktikerin">Акупунктура</a><br><span class="small muted">у нашей Heilpraktikerin, за сеанс</span></td><td>90 €</td></tr><tr><td><a href="../longevity/herbal-medicine/">Herbal Medicine</a><br><span class="small muted">Консультация нашего консультанта по фитотерапии, 30, 45 или 60 минут</span></td><td>49 € / 69 € / 89 €</td></tr></table></div></section>
+<section class="bg-white" id="behandlungspakete"><div class="wrap narrow"><span class="eyebrow">5 · Пакеты лечения</span><h2>Пакеты лечения</h2><p class="muted">Диагностика и лечение в одном пакете. Цена действует для всего пакета.</p><table class="price-table" style="margin-top:16px"><tr><th>Услуга</th><th>Цена</th></tr><tr><td><a href="../gut-health/#pakete">Gut Balance</a><br><span class="small muted">Кишечная флора и слизистая: анализ и сопровождающее лечение.</span></td><td>ок. 556 €<span class="preis-davon">(включая анализы UMI Focus Gut ок. 222 €)</span></td></tr><tr><td><a href="../sub-health-syndrome/#pakete">Stress Reset</a><br><span class="small muted">Понять стресс и истощение.</span></td><td>ок. 916 €<span class="preis-davon">(включая анализы UMI Focus Stress ок. 527 €)</span></td></tr><tr><td><a href="../medicine/regeneration-programmes/#pakete">UMI Restart</a><br><span class="small muted">Чек-ап с UMI Vital Profile плюс Regeneration Programme.</span></td><td>ок. 5 140 €<span class="preis-davon">(в том числе лаборатория UMI Vital Profile ок. 631 €)</span></td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis</a><br><span class="small muted">Две процедуры в течение 3–4 дней, с сопровождающей диагностикой до и после.</span></td><td>ок. 5 340 €</td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis +</a><br><span class="small muted">Пакет INUSpheresis®, дополненный общей гипертермией.</span></td><td>ок. 5 710 €</td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis ++</a><br><span class="small muted">Со вторым циклом через шесть недель.</span></td><td>ок. 8 990 €</td></tr><tr><td><a href="../help-apheresis/#pakete">Аферез H.E.L.P.</a><br><span class="small muted">Аферез H.E.L.P. с сопутствующей диагностикой, доступен с начала 2027 года.</span></td><td>ок. 6 335 €</td></tr><tr><td><a href="../longevity/#pakete">Longevity Kickstart</a><br><span class="small muted">Подробная диагностика плюс инфузия и два сеанса гипертермии.</span></td><td>ок. 1 880 €<span class="preis-davon">(в том числе лаборатория UMI Cell Profile Plus ок. 566 €)</span></td></tr><tr><td><a href="../longevity/#pakete">Longevity 365</a><br><span class="small muted">Год врачебного сопровождения с подробной диагностикой и различными видами терапии.</span></td><td>ок. 23 330 €<span class="preis-davon">(в том числе лаборатория UMI Cell Profile Plus 2× ок. 1 131 €)</span></td></tr></table></div></section>
+<section class="tight"><div class="wrap narrow"><p class="small muted">Все цены — ориентировочные по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. Консультация Herbal Medicine включая НДС, не является услугой по GOÄ. Профилактические услуги частные медицинские страховки, как правило, не возмещают.</p></div></section>
+<section><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Смета по желанию</h3><p>Спросите нас перед лечением, сколько оно предположительно будет стоить. Мы дадим прозрачную информацию. Если Вы хотите письменно, например для страховой компании, мы составим для Вас смету.</p></div>
+<div class="box"><h3>Помощь с заявлением на возмещение</h3><p>Для Вашей частной медицинской страховки или Beihilfe мы подготовим необходимые документы и объясним, что подать.</p></div>
+<div class="box"><h3>Застрахованы в государственной кассе?</h3><p>Мы рады принять Вас как пациента, оплачивающего лечение самостоятельно. Заранее открыто проконсультируем о стоимости.</p></div>
+</div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Сколько стоит очищение крови (аферез)?</summary><div>INUSpheresis® по GOÄ: разъяснительная консультация ок. 185 €, две процедуры в течение 3–4 дней ок. 5 150 €, повторные процедуры ок. 2 575 € каждая. По желанию Вы заранее получите смету.</div></details><details><summary>Платит ли частная медицинская страховка?</summary><div>Это зависит от Вашего тарифа и медицинского обоснования. При лечении заболевания страховщики и Beihilfe часто возмещают часть. Профилактические и longevity-услуги, как правило, не возмещаются. Лучше заранее уточните в своей страховой компании. Для запроса мы по желанию составим для Вас смету.</div></details><details><summary>Вы лечите застрахованных в государственных кассах?</summary><div>Да, как самостоятельно оплачивающих пациентов. Мы частная практика и не выставляем счета государственной медицинской кассе.</div></details><details><summary>Почему перед ценами стоит «предположительно»?</summary><div>Врачебные услуги должны рассчитываться по GOÄ. Точная сумма складывается из фактически оказанных услуг. Наши цены описывают, сколько обычно стоит пакет.</div></details><details><summary>Есть ли скидки?</summary><div>Нет. Врачи не имеют права давать скидки на лечение. Если Вы получаете ту же инфузию повторно в течение 4 недель, она стоит немного меньше, потому что беседа с врачом по GOÄ тогда повторно не оплачивается.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../voucher-terms/">Условия сертификатов</a> · <a href="../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>
