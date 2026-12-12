@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Центр INUSpherese® Штутгарт: фильтрация плазмы крови (аферез) · UMI</title>
+<meta name="description" content="INUSpherese® в Штутгарте: плазма крови фильтруется вне организма и возвращается обратно. Единственный центр INUSpherese® в регионе Штутгарта. Ход процедуры, команда и цены.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/inuspherese/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/inuspherese/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/inuspherese/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/inuspherese/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/inuspherese/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/inuspherese/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/inuspherese/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Центр INUSpherese® Штутгарт: фильтрация плазмы крови (аферез) · UMI">
+<meta property="og:description" content="INUSpherese® в Штутгарте: плазма крови фильтруется вне организма и возвращается обратно. Единственный центр INUSpherese® в регионе Штутгарта. Ход процедуры, команда и цены.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Это диализ?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Диализ заменяет функцию почек и отфильтровывает мелкие вещества из цельной крови. INUSpherese® избирательно отфильтровывает крупные молекулы из плазмы."}}, {"@type": "Question", "name": "INUSpherese® — это «очистка крови»?", "acceptedAnswer": {"@type": "Answer", "text": "В обиходе её часто так называют. Строго говоря, цельная кровь не промывается: Ваша плазма отделяется от клеток крови, пропускается через тонкий специальный фильтр и возвращается вместе с клетками крови. Специальный термин — аферез с двойной фильтрацией."}}, {"@type": "Question", "name": "Получу ли я чужую плазму?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Ваша собственная плазма фильтруется и возвращается; замещающая жидкость не нужна."}}, {"@type": "Question", "name": "Это больно и хорошо ли переносится?", "acceptedAnswer": {"@type": "Answer", "text": "В основном Вы чувствуете укол в локтевом сгибе; сама процедура малоболезненна. Как при любом лечении с нагрузкой на кровообращение, возможны побочные эффекты, например слабость или синяки. Мы подробно информируем Вас об этом заранее."}}, {"@type": "Question", "name": "Сколько процедур мне нужно?", "acceptedAnswer": {"@type": "Answer", "text": "Это зависит от Ваших показателей и целей. Обычно мы начинаем с двух процедур с интервалом в два-три дня. Нужны ли дальнейшие процедуры, решается на основе Ваших показателей и динамики."}}, {"@type": "Question", "name": "Сколько стоит INUSpherese®?", "acceptedAnswer": {"@type": "Answer", "text": "Ориентировочная стоимость: разъяснительная консультация 185 €, две процедуры за 3–4 дня 5 150 €, последующие процедуры по 2 575 €. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету."}}, {"@type": "Question", "name": "Оплатит ли это моя медицинская страховка?", "acceptedAnswer": {"@type": "Answer", "text": "Как правило, нет: в нашей практике INUSpherese® — услуга за собственный счёт. В зависимости от тарифа и повода частные страховые компании и Beihilfe в отдельных случаях возмещают часть расходов. Мы консультируем Вас и готовим документы для Вашего заявления."}}, {"@type": "Question", "name": "Можно ли записаться только на один сеанс?", "acceptedAnswer": {"@type": "Answer", "text": "Да, отдельные сеансы возможны. Мы заранее сообщим Вам стоимость. Пакеты предназначены для тех, кто хочет чёткие рамки с диагностикой."}}, {"@type": "Question", "name": "Нужно ли мне оставаться на ночь в Штутгарте?", "acceptedAnswer": {"@type": "Answer", "text": "Не обязательно. Если Вы приезжаете издалека, мы можем порекомендовать жильё поблизости."}}]}</script>
+</head>
+<body class="dach" data-seite="ru/inuspherese">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../inuspherese-zentrum-stuttgart/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/inuspherese/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/inuspherese/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/inuspherese/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/inuspherese/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/inuspherese/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="./" aria-current="page">INUSpherese®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › Аферез</nav><span class="eyebrow">Аферез в Штутгарте · центр INUSpherese®</span>
+<h1>Центр INUSpherese® Штутгарт<span class="h1-sub">Фильтровать плазму крови, снижать вредные вещества</span></h1>
+<p class="lead">При INUSpherese®, которую в обиходе часто называют «очисткой крови», Ваша плазма крови пропускается вне организма через тонкий специальный фильтр и затем возвращается. Фильтр задерживает крупные белки, жиры и связанные с ними вещества. То, что остаётся в фильтре, можно исследовать в лаборатории. Мы единственный центр INUSpherese® в регионе Штутгарта.</p><ul class="pills"><li>Фильтрация собственной плазмы, без замещающей жидкости</li><li>Амбулаторно, около 2–3 часов</li><li>Важные белки и электролиты сохраняются</li></ul><p class="sprung"><a href="#pakete">Цены и пакеты ↓</a></p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a><a href="#info-abend" class="btn ghost">Информационный вечер 13 января (на немецком)</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/inuspherese-behandlung.jpg" alt="Пациентка отдыхает во время процедуры афереза" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="tight bg-dark"><div class="wrap"><p class="claim">Сертифицированный партнёр INUS с 2023 года. Единственный центр INUSpherese® в регионе Штутгарта, в тесном сотрудничестве с INUS Medical Center в Хаме, где был разработан метод.</p></div></section><section class="bildband"><img src="../../assets/img/fotos/band-inuspherese-raum.jpg" alt="Процедурный кабинет INUSpherese® с откидными креслами" width="2000" height="800" loading="lazy"></section>
+
+<section class="bg-white" id="im-blut"><div class="wrap">
+<span class="eyebrow">Часть 1</span><h2>Что может накапливаться в крови</h2>
+<p class="lead">Наша кровь переносит не только питательные вещества и кислород. Со временем в ней могут накапливаться и вещества, которые мы получаем с пищей, водой, воздухом и бытовыми продуктами или которые организм производит сам. Обзор:</p>
+<div class="stoffe"><div class="stoff"><span class="nr">1</span><h3>Медиаторы воспаления</h3><p class="sub">напр. интерлейкины, CRP</p>
+<p><b>Откуда:</b> Организм вырабатывает их сам, когда иммунная система активна.</p><p><b>Что известно:</b> Если они долго остаются слегка повышенными, исследователи говорят о скрытом воспалении. Его связывают с длительным истощением, жалобами на суставы и мышцы.</p></div><div class="stoff"><span class="nr">2</span><h3>Аутоантитела</h3><p class="sub">ошибочно направленные антитела</p>
+<p><b>Откуда:</b> Иммунная система вырабатывает антитела против собственных структур организма.</p><p><b>Что известно:</b> Аутоантитела играют роль при аутоиммунных заболеваниях. Некоторые из них связывают с жалобами со стороны нервной системы и кровообращения, а также с истощением.</p></div><div class="stoff"><span class="nr">3</span><h3>Вещества из окружающей среды</h3><p class="sub">PFAS, микропластик, тяжёлые металлы</p>
+<p><b>Откуда:</b> Из упаковки, сковородок с покрытием, одежды, воды, воздуха и пищи. Многие из них организм расщепляет очень медленно.</p><p><b>Что известно:</b> Сегодня следы этих веществ есть в крови у каждого. Какие из них и в каком количестве важны для здоровья, интенсивно исследуется.</p></div><div class="stoff"><span class="nr">4</span><h3>Липиды крови</h3><p class="sub">жиры в крови</p>
+<p><b>Откуда:</b> Частично из пищи, частично наследственные.</p><p><b>Что известно:</b> Повышенные значения — признанный фактор риска сужения сосудов и сердечно-сосудистых заболеваний.</p></div><div class="stoff"><span class="nr">5</span><h3>Фибриноген</h3><p class="sub">белок свёртывания</p>
+<p><b>Откуда:</b> Белок, вырабатываемый организмом, важный для свёртывания крови.</p><p><b>Что известно:</b> Высокие значения делают кровь более вязкой и связаны с нарушениями кровообращения и более высоким сердечно-сосудистым риском.</p></div></div>
+<p class="small muted" style="margin-top:20px">Играют ли такие вещества роль у Вас и в какой степени, можно оценить только индивидуально. Некоторые из них можно измерить в крови.</p>
+</div></section>
+
+<section id="filter"><div class="wrap">
+<span class="eyebrow">Часть 2</span><h2>Что INUSpherese® отфильтровывает из плазмы</h2>
+<div class="split"><div><p>Многие вещества в крови не плавают свободно, а связаны с крупными белками и жирами. Именно здесь работает фильтр. Он пропускает мелкие компоненты, такие как вода, соли и большинство питательных веществ, и задерживает более крупные молекулы, а вместе с ними и многое из того, что с ними связано.</p>
+<p>В отличие от плазмообмена Вы не теряете значимых количеств электролитов или жизненно важных белков.</p>
+<p class="small muted">Технически: сначала кровь разделяется на клетки крови и плазму. Только плазма проходит через вторичный фильтр TKM58 с селективной мембраной, а затем снова соединяется с клетками крови.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 400" role="img" aria-label="Как работает фильтр: мелкие компоненты, такие как вода, соли и большинство питательных веществ, проходят через фильтр; крупные белки и жиры и связанные с ними вещества задерживаются." style="width:100%;height:auto;font-family:inherit">
+<rect x="20" y="30" width="288" height="290" rx="12" fill="#EBE1D3"/><rect x="322" y="30" width="298" height="290" rx="12" fill="#F7F3ED"/>
+<circle cx="70" cy="90" r="22" fill="#5F6770"/><circle cx="85" cy="75" r="6" fill="#6F806E"/><circle cx="140" cy="190" r="22" fill="#5F6770"/><circle cx="155" cy="175" r="6" fill="#6F806E"/><circle cx="95" cy="270" r="22" fill="#5F6770"/><circle cx="110" cy="255" r="6" fill="#6F806E"/><circle cx="205" cy="120" r="22" fill="#5F6770"/><circle cx="220" cy="105" r="6" fill="#6F806E"/><circle cx="225" cy="260" r="22" fill="#5F6770"/><circle cx="240" cy="245" r="6" fill="#6F806E"/><circle cx="155" cy="60" r="22" fill="#5F6770"/><circle cx="170" cy="45" r="6" fill="#6F806E"/><circle cx="60" cy="150" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="120" cy="130" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="180" cy="225" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="110" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="235" cy="190" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="200" cy="60" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="250" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="60" cy="230" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="400" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="450" cy="140" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="385" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="510" cy="100" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="560" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="430" cy="240" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="500" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="570" cy="270" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="380" cy="280" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="480" cy="290" r="6" fill="#BCC8CF" stroke="#6F8796"/><rect x="308" y="36" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="74" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="112" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="150" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="188" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="226" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="264" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="302" width="14" height="24" rx="3" fill="#3E454D"/>
+<g fill="none" stroke="#6F806E" stroke-width="2"><path d="M268 174 H358 M350 167 L358 174 L350 181"/></g>
+<g font-size="14" fill="#3E454D"><text x="20" y="20">Плазма до фильтра</text><text x="340" y="20">Очищенная плазма, обратно к Вам</text></g>
+<g font-size="13" fill="#5F6770"><circle cx="30" cy="351" r="9" fill="#5F6770"/><text x="48" y="356">крупные белки и жиры</text>
+<circle cx="30" cy="381" r="5" fill="#6F806E"/><text x="48" y="386">связанные с ними вещества</text>
+<circle cx="336" cy="351" r="5" fill="#BCC8CF" stroke="#6F8796"/><text x="354" y="356">вода, соли, большинство питательных веществ</text>
+<text x="336" y="386">Упрощённая схема</text></g></svg></div></div>
+<h3 style="margin-top:36px">Измерено в исследованиях</h3>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>Медиаторы воспаления</h3><p class="sub">напр. интерлейкины, CRP</p><p>Интерлейкин-6 и CRP после лечения были значительно ниже.</p></div><div class="stoff filter"><span class="nr">2</span><h3>Аутоантитела</h3><p class="sub">ошибочно направленные антитела</p><p>Некоторые аутоантитела после лечения были ниже.</p></div><div class="stoff filter"><span class="nr">3</span><h3>Вещества из окружающей среды</h3><p class="sub">PFAS, микропластик, тяжёлые металлы</p><p>В первых небольших исследованиях PFAS в плазме были ниже. В фильтрате обнаружены следы микропластика.</p></div><div class="stoff filter"><span class="nr">4</span><h3>Липиды крови</h3><p class="sub">жиры в крови</p><p>Липиды крови после лечения были значительно ниже.</p></div><div class="stoff filter"><span class="nr">5</span><h3>Фибриноген</h3><p class="sub">белок свёртывания</p><p>Фибриноген после лечения был значительно ниже.</p></div></div>
+<div class="box" style="margin-top:20px"><h3>Что ещё может задерживать фильтр</h3>
+<p>Фильтр может задерживать и другие вещества, если они связаны с крупными белками или жирами:</p>
+<ul class="checklist"><li>Химические вещества, такие как пестициды и органические растворители</li><li>Тяжёлые металлы и связанные с металлами вещества</li><li>Медиаторы воспаления, такие как цитокины</li><li>Иммунные комплексы, аутоантитела и аллергены</li><li>Продукты обмена веществ, связанные с белками или жирами</li></ul>
+<p class="small muted" style="margin:0">Речь идёт об отдельных описаниях случаев и измерениях или о данных производителя. Более крупных долгосрочных исследований пока нет.</p></div>
+<div class="note" style="margin-top:24px"><b>О доказательной базе:</b> Исследования показывают, что эти значения сразу после лечения значительно ниже. Влияет ли это на индивидуальные жалобы и как, в крупных контролируемых исследованиях ещё не изучалось. <a href="../../studien/">Все исследования с источниками и ограничениями (на немецком)</a></div>
+</div></section>
+
+<section class="bg-dark" id="eluat"><div class="wrap"><div class="split">
+<div><span class="eyebrow" style="color:var(--euca)">Анализ элюата</span><h2 style="color:var(--shell)">Ваши показатели до. Ваши показатели после. И то, что осталось в фильтре между ними.</h2></div>
+<div><p>То, что задерживает фильтр, может исследовать лаборатория. Так Вы увидите чёрным по белому, что было отфильтровано из Вашей плазмы. Мы документируем результаты, чтобы сравнивать динамику и целенаправленно планировать дальнейшие процедуры.</p><p>Анализ элюата необязателен и стоит ок. от 81 € до 925 € в зависимости от исследуемых показателей.</p></div>
+</div></div></section>
+
+<section class="bg-white" id="fuer-wen"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">Часть 3</span><h2>Вам это знакомо?</h2>
+<p>INUSpherese® подходит не всем и не заменяет необходимого лечения. Однако её можно рассматривать как дополнение. Возможно, Вас касается один из этих пунктов:</p>
+<ul class="fragen"><li>Ваши маркеры воспаления неоднократно слегка повышены, а ясной причины не найдено?</li><li>Вы давно чувствуете себя истощённым, а обычные обследования не дали объяснения?</li><li>Вы живёте с аутоиммунным заболеванием и ищете дополнение к текущему лечению?</li><li>Вы подвергались на работе или в быту воздействию веществ из окружающей среды, например растворителей, металлов или PFAS?</li><li>Вы реагируете на запахи, химикаты или испарения чувствительнее других?</li><li>У Вас длительные жалобы на суставы или мышцы, которые могут быть связаны с воспалением?</li><li>У Вас есть нарушения чувствительности, например покалывание или онемение в руках и ногах, при которых могут играть роль антитела или вещества из окружающей среды?</li></ul>
+<p style="margin-top:18px"><b>На первичной консультации мы выясним, подходит ли Вам INUSpherese®.</b></p></div>
+<div class="box" style="align-self:center"><h3>Вам не нужно оценивать это самостоятельно.</h3><p>На первичной консультации мы изучим Вашу историю болезни и результаты анализов и откровенно скажем, подходит ли Вам INUSpherese® или лучше подойдёт что-то другое.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a></div>
+<p class="small muted" style="margin:14px 0 0">Другие жалобы? Всё равно свяжитесь с нами: <a href="tel:+4971140795002">0711 40 79 50 02</a></p></div>
+</div></div></section>
+
+<section id="ablauf"><div class="wrap"><div class="split">
+<div><h2>Как это проходит</h2><div class="svg-schema" style="margin-bottom:32px"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="Контур INUSpherese®: кровь забирается, плазма и клетки крови разделяются, плазма очищается в фильтре и возвращается вместе с клетками крови. То, что остаётся в фильтре, по желанию можно исследовать в лаборатории как элюат." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pf)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pf)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pf)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pf)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Вы</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">удобно лежите</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Разделение</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">плазма и клетки крови</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Фильтр</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">INUSpherese® TKM58</text>
+<path d="M570 120 V196" stroke="#5F6770" stroke-dasharray="4 5" stroke-width="2" fill="none"/><rect x="520" y="200" width="100" height="56" rx="12" fill="#3E454D"/><text x="570.0" y="234.0" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Элюат</text><text x="520" y="278" font-size="13" fill="#5F6770">по желанию</text><text x="520" y="295" font-size="13" fill="#5F6770">анализ в лаборатории</text><text x="122" y="300" font-size="13" fill="#6F806E">с сопроводительной инфузией</text>
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Кровь</text><text x="375" y="62">Плазма</text>
+<text x="300" y="215">Клетки крови</text><text x="330" y="334">очищенная плазма</text><text x="30" y="384">обратно в организм</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Упрощённая схема</text></svg></div><ol class="steps"><li><b>Разъяснительная консультация</b> Анамнез, жалобы, цели и возможные противопоказания. Консультация врача проходит не менее чем за 24 часа до первой процедуры, при приезде издалека — по телефону.</li><li><b>Предварительные анализы (по желанию)</b> Мы измеряем показатели, важные в Вашем случае.</li><li><b>Две процедуры</b> Вы удобно лежите, в локтевой сгиб каждой руки ставится доступ. Около 2–3 часов, наша команда всё время рядом. Обычно две процедуры с интервалом в два-три дня.</li><li><b>Оценка результатов</b> Сравнение показателей до и после, по желанию с анализом элюата.</li></ol></div>
+<div class="box"><h3>Что входит</h3><ul class="checklist"><li>Подробный анамнез перед первым приёмом</li><li>Осмотр и консультация врача перед каждой процедурой</li><li>Контроль кровообращения и жизненных показателей во время процедуры</li><li>Сопроводительная инфузия с витамином C, глутатионом и комплексом витаминов группы B при каждой процедуре, входит в цену</li><li>По желанию анализ элюата во внешней лаборатории, ок. от 81 € до 925 € в зависимости от объёма</li><li>Контрольная консультация</li></ul>
+<table class="price-table" style="margin:16px 0 0"><tr><td>Разъяснительная консультация</td><td>ок. 185 €</td></tr><tr><td>Две процедуры за 3–4 дня</td><td>ок. 5 150 €</td></tr><tr><td>Последующие процедуры, каждая</td><td>ок. 2 575 €</td></tr></table>
+<p class="small muted" style="margin:8px 0 0">Ориентировочная стоимость по GOÄ, смета по желанию</p>
+<p class="small" style="margin:12px 0 0">Как фиксированный пакет: <a href="#pakete">Пакеты INUSpherese®</a></p></div>
+</div>
+<div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Когда мы не проводим INUSpherese®</h3>
+<p>Перед каждой процедурой наш врач проверяет, нет ли противопоказаний. Например:</p>
+<ul class="checklist"><li>нестабильное кровообращение или тяжёлое острое заболевание</li><li>активная тяжёлая инфекция</li><li>выраженное нарушение свёртываемости или повышенная склонность к кровотечениям</li><li>непереносимость используемых антикоагулянтов</li><li>трудные вены или значимое сердечно-сосудистое заболевание</li></ul>
+<p class="small muted" style="margin:0">Пожалуйста, возьмите с собой список Ваших лекарств. Некоторые, например ингибиторы АПФ от повышенного давления, необходимо заранее проверить.</p></div>
+</div></section>
+
+<section class="bg-white" id="verfahren"><div class="wrap">
+<h2>INUSpherese®, H.E.L.P. и другие методы</h2>
+<p style="max-width:760px">Аферез — общее название методов, при которых кровь обрабатывается вне организма и затем возвращается. Они различаются тем, что фильтруют из крови. На консультации мы выясним, какой из них Вам подходит.</p>
+<div class="table-wrap"><table class="price-table"><tr><th>Метод</th><th>Кратко</th><th>В UMI</th></tr><tr><td><b>INUSpherese®</b></td><td style="white-space:normal;font-weight:400">Двойная фильтрация плазмы задерживает вещества, связанные с белками и жирами, например PFAS и тяжёлые металлы</td><td style="white-space:normal">да</td></tr><tr><td><b>Аферез H.E.L.P.</b></td><td style="white-space:normal;font-weight:400">Отфильтровывает липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов)</td><td style="white-space:normal">Применение вне зарегистрированных показаний, только после врачебной оценки · <a href="../help-apheresis/">Подробнее об аферезе H.E.L.P.</a></td></tr><tr><td><b>Липидный аферез</b></td><td style="white-space:normal;font-weight:400">Общее название методов, которые в основном снижают липиды крови</td><td style="white-space:normal">нет</td></tr><tr><td><b>Иммуноадсорбция</b></td><td style="white-space:normal;font-weight:400">избирательно связывает антитела на колонке</td><td style="white-space:normal">нет</td></tr><tr><td><b>Плазмообмен</b></td><td style="white-space:normal;font-weight:400">плазма удаляется и заменяется раствором</td><td style="white-space:normal">нет</td></tr><tr><td><b>Диализ</b></td><td style="white-space:normal;font-weight:400">заменяет функцию почек, отфильтровывает из крови мелкие вещества, обычно выводимые с мочой</td><td style="white-space:normal">нет</td></tr></table></div>
+</div></section>
+
+<section id="team"><div class="wrap"><div class="split wide">
+<div><h2>Наша команда и Ваша безопасность</h2>
+<p>Вашу INUSpherese® проводит наш врач <b>Namrata Kafle</b>, врач-терапевт, вместе с двумя дипломированными медсёстрами. <b>Michaela Gusic</b> руководит нашим центром INUSpherese® и имеет более 25 лет опыта в диализе, последние годы — как руководитель диализного отделения в Klinikum Stuttgart. <b>Evelyn Gentsch</b> — дипломированная детская медсестра с многолетним опытом в детском диализе в Университетской клинике Тюбингена.</p>
+<p>Вместе они сопровождают Вас от предварительной консультации до оценки результатов.</p></div>
+<div class="team-row"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle" width="480" height="720"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic" width="480" height="720"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch" width="480" height="720"></div>
+</div></div></section>
+
+<section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
+<div><span class="eyebrow">Бесплатный информационный вечер (на немецком)</span><h2>Среда, 13 января 2027 года, 17:00</h2>
+<p>Познакомьтесь с нами: мы расскажем, как работает INUSpherese®, что измеряется в лаборатории и кому она может подойти. Около 45 минут доклада, затем 30 минут на Ваши вопросы. Вечер проходит на немецком языке.</p>
+<div class="btns"><a class="btn" href="mailto:info@umi-stuttgart.de?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027">Зарегистрироваться на информационный вечер</a><a class="btn ghost" href="tel:+4971140795002">Зарегистрироваться по телефону</a></div></div>
+<div class="box"><h3>Программа</h3><ul class="checklist"><li>Знакомство с практикой и командой</li><li>Что такое экологическая медицина?</li><li>Что может накапливаться в крови</li><li>Как работает INUSpherese®</li><li>Что ещё возможно</li></ul></div>
+</div></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Пакеты</span><h2>Пакеты INUSpherese®</h2><p class="muted" style="max-width:720px">Пакеты дополняют друг друга. Каждая цена — за весь пакет.</p>
+<div style="margin-top:24px"><div class="stufen-desktop"><div class="stufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">Всё из INUSpherese +, плюс второй цикл через шесть недель.</p></div><p class="stufe-preis">ок. 8 990 €</p></div><div class="stufe-reihe"><div class="stufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">Всё из INUSpherese, плюс один сеанс общей гипертермии.</p></div><p class="stufe-preis">ок. 5 710 €</p></div><div class="stufe-reihe"><div class="stufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Отправная точка: две процедуры за 3–4 дня с сопутствующей диагностикой.</p></div><p class="stufe-preis">ок. 5 340 €</p></div><ul class="checklist"><li>Предварительная разъяснительная консультация (185 €, входит в цену пакета)</li><li>2 процедуры INUSpherese® за 3–4 дня</li><li>2 сопроводительные инфузии с витамином C, глутатионом и комплексом витаминов группы B, по одной на процедуру (входят в цену)</li><li>Темнопольная микроскопия до и после<sup class="stern">*</sup></li><li>Анализ газов крови (BGA) до и после<sup class="stern">*</sup></li><li>Анализ элюата по желанию, ок. от 81 € до 925 € в зависимости от объёма (не входит в цену пакета)</li></ul></div><div class="stufe-dazu"><span class="stufe-plus">+ дополнительно</span><ul class="checklist"><li>1 сеанс общей гипертермии</li></ul></div></div></div><div class="stufe-dazu"><span class="stufe-plus">+ дополнительно</span><ul class="checklist"><li>1 дополнительный сеанс общей гипертермии (всего 2)</li><li>Через 6 недель: 1 дополнительный сеанс INUSpherese®, 1 сопроводительная инфузия и 1 сеанс общей гипертермии</li></ul></div></div></div></div><div class="stufen-mobil"><div class="mstufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Отправная точка: две процедуры за 3–4 дня с сопутствующей диагностикой.</p></div><p class="stufe-preis">ок. 5 340 €</p></div><ul class="checklist"><li>Предварительная разъяснительная консультация (185 €, входит в цену пакета)</li><li>2 процедуры INUSpherese® за 3–4 дня</li><li>2 сопроводительные инфузии с витамином C, глутатионом и комплексом витаминов группы B, по одной на процедуру (входят в цену)</li><li>Темнопольная микроскопия до и после<sup class="stern">*</sup></li><li>Анализ газов крови (BGA) до и после<sup class="stern">*</sup></li><li>Анализ элюата по желанию, ок. от 81 € до 925 € в зависимости от объёма (не входит в цену пакета)</li></ul></div><div class="mstufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">Всё из INUSpherese, плюс один сеанс общей гипертермии.</p></div><p class="stufe-preis">ок. 5 710 €</p></div><span class="stufe-plus">+ дополнительно</span><ul class="checklist"><li>1 сеанс общей гипертермии</li></ul></div><div class="mstufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">Всё из INUSpherese +, плюс второй цикл через шесть недель.</p></div><p class="stufe-preis">ок. 8 990 €</p></div><span class="stufe-plus">+ дополнительно</span><ul class="checklist"><li>1 дополнительный сеанс общей гипертермии (всего 2)</li><li>Через 6 недель: 1 дополнительный сеанс INUSpherese®, 1 сопроводительная инфузия и 1 сеанс общей гипертермии</li></ul></div></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> доступно с начала 2027 года</p><div class="hint" style="margin-top:20px"><p><b>Наши пакеты — это предложения.</b> В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.</p></div><p class="small muted" style="margin-top:16px">Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Это диализ?</summary><div>Нет. Диализ заменяет функцию почек и отфильтровывает мелкие вещества из цельной крови. INUSpherese® избирательно отфильтровывает крупные молекулы из плазмы.</div></details><details><summary>INUSpherese® — это «очистка крови»?</summary><div>В обиходе её часто так называют. Строго говоря, цельная кровь не промывается: Ваша плазма отделяется от клеток крови, пропускается через тонкий специальный фильтр и возвращается вместе с клетками крови. Специальный термин — аферез с двойной фильтрацией.</div></details><details><summary>Получу ли я чужую плазму?</summary><div>Нет. Ваша собственная плазма фильтруется и возвращается; замещающая жидкость не нужна.</div></details><details><summary>Это больно и хорошо ли переносится?</summary><div>В основном Вы чувствуете укол в локтевом сгибе; сама процедура малоболезненна. Как при любом лечении с нагрузкой на кровообращение, возможны побочные эффекты, например слабость или синяки. Мы подробно информируем Вас об этом заранее.</div></details><details><summary>Сколько процедур мне нужно?</summary><div>Это зависит от Ваших показателей и целей. Обычно мы начинаем с двух процедур с интервалом в два-три дня. Нужны ли дальнейшие процедуры, решается на основе Ваших показателей и динамики.</div></details><details><summary>Сколько стоит INUSpherese®?</summary><div>Ориентировочная стоимость: разъяснительная консультация 185 €, две процедуры за 3–4 дня 5 150 €, последующие процедуры по 2 575 €. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету.</div></details><details><summary>Оплатит ли это моя медицинская страховка?</summary><div>Как правило, нет: в нашей практике INUSpherese® — услуга за собственный счёт. В зависимости от тарифа и повода частные страховые компании и Beihilfe в отдельных случаях возмещают часть расходов. Мы консультируем Вас и готовим документы для Вашего заявления.</div></details><details><summary>Можно ли записаться только на один сеанс?</summary><div>Да, отдельные сеансы возможны. Мы заранее сообщим Вам стоимость. Пакеты предназначены для тех, кто хочет чёткие рамки с диагностикой.</div></details><details><summary>Нужно ли мне оставаться на ночь в Штутгарте?</summary><div>Не обязательно. Если Вы приезжаете издалека, мы можем порекомендовать жильё поблизости.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Подходит ли Вам INUSpherese®, мы решаем вместе,</b> после консультации врача и с учётом Ваших показателей.</p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="./">INUSpherese®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../../gutscheinbedingungen/">Условия сертификатов (на немецком)</a> · <a href="../../widerruf/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

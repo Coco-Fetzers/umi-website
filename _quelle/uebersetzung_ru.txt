@@ -1,0 +1,2413 @@
+# Russische Übersetzung der Website UMI Stuttgart (Stand 12.12.2026)
+#
+# Aufbau: je Textbaustein "DE:" (deutscher Text wie auf der Seite) und darunter "RU:".
+# "RU: =" heißt: bleibt gleich. {€} = Betrag aus config.py, wird automatisch eingesetzt.
+# Fehlende Bausteine: python3 _quelle/build.py --fehlend ru
+# HWG: nur freigegebene deutsche Aussagen übersetzen, nichts hinzufügen oder zuspitzen.
+# Vor dem Livegang von einer Muttersprachlerin / einem Muttersprachler gegenlesen lassen.
+
+DE: Termin buchen
+RU: Записаться на приём
+
+DE: Anrufen
+RU: Позвонить
+
+DE: Telefon
+RU: Телефон
+
+DE: E-Mail
+RU: E-mail
+
+DE: Home
+RU: =
+
+DE: Brotkrumen
+RU: Навигационная цепочка
+
+DE: UMI Medizin
+RU: UMI Медицина
+
+DE: UMI Longevity
+RU: =
+
+DE: Kosten
+RU: Стоимость
+
+DE: Kosten und Erstattung
+RU: Стоимость и возмещение (на немецком)
+
+DE: Mehr zu Kosten und Erstattung
+RU: Подробнее о стоимости и возмещении (на немецком)
+
+DE: Fragen und Antworten
+RU: Вопросы и ответы
+
+DE: Pakete
+RU: Пакеты
+
+DE: Labor
+RU: Лабораторные анализы
+
+DE: Plan
+RU: План
+
+DE: Plus
+RU: =
+
+DE: Vital
+RU: =
+
+DE: Kompass
+RU: =
+
+DE: Kompass Plus
+RU: =
+
+DE: Gespräch
+RU: Консультация
+
+DE: Diagnostik
+RU: Диагностика
+
+DE: Begleitung
+RU: Сопровождение
+
+DE: Auswertung
+RU: Оценка результатов
+
+DE: Behandlung
+RU: Лечение
+
+DE: Messen
+RU: Измерить
+
+DE: Check-in
+RU: Контроль
+
+DE: Mehr erfahren →
+RU: Подробнее (на немецком) →
+
+DE: Vereinfachte Darstellung
+RU: Упрощённая схема
+
+DE: verfügbar ab Anfang 2027
+RU: доступно с начала 2027 года
+
+DE: Verfügbar ab Anfang 2027
+RU: Доступно с начала 2027 года
+
+DE: ab Anfang 2027
+RU: с начала 2027 года
+
+DE: ja
+RU: да
+
+DE: nein
+RU: нет
+
+DE: + zusätzlich
+RU: + дополнительно
+
+DE: Cookies und Statistik
+RU: Cookie и статистика
+
+DE: Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der
+RU: Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей
+
+DE: Datenschutzerklärung
+RU: политике конфиденциальности
+
+DE: Alle akzeptieren
+RU: Принять все
+
+DE: Nur notwendige
+RU: Только необходимые
+
+DE: Einstellungen
+RU: Настройки
+
+DE: Notwendig:
+RU: Необходимые:
+
+DE: speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.
+RU: сохраняет только Ваш выбор на этом устройстве. Всегда активно.
+
+DE: Statistik
+RU: Статистика
+
+DE: (Google Analytics)
+RU: =
+
+DE: Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.
+RU: Показывает нам, какие страницы посещают и где сложно сориентироваться.
+
+DE: Marketing
+RU: Маркетинг
+
+DE: (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)
+RU: (Google Ads, измерение рекламы, без персонализированной рекламы)
+
+DE: Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.
+RU: Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.
+
+DE: Auswahl speichern
+RU: Сохранить выбор
+
+DE: Namrata Kafle
+RU: =
+
+DE: Aurelia Bürgler
+RU: =
+
+DE: Michaela Gusic
+RU: =
+
+DE: Evelyn Gentsch
+RU: =
+
+DE: Namrata Kafle, Ärztliche Leitung, Innere Medizin
+RU: Namrata Kafle, медицинский руководитель, внутренние болезни
+
+DE: Ärztliche Leitung, Innere Medizin
+RU: Медицинский руководитель, внутренние болезни
+
+DE: Aurelia Bürgler, Heilpraktikerin
+RU: Aurelia Bürgler, Heilpraktikerin (лицензированный государством специалист натуропатии, не врач)
+
+DE: Heilpraktikerin
+RU: Heilpraktikerin (лицензированный государством специалист натуропатии, не врач)
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum
+RU: Michaela Gusic, руководитель центра INUSpherese®
+
+DE: Leitung INUSpherese-Zentrum
+RU: Руководитель центра INUSpherese®
+
+DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
+RU: Evelyn Gentsch, дипломированная детская медсестра, Phytopraktikerin (консультант по фитотерапии)
+
+DE: Examinierte Kinderkrankenschwester, Phytopraktikerin
+RU: Дипломированная детская медсестра, Phytopraktikerin (консультант по фитотерапии)
+
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin
+RU: Namrata Kafle, медицинский руководитель, врач-терапевт
+
+DE: Ärztliche Leitung, Ärztin für Innere Medizin
+RU: Медицинский руководитель, врач-терапевт
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+RU: Michaela Gusic, руководитель центра INUSpherese®, медсестра нефрологии
+
+DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+RU: Руководитель центра INUSpherese®, медсестра нефрологии
+
+DE: Wer Sie betreut
+RU: Кто о Вас заботится
+
+DE: Wer dich betreut
+RU: Кто о Вас заботится
+
+DE: Das ganze Team kennenlernen
+RU: Познакомиться со всей командой (на немецком)
+
+DE: Alle im Team kennenlernen
+RU: Познакомиться со всей командой (на немецком)
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
+RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ), даже если Вы платите сами. Поэтому указанная цена является ориентировочной суммой. Спросите нас, и мы заранее откровенно скажем, на что рассчитывать. По желанию Вы получите письменную смету. Частные страховые компании, как правило, не возмещают профилактические услуги.
+
+DE: Unsere Pakete sind Vorschläge.
+RU: Наши пакеты — это предложения.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.
+RU: В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder du es wünschst. Den Umfang besprechen wir vorab mit dir.
+RU: В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+RU: Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
+RU: Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
+
+DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
+RU: Доступно около 500 лабораторных показателей. На консультации мы охотно выберем и другие.
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.
+RU: Доступно около 500 лабораторных показателей, на консультации по желанию и другие.
+
+DE: Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+RU: Хотите подарить кому-то время для здоровья? Наши подарочные сертификаты — от {€}, действуют на все услуги.
+
+DE: Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+RU: Хотите подарить кому-то время для здоровья? Наши подарочные сертификаты — от {€}, действуют на все услуги.
+
+DE: Zu den Gutscheinen
+RU: К сертификатам
+
+DE: ca. {€}
+RU: ок. {€}
+
+DE: ab ca. {€}
+RU: от ок. {€}
+
+DE: ca. {€} je Infusion
+RU: ок. {€} за инфузию
+
+DE: Preis: ca. {€}
+RU: Цена: ок. {€}
+
+DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
+RU: · по GOÄ, смета по желанию
+
+DE: Zahlen in der Tabelle: Anzahl im Paket.
+RU: Числа в таблице: количество в пакете.
+
+DE: Im Paket enthalten
+RU: Входит в пакет
+
+DE: Alle Laborwerte im Detail
+RU: Все лабораторные показатели подробно
+
+DE: Und danach
+RU: А затем
+
+DE: Der nächste Schritt
+RU: Следующий шаг
+
+DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
+RU: Институт экологической медицины Штутгарта · Частная практика и центр INUSpherese® в Файхингене
+
+DE: Medizin, die nach Ursachen sucht.
+RU: Медицина, которая ищет причины.
+
+DE: Prävention für langfristige Gesundheit.
+RU: Профилактика для долгосрочного здоровья.
+
+DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+RU: UMI Stuttgart сочетает тщательную диагностику с методами, которые в регионе почти нигде больше не предлагаются. Для людей с длительными жалобами и для всех, кто хочет оставаться здоровым. Мы сочетаем диагностику классической медицины с экологической медициной, аферезом и натуропатией.
+
+DE: Team kennenlernen
+RU: Познакомиться с командой (на немецком)
+
+DE: Ich habe Beschwerden
+RU: У меня есть жалобы
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
+RU: Тщательное обследование, когда показатели в норме, а Вы всё равно чувствуете себя плохо. С аферезом, тепловой терапией и натуропатией.
+
+DE: Ursachen finden →
+RU: Найти причины (на немецком) →
+
+DE: Ich will gesund bleiben
+RU: Я хочу оставаться здоровым
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.
+RU: Измерить, понять, действовать целенаправленно. Под врачебным контролем, без обещаний и с планом, который подходит к Вашей повседневной жизни.
+
+DE: Wissen, wo du stehst →
+RU: Узнать, где Вы находитесь →
+
+DE: Wertgutscheine ab {€}
+RU: Подарочные сертификаты от {€}
+
+DE: Schenken Sie Zeit für Gesundheit.
+RU: Подарите время для здоровья.
+
+DE: Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.
+RU: Действуют на все услуги, три года. В формате PDF по электронной почте.
+
+DE: Gutschein wählen
+RU: Выбрать сертификат
+
+DE: Immer müde, aber die Werte sind normal?
+RU: Постоянная усталость, а показатели в норме?
+
+DE: Der Energie-Kompass schaut genauer hin.
+RU: Energie-Kompass присмотрится внимательнее.
+
+DE: Zum Energie-Kompass
+RU: К Energie-Kompass (на немецком)
+
+DE: Umweltmedizin
+RU: Экологическая медицина
+
+DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nicht in unseren Körper: Sie stehen im Verdacht, viele moderne Zivilisationskrankheiten wie beispielsweise viele neurodegenerative Erkrankungen zu begünstigen.
+RU: Токсинам окружающей среды, таким как микропластик, PFAS, пестициды и тяжёлые металлы, не место в нашем организме: их подозревают в том, что они способствуют многим современным болезням цивилизации, например многим нейродегенеративным заболеваниям.
+
+DE: Was die Studien zeigen
+RU: Что показывают исследования (на немецком)
+
+DE: Mehr zur Umweltmedizin
+RU: Подробнее об экологической медицине (на немецком)
+
+DE: Apherese in Stuttgart
+RU: Аферез в Штутгарте
+
+DE: INUSpherese und H.E.L.P.-Apherese
+RU: INUSpherese® и аферез H.E.L.P.
+
+DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
+RU: При аферезе плазма крови фильтруется вне организма; в обиходе это часто называют «очисткой крови». UMI Stuttgart предлагает оба метода. Как сертифицированный партнёр INUS мы единственный центр INUSpherese® в регионе Штутгарта.
+
+DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
+RU: О Вас заботится команда с многолетним опытом в диализе. По желанию анализ элюата покажет, что удалось отфильтровать из Вашей плазмы.
+
+DE: Mehr zur Apherese
+RU: Подробнее об аферезе
+
+DE: Was kostet das?
+RU: Сколько это стоит?
+
+DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
+RU: Контур INUSpherese®: кровь забирается, плазма и клетки крови разделяются, плазма очищается в фильтре и возвращается вместе с клетками крови. То, что остаётся в фильтре, по желанию можно исследовать в лаборатории как элюат.
+
+DE: Sie
+RU: Вы
+
+DE: liegen bequem
+RU: удобно лежите
+
+DE: Trennung
+RU: Разделение
+
+DE: Plasma und Blutzellen
+RU: плазма и клетки крови
+
+DE: Filter
+RU: Фильтр
+
+DE: INUSpherese® TKM58
+RU: =
+
+DE: Eluat
+RU: Элюат
+
+DE: auf Wunsch
+RU: по желанию
+
+DE: Analyse im Labor
+RU: анализ в лаборатории
+
+DE: mit Begleitinfusion
+RU: с сопроводительной инфузией
+
+DE: Blut
+RU: Кровь
+
+DE: Plasma
+RU: Плазма
+
+DE: Blutzellen
+RU: Клетки крови
+
+DE: gereinigtes Plasma
+RU: очищенная плазма
+
+DE: zurück in den Körper
+RU: обратно в организм
+
+DE: So arbeiten wir
+RU: Как мы работаем
+
+DE: Zuhören, genau hinschauen, gemeinsam planen
+RU: Слушать, внимательно смотреть, планировать вместе
+
+DE: Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.
+RU: Подробно, со временем для Вашей истории и Ваших вопросов.
+
+DE: Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.
+RU: Около 500 лабораторных показателей, обследование и измерения, выходящие за рамки рутинного осмотра.
+
+DE: Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.
+RU: Письменный план, по желанию со сметой. Вы спокойно принимаете решение.
+
+DE: Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.
+RU: Лечение, контроль и повторные приёмы с постоянными контактными лицами.
+
+DE: Unser Team
+RU: Наша команда
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
+RU: Врач, Heilpraktikerin и дипломированные медсёстры с опытом афереза
+
+DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
+RU: Табличка Umweltmedizinisches Institut Stuttgart на ресепшене
+
+DE: Behandlungsraum für Apherese
+RU: Процедурный кабинет для афереза
+
+DE: Heller Flur mit Bildern
+RU: Светлый коридор с картинами
+
+DE: Unsere Räume ansehen
+RU: Посмотреть наши помещения (на немецком)
+
+DE: Ihr Besuch bei uns
+RU: Ваш визит
+
+DE: Mitten in Stuttgart-Vaihingen
+RU: В центре Штутгарта-Файхингена
+
+DE: Schulze-Delitzsch-Str. 38
+RU: =
+
+DE: 70565 Stuttgart
+RU: 70565 Stuttgart, Германия
+
+DE: Montag bis Freitag, 8:30 bis 16:30 Uhr
+RU: Понедельник–пятница, 8:30–16:30
+
+DE: info@umi-stuttgart.de
+RU: =
+
+DE: Anfahrt und Ablauf
+RU: Как добраться и ход визита
+
+DE: Sprechzimmer der Praxis
+RU: Кабинет врача
+
+DE: Wir sind eine Privatpraxis
+RU: Мы — частная практика
+
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
+RU: Мы лечим частно застрахованных пациентов, лиц с правом на Beihilfe и пациентов, оплачивающих лечение самостоятельно. Мы охотно заранее расскажем о стоимости, по желанию также в виде письменной сметы.
+
+DE: › Gutscheine
+RU: › Сертификаты
+
+DE: Wertgutscheine von UMI Stuttgart
+RU: Подарочные сертификаты UMI Stuttgart
+
+DE: Schenken Sie
+RU: Подарите
+
+DE: Zeit für Gesundheit.
+RU: время для здоровья.
+
+DE: Wertgutscheine zu 150, 300 und {€} oder als Wunschbetrag ab {€}, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.
+RU: Подарочные сертификаты на 150 €, 300 € и {€} или на любую сумму от {€}, действуют на все услуги UMI Stuttgart в течение трёх лет. Купите онлайн, оплатите безопасно и получите в формате PDF по электронной почте, чтобы распечатать или переслать. Сам сертификат оформлен на немецком языке.
+
+DE: Gutschein auswählen
+RU: Выбрать сертификат
+
+DE: So kaufen Sie
+RU: Как купить
+
+DE: Wertgutscheine
+RU: Подарочные сертификаты
+
+DE: Drei feste Werte und ein Wunschbetrag
+RU: Три фиксированные суммы и одна сумма на выбор
+
+DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
+RU: Сумма фиксирована; получатель выбирает услугу позже вместе с нашим врачом. Просто выберите понравившийся дизайн.
+
+DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
+RU: Увеличить сертификат «Kleine Gesundheitspause» {€}
+
+DE: Ansehen
+RU: Посмотреть
+
+DE: Kleine Gesundheitspause
+RU: =
+
+DE: Eine Pause nur für dich und deine Gesundheit.
+RU: Пауза только для Вас и Вашего здоровья.
+
+DE: {€} kaufen
+RU: Купить {€}
+
+DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
+RU: Увеличить сертификат «Zeit für deine Gesundheit» {€}
+
+DE: Zeit für deine Gesundheit
+RU: =
+
+DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+RU: Время спокойно взглянуть на своё здоровье.
+
+DE: Gutschein Gesundheit im Blick {€} groß ansehen
+RU: Увеличить сертификат «Gesundheit im Blick» {€}
+
+DE: Gesundheit im Blick
+RU: =
+
+DE: Wissen, wo du stehst, und was du selbst tun kannst.
+RU: Знать, где Вы находитесь и что можете сделать сами.
+
+DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
+RU: Увеличить сертификат «Gesundheit nach Wunsch», сумма на выбор от {€}
+
+DE: Gesundheit nach Wunsch
+RU: =
+
+DE: Ein Wert ganz nach deinem Wunsch.
+RU: Сумма полностью на Ваш выбор.
+
+DE: Wunschbetrag
+RU: Сумма на выбор
+
+DE: ab {€}
+RU: от {€}
+
+DE: Betrag wählen
+RU: Выбрать сумму
+
+DE: Gutschein Insight {€} groß ansehen
+RU: Увеличить сертификат «Insight» {€}
+
+DE: Insight
+RU: =
+
+DE: Ein Geschenk an dein zukünftiges Ich.
+RU: Подарок себе в будущем.
+
+DE: Gutschein Atempause {€} groß ansehen
+RU: Увеличить сертификат «Atempause» {€}
+
+DE: Atempause
+RU: =
+
+DE: Gutschein Fokus {€} groß ansehen
+RU: Увеличить сертификат «Fokus» {€}
+
+DE: Fokus
+RU: =
+
+DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
+RU: Увеличить сертификат «Aufbruch», сумма на выбор от {€}
+
+DE: Aufbruch
+RU: =
+
+DE: Gutschein ansehen
+RU: Посмотреть сертификат
+
+DE: Gutschein
+RU: Сертификат
+
+DE: Schließen
+RU: Закрыть
+
+DE: Vorderseite
+RU: Лицевая сторона
+
+DE: Vorderseite des Gutscheins
+RU: Лицевая сторона сертификата
+
+DE: Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein
+RU: Оборотная сторона: мы впишем для Вас имя, Ваше пожелание и номер сертификата
+
+DE: Rückseite des Gutscheins
+RU: Оборотная сторона сертификата
+
+DE: Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab {€}. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.
+RU: При выборе своей суммы Вы сами указываете её на следующем шаге, от {€}. Затем она автоматически появится на Вашем сертификате для печати. Примеры на карточке служат ориентиром и не дают права на определённую услугу.
+
+DE: Was man damit buchen kann
+RU: На что можно использовать
+
+DE: Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:
+RU: На всё, что мы предлагаем. Несколько примеров того, что покрывают суммы:
+
+DE: Wert
+RU: Сумма
+
+DE: zum Beispiel
+RU: например
+
+DE: eine Infusion aus dem
+RU: инфузия из
+
+DE: Infusionsmenü
+RU: меню инфузий (на немецком)
+
+DE: oder ein Vorgespräch
+RU: или предварительная консультация
+
+DE: mehrere
+RU: несколько
+
+DE: Infusionen
+RU: инфузий (на немецком)
+
+DE: oder einen kleinen
+RU: или небольшой
+
+DE: Gesundheitscheck
+RU: чек-ап здоровья
+
+DE: einen
+RU: 
+
+DE: , eine
+RU: ,
+
+DE: NAD+-Infusion
+RU: инфузия NAD+ (на немецком)
+
+DE: oder eine Sitzung
+RU: или сеанс
+
+DE: Ganzkörperhyperthermie
+RU: общей гипертермии (на немецком)
+
+DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
+RU: любая сумма от {€}, например как небольшой знак внимания, как доплата или для более крупных программ, таких как
+
+DE: NAD+-Kur
+RU: курс NAD+ (на немецком)
+
+DE: oder die
+RU: или
+
+DE: Apherese
+RU: аферез
+
+DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
+RU: Какая услуга подходит, мы спокойно обсудим на консультации с врачом.
+
+DE: Online
+RU: Онлайн
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
+RU: Выберите дизайн и сумму, нажмите «Купить» и оплатите на защищённой платёжной странице Stripe. Там же можно указать имя получателя и личное пожелание. Мы оформим сертификат с номером и отправим его Вам в формате PDF по электронной почте в течение 24 часов, в выходные — в следующий рабочий день.
+
+DE: In der Praxis
+RU: В практике
+
+DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
+RU: Выберите сумму и дизайн на ресепшене и оплатите на месте, понедельник–пятница, 8:30–16:30. PDF мы отправим Вам по электронной почте.
+
+DE: Am Telefon
+RU: По телефону
+
+DE: Rufen Sie uns an unter
+RU: Позвоните нам по номеру
+
+DE: . Wir schicken Ihnen den Gutschein als PDF per E-Mail.
+RU: . Мы отправим Вам сертификат в формате PDF по электронной почте.
+
+DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere
+RU: У каждого сертификата есть номер, сумма и дата выдачи. Действуют наши
+
+DE: Gutscheinbedingungen
+RU: условия сертификатов (на немецком)
+
+DE: Drei Jahre gültig
+RU: Действует три года
+
+DE: Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.
+RU: До 31 декабря третьего года после покупки. Достаточно времени, чтобы найти удобный день.
+
+DE: Für alle Leistungen
+RU: На все услуги
+
+DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
+RU: UMI Медицина и UMI Longevity. Неиспользованный остаток сохраняется.
+
+DE: Ärztlich begleitet
+RU: Под врачебным контролем
+
+DE: Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.
+RU: Каждое лечение начинается с консультации. Если что-то Вам не подходит, мы этого не делаем.
+
+DE: Sie haben einen Gutschein bekommen?
+RU: Вам подарили сертификат?
+
+DE: So lösen Sie ihn ein.
+RU: Вот как его использовать.
+
+DE: Gutschein einlösen
+RU: Использовать сертификат (на немецком)
+
+DE: Wofür kann man den Gutschein einlösen?
+RU: На что можно использовать сертификат?
+
+DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
+RU: На все услуги UMI Stuttgart, как в UMI Медицина, так и в UMI Longevity. Какая услуга подходит, мы спокойно обсудим с получателем на консультации с врачом.
+
+DE: Wie lange gilt der Gutschein?
+RU: Как долго действует сертификат?
+
+DE: Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.
+RU: До 31 декабря третьего года после покупки. Сертификат, купленный в 2026 году, действует до 31 декабря 2029 года.
+
+DE: Wie bekomme ich den Gutschein?
+RU: Как я получу сертификат?
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
+RU: Всегда в формате PDF по электронной почте — при покупке онлайн, в практике или по телефону. После покупки онлайн мы оформим Ваш сертификат с номером, по желанию с именем получателя и Вашим пожеланием, и отправим его в течение 24 часов, в выходные — в следующий рабочий день. Вы можете сразу его распечатать или переслать.
+
+DE: Wie kann ich bezahlen?
+RU: Как можно оплатить?
+
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+RU: Онлайн через нашего платёжного провайдера Stripe, например кредитной картой, PayPal, Apple Pay или Google Pay. Подтверждение оплаты приходит сразу по электронной почте, сертификат в формате PDF — вскоре после этого.
+
+DE: Kann ich einen online gekauften Gutschein widerrufen?
+RU: Могу ли я отказаться от сертификата, купленного онлайн?
+
+DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über
+RU: Да, в течение 14 дней после покупки без объяснения причин. Проще всего через
+
+DE: Vertrag widerrufen
+RU: Отказ от договора (на немецком)
+
+DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
+RU: ; Вы получите подтверждение получения. Сумму мы вернём тем же способом оплаты.
+
+DE: Was passiert, wenn eine Behandlung mehr oder weniger kostet?
+RU: Что будет, если лечение стоит больше или меньше?
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.
+RU: Сертификат засчитывается в счёт. Остаток сохраняется как кредит; доплата производится как обычно.
+
+DE: Kann ich den Betrag selbst wählen?
+RU: Могу ли я сам выбрать сумму?
+
+DE: Ja, beim Wunschbetrag, ab {€}. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.
+RU: Да, с суммой на выбор, от {€}. Сумму Вы выбираете после нажатия на «Выбрать сумму». Затем она автоматически появится на Вашем сертификате.
+
+DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
+RU: Есть ли скидки или сертификаты на определённое лечение?
+
+DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
+RU: Нет. Как врачебная практика мы предлагаем только подарочные сертификаты на полную стоимость. Какое лечение целесообразно, можно решить только на консультации с врачом.
+
+DE: Kann ich den Gutschein weiterschenken?
+RU: Можно ли передать сертификат другому человеку?
+
+DE: Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.
+RU: Да, сертификат можно передать. При утере мы заменим его по подтверждению покупки с номером сертификата.
+
+DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
+RU: Возмещает ли страховка услуги, оплаченные сертификатом?
+
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
+RU: Это зависит от условий страховой компании или Beihilfe. Профилактические услуги, как правило, не возмещаются.
+
+DE: › Termin und Kontakt
+RU: › Запись и контакты
+
+DE: Termin und Kontakt
+RU: Запись и контакты
+
+DE: Termin vereinbaren
+RU: Записаться на приём
+
+DE: Am schnellsten online über Doctolib. Sie erreichen uns auch telefonisch oder per E-Mail, wir melden uns schnellstmöglich zurück.
+RU: Быстрее всего онлайн через Doctolib. Вы также можете связаться с нами по телефону или электронной почте — мы ответим как можно скорее.
+
+DE: Online buchen bei Doctolib
+RU: Записаться онлайн через Doctolib
+
+DE: Anrufen: 0711 40 79 50 02
+RU: Позвонить: +49 711 40795002
+
+DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
+RU: Первичные консультации, консультации по longevity, предварительные консультации и повторные приёмы можно круглосуточно забронировать через Doctolib (сайт на немецком). В том числе для родственников.
+
+DE: Zu Doctolib
+RU: Перейти в Doctolib
+
+DE: Fax 0711 40 18 92 96
+RU: Факс +49 711 40189296
+
+DE: Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+RU: Пожалуйста, не присылайте нам медицинские заключения по незашифрованной электронной почте. Просто возьмите их с собой на приём.
+
+DE: Noch unsicher, was passt?
+RU: Ещё не знаете, что Вам подходит?
+
+DE: Im
+RU: На
+
+DE: Vorgespräch
+RU: предварительной консультации
+
+DE: klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.
+RU: мы выясним, можем ли мы Вам помочь и как. Для пациентов, проживающих за пределами Баден-Вюртемберга, она возможна также по телефону или по видеосвязи.
+
+DE: Für Angehörige bieten wir ein eigenes
+RU: Для родственников мы предлагаем отдельную
+
+DE: Angehörigengespräch
+RU: консультацию для родственников
+
+DE: an.
+RU: .
+
+DE: Adresse
+RU: Адрес
+
+DE: UMI Stuttgart – Umweltmedizinisches Institut
+RU: UMI Stuttgart – Институт экологической медицины
+
+DE: Anfahrt, Parken und Ablauf
+RU: Как добраться, парковка и ход визита
+
+DE: › Ihr Besuch bei uns
+RU: › Ваш визит
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.
+RU: Вы найдёте нас в Штутгарте-Файхингене, Schulze-Delitzsch-Str. 38. Пациенты приезжают к нам со всего региона Штутгарта и издалека.
+
+DE: Heller Flur mit Bildern in der Praxis
+RU: Светлый коридор с картинами в практике
+
+DE: In Google Maps öffnen
+RU: Открыть в Google Картах
+
+DE: Mit Bus und Bahn
+RU: На общественном транспорте
+
+DE: Angaben zu Haltestelle und Fußweg folgen.
+RU: Информация о ближайшей остановке и пути пешком появится позже.
+
+DE: Mit dem Auto
+RU: На автомобиле
+
+DE: Angaben zum Parken folgen.
+RU: Информация о парковке появится позже.
+
+DE: Heller Flur mit Bildern und Sesseln
+RU: Светлый коридор с картинами и креслами
+
+DE: So läuft Ihr erster Termin
+RU: Ваш первый приём
+
+DE: Ankommen
+RU: Прибытие
+
+DE: Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.
+RU: На ресепшене мы запишем Ваши данные. Пожалуйста, приходите примерно за 10 минут.
+
+DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
+RU: Подробный анамнез и осмотр у нашего врача.
+
+DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
+RU: Забор крови и измерения, в зависимости от повода часто в тот же день.
+
+DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
+RU: Вы получаете предложение, по желанию со сметой, и спокойно принимаете решение.
+
+DE: Am Behandlungstag
+RU: В день лечения
+
+DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
+RU: Заложите достаточно времени на аферез, общую гипертермию и инфузии. Аферез длится около двух–трёх часов, общая гипертермия вместе с фазой отдыха — около двух часов. Заранее пейте достаточно жидкости и ешьте легко.
+
+DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
+RU: Если Вы приезжаете издалека, мы охотно подскажем, где остановиться поблизости.
+
+DE: Kann ich eine Begleitperson mitbringen?
+RU: Можно ли прийти с сопровождающим?
+
+DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
+RU: Да, конечно. При длительных процедурах, например аферезе, разумно, чтобы кто-то проводил Вас домой.
+
+DE: Darf ich nach der Behandlung selbst Auto fahren?
+RU: Могу ли я сам сесть за руль после лечения?
+
+DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
+RU: После афереза и общей гипертермии мы рекомендуем не садиться за руль самостоятельно. Мы обсудим это с Вами заранее.
+
+DE: Was soll ich zum ersten Termin mitbringen?
+RU: Что взять с собой на первый приём?
+
+DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrungsergänzungen und, falls vorhanden, Ihren Gutschein.
+RU: Предыдущие результаты обследований, врачебные заключения, результаты анализов, список Ваших лекарств и добавок и, если есть, Ваш сертификат.
+
+DE: Ist die Praxis barrierefrei?
+RU: Доступна ли практика для людей с ограниченной мобильностью?
+
+DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
+RU: Пожалуйста, коротко позвоните нам, и мы обсудим, как лучше подготовить Ваш визит.
+
+DE: › Impressum
+RU: › Выходные данные
+
+DE: Impressum
+RU: Выходные данные (Impressum)
+
+DE: Angaben gemäß § 5 DDG
+RU: Сведения согласно § 5 Закона Германии о цифровых услугах (DDG). Это вспомогательный перевод; юридическую силу имеет только немецкая версия.
+
+DE: UMI Stuttgart GmbH
+RU: =
+
+DE: Umweltmedizinisches Institut Stuttgart
+RU: Umweltmedizinisches Institut Stuttgart (Институт экологической медицины Штутгарта)
+
+DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
+RU: Торговый реестр: HRB 788067, участковый суд Штутгарта (Amtsgericht Stuttgart)
+
+DE: Umsatzsteuer-Identifikationsnummer: DE359171405
+RU: Идентификационный номер плательщика НДС: DE359171405
+
+DE: Vertreten durch die Geschäftsführung: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+RU: В лице управляющих директоров: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+
+DE: Kontakt
+RU: Контакты
+
+DE: Telefon:
+RU: Телефон:
+
+DE: Fax: 0711 40 18 92 96
+RU: Факс: +49 711 40189296
+
+DE: E-Mail:
+RU: E-mail:
+
+DE: Ärztliche Leitung
+RU: Медицинский руководитель
+
+DE: Namrata Kafle, Ärztin
+RU: Namrata Kafle, врач
+
+DE: Berufsrechtliche Angaben
+RU: Профессиональные правила
+
+DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
+RU: Законное профессиональное звание: Ärztin/Arzt (врач), присвоено в Федеративной Республике Германия.
+
+DE: Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597 Stuttgart,
+RU: Компетентная палата: Landesärztekammer Baden-Württemberg (Врачебная палата земли), Jahnstraße 40, 70597 Stuttgart,
+
+DE: www.aerztekammer-bw.de
+RU: =
+
+DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
+RU: Действуют профессиональный кодекс Landesärztekammer Baden-Württemberg, закон Баден-Вюртемберга о палатах медицинских профессий (Heilberufe-Kammergesetz) и немецкий тариф врачебных услуг (GOÄ). Тексты доступны на сайте Landesärztekammer.
+
+DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
+RU: Heilpraktikerin: Aurelia Bürgler. Профессиональное звание Heilpraktikerin, допуск согласно немецкому закону о Heilpraktiker (Heilpraktikergesetz). Расчёт по тарифу Heilpraktiker (GebüH).
+
+DE: Berufshaftpflichtversicherung
+RU: Страхование профессиональной ответственности
+
+DE: Allianz, Reutlingen. Räumlicher Geltungsbereich: Deutschland.
+RU: Allianz, Reutlingen. Территория действия: Германия.
+
+DE: Verantwortlich für den Inhalt
+RU: Ответственный за содержание
+
+DE: Andreas Braig, UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart
+RU: =
+
+DE: Verbraucherstreitbeilegung
+RU: Урегулирование потребительских споров
+
+DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+RU: Мы не готовы и не обязаны участвовать в процедуре урегулирования споров в арбитражной комиссии по защите прав потребителей.
+
+DE: Haftung für Inhalte und Links
+RU: Ответственность за содержание и ссылки
+
+DE: Wir erstellen die Inhalte dieser Website mit Sorgfalt. Sie ersetzen keine ärztliche Beratung. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.
+RU: Мы тщательно создаём содержание этого сайта. Оно не заменяет консультацию врача. За содержание внешних сайтов, на которые мы ссылаемся, отвечают их операторы. Если нам станет известно о нарушениях, мы немедленно удалим такие ссылки.
+
+DE: Urheberrecht
+RU: Авторское право
+
+DE: Texte, Bilder und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer Zustimmung.
+RU: Тексты, изображения и дизайн этого сайта защищены авторским правом. Любое использование за пределами авторского права требует нашего согласия.
+
+DE: › Datenschutz
+RU: › Конфиденциальность
+
+DE: Datenschutz
+RU: Политика конфиденциальности
+
+DE: Stand: Dezember 2026
+RU: Редакция: декабрь 2026 года. Это вспомогательный перевод; юридическую силу имеет только немецкая версия.
+
+DE: 1. Verantwortlich
+RU: 1. Ответственное лицо
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+RU: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Германия, телефон
+
+DE: , E-Mail
+RU: , e-mail
+
+DE: 2. Aufruf der Website
+RU: 2. Посещение сайта
+
+DE: Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.
+RU: При посещении сайта наш хостинг-провайдер (Host Europe GmbH) сохраняет в журналах сервера технически необходимые данные: IP-адрес, дату и время, посещённую страницу, браузер и операционную систему. Это служит безопасной работе сайта (ст. 6 п. 1 подп. f GDPR). Журналы удаляются через короткое время. С провайдером заключён договор об обработке данных.
+
+DE: 3. Cookies, Statistik und Anzeigenmessung
+RU: 3. Cookie, статистика и измерение рекламы
+
+DE: 3.1 Ihre Einwilligung
+RU: 3.1 Ваше согласие
+
+DE: Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.
+RU: Мы используем сервисы статистики и маркетинга только в том случае, если Вы дали согласие через наше уведомление «Cookie и статистика» (§ 25 абз. 1 TDDDG, ст. 6 п. 1 подп. a GDPR). Без согласия сайт не загружает никакого контента от Google. Шрифты загружаются с нашего собственного сервера.
+
+DE: Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.
+RU: Мы сохраняем Ваш выбор в локальном хранилище Вашего браузера (выбор, версия уведомления и дата). Это технически необходимо, чтобы мы могли соблюдать Ваше решение (§ 25 абз. 2 № 2 TDDDG). Через 12 месяцев или при изменении целей либо используемых сервисов мы спросим снова. Вы можете в любое время изменить или отозвать своё согласие на будущее по ссылке «Настройки cookie» внизу страницы. При отзыве мы удаляем cookie Google этого сайта (_ga, _gid, _gcl) в Вашем браузере. Если Вы согласились на статистику или маркетинг, после покупки сертификата мы дополнительно сохраняем сокращённую контрольную сумму идентификатора покупки с датой, чтобы покупка не была учтена дважды. Она учитывается в течение 30 дней.
+
+DE: 3.2 Google Tag Manager
+RU: =
+
+DE: Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.
+RU: После Вашего согласия мы загружаем Google Tag Manager компании Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ирландия («Google»). Он управляет тем, какие из перечисленных ниже сервисов загружаются, и сам не устанавливает cookie. При этом Ваш IP-адрес передаётся в Google.
+
+DE: 3.3 Statistik mit Google Analytics
+RU: 3.3 Статистика с Google Analytics
+
+DE: Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.
+RU: Только с Вашего согласия на «Статистику». Мы хотим понимать, как используется наш сайт, например какие страницы посещают и нажимают ли на ссылку для записи, номер телефона или адрес электронной почты. Для этого Google Analytics устанавливает cookie (_ga и _ga_ с идентификатором, хранятся до 2 лет) и обрабатывает сведения о Вашем устройстве и браузере, Вашем приблизительном местоположении и использовании сайта. По данным Google, Google Analytics не сохраняет IP-адрес. Мы не используем Google Signals. Данные удаляются через 14 месяцев. Кроме выбранной суммы сертификата, мы не передаём никаких данных из форм.
+
+DE: 3.4 Anzeigenmessung mit Google Ads
+RU: 3.4 Измерение рекламы с Google Ads
+
+DE: Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.
+RU: Только с Вашего согласия на «Маркетинг». Мы размещаем рекламу в Google и измеряем, привело ли объявление к визиту, нажатию на ссылку для записи или номер телефона либо к покупке сертификата. Для этого Google устанавливает cookie (например, _gcl_au, хранится до 90 дней). Мы не используем персонализированную рекламу и ремаркетинг.
+
+DE: 3.5 Google Consent Mode
+RU: =
+
+DE: Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.
+RU: Мы используем режим согласия Google (Consent Mode). Он сообщает сервисам Google, дали ли Вы согласие и на что, чтобы они действовали соответствующим образом.
+
+DE: 3.6 Verantwortung und Übermittlung in die USA
+RU: 3.6 Ответственность и передача в США
+
+DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
+RU: Для Google Analytics Google обрабатывает данные по нашему поручению (ст. 28 GDPR). При измерении рекламы с Google Ads Google частично сам несёт ответственность; действуют условия защиты данных Google Ads. Google может передавать данные компании Google LLC в США. Google LLC сертифицирована в рамках EU-US Data Privacy Framework. Для этих передач существует решение Европейской комиссии об адекватности (ст. 45 GDPR). Подробнее:
+
+DE: Datenschutzerklärung von Google
+RU: Политика конфиденциальности Google
+
+DE: 4. Kontakt per Telefon und E-Mail
+RU: 4. Связь по телефону и электронной почте
+
+DE: Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.
+RU: Если Вы звоните или пишете нам, мы обрабатываем Ваши данные, чтобы ответить на Ваш запрос (ст. 6 п. 1 подп. b GDPR, для данных о здоровье ст. 9 п. 2 подп. h GDPR). Пожалуйста, не присылайте нам медицинские заключения по незашифрованной электронной почте.
+
+DE: 5. Terminbuchung über Doctolib
+RU: 5. Запись через Doctolib
+
+DE: Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.
+RU: Для онлайн-записи мы ссылаемся на Doctolib. Вы покидаете наш сайт только при нажатии на ссылку. Для обработки данных там действует политика конфиденциальности Doctolib.
+
+DE: 6. Gutscheinkauf
+RU: 6. Покупка сертификата
+
+DE: Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.
+RU: Для покупки сертификатов онлайн мы перенаправляем Вас на платёжную страницу Stripe (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Дублин, Ирландия). Там Вы вводите адрес электронной почты, платёжные данные и по желанию имя получателя и личное пожелание. Stripe обрабатывает платёж; мы получаем имя, адрес электронной почты, сумму и данные Вашего сертификата, чтобы оформить и отправить его (ст. 6 п. 1 подп. b GDPR). Данные счетов мы храним в соответствии с установленными законом сроками хранения (ст. 6 п. 1 подп. c GDPR). Для обработки данных компанией Stripe дополнительно действует политика конфиденциальности Stripe. При покупке сертификата мы не запрашиваем данные о здоровье.
+
+DE: 7. Links zu sozialen Netzwerken
+RU: 7. Ссылки на социальные сети
+
+DE: Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.
+RU: Мы ссылаемся на наши страницы в Instagram и Facebook. Это простые ссылки; до нажатия никакие данные не передаются.
+
+DE: 8. Ihre Rechte
+RU: 8. Ваши права
+
+DE: Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+RU: Вы имеете право на доступ, исправление, удаление, ограничение обработки, переносимость данных и возражение, а также право подать жалобу в надзорный орган, например Уполномоченному по защите данных и свободе информации земли Баден-Вюртемберг.
+
+DE: › Innere Medizin
+RU: › Терапия
+
+DE: Schwerpunkt · UMI Medizin
+RU: Направление · UMI Медицина
+
+DE: Innere Medizin in Stuttgart-Vaihingen
+RU: Терапия (внутренние болезни) в Штутгарте-Файхингене
+
+DE: Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.
+RU: Тщательное терапевтическое обследование с анализами, ЭКГ в покое и УЗИ верхней части живота. Для выяснения причин жалоб и как комплексный профилактический чек-ап.
+
+DE: Erstgespräch buchen
+RU: Записаться на первичную консультацию
+
+DE: EKG-Kurve auf Papier
+RU: Кривая ЭКГ на бумаге
+
+DE: Für wen dieser Schwerpunkt da ist
+RU: Для кого
+
+DE: Sie möchten Beschwerden internistisch abklären lassen
+RU: Вы хотите, чтобы Ваши жалобы оценил врач-терапевт
+
+DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
+RU: Вы хотите пройти комплексный профилактический чек-ап как частный пациент или за свой счёт
+
+DE: Sie suchen eine zweite Meinung zu Befunden
+RU: Вам нужно второе мнение по результатам обследований
+
+DE: So gehen wir vor
+RU: Как мы действуем
+
+DE: Erstgespräch und Untersuchung
+RU: Первичная консультация и осмотр
+
+DE: Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung.
+RU: Анамнез, физикальный осмотр, артериальное давление, пульс и сатурация кислорода.
+
+DE: Technische Untersuchungen
+RU: Инструментальные исследования
+
+DE: Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf.
+RU: ЭКГ в покое, УЗИ верхней части живота (печень, желчный пузырь, поджелудочная железа, почки), при необходимости исследование функции лёгких.
+
+DE: Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung.
+RU: Скрининг функций печени, почек и щитовидной железы, расширяемый в зависимости от вопроса.
+
+DE: Befundgespräch
+RU: Консультация по результатам
+
+DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
+RU: Результаты, рекомендации и при необходимости план лечения.
+
+DE: Untersuchungszimmer mit Liege
+RU: Смотровой кабинет с кушеткой
+
+DE: Passend dazu
+RU: См. также
+
+DE: Energie-Kompass
+RU: =
+
+DE: Bei anhaltender Erschöpfung ohne klaren Befund.
+RU: При длительном истощении без ясной причины.
+
+DE: Zum Energie-Kompass →
+RU: К Energie-Kompass (на немецком) →
+
+DE: UMI Kompass: Start, Plus und Vital
+RU: UMI Kompass: Start, Plus и Vital
+
+DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
+RU: Три последовательные ступени: от консультации с измерением до комплексного лабораторного профиля.
+
+DE: Stufe 1
+RU: Ступень 1
+
+DE: Stufe 2
+RU: Ступень 2
+
+DE: Stufe 3
+RU: Ступень 3
+
+DE: UMI Kompass Start
+RU: =
+
+DE: UMI Kompass Plus
+RU: =
+
+DE: UMI Kompass Vital
+RU: =
+
+DE: ohne Labor
+RU: без лабораторных анализов
+
+DE: Gesundheitscheck mit Arztgespräch und VNS-Analyse.
+RU: Чек-ап с консультацией врача и анализом вегетативной нервной системы (ВНС).
+
+DE: rund 35 Laborwerte
+RU: около 35 лабораторных показателей
+
+DE: rund 50 Laborwerte
+RU: около 50 лабораторных показателей
+
+DE: Gesundheitscheck mit UMI Kernprofil.
+RU: Чек-ап с UMI Kernprofil (базовый профиль).
+
+DE: Gesundheitscheck mit UMI Vitalprofil.
+RU: Чек-ап с UMI Vitalprofil.
+
+DE: (darin enthalten Labor UMI Kernprofil ca. {€})
+RU: (в том числе лаборатория UMI Kernprofil ок. {€})
+
+DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
+RU: (в том числе лаборатория UMI Vitalprofil ок. {€})
+
+DE: Start
+RU: =
+
+DE: Ärztliches Gespräch (ca. 60 Minuten)
+RU: Консультация врача (ок. 60 минут)
+
+DE: Messung des vegetativen Nervensystems (VNS)
+RU: Измерение вегетативной нервной системы (ВНС)
+
+DE: Blutgasanalyse (BGA)
+RU: Анализ газов крови (BGA)
+
+DE: Befundbesprechung (ca. 30 Minuten)
+RU: Консультация по результатам (ок. 30 минут)
+
+DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
+RU: UMI Kernprofil: анализ крови, почечные и печёночные показатели, минералы, витамин D, липиды крови, HbA1c, hs-CRP, ферритин
+
+DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
+RU: UMI Vitalprofil дополнительно: Lp(a), витамины группы B и фолиевая кислота, индекс омега-3, микроэлементы, оксидативный стресс, насыщение трансферрина
+
+DE: UMI Kernprofil
+RU: =
+
+DE: Großes Blutbild
+RU: Развёрнутый анализ крови с лейкоцитарной формулой
+
+DE: Nieren- und Leberwerte
+RU: Почечные и печёночные показатели
+
+DE: Natrium, Kalium, Calcium, Magnesium
+RU: Натрий, калий, кальций, магний
+
+DE: Vitamin D
+RU: Витамин D
+
+DE: Cholesterin, HDL, LDL, Triglyceride
+RU: Холестерин, ЛПВП, ЛПНП, триглицериды
+
+DE: HbA1c (Langzeitzucker)
+RU: HbA1c (долгосрочный уровень сахара)
+
+DE: hs-CRP
+RU: hs-CRP
+
+DE: Ferritin
+RU: Ферритин
+
+DE: UMI Vitalprofil, zusätzlich
+RU: UMI Vitalprofil, дополнительно
+
+DE: Lipoprotein(a)
+RU: Липопротеин(a)
+
+DE: Vitamine B1, B2, B6, B12 und Folsäure
+RU: Витамины B1, B2, B6, B12 и фолиевая кислота
+
+DE: Omega-3-Index
+RU: Индекс омега-3
+
+DE: Selen, Zink, Kupfer, Mangan
+RU: Селен, цинк, медь, марганец
+
+DE: Malondialdehyd (MDA) und oxidiertes LDL
+RU: Малоновый диальдегид (МДА) и окисленные ЛПНП
+
+DE: Transferrinsättigung
+RU: Насыщение трансферрина
+
+DE: Ersetzt das den Hausarzt?
+RU: Заменяет ли это моего семейного врача?
+
+DE: Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht.
+RU: Нет. Мы охотно сотрудничаем с Вашим семейным врачом и по желанию отправим ему заключение.
+
+DE: Wird die Untersuchung erstattet?
+RU: Возмещается ли обследование?
+
+DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
+RU: При наличии медицинского повода частные страховые компании и Beihilfe, как правило, возмещают расходы согласно своим условиям. Чисто профилактические чек-апы часто возмещаются лишь частично.
+
+DE: › Apherese
+RU: › Аферез
+
+DE: Apherese in Stuttgart · INUSpherese-Zentrum
+RU: Аферез в Штутгарте · центр INUSpherese®
+
+DE: INUSpherese®-Zentrum Stuttgart
+RU: Центр INUSpherese® Штутгарт
+
+DE: Blutplasma filtern, Belastungsstoffe reduzieren
+RU: Фильтровать плазму крови, снижать вредные вещества
+
+DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
+RU: При INUSpherese®, которую в обиходе часто называют «очисткой крови», Ваша плазма крови пропускается вне организма через тонкий специальный фильтр и затем возвращается. Фильтр задерживает крупные белки, жиры и связанные с ними вещества. То, что остаётся в фильтре, можно исследовать в лаборатории. Мы единственный центр INUSpherese® в регионе Штутгарта.
+
+DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
+RU: Фильтрация собственной плазмы, без замещающей жидкости
+
+DE: Ambulant, etwa 2 bis 3 Stunden
+RU: Амбулаторно, около 2–3 часов
+
+DE: Wichtige Eiweiße und Elektrolyte bleiben erhalten
+RU: Важные белки и электролиты сохраняются
+
+DE: Preise und Pakete ansehen ↓
+RU: Цены и пакеты ↓
+
+DE: Erstgespräch vereinbaren
+RU: Записаться на первичную консультацию
+
+DE: Info-Abend am 13. Januar
+RU: Информационный вечер 13 января (на немецком)
+
+DE: Patientin entspannt während einer Apherese-Behandlung
+RU: Пациентка отдыхает во время процедуры афереза
+
+DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
+RU: Сертифицированный партнёр INUS с 2023 года. Единственный центр INUSpherese® в регионе Штутгарта, в тесном сотрудничестве с INUS Medical Center в Хаме, где был разработан метод.
+
+DE: Behandlungsraum für die INUSpherese mit Liegesesseln
+RU: Процедурный кабинет INUSpherese® с откидными креслами
+
+DE: Teil 1
+RU: Часть 1
+
+DE: Teil 2
+RU: Часть 2
+
+DE: Teil 3
+RU: Часть 3
+
+DE: Was sich im Blut ansammeln kann
+RU: Что может накапливаться в крови
+
+DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
+RU: Наша кровь переносит не только питательные вещества и кислород. Со временем в ней могут накапливаться и вещества, которые мы получаем с пищей, водой, воздухом и бытовыми продуктами или которые организм производит сам. Обзор:
+
+DE: Entzündungsbotenstoffe
+RU: Медиаторы воспаления
+
+DE: z. B. Interleukine, CRP
+RU: напр. интерлейкины, CRP
+
+DE: Woher:
+RU: Откуда:
+
+DE: Der Körper bildet sie selbst, wenn das Immunsystem aktiv ist.
+RU: Организм вырабатывает их сам, когда иммунная система активна.
+
+DE: Was man weiß:
+RU: Что известно:
+
+DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
+RU: Если они долго остаются слегка повышенными, исследователи говорят о скрытом воспалении. Его связывают с длительным истощением, жалобами на суставы и мышцы.
+
+DE: Autoantikörper
+RU: Аутоантитела
+
+DE: fehlgeleitete Antikörper
+RU: ошибочно направленные антитела
+
+DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
+RU: Иммунная система вырабатывает антитела против собственных структур организма.
+
+DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
+RU: Аутоантитела играют роль при аутоиммунных заболеваниях. Некоторые из них связывают с жалобами со стороны нервной системы и кровообращения, а также с истощением.
+
+DE: Umweltstoffe
+RU: Вещества из окружающей среды
+
+DE: PFAS, Mikroplastik, Schwermetalle
+RU: PFAS, микропластик, тяжёлые металлы
+
+DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
+RU: Из упаковки, сковородок с покрытием, одежды, воды, воздуха и пищи. Многие из них организм расщепляет очень медленно.
+
+DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
+RU: Сегодня следы этих веществ есть в крови у каждого. Какие из них и в каком количестве важны для здоровья, интенсивно исследуется.
+
+DE: Blutfette
+RU: Липиды крови
+
+DE: Fette im Blut
+RU: жиры в крови
+
+DE: Teils aus der Ernährung, teils erblich bedingt.
+RU: Частично из пищи, частично наследственные.
+
+DE: Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.
+RU: Повышенные значения — признанный фактор риска сужения сосудов и сердечно-сосудистых заболеваний.
+
+DE: Fibrinogen
+RU: Фибриноген
+
+DE: Gerinnungseiweiß
+RU: белок свёртывания
+
+DE: Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.
+RU: Белок, вырабатываемый организмом, важный для свёртывания крови.
+
+DE: Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.
+RU: Высокие значения делают кровь более вязкой и связаны с нарушениями кровообращения и более высоким сердечно-сосудистым риском.
+
+DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur im Einzelfall beurteilen. Ein Teil davon lässt sich im Blut messen.
+RU: Играют ли такие вещества роль у Вас и в какой степени, можно оценить только индивидуально. Некоторые из них можно измерить в крови.
+
+DE: Was die INUSpherese® aus dem Plasma filtert
+RU: Что INUSpherese® отфильтровывает из плазмы
+
+DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
+RU: Многие вещества в крови не плавают свободно, а связаны с крупными белками и жирами. Именно здесь работает фильтр. Он пропускает мелкие компоненты, такие как вода, соли и большинство питательных веществ, и задерживает более крупные молекулы, а вместе с ними и многое из того, что с ними связано.
+
+DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
+RU: В отличие от плазмообмена Вы не теряете значимых количеств электролитов или жизненно важных белков.
+
+DE: Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.
+RU: Технически: сначала кровь разделяется на клетки крови и плазму. Только плазма проходит через вторичный фильтр TKM58 с селективной мембраной, а затем снова соединяется с клетками крови.
+
+DE: Prinzip des Filters: Kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe gehen durch den Filter, große Eiweiße und Fette und daran gebundene Stoffe bleiben zurück.
+RU: Как работает фильтр: мелкие компоненты, такие как вода, соли и большинство питательных веществ, проходят через фильтр; крупные белки и жиры и связанные с ними вещества задерживаются.
+
+DE: Plasma vor dem Filter
+RU: Плазма до фильтра
+
+DE: Gereinigtes Plasma, zurück zu Ihnen
+RU: Очищенная плазма, обратно к Вам
+
+DE: große Eiweiße und Fette
+RU: крупные белки и жиры
+
+DE: daran gebundene Stoffe
+RU: связанные с ними вещества
+
+DE: Wasser, Salze, die meisten Nährstoffe
+RU: вода, соли, большинство питательных веществ
+
+DE: In Studien gemessen
+RU: Измерено в исследованиях
+
+DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
+RU: Интерлейкин-6 и CRP после лечения были значительно ниже.
+
+DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
+RU: Некоторые аутоантитела после лечения были ниже.
+
+DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
+RU: В первых небольших исследованиях PFAS в плазме были ниже. В фильтрате обнаружены следы микропластика.
+
+DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
+RU: Липиды крови после лечения были значительно ниже.
+
+DE: Fibrinogen war nach der Behandlung deutlich niedriger.
+RU: Фибриноген после лечения был значительно ниже.
+
+DE: Was der Filter außerdem zurückhalten kann
+RU: Что ещё может задерживать фильтр
+
+DE: Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:
+RU: Фильтр может задерживать и другие вещества, если они связаны с крупными белками или жирами:
+
+DE: Chemikalien wie Pestizide und organische Lösemittel
+RU: Химические вещества, такие как пестициды и органические растворители
+
+DE: Schwermetalle und an Metalle gebundene Stoffe
+RU: Тяжёлые металлы и связанные с металлами вещества
+
+DE: Entzündungsbotenstoffe wie Zytokine
+RU: Медиаторы воспаления, такие как цитокины
+
+DE: Immunkomplexe, Autoantikörper und Allergene
+RU: Иммунные комплексы, аутоантитела и аллергены
+
+DE: an Eiweiße oder Fette gebundene Stoffwechselprodukte
+RU: Продукты обмена веществ, связанные с белками или жирами
+
+DE: Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.
+RU: Речь идёт об отдельных описаниях случаев и измерениях или о данных производителя. Более крупных долгосрочных исследований пока нет.
+
+DE: Zur Studienlage:
+RU: О доказательной базе:
+
+DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
+RU: Исследования показывают, что эти значения сразу после лечения значительно ниже. Влияет ли это на индивидуальные жалобы и как, в крупных контролируемых исследованиях ещё не изучалось.
+
+DE: Alle Studien mit Quellen und Grenzen
+RU: Все исследования с источниками и ограничениями (на немецком)
+
+DE: Eluat-Analyse
+RU: Анализ элюата
+
+DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
+RU: Ваши показатели до. Ваши показатели после. И то, что осталось в фильтре между ними.
+
+DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
+RU: То, что задерживает фильтр, может исследовать лаборатория. Так Вы увидите чёрным по белому, что было отфильтровано из Вашей плазмы. Мы документируем результаты, чтобы сравнивать динамику и целенаправленно планировать дальнейшие процедуры.
+
+DE: Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. {€} bis {€}.
+RU: Анализ элюата необязателен и стоит ок. от {€} до {€} в зависимости от исследуемых показателей.
+
+DE: Erkennen Sie sich wieder?
+RU: Вам это знакомо?
+
+DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
+RU: INUSpherese® подходит не всем и не заменяет необходимого лечения. Однако её можно рассматривать как дополнение. Возможно, Вас касается один из этих пунктов:
+
+DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
+RU: Ваши маркеры воспаления неоднократно слегка повышены, а ясной причины не найдено?
+
+DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
+RU: Вы давно чувствуете себя истощённым, а обычные обследования не дали объяснения?
+
+DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
+RU: Вы живёте с аутоиммунным заболеванием и ищете дополнение к текущему лечению?
+
+DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösungsmitteln, Metallen oder PFAS?
+RU: Вы подвергались на работе или в быту воздействию веществ из окружающей среды, например растворителей, металлов или PFAS?
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
+RU: Вы реагируете на запахи, химикаты или испарения чувствительнее других?
+
+DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
+RU: У Вас длительные жалобы на суставы или мышцы, которые могут быть связаны с воспалением?
+
+DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen, bei denen Antikörper oder Umweltstoffe eine Rolle spielen könnten?
+RU: У Вас есть нарушения чувствительности, например покалывание или онемение в руках и ногах, при которых могут играть роль антитела или вещества из окружающей среды?
+
+DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
+RU: На первичной консультации мы выясним, подходит ли Вам INUSpherese®.
+
+DE: Sie müssen das nicht selbst einschätzen.
+RU: Вам не нужно оценивать это самостоятельно.
+
+DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
+RU: На первичной консультации мы изучим Вашу историю болезни и результаты анализов и откровенно скажем, подходит ли Вам INUSpherese® или лучше подойдёт что-то другое.
+
+DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
+RU: Другие жалобы? Всё равно свяжитесь с нами:
+
+DE: So läuft es ab
+RU: Как это проходит
+
+DE: Aufklärungsgespräch
+RU: Разъяснительная консультация
+
+DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
+RU: Анамнез, жалобы, цели и возможные противопоказания. Консультация врача проходит не менее чем за 24 часа до первой процедуры, при приезде издалека — по телефону.
+
+DE: Labor vorher (optional)
+RU: Предварительные анализы (по желанию)
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
+RU: Мы измеряем показатели, важные в Вашем случае.
+
+DE: Zwei Behandlungen
+RU: Две процедуры
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
+RU: Вы удобно лежите, в локтевой сгиб каждой руки ставится доступ. Около 2–3 часов, наша команда всё время рядом. Обычно две процедуры с интервалом в два-три дня.
+
+DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
+RU: Сравнение показателей до и после, по желанию с анализом элюата.
+
+DE: Was dazugehört
+RU: Что входит
+
+DE: Ausführliche Anamnese vor dem ersten Termin
+RU: Подробный анамнез перед первым приёмом
+
+DE: Körperliche Untersuchung und Arztgespräch vor jeder Behandlung
+RU: Осмотр и консультация врача перед каждой процедурой
+
+DE: Überwachung von Kreislauf und Vitalwerten während der Behandlung
+RU: Контроль кровообращения и жизненных показателей во время процедуры
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten
+RU: Сопроводительная инфузия с витамином C, глутатионом и комплексом витаминов группы B при каждой процедуре, входит в цену
+
+DE: Auf Wunsch Analyse des Eluats in einem externen Labor, ca. {€} bis {€} je nach Umfang
+RU: По желанию анализ элюата во внешней лаборатории, ок. от {€} до {€} в зависимости от объёма
+
+DE: Nachgespräch
+RU: Контрольная консультация
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
+RU: Две процедуры за 3–4 дня
+
+DE: Folgebehandlungen je
+RU: Последующие процедуры, каждая
+
+DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
+RU: Ориентировочная стоимость по GOÄ, смета по желанию
+
+DE: Als festes Paket:
+RU: Как фиксированный пакет:
+
+DE: INUSpherese-Pakete
+RU: Пакеты INUSpherese®
+
+DE: Wann wir keine INUSpherese® machen
+RU: Когда мы не проводим INUSpherese®
+
+DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
+RU: Перед каждой процедурой наш врач проверяет, нет ли противопоказаний. Например:
+
+DE: instabiler Kreislauf oder eine schwere akute Erkrankung
+RU: нестабильное кровообращение или тяжёлое острое заболевание
+
+DE: eine aktive schwere Infektion
+RU: активная тяжёлая инфекция
+
+DE: ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung
+RU: выраженное нарушение свёртываемости или повышенная склонность к кровотечениям
+
+DE: Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen
+RU: непереносимость используемых антикоагулянтов
+
+DE: schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen
+RU: трудные вены или значимое сердечно-сосудистое заболевание
+
+DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.
+RU: Пожалуйста, возьмите с собой список Ваших лекарств. Некоторые, например ингибиторы АПФ от повышенного давления, необходимо заранее проверить.
+
+DE: INUSpherese, H.E.L.P. und andere Verfahren
+RU: INUSpherese®, H.E.L.P. и другие методы
+
+DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
+RU: Аферез — общее название методов, при которых кровь обрабатывается вне организма и затем возвращается. Они различаются тем, что фильтруют из крови. На консультации мы выясним, какой из них Вам подходит.
+
+DE: Verfahren
+RU: Метод
+
+DE: Kurz erklärt
+RU: Кратко
+
+DE: Bei UMI
+RU: В UMI
+
+DE: INUSpherese®
+RU: =
+
+DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
+RU: Двойная фильтрация плазмы задерживает вещества, связанные с белками и жирами, например PFAS и тяжёлые металлы
+
+DE: H.E.L.P.-Apherese
+RU: Аферез H.E.L.P.
+
+DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
+RU: Отфильтровывает липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов)
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
+RU: Применение вне зарегистрированных показаний, только после врачебной оценки ·
+
+DE: Mehr zur H.E.L.P.-Apherese
+RU: Подробнее об аферезе H.E.L.P.
+
+DE: Lipidapherese
+RU: Липидный аферез
+
+DE: Sammelbegriff für Verfahren, die vor allem Blutfette senken
+RU: Общее название методов, которые в основном снижают липиды крови
+
+DE: Immunadsorption
+RU: Иммуноадсорбция
+
+DE: bindet gezielt Antikörper an eine Säule
+RU: избирательно связывает антитела на колонке
+
+DE: Plasmaaustausch
+RU: Плазмообмен
+
+DE: Plasma wird verworfen und durch eine Lösung ersetzt
+RU: плазма удаляется и заменяется раствором
+
+DE: Dialyse
+RU: Диализ
+
+DE: ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut
+RU: заменяет функцию почек, отфильтровывает из крови мелкие вещества, обычно выводимые с мочой
+
+DE: Unser Team und Ihre Sicherheit
+RU: Наша команда и Ваша безопасность
+
+DE: Ihre INUSpherese® betreut unsere Ärztin
+RU: Вашу INUSpherese® проводит наш врач
+
+DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+RU: , врач-терапевт, вместе с двумя дипломированными медсёстрами.
+
+DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
+RU: руководит нашим центром INUSpherese® и имеет более 25 лет опыта в диализе, последние годы — как руководитель диализного отделения в Klinikum Stuttgart.
+
+DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
+RU: — дипломированная детская медсестра с многолетним опытом в детском диализе в Университетской клинике Тюбингена.
+
+DE: Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.
+RU: Вместе они сопровождают Вас от предварительной консультации до оценки результатов.
+
+DE: Kostenloser Info-Abend
+RU: Бесплатный информационный вечер (на немецком)
+
+DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
+RU: Среда, 13 января 2027 года, 17:00
+
+DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
+RU: Познакомьтесь с нами: мы расскажем, как работает INUSpherese®, что измеряется в лаборатории и кому она может подойти. Около 45 минут доклада, затем 30 минут на Ваши вопросы. Вечер проходит на немецком языке.
+
+DE: Zum Info-Abend anmelden
+RU: Зарегистрироваться на информационный вечер
+
+DE: Anmelden per Telefon
+RU: Зарегистрироваться по телефону
+
+DE: Programm
+RU: Программа
+
+DE: Vorstellung Praxis und Team
+RU: Знакомство с практикой и командой
+
+DE: Was ist Umweltmedizin?
+RU: Что такое экологическая медицина?
+
+DE: So funktioniert die INUSpherese®
+RU: Как работает INUSpherese®
+
+DE: Was ergänzend möglich ist
+RU: Что ещё возможно
+
+DE: Pakete zur INUSpherese
+RU: Пакеты INUSpherese®
+
+DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
+RU: Пакеты дополняют друг друга. Каждая цена — за весь пакет.
+
+DE: INUSpherese ++
+RU: =
+
+DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
+RU: Всё из INUSpherese +, плюс второй цикл через шесть недель.
+
+DE: INUSpherese +
+RU: =
+
+DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
+RU: Всё из INUSpherese, плюс один сеанс общей гипертермии.
+
+DE: INUSpherese
+RU: =
+
+DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
+RU: Отправная точка: две процедуры за 3–4 дня с сопутствующей диагностикой.
+
+DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
+RU: Предварительная разъяснительная консультация ({€}, входит в цену пакета)
+
+DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
+RU: 2 процедуры INUSpherese® за 3–4 дня
+
+DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
+RU: 2 сопроводительные инфузии с витамином C, глутатионом и комплексом витаминов группы B, по одной на процедуру (входят в цену)
+
+DE: Dunkelfeldmikroskopie vorher und nachher
+RU: Темнопольная микроскопия до и после
+
+DE: Blutgasanalyse (BGA) vorher und nachher
+RU: Анализ газов крови (BGA) до и после
+
+DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpreis enthalten)
+RU: Анализ элюата по желанию, ок. от {€} до {€} в зависимости от объёма (не входит в цену пакета)
+
+DE: 1 Sitzung Ganzkörperhyperthermie
+RU: 1 сеанс общей гипертермии
+
+DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
+RU: 1 дополнительный сеанс общей гипертермии (всего 2)
+
+DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
+RU: Через 6 недель: 1 дополнительный сеанс INUSpherese®, 1 сопроводительная инфузия и 1 сеанс общей гипертермии
+
+DE: Ist das eine Dialyse?
+RU: Это диализ?
+
+DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
+RU: Нет. Диализ заменяет функцию почек и отфильтровывает мелкие вещества из цельной крови. INUSpherese® избирательно отфильтровывает крупные молекулы из плазмы.
+
+DE: Ist die INUSpherese® eine Blutwäsche?
+RU: INUSpherese® — это «очистка крови»?
+
+DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
+RU: В обиходе её часто так называют. Строго говоря, цельная кровь не промывается: Ваша плазма отделяется от клеток крови, пропускается через тонкий специальный фильтр и возвращается вместе с клетками крови. Специальный термин — аферез с двойной фильтрацией.
+
+DE: Bekomme ich fremdes Plasma?
+RU: Получу ли я чужую плазму?
+
+DE: Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig.
+RU: Нет. Ваша собственная плазма фильтруется и возвращается; замещающая жидкость не нужна.
+
+DE: Tut das weh und ist es gut verträglich?
+RU: Это больно и хорошо ли переносится?
+
+DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
+RU: В основном Вы чувствуете укол в локтевом сгибе; сама процедура малоболезненна. Как при любом лечении с нагрузкой на кровообращение, возможны побочные эффекты, например слабость или синяки. Мы подробно информируем Вас об этом заранее.
+
+DE: Wie viele Behandlungen brauche ich?
+RU: Сколько процедур мне нужно?
+
+DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+RU: Это зависит от Ваших показателей и целей. Обычно мы начинаем с двух процедур с интервалом в два-три дня. Нужны ли дальнейшие процедуры, решается на основе Ваших показателей и динамики.
+
+DE: Was kostet die INUSpherese®?
+RU: Сколько стоит INUSpherese®?
+
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+RU: Ориентировочная стоимость: разъяснительная консультация {€}, две процедуры за 3–4 дня {€}, последующие процедуры по {€}. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету.
+
+DE: Zahlt das meine Krankenkasse?
+RU: Оплатит ли это моя медицинская страховка?
+
+DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
+RU: Как правило, нет: в нашей практике INUSpherese® — услуга за собственный счёт. В зависимости от тарифа и повода частные страховые компании и Beihilfe в отдельных случаях возмещают часть расходов. Мы консультируем Вас и готовим документы для Вашего заявления.
+
+DE: Kann ich auch nur eine Sitzung buchen?
+RU: Можно ли записаться только на один сеанс?
+
+DE: Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten.
+RU: Да, отдельные сеансы возможны. Мы заранее сообщим Вам стоимость. Пакеты предназначены для тех, кто хочет чёткие рамки с диагностикой.
+
+DE: Muss ich in Stuttgart übernachten?
+RU: Нужно ли мне оставаться на ночь в Штутгарте?
+
+DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe.
+RU: Не обязательно. Если Вы приезжаете издалека, мы можем порекомендовать жильё поблизости.
+
+DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
+RU: Подходит ли Вам INUSpherese®, мы решаем вместе,
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
+RU: после консультации врача и с учётом Ваших показателей.
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
+RU: после консультации врача и с учётом Ваших показателей. Телефон
+
+DE: › H.E.L.P.-Apherese
+RU: › Аферез H.E.L.P.
+
+DE: Apherese · UMI Medizin
+RU: Аферез · UMI Медицина
+
+DE: H.E.L.P.-Apherese in Stuttgart
+RU: Аферез H.E.L.P. в Штутгарте
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
+RU: Применение вне зарегистрированных показаний, только после врачебной оценки
+
+DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+RU: Аферез H.E.L.P. — метод афереза, применяемый уже более 30 лет. Ваша плазма крови обрабатывается вне организма: липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов), осаждаются и отфильтровываются. Затем Вы получаете свою плазму обратно.
+
+DE: Nur nach ärztlicher Prüfung
+RU: Только после врачебной оценки
+
+DE: Aufklärungsgespräch vereinbaren
+RU: Записаться на разъяснительную консультацию
+
+DE: Vergleich der Verfahren
+RU: Сравнение методов
+
+DE: Behandlungsraum für Apherese bei UMI Stuttgart
+RU: Процедурный кабинет для афереза в UMI Stuttgart
+
+DE: So funktioniert es
+RU: Как это работает
+
+DE: Ausfällen statt nur filtern
+RU: Осаждать, а не только фильтровать
+
+DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
+RU: Сначала кровь разделяется на клетки крови и плазму. В плазму добавляют гепарин и кислый буфер. Из-за этого меняется pH, и некоторые компоненты, такие как липиды крови и белки свёртывания (например, фибриноген), выпадают в осадок. Фильтр их задерживает. Эти белки могут участвовать в образовании мельчайших сгустков крови (микротромбов).
+
+DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
+RU: Затем плазма снова нейтрализуется, соединяется с Вашими клетками крови и возвращается через вену другой руки.
+
+DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
+RU: Контур афереза H.E.L.P.: кровь забирается, плазма и клетки крови разделяются, плазма очищается в фильтре и возвращается вместе с клетками крови.
+
+DE: H.E.L.P.
+RU: =
+
+DE: Was ausgefällt wird
+RU: Что осаждается
+
+DE: Welche Bestandteile das Verfahren erfasst
+RU: На какие компоненты направлен метод
+
+DE: CRP
+RU: =
+
+DE: ein Entzündungswert
+RU: маркер воспаления
+
+DE: ein Gerinnungseiweiß
+RU: белок свёртывания
+
+DE: Microclots
+RU: Микротромбы
+
+DE: kleinste Gerinnsel im Blut
+RU: мельчайшие сгустки в крови
+
+DE: Inflammatorische Mediatoren
+RU: Медиаторы воспаления
+
+DE: Botenstoffe, die an Entzündungen beteiligt sind
+RU: вещества-посредники, участвующие в воспалении
+
+DE: bestimmte Fette im Blut
+RU: определённые жиры в крови
+
+DE: Nur als Off-Label-Anwendung:
+RU: Только как применение вне зарегистрированных показаний:
+
+DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
+RU: Мы применяем аферез H.E.L.P. исключительно в отдельных случаях вне зарегистрированных показаний. Подходит ли он Вам и каковы риски, мы подробно обсуждаем на консультации врача.
+
+DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
+RU: Анамнез, результаты анализов, противопоказания. Мы проверяем, подходит ли Вам аферез H.E.L.P., и подробно Вас информируем.
+
+DE: Labor vorher
+RU: Предварительные анализы
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.
+RU: Липиды крови, фибриноген, маркеры воспаления и свёртываемость.
+
+DE: Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.
+RU: Лёжа, около 2–3 часов, под постоянным наблюдением нашей команды.
+
+DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.
+RU: Сравнение показателей до и после и вопрос о целесообразности дальнейших процедур.
+
+DE: Die H.E.L.P.-Apherese ist
+RU: Аферез H.E.L.P. будет доступен
+
+DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
+RU: . Ориентировочная стоимость по GOÄ:
+
+DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
+RU: Два сеанса в течение нескольких дней, включая разъяснительную консультацию
+
+DE: Jede weitere Sitzung
+RU: Каждый дополнительный сеанс
+
+DE: Kostenvoranschlag auf Wunsch.
+RU: Смета по желанию.
+
+DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+RU: Возместит ли расходы Ваша частная медицинская страховка или Beihilfe, зависит от тарифа и повода. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
+
+DE: Paket zur H.E.L.P.-Apherese
+RU: Пакет аферез H.E.L.P.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
+RU: Аферез H.E.L.P. с сопутствующей диагностикой, доступен с начала 2027 года.
+
+DE: Beratungsgespräch
+RU: Консультация
+
+DE: 3 Sitzungen H.E.L.P.-Apherese
+RU: 3 сеанса афереза H.E.L.P.
+
+DE: Was ist der Unterschied zur INUSpherese®?
+RU: Чем он отличается от INUSpherese®?
+
+DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
+RU: Оба метода обрабатывают плазму крови вне организма. INUSpherese® фильтрует по размеру молекул. При аферезе H.E.L.P. определённые компоненты осаждаются с помощью гепарина и кислого буфера, а затем отфильтровываются. В основном отфильтровываются липиды крови и белки свёртывания, например фибриноген, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов).
+
+DE: Was bedeutet „außerhalb der Zulassung“?
+RU: Что означает «вне зарегистрированных показаний» (off-label)?
+
+DE: Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.
+RU: Метод применяется для цели, для которой он прямо не зарегистрирован. В медицине это допустимо, но требует тщательной врачебной оценки конкретного случая и подробного информирования пациента. Мы открыто говорим с Вами об этом.
+
+DE: Wie lange dauert eine Behandlung?
+RU: Сколько длится процедура?
+
+DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
+RU: Около двух–трёх часов. Вы удобно лежите, а наша команда всё время следит за кровообращением и показателями.
+
+DE: Ist die Behandlung gut verträglich?
+RU: Хорошо ли переносится лечение?
+
+DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
+RU: Как при любом лечении с нагрузкой на кровообращение, возможны побочные эффекты, например слабость или синяки. Поскольку используется гепарин, мы также заранее проверяем Вашу свёртываемость крови. Обо всех рисках мы подробно информируем Вас заранее.
+
+DE: Was kostet die H.E.L.P.-Apherese?
+RU: Сколько стоит аферез H.E.L.P.?
+
+DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+RU: Мы будем предлагать аферез H.E.L.P. с начала 2027 года. Ориентировочная стоимость по GOÄ: разъяснительная консультация ок. {€}, два сеанса в течение нескольких дней, включая разъяснительную консультацию, ок. {€}, каждый дополнительный сеанс ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
+
+DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
+RU: Подходит ли Вам аферез H.E.L.P., мы решаем вместе,
+
+DE: › UMI Longevity
+RU: › UMI Longevity
+
+DE: Wissen, wo du stehst.
+RU: Узнайте, где Вы находитесь.
+
+DE: Gezielt etwas tun.
+RU: Действуйте целенаправленно.
+
+DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
+RU: Для здоровых людей, которые хотят понимать состояние своего здоровья и не останавливаться на достигнутом. Под врачебным контролем, с измерениями вместо обещаний и с планом, который подходит к Вашей повседневной жизни.
+
+DE: Longevity-Gespräch buchen
+RU: Записаться на консультацию по longevity
+
+DE: Alle Preise
+RU: Все цены (на немецком)
+
+DE: Frau steht mit ausgebreiteten Armen in der Natur
+RU: Женщина стоит на природе с раскинутыми руками
+
+DE: Longevity-Gespräch
+RU: Консультация по longevity
+
+DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
+RU: с нашим врачом: Ваши цели, Ваша история, что Вы уже делаете.
+
+DE: Labor und Messungen, die über den Routine-Check hinausgehen.
+RU: Анализы и измерения, выходящие за рамки рутинного осмотра.
+
+DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
+RU: Мы объясняем показатели и составляем план, который подходит к Вашей повседневной жизни.
+
+DE: Nach einigen Monaten wird nachgemessen.
+RU: Через несколько месяцев мы измеряем снова.
+
+DE: Besprechungsecke mit Orchidee
+RU: Уголок для консультаций с орхидеей
+
+DE: Wissen, wo du stehst
+RU: Узнайте, где Вы находитесь
+
+DE: Supplements?
+RU: Добавки?
+
+DE: Nährstoff-Kompass
+RU: =
+
+DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
+RU: Чего Вам не хватает, что Вы уже принимаете и что из этого целесообразно. С письменным планом.
+
+DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
+RU: (в том числе лаборатория UMI Fokus Mikronährstoffe ок. {€})
+
+DE: Immer müde?
+RU: Постоянная усталость?
+
+DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
+RU: Если Вы постоянно чувствуете себя истощённым, наша медицинская команда присмотрится внимательнее.
+
+DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
+RU: (в том числе лаборатория UMI Fokus Energie ок. {€})
+
+DE: Start hier
+RU: Начните здесь
+
+DE: Longevity Kompass
+RU: =
+
+DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
+RU: Консультация по longevity, анализы с UMI Zellprofil (около 45 показателей: клеточная энергия, защита клеток, скрытое воспаление), измерение ВНС, УЗИ и оценка с личным планом.
+
+DE: (darin enthalten Labor UMI Zellprofil ca. {€})
+RU: (в том числе лаборатория UMI Zellprofil ок. {€})
+
+DE: Mehr messen
+RU: Измерить больше
+
+DE: Longevity Kompass Plus
+RU: =
+
+DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
+RU: Чек-ап с UMI Zellprofil Plus: дополнительно тяжёлые металлы.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
+RU: (в том числе лаборатория UMI Zellprofil Plus ок. {€})
+
+DE: Auftanken
+RU: Восполнить силы
+
+DE: Infusionen und Regeneration
+RU: Инфузии и восстановление
+
+DE: Menü
+RU: Меню
+
+DE: 17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.
+RU: 17 инфузий с понятным составом, от Winter и Night Out до NAD+. Без предварительной анкеты, с короткой консультацией врача.
+
+DE: Infusion
+RU: Инфузия
+
+DE: NAD+-Infusion und NAD+-Kur
+RU: Инфузия NAD+ и курс NAD+
+
+DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
+RU: NAD+ 250 мг, разово или курсом из 5 или 10 инфузий, с консультацией врача перед первой инфузией.
+
+DE: Kur
+RU: Курс
+
+DE: Regenerationskuren
+RU: Восстановительные курсы
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
+RU: Общая гипертермия, оксивенация или цветной лазер: фиксированные даты, которые Вы освобождаете для восстановления.
+
+DE: Check-up · Messen
+RU: Чек-ап · Измерить
+
+DE: Longevity Kompass: messen, wo du stehst
+RU: Longevity Kompass: измерить, где Вы находитесь
+
+DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
+RU: Две ступени измерения: где Вы находитесь и что нужно Вашему организму? С лабораторным профилем, УЗИ и подробной консультацией по результатам.
+
+DE: rund 45 Laborwerte
+RU: около 45 лабораторных показателей
+
+DE: Longevity-Check mit UMI Zellprofil.
+RU: Чек-ап долголетия с UMI Zellprofil.
+
+DE: rund 45 Laborwerte + Schwermetalle
+RU: около 45 лабораторных показателей + тяжёлые металлы
+
+DE: Longevity-Check mit UMI Zellprofil Plus.
+RU: Чек-ап долголетия с UMI Zellprofil Plus.
+
+DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+RU: УЗИ верхней части живота (печень, желчный пузырь, поджелудочная железа, почки)
+
+DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
+RU: UMI Zellprofil: базовый профиль плюс клеточная энергия, защита клеток, скрытое воспаление, индекс HOMA
+
+DE: Schwermetalle (UMI Zellprofil Plus)
+RU: Тяжёлые металлы (UMI Zellprofil Plus)
+
+DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
+RU: С Longevity Kompass Plus по желанию за доплату возможен контроль через 6 месяцев.
+
+DE: UMI Zellprofil
+RU: =
+
+DE: alle Werte aus dem UMI Kernprofil
+RU: все показатели UMI Kernprofil
+
+DE: HOMA-Index (Insulinresistenz)
+RU: Индекс HOMA (инсулинорезистентность)
+
+DE: Mitochondrienfunktion
+RU: Функция митохондрий
+
+DE: Coenzym Q10
+RU: Коэнзим Q10
+
+DE: Glutathion (oxidiert und reduziert)
+RU: Глутатион (окисленный и восстановленный)
+
+DE: Interleukin-6
+RU: Интерлейкин-6
+
+DE: Nitrotyrosin
+RU: Нитротирозин
+
+DE: Lipidperoxidation und oxidiertes LDL
+RU: Перекисное окисление липидов и окисленные ЛПНП
+
+DE: UMI Zellprofil Plus, zusätzlich
+RU: UMI Zellprofil Plus, дополнительно
+
+DE: Schwermetalle
+RU: Тяжёлые металлы
+
+DE: Behandlungspakete · Messen und behandeln
+RU: Пакеты лечения · Измерять и лечить
+
+DE: Longevity Behandlungspakete
+RU: Пакеты лечения longevity
+
+DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
+RU: Оба пакета начинаются с Longevity Kompass Plus и сочетают измерения с целенаправленным лечением. Каждая цена — за весь пакет.
+
+DE: Behandlungspaket
+RU: Пакет лечения
+
+DE: Longevity Aufbruch
+RU: =
+
+DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
+RU: Подробная диагностика плюс инфузия и два сеанса гипертермии.
+
+DE: Jahresbegleitung
+RU: Сопровождение в течение года
+
+DE: Longevity 365
+RU: =
+
+DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
+RU: Год врачебного сопровождения с подробной диагностикой и различными видами терапии.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
+RU: (в том числе лаборатория UMI Zellprofil Plus 2× ок. {€})
+
+DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
+RU: Longevity Kompass Plus (консультация, анализ ВНС, УЗИ,
+
+DE: UMI Zellprofil Plus
+RU: =
+
+DE: mit Schwermetallen, Befundbesprechung)
+RU: с тяжёлыми металлами, консультация по результатам)
+
+DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
+RU: Инфузия Mito Plus (состав для митохондрий со спермидином)
+
+DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
+RU: INUSpherese® с сопроводительной инфузией (витамин C, глутатион, комплекс B)
+
+DE: Beratung
+RU: Консультация
+
+DE: Pflanzenwissen
+RU: Знания о растениях
+
+DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
+RU: Понимать лекарственные растения и безопасно их применять — с нашей Phytopraktikerin (консультант по фитотерапии). В том числе в период менопаузы.
+
+DE: › Longevity Kompass
+RU: › Longevity Kompass
+
+DE: Paket · UMI Longevity
+RU: Пакет · UMI Longevity
+
+DE: Longevity Kompass: dein Longevity-Check in Stuttgart
+RU: Longevity Kompass: Ваш чек-ап долголетия в Штутгарте
+
+DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
+RU: Узнайте, где Вы находитесь. Longevity Kompass измеряет то, что важно для здорового старения: воспаление, сахар крови, липиды крови, микроэлементы и Вашу нервную систему. После этого Вы получаете личный план.
+
+DE: Entspannte Frau auf dem Sofa
+RU: Расслабленная женщина на диване
+
+DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
+RU: Эти лабораторные показатели входят в Longevity Kompass (UMI Zellprofil)
+
+DE: Alle UMI Laborprofile
+RU: Все лабораторные профили UMI (на немецком)
+
+DE: Longevity Kompass Plus (UMI Zellprofil Plus)
+RU: =
+
+DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
+RU: Дополнительно тяжёлые металлы, по желанию за доплату контроль через 6 месяцев. Цена ок. {€} (в том числе лаборатория UMI Zellprofil Plus ок. {€}).
+
+DE: Die Wechseljahre mit Pflanzenwissen begleiten.
+RU: Поддержка в менопаузе с помощью знаний о растениях.
+
+DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
+RU: Приливы, беспокойные ночи, перепады настроения: многие женщины хотят знать, что они могут сделать сами в этот период. Evelyn Gentsch во время обучения на Phytopraktikerin (консультант по фитотерапии) подробно изучила растения, применяемые в менопаузе. Она рассказывает, какие растения традиционно используются, что о них известно и на что обращать внимание в отношении качества и взаимодействий.
+
+DE: Zur Beratung Pflanzenwissen
+RU: К консультации по растениям (на немецком)
+
+DE: Sprechzimmer der Praxis UMI Stuttgart
+RU: Кабинет врача в UMI Stuttgart
+
+DE: Was enthalten ist
+RU: Что входит
+
+DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
+RU: Консультация по longevity с врачом (ок. 45 минут)
+
+DE: Laborprofil
+RU: Лабораторный профиль
+
+DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
+RU: : около 45 показателей, базовый профиль плюс клеточная энергия, защита клеток, скрытое воспаление и индекс HOMA
+
+DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
+RU: Почечные показатели: креатинин, мочевина, цистатин C, мочевая кислота
+
+DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
+RU: Печёночные показатели: ГГТ, АСТ (GOT), АЛТ (GPT), билирубин, ЩФ, ХЭ
+
+DE: Vitamin D (25-OH)
+RU: Витамин D (25-OH)
+
+DE: hs-CRP (stille Entzündung)
+RU: hs-CRP (скрытое воспаление)
+
+DE: Ferritin (Eisenspeicher)
+RU: Ферритин (запасы железа)
+
+DE: Alle UMI Laborprofile →
+RU: Все лабораторные профили UMI (на немецком) →
+
+DE: Nervensystem-Messung (VNS)
+RU: Измерение нервной системы (ВНС)
+
+DE: Auswertung mit persönlichem Plan
+RU: Оценка с личным планом
+
+DE: Ziele, Vorgeschichte, Lebensstil.
+RU: Цели, анамнез, образ жизни.
+
+DE: Blutabnahme und VNS-Messung
+RU: Забор крови и измерение ВНС
+
+DE: am selben Termin, nüchtern.
+RU: в тот же день, натощак.
+
+DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+RU: примерно через две-три недели в практике. Если Вы живёте за пределами Баден-Вюртемберга, это возможно также по телефону или по видеосвязи.
+
+DE: nach 3 oder 6 Monaten, wenn du magst.
+RU: через 3 или 6 месяцев, если хотите.
+
+DE: Passt zu dir, wenn …
+RU: Подходит Вам, если …
+
+DE: Passt zu Ihnen, wenn …
+RU: Подходит Вам, если …
+
+DE: du gesund bist und wissen willst, wo du stehst
+RU: Вы здоровы и хотите знать, где находитесь
+
+DE: du gezielt etwas tun willst statt zu raten
+RU: Вы хотите действовать целенаправленно, а не наугад
+
+DE: du Wert auf eine ärztliche Einordnung legst
+RU: Вам важна врачебная оценка
+
+DE: Eher nicht, wenn …
+RU: Меньше подходит, если …
+
+DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
+RU: у Вас острые жалобы; тогда лучше Energie-Kompass или первичная консультация в UMI Медицина
+
+DE: du nur einzelne Werte ohne Gespräch willst
+RU: Вам нужны только отдельные показатели без консультации
+
+DE: Muss ich nüchtern kommen?
+RU: Нужно ли приходить натощак?
+
+DE: Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt.
+RU: Да, на забор крови приходите натощак. Воду пить можно.
+
+DE: Zahlt die Krankenversicherung?
+RU: Оплатит ли страховка?
+
+DE: Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+RU: Профилактические чек-апы без жалоб, как правило, не возмещаются. Мы охотно заранее сообщим Вам стоимость, по желанию также в виде сметы.
+
+DE: Was passiert nach dem Check?
+RU: Что будет после чек-апа?
+
+DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
+RU: Вы получаете план. В зависимости от результатов это может касаться питания, движения, микроэлементов, инфузии или просто контрольной встречи через шесть месяцев.
+
+DE: Nach dem Check: gezielt auftanken.
+RU: После чек-апа: целенаправленно восполнить силы.
+
+DE: Zur NAD+-Kur
+RU: К курсу NAD+ (на немецком)

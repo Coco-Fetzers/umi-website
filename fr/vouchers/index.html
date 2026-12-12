@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bons cadeaux santé Stuttgart · UMI</title>
+<meta name="description" content="Bons cadeaux d’UMI Stuttgart à partir de 50 €, valables pour toutes les prestations pendant trois ans. Envoyés en PDF par e-mail.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/vouchers/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/vouchers/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/vouchers/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Bons cadeaux santé Stuttgart · UMI">
+<meta property="og:description" content="Bons cadeaux d’UMI Stuttgart à partir de 50 €, valables pour toutes les prestations pendant trois ans. Envoyés en PDF par e-mail.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pour quoi le bon peut-il être utilisé ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour toutes les prestations d’UMI Stuttgart, aussi bien UMI Médecine qu’UMI Longevity. Nous discutons de la prestation adaptée avec la personne bénéficiaire lors d’une consultation médicale, en prenant le temps."}}, {"@type": "Question", "name": "Combien de temps le bon est-il valable ?", "acceptedAnswer": {"@type": "Answer", "text": "Jusqu’au 31 décembre de la troisième année suivant l’achat. Un bon acheté en 2026 est donc valable jusqu’au 31 décembre 2029."}}, {"@type": "Question", "name": "Comment est-ce que je reçois le bon ?", "acceptedAnswer": {"@type": "Answer", "text": "Toujours en PDF par e-mail, que vous l’achetiez en ligne, au cabinet ou par téléphone. Après un achat en ligne, nous établissons votre bon avec un numéro, avec le nom de la personne bénéficiaire et votre message si vous le souhaitez, et l’envoyons sous 24 heures, le week-end le jour ouvrable suivant. Vous pouvez l’imprimer ou le transférer directement."}}, {"@type": "Question", "name": "Comment puis-je payer ?", "acceptedAnswer": {"@type": "Answer", "text": "En ligne via notre prestataire de paiement Stripe, par exemple par carte bancaire, PayPal, Apple Pay ou Google Pay. La confirmation de paiement arrive immédiatement par e-mail, le bon en PDF peu après."}}, {"@type": "Question", "name": "Puis-je me rétracter d’un bon acheté en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, dans les 14 jours suivant l’achat, sans avoir à vous justifier. Le plus simple est de passer par Résilier un contrat (en allemand); vous recevez un accusé de réception. Nous remboursons le montant par le même moyen de paiement."}}, {"@type": "Question", "name": "Que se passe-t-il si un traitement coûte plus ou moins cher ?", "acceptedAnswer": {"@type": "Answer", "text": "Le bon est déduit de la facture. Un éventuel reste demeure disponible sous forme d’avoir ; un supplément se règle normalement."}}, {"@type": "Question", "name": "Puis-je choisir le montant moi-même ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, avec le montant libre, à partir de 50 €. Vous choisissez le montant après avoir cliqué sur « Choisir le montant ». Il apparaît ensuite automatiquement sur votre bon."}}, {"@type": "Question", "name": "Y a-t-il des réductions ou des bons pour un traitement précis ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. En tant que cabinet médical, nous proposons uniquement des bons cadeaux à leur pleine valeur. Le traitement pertinent ne peut être déterminé que lors d’une consultation médicale."}}, {"@type": "Question", "name": "Puis-je transmettre le bon ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, le bon est cessible. En cas de perte, nous le remplaçons sur présentation d’une preuve d’achat avec le numéro du bon."}}, {"@type": "Question", "name": "L’assurance maladie rembourse-t-elle les prestations payées avec le bon ?", "acceptedAnswer": {"@type": "Answer", "text": "Cela dépend des conditions de l’assureur ou de la Beihilfe. Les prestations de prévention ne sont généralement pas remboursées."}}]}</script>
+</head>
+<body class="dach" data-seite="fr/vouchers">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../gutscheine/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/vouchers/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/vouchers/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/vouchers/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/vouchers/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/vouchers/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="./" aria-current="page" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › Bons cadeaux</nav><span class="eyebrow">Bons cadeaux d’UMI Stuttgart</span>
+<h1>Offrez <em>du temps pour la santé.</em></h1>
+<p class="lead">Bons cadeaux de 150&nbsp;€, 300&nbsp;€ et 450 €, ou d’un montant libre à partir de 50 €, valables pour toutes les prestations d’UMI Stuttgart pendant trois ans. Achetez en ligne, payez en toute sécurité et recevez-le en PDF par e-mail, à imprimer ou à transférer. Le bon lui-même est rédigé en allemand.</p>
+<div class="btns"><a href="#werte" class="btn">Choisir un bon cadeau</a><a href="#kaufen" class="btn ghost">Comment acheter</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div></div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="bg-white" id="werte"><div class="wrap">
+<span class="eyebrow">Bons cadeaux</span>
+<h2>Trois montants fixes et un montant au choix</h2>
+<p class="lead" style="margin-bottom:28px">Le montant est fixe ; la personne bénéficiaire choisit la prestation plus tard, avec notre médecin. Choisissez simplement le motif qui vous plaît le plus.</p>
+<div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="g-150" data-titel="Kleine Gesundheitspause" aria-label="Agrandir le bon « Kleine Gesundheitspause » 150 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Kleine Gesundheitspause</div><div class="vline">Une pause rien que pour vous et votre santé.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=gesundheit-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'gesundheit',t:Date.now()}))}catch(e){}">Acheter 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="g-300" data-titel="Zeit für deine Gesundheit" aria-label="Agrandir le bon « Zeit für deine Gesundheit » 300 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Zeit für deine Gesundheit</div><div class="vline">Le temps de faire tranquillement le point sur sa santé.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=gesundheit-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'gesundheit',t:Date.now()}))}catch(e){}">Acheter 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="g-450" data-titel="Gesundheit im Blick" aria-label="Agrandir le bon « Gesundheit im Blick » 450 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Gesundheit im Blick</div><div class="vline">Savoir où l’on en est et ce que l’on peut faire soi-même.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">Acheter 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="Agrandir le bon « Gesundheit nach Wunsch », montant libre à partir de 50 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Gesundheit nach Wunsch</div><div class="vline">Un montant entièrement à votre choix.</div></div>
+<div class="amount wunsch">Montant libre<span class="ab">à partir de 50 €</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=gesundheit">Choisir le montant</a></div></div>
+<div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="Agrandir le bon « Insight » 150 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Insight</div><div class="vline">Un cadeau à son futur soi.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=longevity-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'longevity',t:Date.now()}))}catch(e){}">Acheter 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="l-300" data-titel="Atempause" aria-label="Agrandir le bon « Atempause » 300 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Atempause</div><div class="vline">Un cadeau à son futur soi.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=longevity-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'longevity',t:Date.now()}))}catch(e){}">Acheter 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="l-450" data-titel="Fokus" aria-label="Agrandir le bon « Fokus » 450 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Fokus</div><div class="vline">Un cadeau à son futur soi.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">Acheter 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="Agrandir le bon « Aufbruch », montant libre à partir de 50 €"><span class="vzoom"><span class="t">Voir </span>⤢</span>
+<div><div class="vname">Aufbruch</div><div class="vline">Un cadeau à son futur soi.</div></div>
+<div class="amount wunsch">Montant libre<span class="ab">à partir de 50 €</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=longevity">Choisir le montant</a></div></div></div>
+<dialog class="gk-lightbox" id="gk-lightbox" aria-label="Voir le bon">
+<div class="gkl-kopf"><h2 id="gkl-titel">Bon cadeau</h2><button type="button" class="gk-zu" aria-label="Fermer" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">Recto</p><img id="gkl-vorne" alt="Recto du bon" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">Verso : nous y inscrivons pour vous le nom, votre message et le numéro du bon</p><img id="gkl-hinten" alt="Verso du bon" width="1191" height="561">
+</dialog>
+<script>(function(){var d=document.getElementById('gk-lightbox');var base="../assets/img/gutschein-vorschau/";
+function zeig(v){document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){v.addEventListener('click',function(){zeig(v)});v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zeig(v)}});});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+<p class="voucher-meta muted">Avec le montant libre, vous fixez vous-même le montant à l’étape suivante, à partir de 50 €. Il apparaît ensuite automatiquement sur votre bon imprimable. Les exemples figurant sur la carte sont indicatifs et ne donnent pas droit à une prestation précise.</p>
+
+</div></section>
+
+<section><div class="wrap"><div class="split">
+<div><h2>Ce qu’on peut en faire</h2>
+<p>Tout ce que nous proposons. Quelques exemples de ce que couvrent les montants :</p>
+<table class="price-table"><tr><th>Montant</th><th>par exemple</th></tr>
+<tr><td>150 €</td><td style="white-space:normal;font-weight:400">une perfusion du <a href="../../longevity/infusionen/">menu des perfusions (en allemand)</a> ou une consultation préalable</td></tr>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">plusieurs <a href="../../longevity/infusionen/">perfusions (en allemand)</a> ou un petit <a href="../internal-medicine/#pakete">bilan de santé</a></td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400">un <a href="../internal-medicine/#pakete">bilan de santé</a>, une <a href="../../longevity/nad-infusion/">perfusion de NAD+ (en allemand)</a> ou une séance d’ <a href="../../ganzkoerperhyperthermie/">hyperthermie corps entier (en allemand)</a></td></tr>
+<tr><td>Montant libre</td><td style="white-space:normal;font-weight:400">tout montant à partir de 50 €, par exemple comme petite attention, comme participation ou pour des programmes plus importants comme la <a href="../../longevity/nad-infusion/">cure de NAD+ (en allemand)</a> ou l’ <a href="../inuspherese/">aphérèse</a></td></tr></table>
+<p class="small muted" style="margin-top:12px">Nous discutons de la prestation adaptée lors d’une consultation médicale, en prenant le temps.</p></div>
+<div id="kaufen"><h2>Comment acheter</h2>
+<ol class="steps"><li><b>En ligne</b> Choisissez le motif et le montant, cliquez sur « Acheter » et payez sur la page de paiement sécurisée de Stripe. Vous pouvez y indiquer le nom de la personne bénéficiaire et un message personnel. Nous établissons le bon avec un numéro et vous l’envoyons en PDF par e-mail sous 24 heures, le week-end le jour ouvrable suivant.</li><li><b>Au cabinet</b> Choisissez le montant et le motif à l’accueil et payez sur place, du lundi au vendredi de 8 h 30 à 16 h 30. Nous vous envoyons le PDF par e-mail.</li><li><b>Par téléphone</b> Appelez-nous au <a href="tel:+4971140795002">0711 40 79 50 02</a>. Nous vous envoyons le bon en PDF par e-mail.</li></ol>
+<p class="small muted" style="margin-top:14px">Chaque bon comporte un numéro, un montant et une date d’émission. Nos <a href="../../gutscheinbedingungen/">conditions des bons cadeaux (en allemand) s’appliquent</a>.</p>
+</div></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Valable trois ans</h3><p>Jusqu’au 31 décembre de la troisième année suivant l’achat. Largement le temps de trouver un rendez-vous.</p></div>
+<div class="box"><h3>Pour toutes les prestations</h3><p>UMI Médecine et UMI Longevity. Un éventuel solde reste acquis.</p></div>
+<div class="box"><h3>Avec suivi médical</h3><p>Chaque traitement commence par une consultation. Si quelque chose ne vous convient pas, nous ne le faisons pas.</p></div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Vous avez reçu un bon cadeau ?</b> Voici comment l’utiliser.</p><a href="../../einloesen/" class="btn ghost small">Utiliser un bon (en allemand)</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Pour quoi le bon peut-il être utilisé ?</summary><div>Pour toutes les prestations d’UMI Stuttgart, aussi bien UMI Médecine qu’UMI Longevity. Nous discutons de la prestation adaptée avec la personne bénéficiaire lors d’une consultation médicale, en prenant le temps.</div></details><details><summary>Combien de temps le bon est-il valable ?</summary><div>Jusqu’au 31 décembre de la troisième année suivant l’achat. Un bon acheté en 2026 est donc valable jusqu’au 31 décembre 2029.</div></details><details><summary>Comment est-ce que je reçois le bon ?</summary><div>Toujours en PDF par e-mail, que vous l’achetiez en ligne, au cabinet ou par téléphone. Après un achat en ligne, nous établissons votre bon avec un numéro, avec le nom de la personne bénéficiaire et votre message si vous le souhaitez, et l’envoyons sous 24 heures, le week-end le jour ouvrable suivant. Vous pouvez l’imprimer ou le transférer directement.</div></details><details><summary>Comment puis-je payer ?</summary><div>En ligne via notre prestataire de paiement Stripe, par exemple par carte bancaire, PayPal, Apple Pay ou Google Pay. La confirmation de paiement arrive immédiatement par e-mail, le bon en PDF peu après.</div></details><details><summary>Puis-je me rétracter d’un bon acheté en ligne ?</summary><div>Oui, dans les 14 jours suivant l’achat, sans avoir à vous justifier. Le plus simple est de passer par <a href="../../widerruf/">Résilier un contrat (en allemand)</a>; vous recevez un accusé de réception. Nous remboursons le montant par le même moyen de paiement.</div></details><details><summary>Que se passe-t-il si un traitement coûte plus ou moins cher ?</summary><div>Le bon est déduit de la facture. Un éventuel reste demeure disponible sous forme d’avoir ; un supplément se règle normalement.</div></details><details><summary>Puis-je choisir le montant moi-même ?</summary><div>Oui, avec le montant libre, à partir de 50 €. Vous choisissez le montant après avoir cliqué sur « Choisir le montant ». Il apparaît ensuite automatiquement sur votre bon.</div></details><details><summary>Y a-t-il des réductions ou des bons pour un traitement précis ?</summary><div>Non. En tant que cabinet médical, nous proposons uniquement des bons cadeaux à leur pleine valeur. Le traitement pertinent ne peut être déterminé que lors d’une consultation médicale.</div></details><details><summary>Puis-je transmettre le bon ?</summary><div>Oui, le bon est cessible. En cas de perte, nous le remplaçons sur présentation d’une preuve d’achat avec le numéro du bon.</div></details><details><summary>L’assurance maladie rembourse-t-elle les prestations payées avec le bon ?</summary><div>Cela dépend des conditions de l’assureur ou de la Beihilfe. Les prestations de prévention ne sont généralement pas remboursées.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="./">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

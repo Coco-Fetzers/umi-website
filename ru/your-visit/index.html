@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ваш визит: как добраться и что Вас ждёт · UMI Stuttgart</title>
+<meta name="description" content="Как найти UMI Stuttgart в Штутгарте-Файхингене и что ожидает Вас на первом приёме.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/your-visit/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ihr-besuch/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/your-visit/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/your-visit/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/your-visit/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/your-visit/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/your-visit/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/your-visit/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ihr-besuch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Ваш визит: как добраться и что Вас ждёт · UMI Stuttgart">
+<meta property="og:description" content="Как найти UMI Stuttgart в Штутгарте-Файхингене и что ожидает Вас на первом приёме.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли прийти с сопровождающим?", "acceptedAnswer": {"@type": "Answer", "text": "Да, конечно. При длительных процедурах, например аферезе, разумно, чтобы кто-то проводил Вас домой."}}, {"@type": "Question", "name": "Могу ли я сам сесть за руль после лечения?", "acceptedAnswer": {"@type": "Answer", "text": "После афереза и общей гипертермии мы рекомендуем не садиться за руль самостоятельно. Мы обсудим это с Вами заранее."}}, {"@type": "Question", "name": "Что взять с собой на первый приём?", "acceptedAnswer": {"@type": "Answer", "text": "Предыдущие результаты обследований, врачебные заключения, результаты анализов, список Ваших лекарств и добавок и, если есть, Ваш сертификат."}}, {"@type": "Question", "name": "Доступна ли практика для людей с ограниченной мобильностью?", "acceptedAnswer": {"@type": "Answer", "text": "Пожалуйста, коротко позвоните нам, и мы обсудим, как лучше подготовить Ваш визит."}}]}</script>
+</head>
+<body class="dach" data-seite="ru/your-visit">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../ihr-besuch/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/your-visit/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/your-visit/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/your-visit/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/your-visit/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/your-visit/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="./" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › Ваш визит</nav><span class="eyebrow">Ваш визит</span>
+<h1>Как добраться, парковка и ход визита</h1>
+<p class="lead">Вы найдёте нас в Штутгарте-Файхингене, Schulze-Delitzsch-Str. 38. Пациенты приезжают к нам со всего региона Штутгарта и издалека.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться на приём</a><a class="btn ghost" href="tel:+4971140795002">Позвонить</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-flur.jpg" alt="Светлый коридор с картинами в практике" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Адрес</h3><p>UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart, Германия</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Открыть в Google Картах</a></p></div>
+<div class="box"><h3>На общественном транспорте</h3><p>Информация о ближайшей остановке и пути пешком появится позже.</p></div>
+<div class="box"><h3>На автомобиле</h3><p>Информация о парковке появится позже.</p></div>
+</div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-flur.jpg" alt="Светлый коридор с картинами и креслами" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><div class="split">
+<div><h2>Ваш первый приём</h2><ol class="steps"><li><b>Прибытие</b> На ресепшене мы запишем Ваши данные. Пожалуйста, приходите примерно за 10 минут.</li><li><b>Консультация</b> Подробный анамнез и осмотр у нашего врача.</li><li><b>Диагностика</b> Забор крови и измерения, в зависимости от повода часто в тот же день.</li><li><b>План</b> Вы получаете предложение, по желанию со сметой, и спокойно принимаете решение.</li></ol></div>
+<div><h2>В день лечения</h2><p>Заложите достаточно времени на аферез, общую гипертермию и инфузии. Аферез длится около двух–трёх часов, общая гипертермия вместе с фазой отдыха — около двух часов. Заранее пейте достаточно жидкости и ешьте легко.</p>
+<p>Если Вы приезжаете издалека, мы охотно подскажем, где остановиться поблизости.</p></div>
+</div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Можно ли прийти с сопровождающим?</summary><div>Да, конечно. При длительных процедурах, например аферезе, разумно, чтобы кто-то проводил Вас домой.</div></details><details><summary>Могу ли я сам сесть за руль после лечения?</summary><div>После афереза и общей гипертермии мы рекомендуем не садиться за руль самостоятельно. Мы обсудим это с Вами заранее.</div></details><details><summary>Что взять с собой на первый приём?</summary><div>Предыдущие результаты обследований, врачебные заключения, результаты анализов, список Ваших лекарств и добавок и, если есть, Ваш сертификат.</div></details><details><summary>Доступна ли практика для людей с ограниченной мобильностью?</summary><div>Пожалуйста, коротко позвоните нам, и мы обсудим, как лучше подготовить Ваш визит.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="./">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../../gutscheinbedingungen/">Условия сертификатов (на немецком)</a> · <a href="../../widerruf/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

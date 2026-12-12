@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · UMI Stuttgart</title>
+<meta name="description" content="UMI Stuttgart GmbH gizlilik politikası (Türkçe çeviri).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/privacy/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/datenschutzerklaerung-umi-stuttgart-gmbh/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/privacy/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/privacy/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/privacy/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/privacy/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/privacy/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/datenschutzerklaerung-umi-stuttgart-gmbh/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Gizlilik Politikası · UMI Stuttgart">
+<meta property="og:description" content="UMI Stuttgart GmbH gizlilik politikası (Türkçe çeviri).">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="tr/privacy">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="./#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/privacy/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/privacy/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/privacy/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../../ru/privacy/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/privacy/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">H.E.L.P. Aferezi</a><a href="../longevity/"><span lang="en">Longevity</span></a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Hediye çekleri</a><a href="../your-visit/" class="mob-only">Ziyaretiniz</a><a href="../contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+<section><div class="wrap narrow legal-text"><nav class="crumbs" aria-label="Sayfa yolu"><a href="../">Ana sayfa</a> › Gizlilik</nav>
+<h1>gizlilik politikamıza bakın</h1>
+<p class="muted small">Sürüm: Aralık 2026. Bu bir nezaket çevirisidir; yalnızca Almanca metin hukuken bağlayıcıdır.</p>
+<h2>1. Veri sorumlusu</h2>
+<p>UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Almanya, telefon <a href="tel:+4971140795002">0711 40 79 50 02</a>, e-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</p>
+<h2>2. Web sitesinin ziyareti</h2>
+<p>Web sitesini ziyaret ettiğinizde barındırma sağlayıcımız (Host Europe GmbH) teknik olarak gerekli verileri sunucu kayıtlarında saklar: IP adresi, tarih ve saat, ziyaret edilen sayfa, tarayıcı ve işletim sistemi. Bu, web sitesinin güvenli işletimine hizmet eder (GDPR md. 6/1 f). Kayıtlar kısa süre sonra silinir. Sağlayıcıyla bir veri işleme sözleşmemiz vardır.</p>
+<h2 id="cookies">3. Çerezler, istatistik ve reklam ölçümü</h2>
+<h3>3.1 Onayınız</h3>
+<p>İstatistik ve pazarlama hizmetlerini yalnızca “Çerezler ve istatistik” bildirimimiz üzerinden onay verdiyseniz kullanırız (TDDDG § 25/1, GDPR md. 6/1 a). Onay olmadan web sitesi Google’dan hiçbir içerik yüklemez. Yazı tipleri kendi sunucumuzdan yüklenir.</p>
+<p>Seçiminizi tarayıcınızın yerel depolamasında saklarız (seçim, bildirim sürümü ve tarih). Bu, kararınıza uyabilmemiz için teknik olarak gereklidir (TDDDG § 25/2 no. 2). 12 ay sonra veya amaçlar ya da kullanılan hizmetler değişirse yeniden sorarız. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz zaman gelecekte geçerli olmak üzere değiştirebilir veya geri alabilirsiniz. Geri aldığınızda bu sitenin Google çerezlerini (_ga, _gid, _gcl) tarayıcınızdan sileriz. İstatistiğe veya pazarlamaya onay verdiyseniz, bir hediye çeki alımından sonra satın almanın iki kez sayılmaması için satın alma kimliğinin kısaltılmış bir sağlama toplamını tarihle birlikte ayrıca saklarız. Bu 30 gün boyunca dikkate alınır.</p>
+<h3>3.2 Google Tag Manager</h3>
+<p>Onayınızdan sonra Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, İrlanda (“Google”) tarafından sunulan Google Tag Manager’ı yükleriz. Aşağıda listelenen hizmetlerden hangilerinin yükleneceğini yönetir ve kendisi çerez yerleştirmez. Bu sırada IP adresiniz Google’a iletilir.</p>
+<h3>3.3 Google Analytics ile istatistik</h3>
+<p>Yalnızca “İstatistik” onayınızla. Web sitemizin nasıl kullanıldığını anlamak istiyoruz; örneğin hangi sayfaların ziyaret edildiğini ve bir randevu bağlantısına, telefon numarasına veya e-posta adresine tıklanıp tıklanmadığını. Bunun için Google Analytics çerezler yerleştirir (_ga ve kimlikli _ga_, en fazla 2 yıl saklanır) ve cihazınız, tarayıcınız, yaklaşık konumunuz ve web sitesini kullanımınız hakkındaki bilgileri işler. Google’a göre Google Analytics IP adresini saklamaz. Google Signals kullanmıyoruz. Veriler 14 ay sonra silinir. Seçilen hediye çeki tutarı dışında hiçbir form girişini iletmeyiz.</p>
+<h3>3.4 Google Ads ile reklam ölçümü</h3>
+<p>Yalnızca “Pazarlama” onayınızla. Google’da reklam veririz ve bir reklamın ziyarete, randevu bağlantısına ya da telefon numarasına tıklamaya veya hediye çeki alımına yol açıp açmadığını ölçeriz. Bunun için Google çerezler yerleştirir (örneğin _gcl_au, en fazla 90 gün saklanır). Kişiselleştirilmiş reklam veya yeniden pazarlama kullanmıyoruz.</p>
+<h3>3.5 Google Consent Mode</h3>
+<p>Google’ın onay modunu (Consent Mode) kullanıyoruz. Bu mod, Google hizmetlerine onay verip vermediğinizi ve ne için verdiğinizi bildirir; böylece hizmetler buna göre davranır.</p>
+<h3>3.6 Sorumluluk ve ABD’ye aktarım</h3>
+<p>Google Analytics için Google verileri bizim adımıza işler (GDPR md. 28). Google Ads ile reklam ölçümünde Google kısmen kendisi sorumludur; Google Ads veri koruma koşulları geçerlidir. Google verileri ABD’deki Google LLC’ye aktarabilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) kapsamında sertifikalıdır. Bu aktarımlar için AB Komisyonu’nun bir yeterlilik kararı vardır (GDPR md. 45). Daha fazla bilgi: <a href="https://policies.google.com/privacy?hl=de" rel="noopener" target="_blank">Google gizlilik politikası</a>.</p>
+<h2>4. Telefon ve e-posta ile iletişim</h2>
+<p>Bizi aradığınızda veya bize yazdığınızda, talebinizi yanıtlamak için bilgilerinizi işleriz (GDPR md. 6/1 b, sağlık verileri için GDPR md. 9/2 h). Lütfen tıbbi raporları şifrelenmemiş e-posta ile göndermeyin.</p>
+<h2>5. Doctolib üzerinden randevu</h2>
+<p>Çevrimiçi randevu için Doctolib’e bağlantı veriyoruz. Web sitemizden yalnızca bağlantıya tıkladığınızda ayrılırsınız. Oradaki işlemler için Doctolib’in gizlilik politikası geçerlidir.</p>
+<h2>6. Hediye çeki alımı</h2>
+<p>Hediye çeklerinin çevrimiçi alımı için sizi Stripe’ın bir ödeme sayfasına yönlendiririz (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, İrlanda). Orada e-posta adresinizi, ödeme bilgilerinizi ve isteğe bağlı olarak hediye alan kişinin adını ve kişisel bir mesajı girersiniz. Stripe ödemeyi işler; çeki hazırlamak ve göndermek için adı, e-posta adresini, tutarı ve çek bilgilerinizi alırız (GDPR md. 6/1 b). Fatura verilerini yasal saklama sürelerine göre saklarız (GDPR md. 6/1 c). Stripe tarafından yapılan işlemler için ayrıca Stripe’ın gizlilik politikası geçerlidir. Hediye çeki alımında sağlık verisi istemeyiz.</p>
+<h2>7. Sosyal ağlara bağlantılar</h2>
+<p>Instagram ve Facebook sayfalarımıza bağlantı veriyoruz. Bunlar basit bağlantılardır; tıklamadan önce hiçbir veri iletilmez.</p>
+<h2>8. Haklarınız</h2>
+<p>Bilgi alma, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği ve itiraz haklarına ve bir denetim makamına, örneğin Baden-Württemberg Veri Koruma ve Bilgi Edinme Özgürlüğü Komiserliği’ne şikâyette bulunma hakkına sahipsiniz.</p>
+</div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="../internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="../longevity/">Genel bakış</a></li><li><a href="../longevity/check/"><span lang="en">Longevity</span> Kompass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="../contact/">Randevu ve iletişim</a></li><li><a href="../your-visit/">Ziyaretiniz</a></li>
+<li><a href="../vouchers/">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Künye</a> · <a href="./">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../../gutscheinbedingungen/">Hediye çeki koşulları (Almanca)</a> · <a href="../../widerruf/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

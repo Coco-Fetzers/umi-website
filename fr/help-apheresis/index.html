@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aphérèse H.E.L.P. à Stuttgart · UMI Médecine</title>
+<meta name="description" content="Aphérèse H.E.L.P. chez UMI Stuttgart : usage hors AMM uniquement après évaluation médicale. Fonctionnement, déroulement et coûts prévisionnels.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/help-apheresis/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/help-apheresis/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/help-apheresis/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/help-apheresis/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/help-apheresis/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/help-apheresis/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/help-apheresis/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Aphérèse H.E.L.P. à Stuttgart · UMI Médecine">
+<meta property="og:description" content="Aphérèse H.E.L.P. chez UMI Stuttgart : usage hors AMM uniquement après évaluation médicale. Fonctionnement, déroulement et coûts prévisionnels.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle est la différence avec l’INUSpherese® ?", "acceptedAnswer": {"@type": "Answer", "text": "Les deux procédés traitent le plasma sanguin à l’extérieur du corps. L’INUSpherese® filtre selon la taille des molécules. Dans l’aphérèse H.E.L.P., certains composants sont précipités avec de l’héparine et un tampon acide, puis filtrés. Elle filtre principalement les lipides sanguins et les protéines de la coagulation comme le fibrinogène, qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots)."}}, {"@type": "Question", "name": "Que signifie « en dehors de l’indication autorisée » (hors AMM) ?", "acceptedAnswer": {"@type": "Answer", "text": "Un procédé est utilisé dans un but pour lequel il n’est pas expressément autorisé. C’est permis en médecine, mais cela exige une évaluation médicale soigneuse du cas individuel et une information détaillée du patient. Nous en parlons ouvertement avec vous."}}, {"@type": "Question", "name": "Combien de temps dure un traitement ?", "acceptedAnswer": {"@type": "Answer", "text": "Environ deux à trois heures. Vous êtes confortablement allongé(e) et notre équipe surveille en permanence votre circulation et vos valeurs."}}, {"@type": "Question", "name": "Le traitement est-il bien toléré ?", "acceptedAnswer": {"@type": "Answer", "text": "Comme pour tout traitement sollicitant la circulation, des effets indésirables peuvent survenir, par exemple un malaise ou des hématomes. Comme on utilise de l’héparine, nous contrôlons aussi votre coagulation au préalable. Nous vous informons en détail sur tous les risques à l’avance."}}, {"@type": "Question", "name": "Combien coûte l’aphérèse H.E.L.P. ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : consultation d’information env. 185 €, deux séances en quelques jours consultation d’information comprise env. 4 285 €, chaque séance supplémentaire env. 2 050 €. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM."}}]}</script>
+</head>
+<body class="med" data-seite="fr/help-apheresis">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../medizin/help-apherese/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/help-apheresis/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/help-apheresis/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/help-apheresis/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/help-apheresis/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/help-apheresis/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpherese®</a><a href="./" aria-current="page">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › <a href="../../medizin/">UMI Médecine</a> › Aphérèse H.E.L.P.</nav><span class="eyebrow">Aphérèse · UMI Médecine</span>
+<h1>Aphérèse H.E.L.P. à Stuttgart<span class="h1-sub">Usage hors AMM, uniquement après évaluation médicale</span></h1>
+<p class="lead">L’aphérèse H.E.L.P. est un procédé d’aphérèse établi depuis plus de 30 ans. Votre plasma sanguin est traité à l’extérieur du corps : les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots) sont précipités et filtrés. Vous recevez ensuite votre plasma en retour.</p><ul class="pills"><li>Filtration de votre propre plasma, sans liquide de substitution</li><li>En ambulatoire, environ 2 à 3 heures</li><li>Uniquement après évaluation médicale</li><li>Disponible à partir de début 2027</li></ul>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une consultation d’information</a><a href="../inuspherese/#verfahren" class="btn ghost">Comparaison des procédés</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-apherese-raum-help.jpg" alt="Salle de traitement pour l’aphérèse chez UMI Stuttgart" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Fonctionnement</span><h2>Précipiter, pas seulement filtrer</h2>
+<p>Le sang est d’abord séparé en cellules sanguines et en plasma. On ajoute au plasma de l’héparine et un tampon acide. Le pH change alors et certains composants comme les lipides sanguins et les protéines de la coagulation (par exemple le fibrinogène) précipitent. Un filtre les retient. Ces protéines peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).</p>
+<p>Le plasma est ensuite neutralisé, réuni à vos cellules sanguines et restitué par la veine de l’autre bras.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="Le circuit de l’aphérèse H.E.L.P. : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pfh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pfh)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pfh)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pfh)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pfh)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Vous</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">êtes confortablement allongé(e)</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Séparation</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">plasma et cellules sanguines</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Filtre</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">H.E.L.P.</text>
+
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Sang</text><text x="375" y="62">Plasma</text>
+<text x="300" y="215">Cellules sanguines</text><text x="330" y="334">plasma purifié</text><text x="30" y="384">retour dans le corps</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Représentation simplifiée</text></svg></div></div></div></section>
+
+<section id="werte"><div class="wrap">
+<span class="eyebrow">Ce qui est précipité</span><h2>Les composants visés par le procédé</h2>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>CRP</h3><p class="sub">un marqueur d’inflammation</p></div><div class="stoff filter"><span class="nr">2</span><h3>Fibrinogène</h3><p class="sub">une protéine de la coagulation</p></div><div class="stoff filter"><span class="nr">3</span><h3>Micro-caillots</h3><p class="sub">minuscules caillots dans le sang</p></div><div class="stoff filter"><span class="nr">4</span><h3>Médiateurs de l’inflammation</h3><p class="sub">messagers impliqués dans l’inflammation</p></div><div class="stoff filter"><span class="nr">5</span><h3>Lipides sanguins</h3><p class="sub">certaines graisses du sang</p></div></div>
+<div class="note" style="font-size:17px;margin-top:28px"><b>Uniquement en usage hors AMM :</b> Nous utilisons l’aphérèse H.E.L.P. exclusivement au cas par cas en dehors de son indication autorisée. Si elle est envisageable pour vous et quels en sont les risques, nous en discutons en détail lors d’une consultation médicale.</div>
+</div></section>
+
+<section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
+<div><h2>Déroulement</h2><ol class="steps"><li><b>Consultation d’information</b> Antécédents, résultats d’analyses, contre-indications. Nous vérifions si l’aphérèse H.E.L.P. est envisageable pour vous et vous informons en détail.</li><li><b>Analyses préalables</b> Lipides sanguins, fibrinogène, marqueurs d’inflammation et coagulation.</li><li><b>Traitement</b> En position allongée, environ 2 à 3 heures, sous surveillance constante de notre équipe.</li><li><b>Évaluation</b> Comparaison des valeurs avant et après, et la question de savoir si d’autres traitements sont pertinents.</li></ol></div>
+<div class="box"><h3>Coûts</h3><p>L’aphérèse H.E.L.P. sera disponible <b>à partir de début 2027</b> . Coûts prévisionnels selon la GOÄ :</p>
+<table class="price-table" style="margin:0 0 8px"><tr><td>Consultation d’information</td><td>env. 185 €</td></tr><tr><td>Deux séances en quelques jours, consultation d’information comprise</td><td>env. 4 285 €</td></tr><tr><td>Chaque séance supplémentaire</td><td>env. 2 050 €</td></tr></table>
+<p class="small muted">Devis sur demande.</p>
+<p>Le remboursement par votre assurance maladie privée ou la Beihilfe dépend de votre contrat et du motif. Les assureurs ne remboursent généralement pas un usage hors AMM.</p>
+<p style="margin:0"><a href="../../kosten/">En savoir plus sur les coûts et le remboursement (en allemand)</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Qui s’occupe de vous</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Direction médicale, médecin spécialiste en médecine interne" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Direction médicale, médecin spécialiste en médecine interne</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic, Responsable du centre INUSpherese®, infirmière en néphrologie" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>Responsable du centre INUSpherese®, infirmière en néphrologie</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Infirmière puéricultrice diplômée d’État, Phytopraktikerin (conseillère en phytothérapie)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>Infirmière puéricultrice diplômée d’État, Phytopraktikerin (conseillère en phytothérapie)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../ueber-uns/">Découvrir toute l’équipe (en allemand)</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Forfaits</span><h2>Forfait aphérèse H.E.L.P.</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>Aphérèse H.E.L.P.</h3><p>Aphérèse H.E.L.P. avec diagnostic d’accompagnement, disponible à partir de début 2027.</p><ul class="checklist"><li>Consultation de conseil</li><li>3 séances d’aphérèse H.E.L.P.</li><li>Microscopie à fond noir avant et après<sup class="stern">*</sup></li><li>Gazométrie sanguine (BGA) avant et après<sup class="stern">*</sup></li></ul><p class="price">env. 6 335 €</p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> disponible à partir de début 2027</p><div class="hint" style="margin-top:20px"><p><b>Nos forfaits sont des propositions.</b> Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.</p></div><p class="small muted" style="margin-top:16px">Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Quelle est la différence avec l’INUSpherese® ?</summary><div>Les deux procédés traitent le plasma sanguin à l’extérieur du corps. L’INUSpherese® filtre selon la taille des molécules. Dans l’aphérèse H.E.L.P., certains composants sont précipités avec de l’héparine et un tampon acide, puis filtrés. Elle filtre principalement les lipides sanguins et les protéines de la coagulation comme le fibrinogène, qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).</div></details><details><summary>Que signifie « en dehors de l’indication autorisée » (hors AMM) ?</summary><div>Un procédé est utilisé dans un but pour lequel il n’est pas expressément autorisé. C’est permis en médecine, mais cela exige une évaluation médicale soigneuse du cas individuel et une information détaillée du patient. Nous en parlons ouvertement avec vous.</div></details><details><summary>Combien de temps dure un traitement ?</summary><div>Environ deux à trois heures. Vous êtes confortablement allongé(e) et notre équipe surveille en permanence votre circulation et vos valeurs.</div></details><details><summary>Le traitement est-il bien toléré ?</summary><div>Comme pour tout traitement sollicitant la circulation, des effets indésirables peuvent survenir, par exemple un malaise ou des hématomes. Comme on utilise de l’héparine, nous contrôlons aussi votre coagulation au préalable. Nous vous informons en détail sur tous les risques à l’avance.</div></details><details><summary>Combien coûte l’aphérèse H.E.L.P. ?</summary><div>Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : consultation d’information env. 185 €, deux séances en quelques jours consultation d’information comprise env. 4 285 €, chaque séance supplémentaire env. 2 050 €. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Nous décidons ensemble si l’aphérèse H.E.L.P. vous convient,</b> après une consultation médicale et au regard de vos valeurs. Téléphone <a href="tel:+4971140795002">0711 40 79 50 02</a></p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une consultation d’information</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="./">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

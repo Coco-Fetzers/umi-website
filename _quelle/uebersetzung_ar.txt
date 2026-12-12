@@ -1,0 +1,2413 @@
+# Arabische Übersetzung der Website UMI Stuttgart (Stand 12.12.2026)
+#
+# Aufbau: je Textbaustein "DE:" (deutscher Text wie auf der Seite) und darunter "AR:".
+# "AR: =" heißt: bleibt gleich. {€} = Betrag aus config.py, wird automatisch eingesetzt.
+# Fehlende Bausteine: python3 _quelle/build.py --fehlend ar
+# HWG: nur freigegebene deutsche Aussagen übersetzen, nichts hinzufügen oder zuspitzen.
+# Vor dem Livegang von einer Muttersprachlerin / einem Muttersprachler gegenlesen lassen.
+
+DE: Termin buchen
+AR: حجز موعد
+
+DE: Anrufen
+AR: اتصال
+
+DE: Telefon
+AR: الهاتف
+
+DE: E-Mail
+AR: البريد الإلكتروني
+
+DE: Home
+AR: =
+
+DE: Brotkrumen
+AR: مسار التنقل
+
+DE: UMI Medizin
+AR: UMI الطب
+
+DE: UMI Longevity
+AR: =
+
+DE: Kosten
+AR: التكاليف
+
+DE: Kosten und Erstattung
+AR: التكاليف والتعويض (بالألمانية)
+
+DE: Mehr zu Kosten und Erstattung
+AR: المزيد عن التكاليف والتعويض (بالألمانية)
+
+DE: Fragen und Antworten
+AR: أسئلة وأجوبة
+
+DE: Pakete
+AR: الباقات
+
+DE: Labor
+AR: التحاليل المخبرية
+
+DE: Plan
+AR: الخطة
+
+DE: Plus
+AR: =
+
+DE: Vital
+AR: =
+
+DE: Kompass
+AR: =
+
+DE: Kompass Plus
+AR: =
+
+DE: Gespräch
+AR: الاستشارة
+
+DE: Diagnostik
+AR: التشخيص
+
+DE: Begleitung
+AR: المتابعة
+
+DE: Auswertung
+AR: التقييم
+
+DE: Behandlung
+AR: العلاج
+
+DE: Messen
+AR: القياس
+
+DE: Check-in
+AR: متابعة
+
+DE: Mehr erfahren →
+AR: لمعرفة المزيد (بالألمانية) ←
+
+DE: Vereinfachte Darstellung
+AR: رسم مبسّط
+
+DE: verfügbar ab Anfang 2027
+AR: متاح ابتداءً من مطلع 2027
+
+DE: Verfügbar ab Anfang 2027
+AR: متاح ابتداءً من مطلع 2027
+
+DE: ab Anfang 2027
+AR: ابتداءً من مطلع 2027
+
+DE: ja
+AR: نعم
+
+DE: nein
+AR: لا
+
+DE: + zusätzlich
+AR: + إضافةً إلى ذلك
+
+DE: Cookies und Statistik
+AR: ملفات تعريف الارتباط والإحصاءات
+
+DE: Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der
+AR: نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في
+
+DE: Datenschutzerklärung
+AR: سياسة الخصوصية
+
+DE: Alle akzeptieren
+AR: قبول الكل
+
+DE: Nur notwendige
+AR: الضرورية فقط
+
+DE: Einstellungen
+AR: الإعدادات
+
+DE: Notwendig:
+AR: ضرورية:
+
+DE: speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.
+AR: تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.
+
+DE: Statistik
+AR: الإحصاءات
+
+DE: (Google Analytics)
+AR: =
+
+DE: Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.
+AR: تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.
+
+DE: Marketing
+AR: التسويق
+
+DE: (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)
+AR: (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)
+
+DE: Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.
+AR: تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.
+
+DE: Auswahl speichern
+AR: حفظ الاختيار
+
+DE: Namrata Kafle
+AR: =
+
+DE: Aurelia Bürgler
+AR: =
+
+DE: Michaela Gusic
+AR: =
+
+DE: Evelyn Gentsch
+AR: =
+
+DE: Namrata Kafle, Ärztliche Leitung, Innere Medizin
+AR: Namrata Kafle، المديرة الطبية، الطب الباطني
+
+DE: Ärztliche Leitung, Innere Medizin
+AR: المديرة الطبية، الطب الباطني
+
+DE: Aurelia Bürgler, Heilpraktikerin
+AR: Aurelia Bürgler، Heilpraktikerin (ممارِسة صحية غير طبيبة، مرخّصة من الدولة)
+
+DE: Heilpraktikerin
+AR: Heilpraktikerin (ممارِسة صحية غير طبيبة، مرخّصة من الدولة)
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum
+AR: Michaela Gusic، رئيسة مركز INUSpherese®
+
+DE: Leitung INUSpherese-Zentrum
+AR: رئيسة مركز INUSpherese®
+
+DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
+AR: Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)
+
+DE: Examinierte Kinderkrankenschwester, Phytopraktikerin
+AR: ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)
+
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin
+AR: Namrata Kafle، المديرة الطبية، طبيبة الطب الباطني
+
+DE: Ärztliche Leitung, Ärztin für Innere Medizin
+AR: المديرة الطبية، طبيبة الطب الباطني
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+AR: Michaela Gusic، رئيسة مركز INUSpherese®، ممرضة أمراض الكلى
+
+DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+AR: رئيسة مركز INUSpherese®، ممرضة أمراض الكلى
+
+DE: Wer Sie betreut
+AR: من يعتني بكم
+
+DE: Wer dich betreut
+AR: من يعتني بكم
+
+DE: Das ganze Team kennenlernen
+AR: تعرّفوا على الفريق كاملًا (بالألمانية)
+
+DE: Alle im Team kennenlernen
+AR: تعرّفوا على الفريق كاملًا (بالألمانية)
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+AR: تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
+AR: تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. لا تعوّض شركات التأمين الصحي الخاص عادةً خدمات الوقاية.
+
+DE: Unsere Pakete sind Vorschläge.
+AR: باقاتنا مجرد اقتراحات.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.
+AR: تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder du es wünschst. Den Umfang besprechen wir vorab mit dir.
+AR: تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+AR: جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
+AR: جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
+
+DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
+AR: نحو 500 قيمة مخبرية متاحة. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا.
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.
+AR: نحو 500 قيمة مخبرية متاحة، وقيم أخرى عند الطلب في الاستشارة.
+
+DE: Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+AR: هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من {€} وهي صالحة لجميع الخدمات.
+
+DE: Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+AR: هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من {€} وهي صالحة لجميع الخدمات.
+
+DE: Zu den Gutscheinen
+AR: إلى قسائم الهدايا
+
+DE: ca. {€}
+AR: نحو {€}
+
+DE: ab ca. {€}
+AR: ابتداءً من نحو {€}
+
+DE: ca. {€} je Infusion
+AR: نحو {€} لكل تسريب وريدي
+
+DE: Preis: ca. {€}
+AR: السعر: نحو {€}
+
+DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
+AR: · وفق GOÄ، تقدير التكاليف عند الطلب
+
+DE: Zahlen in der Tabelle: Anzahl im Paket.
+AR: الأرقام في الجدول: العدد المشمول في الباقة.
+
+DE: Im Paket enthalten
+AR: مشمول في الباقة
+
+DE: Alle Laborwerte im Detail
+AR: جميع القيم المخبرية بالتفصيل
+
+DE: Und danach
+AR: وبعد ذلك
+
+DE: Der nächste Schritt
+AR: الخطوة التالية
+
+DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
+AR: معهد الطب البيئي في شتوتغارت · عيادة خاصة ومركز INUSpherese® في فايهنغن
+
+DE: Medizin, die nach Ursachen sucht.
+AR: طبّ يبحث عن الأسباب.
+
+DE: Prävention für langfristige Gesundheit.
+AR: وقاية من أجل صحة طويلة الأمد.
+
+DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+AR: يجمع UMI Stuttgart بين التشخيص الشامل وإجراءات نادرًا ما تتوفر في مكان آخر في المنطقة. للأشخاص الذين يعانون من شكاوى مستمرة، ولكل من يريد أن يبقى بصحة جيدة. نجمع بين تشخيص الطب التقليدي والطب البيئي والفصادة والعلاج الطبيعي.
+
+DE: Team kennenlernen
+AR: تعرّفوا على الفريق (بالألمانية)
+
+DE: Ich habe Beschwerden
+AR: أعاني من شكاوى صحية
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
+AR: فحص شامل عندما تكون نتائجكم طبيعية ومع ذلك لا تشعرون بأنكم بخير. مع الفصادة والعلاج بالحرارة والعلاج الطبيعي.
+
+DE: Ursachen finden →
+AR: العثور على الأسباب (بالألمانية) ←
+
+DE: Ich will gesund bleiben
+AR: أريد أن أبقى بصحة جيدة
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.
+AR: القياس والفهم ثم التصرف بشكل هادف. بإشراف طبي، ودون وعود، ومع خطة تناسب حياتكم اليومية.
+
+DE: Wissen, wo du stehst →
+AR: اعرفوا أين تقفون ←
+
+DE: Wertgutscheine ab {€}
+AR: قسائم هدايا ابتداءً من {€}
+
+DE: Schenken Sie Zeit für Gesundheit.
+AR: أهدوا وقتًا للصحة.
+
+DE: Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.
+AR: صالحة لجميع الخدمات لمدة ثلاث سنوات. بصيغة PDF عبر البريد الإلكتروني.
+
+DE: Gutschein wählen
+AR: اختيار قسيمة
+
+DE: Immer müde, aber die Werte sind normal?
+AR: متعبون دائمًا، لكن النتائج طبيعية؟
+
+DE: Der Energie-Kompass schaut genauer hin.
+AR: يلقي Energie-Kompass نظرة أدق.
+
+DE: Zum Energie-Kompass
+AR: إلى Energie-Kompass (بالألمانية)
+
+DE: Umweltmedizin
+AR: الطب البيئي
+
+DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nicht in unseren Körper: Sie stehen im Verdacht, viele moderne Zivilisationskrankheiten wie beispielsweise viele neurodegenerative Erkrankungen zu begünstigen.
+AR: السموم البيئية مثل الجسيمات البلاستيكية الدقيقة وPFAS والمبيدات والمعادن الثقيلة لا مكان لها في أجسامنا: إذ يُشتبه في أنها تساهم في كثير من أمراض الحضارة الحديثة، مثل كثير من الأمراض التنكسية العصبية.
+
+DE: Was die Studien zeigen
+AR: ما تُظهره الدراسات (بالألمانية)
+
+DE: Mehr zur Umweltmedizin
+AR: المزيد عن الطب البيئي (بالألمانية)
+
+DE: Apherese in Stuttgart
+AR: الفصادة في شتوتغارت
+
+DE: INUSpherese und H.E.L.P.-Apherese
+AR: INUSpherese® وفصادة H.E.L.P.
+
+DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
+AR: في الفصادة تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpherese® في منطقة شتوتغارت.
+
+DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
+AR: يعتني بكم فريق ذو خبرة طويلة في غسيل الكلى. وإن رغبتم، يُظهر تحليل الإيلوات ما أمكن ترشيحه من البلازما لديكم.
+
+DE: Mehr zur Apherese
+AR: المزيد عن الفصادة
+
+DE: Was kostet das?
+AR: كم يكلّف ذلك؟
+
+DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
+AR: دورة INUSpherese®: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم. ما يبقى في المرشّح يمكن عند الطلب فحصه في المختبر بوصفه إيلوات.
+
+DE: Sie
+AR: أنتم
+
+DE: liegen bequem
+AR: مستلقون براحة
+
+DE: Trennung
+AR: الفصل
+
+DE: Plasma und Blutzellen
+AR: البلازما وخلايا الدم
+
+DE: Filter
+AR: المرشّح
+
+DE: INUSpherese® TKM58
+AR: =
+
+DE: Eluat
+AR: الإيلوات
+
+DE: auf Wunsch
+AR: عند الطلب
+
+DE: Analyse im Labor
+AR: تحليل في المختبر
+
+DE: mit Begleitinfusion
+AR: مع تسريب وريدي مرافق
+
+DE: Blut
+AR: الدم
+
+DE: Plasma
+AR: البلازما
+
+DE: Blutzellen
+AR: خلايا الدم
+
+DE: gereinigtes Plasma
+AR: البلازما المنقّاة
+
+DE: zurück in den Körper
+AR: العودة إلى الجسم
+
+DE: So arbeiten wir
+AR: كيف نعمل
+
+DE: Zuhören, genau hinschauen, gemeinsam planen
+AR: الإصغاء، والنظر بدقة، والتخطيط معًا
+
+DE: Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.
+AR: بتفصيل، ومع وقت لقصتكم وأسئلتكم.
+
+DE: Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.
+AR: نحو 500 قيمة مخبرية، وفحص وقياسات تتجاوز الفحص الروتيني.
+
+DE: Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.
+AR: خطة مكتوبة، مع تقدير للتكاليف إن رغبتم. وتتخذون قراركم بهدوء.
+
+DE: Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.
+AR: العلاج والمتابعة والمواعيد اللاحقة، مع جهات تواصل ثابتة.
+
+DE: Unser Team
+AR: فريقنا
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
+AR: طبيبة وHeilpraktikerin وممرضات مُجازات ذوات خبرة في الفصادة
+
+DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
+AR: لافتة Umweltmedizinisches Institut Stuttgart عند الاستقبال
+
+DE: Behandlungsraum für Apherese
+AR: غرفة علاج الفصادة
+
+DE: Heller Flur mit Bildern
+AR: ممر مضيء مع لوحات
+
+DE: Unsere Räume ansehen
+AR: شاهدوا مرافقنا (بالألمانية)
+
+DE: Ihr Besuch bei uns
+AR: زيارتكم
+
+DE: Mitten in Stuttgart-Vaihingen
+AR: في قلب شتوتغارت-فايهنغن
+
+DE: Schulze-Delitzsch-Str. 38
+AR: =
+
+DE: 70565 Stuttgart
+AR: 70565 Stuttgart، ألمانيا
+
+DE: Montag bis Freitag, 8:30 bis 16:30 Uhr
+AR: من الاثنين إلى الجمعة، 8:30 – 16:30
+
+DE: info@umi-stuttgart.de
+AR: =
+
+DE: Anfahrt und Ablauf
+AR: الوصول وسير الزيارة
+
+DE: Sprechzimmer der Praxis
+AR: غرفة الاستشارة في العيادة
+
+DE: Wir sind eine Privatpraxis
+AR: نحن عيادة خاصة
+
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
+AR: نعالج المؤمَّن عليهم تأمينًا خاصًا والمستحقين للـ Beihilfe والمرضى الذين يدفعون بأنفسهم. يسعدنا إطلاعكم مسبقًا على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب.
+
+DE: › Gutscheine
+AR: › قسائم الهدايا
+
+DE: Wertgutscheine von UMI Stuttgart
+AR: قسائم هدايا من UMI Stuttgart
+
+DE: Schenken Sie
+AR: أهدوا
+
+DE: Zeit für Gesundheit.
+AR: وقتًا للصحة.
+
+DE: Wertgutscheine zu 150, 300 und {€} oder als Wunschbetrag ab {€}, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.
+AR: قسائم هدايا بقيمة 150 € و300 € و{€} أو بمبلغ من اختياركم ابتداءً من {€}، صالحة لجميع خدمات UMI Stuttgart لمدة ثلاث سنوات. اشتروا عبر الإنترنت وادفعوا بأمان واستلموها بصيغة PDF عبر البريد الإلكتروني للطباعة أو الإرسال. القسيمة نفسها باللغة الألمانية.
+
+DE: Gutschein auswählen
+AR: اختيار قسيمة
+
+DE: So kaufen Sie
+AR: طريقة الشراء
+
+DE: Wertgutscheine
+AR: قسائم الهدايا
+
+DE: Drei feste Werte und ein Wunschbetrag
+AR: ثلاثة مبالغ ثابتة ومبلغ من اختياركم
+
+DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
+AR: المبلغ ثابت؛ ويختار متلقّي القسيمة الخدمة لاحقًا مع طبيبتنا. اختاروا ببساطة التصميم الذي يعجبكم أكثر.
+
+DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
+AR: عرض قسيمة «Kleine Gesundheitspause» {€} بحجم كبير
+
+DE: Ansehen
+AR: عرض
+
+DE: Kleine Gesundheitspause
+AR: =
+
+DE: Eine Pause nur für dich und deine Gesundheit.
+AR: استراحة لكم ولصحتكم وحدكم.
+
+DE: {€} kaufen
+AR: شراء {€}
+
+DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
+AR: عرض قسيمة «Zeit für deine Gesundheit» {€} بحجم كبير
+
+DE: Zeit für deine Gesundheit
+AR: =
+
+DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+AR: وقت للنظر إلى صحتكم بهدوء.
+
+DE: Gutschein Gesundheit im Blick {€} groß ansehen
+AR: عرض قسيمة «Gesundheit im Blick» {€} بحجم كبير
+
+DE: Gesundheit im Blick
+AR: =
+
+DE: Wissen, wo du stehst, und was du selbst tun kannst.
+AR: أن تعرفوا أين تقفون وما الذي يمكنكم فعله بأنفسكم.
+
+DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
+AR: عرض قسيمة «Gesundheit nach Wunsch» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
+
+DE: Gesundheit nach Wunsch
+AR: =
+
+DE: Ein Wert ganz nach deinem Wunsch.
+AR: مبلغ من اختياركم بالكامل.
+
+DE: Wunschbetrag
+AR: مبلغ من اختياركم
+
+DE: ab {€}
+AR: ابتداءً من {€}
+
+DE: Betrag wählen
+AR: اختيار المبلغ
+
+DE: Gutschein Insight {€} groß ansehen
+AR: عرض قسيمة «Insight» {€} بحجم كبير
+
+DE: Insight
+AR: =
+
+DE: Ein Geschenk an dein zukünftiges Ich.
+AR: هدية لأنفسكم في المستقبل.
+
+DE: Gutschein Atempause {€} groß ansehen
+AR: عرض قسيمة «Atempause» {€} بحجم كبير
+
+DE: Atempause
+AR: =
+
+DE: Gutschein Fokus {€} groß ansehen
+AR: عرض قسيمة «Fokus» {€} بحجم كبير
+
+DE: Fokus
+AR: =
+
+DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
+AR: عرض قسيمة «Aufbruch» بمبلغ من اختياركم ابتداءً من {€} بحجم كبير
+
+DE: Aufbruch
+AR: =
+
+DE: Gutschein ansehen
+AR: عرض القسيمة
+
+DE: Gutschein
+AR: قسيمة
+
+DE: Schließen
+AR: إغلاق
+
+DE: Vorderseite
+AR: الوجه الأمامي
+
+DE: Vorderseite des Gutscheins
+AR: الوجه الأمامي للقسيمة
+
+DE: Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein
+AR: الوجه الخلفي: ندوّن لكم الاسم ورسالتكم ورقم القسيمة
+
+DE: Rückseite des Gutscheins
+AR: الوجه الخلفي للقسيمة
+
+DE: Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab {€}. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.
+AR: مع المبلغ الذي تختارونه، تحددون المبلغ بأنفسكم في الخطوة التالية ابتداءً من {€}. ثم يظهر تلقائيًا على قسيمتكم القابلة للطباعة. الأمثلة على البطاقة للاسترشاد فقط ولا تمنح حقًا في خدمة معيّنة.
+
+DE: Was man damit buchen kann
+AR: فيمَ يمكن استخدامها
+
+DE: Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:
+AR: كل ما نقدّمه. بعض الأمثلة على ما يمكن أن تغطيه المبالغ:
+
+DE: Wert
+AR: القيمة
+
+DE: zum Beispiel
+AR: على سبيل المثال
+
+DE: eine Infusion aus dem
+AR: تسريب وريدي من
+
+DE: Infusionsmenü
+AR: قائمة التسريبات الوريدية (بالألمانية)
+
+DE: oder ein Vorgespräch
+AR: أو استشارة تمهيدية
+
+DE: mehrere
+AR: عدة
+
+DE: Infusionen
+AR: تسريبات وريدية (بالألمانية)
+
+DE: oder einen kleinen
+AR: أو
+
+DE: Gesundheitscheck
+AR: فحص صحي صغير
+
+DE: einen
+AR: 
+
+DE: , eine
+AR: ، أو
+
+DE: NAD+-Infusion
+AR: تسريب NAD+ (بالألمانية)
+
+DE: oder eine Sitzung
+AR: أو جلسة
+
+DE: Ganzkörperhyperthermie
+AR: فرط الحرارة لكامل الجسم (بالألمانية)
+
+DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
+AR: أي مبلغ ابتداءً من {€}، مثلًا كلفتة صغيرة أو كمساهمة أو لبرامج أكبر مثل
+
+DE: NAD+-Kur
+AR: كورس NAD+ (بالألمانية)
+
+DE: oder die
+AR: أو
+
+DE: Apherese
+AR: الفصادة
+
+DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
+AR: نناقش الخدمة المناسبة بهدوء في الاستشارة الطبية.
+
+DE: Online
+AR: عبر الإنترنت
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
+AR: اختاروا التصميم والمبلغ، وانقروا على «شراء» وادفعوا عبر صفحة الدفع الآمنة لدى Stripe. هناك يمكنكم أيضًا إدخال اسم متلقّي القسيمة ورسالة شخصية. نُعدّ القسيمة برقم ونرسلها إليكم بصيغة PDF عبر البريد الإلكتروني خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي.
+
+DE: In der Praxis
+AR: في العيادة
+
+DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
+AR: اختاروا المبلغ والتصميم عند الاستقبال وادفعوا هناك، من الاثنين إلى الجمعة 8:30 – 16:30. نرسل إليكم ملف PDF عبر البريد الإلكتروني.
+
+DE: Am Telefon
+AR: بالهاتف
+
+DE: Rufen Sie uns an unter
+AR: اتصلوا بنا على
+
+DE: . Wir schicken Ihnen den Gutschein als PDF per E-Mail.
+AR: . نرسل إليكم القسيمة بصيغة PDF عبر البريد الإلكتروني.
+
+DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere
+AR: لكل قسيمة رقم وقيمة وتاريخ إصدار. تسري
+
+DE: Gutscheinbedingungen
+AR: شروط القسائم لدينا (بالألمانية)
+
+DE: Drei Jahre gültig
+AR: صالحة لثلاث سنوات
+
+DE: Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.
+AR: حتى 31 ديسمبر من السنة الثالثة بعد الشراء. وقت كافٍ لإيجاد موعد.
+
+DE: Für alle Leistungen
+AR: لجميع الخدمات
+
+DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
+AR: UMI الطب وUMI Longevity. ويبقى الرصيد المتبقي محفوظًا.
+
+DE: Ärztlich begleitet
+AR: بإشراف طبي
+
+DE: Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.
+AR: يبدأ كل علاج باستشارة. وإن لم يكن شيء مناسبًا لكم، فلن نقوم به.
+
+DE: Sie haben einen Gutschein bekommen?
+AR: هل تلقيتم قسيمة؟
+
+DE: So lösen Sie ihn ein.
+AR: إليكم طريقة استخدامها.
+
+DE: Gutschein einlösen
+AR: استخدام قسيمة (بالألمانية)
+
+DE: Wofür kann man den Gutschein einlösen?
+AR: فيمَ يمكن استخدام القسيمة؟
+
+DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
+AR: لجميع خدمات UMI Stuttgart، في UMI الطب وUMI Longevity على حدّ سواء. نناقش الخدمة المناسبة مع متلقّي القسيمة بهدوء في الاستشارة الطبية.
+
+DE: Wie lange gilt der Gutschein?
+AR: ما مدة صلاحية القسيمة؟
+
+DE: Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.
+AR: حتى 31 ديسمبر من السنة الثالثة بعد الشراء. فالقسيمة المشتراة في 2026 صالحة حتى 31 ديسمبر 2029.
+
+DE: Wie bekomme ich den Gutschein?
+AR: كيف أحصل على القسيمة؟
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
+AR: دائمًا بصيغة PDF عبر البريد الإلكتروني، سواء اشتريتم عبر الإنترنت أو في العيادة أو بالهاتف. بعد الشراء عبر الإنترنت نُعدّ قسيمتكم برقم، وإن رغبتم مع اسم المتلقّي ورسالتكم، ونرسلها خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي. يمكنكم طباعتها أو إرسالها مباشرة.
+
+DE: Wie kann ich bezahlen?
+AR: كيف يمكنني الدفع؟
+
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+AR: عبر الإنترنت من خلال مزوّد الدفع Stripe، مثلًا ببطاقة الائتمان أو PayPal أو Apple Pay أو Google Pay. يصل تأكيد الدفع فورًا عبر البريد الإلكتروني، والقسيمة بصيغة PDF بعد ذلك بقليل.
+
+DE: Kann ich einen online gekauften Gutschein widerrufen?
+AR: هل يمكنني العدول عن قسيمة اشتريتها عبر الإنترنت؟
+
+DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über
+AR: نعم، خلال 14 يومًا من الشراء ودون ذكر أسباب. الطريقة الأسهل عبر
+
+DE: Vertrag widerrufen
+AR: إلغاء عقد (بالألمانية)
+
+DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
+AR: ، وستتلقون تأكيدًا بالاستلام. نعيد المبلغ بوسيلة الدفع نفسها.
+
+DE: Was passiert, wenn eine Behandlung mehr oder weniger kostet?
+AR: ماذا يحدث إذا كلّف العلاج أكثر أو أقل؟
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.
+AR: تُخصم القسيمة من الفاتورة. يبقى المبلغ المتبقي رصيدًا محفوظًا، ويُدفع المبلغ الإضافي كالمعتاد.
+
+DE: Kann ich den Betrag selbst wählen?
+AR: هل يمكنني اختيار المبلغ بنفسي؟
+
+DE: Ja, beim Wunschbetrag, ab {€}. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.
+AR: نعم، بالمبلغ الذي تختارونه ابتداءً من {€}. تختارون المبلغ بعد النقر على «اختيار المبلغ»، ثم يظهر تلقائيًا على قسيمتكم.
+
+DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
+AR: هل توجد خصومات أو قسائم لعلاج معيّن؟
+
+DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
+AR: لا. بصفتنا عيادة طبية نقدّم قسائم هدايا بقيمتها الكاملة فقط. أما العلاج المناسب فلا يمكن تحديده إلا في الاستشارة الطبية.
+
+DE: Kann ich den Gutschein weiterschenken?
+AR: هل يمكنني إعطاء القسيمة لشخص آخر؟
+
+DE: Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.
+AR: نعم، القسيمة قابلة للنقل. وفي حال فقدانها نستبدلها عند تقديم إثبات الشراء مع رقم القسيمة.
+
+DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
+AR: هل يعوّض التأمين الصحي الخدمات المدفوعة بالقسيمة؟
+
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
+AR: يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe. عادةً لا تُعوَّض خدمات الوقاية.
+
+DE: › Termin und Kontakt
+AR: › المواعيد والتواصل
+
+DE: Termin und Kontakt
+AR: المواعيد والتواصل
+
+DE: Termin vereinbaren
+AR: حجز موعد
+
+DE: Am schnellsten online über Doctolib. Sie erreichen uns auch telefonisch oder per E-Mail, wir melden uns schnellstmöglich zurück.
+AR: الأسرع عبر الإنترنت من خلال Doctolib. يمكنكم أيضًا التواصل معنا بالهاتف أو بالبريد الإلكتروني، وسنردّ عليكم في أقرب وقت.
+
+DE: Online buchen bei Doctolib
+AR: الحجز عبر الإنترنت مع Doctolib
+
+DE: Anrufen: 0711 40 79 50 02
+AR: اتصال: ‎+49 711 40795002
+
+DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
+AR: يمكن حجز الاستشارات الأولى واستشارات طول العمر والاستشارات التمهيدية ومواعيد المتابعة على مدار الساعة عبر Doctolib (موقع بالألمانية). وكذلك للأقارب.
+
+DE: Zu Doctolib
+AR: إلى Doctolib
+
+DE: Fax 0711 40 18 92 96
+AR: فاكس ‎+49 711 40189296
+
+DE: Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+AR: يُرجى عدم إرسال التقارير الطبية إلينا عبر بريد إلكتروني غير مشفّر. أحضروها معكم إلى الموعد.
+
+DE: Noch unsicher, was passt?
+AR: لستم متأكدين بعد مما يناسبكم؟
+
+DE: Im
+AR: في
+
+DE: Vorgespräch
+AR: استشارة تمهيدية
+
+DE: klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.
+AR: نوضّح ما إذا كنا نستطيع مساعدتكم وكيف. وللمرضى المقيمين خارج ولاية بادن-فورتمبيرغ تتوفر أيضًا عبر الهاتف أو الفيديو.
+
+DE: Für Angehörige bieten wir ein eigenes
+AR: للأقارب نقدّم
+
+DE: Angehörigengespräch
+AR: استشارة خاصة بالأقارب
+
+DE: an.
+AR: .
+
+DE: Adresse
+AR: العنوان
+
+DE: UMI Stuttgart – Umweltmedizinisches Institut
+AR: UMI Stuttgart – معهد الطب البيئي
+
+DE: Anfahrt, Parken und Ablauf
+AR: الوصول ومواقف السيارات وسير الزيارة
+
+DE: › Ihr Besuch bei uns
+AR: › زيارتكم
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.
+AR: تجدوننا في شتوتغارت-فايهنغن، Schulze-Delitzsch-Str. 38. يأتي إلينا المرضى من كل منطقة شتوتغارت ومن أماكن أبعد.
+
+DE: Heller Flur mit Bildern in der Praxis
+AR: ممر مضيء مع لوحات في العيادة
+
+DE: In Google Maps öffnen
+AR: فتح في خرائط Google
+
+DE: Mit Bus und Bahn
+AR: بالمواصلات العامة
+
+DE: Angaben zu Haltestelle und Fußweg folgen.
+AR: ستُضاف تفاصيل أقرب محطة وطريق المشي لاحقًا.
+
+DE: Mit dem Auto
+AR: بالسيارة
+
+DE: Angaben zum Parken folgen.
+AR: ستُضاف تفاصيل مواقف السيارات لاحقًا.
+
+DE: Heller Flur mit Bildern und Sesseln
+AR: ممر مضيء مع لوحات ومقاعد
+
+DE: So läuft Ihr erster Termin
+AR: موعدكم الأول
+
+DE: Ankommen
+AR: الوصول
+
+DE: Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.
+AR: عند الاستقبال نسجّل بياناتكم. يُرجى الحضور قبل الموعد بنحو 10 دقائق.
+
+DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
+AR: أخذ تاريخ مرضي مفصّل وفحص لدى طبيبتنا.
+
+DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
+AR: سحب دم وقياسات، وغالبًا في اليوم نفسه بحسب سبب الزيارة.
+
+DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
+AR: تتلقون اقتراحًا، مع تقدير للتكاليف إن رغبتم، وتتخذون قراركم بهدوء.
+
+DE: Am Behandlungstag
+AR: يوم العلاج
+
+DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
+AR: خصّصوا وقتًا كافيًا للفصادة وفرط الحرارة لكامل الجسم والتسريبات الوريدية. تستغرق الفصادة نحو ساعتين إلى ثلاث ساعات، وفرط الحرارة لكامل الجسم مع مرحلة الراحة نحو ساعتين. اشربوا ما يكفي مسبقًا وتناولوا طعامًا خفيفًا.
+
+DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
+AR: إذا كنتم قادمين من مكان بعيد، يسعدنا اقتراح أماكن إقامة قريبة.
+
+DE: Kann ich eine Begleitperson mitbringen?
+AR: هل يمكنني اصطحاب مرافق؟
+
+DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
+AR: نعم، بالتأكيد. في العلاجات الأطول مثل الفصادة يُستحسن أن يرافقكم أحد إلى المنزل.
+
+DE: Darf ich nach der Behandlung selbst Auto fahren?
+AR: هل يمكنني القيادة بنفسي بعد العلاج؟
+
+DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
+AR: بعد الفصادة وفرط الحرارة لكامل الجسم ننصحكم بعدم القيادة بأنفسكم. نناقش ذلك معكم مسبقًا.
+
+DE: Was soll ich zum ersten Termin mitbringen?
+AR: ماذا أحضر معي إلى موعدي الأول؟
+
+DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrungsergänzungen und, falls vorhanden, Ihren Gutschein.
+AR: النتائج السابقة والتقارير الطبية ونتائج التحاليل وقائمة بأدويتكم ومكمّلاتكم الغذائية، وقسيمتكم إن وُجدت.
+
+DE: Ist die Praxis barrierefrei?
+AR: هل العيادة خالية من العوائق؟
+
+DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
+AR: اتصلوا بنا باختصار، وسنناقش معًا أفضل طريقة لتحضير زيارتكم.
+
+DE: › Impressum
+AR: › البيانات القانونية
+
+DE: Impressum
+AR: البيانات القانونية (Impressum)
+
+DE: Angaben gemäß § 5 DDG
+AR: معلومات وفق المادة 5 من قانون الخدمات الرقمية الألماني (DDG). هذه ترجمة على سبيل المجاملة، والنسخة الألمانية وحدها هي الملزمة قانونيًا.
+
+DE: UMI Stuttgart GmbH
+AR: =
+
+DE: Umweltmedizinisches Institut Stuttgart
+AR: Umweltmedizinisches Institut Stuttgart (معهد الطب البيئي في شتوتغارت)
+
+DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
+AR: السجل التجاري: HRB 788067، محكمة شتوتغارت الابتدائية (Amtsgericht Stuttgart)
+
+DE: Umsatzsteuer-Identifikationsnummer: DE359171405
+AR: رقم التعريف الضريبي لضريبة القيمة المضافة: DE359171405
+
+DE: Vertreten durch die Geschäftsführung: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+AR: يمثّلها المديرون: Andreas Braig وBettina Fetzer وDirk Fetzer
+
+DE: Kontakt
+AR: التواصل
+
+DE: Telefon:
+AR: الهاتف:
+
+DE: Fax: 0711 40 18 92 96
+AR: فاكس: ‎+49 711 40189296
+
+DE: E-Mail:
+AR: البريد الإلكتروني:
+
+DE: Ärztliche Leitung
+AR: الإدارة الطبية
+
+DE: Namrata Kafle, Ärztin
+AR: Namrata Kafle، طبيبة
+
+DE: Berufsrechtliche Angaben
+AR: الأنظمة المهنية
+
+DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
+AR: اللقب المهني القانوني: Ärztin/Arzt (طبيب/طبيبة)، ممنوح في جمهورية ألمانيا الاتحادية.
+
+DE: Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597 Stuttgart,
+AR: الهيئة المختصة: Landesärztekammer Baden-Württemberg (نقابة الأطباء في الولاية)، Jahnstraße 40، 70597 Stuttgart،
+
+DE: www.aerztekammer-bw.de
+AR: =
+
+DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
+AR: تسري مدوّنة السلوك المهني لنقابة Landesärztekammer Baden-Württemberg وقانون نقابات المهن الصحية في بادن-فورتمبيرغ (Heilberufe-Kammergesetz) وجدول الأجور الطبية الألماني (GOÄ). النصوص متاحة على موقع النقابة.
+
+DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
+AR: Heilpraktikerin: Aurelia Bürgler. اللقب المهني Heilpraktikerin، بترخيص وفق قانون Heilpraktiker الألماني (Heilpraktikergesetz). المحاسبة وفق جدول أجور Heilpraktiker (GebüH).
+
+DE: Berufshaftpflichtversicherung
+AR: تأمين المسؤولية المهنية
+
+DE: Allianz, Reutlingen. Räumlicher Geltungsbereich: Deutschland.
+AR: Allianz، Reutlingen. النطاق الجغرافي: ألمانيا.
+
+DE: Verantwortlich für den Inhalt
+AR: المسؤول عن المحتوى
+
+DE: Andreas Braig, UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart
+AR: =
+
+DE: Verbraucherstreitbeilegung
+AR: تسوية نزاعات المستهلكين
+
+DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+AR: لسنا مستعدين ولا ملزمين بالمشاركة في إجراءات تسوية النزاعات أمام هيئة تحكيم المستهلكين.
+
+DE: Haftung für Inhalte und Links
+AR: المسؤولية عن المحتوى والروابط
+
+DE: Wir erstellen die Inhalte dieser Website mit Sorgfalt. Sie ersetzen keine ärztliche Beratung. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.
+AR: نُعدّ محتوى هذا الموقع بعناية، وهو لا يغني عن الاستشارة الطبية. يتحمّل مشغّلو المواقع الخارجية التي نربط إليها المسؤولية عن محتواها. وإذا علمنا بأي مخالفة، نزيل هذه الروابط فورًا.
+
+DE: Urheberrecht
+AR: حقوق النشر
+
+DE: Texte, Bilder und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer Zustimmung.
+AR: النصوص والصور والتصميم في هذا الموقع محمية بحقوق النشر. أي استخدام يتجاوز حدود قانون حقوق النشر يتطلب موافقتنا.
+
+DE: › Datenschutz
+AR: › الخصوصية
+
+DE: Datenschutz
+AR: سياسة الخصوصية
+
+DE: Stand: Dezember 2026
+AR: الإصدار: ديسمبر 2026. هذه ترجمة على سبيل المجاملة، والنسخة الألمانية وحدها هي الملزمة قانونيًا.
+
+DE: 1. Verantwortlich
+AR: 1. الجهة المسؤولة
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+AR: UMI Stuttgart GmbH، Schulze-Delitzsch-Str. 38، 70565 Stuttgart، ألمانيا، الهاتف
+
+DE: , E-Mail
+AR: ، البريد الإلكتروني
+
+DE: 2. Aufruf der Website
+AR: 2. زيارة الموقع
+
+DE: Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.
+AR: عند زيارة الموقع يحفظ مزوّد الاستضافة لدينا (Host Europe GmbH) بيانات ضرورية تقنيًا في سجلات الخادم: عنوان IP والتاريخ والوقت والصفحة التي زرتموها والمتصفح ونظام التشغيل. يخدم ذلك التشغيل الآمن للموقع (المادة 6، الفقرة 1، البند f من اللائحة العامة لحماية البيانات GDPR). تُحذف السجلات بعد مدة قصيرة. لدينا عقد معالجة بيانات مع المزوّد.
+
+DE: 3. Cookies, Statistik und Anzeigenmessung
+AR: 3. ملفات تعريف الارتباط والإحصاءات وقياس الإعلانات
+
+DE: 3.1 Ihre Einwilligung
+AR: 3.1 موافقتكم
+
+DE: Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.
+AR: لا نستخدم خدمات الإحصاء والتسويق إلا إذا منحتم موافقتكم عبر إشعار «ملفات تعريف الارتباط والإحصاءات» (المادة 25، الفقرة 1 من TDDDG، المادة 6، الفقرة 1، البند a من GDPR). بدون موافقة لا يحمّل الموقع أي محتوى من Google. تُحمَّل الخطوط من خادمنا الخاص.
+
+DE: Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.
+AR: نحفظ اختياركم في التخزين المحلي لمتصفحكم (الاختيار وإصدار الإشعار والتاريخ). هذا ضروري تقنيًا لكي نحترم قراركم (المادة 25، الفقرة 2، رقم 2 من TDDDG). بعد 12 شهرًا، أو إذا تغيّرت الأغراض أو الخدمات المستخدمة، نسألكم مجددًا. يمكنكم تغيير موافقتكم أو سحبها في أي وقت بأثر مستقبلي عبر رابط «إعدادات ملفات تعريف الارتباط» أسفل الصفحة. عند السحب نحذف ملفات تعريف الارتباط الخاصة بـ Google لهذا الموقع (_ga و_gid و_gcl) من متصفحكم. إذا وافقتم على الإحصاءات أو التسويق، نحفظ بعد شراء قسيمة أيضًا مجموعًا اختباريًا مختصرًا لمعرّف الشراء مع التاريخ، حتى لا يُحتسب الشراء مرتين. ويُؤخذ في الاعتبار لمدة 30 يومًا.
+
+DE: 3.2 Google Tag Manager
+AR: =
+
+DE: Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.
+AR: بعد موافقتكم نحمّل Google Tag Manager من Google Ireland Limited، Gordon House، Barrow Street، Dublin 4، أيرلندا («Google»). يتحكم في أيّ الخدمات المذكورة أدناه تُحمَّل، ولا يضع بنفسه أي ملفات تعريف ارتباط. وخلال ذلك يُنقل عنوان IP الخاص بكم إلى Google.
+
+DE: 3.3 Statistik mit Google Analytics
+AR: 3.3 الإحصاءات عبر Google Analytics
+
+DE: Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.
+AR: فقط بموافقتكم على «الإحصاءات». نودّ أن نفهم كيف يُستخدم موقعنا، مثلًا أيّ الصفحات تُزار وما إذا تم النقر على رابط حجز أو رقم هاتف أو عنوان بريد إلكتروني. لهذا يضع Google Analytics ملفات تعريف ارتباط (_ga و_ga_ مع معرّف، تُحفظ حتى سنتين) ويعالج معلومات عن جهازكم ومتصفحكم وموقعكم التقريبي واستخدامكم للموقع. وفقًا لـ Google، لا يحفظ Google Analytics عنوان IP. لا نستخدم Google Signals. تُحذف البيانات بعد 14 شهرًا. باستثناء مبلغ القسيمة المختار، لا ننقل أي مدخلات من النماذج.
+
+DE: 3.4 Anzeigenmessung mit Google Ads
+AR: 3.4 قياس الإعلانات عبر Google Ads
+
+DE: Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.
+AR: فقط بموافقتكم على «التسويق». نعرض إعلانات على Google ونقيس ما إذا أدى إعلان إلى زيارة أو نقرة على رابط حجز أو رقم هاتف أو إلى شراء قسيمة. لهذا تضع Google ملفات تعريف ارتباط (مثل _gcl_au، تُحفظ حتى 90 يومًا). لا نستخدم الإعلانات المخصّصة ولا إعادة الاستهداف.
+
+DE: 3.5 Google Consent Mode
+AR: =
+
+DE: Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.
+AR: نستخدم وضع الموافقة من Google (Consent Mode). يُبلغ خدمات Google بما إذا منحتم موافقتكم ولأي غرض، لكي تتصرف وفقًا لذلك.
+
+DE: 3.6 Verantwortung und Übermittlung in die USA
+AR: 3.6 المسؤولية والنقل إلى الولايات المتحدة
+
+DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
+AR: بالنسبة إلى Google Analytics تعالج Google البيانات نيابةً عنا (المادة 28 من GDPR). وفي قياس الإعلانات عبر Google Ads تكون Google مسؤولة جزئيًا بنفسها، وتسري شروط حماية البيانات الخاصة بـ Google Ads. قد تنقل Google بيانات إلى Google LLC في الولايات المتحدة. Google LLC معتمدة وفق إطار خصوصية البيانات بين الاتحاد الأوروبي والولايات المتحدة (Data Privacy Framework). يوجد لهذه التحويلات قرار كفاية صادر عن المفوضية الأوروبية (المادة 45 من GDPR). مزيد من المعلومات:
+
+DE: Datenschutzerklärung von Google
+AR: سياسة الخصوصية لدى Google
+
+DE: 4. Kontakt per Telefon und E-Mail
+AR: 4. التواصل بالهاتف والبريد الإلكتروني
+
+DE: Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.
+AR: عندما تتصلون بنا أو تكتبون إلينا، نعالج بياناتكم للرد على استفساركم (المادة 6، الفقرة 1، البند b من GDPR، وللبيانات الصحية المادة 9، الفقرة 2، البند h من GDPR). يُرجى عدم إرسال التقارير الطبية إلينا عبر بريد إلكتروني غير مشفّر.
+
+DE: 5. Terminbuchung über Doctolib
+AR: 5. حجز المواعيد عبر Doctolib
+
+DE: Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.
+AR: لحجز المواعيد عبر الإنترنت نربط إلى Doctolib. لا تغادرون موقعنا إلا عند النقر على الرابط. تسري على المعالجة هناك سياسة الخصوصية لدى Doctolib.
+
+DE: 6. Gutscheinkauf
+AR: 6. شراء القسائم
+
+DE: Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.
+AR: لشراء القسائم عبر الإنترنت نحيلكم إلى صفحة دفع لدى Stripe (Stripe Payments Europe Ltd.، 1 Grand Canal Street Lower، دبلن، أيرلندا). هناك تُدخلون عنوان بريدكم الإلكتروني وبيانات الدفع، واختياريًا اسم متلقّي القسيمة ورسالة شخصية. تعالج Stripe الدفع، ونتلقى الاسم والبريد الإلكتروني والمبلغ وبيانات قسيمتكم لإعداد القسيمة وإرسالها (المادة 6، الفقرة 1، البند b من GDPR). نحتفظ ببيانات الفواتير وفق مدد الحفظ القانونية (المادة 6، الفقرة 1، البند c من GDPR). وتسري على المعالجة لدى Stripe أيضًا سياسة الخصوصية لدى Stripe. لا نطلب بيانات صحية عند شراء قسيمة.
+
+DE: 7. Links zu sozialen Netzwerken
+AR: 7. روابط إلى شبكات التواصل الاجتماعي
+
+DE: Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.
+AR: نربط إلى صفحاتنا على Instagram وFacebook. هذه روابط بسيطة، ولا تُنقل أي بيانات قبل النقر عليها.
+
+DE: 8. Ihre Rechte
+AR: 8. حقوقكم
+
+DE: Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+AR: لكم الحق في الاطلاع والتصحيح والحذف وتقييد المعالجة ونقل البيانات والاعتراض، وكذلك الحق في تقديم شكوى إلى سلطة رقابية، مثل المفوض المعني بحماية البيانات وحرية المعلومات في ولاية بادن-فورتمبيرغ.
+
+DE: › Innere Medizin
+AR: › الطب الباطني
+
+DE: Schwerpunkt · UMI Medizin
+AR: تخصّص · UMI الطب
+
+DE: Innere Medizin in Stuttgart-Vaihingen
+AR: الطب الباطني في شتوتغارت-فايهنغن
+
+DE: Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.
+AR: فحص باطني شامل مع تحاليل مخبرية وتخطيط قلب أثناء الراحة وتصوير بالموجات فوق الصوتية للجزء العلوي من البطن. لتوضيح الشكاوى وكفحص وقائي شامل.
+
+DE: Erstgespräch buchen
+AR: حجز استشارة أولى
+
+DE: EKG-Kurve auf Papier
+AR: منحنى تخطيط القلب على الورق
+
+DE: Für wen dieser Schwerpunkt da ist
+AR: لمن هذا مناسب
+
+DE: Sie möchten Beschwerden internistisch abklären lassen
+AR: تودّون أن تُقيِّم طبيبة باطنية شكاواكم
+
+DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
+AR: تودّون فحصًا وقائيًا شاملًا بصفتكم مريضًا خاصًا أو تدفعون بأنفسكم
+
+DE: Sie suchen eine zweite Meinung zu Befunden
+AR: تبحثون عن رأي ثانٍ في نتائج فحوصات
+
+DE: So gehen wir vor
+AR: كيف نعمل
+
+DE: Erstgespräch und Untersuchung
+AR: الاستشارة الأولى والفحص
+
+DE: Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung.
+AR: التاريخ المرضي والفحص السريري وضغط الدم والنبض وتشبّع الأكسجين.
+
+DE: Technische Untersuchungen
+AR: الفحوصات التقنية
+
+DE: Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf.
+AR: تخطيط القلب أثناء الراحة، وتصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)، واختبار وظائف الرئة عند الحاجة.
+
+DE: Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung.
+AR: فحص وظائف الكبد والكلى والغدة الدرقية، ويُوسَّع بحسب السؤال الطبي.
+
+DE: Befundgespräch
+AR: استشارة النتائج
+
+DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
+AR: النتائج والتوصيات، وعند الحاجة خطة علاجية.
+
+DE: Untersuchungszimmer mit Liege
+AR: غرفة فحص مع سرير فحص
+
+DE: Passend dazu
+AR: مواضيع ذات صلة
+
+DE: Energie-Kompass
+AR: =
+
+DE: Bei anhaltender Erschöpfung ohne klaren Befund.
+AR: عند الإرهاق المستمر دون نتيجة واضحة.
+
+DE: Zum Energie-Kompass →
+AR: إلى Energie-Kompass (بالألمانية) ←
+
+DE: UMI Kompass: Start, Plus und Vital
+AR: UMI Kompass: Start وPlus وVital
+
+DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
+AR: ثلاث مراحل متتالية: من الاستشارة مع القياس إلى الملف المخبري الشامل.
+
+DE: Stufe 1
+AR: المرحلة 1
+
+DE: Stufe 2
+AR: المرحلة 2
+
+DE: Stufe 3
+AR: المرحلة 3
+
+DE: UMI Kompass Start
+AR: =
+
+DE: UMI Kompass Plus
+AR: =
+
+DE: UMI Kompass Vital
+AR: =
+
+DE: ohne Labor
+AR: دون تحاليل مخبرية
+
+DE: Gesundheitscheck mit Arztgespräch und VNS-Analyse.
+AR: فحص صحي مع استشارة طبية وتحليل للجهاز العصبي اللاإرادي.
+
+DE: rund 35 Laborwerte
+AR: نحو 35 قيمة مخبرية
+
+DE: rund 50 Laborwerte
+AR: نحو 50 قيمة مخبرية
+
+DE: Gesundheitscheck mit UMI Kernprofil.
+AR: فحص صحي مع UMI Kernprofil (الملف الأساسي).
+
+DE: Gesundheitscheck mit UMI Vitalprofil.
+AR: فحص صحي مع UMI Vitalprofil.
+
+DE: (darin enthalten Labor UMI Kernprofil ca. {€})
+AR: (يشمل مختبر UMI Kernprofil بنحو {€})
+
+DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
+AR: (يشمل مختبر UMI Vitalprofil بنحو {€})
+
+DE: Start
+AR: =
+
+DE: Ärztliches Gespräch (ca. 60 Minuten)
+AR: استشارة طبية (نحو 60 دقيقة)
+
+DE: Messung des vegetativen Nervensystems (VNS)
+AR: قياس الجهاز العصبي اللاإرادي
+
+DE: Blutgasanalyse (BGA)
+AR: تحليل غازات الدم (BGA)
+
+DE: Befundbesprechung (ca. 30 Minuten)
+AR: استشارة النتائج (نحو 30 دقيقة)
+
+DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
+AR: UMI Kernprofil: تعداد الدم، وقيم الكلى والكبد، والمعادن، وفيتامين د، ودهون الدم، وHbA1c، وhs-CRP، والفيريتين
+
+DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
+AR: UMI Vitalprofil إضافةً إلى ذلك: Lp(a)، وفيتامينات B وحمض الفوليك، ومؤشر أوميغا 3، والعناصر النادرة، والإجهاد التأكسدي، وتشبّع الترانسفيرين
+
+DE: UMI Kernprofil
+AR: =
+
+DE: Großes Blutbild
+AR: تعداد دم كامل مع الصيغة التفريقية
+
+DE: Nieren- und Leberwerte
+AR: قيم الكلى والكبد
+
+DE: Natrium, Kalium, Calcium, Magnesium
+AR: الصوديوم والبوتاسيوم والكالسيوم والمغنيسيوم
+
+DE: Vitamin D
+AR: فيتامين د
+
+DE: Cholesterin, HDL, LDL, Triglyceride
+AR: الكوليسترول وHDL وLDL والدهون الثلاثية
+
+DE: HbA1c (Langzeitzucker)
+AR: HbA1c (سكر الدم على المدى الطويل)
+
+DE: hs-CRP
+AR: =
+
+DE: Ferritin
+AR: الفيريتين
+
+DE: UMI Vitalprofil, zusätzlich
+AR: UMI Vitalprofil، إضافةً إلى ذلك
+
+DE: Lipoprotein(a)
+AR: البروتين الدهني (a)
+
+DE: Vitamine B1, B2, B6, B12 und Folsäure
+AR: فيتامينات B1 وB2 وB6 وB12 وحمض الفوليك
+
+DE: Omega-3-Index
+AR: مؤشر أوميغا 3
+
+DE: Selen, Zink, Kupfer, Mangan
+AR: السيلينيوم والزنك والنحاس والمنغنيز
+
+DE: Malondialdehyd (MDA) und oxidiertes LDL
+AR: المالونديالدهيد (MDA) وLDL المؤكسد
+
+DE: Transferrinsättigung
+AR: تشبّع الترانسفيرين
+
+DE: Ersetzt das den Hausarzt?
+AR: هل يحلّ ذلك محلّ طبيب الأسرة؟
+
+DE: Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht.
+AR: لا. يسعدنا التعاون مع طبيب أسرتكم وإرسال تقرير بالنتائج إليه إن رغبتم.
+
+DE: Wird die Untersuchung erstattet?
+AR: هل يُعوَّض الفحص؟
+
+DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
+AR: إذا وُجد سبب طبي، تعوّض شركات التأمين الخاص والـ Beihilfe عادةً وفق شروطها. أما الفحوصات الوقائية البحتة فغالبًا ما تُعوَّض جزئيًا فقط.
+
+DE: › Apherese
+AR: › الفصادة
+
+DE: Apherese in Stuttgart · INUSpherese-Zentrum
+AR: الفصادة في شتوتغارت · مركز INUSpherese®
+
+DE: INUSpherese®-Zentrum Stuttgart
+AR: مركز INUSpherese® في شتوتغارت
+
+DE: Blutplasma filtern, Belastungsstoffe reduzieren
+AR: ترشيح بلازما الدم وتقليل المواد الضارة
+
+DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
+AR: في INUSpherese®، التي تُسمّى في اللغة الدارجة غالبًا «غسيل الدم»، تُمرَّر بلازما دمكم خارج الجسم عبر مرشّح خاص دقيق ثم تُعاد إليكم. يحتجز المرشّح البروتينات الكبيرة والدهون والمواد المرتبطة بها. ويمكن فحص ما يبقى في المرشّح في المختبر. نحن المزوّد الوحيد لـ INUSpherese® في منطقة شتوتغارت.
+
+DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
+AR: ترشيح البلازما الخاصة بكم، دون سائل تعويضي
+
+DE: Ambulant, etwa 2 bis 3 Stunden
+AR: علاج خارجي، نحو 2 إلى 3 ساعات
+
+DE: Wichtige Eiweiße und Elektrolyte bleiben erhalten
+AR: تبقى البروتينات والكهارل المهمة محفوظة
+
+DE: Preise und Pakete ansehen ↓
+AR: الأسعار والباقات ↓
+
+DE: Erstgespräch vereinbaren
+AR: حجز استشارة أولى
+
+DE: Info-Abend am 13. Januar
+AR: أمسية إعلامية في 13 يناير (بالألمانية)
+
+DE: Patientin entspannt während einer Apherese-Behandlung
+AR: مريضة تسترخي أثناء علاج بالفصادة
+
+DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
+AR: شريك معتمد لـ INUS منذ 2023. المركز الوحيد لـ INUSpherese® في منطقة شتوتغارت، بتعاون وثيق مع INUS Medical Center في مدينة كام، حيث طُوِّر الإجراء.
+
+DE: Behandlungsraum für die INUSpherese mit Liegesesseln
+AR: غرفة علاج INUSpherese® مع مقاعد قابلة للإمالة
+
+DE: Teil 1
+AR: الجزء 1
+
+DE: Teil 2
+AR: الجزء 2
+
+DE: Teil 3
+AR: الجزء 3
+
+DE: Was sich im Blut ansammeln kann
+AR: ما الذي يمكن أن يتراكم في الدم
+
+DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
+AR: لا ينقل دمنا العناصر الغذائية والأكسجين فحسب. فمع الوقت قد تتراكم فيه أيضًا مواد نتناولها عبر الغذاء والماء والهواء والمنتجات اليومية، أو ينتجها الجسم بنفسه. نظرة عامة:
+
+DE: Entzündungsbotenstoffe
+AR: نواقل الالتهاب
+
+DE: z. B. Interleukine, CRP
+AR: مثل الإنترلوكينات وCRP
+
+DE: Woher:
+AR: المصدر:
+
+DE: Der Körper bildet sie selbst, wenn das Immunsystem aktiv ist.
+AR: ينتجها الجسم بنفسه عندما يكون الجهاز المناعي نشطًا.
+
+DE: Was man weiß:
+AR: ما هو معروف:
+
+DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
+AR: إذا بقيت مرتفعة قليلًا لفترة طويلة، يتحدث الباحثون عن التهاب صامت. ويُربط ذلك بالإرهاق المستمر وشكاوى المفاصل والعضلات.
+
+DE: Autoantikörper
+AR: الأجسام المضادة الذاتية
+
+DE: fehlgeleitete Antikörper
+AR: أجسام مضادة موجّهة بشكل خاطئ
+
+DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
+AR: ينتج الجهاز المناعي أجسامًا مضادة تستهدف بنى الجسم نفسه.
+
+DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
+AR: تؤدي الأجسام المضادة الذاتية دورًا في أمراض المناعة الذاتية. ويُربط بعضها بشكاوى في الجهاز العصبي والدورة الدموية وبالإرهاق.
+
+DE: Umweltstoffe
+AR: المواد البيئية
+
+DE: PFAS, Mikroplastik, Schwermetalle
+AR: PFAS والجسيمات البلاستيكية الدقيقة والمعادن الثقيلة
+
+DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
+AR: من العبوات والمقالي المطلية والملابس والماء والهواء والغذاء. يتخلص الجسم من كثير منها ببطء شديد.
+
+DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
+AR: اليوم يحمل الجميع آثارًا منها في دمهم. أما أيّها مهم للصحة وبأي كميات، فهو موضوع أبحاث مكثّفة.
+
+DE: Blutfette
+AR: دهون الدم
+
+DE: Fette im Blut
+AR: الدهون في الدم
+
+DE: Teils aus der Ernährung, teils erblich bedingt.
+AR: جزئيًا من الغذاء، وجزئيًا وراثية.
+
+DE: Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.
+AR: القيم المرتفعة عامل خطر معترف به لتضيّق الأوعية الدموية وأمراض القلب والأوعية الدموية.
+
+DE: Fibrinogen
+AR: الفيبرينوجين
+
+DE: Gerinnungseiweiß
+AR: بروتين التخثّر
+
+DE: Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.
+AR: بروتين ينتجه الجسم، مهم لتخثّر الدم.
+
+DE: Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.
+AR: القيم المرتفعة تجعل الدم أكثر لزوجة، وتُربط باضطرابات الدورة الدموية وبارتفاع خطر الإصابة بأمراض القلب والأوعية الدموية.
+
+DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur im Einzelfall beurteilen. Ein Teil davon lässt sich im Blut messen.
+AR: لا يمكن تقييم ما إذا كانت هذه المواد تؤدي دورًا لديكم وإلى أي حد إلا بشكل فردي. ويمكن قياس بعضها في الدم.
+
+DE: Was die INUSpherese® aus dem Plasma filtert
+AR: ما الذي ترشّحه INUSpherese® من البلازما
+
+DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
+AR: كثير من المواد في الدم لا تسبح حرّة، بل ترتبط بالبروتينات الكبيرة والدهون. وهنا تحديدًا يعمل المرشّح. فهو يسمح بمرور المكوّنات الصغيرة مثل الماء والأملاح ومعظم العناصر الغذائية، ويحتجز الجزيئات الأكبر، ومعها جزءًا كبيرًا مما يرتبط بها.
+
+DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
+AR: على عكس تبديل البلازما، لا تفقدون كميات تُذكر من الكهارل أو البروتينات الحيوية.
+
+DE: Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.
+AR: من الناحية التقنية: يُفصل الدم أولًا إلى خلايا دم وبلازما. وتمرّ البلازما وحدها عبر المرشّح الثانوي TKM58 ذي الغشاء الانتقائي، ثم تُجمع من جديد مع خلايا الدم.
+
+DE: Prinzip des Filters: Kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe gehen durch den Filter, große Eiweiße und Fette und daran gebundene Stoffe bleiben zurück.
+AR: طريقة عمل المرشّح: تمرّ المكوّنات الصغيرة مثل الماء والأملاح ومعظم العناصر الغذائية عبر المرشّح، بينما تُحتجز البروتينات الكبيرة والدهون والمواد المرتبطة بها.
+
+DE: Plasma vor dem Filter
+AR: البلازما قبل المرشّح
+
+DE: Gereinigtes Plasma, zurück zu Ihnen
+AR: البلازما المنقّاة، تعود إليكم
+
+DE: große Eiweiße und Fette
+AR: البروتينات الكبيرة والدهون
+
+DE: daran gebundene Stoffe
+AR: المواد المرتبطة بها
+
+DE: Wasser, Salze, die meisten Nährstoffe
+AR: الماء والأملاح ومعظم العناصر الغذائية
+
+DE: In Studien gemessen
+AR: ما قيس في الدراسات
+
+DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
+AR: كان الإنترلوكين 6 وCRP أقل بشكل ملحوظ بعد العلاج.
+
+DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
+AR: كانت بعض الأجسام المضادة الذاتية أقل بعد العلاج.
+
+DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
+AR: كانت PFAS في البلازما أقل في دراسات أولى صغيرة. وعُثر على آثار جسيمات بلاستيكية دقيقة في الراشح.
+
+DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
+AR: كانت دهون الدم أقل بشكل ملحوظ بعد العلاج.
+
+DE: Fibrinogen war nach der Behandlung deutlich niedriger.
+AR: كان الفيبرينوجين أقل بشكل ملحوظ بعد العلاج.
+
+DE: Was der Filter außerdem zurückhalten kann
+AR: ما الذي يمكن أن يحتجزه المرشّح أيضًا
+
+DE: Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:
+AR: يمكن للمرشّح أن يحتجز مواد أخرى أيضًا إذا كانت مرتبطة بالبروتينات الكبيرة أو الدهون:
+
+DE: Chemikalien wie Pestizide und organische Lösemittel
+AR: مواد كيميائية مثل المبيدات والمذيبات العضوية
+
+DE: Schwermetalle und an Metalle gebundene Stoffe
+AR: المعادن الثقيلة والمواد المرتبطة بالمعادن
+
+DE: Entzündungsbotenstoffe wie Zytokine
+AR: نواقل الالتهاب مثل السيتوكينات
+
+DE: Immunkomplexe, Autoantikörper und Allergene
+AR: المعقّدات المناعية والأجسام المضادة الذاتية ومسبّبات الحساسية
+
+DE: an Eiweiße oder Fette gebundene Stoffwechselprodukte
+AR: نواتج الأيض المرتبطة بالبروتينات أو الدهون
+
+DE: Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.
+AR: يتعلق الأمر بتقارير حالات فردية وقياسات أو بمعلومات من الشركة المصنّعة. لا تتوفر بعدُ دراسات طويلة الأمد أكبر.
+
+DE: Zur Studienlage:
+AR: عن حالة الأدلة:
+
+DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
+AR: تُظهر الدراسات أن هذه القيم تكون أقل بشكل ملحوظ مباشرة بعد العلاج. أما ما إذا كان ذلك يؤثر في الشكاوى الفردية وكيف، فلم يُدرس بعدُ في دراسات كبيرة مضبوطة.
+
+DE: Alle Studien mit Quellen und Grenzen
+AR: جميع الدراسات مع المصادر والقيود (بالألمانية)
+
+DE: Eluat-Analyse
+AR: تحليل الإيلوات
+
+DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
+AR: قيمكم قبل العلاج. قيمكم بعده. وما بقي في المرشّح بينهما.
+
+DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
+AR: يمكن لمختبر أن يفحص ما يحتجزه المرشّح. وهكذا ترون بالأبيض والأسود ما رُشِّح من البلازما لديكم. نوثّق النتائج لنقارن مسار التطور ونخطط للعلاجات اللاحقة بشكل هادف.
+
+DE: Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. {€} bis {€}.
+AR: تحليل الإيلوات اختياري ويكلّف نحو {€} إلى {€} بحسب القيم المفحوصة.
+
+DE: Erkennen Sie sich wieder?
+AR: هل يبدو لكم هذا مألوفًا؟
+
+DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
+AR: INUSpherese® ليست علاجًا للجميع، ولا تحلّ محلّ أي علاج ضروري. لكن يمكن النظر فيها كعلاج مكمّل. ربما تنطبق عليكم إحدى هذه النقاط:
+
+DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
+AR: مؤشرات الالتهاب لديكم مرتفعة قليلًا مرارًا دون العثور على سبب واضح؟
+
+DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
+AR: تشعرون بالإرهاق منذ فترة طويلة، ولم تقدّم الفحوصات المعتادة تفسيرًا؟
+
+DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
+AR: تعيشون مع مرض مناعي ذاتي وتبحثون عن مكمّل لعلاجكم الحالي؟
+
+DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösungsmitteln, Metallen oder PFAS?
+AR: تعرّضتم في العمل أو في حياتكم الخاصة لمواد بيئية، مثل المذيبات أو المعادن أو PFAS؟
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
+AR: تتفاعلون بحساسية أكبر من غيركم مع العطور أو المواد الكيميائية أو الأبخرة؟
+
+DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
+AR: لديكم شكاوى مستمرة في المفاصل أو العضلات قد تكون مرتبطة بالتهاب؟
+
+DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen, bei denen Antikörper oder Umweltstoffe eine Rolle spielen könnten?
+AR: لديكم اضطرابات في الإحساس مثل الوخز أو التنميل في اليدين والقدمين، قد تؤدي فيها الأجسام المضادة أو المواد البيئية دورًا؟
+
+DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
+AR: نوضّح في الاستشارة الأولى ما إذا كانت INUSpherese® خيارًا مناسبًا لكم.
+
+DE: Sie müssen das nicht selbst einschätzen.
+AR: لا يتعيّن عليكم الحكم على ذلك بأنفسكم.
+
+DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
+AR: في الاستشارة الأولى ننظر في تاريخكم المرضي ونتائج تحاليلكم، ونخبركم بصراحة ما إذا كانت INUSpherese® خيارًا لكم أو ما إذا كان شيء آخر أنسب.
+
+DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
+AR: شكاوى أخرى؟ تواصلوا معنا على أي حال:
+
+DE: So läuft es ab
+AR: سير العلاج
+
+DE: Aufklärungsgespräch
+AR: استشارة التوعية
+
+DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
+AR: التاريخ المرضي والشكاوى والأهداف وموانع الاستعمال المحتملة. تُجرى الاستشارة الطبية قبل العلاج الأول بـ 24 ساعة على الأقل، وبالهاتف إذا كنتم قادمين من مكان بعيد.
+
+DE: Labor vorher (optional)
+AR: تحاليل مخبرية مسبقة (اختيارية)
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
+AR: نقيس القيم المهمة في حالتكم.
+
+DE: Zwei Behandlungen
+AR: علاجان
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
+AR: تستلقون براحة، ويُوضع خط وريدي في ثنية كل ذراع. نحو 2 إلى 3 ساعات، ويبقى فريقنا معكم طوال الوقت. عادةً علاجان بفاصل يومين إلى ثلاثة أيام.
+
+DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
+AR: مقارنة القيم قبل العلاج وبعده، مع تحليل الإيلوات إن رغبتم.
+
+DE: Was dazugehört
+AR: ما المشمول
+
+DE: Ausführliche Anamnese vor dem ersten Termin
+AR: تاريخ مرضي مفصّل قبل الموعد الأول
+
+DE: Körperliche Untersuchung und Arztgespräch vor jeder Behandlung
+AR: فحص سريري واستشارة طبية قبل كل علاج
+
+DE: Überwachung von Kreislauf und Vitalwerten während der Behandlung
+AR: مراقبة الدورة الدموية والعلامات الحيوية أثناء العلاج
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten
+AR: تسريب وريدي مرافق بفيتامين C والغلوتاثيون ومركّب فيتامين B في كل علاج، مشمول في السعر
+
+DE: Auf Wunsch Analyse des Eluats in einem externen Labor, ca. {€} bis {€} je nach Umfang
+AR: عند الطلب، تحليل الإيلوات في مختبر خارجي، نحو {€} إلى {€} بحسب النطاق
+
+DE: Nachgespräch
+AR: استشارة متابعة
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
+AR: علاجان خلال 3 إلى 4 أيام
+
+DE: Folgebehandlungen je
+AR: العلاجات اللاحقة، لكل منها
+
+DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
+AR: التكاليف المتوقعة وفق GOÄ، وتقدير التكاليف عند الطلب
+
+DE: Als festes Paket:
+AR: كباقة ثابتة:
+
+DE: INUSpherese-Pakete
+AR: باقات INUSpherese®
+
+DE: Wann wir keine INUSpherese® machen
+AR: متى لا نُجري INUSpherese®
+
+DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
+AR: قبل كل علاج تتحقق طبيبتنا من عدم وجود ما يمنع ذلك. على سبيل المثال:
+
+DE: instabiler Kreislauf oder eine schwere akute Erkrankung
+AR: دورة دموية غير مستقرة أو مرض حاد شديد
+
+DE: eine aktive schwere Infektion
+AR: عدوى شديدة نشطة
+
+DE: ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung
+AR: اضطراب واضح في التخثّر أو ميل متزايد للنزيف
+
+DE: Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen
+AR: عدم تحمّل مضادات التخثّر المستخدمة
+
+DE: schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen
+AR: أوردة صعبة أو مرض قلبي وعائي ذو أهمية
+
+DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.
+AR: يُرجى إحضار قائمة بأدويتكم. بعضها، مثل مثبطات الإنزيم المحوّل للأنجيوتنسين لعلاج ارتفاع ضغط الدم، يجب التحقق منه مسبقًا.
+
+DE: INUSpherese, H.E.L.P. und andere Verfahren
+AR: INUSpherese® وH.E.L.P. وإجراءات أخرى
+
+DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
+AR: الفصادة مصطلح جامع للإجراءات التي يُعالَج فيها الدم خارج الجسم ثم يُعاد إليه. وتختلف بحسب ما ترشّحه من الدم. نوضّح في استشارة أيّها خيار مناسب لكم.
+
+DE: Verfahren
+AR: الإجراء
+
+DE: Kurz erklärt
+AR: باختصار
+
+DE: Bei UMI
+AR: لدى UMI
+
+DE: INUSpherese®
+AR: =
+
+DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
+AR: الترشيح المزدوج للبلازما يحتجز المواد المرتبطة بالبروتينات والدهون، مثل PFAS والمعادن الثقيلة
+
+DE: H.E.L.P.-Apherese
+AR: فصادة H.E.L.P.
+
+DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
+AR: ترشّح دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة)
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
+AR: استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي ·
+
+DE: Mehr zur H.E.L.P.-Apherese
+AR: المزيد عن فصادة H.E.L.P.
+
+DE: Lipidapherese
+AR: فصادة الدهون
+
+DE: Sammelbegriff für Verfahren, die vor allem Blutfette senken
+AR: مصطلح جامع لإجراءات تخفّض دهون الدم بشكل أساسي
+
+DE: Immunadsorption
+AR: الامتزاز المناعي
+
+DE: bindet gezielt Antikörper an eine Säule
+AR: يربط الأجسام المضادة بشكل انتقائي في عمود
+
+DE: Plasmaaustausch
+AR: تبديل البلازما
+
+DE: Plasma wird verworfen und durch eine Lösung ersetzt
+AR: تُستبعد البلازما وتُستبدل بمحلول
+
+DE: Dialyse
+AR: غسيل الكلى
+
+DE: ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut
+AR: يحلّ محلّ وظيفة الكلى، ويرشّح من الدم المواد الصغيرة التي تُطرح عادةً في البول
+
+DE: Unser Team und Ihre Sicherheit
+AR: فريقنا وسلامتكم
+
+DE: Ihre INUSpherese® betreut unsere Ärztin
+AR: تشرف على علاج INUSpherese® لديكم طبيبتنا
+
+DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+AR: ، طبيبة الطب الباطني، مع ممرضتين مُجازتين.
+
+DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
+AR: تدير مركز INUSpherese® لدينا، ولديها أكثر من 25 عامًا من الخبرة في غسيل الكلى، وآخرها رئيسة لوحدة غسيل الكلى في Klinikum Stuttgart.
+
+DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
+AR: ممرضة أطفال مُجازة ذات خبرة طويلة في غسيل الكلى للأطفال في المستشفى الجامعي في توبنغن.
+
+DE: Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.
+AR: ترافقانكم معًا من الاستشارة التمهيدية حتى التقييم.
+
+DE: Kostenloser Info-Abend
+AR: أمسية إعلامية مجانية (بالألمانية)
+
+DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
+AR: الأربعاء 13 يناير 2027، الساعة 17:00
+
+DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
+AR: تعرّفوا علينا: نشرح كيف تعمل INUSpherese® وما الذي يُقاس في المختبر ولمن قد تكون مناسبة. نحو 45 دقيقة من العرض، ثم 30 دقيقة لأسئلتكم. تُعقد الأمسية باللغة الألمانية.
+
+DE: Zum Info-Abend anmelden
+AR: التسجيل في الأمسية الإعلامية
+
+DE: Anmelden per Telefon
+AR: التسجيل بالهاتف
+
+DE: Programm
+AR: البرنامج
+
+DE: Vorstellung Praxis und Team
+AR: التعريف بالعيادة والفريق
+
+DE: Was ist Umweltmedizin?
+AR: ما هو الطب البيئي؟
+
+DE: So funktioniert die INUSpherese®
+AR: كيف تعمل INUSpherese®
+
+DE: Was ergänzend möglich ist
+AR: ما الذي يمكن فعله أيضًا
+
+DE: Pakete zur INUSpherese
+AR: باقات INUSpherese®
+
+DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
+AR: الباقات متدرّجة، وكل سعر يشمل الباقة بأكملها.
+
+DE: INUSpherese ++
+AR: =
+
+DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
+AR: كل ما في INUSpherese +، إضافةً إلى جولة ثانية بعد ستة أسابيع.
+
+DE: INUSpherese +
+AR: =
+
+DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
+AR: كل ما في INUSpherese، إضافةً إلى جلسة فرط حرارة لكامل الجسم.
+
+DE: INUSpherese
+AR: =
+
+DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
+AR: نقطة البداية: علاجان خلال 3 إلى 4 أيام مع تشخيص مرافق.
+
+DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
+AR: استشارة توعية مسبقة ({€}، مشمولة في سعر الباقة)
+
+DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
+AR: علاجان بـ INUSpherese® خلال 3 إلى 4 أيام
+
+DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
+AR: تسريبان وريديان مرافقان بفيتامين C والغلوتاثيون ومركّب فيتامين B، واحد لكل علاج (مشمولان في السعر)
+
+DE: Dunkelfeldmikroskopie vorher und nachher
+AR: الفحص المجهري بالحقل المظلم قبل العلاج وبعده
+
+DE: Blutgasanalyse (BGA) vorher und nachher
+AR: تحليل غازات الدم (BGA) قبل العلاج وبعده
+
+DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpreis enthalten)
+AR: تحليل الإيلوات اختياري، نحو {€} إلى {€} بحسب النطاق (غير مشمول في سعر الباقة)
+
+DE: 1 Sitzung Ganzkörperhyperthermie
+AR: جلسة واحدة لفرط الحرارة لكامل الجسم
+
+DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
+AR: جلسة إضافية لفرط الحرارة لكامل الجسم (2 إجمالًا)
+
+DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
+AR: بعد 6 أسابيع: جلسة INUSpherese® إضافية وتسريب وريدي مرافق وجلسة فرط حرارة لكامل الجسم
+
+DE: Ist das eine Dialyse?
+AR: هل هذا غسيل كلى؟
+
+DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
+AR: لا. غسيل الكلى يحلّ محلّ وظيفة الكلى ويرشّح المواد الصغيرة من الدم الكامل. أما INUSpherese® فترشّح الجزيئات الكبيرة من البلازما بشكل انتقائي.
+
+DE: Ist die INUSpherese® eine Blutwäsche?
+AR: هل INUSpherese® «غسيل للدم»؟
+
+DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
+AR: كثيرًا ما تُسمّى كذلك في اللغة الدارجة. لكن بدقة لا يُغسل الدم الكامل: تُفصل البلازما عن خلايا الدم، وتُمرَّر عبر مرشّح خاص دقيق، ثم تُعاد مع خلايا الدم. والمصطلح العلمي للإجراء هو الفصادة بالترشيح المزدوج.
+
+DE: Bekomme ich fremdes Plasma?
+AR: هل أتلقى بلازما شخص آخر؟
+
+DE: Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig.
+AR: لا. تُرشَّح البلازما الخاصة بكم وتُعاد إليكم، ولا حاجة إلى سائل تعويضي.
+
+DE: Tut das weh und ist es gut verträglich?
+AR: هل هو مؤلم وهل يُتحمّل جيدًا؟
+
+DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
+AR: ما تشعرون به أساسًا هو وخز الإبرة في ثنية الذراع، أما العلاج نفسه فقليل الألم. وكما في أي علاج يؤثر في الدورة الدموية، قد تحدث آثار جانبية مثل الشعور بالدوار أو الكدمات. نُطلعكم على ذلك بالتفصيل مسبقًا.
+
+DE: Wie viele Behandlungen brauche ich?
+AR: كم علاجًا أحتاج؟
+
+DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+AR: يتوقف ذلك على قيمكم وأهدافكم. نبدأ عادةً بعلاجين بفاصل يومين إلى ثلاثة أيام. ويُقرَّر ما إذا كانت علاجات إضافية مفيدة بناءً على قيمكم ومسار التطور.
+
+DE: Was kostet die INUSpherese®?
+AR: كم تكلّف INUSpherese®؟
+
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+AR: التكاليف المتوقعة: استشارة التوعية {€}، وعلاجان خلال 3 إلى 4 أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
+
+DE: Zahlt das meine Krankenkasse?
+AR: هل يدفع تأميني الصحي التكاليف؟
+
+DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
+AR: كقاعدة عامة لا: في عيادتنا تُعدّ INUSpherese® خدمة يدفعها المريض بنفسه. وبحسب العقد والسبب، تعوّض شركات التأمين الخاص والـ Beihilfe جزءًا من التكاليف في حالات فردية. نقدّم لكم المشورة ونجهّز الوثائق لطلبكم.
+
+DE: Kann ich auch nur eine Sitzung buchen?
+AR: هل يمكنني حجز جلسة واحدة فقط؟
+
+DE: Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten.
+AR: نعم، الجلسات الفردية ممكنة. نُخبركم بالتكاليف مسبقًا. أما الباقات فهي لمن يرغب في إطار ثابت مع تشخيص.
+
+DE: Muss ich in Stuttgart übernachten?
+AR: هل يجب أن أبيت في شتوتغارت؟
+
+DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe.
+AR: ليس بالضرورة. إذا كنتم قادمين من مكان بعيد، يمكننا أن نوصي بأماكن إقامة قريبة.
+
+DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
+AR: نقرّر معًا ما إذا كانت INUSpherese® مناسبة لكم،
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
+AR: بعد استشارة طبية ومع مراعاة قيمكم.
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
+AR: بعد استشارة طبية ومع مراعاة قيمكم. الهاتف
+
+DE: › H.E.L.P.-Apherese
+AR: › فصادة H.E.L.P.
+
+DE: Apherese · UMI Medizin
+AR: الفصادة · UMI الطب
+
+DE: H.E.L.P.-Apherese in Stuttgart
+AR: فصادة H.E.L.P. في شتوتغارت
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
+AR: استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي
+
+DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+AR: فصادة H.E.L.P. إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.
+
+DE: Nur nach ärztlicher Prüfung
+AR: فقط بعد تقييم طبي
+
+DE: Aufklärungsgespräch vereinbaren
+AR: حجز استشارة توعية
+
+DE: Vergleich der Verfahren
+AR: مقارنة الإجراءات
+
+DE: Behandlungsraum für Apherese bei UMI Stuttgart
+AR: غرفة علاج الفصادة في UMI Stuttgart
+
+DE: So funktioniert es
+AR: كيف تعمل
+
+DE: Ausfällen statt nur filtern
+AR: الترسيب، لا الترشيح فقط
+
+DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
+AR: يُفصل الدم أولًا إلى خلايا دم وبلازما. ويُضاف إلى البلازما الهيبارين ومحلول منظِّم حمضي. فيتغيّر الرقم الهيدروجيني، وتترسّب بعض المكوّنات مثل دهون الدم وبروتينات التخثّر (مثل الفيبرينوجين). ويحتجزها مرشّح. قد تشارك هذه البروتينات في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
+
+DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
+AR: ثم تُعادَل البلازما من جديد، وتُجمع مع خلايا دمكم، وتُعاد عبر وريد الذراع الأخرى.
+
+DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
+AR: دورة فصادة H.E.L.P.: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم.
+
+DE: H.E.L.P.
+AR: =
+
+DE: Was ausgefällt wird
+AR: ما الذي يُرسَّب
+
+DE: Welche Bestandteile das Verfahren erfasst
+AR: المكوّنات التي يستهدفها الإجراء
+
+DE: CRP
+AR: =
+
+DE: ein Entzündungswert
+AR: مؤشر للالتهاب
+
+DE: ein Gerinnungseiweiß
+AR: بروتين تخثّر
+
+DE: Microclots
+AR: الجلطات الدقيقة
+
+DE: kleinste Gerinnsel im Blut
+AR: جلطات صغيرة جدًا في الدم
+
+DE: Inflammatorische Mediatoren
+AR: وسائط الالتهاب
+
+DE: Botenstoffe, die an Entzündungen beteiligt sind
+AR: نواقل تشارك في الالتهاب
+
+DE: bestimmte Fette im Blut
+AR: دهون معيّنة في الدم
+
+DE: Nur als Off-Label-Anwendung:
+AR: فقط كاستخدام خارج دواعي الاستعمال المعتمدة:
+
+DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
+AR: نستخدم فصادة H.E.L.P. حصريًا في حالات فردية خارج دواعي استعمالها المعتمدة. ونناقش بالتفصيل في استشارة طبية ما إذا كانت خيارًا لكم وما هي مخاطرها.
+
+DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
+AR: التاريخ المرضي ونتائج التحاليل وموانع الاستعمال. نتحقق مما إذا كانت فصادة H.E.L.P. خيارًا لكم ونُطلعكم بالتفصيل.
+
+DE: Labor vorher
+AR: تحاليل مخبرية مسبقة
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.
+AR: دهون الدم والفيبرينوجين ومؤشرات الالتهاب والتخثّر.
+
+DE: Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.
+AR: في وضعية الاستلقاء، نحو 2 إلى 3 ساعات، تحت مراقبة مستمرة من فريقنا.
+
+DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.
+AR: مقارنة القيم قبل العلاج وبعده، والنظر فيما إذا كانت علاجات إضافية مفيدة.
+
+DE: Die H.E.L.P.-Apherese ist
+AR: ستكون فصادة H.E.L.P. متاحة
+
+DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
+AR: . التكاليف المتوقعة وفق GOÄ:
+
+DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
+AR: جلستان خلال أيام قليلة، تشمل استشارة التوعية
+
+DE: Jede weitere Sitzung
+AR: كل جلسة إضافية
+
+DE: Kostenvoranschlag auf Wunsch.
+AR: تقدير التكاليف عند الطلب.
+
+DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+AR: يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف على عقدكم وعلى السبب. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+
+DE: Paket zur H.E.L.P.-Apherese
+AR: باقة فصادة H.E.L.P.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
+AR: فصادة H.E.L.P. مع تشخيص مرافق، متاحة ابتداءً من مطلع 2027.
+
+DE: Beratungsgespräch
+AR: استشارة
+
+DE: 3 Sitzungen H.E.L.P.-Apherese
+AR: 3 جلسات فصادة H.E.L.P.
+
+DE: Was ist der Unterschied zur INUSpherese®?
+AR: ما الفرق عن INUSpherese®؟
+
+DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
+AR: يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpherese® بحسب حجم الجزيئات. أما في فصادة H.E.L.P. فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
+
+DE: Was bedeutet „außerhalb der Zulassung“?
+AR: ماذا يعني «خارج دواعي الاستعمال المعتمدة» (off-label)؟
+
+DE: Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.
+AR: يُستخدم إجراء لغرض لم يُعتمد له صراحةً. وهذا مسموح به في الطب، لكنه يتطلب تقييمًا طبيًا دقيقًا للحالة الفردية وتوعية مفصّلة للمريض. نتحدث معكم عن ذلك بصراحة.
+
+DE: Wie lange dauert eine Behandlung?
+AR: كم يستغرق العلاج؟
+
+DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
+AR: نحو ساعتين إلى ثلاث ساعات. تستلقون براحة، ويراقب فريقنا دورتكم الدموية وقيمكم طوال الوقت.
+
+DE: Ist die Behandlung gut verträglich?
+AR: هل يُتحمّل العلاج جيدًا؟
+
+DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
+AR: كما في أي علاج يؤثر في الدورة الدموية، قد تحدث آثار جانبية، مثل الشعور بالدوار أو الكدمات. وبما أنه يُستخدم الهيبارين، نتحقق أيضًا من تخثّر دمكم مسبقًا. نُطلعكم بالتفصيل على جميع المخاطر مسبقًا.
+
+DE: Was kostet die H.E.L.P.-Apherese?
+AR: كم تكلّف فصادة H.E.L.P.؟
+
+DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: استشارة التوعية نحو {€}، وجلستان خلال أيام قليلة تشمل استشارة التوعية نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+
+DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
+AR: نقرّر معًا ما إذا كانت فصادة H.E.L.P. مناسبة لكم،
+
+DE: › UMI Longevity
+AR: › UMI Longevity
+
+DE: Wissen, wo du stehst.
+AR: اعرفوا أين تقفون.
+
+DE: Gezielt etwas tun.
+AR: تصرّفوا بشكل هادف.
+
+DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
+AR: للأشخاص الأصحاء الذين يريدون فهم حالتهم الصحية والمواظبة على ذلك. بإشراف طبي، وبقياسات بدلًا من الوعود، ومع خطة تناسب حياتكم اليومية.
+
+DE: Longevity-Gespräch buchen
+AR: حجز استشارة طول العمر
+
+DE: Alle Preise
+AR: جميع الأسعار (بالألمانية)
+
+DE: Frau steht mit ausgebreiteten Armen in der Natur
+AR: امرأة تقف في الطبيعة فاتحة ذراعيها
+
+DE: Longevity-Gespräch
+AR: استشارة طول العمر
+
+DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
+AR: مع طبيبتنا: أهدافكم وقصتكم وما تفعلونه بالفعل.
+
+DE: Labor und Messungen, die über den Routine-Check hinausgehen.
+AR: تحاليل مخبرية وقياسات تتجاوز الفحص الروتيني.
+
+DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
+AR: نشرح القيم ونضع خطة تناسب حياتكم اليومية.
+
+DE: Nach einigen Monaten wird nachgemessen.
+AR: بعد بضعة أشهر نقيس من جديد.
+
+DE: Besprechungsecke mit Orchidee
+AR: ركن استشارة مع زهرة أوركيد
+
+DE: Wissen, wo du stehst
+AR: اعرفوا أين تقفون
+
+DE: Supplements?
+AR: مكمّلات غذائية؟
+
+DE: Nährstoff-Kompass
+AR: =
+
+DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
+AR: ما ينقصكم، وما تتناولونه بالفعل، وما المفيد منه. مع خطة مكتوبة.
+
+DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
+AR: (يشمل مختبر UMI Fokus Mikronährstoffe بنحو {€})
+
+DE: Immer müde?
+AR: متعبون دائمًا؟
+
+DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
+AR: إذا كنتم تشعرون بالإرهاق باستمرار، يلقي فريقنا الطبي نظرة أدق.
+
+DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
+AR: (يشمل مختبر UMI Fokus Energie بنحو {€})
+
+DE: Start hier
+AR: ابدأوا من هنا
+
+DE: Longevity Kompass
+AR: =
+
+DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
+AR: استشارة طول العمر، وتحاليل مخبرية مع UMI Zellprofil (نحو 45 قيمة: طاقة الخلايا وحماية الخلايا والالتهاب الصامت)، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتقييم مع خطة شخصية.
+
+DE: (darin enthalten Labor UMI Zellprofil ca. {€})
+AR: (يشمل مختبر UMI Zellprofil بنحو {€})
+
+DE: Mehr messen
+AR: قياس أكثر
+
+DE: Longevity Kompass Plus
+AR: =
+
+DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
+AR: الفحص مع UMI Zellprofil Plus: إضافةً إلى المعادن الثقيلة.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
+AR: (يشمل مختبر UMI Zellprofil Plus بنحو {€})
+
+DE: Auftanken
+AR: استعادة الطاقة
+
+DE: Infusionen und Regeneration
+AR: التسريبات الوريدية والتجدّد
+
+DE: Menü
+AR: القائمة
+
+DE: 17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.
+AR: 17 تسريبًا وريديًا بتركيبات واضحة، من Winter وNight Out إلى NAD+. دون استمارة مسبقة، مع استشارة طبية قصيرة.
+
+DE: Infusion
+AR: تسريب وريدي
+
+DE: NAD+-Infusion und NAD+-Kur
+AR: تسريب NAD+ وكورس NAD+
+
+DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
+AR: NAD+ 250 ملغ، مفردًا أو ككورس من 5 أو 10 تسريبات، مع استشارة طبية قبل التسريب الأول.
+
+DE: Kur
+AR: كورس
+
+DE: Regenerationskuren
+AR: كورسات التجدّد
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
+AR: فرط الحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن: مواعيد ثابتة تخصّصونها للتعافي.
+
+DE: Check-up · Messen
+AR: فحص · القياس
+
+DE: Longevity Kompass: messen, wo du stehst
+AR: Longevity Kompass: قيسوا أين تقفون
+
+DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
+AR: مرحلتان للقياس: أين تقفون، وما الذي يحتاجه جسمكم؟ مع ملف مخبري وتصوير بالموجات فوق الصوتية واستشارة نتائج مفصّلة.
+
+DE: rund 45 Laborwerte
+AR: نحو 45 قيمة مخبرية
+
+DE: Longevity-Check mit UMI Zellprofil.
+AR: فحص طول العمر مع UMI Zellprofil.
+
+DE: rund 45 Laborwerte + Schwermetalle
+AR: نحو 45 قيمة مخبرية + المعادن الثقيلة
+
+DE: Longevity-Check mit UMI Zellprofil Plus.
+AR: فحص طول العمر مع UMI Zellprofil Plus.
+
+DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+AR: تصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)
+
+DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
+AR: UMI Zellprofil: الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA
+
+DE: Schwermetalle (UMI Zellprofil Plus)
+AR: المعادن الثقيلة (UMI Zellprofil Plus)
+
+DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
+AR: مع Longevity Kompass Plus يمكن عند الطلب ومقابل رسوم إضافية إجراء فحص متابعة بعد 6 أشهر.
+
+DE: UMI Zellprofil
+AR: =
+
+DE: alle Werte aus dem UMI Kernprofil
+AR: جميع قيم UMI Kernprofil
+
+DE: HOMA-Index (Insulinresistenz)
+AR: مؤشر HOMA (مقاومة الإنسولين)
+
+DE: Mitochondrienfunktion
+AR: وظيفة الميتوكوندريا
+
+DE: Coenzym Q10
+AR: الإنزيم المساعد Q10
+
+DE: Glutathion (oxidiert und reduziert)
+AR: الغلوتاثيون (المؤكسد والمختزل)
+
+DE: Interleukin-6
+AR: الإنترلوكين 6
+
+DE: Nitrotyrosin
+AR: النيتروتيروزين
+
+DE: Lipidperoxidation und oxidiertes LDL
+AR: أكسدة الدهون الفوقية وLDL المؤكسد
+
+DE: UMI Zellprofil Plus, zusätzlich
+AR: UMI Zellprofil Plus، إضافةً إلى ذلك
+
+DE: Schwermetalle
+AR: المعادن الثقيلة
+
+DE: Behandlungspakete · Messen und behandeln
+AR: باقات العلاج · القياس والعلاج
+
+DE: Longevity Behandlungspakete
+AR: باقات علاج طول العمر
+
+DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
+AR: تبدأ الباقتان بـ Longevity Kompass Plus وتجمعان بين القياس والعلاجات الهادفة. كل سعر يشمل الباقة بأكملها.
+
+DE: Behandlungspaket
+AR: باقة علاج
+
+DE: Longevity Aufbruch
+AR: =
+
+DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
+AR: تشخيص شامل إضافةً إلى تسريب وريدي وجلستي فرط حرارة.
+
+DE: Jahresbegleitung
+AR: متابعة على مدار العام
+
+DE: Longevity 365
+AR: =
+
+DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
+AR: عام من المتابعة الطبية مع تشخيص شامل وعلاجات متنوعة.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
+AR: (يشمل مختبر UMI Zellprofil Plus مرتين بنحو {€})
+
+DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
+AR: Longevity Kompass Plus (استشارة، تحليل الجهاز العصبي اللاإرادي، تصوير بالموجات فوق الصوتية،
+
+DE: UMI Zellprofil Plus
+AR: =
+
+DE: mit Schwermetallen, Befundbesprechung)
+AR: مع المعادن الثقيلة، استشارة النتائج)
+
+DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
+AR: تسريب Mito Plus (تركيبة للميتوكوندريا مع السبيرميدين)
+
+DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
+AR: INUSpherese® مع تسريب وريدي مرافق (فيتامين C، الغلوتاثيون، مركّب B)
+
+DE: Beratung
+AR: استشارة
+
+DE: Pflanzenwissen
+AR: معرفة النباتات
+
+DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
+AR: فهم النباتات الطبية واستخدامها بأمان، مع Phytopraktikerin لدينا (مستشارة في طب الأعشاب). وكذلك في سن اليأس.
+
+DE: › Longevity Kompass
+AR: › Longevity Kompass
+
+DE: Paket · UMI Longevity
+AR: باقة · UMI Longevity
+
+DE: Longevity Kompass: dein Longevity-Check in Stuttgart
+AR: Longevity Kompass: فحص طول العمر الخاص بكم في شتوتغارت
+
+DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
+AR: اعرفوا أين تقفون. يقيس Longevity Kompass ما يهمّ للتقدم في العمر بصحة: الالتهاب وسكر الدم ودهون الدم والعناصر الغذائية الدقيقة وجهازكم العصبي. بعد ذلك تحصلون على خطة شخصية.
+
+DE: Entspannte Frau auf dem Sofa
+AR: امرأة مسترخية على أريكة
+
+DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
+AR: هذه القيم المخبرية جزء من Longevity Kompass (UMI Zellprofil)
+
+DE: Alle UMI Laborprofile
+AR: جميع الملفات المخبرية لدى UMI (بالألمانية)
+
+DE: Longevity Kompass Plus (UMI Zellprofil Plus)
+AR: =
+
+DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
+AR: إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو {€} (يشمل مختبر UMI Zellprofil Plus بنحو {€}).
+
+DE: Die Wechseljahre mit Pflanzenwissen begleiten.
+AR: مرافقة سن اليأس بمعرفة النباتات.
+
+DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
+AR: هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.
+
+DE: Zur Beratung Pflanzenwissen
+AR: إلى استشارة معرفة النباتات (بالألمانية)
+
+DE: Sprechzimmer der Praxis UMI Stuttgart
+AR: غرفة الاستشارة في UMI Stuttgart
+
+DE: Was enthalten ist
+AR: ما المشمول
+
+DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
+AR: استشارة طول العمر مع الطبيبة (نحو 45 دقيقة)
+
+DE: Laborprofil
+AR: الملف المخبري
+
+DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
+AR: : نحو 45 قيمة، الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA
+
+DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
+AR: قيم الكلى: الكرياتينين واليوريا والسيستاتين C وحمض اليوريك
+
+DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
+AR: قيم الكبد: GGT وAST (GOT) وALT (GPT) والبيليروبين وALP وCHE
+
+DE: Vitamin D (25-OH)
+AR: فيتامين د (25-OH)
+
+DE: hs-CRP (stille Entzündung)
+AR: hs-CRP (الالتهاب الصامت)
+
+DE: Ferritin (Eisenspeicher)
+AR: الفيريتين (مخزون الحديد)
+
+DE: Alle UMI Laborprofile →
+AR: جميع الملفات المخبرية لدى UMI (بالألمانية) ←
+
+DE: Nervensystem-Messung (VNS)
+AR: قياس الجهاز العصبي (اللاإرادي)
+
+DE: Auswertung mit persönlichem Plan
+AR: التقييم مع خطة شخصية
+
+DE: Ziele, Vorgeschichte, Lebensstil.
+AR: الأهداف والتاريخ المرضي ونمط الحياة.
+
+DE: Blutabnahme und VNS-Messung
+AR: سحب الدم وقياس الجهاز العصبي اللاإرادي
+
+DE: am selben Termin, nüchtern.
+AR: في الموعد نفسه، على الريق.
+
+DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+AR: بعد نحو أسبوعين إلى ثلاثة أسابيع في العيادة. وإذا كنتم تقيمون خارج ولاية بادن-فورتمبيرغ، فهو ممكن أيضًا عبر الهاتف أو الفيديو.
+
+DE: nach 3 oder 6 Monaten, wenn du magst.
+AR: بعد 3 أو 6 أشهر، إن رغبتم.
+
+DE: Passt zu dir, wenn …
+AR: مناسب لكم إذا …
+
+DE: Passt zu Ihnen, wenn …
+AR: مناسب لكم إذا …
+
+DE: du gesund bist und wissen willst, wo du stehst
+AR: كنتم بصحة جيدة وتريدون معرفة أين تقفون
+
+DE: du gezielt etwas tun willst statt zu raten
+AR: كنتم تريدون التصرف بشكل هادف بدلًا من التخمين
+
+DE: du Wert auf eine ärztliche Einordnung legst
+AR: كنتم تقدّرون التقييم الطبي
+
+DE: Eher nicht, wenn …
+AR: أقل ملاءمة إذا …
+
+DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
+AR: كانت لديكم شكاوى حادة؛ عندها يكون Energie-Kompass أو استشارة أولى في UMI الطب أنسب
+
+DE: du nur einzelne Werte ohne Gespräch willst
+AR: كنتم تريدون قيمًا منفردة فقط دون استشارة
+
+DE: Muss ich nüchtern kommen?
+AR: هل يجب أن آتي على الريق؟
+
+DE: Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt.
+AR: نعم، يُرجى الحضور لسحب الدم على الريق. يُسمح بشرب الماء.
+
+DE: Zahlt die Krankenversicherung?
+AR: هل يدفع التأمين الصحي؟
+
+DE: Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+AR: لا تُعوَّض عادةً الفحوصات الوقائية دون شكاوى. يسعدنا إطلاعكم على التكاليف مسبقًا، وإن رغبتم في صورة تقدير للتكاليف أيضًا.
+
+DE: Was passiert nach dem Check?
+AR: ماذا يحدث بعد الفحص؟
+
+DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
+AR: تحصلون على خطة. وبحسب النتائج قد تتعلق بالتغذية أو الحركة أو العناصر الغذائية الدقيقة أو تسريب وريدي، أو ببساطة بموعد متابعة بعد ستة أشهر.
+
+DE: Nach dem Check: gezielt auftanken.
+AR: بعد الفحص: استعادة الطاقة بشكل هادف.
+
+DE: Zur NAD+-Kur
+AR: إلى كورس NAD+ (بالألمانية)

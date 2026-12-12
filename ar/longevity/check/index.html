@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longevity Kompass: فحص طول العمر في شتوتغارت · UMI Longevity</title>
+<meta name="description" content="Longevity Kompass في UMI Stuttgart: فحص طبي لطول العمر الصحي مع ملف مخبري وقياسات وخطة شخصية.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/longevity/check/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/check/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/check/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/check/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/check/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/check/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/check/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/check/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/check/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Longevity Kompass: فحص طول العمر في شتوتغارت · UMI Longevity">
+<meta property="og:description" content="Longevity Kompass في UMI Stuttgart: فحص طبي لطول العمر الصحي مع ملف مخبري وقياسات وخطة شخصية.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل يجب أن آتي على الريق؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، يُرجى الحضور لسحب الدم على الريق. يُسمح بشرب الماء."}}, {"@type": "Question", "name": "هل يدفع التأمين الصحي؟", "acceptedAnswer": {"@type": "Answer", "text": "لا تُعوَّض عادةً الفحوصات الوقائية دون شكاوى. يسعدنا إطلاعكم على التكاليف مسبقًا، وإن رغبتم في صورة تقدير للتكاليف أيضًا."}}, {"@type": "Question", "name": "ماذا يحدث بعد الفحص؟", "acceptedAnswer": {"@type": "Answer", "text": "تحصلون على خطة. وبحسب النتائج قد تتعلق بالتغذية أو الحركة أو العناصر الغذائية الدقيقة أو تسريب وريدي، أو ببساطة بموعد متابعة بعد ستة أشهر."}}]}</script>
+</head>
+<body class="lon" data-seite="ar/longevity/check">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../../longevity/check/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/check/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/check/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/check/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/check/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/check/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../../inuspherese/">INUSpherese®‎</a><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../">طول العمر</a><a href="../../internal-medicine/">الفحوصات الشاملة</a><a href="../../vouchers/" class="hl">قسائم الهدايا</a><a href="../../your-visit/" class="mob-only">زيارتكم</a><a href="../../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a> › <a href="../">UMI Longevity</a> › Longevity Kompass</nav><span class="eyebrow">باقة · UMI Longevity</span>
+<h1>Longevity Kompass: فحص طول العمر الخاص بكم في شتوتغارت</h1>
+<p class="lead">اعرفوا أين تقفون. يقيس Longevity Kompass ما يهمّ للتقدم في العمر بصحة: الالتهاب وسكر الدم ودهون الدم والعناصر الغذائية الدقيقة وجهازكم العصبي. بعد ذلك تحصلون على خطة شخصية.</p><p class="price-line"><b>السعر: نحو 782 €<span class="preis-davon">(يشمل مختبر UMI Zellprofil بنحو 442 €)</span></b> · وفق GOÄ، تقدير التكاليف عند الطلب</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15817047&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=check-ups-und-pakete&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a><a class="btn ghost" href="tel:+4971140795002">اتصال: ‎+49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/entspannt.jpg" alt="امرأة مسترخية على أريكة" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+<section class="tight"><div class="wrap"><div class="box"><h3>هذه القيم المخبرية جزء من Longevity Kompass (UMI Zellprofil)</h3><ul class="checklist"><li>جميع قيم UMI Kernprofil</li><li>مؤشر HOMA (مقاومة الإنسولين)</li><li>وظيفة الميتوكوندريا</li><li>الإنزيم المساعد Q10</li><li>الغلوتاثيون (المؤكسد والمختزل)</li><li>الإنترلوكين 6</li><li>النيتروتيروزين</li><li>أكسدة الدهون الفوقية وLDL المؤكسد</li></ul><p class="small muted" style="margin:8px 0 0">نحو 500 قيمة مخبرية متاحة. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا. <a href="../../../labordiagnostik/#laborprofile">جميع الملفات المخبرية لدى UMI (بالألمانية)</a></p></div>
+<div class="box hervor" style="margin-top:16px"><h3>Longevity Kompass Plus (UMI Zellprofil Plus)</h3><p>إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو 906 € (يشمل مختبر UMI Zellprofil Plus بنحو 566 €).</p></div>
+<div class="box" style="margin-top:16px"><p><b>مرافقة سن اليأس بمعرفة النباتات.</b> هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.</p><p style="margin:0"><a href="../../../longevity/pflanzenwissen/#wechseljahre">إلى استشارة معرفة النباتات (بالألمانية)</a></p></div></div></section><section class="bildband"><img src="../../../assets/img/fotos/band-sprechzimmer-1.jpg" alt="غرفة الاستشارة في UMI Stuttgart" width="2000" height="800" loading="lazy"></section><section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>ما المشمول</h2><ul class="checklist"><li>استشارة طول العمر مع الطبيبة (نحو 45 دقيقة)</li><li><details class="profil-auf"><summary>الملف المخبري <b>UMI Zellprofil</b>: نحو 45 قيمة، الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA</summary><ul class="punkte"><li>تعداد دم كامل مع الصيغة التفريقية</li><li>قيم الكلى: الكرياتينين واليوريا والسيستاتين C وحمض اليوريك</li><li>قيم الكبد: GGT وAST (GOT) وALT (GPT) والبيليروبين وALP وCHE</li><li>الصوديوم والبوتاسيوم والكالسيوم والمغنيسيوم</li><li>فيتامين د (25-OH)</li><li>الكوليسترول وHDL وLDL والدهون الثلاثية</li><li>HbA1c (سكر الدم على المدى الطويل)</li><li>hs-CRP (الالتهاب الصامت)</li><li>الفيريتين (مخزون الحديد)</li><li>مؤشر HOMA (مقاومة الإنسولين)</li><li>وظيفة الميتوكوندريا</li><li>الإنزيم المساعد Q10</li><li>الغلوتاثيون (المؤكسد والمختزل)</li><li>الإنترلوكين 6</li><li>النيتروتيروزين</li><li>أكسدة الدهون الفوقية وLDL المؤكسد</li></ul><p class="small muted" style="margin:6px 0 0">نحو 500 قيمة مخبرية متاحة، وقيم أخرى عند الطلب في الاستشارة. <a href="../../../labordiagnostik/#laborprofile">جميع الملفات المخبرية لدى UMI (بالألمانية) ←</a></p></details></li><li>قياس الجهاز العصبي (اللاإرادي)</li><li>تصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)</li><li>التقييم مع خطة شخصية</li></ul></div>
+<div><h2>سير العلاج</h2><ol class="steps"><li><b>استشارة طول العمر</b> الأهداف والتاريخ المرضي ونمط الحياة.</li><li><b>سحب الدم وقياس الجهاز العصبي اللاإرادي</b> في الموعد نفسه، على الريق.</li><li><b>التقييم</b> بعد نحو أسبوعين إلى ثلاثة أسابيع في العيادة. وإذا كنتم تقيمون خارج ولاية بادن-فورتمبيرغ، فهو ممكن أيضًا عبر الهاتف أو الفيديو.</li><li><b>متابعة</b> بعد 3 أو 6 أشهر، إن رغبتم.</li></ol></div></div></div></section><section><div class="wrap"><div class="grid g3">
+<div class="box"><h3>مناسب لكم إذا …</h3><ul class="checklist"><li>كنتم بصحة جيدة وتريدون معرفة أين تقفون</li><li>كنتم تريدون التصرف بشكل هادف بدلًا من التخمين</li><li>كنتم تقدّرون التقييم الطبي</li></ul></div>
+<div class="box"><h3>أقل ملاءمة إذا …</h3><ul class="checklist"><li>كانت لديكم شكاوى حادة؛ عندها يكون Energie-Kompass أو استشارة أولى في UMI الطب أنسب</li><li>كنتم تريدون قيمًا منفردة فقط دون استشارة</li></ul></div>
+<div class="box"><h3>التكاليف</h3><p>تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. لا تعوّض شركات التأمين الصحي الخاص عادةً خدمات الوقاية.</p><p style="margin:0"><a href="../../../kosten/">المزيد عن التكاليف والتعويض (بالألمانية)</a></p></div></div></div></section><section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle، المديرة الطبية، طبيبة الطب الباطني" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>المديرة الطبية، طبيبة الطب الباطني</p></div></div></div>
+<p style="margin-top:20px"><a href="../../../ueber-uns/">تعرّفوا على الفريق كاملًا (بالألمانية)</a></p></div></section><section class="bg-white" id="kompass"><div class="wrap"><span class="eyebrow">فحص · القياس</span><h2>Longevity Kompass: قيسوا أين تقفون</h2><p class="muted" style="max-width:720px">مرحلتان للقياس: أين تقفون، وما الذي يحتاجه جسمكم؟ مع ملف مخبري وتصوير بالموجات فوق الصوتية واستشارة نتائج مفصّلة.</p>
+<div style="margin-top:24px"><div class="treppe n2"><div class="treppe-karte t1"><span class="treppe-stufe">المرحلة 1</span><h3>Longevity Kompass</h3><p class="treppe-labor"><b>نحو 45 قيمة مخبرية</b></p><p class="small muted">فحص طول العمر مع UMI Zellprofil.</p><p class="price">نحو 782 €<span class="preis-davon">(يشمل مختبر UMI Zellprofil بنحو 442 €)</span></p></div><div class="treppe-karte t2"><span class="treppe-stufe">المرحلة 2</span><h3>Longevity Kompass Plus</h3><p class="treppe-labor"><b>نحو 45 قيمة مخبرية +‎ المعادن الثقيلة</b></p><p class="small muted">فحص طول العمر مع UMI Zellprofil Plus.</p><p class="price">نحو 906 €<span class="preis-davon">(يشمل مختبر UMI Zellprofil Plus بنحو 566 €)</span></p></div></div><div class="treppe-tabelle n2"><table><thead><tr><th>مشمول في الباقة</th><th>Kompass</th><th>Kompass Plus</th></tr></thead><tbody><tr><td>استشارة طبية (نحو 60 دقيقة)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>قياس الجهاز العصبي اللاإرادي</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>تصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>استشارة النتائج (نحو 30 دقيقة)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>UMI Zellprofil: الملف الأساسي إضافةً إلى طاقة الخلايا وحماية الخلايا والالتهاب الصامت ومؤشر HOMA</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>المعادن الثقيلة (UMI Zellprofil Plus)</td><td class="nein">–</td><td class="ja">✓</td></tr></tbody></table></div><p class="small muted" style="margin:8px 0 0">مع Longevity Kompass Plus يمكن عند الطلب ومقابل رسوم إضافية إجراء فحص متابعة بعد 6 أشهر.</p><details class="labor" style="margin-top:12px"><summary>جميع القيم المخبرية بالتفصيل</summary><p class="small" style="margin:8px 0 4px"><b>UMI Zellprofil</b></p><ul class="checklist"><li>جميع قيم UMI Kernprofil</li><li>مؤشر HOMA (مقاومة الإنسولين)</li><li>وظيفة الميتوكوندريا</li><li>الإنزيم المساعد Q10</li><li>الغلوتاثيون (المؤكسد والمختزل)</li><li>الإنترلوكين 6</li><li>النيتروتيروزين</li><li>أكسدة الدهون الفوقية وLDL المؤكسد</li></ul><p class="small" style="margin:8px 0 4px"><b>UMI Zellprofil Plus، إضافةً إلى ذلك</b></p><ul class="checklist"><li>المعادن الثقيلة</li></ul><p class="small muted" style="margin:10px 0 0">نحو 500 قيمة مخبرية متاحة. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا.</p></details></div>
+</div></section><section class="bg-soft" id="pakete"><div class="wrap"><span class="eyebrow">باقات العلاج · القياس والعلاج</span><h2>باقات علاج طول العمر</h2><p class="muted" style="max-width:720px">تبدأ الباقتان بـ Longevity Kompass Plus وتجمعان بين القياس والعلاجات الهادفة. كل سعر يشمل الباقة بأكملها.</p>
+<div style="margin-top:24px"><div class="treppe n2"><div class="treppe-karte t1"><span class="treppe-stufe">باقة علاج</span><h3>Longevity Aufbruch</h3><p class="small muted">تشخيص شامل إضافةً إلى تسريب وريدي وجلستي فرط حرارة.</p><p class="price">نحو 1.880 €<span class="preis-davon">(يشمل مختبر UMI Zellprofil Plus بنحو 566 €)</span></p></div><div class="treppe-karte t2"><span class="treppe-stufe">متابعة على مدار العام</span><h3>Longevity 365</h3><p class="small muted">عام من المتابعة الطبية مع تشخيص شامل وعلاجات متنوعة.</p><p class="price">نحو 23.330 €<span class="preis-davon">(يشمل مختبر UMI Zellprofil Plus مرتين بنحو 1.131 €)</span></p></div></div><div class="treppe-tabelle n2"><table><thead><tr><th>مشمول في الباقة</th><th>Aufbruch</th><th>365</th></tr></thead><tbody><tr><td>Longevity Kompass Plus (استشارة، تحليل الجهاز العصبي اللاإرادي، تصوير بالموجات فوق الصوتية، <a href="../../../labordiagnostik/#umi-zellprofil-plus" style="text-decoration:underline">UMI Zellprofil Plus</a> مع المعادن الثقيلة، استشارة النتائج)</td><td class="ja">✓</td><td class="ja">2×</td></tr><tr><td>تسريب Mito Plus (تركيبة للميتوكوندريا مع السبيرميدين)</td><td class="ja">✓</td><td class="ja">4×</td></tr><tr><td>فرط الحرارة لكامل الجسم (بالألمانية)</td><td class="ja">2×</td><td class="ja">4×</td></tr><tr><td>INUSpherese®‎ مع تسريب وريدي مرافق (فيتامين C، الغلوتاثيون، مركّب B)</td><td class="nein">–</td><td class="ja">5×</td></tr><tr><td>فصادة H.E.L.P.‎<sup class="stern">*</sup></td><td class="nein">–</td><td class="ja">3×</td></tr></tbody></table></div><p class="small muted" style="margin:8px 0 0">الأرقام في الجدول: العدد المشمول في الباقة.</p></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> متاح ابتداءً من مطلع 2027</p><div class="hint" style="margin-top:20px"><p><b>باقاتنا مجرد اقتراحات.</b> تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.</p></div><p class="small muted" style="margin-top:16px">جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>هل يجب أن آتي على الريق؟</summary><div>نعم، يُرجى الحضور لسحب الدم على الريق. يُسمح بشرب الماء.</div></details><details><summary>هل يدفع التأمين الصحي؟</summary><div>لا تُعوَّض عادةً الفحوصات الوقائية دون شكاوى. يسعدنا إطلاعكم على التكاليف مسبقًا، وإن رغبتم في صورة تقدير للتكاليف أيضًا.</div></details><details><summary>ماذا يحدث بعد الفحص؟</summary><div>تحصلون على خطة. وبحسب النتائج قد تتعلق بالتغذية أو الحركة أو العناصر الغذائية الدقيقة أو تسريب وريدي، أو ببساطة بموعد متابعة بعد ستة أشهر.</div></details></div></section><section class="bg-soft"><div class="wrap"><div class="split wide"><div>
+<span class="eyebrow">وبعد ذلك</span><h2>بعد الفحص: استعادة الطاقة بشكل هادف.</h2></div>
+<div class="btns" style="align-self:center"><a href="../../../longevity/nad-infusion/" class="btn">إلى كورس NAD+‎ (بالألمانية)</a><a class="btn ghost" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15817047&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=check-ups-und-pakete&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div></div></div></section><section class="tight"><div class="wrap"><div class="hint"><p>هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من 50 € وهي صالحة لجميع الخدمات.</p><a href="../../vouchers/" class="btn ghost small">إلى قسائم الهدايا</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../../inuspherese/">INUSpherese®‎</a></li><li><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">نظرة عامة</a></li><li><a href="./">Longevity Kompass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../../contact/">المواعيد والتواصل</a></li><li><a href="../../your-visit/">زيارتكم</a></li>
+<li><a href="../../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">البيانات القانونية</a> · <a href="../../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../../gutscheinbedingungen/">شروط القسائم (بالألمانية)</a> · <a href="../../../widerruf/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

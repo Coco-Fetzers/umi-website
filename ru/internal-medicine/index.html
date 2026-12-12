@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Терапия и чек-апы в Штутгарте · UMI Медицина</title>
+<meta name="description" content="Тщательное терапевтическое обследование в Штутгарте-Файхингене: анализы, ЭКГ в покое и УЗИ брюшной полости. Чек-апы UMI Kompass Start, Plus и Vital.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/internal-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/internistische-sprechstunde/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/internal-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/internal-medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/internal-medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/internal-medicine/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/internal-medicine/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/internal-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/internistische-sprechstunde/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Терапия и чек-апы в Штутгарте · UMI Медицина">
+<meta property="og:description" content="Тщательное терапевтическое обследование в Штутгарте-Файхингене: анализы, ЭКГ в покое и УЗИ брюшной полости. Чек-апы UMI Kompass Start, Plus и Vital.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Заменяет ли это моего семейного врача?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Мы охотно сотрудничаем с Вашим семейным врачом и по желанию отправим ему заключение."}}, {"@type": "Question", "name": "Возмещается ли обследование?", "acceptedAnswer": {"@type": "Answer", "text": "При наличии медицинского повода частные страховые компании и Beihilfe, как правило, возмещают расходы согласно своим условиям. Чисто профилактические чек-апы часто возмещаются лишь частично."}}]}</script>
+</head>
+<body class="med" data-seite="ru/internal-medicine">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../internistische-sprechstunde/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/internal-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/internal-medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/internal-medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/internal-medicine/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/internal-medicine/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="./" aria-current="page">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › <a href="../../medizin/">UMI Медицина</a> › Терапия</nav><span class="eyebrow">Направление · UMI Медицина</span>
+<h1>Терапия (внутренние болезни) в Штутгарте-Файхингене</h1>
+<p class="lead">Тщательное терапевтическое обследование с анализами, ЭКГ в покое и УЗИ верхней части живота. Для выяснения причин жалоб и как комплексный профилактический чек-ап.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13521000&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=internistische-sprechstunde&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a><a class="btn ghost" href="tel:+4971140795002">Позвонить</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/ekg.jpg" alt="Кривая ЭКГ на бумаге" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Для кого</h2><ul class="checklist"><li>Вы хотите, чтобы Ваши жалобы оценил врач-терапевт</li><li>Вы хотите пройти комплексный профилактический чек-ап как частный пациент или за свой счёт</li><li>Вам нужно второе мнение по результатам обследований</li></ul></div>
+<div><h2>Как мы действуем</h2><ol class="steps"><li><b>Первичная консультация и осмотр</b> Анамнез, физикальный осмотр, артериальное давление, пульс и сатурация кислорода.</li><li><b>Инструментальные исследования</b> ЭКГ в покое, УЗИ верхней части живота (печень, желчный пузырь, поджелудочная железа, почки), при необходимости исследование функции лёгких.</li><li><b>Лабораторные анализы</b> Скрининг функций печени, почек и щитовидной железы, расширяемый в зависимости от вопроса.</li><li><b>Консультация по результатам</b> Результаты, рекомендации и при необходимости план лечения.</li></ol></div></div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-sprechzimmer-2.jpg" alt="Смотровой кабинет с кушеткой" width="2000" height="800" loading="lazy"></section>
+
+<section><div class="wrap"><div class="grid g2"><a href="../../energie-check/" class="card"><span class="tag">См. также</span><h3>Energie-Kompass</h3><p>При длительном истощении без ясной причины.</p><span class="more">К Energie-Kompass (на немецком) →</span></a><div class="box"><h3>Стоимость</h3><p>Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.</p><p style="margin:0"><a href="../../kosten/">Подробнее о стоимости и возмещении (на немецком)</a></p></div></div></div></section>
+<section><div class="wrap"><h2>Кто о Вас заботится</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, медицинский руководитель, врач-терапевт" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Медицинский руководитель, врач-терапевт</p></div></div></div>
+<p style="margin-top:20px"><a href="../../ueber-uns/">Познакомиться со всей командой (на немецком)</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Пакеты</span><h2>UMI Kompass: Start, Plus и Vital</h2><p class="muted" style="max-width:720px">Три последовательные ступени: от консультации с измерением до комплексного лабораторного профиля.</p>
+<div style="margin-top:24px"><div class="treppe n3"><div class="treppe-karte t1"><span class="treppe-stufe">Ступень 1</span><h3>UMI Kompass Start</h3><p class="treppe-labor"><b>без лабораторных анализов</b></p><p class="small muted">Чек-ап с консультацией врача и анализом вегетативной нервной системы (ВНС).</p><p class="price">ок. 280 €</p></div><div class="treppe-karte t2"><span class="treppe-stufe">Ступень 2</span><h3>UMI Kompass Plus</h3><p class="treppe-labor"><b>около 35 лабораторных показателей</b></p><p class="small muted">Чек-ап с UMI Kernprofil (базовый профиль).</p><p class="price">ок. 416 €<span class="preis-davon">(в том числе лаборатория UMI Kernprofil ок. 136 €)</span></p></div><div class="treppe-karte t3"><span class="treppe-stufe">Ступень 3</span><h3>UMI Kompass Vital</h3><p class="treppe-labor"><b>около 50 лабораторных показателей</b></p><p class="small muted">Чек-ап с UMI Vitalprofil.</p><p class="price">ок. 910 €<span class="preis-davon">(в том числе лаборатория UMI Vitalprofil ок. 631 €)</span></p></div></div><div class="treppe-tabelle n3"><table><thead><tr><th>Входит в пакет</th><th>Start</th><th>Plus</th><th>Vital</th></tr></thead><tbody><tr><td>Консультация врача (ок. 60 минут)</td><td class="ja">✓</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Измерение вегетативной нервной системы (ВНС)</td><td class="ja">✓</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Анализ газов крови (BGA)<sup class="stern">*</sup></td><td class="ja">✓</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Консультация по результатам (ок. 30 минут)</td><td class="ja">✓</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>UMI Kernprofil: анализ крови, почечные и печёночные показатели, минералы, витамин D, липиды крови, HbA1c, hs-CRP, ферритин</td><td class="nein">–</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>UMI Vitalprofil дополнительно: Lp(a), витамины группы B и фолиевая кислота, индекс омега-3, микроэлементы, оксидативный стресс, насыщение трансферрина</td><td class="nein">–</td><td class="nein">–</td><td class="ja">✓</td></tr><tr><td><b>Лабораторные анализы</b></td><td><b>без лабораторных анализов</b></td><td><b>около 35 лабораторных показателей</b></td><td><b>около 50 лабораторных показателей</b></td></tr></tbody></table></div><details class="labor" style="margin-top:12px"><summary>Все лабораторные показатели подробно</summary><p class="small" style="margin:8px 0 4px"><b>UMI Kernprofil</b></p><ul class="checklist"><li>Развёрнутый анализ крови с лейкоцитарной формулой</li><li>Почечные и печёночные показатели</li><li>Натрий, калий, кальций, магний</li><li>Витамин D</li><li>Холестерин, ЛПВП, ЛПНП, триглицериды</li><li>HbA1c (долгосрочный уровень сахара)</li><li>hs-CRP</li><li>Ферритин</li></ul><p class="small" style="margin:8px 0 4px"><b>UMI Vitalprofil, дополнительно</b></p><ul class="checklist"><li>Липопротеин(a)</li><li>Витамины B1, B2, B6, B12 и фолиевая кислота</li><li>Индекс омега-3</li><li>Селен, цинк, медь, марганец</li><li>Малоновый диальдегид (МДА) и окисленные ЛПНП</li><li>Насыщение трансферрина</li></ul><p class="small muted" style="margin:10px 0 0">Доступно около 500 лабораторных показателей. На консультации мы охотно выберем и другие.</p></details></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> доступно с начала 2027 года</p><div class="hint" style="margin-top:20px"><p><b>Наши пакеты — это предложения.</b> В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.</p></div><p class="small muted" style="margin-top:16px">Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Заменяет ли это моего семейного врача?</summary><div>Нет. Мы охотно сотрудничаем с Вашим семейным врачом и по желанию отправим ему заключение.</div></details><details><summary>Возмещается ли обследование?</summary><div>При наличии медицинского повода частные страховые компании и Beihilfe, как правило, возмещают расходы согласно своим условиям. Чисто профилактические чек-апы часто возмещаются лишь частично.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Хотите подарить кому-то время для здоровья? Наши подарочные сертификаты — от 50 €, действуют на все услуги.</p><a href="../vouchers/" class="btn ghost small">К сертификатам</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="./">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../../gutscheinbedingungen/">Условия сертификатов (на немецком)</a> · <a href="../../widerruf/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

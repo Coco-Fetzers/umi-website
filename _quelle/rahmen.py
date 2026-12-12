@@ -505,23 +505,25 @@ def _alternativen(de_pfad):
 
 
 def sprachleiste(page, lang):
-    """Schmale Leiste ganz oben auf jeder Seite (CoCo 12.12.2026): Deutsch | English. Läuft beim Scrollen mit weg."""
+    """Schmale Leiste ganz oben auf jeder Seite (CoCo 12.12.2026): Deutsch | English | … Läuft beim Scrollen mit weg.
+    Auf schmalen Bildschirmen nur die Kürzel (DE EN FR …)."""
     import sprachen
     aktiv = sprachen.aktiv()
     if not aktiv:
         return ""
-    eintraege = [("de", "Deutsch", page.path if lang != "de" else None)]
+    eintraege = [("de", "Deutsch", "DE", page.path if lang != "de" else None)]
     for l in aktiv:
         m = sprachen.modul(l)
         ziel = _ALT.get(page.path, {}).get(l, m.START)
-        eintraege.append((l, m.NAME, ziel if l != lang else None))
+        eintraege.append((l, m.NAME, m.KURZ, ziel if l != lang else None))
     teile = []
-    for l, name, ziel in eintraege:
+    for l, name, kurz, ziel in eintraege:
+        innen = f'<span class="sl-lang">{name}</span><span class="sl-kurz" aria-hidden="true">{kurz}</span>'
         if ziel is None:
-            teile.append(f'<span aria-current="true" lang="{l}">{name}</span>')
+            teile.append(f'<b aria-current="true" lang="{l}">{innen}</b>')
         else:
-            teile.append(f'<a href="{rel(ziel + "/" if ziel else "")}" hreflang="{l}" lang="{l}">{name}</a>')
-    label = "Sprache" if lang == "de" else "Language"
+            teile.append(f'<a href="{rel(ziel + "/" if ziel else "")}" hreflang="{l}" lang="{l}" title="{name}">{innen}</a>')
+    label = "Sprache" if lang == "de" else sprachen.modul(lang).SPRACHE
     return f'<nav class="sprachleiste" aria-label="{label}"><div class="wrap">{"".join(teile)}</div></nav>\n'
 
 
@@ -591,6 +593,10 @@ def _dokument(page, body, lds, lang, ziel):
 </html>
 """
     html = _geschuetzte_leerzeichen(html)
+    if richtung:
+        html = sprachen.bidi(html)
+    if lang == "tr":
+        html = sprachen.marken_lateinisch(html)
     out = os.path.join(ROOT, ziel, "index.html") if page.path != "404" else os.path.join(ROOT, "404.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
@@ -657,6 +663,12 @@ def main():
     import sprachen
     pages = seiten.PAGES
     _ALT.update(sprachen.zuordnung())
+    # Sprachordner, die (noch) nicht live sind, gehören nicht in den Live-Bau (sonst stoppt die
+    # noindex-Prüfung in _deploy/deploy.sh); im Vorschau-Bau werden sie neu erzeugt.
+    import shutil
+    for lang in sprachen.SPRACHEN:
+        if lang not in sprachen.aktiv() and os.path.isdir(os.path.join(ROOT, lang)):
+            shutil.rmtree(os.path.join(ROOT, lang))
     for p in pages:
         render(p)
     for o, n in C.WEITERLEITUNGEN:

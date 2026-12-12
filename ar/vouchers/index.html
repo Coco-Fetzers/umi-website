@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قسائم هدايا صحية في شتوتغارت · UMI</title>
+<meta name="description" content="قسائم هدايا من UMI Stuttgart ابتداءً من 50 €، صالحة لجميع الخدمات لمدة ثلاث سنوات. تُرسل بصيغة PDF عبر البريد الإلكتروني.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/vouchers/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/vouchers/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/vouchers/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="قسائم هدايا صحية في شتوتغارت · UMI">
+<meta property="og:description" content="قسائم هدايا من UMI Stuttgart ابتداءً من 50 €، صالحة لجميع الخدمات لمدة ثلاث سنوات. تُرسل بصيغة PDF عبر البريد الإلكتروني.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "فيمَ يمكن استخدام القسيمة؟", "acceptedAnswer": {"@type": "Answer", "text": "لجميع خدمات UMI Stuttgart، في UMI الطب وUMI Longevity على حدّ سواء. نناقش الخدمة المناسبة مع متلقّي القسيمة بهدوء في الاستشارة الطبية."}}, {"@type": "Question", "name": "ما مدة صلاحية القسيمة؟", "acceptedAnswer": {"@type": "Answer", "text": "حتى 31 ديسمبر من السنة الثالثة بعد الشراء. فالقسيمة المشتراة في 2026 صالحة حتى 31 ديسمبر 2029."}}, {"@type": "Question", "name": "كيف أحصل على القسيمة؟", "acceptedAnswer": {"@type": "Answer", "text": "دائمًا بصيغة PDF عبر البريد الإلكتروني، سواء اشتريتم عبر الإنترنت أو في العيادة أو بالهاتف. بعد الشراء عبر الإنترنت نُعدّ قسيمتكم برقم، وإن رغبتم مع اسم المتلقّي ورسالتكم، ونرسلها خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي. يمكنكم طباعتها أو إرسالها مباشرة."}}, {"@type": "Question", "name": "كيف يمكنني الدفع؟", "acceptedAnswer": {"@type": "Answer", "text": "عبر الإنترنت من خلال مزوّد الدفع Stripe، مثلًا ببطاقة الائتمان أو PayPal أو Apple Pay أو Google Pay. يصل تأكيد الدفع فورًا عبر البريد الإلكتروني، والقسيمة بصيغة PDF بعد ذلك بقليل."}}, {"@type": "Question", "name": "هل يمكنني العدول عن قسيمة اشتريتها عبر الإنترنت؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، خلال 14 يومًا من الشراء ودون ذكر أسباب. الطريقة الأسهل عبر إلغاء عقد (بالألمانية)، وستتلقون تأكيدًا بالاستلام. نعيد المبلغ بوسيلة الدفع نفسها."}}, {"@type": "Question", "name": "ماذا يحدث إذا كلّف العلاج أكثر أو أقل؟", "acceptedAnswer": {"@type": "Answer", "text": "تُخصم القسيمة من الفاتورة. يبقى المبلغ المتبقي رصيدًا محفوظًا، ويُدفع المبلغ الإضافي كالمعتاد."}}, {"@type": "Question", "name": "هل يمكنني اختيار المبلغ بنفسي؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، بالمبلغ الذي تختارونه ابتداءً من 50 €. تختارون المبلغ بعد النقر على «اختيار المبلغ»، ثم يظهر تلقائيًا على قسيمتكم."}}, {"@type": "Question", "name": "هل توجد خصومات أو قسائم لعلاج معيّن؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. بصفتنا عيادة طبية نقدّم قسائم هدايا بقيمتها الكاملة فقط. أما العلاج المناسب فلا يمكن تحديده إلا في الاستشارة الطبية."}}, {"@type": "Question", "name": "هل يمكنني إعطاء القسيمة لشخص آخر؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، القسيمة قابلة للنقل. وفي حال فقدانها نستبدلها عند تقديم إثبات الشراء مع رقم القسيمة."}}, {"@type": "Question", "name": "هل يعوّض التأمين الصحي الخدمات المدفوعة بالقسيمة؟", "acceptedAnswer": {"@type": "Answer", "text": "يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe. عادةً لا تُعوَّض خدمات الوقاية."}}]}</script>
+</head>
+<body class="dach" data-seite="ar/vouchers">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../gutscheine/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/vouchers/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/vouchers/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/vouchers/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/vouchers/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/vouchers/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpherese®‎</a><a href="../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="./" aria-current="page" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › قسائم الهدايا</nav><span class="eyebrow">قسائم هدايا من UMI Stuttgart</span>
+<h1>أهدوا <em>وقتًا للصحة.</em></h1>
+<p class="lead">قسائم هدايا بقيمة 150&nbsp;€ و300&nbsp;€ و450 € أو بمبلغ من اختياركم ابتداءً من 50 €، صالحة لجميع خدمات UMI Stuttgart لمدة ثلاث سنوات. اشتروا عبر الإنترنت وادفعوا بأمان واستلموها بصيغة PDF عبر البريد الإلكتروني للطباعة أو الإرسال. القسيمة نفسها باللغة الألمانية.</p>
+<div class="btns"><a href="#werte" class="btn">اختيار قسيمة</a><a href="#kaufen" class="btn ghost">طريقة الشراء</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div></div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="bg-white" id="werte"><div class="wrap">
+<span class="eyebrow">قسائم الهدايا</span>
+<h2>ثلاثة مبالغ ثابتة ومبلغ من اختياركم</h2>
+<p class="lead" style="margin-bottom:28px">المبلغ ثابت؛ ويختار متلقّي القسيمة الخدمة لاحقًا مع طبيبتنا. اختاروا ببساطة التصميم الذي يعجبكم أكثر.</p>
+<div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="g-150" data-titel="Kleine Gesundheitspause" aria-label="عرض قسيمة «Kleine Gesundheitspause» 150 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Kleine Gesundheitspause</div><div class="vline">استراحة لكم ولصحتكم وحدكم.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=gesundheit-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'gesundheit',t:Date.now()}))}catch(e){}">شراء 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="g-300" data-titel="Zeit für deine Gesundheit" aria-label="عرض قسيمة «Zeit für deine Gesundheit» 300 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Zeit für deine Gesundheit</div><div class="vline">وقت للنظر إلى صحتكم بهدوء.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=gesundheit-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'gesundheit',t:Date.now()}))}catch(e){}">شراء 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="g-450" data-titel="Gesundheit im Blick" aria-label="عرض قسيمة «Gesundheit im Blick» 450 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Gesundheit im Blick</div><div class="vline">أن تعرفوا أين تقفون وما الذي يمكنكم فعله بأنفسكم.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">شراء 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="عرض قسيمة «Gesundheit nach Wunsch» بمبلغ من اختياركم ابتداءً من 50 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Gesundheit nach Wunsch</div><div class="vline">مبلغ من اختياركم بالكامل.</div></div>
+<div class="amount wunsch">مبلغ من اختياركم<span class="ab">ابتداءً من 50 €</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=gesundheit">اختيار المبلغ</a></div></div>
+<div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="عرض قسيمة «Insight» 150 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Insight</div><div class="vline">هدية لأنفسكم في المستقبل.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=longevity-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'longevity',t:Date.now()}))}catch(e){}">شراء 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="l-300" data-titel="Atempause" aria-label="عرض قسيمة «Atempause» 300 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Atempause</div><div class="vline">هدية لأنفسكم في المستقبل.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=longevity-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'longevity',t:Date.now()}))}catch(e){}">شراء 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="l-450" data-titel="Fokus" aria-label="عرض قسيمة «Fokus» 450 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Fokus</div><div class="vline">هدية لأنفسكم في المستقبل.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">شراء 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="عرض قسيمة «Aufbruch» بمبلغ من اختياركم ابتداءً من 50 € بحجم كبير"><span class="vzoom"><span class="t">عرض </span>⤢</span>
+<div><div class="vname">Aufbruch</div><div class="vline">هدية لأنفسكم في المستقبل.</div></div>
+<div class="amount wunsch">مبلغ من اختياركم<span class="ab">ابتداءً من 50 €</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=longevity">اختيار المبلغ</a></div></div></div>
+<dialog class="gk-lightbox" id="gk-lightbox" aria-label="عرض القسيمة">
+<div class="gkl-kopf"><h2 id="gkl-titel">قسيمة</h2><button type="button" class="gk-zu" aria-label="إغلاق" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">الوجه الأمامي</p><img id="gkl-vorne" alt="الوجه الأمامي للقسيمة" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">الوجه الخلفي: ندوّن لكم الاسم ورسالتكم ورقم القسيمة</p><img id="gkl-hinten" alt="الوجه الخلفي للقسيمة" width="1191" height="561">
+</dialog>
+<script>(function(){var d=document.getElementById('gk-lightbox');var base="../assets/img/gutschein-vorschau/";
+function zeig(v){document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){v.addEventListener('click',function(){zeig(v)});v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zeig(v)}});});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+<p class="voucher-meta muted">مع المبلغ الذي تختارونه، تحددون المبلغ بأنفسكم في الخطوة التالية ابتداءً من 50 €. ثم يظهر تلقائيًا على قسيمتكم القابلة للطباعة. الأمثلة على البطاقة للاسترشاد فقط ولا تمنح حقًا في خدمة معيّنة.</p>
+
+</div></section>
+
+<section><div class="wrap"><div class="split">
+<div><h2>فيمَ يمكن استخدامها</h2>
+<p>كل ما نقدّمه. بعض الأمثلة على ما يمكن أن تغطيه المبالغ:</p>
+<table class="price-table"><tr><th>القيمة</th><th>على سبيل المثال</th></tr>
+<tr><td>150 €</td><td style="white-space:normal;font-weight:400">تسريب وريدي من <a href="../../longevity/infusionen/">قائمة التسريبات الوريدية (بالألمانية)</a> أو استشارة تمهيدية</td></tr>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">عدة <a href="../../longevity/infusionen/">تسريبات وريدية (بالألمانية)</a> أو <a href="../internal-medicine/#pakete">فحص صحي صغير</a></td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400"> <a href="../internal-medicine/#pakete">فحص صحي صغير</a>، أو <a href="../../longevity/nad-infusion/">تسريب NAD+‎ (بالألمانية)</a> أو جلسة <a href="../../ganzkoerperhyperthermie/">فرط الحرارة لكامل الجسم (بالألمانية)</a></td></tr>
+<tr><td>مبلغ من اختياركم</td><td style="white-space:normal;font-weight:400">أي مبلغ ابتداءً من 50 €، مثلًا كلفتة صغيرة أو كمساهمة أو لبرامج أكبر مثل <a href="../../longevity/nad-infusion/">كورس NAD+‎ (بالألمانية)</a> أو <a href="../inuspherese/">الفصادة</a></td></tr></table>
+<p class="small muted" style="margin-top:12px">نناقش الخدمة المناسبة بهدوء في الاستشارة الطبية.</p></div>
+<div id="kaufen"><h2>طريقة الشراء</h2>
+<ol class="steps"><li><b>عبر الإنترنت</b> اختاروا التصميم والمبلغ، وانقروا على «شراء» وادفعوا عبر صفحة الدفع الآمنة لدى Stripe. هناك يمكنكم أيضًا إدخال اسم متلقّي القسيمة ورسالة شخصية. نُعدّ القسيمة برقم ونرسلها إليكم بصيغة PDF عبر البريد الإلكتروني خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي.</li><li><b>في العيادة</b> اختاروا المبلغ والتصميم عند الاستقبال وادفعوا هناك، من الاثنين إلى الجمعة 8:30 – 16:30. نرسل إليكم ملف PDF عبر البريد الإلكتروني.</li><li><b>بالهاتف</b> اتصلوا بنا على <a href="tel:+4971140795002">0711 40 79 50 02</a>. نرسل إليكم القسيمة بصيغة PDF عبر البريد الإلكتروني.</li></ol>
+<p class="small muted" style="margin-top:14px">لكل قسيمة رقم وقيمة وتاريخ إصدار. تسري <a href="../../gutscheinbedingungen/">شروط القسائم لدينا (بالألمانية)</a>.</p>
+</div></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>صالحة لثلاث سنوات</h3><p>حتى 31 ديسمبر من السنة الثالثة بعد الشراء. وقت كافٍ لإيجاد موعد.</p></div>
+<div class="box"><h3>لجميع الخدمات</h3><p>UMI الطب وUMI Longevity. ويبقى الرصيد المتبقي محفوظًا.</p></div>
+<div class="box"><h3>بإشراف طبي</h3><p>يبدأ كل علاج باستشارة. وإن لم يكن شيء مناسبًا لكم، فلن نقوم به.</p></div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>هل تلقيتم قسيمة؟</b> إليكم طريقة استخدامها.</p><a href="../../einloesen/" class="btn ghost small">استخدام قسيمة (بالألمانية)</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>فيمَ يمكن استخدام القسيمة؟</summary><div>لجميع خدمات UMI Stuttgart، في UMI الطب وUMI Longevity على حدّ سواء. نناقش الخدمة المناسبة مع متلقّي القسيمة بهدوء في الاستشارة الطبية.</div></details><details><summary>ما مدة صلاحية القسيمة؟</summary><div>حتى 31 ديسمبر من السنة الثالثة بعد الشراء. فالقسيمة المشتراة في 2026 صالحة حتى 31 ديسمبر 2029.</div></details><details><summary>كيف أحصل على القسيمة؟</summary><div>دائمًا بصيغة PDF عبر البريد الإلكتروني، سواء اشتريتم عبر الإنترنت أو في العيادة أو بالهاتف. بعد الشراء عبر الإنترنت نُعدّ قسيمتكم برقم، وإن رغبتم مع اسم المتلقّي ورسالتكم، ونرسلها خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي. يمكنكم طباعتها أو إرسالها مباشرة.</div></details><details><summary>كيف يمكنني الدفع؟</summary><div>عبر الإنترنت من خلال مزوّد الدفع Stripe، مثلًا ببطاقة الائتمان أو PayPal أو Apple Pay أو Google Pay. يصل تأكيد الدفع فورًا عبر البريد الإلكتروني، والقسيمة بصيغة PDF بعد ذلك بقليل.</div></details><details><summary>هل يمكنني العدول عن قسيمة اشتريتها عبر الإنترنت؟</summary><div>نعم، خلال 14 يومًا من الشراء ودون ذكر أسباب. الطريقة الأسهل عبر <a href="../../widerruf/">إلغاء عقد (بالألمانية)</a>، وستتلقون تأكيدًا بالاستلام. نعيد المبلغ بوسيلة الدفع نفسها.</div></details><details><summary>ماذا يحدث إذا كلّف العلاج أكثر أو أقل؟</summary><div>تُخصم القسيمة من الفاتورة. يبقى المبلغ المتبقي رصيدًا محفوظًا، ويُدفع المبلغ الإضافي كالمعتاد.</div></details><details><summary>هل يمكنني اختيار المبلغ بنفسي؟</summary><div>نعم، بالمبلغ الذي تختارونه ابتداءً من 50 €. تختارون المبلغ بعد النقر على «اختيار المبلغ»، ثم يظهر تلقائيًا على قسيمتكم.</div></details><details><summary>هل توجد خصومات أو قسائم لعلاج معيّن؟</summary><div>لا. بصفتنا عيادة طبية نقدّم قسائم هدايا بقيمتها الكاملة فقط. أما العلاج المناسب فلا يمكن تحديده إلا في الاستشارة الطبية.</div></details><details><summary>هل يمكنني إعطاء القسيمة لشخص آخر؟</summary><div>نعم، القسيمة قابلة للنقل. وفي حال فقدانها نستبدلها عند تقديم إثبات الشراء مع رقم القسيمة.</div></details><details><summary>هل يعوّض التأمين الصحي الخدمات المدفوعة بالقسيمة؟</summary><div>يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe. عادةً لا تُعوَّض خدمات الوقاية.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®‎</a></li><li><a href="../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="./">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../gutscheinbedingungen/">شروط القسائم (بالألمانية)</a> · <a href="../../widerruf/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

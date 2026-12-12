@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMI Stuttgart · Çevre Hekimliği ve INUSpherese® Merkezi</title>
+<meta name="description" content="Stuttgart-Vaihingen’de özel muayenehane: kapsamlı tanı, çevre hekimliği, INUSpherese® ve H.E.L.P. aferezi, hekim gözetiminde longevity.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="UMI Stuttgart · Çevre Hekimliği ve INUSpherese® Merkezi">
+<meta property="og:description" content="Stuttgart-Vaihingen’de özel muayenehane: kapsamlı tanı, çevre hekimliği, INUSpherese® ve H.E.L.P. aferezi, hekim gözetiminde longevity.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "name": "UMI Stuttgart", "alternateName": "UMI Stuttgart – Umweltmedizinisches Institut", "url": "https://umi-stuttgart.de/", "telephone": "+49 711 40795002", "email": "info@umi-stuttgart.de", "address": {"@type": "PostalAddress", "streetAddress": "Schulze-Delitzsch-Str. 38", "postalCode": "70565", "addressLocality": "Stuttgart", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}, "openingHours": "Mo-Fr 08:30-16:30", "medicalSpecialty": ["Umweltmedizin", "Innere Medizin"], "availableService": [{"@type": "MedicalTherapy", "name": "INUSpherese", "alternateName": "Blutwäsche"}, {"@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese"}, {"@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie", "alternateName": ["Fieberbett", "Fiebertherapie"]}], "sameAs": ["https://www.instagram.com/umistuttgart/", "https://www.facebook.com/umistuttgart/", "https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart"]}</script>
+</head>
+<body class="dach home" data-seite="tr">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="privacy/#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../en/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../fr/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../it/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="./" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="inuspherese/">INUSpherese®</a><a href="help-apheresis/">H.E.L.P. Aferezi</a><a href="longevity/"><span lang="en">Longevity</span></a><a href="internal-medicine/">Check-up</a><a href="vouchers/" class="hl">Hediye çekleri</a><a href="your-visit/" class="mob-only">Ziyaretiniz</a><a href="contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero hero-start"><img class="slot" src="../assets/img/fotos/praxis-empfang-schild-gross.jpg" alt="" width="1200" height="800" fetchpriority="high"><div class="wrap">
+<span class="eyebrow nur-desktop">Stuttgart Çevre Hekimliği Enstitüsü · Vaihingen’de özel muayenehane ve INUSpherese® merkezi</span>
+<h1>Nedenleri arayan tıp. <em>Uzun vadeli sağlık için önleme.</em></h1>
+<p class="lead">UMI Stuttgart kapsamlı tanıyı bölgede başka yerde pek bulunmayan yöntemlerle birleştirir. Süregelen şikâyetleri olan kişiler ve sağlıklı kalmak isteyen herkes için. Klasik tıbbi tanıyı çevre hekimliği, aferez ve doğal tıp ile birleştiriyoruz.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a><a href="../ueber-uns/" class="btn ghost">Ekibi tanıyın (Almanca)</a></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+
+<section><div class="wrap"><div class="doors" style="margin-top:0">
+<a class="door med" href="../medizin/"><img class="slot" src="../assets/img/fotos/arztgespraech.jpg" alt="" width="1200" height="800" loading="lazy"><span class="line-name">UMI Tıp</span><h2>Şikâyetlerim var</h2>
+<p>Değerleriniz normal olduğu hâlde kendinizi iyi hissetmediğinizde kapsamlı bir inceleme. Aferez, ısı tedavisi ve doğal tıp ile.</p><span class="go">Nedenleri bulun (Almanca) →</span></a>
+<a class="door lon" href="longevity/"><img class="slot" src="../assets/img/fotos/longevity-weite.jpg" alt="" width="1200" height="800" loading="lazy"><span class="line-name">UMI <span lang="en">Longevity</span></span><h2>Sağlıklı kalmak istiyorum</h2>
+<p>Ölçmek, anlamak, hedefli bir şeyler yapmak. Hekim gözetiminde, vaat olmadan ve günlük hayatınıza uyan bir planla.</p><span class="go">Nerede durduğunuzu bilin →</span></a>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="banner">
+<div><span class="eyebrow">50 €’dan başlayan hediye çekleri</span><h2>Sağlık için zaman hediye edin.</h2>
+<p style="margin:0">Tüm hizmetlerde geçerli, üç yıl geçerlilik. E-posta ile PDF olarak.</p></div>
+<div><a href="vouchers/" class="btn">Hediye çeki seçin</a></div></div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Hep yorgun, ama değerler normal mi?</b> <span lang="en">Energie</span>-Kompass daha yakından bakar.</p><a href="../energie-check/" class="btn ghost small"><span lang="en">Energie</span>-Kompass’a git (Almanca)</a></div></div></section>
+
+<section class="tight bg-dark" id="umweltgifte"><div class="wrap">
+<span class="eyebrow" style="color:var(--mist)">Çevre hekimliği</span>
+<p class="claim">Mikroplastik, PFAS, pestisitler ve ağır metaller gibi çevresel toksinlerin vücudumuzda yeri yoktur: Örneğin birçok nörodejeneratif hastalık gibi pek çok modern uygarlık hastalığını kolaylaştırdığından şüphelenilmektedir.</p>
+<div class="btns" style="margin-top:24px"><a href="inuspherese/#im-blut" class="btn light">Çalışmalar ne gösteriyor (Almanca)</a><a href="../umweltmedizin/" class="btn ghost light">Çevre hekimliği hakkında daha fazlası (Almanca)</a></div>
+</div></section>
+
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Stuttgart’ta aferez</span><h2>INUSpherese® ve H.E.L.P. aferezi</h2>
+<p>Aferezde kan plazması vücut dışında filtrelenir; halk arasında sıklıkla “kan yıkama” denir. UMI Stuttgart her iki yöntemi de sunar. Sertifikalı INUS ortağı olarak Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.</p>
+<p>Uzun yıllık diyaliz deneyimine sahip bir ekip sizinle ilgilenir. İsterseniz eluat analizi, plazmanızdan nelerin filtrelenebildiğini gösterir.</p>
+<div class="btns"><a href="inuspherese/" class="btn">Aferez hakkında daha fazlası</a><a href="../kosten/" class="btn ghost">Ücreti ne kadar?</a></div></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="INUSpherese® döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir. Filtrede kalanlar istek üzerine eluat olarak laboratuvarda incelenebilir." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pf)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pf)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pf)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pf)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Siz</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">rahatça uzanırsınız</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Ayırma</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">plazma ve kan hücreleri</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Filtre</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">INUSpherese® TKM58</text>
+<path d="M570 120 V196" stroke="#5F6770" stroke-dasharray="4 5" stroke-width="2" fill="none"/><rect x="520" y="200" width="100" height="56" rx="12" fill="#3E454D"/><text x="570.0" y="234.0" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Eluat</text><text x="520" y="278" font-size="13" fill="#5F6770">istek üzerine</text><text x="520" y="295" font-size="13" fill="#5F6770">laboratuvar analizi</text><text x="122" y="300" font-size="13" fill="#6F806E">eşlik eden infüzyonla</text>
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Kan</text><text x="375" y="62">Plazma</text>
+<text x="300" y="215">Kan hücreleri</text><text x="330" y="334">temizlenmiş plazma</text><text x="30" y="384">vücuda geri</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Basitleştirilmiş gösterim</text></svg></div></div></div></section>
+
+<section><div class="wrap"><span class="eyebrow">Nasıl çalışıyoruz</span><h2>Dinlemek, yakından bakmak, birlikte planlamak</h2>
+<div class="grid g4" style="margin-top:28px">
+<div class="card"><span class="tag">01</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M6 8h26v18H18l-7 7v-7H6z"/><path d="M38 18h4v18h-5v6l-6-6H20v-4"/></svg><h3>Görüşme</h3><p>Ayrıntılı, hikâyeniz ve sorularınız için zaman ayırarak.</p><div class="foto"><img class="slot" src="../assets/img/fotos/praxis-sprechzimmer-1.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">02</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M17 5h14M20 5v13L9 39a3 3 0 0 0 3 4h24a3 3 0 0 0 3-4L28 18V5"/><path d="M14 31h20"/></svg><h3>Tanı</h3><p>Yaklaşık 500 laboratuvar değeri, rutin kontrolün ötesine geçen muayene ve ölçümler.</p><div class="foto"><img class="slot" src="../assets/img/fotos/labor-mikroskop.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">03</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M10 5h20l8 8v30H10z"/><path d="M30 5v8h8M17 22h14M17 29h14M17 36h8"/></svg><h3>Plan</h3><p>Yazılı bir plan, isterseniz maliyet tahminiyle. Kararınızı acele etmeden verirsiniz.</p><div class="foto"><img class="slot" src="../assets/img/fotos/aerztin-notizen.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+<div class="card"><span class="tag">04</span><svg class="icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="17" cy="13" r="6"/><circle cx="34" cy="16" r="5"/><path d="M5 42V33a11 11 0 0 1 24 0v9M33 27a9 9 0 0 1 11 8v7"/></svg><h3>Eşlik</h3><p>Tedavi, kontroller ve takip randevuları, sabit muhataplarla.</p><div class="foto"><img class="slot" src="../assets/img/fotos/infusion.jpg" alt="" width="1200" height="800" loading="lazy"></div></div>
+</div></div></section>
+
+<section class="bg-white"><div class="wrap"><span class="eyebrow">Ekibimiz</span><h2>Bir hekim, bir <span lang="en">Heilpraktikerin</span> ve aferez deneyimli diplomalı hemşireler</h2>
+<div class="team" style="margin-top:28px"><div class="person"><div class="ph"><img src="../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Tıbbi Direktör, İç Hastalıkları" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Namrata Kafle</h3><p>Tıbbi Direktör, İç Hastalıkları</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, Heilpraktikerin (devlet onaylı, hekim olmayan sağlık uygulayıcısı)" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Aurelia Bürgler</h3><p><span lang="en">Heilpraktikerin</span> (devlet onaylı, hekim olmayan sağlık uygulayıcısı)</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic, INUSpherese® Merkezi Sorumlusu" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Michaela Gusic</h3><p>INUSpherese® Merkezi Sorumlusu</p></div></div><div class="person"><div class="ph"><img src="../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Diplomalı Çocuk Hemşiresi, Phytopraktikerin (bitkisel danışman)" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Evelyn Gentsch</h3><p>Diplomalı Çocuk Hemşiresi, <span lang="en">Phytopraktikerin</span> (bitkisel danışman)</p></div></div></div>
+<p style="margin-top:20px"><a href="../ueber-uns/">Tüm ekibi tanıyın (Almanca)</a></p></div></section>
+
+<section class="tight"><div class="wrap"><div class="foto-band">
+<img src="../assets/img/fotos/praxis-empfang-schild.jpg" alt="Resepsiyonda Umweltmedizinisches Institut Stuttgart tabelası" loading="lazy" width="1200" height="800">
+<img src="../assets/img/fotos/praxis-inuspherese-raum.jpg" alt="Aferez tedavi odası" loading="lazy" width="1200" height="800">
+<img src="../assets/img/fotos/praxis-flur.jpg" alt="Tablolu aydınlık koridor" loading="lazy" width="1200" height="800"></div>
+<p style="margin-top:16px"><a href="../praxis/">Mekânlarımızı görün (Almanca)</a></p></div></section>
+
+<section><div class="wrap"><div class="split">
+<div><span class="eyebrow">Ziyaretiniz</span><h2>Stuttgart-Vaihingen’in merkezinde</h2>
+<p>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart, Almanya</p><p>Pazartesi–Cuma, 08:30–16:30</p>
+<p>Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p>
+<div class="btns"><a href="your-visit/" class="btn ghost">Ulaşım ve süreç</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div></div>
+<div><div class="foto"><img class="slot" src="../assets/img/fotos/praxis-sprechzimmer-2.jpg" alt="Muayenehanenin görüşme odası" width="1200" height="800" loading="lazy"></div><div class="box"><h3>Özel bir muayenehaneyiz</h3><p>Özel sigortalıları, Beihilfe hakkı olanları ve ücreti kendisi ödeyen hastaları tedavi ediyoruz. Maliyetler hakkında önceden memnuniyetle bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da.</p><p style="margin:0"><a href="../kosten/">Maliyetler ve geri ödeme (Almanca)</a></p></div></div>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="./" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="inuspherese/">INUSpherese®</a></li><li><a href="help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="longevity/">Genel bakış</a></li><li><a href="longevity/check/"><span lang="en">Longevity</span> Kompass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="contact/">Randevu ve iletişim</a></li><li><a href="your-visit/">Ziyaretiniz</a></li>
+<li><a href="vouchers/">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="legal-notice/">Künye</a> · <a href="privacy/">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../gutscheinbedingungen/">Hediye çeki koşulları (Almanca)</a> · <a href="../widerruf/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INUSpherese® Merkezi Stuttgart: Kan Plazması Filtrasyonu (Aferez) · UMI</title>
+<meta name="description" content="Stuttgart’ta INUSpherese®: kan plazmanız vücut dışında filtrelenir ve geri verilir. Stuttgart bölgesindeki tek INUSpherese® sağlayıcısı. Süreç, ekip ve fiyatlar.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/inuspherese/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/inuspherese/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/inuspherese/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/inuspherese/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/inuspherese/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/inuspherese/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/inuspherese/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="INUSpherese® Merkezi Stuttgart: Kan Plazması Filtrasyonu (Aferez) · UMI">
+<meta property="og:description" content="Stuttgart’ta INUSpherese®: kan plazmanız vücut dışında filtrelenir ve geri verilir. Stuttgart bölgesindeki tek INUSpherese® sağlayıcısı. Süreç, ekip ve fiyatlar.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bu diyaliz mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Diyaliz böbrek fonksiyonunun yerini alır ve tam kandan küçük maddeleri süzer. INUSpherese® plazmadan büyük molekülleri seçici olarak süzer."}}, {"@type": "Question", "name": "INUSpherese® “kan yıkama” mı?", "acceptedAnswer": {"@type": "Answer", "text": "Halk arasında sıklıkla böyle denir. Aslında tam kan yıkanmaz: Plazmanız kan hücrelerinden ayrılır, ince bir özel filtreden geçirilir ve kan hücreleriyle birlikte geri verilir. Yöntemin teknik adı çift filtrasyon aferezidir."}}, {"@type": "Question", "name": "Başkasının plazmasını mı alırım?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Kendi plazmanız filtrelenir ve geri verilir; yerine koyma sıvısı gerekmez."}}, {"@type": "Question", "name": "Acıtır mı, iyi tolere edilir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Esas olarak dirsek içindeki iğneyi hissedersiniz; tedavinin kendisi az ağrılıdır. Dolaşımı etkileyen her tedavide olduğu gibi baygınlık hissi veya morarma gibi yan etkiler görülebilir. Bu konuda sizi önceden ayrıntılı bilgilendiririz."}}, {"@type": "Question", "name": "Kaç tedaviye ihtiyacım var?", "acceptedAnswer": {"@type": "Answer", "text": "Bu değerlerinize ve hedeflerinize bağlıdır. Genellikle iki ila üç gün arayla iki tedaviyle başlarız. Ek tedavilerin anlamlı olup olmadığına değerleriniz ve seyre göre karar verilir."}}, {"@type": "Question", "name": "INUSpherese®’in maliyeti nedir?", "acceptedAnswer": {"@type": "Answer", "text": "Tahmini maliyetler: bilgilendirme görüşmesi 185 €, 3–4 gün içinde iki tedavi 5.150 €, takip tedavileri her biri 2.575 €. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız."}}, {"@type": "Question", "name": "Sağlık sigortam bunu karşılar mı?", "acceptedAnswer": {"@type": "Answer", "text": "Kural olarak hayır: Muayenehanemizde INUSpherese® ücreti hastanın ödediği bir hizmettir. Poliçeye ve nedene bağlı olarak özel sigortalar ve Beihilfe tekil durumlarda maliyetin bir kısmını karşılar. Sizi bu konuda bilgilendirir ve başvurunuz için belgeleri hazırlarız."}}, {"@type": "Question", "name": "Yalnızca tek bir seans alabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, tek seanslar mümkündür. Maliyetleri size önceden söyleriz. Paketler, tanı içeren sabit bir çerçeve isteyenler içindir."}}, {"@type": "Question", "name": "Stuttgart’ta konaklamam gerekir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Şart değil. Uzaktan geliyorsanız yakındaki konaklama yerlerini önerebiliriz."}}]}</script>
+</head>
+<body class="dach" data-seite="tr/inuspherese">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="../privacy/#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../../inuspherese-zentrum-stuttgart/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/inuspherese/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/inuspherese/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/inuspherese/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../../ru/inuspherese/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/inuspherese/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="./" aria-current="page">INUSpherese®</a><a href="../help-apheresis/">H.E.L.P. Aferezi</a><a href="../longevity/"><span lang="en">Longevity</span></a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Hediye çekleri</a><a href="../your-visit/" class="mob-only">Ziyaretiniz</a><a href="../contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Sayfa yolu"><a href="../">Ana sayfa</a> › Aferez</nav><span class="eyebrow">Stuttgart’ta aferez · INUSpherese® merkezi</span>
+<h1>INUSpherese® Merkezi Stuttgart<span class="h1-sub">Kan plazmasını filtrelemek, zararlı maddeleri azaltmak</span></h1>
+<p class="lead">Halk arasında sıklıkla “kan yıkama” denen INUSpherese®’de kan plazmanız vücut dışında ince bir özel filtreden geçirilir ve ardından geri verilir. Filtre büyük proteinleri, yağları ve bunlara bağlı maddeleri tutar. Filtrede kalanlar laboratuvarda incelenebilir. Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.</p><ul class="pills"><li>Kendi plazmanızın filtrelenmesi, yerine koyma sıvısı yok</li><li>Ayakta, yaklaşık 2–3 saat</li><li>Önemli proteinler ve elektrolitler korunur</li></ul><p class="sprung"><a href="#pakete">Fiyatlara ve paketlere bakın ↓</a></p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">İlk görüşme için randevu al</a><a href="#info-abend" class="btn ghost">13 Ocak’ta bilgilendirme akşamı (Almanca)</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/inuspherese-behandlung.jpg" alt="Aferez tedavisi sırasında dinlenen hasta" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+
+<section class="tight bg-dark"><div class="wrap"><p class="claim">2023’ten beri sertifikalı INUS ortağı. Stuttgart bölgesindeki tek INUSpherese® merkezi; yöntemin geliştirildiği Cham’daki INUS Medical Center ile yakın iş birliği içinde.</p></div></section><section class="bildband"><img src="../../assets/img/fotos/band-inuspherese-raum.jpg" alt="Yatar koltuklu INUSpherese® tedavi odası" width="2000" height="800" loading="lazy"></section>
+
+<section class="bg-white" id="im-blut"><div class="wrap">
+<span class="eyebrow">Bölüm 1</span><h2>Kanda neler birikebilir</h2>
+<p class="lead">Kanımız yalnızca besin ve oksijen taşımaz. Zamanla besinler, su, hava ve günlük ürünler yoluyla aldığımız ya da vücudun kendisinin ürettiği maddeler de kanda birikebilir. Genel bir bakış:</p>
+<div class="stoffe"><div class="stoff"><span class="nr">1</span><h3>İltihap habercileri</h3><p class="sub">ör. interlökinler, CRP</p>
+<p><b>Kaynağı:</b> Bağışıklık sistemi aktif olduğunda vücut bunları kendisi üretir.</p><p><b>Bilinenler:</b> Uzun süre hafif yüksek kalırlarsa araştırmacılar sessiz iltihaptan söz eder. Bu durum süregelen tükenmişlik ile eklem ve kas şikâyetleriyle ilişkilendirilir.</p></div><div class="stoff"><span class="nr">2</span><h3>Otoantikorlar</h3><p class="sub">yanlış yönlenmiş antikorlar</p>
+<p><b>Kaynağı:</b> Bağışıklık sistemi vücudun kendi yapılarına yönelik antikorlar üretir.</p><p><b>Bilinenler:</b> Otoantikorlar otoimmün hastalıklarda rol oynar. Bazıları sinir sistemi ve dolaşım şikâyetleri ile tükenmişlikle ilişkilendirilir.</p></div><div class="stoff"><span class="nr">3</span><h3>Çevresel maddeler</h3><p class="sub">PFAS, mikroplastik, ağır metaller</p>
+<p><b>Kaynağı:</b> Ambalajlardan, kaplamalı tavalardan, giysilerden, sudan, havadan ve besinlerden. Vücut bunların çoğunu çok yavaş parçalar.</p><p><b>Bilinenler:</b> Bugün herkes kanında bunların izlerini taşır. Hangilerinin hangi miktarda sağlık için önemli olduğu yoğun araştırmaların konusudur.</p></div><div class="stoff"><span class="nr">4</span><h3>Kan yağları</h3><p class="sub">kandaki yağlar</p>
+<p><b>Kaynağı:</b> Kısmen beslenmeden, kısmen kalıtsal.</p><p><b>Bilinenler:</b> Yüksek değerler, damar daralması ve kalp-damar hastalıkları için kabul görmüş bir risk faktörüdür.</p></div><div class="stoff"><span class="nr">5</span><h3>Fibrinojen</h3><p class="sub">pıhtılaşma proteini</p>
+<p><b>Kaynağı:</b> Vücudun ürettiği, kan pıhtılaşması için önemli bir protein.</p><p><b>Bilinenler:</b> Yüksek değerler kanı koyulaştırır ve dolaşım bozuklukları ile daha yüksek kalp-damar riskiyle ilişkilendirilir.</p></div></div>
+<p class="small muted" style="margin-top:20px">Bu tür maddelerin sizde rol oynayıp oynamadığı ve ne ölçüde oynadığı ancak bireysel olarak değerlendirilebilir. Bazıları kanda ölçülebilir.</p>
+</div></section>
+
+<section id="filter"><div class="wrap">
+<span class="eyebrow">Bölüm 2</span><h2>INUSpherese® plazmadan neleri filtreler</h2>
+<div class="split"><div><p>Kandaki pek çok madde serbest dolaşmaz, büyük proteinlere ve yağlara bağlıdır. Filtre tam da burada devreye girer. Su, tuzlar ve besinlerin çoğu gibi küçük bileşenleri geçirir; daha büyük molekülleri ve onlarla birlikte bunlara bağlı olanların büyük kısmını tutar.</p>
+<p>Plazma değişiminin aksine, kayda değer miktarda elektrolit veya hayati protein kaybetmezsiniz.</p>
+<p class="small muted">Teknik olarak: Kan önce kan hücreleri ve plazma olarak ayrılır. Yalnızca plazma, seçici membranlı TKM58 ikincil filtresinden geçer ve ardından kan hücreleriyle yeniden birleştirilir.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 400" role="img" aria-label="Filtrenin işleyişi: Su, tuzlar ve besinlerin çoğu gibi küçük bileşenler filtreden geçer; büyük proteinler, yağlar ve bunlara bağlı maddeler tutulur." style="width:100%;height:auto;font-family:inherit">
+<rect x="20" y="30" width="288" height="290" rx="12" fill="#EBE1D3"/><rect x="322" y="30" width="298" height="290" rx="12" fill="#F7F3ED"/>
+<circle cx="70" cy="90" r="22" fill="#5F6770"/><circle cx="85" cy="75" r="6" fill="#6F806E"/><circle cx="140" cy="190" r="22" fill="#5F6770"/><circle cx="155" cy="175" r="6" fill="#6F806E"/><circle cx="95" cy="270" r="22" fill="#5F6770"/><circle cx="110" cy="255" r="6" fill="#6F806E"/><circle cx="205" cy="120" r="22" fill="#5F6770"/><circle cx="220" cy="105" r="6" fill="#6F806E"/><circle cx="225" cy="260" r="22" fill="#5F6770"/><circle cx="240" cy="245" r="6" fill="#6F806E"/><circle cx="155" cy="60" r="22" fill="#5F6770"/><circle cx="170" cy="45" r="6" fill="#6F806E"/><circle cx="60" cy="150" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="120" cy="130" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="180" cy="225" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="110" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="235" cy="190" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="200" cy="60" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="250" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="60" cy="230" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="400" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="450" cy="140" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="385" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="510" cy="100" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="560" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="430" cy="240" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="500" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="570" cy="270" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="380" cy="280" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="480" cy="290" r="6" fill="#BCC8CF" stroke="#6F8796"/><rect x="308" y="36" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="74" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="112" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="150" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="188" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="226" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="264" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="302" width="14" height="24" rx="3" fill="#3E454D"/>
+<g fill="none" stroke="#6F806E" stroke-width="2"><path d="M268 174 H358 M350 167 L358 174 L350 181"/></g>
+<g font-size="14" fill="#3E454D"><text x="20" y="20">Filtre öncesi plazma</text><text x="340" y="20">Temizlenmiş plazma, size geri</text></g>
+<g font-size="13" fill="#5F6770"><circle cx="30" cy="351" r="9" fill="#5F6770"/><text x="48" y="356">büyük proteinler ve yağlar</text>
+<circle cx="30" cy="381" r="5" fill="#6F806E"/><text x="48" y="386">bunlara bağlı maddeler</text>
+<circle cx="336" cy="351" r="5" fill="#BCC8CF" stroke="#6F8796"/><text x="354" y="356">su, tuzlar, besinlerin çoğu</text>
+<text x="336" y="386">Basitleştirilmiş gösterim</text></g></svg></div></div>
+<h3 style="margin-top:36px">Çalışmalarda ölçülenler</h3>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>İltihap habercileri</h3><p class="sub">ör. interlökinler, CRP</p><p>İnterlökin-6 ve CRP tedaviden sonra belirgin şekilde daha düşüktü.</p></div><div class="stoff filter"><span class="nr">2</span><h3>Otoantikorlar</h3><p class="sub">yanlış yönlenmiş antikorlar</p><p>Bazı otoantikorlar tedaviden sonra daha düşüktü.</p></div><div class="stoff filter"><span class="nr">3</span><h3>Çevresel maddeler</h3><p class="sub">PFAS, mikroplastik, ağır metaller</p><p>İlk küçük çalışmalarda plazmadaki PFAS daha düşüktü. Filtratta mikroplastik izleri bulundu.</p></div><div class="stoff filter"><span class="nr">4</span><h3>Kan yağları</h3><p class="sub">kandaki yağlar</p><p>Kan yağları tedaviden sonra belirgin şekilde daha düşüktü.</p></div><div class="stoff filter"><span class="nr">5</span><h3>Fibrinojen</h3><p class="sub">pıhtılaşma proteini</p><p>Fibrinojen tedaviden sonra belirgin şekilde daha düşüktü.</p></div></div>
+<div class="box" style="margin-top:20px"><h3>Filtrenin tutabildiği diğer maddeler</h3>
+<p>Filtre, büyük proteinlere veya yağlara bağlı olmaları hâlinde başka maddeleri de tutabilir:</p>
+<ul class="checklist"><li>Pestisitler ve organik çözücüler gibi kimyasallar</li><li>Ağır metaller ve metale bağlı maddeler</li><li>Sitokinler gibi iltihap habercileri</li><li>Bağışıklık kompleksleri, otoantikorlar ve alerjenler</li><li>Proteinlere veya yağlara bağlı metabolizma ürünleri</li></ul>
+<p class="small muted" style="margin:0">Bunlar tekil olgu raporları ve ölçümler ya da üretici bilgileridir. Daha kapsamlı uzun süreli çalışmalar henüz yoktur.</p></div>
+<div class="note" style="margin-top:24px"><b>Kanıt durumu hakkında:</b> Çalışmalar bu değerlerin tedaviden hemen sonra belirgin şekilde düştüğünü göstermektedir. Bunun bireysel şikâyetlere etki edip etmediği ve nasıl ettiği henüz büyük kontrollü çalışmalarda incelenmemiştir. <a href="../../studien/">Kaynakları ve sınırlarıyla tüm çalışmalar (Almanca)</a></div>
+</div></section>
+
+<section class="bg-dark" id="eluat"><div class="wrap"><div class="split">
+<div><span class="eyebrow" style="color:var(--euca)">Eluat analizi</span><h2 style="color:var(--shell)">Önceki değerleriniz. Sonraki değerleriniz. Ve arada filtrede kalanlar.</h2></div>
+<div><p>Filtrenin tuttuğu maddeler bir laboratuvarda incelenebilir. Böylece plazmanızdan nelerin filtrelendiğini siyah beyaz görürsünüz. Seyri karşılaştırmak ve sonraki tedavileri hedefli planlamak için sonuçları belgeleriz.</p><p>Eluat analizi isteğe bağlıdır ve incelenen değerlere göre yakl. 81 € ile 925 € arasındadır.</p></div>
+</div></div></section>
+
+<section class="bg-white" id="fuer-wen"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">Bölüm 3</span><h2>Bu size tanıdık geliyor mu?</h2>
+<p>INUSpherese® herkese uygun bir tedavi değildir ve gerekli hiçbir tedavinin yerini tutmaz. Ancak tamamlayıcı olarak düşünülebilir. Belki şu noktalardan biri size uyuyordur:</p>
+<ul class="fragen"><li>İltihap değerleriniz, belirgin bir neden bulunmadan tekrar tekrar hafif yüksek mi çıkıyor?</li><li>Uzun süredir kendinizi tükenmiş hissediyorsunuz ve olağan muayeneler bir açıklama getirmedi mi?</li><li>Otoimmün bir hastalıkla yaşıyorsunuz ve mevcut tedavinize tamamlayıcı bir şey mi arıyorsunuz?</li><li>İş yerinde veya özel hayatınızda örneğin çözücüler, metaller veya PFAS gibi çevresel maddelere maruz kaldınız mı?</li><li>Kokulara, kimyasallara veya buharlara diğerlerinden daha hassas mı tepki veriyorsunuz?</li><li>İltihapla ilişkili olabilecek süregelen eklem veya kas şikâyetleriniz mi var?</li><li>Ellerinizde ve ayaklarınızda karıncalanma veya uyuşma gibi, antikorların ya da çevresel maddelerin rol oynayabileceği his bozuklukları mı yaşıyorsunuz?</li></ul>
+<p style="margin-top:18px"><b>INUSpherese®’in sizin için bir seçenek olup olmadığını ilk görüşmede netleştiririz.</b></p></div>
+<div class="box" style="align-self:center"><h3>Bunu kendiniz değerlendirmek zorunda değilsiniz.</h3><p>İlk görüşmede tıbbi geçmişinize ve laboratuvar değerlerinize bakar ve INUSpherese®’in sizin için bir seçenek olup olmadığını ya da başka bir şeyin daha uygun olup olmayacağını açıkça söyleriz.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">İlk görüşme için randevu al</a></div>
+<p class="small muted" style="margin:14px 0 0">Başka şikâyetleriniz mi var? Yine de bize ulaşın: <a href="tel:+4971140795002">0711 40 79 50 02</a></p></div>
+</div></div></section>
+
+<section id="ablauf"><div class="wrap"><div class="split">
+<div><h2>Süreç nasıl işler</h2><div class="svg-schema" style="margin-bottom:32px"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="INUSpherese® döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir. Filtrede kalanlar istek üzerine eluat olarak laboratuvarda incelenebilir." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pf)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pf)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pf)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pf)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Siz</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">rahatça uzanırsınız</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Ayırma</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">plazma ve kan hücreleri</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Filtre</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">INUSpherese® TKM58</text>
+<path d="M570 120 V196" stroke="#5F6770" stroke-dasharray="4 5" stroke-width="2" fill="none"/><rect x="520" y="200" width="100" height="56" rx="12" fill="#3E454D"/><text x="570.0" y="234.0" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Eluat</text><text x="520" y="278" font-size="13" fill="#5F6770">istek üzerine</text><text x="520" y="295" font-size="13" fill="#5F6770">laboratuvar analizi</text><text x="122" y="300" font-size="13" fill="#6F806E">eşlik eden infüzyonla</text>
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Kan</text><text x="375" y="62">Plazma</text>
+<text x="300" y="215">Kan hücreleri</text><text x="330" y="334">temizlenmiş plazma</text><text x="30" y="384">vücuda geri</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Basitleştirilmiş gösterim</text></svg></div><ol class="steps"><li><b>Bilgilendirme görüşmesi</b> Tıbbi geçmiş, şikâyetler, hedefler ve olası kontrendikasyonlar. Hekim görüşmesi ilk tedaviden en az 24 saat önce yapılır; uzaktan geliyorsanız telefonla.</li><li><b>Öncesinde laboratuvar (isteğe bağlı)</b> Sizin durumunuzda önemli olan değerleri ölçeriz.</li><li><b>İki tedavi</b> Rahatça uzanırsınız, her iki dirsek içine birer erişim yerleştirilir. Yaklaşık 2–3 saat; ekibimiz tüm süre boyunca yanınızdadır. Genellikle iki ila üç gün arayla iki tedavi.</li><li><b>Değerlendirme</b> Önceki ve sonraki değerlerin karşılaştırılması, isterseniz eluat analiziyle.</li></ol></div>
+<div class="box"><h3>Neler dahil</h3><ul class="checklist"><li>İlk randevudan önce ayrıntılı anamnez</li><li>Her tedaviden önce fizik muayene ve hekim görüşmesi</li><li>Tedavi sırasında dolaşım ve hayati bulguların izlenmesi</li><li>Her tedavide C vitamini, glutatyon ve B vitamini kompleksi içeren bir eşlik eden infüzyon, fiyata dahil</li><li>İsteğe bağlı olarak eluatın harici bir laboratuvarda analizi, kapsama göre yakl. 81 € ile 925 € arası</li><li>Kontrol görüşmesi</li></ul>
+<table class="price-table" style="margin:16px 0 0"><tr><td>Bilgilendirme görüşmesi</td><td>yakl. 185 €</td></tr><tr><td>3–4 gün içinde iki tedavi</td><td>yakl. 5.150 €</td></tr><tr><td>Takip tedavileri, her biri</td><td>yakl. 2.575 €</td></tr></table>
+<p class="small muted" style="margin:8px 0 0">GOÄ’ye göre tahmini maliyetler, istek üzerine maliyet tahmini</p>
+<p class="small" style="margin:12px 0 0">Sabit paket olarak: <a href="#pakete">INUSpherese® paketleri</a></p></div>
+</div>
+<div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>INUSpherese®’i ne zaman uygulamayız</h3>
+<p>Hekimimiz her tedaviden önce engel bir durum olup olmadığını kontrol eder. Örneğin:</p>
+<ul class="checklist"><li>dengesiz dolaşım veya ağır akut bir hastalık</li><li>aktif ağır bir enfeksiyon</li><li>belirgin bir pıhtılaşma bozukluğu veya artmış kanama eğilimi</li><li>kullanılan pıhtılaşma önleyicilere karşı intolerans</li><li>zor damarlar veya önemli bir kalp-damar hastalığı</li></ul>
+<p class="small muted" style="margin:0">Lütfen ilaçlarınızın bir listesini getirin. Bazılarının, örneğin yüksek tansiyon için ACE inhibitörlerinin, önceden kontrol edilmesi gerekir.</p></div>
+</div></section>
+
+<section class="bg-white" id="verfahren"><div class="wrap">
+<h2>INUSpherese®, H.E.L.P. ve diğer yöntemler</h2>
+<p style="max-width:760px">Aferez, kanın vücut dışında işlenip geri verildiği yöntemlerin genel adıdır. Kandan neyi filtrelediklerine göre farklılık gösterirler. Hangisinin sizin için bir seçenek olduğunu bir görüşmede netleştiririz.</p>
+<div class="table-wrap"><table class="price-table"><tr><th>Yöntem</th><th>Kısaca</th><th>UMI’de</th></tr><tr><td><b>INUSpherese®</b></td><td style="white-space:normal;font-weight:400">Plazmanın çift filtrasyonu, PFAS ve ağır metaller gibi protein ve yağa bağlı maddeleri tutar</td><td style="white-space:normal">evet</td></tr><tr><td><b>H.E.L.P. aferezi</b></td><td style="white-space:normal;font-weight:400">Küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağlarını ve pıhtılaşma proteinlerini süzer</td><td style="white-space:normal">Endikasyon dışı kullanım, yalnızca hekim değerlendirmesinden sonra · <a href="../help-apheresis/">H.E.L.P. aferezi hakkında daha fazlası</a></td></tr><tr><td><b>Lipid aferezi</b></td><td style="white-space:normal;font-weight:400">Esas olarak kan yağlarını düşüren yöntemlerin ortak adı</td><td style="white-space:normal">hayır</td></tr><tr><td><b>İmmünoadsorpsiyon</b></td><td style="white-space:normal;font-weight:400">antikorları seçici olarak bir kolona bağlar</td><td style="white-space:normal">hayır</td></tr><tr><td><b>Plazma değişimi</b></td><td style="white-space:normal;font-weight:400">plazma atılır ve bir solüsyonla değiştirilir</td><td style="white-space:normal">hayır</td></tr><tr><td><b>Diyaliz</b></td><td style="white-space:normal;font-weight:400">böbrek fonksiyonunun yerini alır, normalde idrarla atılan küçük maddeleri kandan süzer</td><td style="white-space:normal">hayır</td></tr></table></div>
+</div></section>
+
+<section id="team"><div class="wrap"><div class="split wide">
+<div><h2>Ekibimiz ve güvenliğiniz</h2>
+<p>INUSpherese® tedavinizi hekimimiz <b>Namrata Kafle</b>, iç hastalıkları hekimi, iki diplomalı hemşireyle birlikte yürütür. <b>Michaela Gusic</b> INUSpherese® merkezimizi yönetiyor ve en son Klinikum Stuttgart’ta diyaliz ünitesi sorumlusu olarak olmak üzere 25 yılı aşkın diyaliz deneyimine sahip. <b>Evelyn Gentsch</b> diplomalı çocuk hemşiresidir ve Tübingen Üniversite Hastanesi’nde çocuk diyalizinde uzun yıllık deneyime sahiptir.</p>
+<p>Birlikte size ön görüşmeden değerlendirmeye kadar eşlik ederler.</p></div>
+<div class="team-row"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle" width="480" height="720"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic" width="480" height="720"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch" width="480" height="720"></div>
+</div></div></section>
+
+<section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
+<div><span class="eyebrow">Ücretsiz bilgilendirme akşamı (Almanca)</span><h2>Çarşamba, 13 Ocak 2027, saat 17:00</h2>
+<p>Bizi tanıyın: INUSpherese®’in nasıl çalıştığını, laboratuvarda neyin ölçüldüğünü ve kimler için uygun olabileceğini anlatıyoruz. Yaklaşık 45 dakikalık sunum, ardından sorularınız için 30 dakika. Akşam Almanca yapılır.</p>
+<div class="btns"><a class="btn" href="mailto:info@umi-stuttgart.de?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027">Bilgilendirme akşamına kaydolun</a><a class="btn ghost" href="tel:+4971140795002">Telefonla kaydolun</a></div></div>
+<div class="box"><h3>Program</h3><ul class="checklist"><li>Muayenehane ve ekibin tanıtımı</li><li>Çevre hekimliği nedir?</li><li>Kanda neler birikebilir</li><li>INUSpherese® nasıl çalışır</li><li>Başka neler mümkün</li></ul></div>
+</div></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Paketler</span><h2>INUSpherese® paketleri</h2><p class="muted" style="max-width:720px">Paketler birbiri üzerine kuruludur. Her fiyat paketin tamamını kapsar.</p>
+<div style="margin-top:24px"><div class="stufen-desktop"><div class="stufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">INUSpherese + içindeki her şey, artı altı hafta sonra ikinci bir tur.</p></div><p class="stufe-preis">yakl. 8.990 €</p></div><div class="stufe-reihe"><div class="stufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">INUSpherese içindeki her şey, artı bir tüm vücut hipertermisi seansı.</p></div><p class="stufe-preis">yakl. 5.710 €</p></div><div class="stufe-reihe"><div class="stufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Başlangıç noktası: 3–4 gün içinde eşlik eden tanıyla iki tedavi.</p></div><p class="stufe-preis">yakl. 5.340 €</p></div><ul class="checklist"><li>Öncesinde bilgilendirme görüşmesi (185 €, paket fiyatına dahil)</li><li>3–4 gün içinde 2 INUSpherese® tedavisi</li><li>C vitamini, glutatyon ve B vitamini kompleksi içeren 2 eşlik eden infüzyon, tedavi başına bir (fiyata dahil)</li><li>Öncesinde ve sonrasında karanlık alan mikroskopisi<sup class="stern">*</sup></li><li>Öncesinde ve sonrasında kan gazı analizi (BGA)<sup class="stern">*</sup></li><li>Eluat analizi isteğe bağlı, kapsama göre yakl. 81 € ile 925 € arası (paket fiyatına dahil değil)</li></ul></div><div class="stufe-dazu"><span class="stufe-plus">+ ek olarak</span><ul class="checklist"><li>1 tüm vücut hipertermisi seansı</li></ul></div></div></div><div class="stufe-dazu"><span class="stufe-plus">+ ek olarak</span><ul class="checklist"><li>1 ek tüm vücut hipertermisi seansı (toplam 2)</li><li>6 hafta sonra: 1 ek INUSpherese® seansı, 1 eşlik eden infüzyon ve 1 tüm vücut hipertermisi seansı</li></ul></div></div></div></div><div class="stufen-mobil"><div class="mstufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Başlangıç noktası: 3–4 gün içinde eşlik eden tanıyla iki tedavi.</p></div><p class="stufe-preis">yakl. 5.340 €</p></div><ul class="checklist"><li>Öncesinde bilgilendirme görüşmesi (185 €, paket fiyatına dahil)</li><li>3–4 gün içinde 2 INUSpherese® tedavisi</li><li>C vitamini, glutatyon ve B vitamini kompleksi içeren 2 eşlik eden infüzyon, tedavi başına bir (fiyata dahil)</li><li>Öncesinde ve sonrasında karanlık alan mikroskopisi<sup class="stern">*</sup></li><li>Öncesinde ve sonrasında kan gazı analizi (BGA)<sup class="stern">*</sup></li><li>Eluat analizi isteğe bağlı, kapsama göre yakl. 81 € ile 925 € arası (paket fiyatına dahil değil)</li></ul></div><div class="mstufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">INUSpherese içindeki her şey, artı bir tüm vücut hipertermisi seansı.</p></div><p class="stufe-preis">yakl. 5.710 €</p></div><span class="stufe-plus">+ ek olarak</span><ul class="checklist"><li>1 tüm vücut hipertermisi seansı</li></ul></div><div class="mstufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">INUSpherese + içindeki her şey, artı altı hafta sonra ikinci bir tur.</p></div><p class="stufe-preis">yakl. 8.990 €</p></div><span class="stufe-plus">+ ek olarak</span><ul class="checklist"><li>1 ek tüm vücut hipertermisi seansı (toplam 2)</li><li>6 hafta sonra: 1 ek INUSpherese® seansı, 1 eşlik eden infüzyon ve 1 tüm vücut hipertermisi seansı</li></ul></div></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> 2027 başından itibaren mevcut</p><div class="hint" style="margin-top:20px"><p><b>Paketlerimiz birer öneridir.</b> Yaklaşık 500 laboratuvar değeri kullanımımızdadır. Tıbbi açıdan anlamlıysa veya siz isterseniz, danışmanlıkta başka değerleri de memnuniyetle seçeriz. Kapsamı sizinle önceden konuşuruz.</p></div><p class="small muted" style="margin-top:16px">Tüm fiyatlar yaklaşıktır: Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Sorular ve cevaplar</h2><details><summary>Bu diyaliz mi?</summary><div>Hayır. Diyaliz böbrek fonksiyonunun yerini alır ve tam kandan küçük maddeleri süzer. INUSpherese® plazmadan büyük molekülleri seçici olarak süzer.</div></details><details><summary>INUSpherese® “kan yıkama” mı?</summary><div>Halk arasında sıklıkla böyle denir. Aslında tam kan yıkanmaz: Plazmanız kan hücrelerinden ayrılır, ince bir özel filtreden geçirilir ve kan hücreleriyle birlikte geri verilir. Yöntemin teknik adı çift filtrasyon aferezidir.</div></details><details><summary>Başkasının plazmasını mı alırım?</summary><div>Hayır. Kendi plazmanız filtrelenir ve geri verilir; yerine koyma sıvısı gerekmez.</div></details><details><summary>Acıtır mı, iyi tolere edilir mi?</summary><div>Esas olarak dirsek içindeki iğneyi hissedersiniz; tedavinin kendisi az ağrılıdır. Dolaşımı etkileyen her tedavide olduğu gibi baygınlık hissi veya morarma gibi yan etkiler görülebilir. Bu konuda sizi önceden ayrıntılı bilgilendiririz.</div></details><details><summary>Kaç tedaviye ihtiyacım var?</summary><div>Bu değerlerinize ve hedeflerinize bağlıdır. Genellikle iki ila üç gün arayla iki tedaviyle başlarız. Ek tedavilerin anlamlı olup olmadığına değerleriniz ve seyre göre karar verilir.</div></details><details><summary>INUSpherese®’in maliyeti nedir?</summary><div>Tahmini maliyetler: bilgilendirme görüşmesi 185 €, 3–4 gün içinde iki tedavi 5.150 €, takip tedavileri her biri 2.575 €. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.</div></details><details><summary>Sağlık sigortam bunu karşılar mı?</summary><div>Kural olarak hayır: Muayenehanemizde INUSpherese® ücreti hastanın ödediği bir hizmettir. Poliçeye ve nedene bağlı olarak özel sigortalar ve Beihilfe tekil durumlarda maliyetin bir kısmını karşılar. Sizi bu konuda bilgilendirir ve başvurunuz için belgeleri hazırlarız.</div></details><details><summary>Yalnızca tek bir seans alabilir miyim?</summary><div>Evet, tek seanslar mümkündür. Maliyetleri size önceden söyleriz. Paketler, tanı içeren sabit bir çerçeve isteyenler içindir.</div></details><details><summary>Stuttgart’ta konaklamam gerekir mi?</summary><div>Şart değil. Uzaktan geliyorsanız yakındaki konaklama yerlerini önerebiliriz.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>INUSpherese®’in size uygun olup olmadığına birlikte karar veririz,</b> bir hekim görüşmesinden sonra ve değerlerinizi göz önünde bulundurarak.</p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">İlk görüşme için randevu al</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="./">INUSpherese®</a></li><li><a href="../help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="../internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="../longevity/">Genel bakış</a></li><li><a href="../longevity/check/"><span lang="en">Longevity</span> Kompass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="../contact/">Randevu ve iletişim</a></li><li><a href="../your-visit/">Ziyaretiniz</a></li>
+<li><a href="../vouchers/">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Künye</a> · <a href="../privacy/">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../../gutscheinbedingungen/">Hediye çeki koşulları (Almanca)</a> · <a href="../../widerruf/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

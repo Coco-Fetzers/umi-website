@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sağlık Hediye Çekleri Stuttgart · UMI</title>
+<meta name="description" content="UMI Stuttgart hediye çekleri 50 €’dan başlayan fiyatlarla, tüm hizmetlerde geçerli, üç yıl geçerlilik. E-posta ile PDF olarak gönderilir.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/vouchers/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/vouchers/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/vouchers/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Sağlık Hediye Çekleri Stuttgart · UMI">
+<meta property="og:description" content="UMI Stuttgart hediye çekleri 50 €’dan başlayan fiyatlarla, tüm hizmetlerde geçerli, üç yıl geçerlilik. E-posta ile PDF olarak gönderilir.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Hediye çeki ne için kullanılabilir?", "acceptedAnswer": {"@type": "Answer", "text": "UMI Stuttgart’ın UMI Tıp ve UMI Longevity alanlarındaki tüm hizmetleri için. Hangi hizmetin uygun olduğunu hediye alan kişiyle hekim görüşmesinde acele etmeden konuşuruz."}}, {"@type": "Question", "name": "Hediye çeki ne kadar süre geçerli?", "acceptedAnswer": {"@type": "Answer", "text": "Satın alma yılını izleyen üçüncü yılın 31 Aralık tarihine kadar. 2026’da satın alınan bir çek bu nedenle 31 Aralık 2029’a kadar geçerlidir."}}, {"@type": "Question", "name": "Hediye çekini nasıl alırım?", "acceptedAnswer": {"@type": "Answer", "text": "Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta ile PDF olarak. Çevrimiçi alımdan sonra çekinizi bir çek numarasıyla, isterseniz hediye alan kişinin adı ve mesajınızla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü göndeririz. Doğrudan yazdırabilir veya iletebilirsiniz."}}, {"@type": "Question", "name": "Nasıl ödeyebilirim?", "acceptedAnswer": {"@type": "Answer", "text": "Ödeme hizmeti sağlayıcımız Stripe üzerinden çevrimiçi, örneğin kredi kartı, PayPal, Apple Pay veya Google Pay ile. Ödeme onayı hemen e-posta ile gelir, PDF çek kısa süre sonra."}}, {"@type": "Question", "name": "Çevrimiçi aldığım bir hediye çekinden cayabilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, satın almadan itibaren 14 gün içinde gerekçe göstermeden. En kolay yol: Sözleşmeden cayma (Almanca); size bir alındı onayı gönderilir. Tutarı aynı ödeme yöntemiyle iade ederiz."}}, {"@type": "Question", "name": "Bir tedavi daha pahalı veya daha ucuzsa ne olur?", "acceptedAnswer": {"@type": "Answer", "text": "Hediye çeki faturadan düşülür. Kalan tutar alacak olarak korunur; ek tutar her zamanki gibi ödenir."}}, {"@type": "Question", "name": "Tutarı kendim seçebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, 50 €’dan başlayan serbest tutarla. Tutarı “Tutarı seçin”e tıkladıktan sonra seçersiniz. Daha sonra çekinizde otomatik olarak görünür."}}, {"@type": "Question", "name": "İndirim veya belirli bir tedavi için hediye çeki var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Bir muayenehane olarak yalnızca tam değerli hediye çekleri sunuyoruz. Hangi tedavinin anlamlı olduğuna ancak hekim görüşmesinde karar verilebilir."}}, {"@type": "Question", "name": "Hediye çekini başkasına verebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet, hediye çeki devredilebilir. Kaybolursa, çek numarasıyla satın alma kanıtı sunulduğunda yenisini veririz."}}, {"@type": "Question", "name": "Sağlık sigortası hediye çekiyle ödenen hizmetleri karşılar mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bu, sigortanın veya Beihilfe’nin koşullarına bağlıdır. Önleyici hizmetler genellikle karşılanmaz."}}]}</script>
+</head>
+<body class="dach" data-seite="tr/vouchers">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="../privacy/#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../../gutscheine/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/vouchers/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/vouchers/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/vouchers/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../../ru/vouchers/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/vouchers/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">H.E.L.P. Aferezi</a><a href="../longevity/"><span lang="en">Longevity</span></a><a href="../internal-medicine/">Check-up</a><a href="./" aria-current="page" class="hl">Hediye çekleri</a><a href="../your-visit/" class="mob-only">Ziyaretiniz</a><a href="../contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Sayfa yolu"><a href="../">Ana sayfa</a> › Hediye çekleri</nav><span class="eyebrow">UMI Stuttgart hediye çekleri</span>
+<h1>Hediye edin: <em>sağlık için zaman.</em></h1>
+<p class="lead">150&nbsp;€, 300&nbsp;€ ve 450 € değerinde ya da 50 €’dan başlayan dilediğiniz tutarda hediye çekleri; UMI Stuttgart’ın tüm hizmetlerinde geçerli ve üç yıl geçerli. Çevrimiçi satın alın, güvenle ödeyin, yazdırmak veya iletmek için e-posta ile PDF olarak alın. Çekin kendisi Almancadır.</p>
+<div class="btns"><a href="#werte" class="btn">Hediye çeki seçin</a><a href="#kaufen" class="btn ghost">Nasıl satın alınır</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div></div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+
+<section class="bg-white" id="werte"><div class="wrap">
+<span class="eyebrow">Hediye çekleri</span>
+<h2>Üç sabit tutar ve bir serbest tutar</h2>
+<p class="lead" style="margin-bottom:28px">Tutar sabittir; hediye alan kişi hizmeti daha sonra hekimimizle birlikte seçer. Size en çok hitap eden motifi seçmeniz yeterli.</p>
+<div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="g-150" data-titel="Kleine Gesundheitspause" aria-label="“Kleine Gesundheitspause” 150 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Kleine Gesundheitspause</div><div class="vline">Yalnızca sizin ve sağlığınız için bir mola.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=gesundheit-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'gesundheit',t:Date.now()}))}catch(e){}">Satın al 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="g-300" data-titel="Zeit für deine Gesundheit" aria-label="“Zeit für deine Gesundheit” 300 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Zeit für deine Gesundheit</div><div class="vline">Sağlığınıza sakin bir şekilde bakmak için zaman.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=gesundheit-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'gesundheit',t:Date.now()}))}catch(e){}">Satın al 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="g-450" data-titel="Gesundheit im Blick" aria-label="“Gesundheit im Blick” 450 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Gesundheit im Blick</div><div class="vline">Nerede durduğunuzu ve kendiniz neler yapabileceğinizi bilmek.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">Satın al 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="“Gesundheit nach Wunsch” hediye çekini (50 €’dan başlayan serbest tutar) büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Gesundheit nach Wunsch</div><div class="vline">Tamamen sizin seçeceğiniz bir tutar.</div></div>
+<div class="amount wunsch">Serbest tutar<span class="ab">50 €’dan başlayan</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=gesundheit">Tutarı seçin</a></div></div>
+<div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="“Insight” 150 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname"><span lang="en">Insight</span></div><div class="vline">Geleceğinize bir hediye.</div></div>
+<div class="amount">150 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=longevity-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'longevity',t:Date.now()}))}catch(e){}">Satın al 150 €</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="l-300" data-titel="Atempause" aria-label="“Atempause” 300 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Atempause</div><div class="vline">Geleceğinize bir hediye.</div></div>
+<div class="amount">300 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=longevity-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'longevity',t:Date.now()}))}catch(e){}">Satın al 300 €</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="l-450" data-titel="Fokus" aria-label="“Fokus” 450 € hediye çekini büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Fokus</div><div class="vline">Geleceğinize bir hediye.</div></div>
+<div class="amount">450 €</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">Satın al 450 €</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="“Aufbruch” hediye çekini (50 €’dan başlayan serbest tutar) büyük görüntüle"><span class="vzoom"><span class="t">Görüntüle </span>⤢</span>
+<div><div class="vname">Aufbruch</div><div class="vline">Geleceğinize bir hediye.</div></div>
+<div class="amount wunsch">Serbest tutar<span class="ab">50 €’dan başlayan</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="../../gutscheine/wunschbetrag/?motiv=longevity">Tutarı seçin</a></div></div></div>
+<dialog class="gk-lightbox" id="gk-lightbox" aria-label="Hediye çekini görüntüle">
+<div class="gkl-kopf"><h2 id="gkl-titel">Hediye çeki</h2><button type="button" class="gk-zu" aria-label="Kapat" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">Ön yüz</p><img id="gkl-vorne" alt="Hediye çekinin ön yüzü" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">Arka yüz: adı, mesajınızı ve çek numarasını sizin için biz yazarız</p><img id="gkl-hinten" alt="Hediye çekinin arka yüzü" width="1191" height="561">
+</dialog>
+<script>(function(){var d=document.getElementById('gk-lightbox');var base="../assets/img/gutschein-vorschau/";
+function zeig(v){document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){v.addEventListener('click',function(){zeig(v)});v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zeig(v)}});});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+<p class="voucher-meta muted">Serbest tutarda tutarı bir sonraki adımda 50 €’dan başlayarak kendiniz belirlersiniz. Tutar daha sonra yazdırılabilir çekinizde otomatik olarak görünür. Karttaki örnekler yol göstericidir, belirli bir hizmet hakkı doğurmaz.</p>
+
+</div></section>
+
+<section><div class="wrap"><div class="split">
+<div><h2>Ne için kullanılabilir</h2>
+<p>Sunduğumuz her şey için. Tutarların neleri karşılayabileceğine birkaç örnek:</p>
+<table class="price-table"><tr><th>Tutar</th><th>örneğin</th></tr>
+<tr><td>150 €</td><td style="white-space:normal;font-weight:400">bir infüzyon, seçenekler: <a href="../../longevity/infusionen/">infüzyon menüsü (Almanca)</a> veya bir ön görüşme</td></tr>
+<tr><td>300 €</td><td style="white-space:normal;font-weight:400">birkaç <a href="../../longevity/infusionen/">infüzyon (Almanca)</a> veya küçük bir <a href="../internal-medicine/#pakete">sağlık kontrolü</a></td></tr>
+<tr><td>450 €</td><td style="white-space:normal;font-weight:400">bir <a href="../internal-medicine/#pakete">sağlık kontrolü</a>, bir <a href="../../longevity/nad-infusion/">NAD+ infüzyonu (Almanca)</a> veya bir seans <a href="../../ganzkoerperhyperthermie/">tüm vücut hipertermisi (Almanca)</a></td></tr>
+<tr><td>Serbest tutar</td><td style="white-space:normal;font-weight:400">50 €’dan başlayan her tutar; örneğin küçük bir jest, katkı olarak ya da daha kapsamlı programlar için: <a href="../../longevity/nad-infusion/">NAD+ kürü (Almanca)</a> veya <a href="../inuspherese/">aferez</a></td></tr></table>
+<p class="small muted" style="margin-top:12px">Hangi hizmetin uygun olduğunu hekim görüşmesinde acele etmeden konuşuruz.</p></div>
+<div id="kaufen"><h2>Nasıl satın alınır</h2>
+<ol class="steps"><li><b>Çevrimiçi</b> Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güvenli ödeme sayfasında ödeyin. Orada hediye alan kişinin adını ve kişisel bir mesaj da girebilirsiniz. Çeki numarasıyla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü, e-posta ile PDF olarak göndeririz.</li><li><b>Muayenehanede</b> Tutarı ve motifi resepsiyonda seçin ve orada ödeyin; Pazartesi–Cuma, 08:30–16:30. PDF’i size e-posta ile göndeririz.</li><li><b>Telefonla</b> Bizi şu numaradan arayın: <a href="tel:+4971140795002">0711 40 79 50 02</a>. Hediye çekini size e-posta ile PDF olarak göndeririz.</li></ol>
+<p class="small muted" style="margin-top:14px">Her hediye çekinin bir numarası, bir tutarı ve bir düzenlenme tarihi vardır. Geçerli olan: <a href="../../gutscheinbedingungen/">hediye çeki koşullarımız (Almanca)</a>.</p>
+</div></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Üç yıl geçerli</h3><p>Satın alma yılını izleyen üçüncü yılın 31 Aralık tarihine kadar. Randevu bulmak için bolca zaman.</p></div>
+<div class="box"><h3>Tüm hizmetler için</h3><p>UMI Tıp ve UMI <span lang="en">Longevity</span>. Kalan bakiye korunur.</p></div>
+<div class="box"><h3>Hekim gözetiminde</h3><p>Her tedavi bir görüşmeyle başlar. Size uygun olmayan bir şeyi yapmayız.</p></div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Hediye çeki mi aldınız?</b> Nasıl kullanacağınız burada.</p><a href="../../einloesen/" class="btn ghost small">Hediye çekini kullan (Almanca)</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Sorular ve cevaplar</h2><details><summary>Hediye çeki ne için kullanılabilir?</summary><div>UMI Stuttgart’ın UMI Tıp ve UMI <span lang="en">Longevity</span> alanlarındaki tüm hizmetleri için. Hangi hizmetin uygun olduğunu hediye alan kişiyle hekim görüşmesinde acele etmeden konuşuruz.</div></details><details><summary>Hediye çeki ne kadar süre geçerli?</summary><div>Satın alma yılını izleyen üçüncü yılın 31 Aralık tarihine kadar. 2026’da satın alınan bir çek bu nedenle 31 Aralık 2029’a kadar geçerlidir.</div></details><details><summary>Hediye çekini nasıl alırım?</summary><div>Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta ile PDF olarak. Çevrimiçi alımdan sonra çekinizi bir çek numarasıyla, isterseniz hediye alan kişinin adı ve mesajınızla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü göndeririz. Doğrudan yazdırabilir veya iletebilirsiniz.</div></details><details><summary>Nasıl ödeyebilirim?</summary><div>Ödeme hizmeti sağlayıcımız Stripe üzerinden çevrimiçi, örneğin kredi kartı, PayPal, Apple Pay veya Google Pay ile. Ödeme onayı hemen e-posta ile gelir, PDF çek kısa süre sonra.</div></details><details><summary>Çevrimiçi aldığım bir hediye çekinden cayabilir miyim?</summary><div>Evet, satın almadan itibaren 14 gün içinde gerekçe göstermeden. En kolay yol: <a href="../../widerruf/">Sözleşmeden cayma (Almanca)</a>; size bir alındı onayı gönderilir. Tutarı aynı ödeme yöntemiyle iade ederiz.</div></details><details><summary>Bir tedavi daha pahalı veya daha ucuzsa ne olur?</summary><div>Hediye çeki faturadan düşülür. Kalan tutar alacak olarak korunur; ek tutar her zamanki gibi ödenir.</div></details><details><summary>Tutarı kendim seçebilir miyim?</summary><div>Evet, 50 €’dan başlayan serbest tutarla. Tutarı “Tutarı seçin”e tıkladıktan sonra seçersiniz. Daha sonra çekinizde otomatik olarak görünür.</div></details><details><summary>İndirim veya belirli bir tedavi için hediye çeki var mı?</summary><div>Hayır. Bir muayenehane olarak yalnızca tam değerli hediye çekleri sunuyoruz. Hangi tedavinin anlamlı olduğuna ancak hekim görüşmesinde karar verilebilir.</div></details><details><summary>Hediye çekini başkasına verebilir miyim?</summary><div>Evet, hediye çeki devredilebilir. Kaybolursa, çek numarasıyla satın alma kanıtı sunulduğunda yenisini veririz.</div></details><details><summary>Sağlık sigortası hediye çekiyle ödenen hizmetleri karşılar mı?</summary><div>Bu, sigortanın veya Beihilfe’nin koşullarına bağlıdır. Önleyici hizmetler genellikle karşılanmaz.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="../internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="../longevity/">Genel bakış</a></li><li><a href="../longevity/check/"><span lang="en">Longevity</span> Kompass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="../contact/">Randevu ve iletişim</a></li><li><a href="../your-visit/">Ziyaretiniz</a></li>
+<li><a href="./">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Künye</a> · <a href="../privacy/">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../../gutscheinbedingungen/">Hediye çeki koşulları (Almanca)</a> · <a href="../../widerruf/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

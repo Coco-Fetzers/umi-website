@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centre INUSpherese® Stuttgart : filtration du plasma sanguin (aphérèse) · UMI</title>
+<meta name="description" content="INUSpherese® à Stuttgart : votre plasma sanguin est filtré à l’extérieur du corps puis restitué. Seul prestataire INUSpherese® de la région de Stuttgart. Déroulement, équipe et prix.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/inuspherese/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/inuspherese/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/inuspherese/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/inuspherese/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/inuspherese/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/inuspherese/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/inuspherese/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/inuspherese-zentrum-stuttgart/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Centre INUSpherese® Stuttgart : filtration du plasma sanguin (aphérèse) · UMI">
+<meta property="og:description" content="INUSpherese® à Stuttgart : votre plasma sanguin est filtré à l’extérieur du corps puis restitué. Seul prestataire INUSpherese® de la région de Stuttgart. Déroulement, équipe et prix.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Est-ce une dialyse ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. La dialyse remplace la fonction rénale et filtre les petites substances du sang total. L’INUSpherese® filtre de manière sélective les grosses molécules du plasma."}}, {"@type": "Question", "name": "L’INUSpherese® est-elle un « lavage du sang » ?", "acceptedAnswer": {"@type": "Answer", "text": "On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration."}}, {"@type": "Question", "name": "Est-ce que je reçois le plasma de quelqu’un d’autre ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Votre propre plasma est filtré et restitué ; aucun liquide de substitution n’est nécessaire."}}, {"@type": "Question", "name": "Est-ce douloureux et bien toléré ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous sentez surtout la piqûre au pli du coude ; le traitement lui-même est peu douloureux. Comme pour tout traitement sollicitant la circulation, des effets indésirables tels qu’un malaise ou des hématomes peuvent survenir. Nous vous en informons en détail au préalable."}}, {"@type": "Question", "name": "De combien de traitements ai-je besoin ?", "acceptedAnswer": {"@type": "Answer", "text": "Cela dépend de vos valeurs et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos valeurs et de l’évolution."}}, {"@type": "Question", "name": "Combien coûte l’INUSpherese® ?", "acceptedAnswer": {"@type": "Answer", "text": "Coûts prévisionnels : consultation d’information 185 €, deux traitements en 3 à 4 jours 5 150 €, traitements suivants 2 575 € chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance."}}, {"@type": "Question", "name": "Mon assurance maladie prend-elle en charge les frais ?", "acceptedAnswer": {"@type": "Answer", "text": "En règle générale, non : dans notre cabinet, l’INUSpherese® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande."}}, {"@type": "Question", "name": "Puis-je réserver une seule séance ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, des séances individuelles sont possibles. Nous vous indiquons les coûts à l’avance. Les forfaits s’adressent à celles et ceux qui souhaitent un cadre fixe avec diagnostic."}}, {"@type": "Question", "name": "Dois-je passer la nuit à Stuttgart ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas nécessairement. Si vous venez de loin, nous pouvons vous recommander des hébergements à proximité."}}]}</script>
+</head>
+<body class="dach" data-seite="fr/inuspherese">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../inuspherese-zentrum-stuttgart/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/inuspherese/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/inuspherese/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/inuspherese/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/inuspherese/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/inuspherese/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="./" aria-current="page">INUSpherese®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › Aphérèse</nav><span class="eyebrow">Aphérèse à Stuttgart · Centre INUSpherese®</span>
+<h1>Centre INUSpherese® Stuttgart<span class="h1-sub">Filtrer le plasma sanguin, réduire les substances nocives</span></h1>
+<p class="lead">Lors de l’INUSpherese®, souvent appelée familièrement « lavage du sang », votre plasma sanguin passe à l’extérieur du corps par un filtre spécial très fin, puis vous est restitué. Le filtre retient les grosses protéines, les graisses et les substances qui y sont liées. Ce qui reste dans le filtre peut être analysé en laboratoire. Nous sommes le seul prestataire de l’INUSpherese® dans la région de Stuttgart.</p><ul class="pills"><li>Filtration de votre propre plasma, sans liquide de substitution</li><li>En ambulatoire, environ 2 à 3 heures</li><li>Les protéines et électrolytes importants sont conservés</li></ul><p class="sprung"><a href="#pakete">Voir les prix et forfaits ↓</a></p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une première consultation</a><a href="#info-abend" class="btn ghost">Soirée d’information le 13 janvier (en allemand)</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/inuspherese-behandlung.jpg" alt="Patiente se détendant pendant une aphérèse" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="tight bg-dark"><div class="wrap"><p class="claim">Partenaire INUS certifié depuis 2023. Seul centre INUSpherese® de la région de Stuttgart, en étroite collaboration avec l’INUS Medical Center de Cham, où le procédé a été développé.</p></div></section><section class="bildband"><img src="../../assets/img/fotos/band-inuspherese-raum.jpg" alt="Salle de traitement INUSpherese® avec fauteuils inclinables" width="2000" height="800" loading="lazy"></section>
+
+<section class="bg-white" id="im-blut"><div class="wrap">
+<span class="eyebrow">Partie 1</span><h2>Ce qui peut s’accumuler dans le sang</h2>
+<p class="lead">Notre sang ne transporte pas seulement des nutriments et de l’oxygène. Au fil du temps, des substances peuvent aussi s’y accumuler, que nous absorbons par l’alimentation, l’eau, l’air et les produits du quotidien, ou que le corps produit lui-même. Un aperçu :</p>
+<div class="stoffe"><div class="stoff"><span class="nr">1</span><h3>Messagers de l’inflammation</h3><p class="sub">p. ex. interleukines, CRP</p>
+<p><b>Origine :</b> Le corps les produit lui-même lorsque le système immunitaire est actif.</p><p><b>Ce que l’on sait :</b> S’ils restent légèrement élevés pendant longtemps, les chercheurs parlent d’inflammation silencieuse. Elle est associée à un épuisement persistant et à des troubles articulaires et musculaires.</p></div><div class="stoff"><span class="nr">2</span><h3>Auto-anticorps</h3><p class="sub">anticorps mal dirigés</p>
+<p><b>Origine :</b> Le système immunitaire produit des anticorps dirigés contre les propres structures du corps.</p><p><b>Ce que l’on sait :</b> Les auto-anticorps jouent un rôle dans les maladies auto-immunes. Certains sont associés à des troubles du système nerveux et de la circulation ainsi qu’à l’épuisement.</p></div><div class="stoff"><span class="nr">3</span><h3>Substances environnementales</h3><p class="sub">PFAS, microplastiques, métaux lourds</p>
+<p><b>Origine :</b> Issues des emballages, des poêles à revêtement, des vêtements, de l’eau, de l’air et de l’alimentation. Le corps n’en élimine beaucoup que très lentement.</p><p><b>Ce que l’on sait :</b> Aujourd’hui, chacun en porte des traces dans le sang. Lesquelles comptent pour la santé, et à partir de quelle quantité, fait l’objet de recherches intensives.</p></div><div class="stoff"><span class="nr">4</span><h3>Lipides sanguins</h3><p class="sub">graisses dans le sang</p>
+<p><b>Origine :</b> En partie d’origine alimentaire, en partie héréditaires.</p><p><b>Ce que l’on sait :</b> Des taux élevés sont un facteur de risque reconnu de rétrécissement des vaisseaux et de maladies cardiovasculaires.</p></div><div class="stoff"><span class="nr">5</span><h3>Fibrinogène</h3><p class="sub">protéine de la coagulation</p>
+<p><b>Origine :</b> Une protéine produite par le corps, importante pour la coagulation du sang.</p><p><b>Ce que l’on sait :</b> Des taux élevés rendent le sang plus visqueux et sont associés à des troubles circulatoires et à un risque cardiovasculaire accru.</p></div></div>
+<p class="small muted" style="margin-top:20px">Si et dans quelle mesure de telles substances jouent un rôle chez vous ne peut être évalué qu’au cas par cas. Certaines peuvent être mesurées dans le sang.</p>
+</div></section>
+
+<section id="filter"><div class="wrap">
+<span class="eyebrow">Partie 2</span><h2>Ce que l’INUSpherese® filtre du plasma</h2>
+<div class="split"><div><p>De nombreuses substances du sang ne circulent pas librement, mais sont liées à de grosses protéines et à des graisses. C’est précisément là qu’intervient le filtre. Il laisse passer les petits composants comme l’eau, les sels et la plupart des nutriments, et retient les molécules plus grosses, et avec elles une grande partie de ce qui y est lié.</p>
+<p>Contrairement à l’échange plasmatique, vous ne perdez pas de quantités notables d’électrolytes ni de protéines vitales.</p>
+<p class="small muted">Sur le plan technique : le sang est d’abord séparé en cellules sanguines et en plasma. Seul le plasma passe par le filtre secondaire TKM58 et sa membrane sélective, puis il est réuni aux cellules sanguines.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 400" role="img" aria-label="Fonctionnement du filtre : les petits composants comme l’eau, les sels et la plupart des nutriments traversent le filtre ; les grosses protéines et les graisses ainsi que les substances qui y sont liées sont retenues." style="width:100%;height:auto;font-family:inherit">
+<rect x="20" y="30" width="288" height="290" rx="12" fill="#EBE1D3"/><rect x="322" y="30" width="298" height="290" rx="12" fill="#F7F3ED"/>
+<circle cx="70" cy="90" r="22" fill="#5F6770"/><circle cx="85" cy="75" r="6" fill="#6F806E"/><circle cx="140" cy="190" r="22" fill="#5F6770"/><circle cx="155" cy="175" r="6" fill="#6F806E"/><circle cx="95" cy="270" r="22" fill="#5F6770"/><circle cx="110" cy="255" r="6" fill="#6F806E"/><circle cx="205" cy="120" r="22" fill="#5F6770"/><circle cx="220" cy="105" r="6" fill="#6F806E"/><circle cx="225" cy="260" r="22" fill="#5F6770"/><circle cx="240" cy="245" r="6" fill="#6F806E"/><circle cx="155" cy="60" r="22" fill="#5F6770"/><circle cx="170" cy="45" r="6" fill="#6F806E"/><circle cx="60" cy="150" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="120" cy="130" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="180" cy="225" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="110" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="235" cy="190" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="200" cy="60" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="250" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="60" cy="230" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="400" cy="80" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="450" cy="140" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="385" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="510" cy="100" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="560" cy="180" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="430" cy="240" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="500" cy="220" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="570" cy="270" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="380" cy="280" r="6" fill="#BCC8CF" stroke="#6F8796"/><circle cx="480" cy="290" r="6" fill="#BCC8CF" stroke="#6F8796"/><rect x="308" y="36" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="74" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="112" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="150" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="188" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="226" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="264" width="14" height="24" rx="3" fill="#3E454D"/><rect x="308" y="302" width="14" height="24" rx="3" fill="#3E454D"/>
+<g fill="none" stroke="#6F806E" stroke-width="2"><path d="M268 174 H358 M350 167 L358 174 L350 181"/></g>
+<g font-size="14" fill="#3E454D"><text x="20" y="20">Plasma avant le filtre</text><text x="340" y="20">Plasma purifié, qui vous est restitué</text></g>
+<g font-size="13" fill="#5F6770"><circle cx="30" cy="351" r="9" fill="#5F6770"/><text x="48" y="356">grosses protéines et graisses</text>
+<circle cx="30" cy="381" r="5" fill="#6F806E"/><text x="48" y="386">substances qui y sont liées</text>
+<circle cx="336" cy="351" r="5" fill="#BCC8CF" stroke="#6F8796"/><text x="354" y="356">eau, sels, la plupart des nutriments</text>
+<text x="336" y="386">Représentation simplifiée</text></g></svg></div></div>
+<h3 style="margin-top:36px">Mesuré dans des études</h3>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>Messagers de l’inflammation</h3><p class="sub">p. ex. interleukines, CRP</p><p>L’interleukine-6 et la CRP étaient nettement plus basses après le traitement.</p></div><div class="stoff filter"><span class="nr">2</span><h3>Auto-anticorps</h3><p class="sub">anticorps mal dirigés</p><p>Certains auto-anticorps étaient plus bas après le traitement.</p></div><div class="stoff filter"><span class="nr">3</span><h3>Substances environnementales</h3><p class="sub">PFAS, microplastiques, métaux lourds</p><p>Les PFAS dans le plasma étaient plus bas dans de premières petites études. Des traces de microplastiques ont été trouvées dans le filtrat.</p></div><div class="stoff filter"><span class="nr">4</span><h3>Lipides sanguins</h3><p class="sub">graisses dans le sang</p><p>Les lipides sanguins étaient nettement plus bas après le traitement.</p></div><div class="stoff filter"><span class="nr">5</span><h3>Fibrinogène</h3><p class="sub">protéine de la coagulation</p><p>Le fibrinogène était nettement plus bas après le traitement.</p></div></div>
+<div class="box" style="margin-top:20px"><h3>Ce que le filtre peut encore retenir</h3>
+<p>Le filtre peut aussi retenir d’autres substances si elles sont liées à de grosses protéines ou à des graisses :</p>
+<ul class="checklist"><li>Produits chimiques comme les pesticides et les solvants organiques</li><li>Métaux lourds et substances liées aux métaux</li><li>Messagers de l’inflammation comme les cytokines</li><li>Complexes immuns, auto-anticorps et allergènes</li><li>Produits du métabolisme liés aux protéines ou aux graisses</li></ul>
+<p class="small muted" style="margin:0">Il s’agit de rapports de cas isolés et de mesures ou d’informations du fabricant. Des études à long terme plus importantes ne sont pas encore disponibles.</p></div>
+<div class="note" style="margin-top:24px"><b>Sur l’état des connaissances :</b> Des études montrent que ces valeurs sont nettement plus basses juste après le traitement. Si et comment cela agit sur les troubles individuels n’a pas encore été examiné dans de grandes études contrôlées. <a href="../../studien/">Toutes les études avec sources et limites (en allemand)</a></div>
+</div></section>
+
+<section class="bg-dark" id="eluat"><div class="wrap"><div class="split">
+<div><span class="eyebrow" style="color:var(--euca)">Analyse de l’éluat</span><h2 style="color:var(--shell)">Vos valeurs avant. Vos valeurs après. Et ce qui est resté dans le filtre entre les deux.</h2></div>
+<div><p>Ce que le filtre retient peut être analysé par un laboratoire. Vous voyez ainsi noir sur blanc ce qui a été filtré de votre plasma. Nous documentons les résultats afin de comparer l’évolution et de planifier les traitements suivants de manière ciblée.</p><p>L’analyse de l’éluat est facultative et coûte env. 81 € à 925 € selon les paramètres analysés.</p></div>
+</div></div></section>
+
+<section class="bg-white" id="fuer-wen"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">Partie 3</span><h2>Cela vous parle ?</h2>
+<p>L’INUSpherese® n’est pas un traitement pour tout le monde et ne remplace aucune thérapie nécessaire. Elle peut toutefois être envisagée en complément. Peut-être l’un de ces points vous concerne-t-il :</p>
+<ul class="fragen"><li>Vos marqueurs d’inflammation sont régulièrement légèrement élevés sans qu’une cause claire ait été trouvée ?</li><li>Vous vous sentez épuisé(e) depuis longtemps et les examens habituels n’ont apporté aucune explication ?</li><li>Vous vivez avec une maladie auto-immune et cherchez un complément à votre traitement actuel ?</li><li>Vous avez été exposé(e) professionnellement ou dans votre vie privée à des substances environnementales, par exemple des solvants, des métaux ou des PFAS ?</li><li>Vous réagissez plus sensiblement que d’autres aux parfums, aux produits chimiques ou aux vapeurs ?</li><li>Vous souffrez de troubles articulaires ou musculaires persistants qui pourraient être liés à une inflammation ?</li><li>Vous avez des sensations anormales comme des fourmillements ou un engourdissement des mains et des pieds, dans lesquelles des anticorps ou des substances environnementales pourraient jouer un rôle ?</li></ul>
+<p style="margin-top:18px"><b>Lors de la première consultation, nous examinons si l’INUSpherese® est envisageable pour vous.</b></p></div>
+<div class="box" style="align-self:center"><h3>Vous n’avez pas à en juger vous-même.</h3><p>Lors de la première consultation, nous examinons vos antécédents et vos résultats d’analyses et vous disons franchement si l’INUSpherese® est envisageable pour vous ou si autre chose serait plus adapté.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une première consultation</a></div>
+<p class="small muted" style="margin:14px 0 0">D’autres troubles ? N’hésitez pas à nous contacter : <a href="tel:+4971140795002">0711 40 79 50 02</a></p></div>
+</div></div></section>
+
+<section id="ablauf"><div class="wrap"><div class="split">
+<div><h2>Déroulement</h2><div class="svg-schema" style="margin-bottom:32px"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="Le circuit de l’INUSpherese® : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines. Ce qui reste dans le filtre peut, sur demande, être analysé en laboratoire sous forme d’éluat." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pf)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pf)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pf)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pf)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Vous</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">êtes confortablement allongé(e)</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Séparation</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">plasma et cellules sanguines</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Filtre</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">INUSpherese® TKM58</text>
+<path d="M570 120 V196" stroke="#5F6770" stroke-dasharray="4 5" stroke-width="2" fill="none"/><rect x="520" y="200" width="100" height="56" rx="12" fill="#3E454D"/><text x="570.0" y="234.0" text-anchor="middle" font-size="18" font-weight="600" fill="#fff">Éluat</text><text x="520" y="278" font-size="13" fill="#5F6770">sur demande</text><text x="520" y="295" font-size="13" fill="#5F6770">analyse en laboratoire</text><text x="122" y="300" font-size="13" fill="#6F806E">avec perfusion d’accompagnement</text>
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Sang</text><text x="375" y="62">Plasma</text>
+<text x="300" y="215">Cellules sanguines</text><text x="330" y="334">plasma purifié</text><text x="30" y="384">retour dans le corps</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Représentation simplifiée</text></svg></div><ol class="steps"><li><b>Consultation d’information</b> Antécédents, troubles, objectifs et contre-indications éventuelles. La consultation médicale a lieu au moins 24 heures avant le premier traitement, par téléphone si vous venez de loin.</li><li><b>Analyses préalables (facultatives)</b> Nous mesurons les valeurs pertinentes dans votre cas.</li><li><b>Deux traitements</b> Vous êtes confortablement allongé(e), un accès est posé au pli de chaque coude. Environ 2 à 3 heures, notre équipe reste auprès de vous tout le temps. En général, deux traitements à deux ou trois jours d’intervalle.</li><li><b>Évaluation</b> Comparaison des valeurs avant et après, avec analyse de l’éluat si vous le souhaitez.</li></ol></div>
+<div class="box"><h3>Ce qui est inclus</h3><ul class="checklist"><li>Anamnèse détaillée avant le premier rendez-vous</li><li>Examen clinique et consultation médicale avant chaque traitement</li><li>Surveillance de la circulation et des fonctions vitales pendant le traitement</li><li>Une perfusion d’accompagnement avec vitamine C, glutathion et complexe de vitamines B à chaque traitement, comprise dans le prix</li><li>Sur demande, analyse de l’éluat dans un laboratoire externe, env. 81 € à 925 € selon l’étendue</li><li>Consultation de suivi</li></ul>
+<table class="price-table" style="margin:16px 0 0"><tr><td>Consultation d’information</td><td>env. 185 €</td></tr><tr><td>Deux traitements en 3 à 4 jours</td><td>env. 5 150 €</td></tr><tr><td>Traitements suivants, chacun</td><td>env. 2 575 €</td></tr></table>
+<p class="small muted" style="margin:8px 0 0">Coûts prévisionnels selon la GOÄ, devis sur demande</p>
+<p class="small" style="margin:12px 0 0">En forfait fixe : <a href="#pakete">Forfaits INUSpherese®</a></p></div>
+</div>
+<div class="box" style="margin-top:28px" id="gegenanzeigen"><h3>Quand nous ne pratiquons pas l’INUSpherese®</h3>
+<p>Avant chaque traitement, notre médecin vérifie que rien ne s’y oppose. Par exemple :</p>
+<ul class="checklist"><li>circulation instable ou maladie aiguë grave</li><li>infection grave en cours</li><li>trouble prononcé de la coagulation ou tendance accrue aux saignements</li><li>intolérance aux anticoagulants utilisés</li><li>veines difficiles ou maladie cardiovasculaire importante</li></ul>
+<p class="small muted" style="margin:0">Merci d’apporter une liste de vos médicaments. Certains, par exemple les inhibiteurs de l’ECA contre l’hypertension, doivent être vérifiés au préalable.</p></div>
+</div></section>
+
+<section class="bg-white" id="verfahren"><div class="wrap">
+<h2>INUSpherese®, H.E.L.P. et autres procédés</h2>
+<p style="max-width:760px">L’aphérèse est le terme générique désignant les procédés dans lesquels le sang est traité à l’extérieur du corps puis restitué. Ils se distinguent par ce qu’ils filtrent du sang. Nous déterminons lors d’une consultation lequel est envisageable pour vous.</p>
+<div class="table-wrap"><table class="price-table"><tr><th>Procédé</th><th>En bref</th><th>Chez UMI</th></tr><tr><td><b>INUSpherese®</b></td><td style="white-space:normal;font-weight:400">La double filtration du plasma retient les substances liées aux protéines et aux graisses, comme les PFAS et les métaux lourds</td><td style="white-space:normal">oui</td></tr><tr><td><b>Aphérèse H.E.L.P.</b></td><td style="white-space:normal;font-weight:400">Filtre les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots)</td><td style="white-space:normal">Usage hors AMM, uniquement après évaluation médicale · <a href="../help-apheresis/">En savoir plus sur l’aphérèse H.E.L.P.</a></td></tr><tr><td><b>Aphérèse des lipides</b></td><td style="white-space:normal;font-weight:400">Terme collectif pour les procédés qui abaissent principalement les lipides sanguins</td><td style="white-space:normal">non</td></tr><tr><td><b>Immunoadsorption</b></td><td style="white-space:normal;font-weight:400">fixe sélectivement les anticorps sur une colonne</td><td style="white-space:normal">non</td></tr><tr><td><b>Échange plasmatique</b></td><td style="white-space:normal;font-weight:400">le plasma est éliminé et remplacé par une solution</td><td style="white-space:normal">non</td></tr><tr><td><b>Dialyse</b></td><td style="white-space:normal;font-weight:400">remplace la fonction rénale, filtre du sang les petites substances normalement éliminées par l’urine</td><td style="white-space:normal">non</td></tr></table></div>
+</div></section>
+
+<section id="team"><div class="wrap"><div class="split wide">
+<div><h2>Notre équipe et votre sécurité</h2>
+<p>Votre INUSpherese® est encadrée par notre médecin <b>Namrata Kafle</b>, médecin spécialiste en médecine interne, avec deux infirmières diplômées d’État. <b>Michaela Gusic</b> dirige notre centre INUSpherese® et possède plus de 25 ans d’expérience en dialyse, en dernier lieu comme responsable du service de dialyse du Klinikum Stuttgart. <b>Evelyn Gentsch</b> est infirmière puéricultrice diplômée d’État et possède de longues années d’expérience en dialyse pédiatrique au CHU de Tübingen.</p>
+<p>Ensemble, elles vous accompagnent de la consultation préalable à l’évaluation.</p></div>
+<div class="team-row"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle" width="480" height="720"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic" width="480" height="720"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch" width="480" height="720"></div>
+</div></div></section>
+
+<section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
+<div><span class="eyebrow">Soirée d’information gratuite (en allemand)</span><h2>Mercredi 13 janvier 2027, 17 h</h2>
+<p>Faites notre connaissance : nous expliquons le fonctionnement de l’INUSpherese®, ce qui est mesuré en laboratoire et à qui elle pourrait convenir. Environ 45 minutes d’exposé, puis 30 minutes pour vos questions. La soirée se déroule en allemand.</p>
+<div class="btns"><a class="btn" href="mailto:info@umi-stuttgart.de?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027">S’inscrire à la soirée d’information</a><a class="btn ghost" href="tel:+4971140795002">S’inscrire par téléphone</a></div></div>
+<div class="box"><h3>Programme</h3><ul class="checklist"><li>Présentation du cabinet et de l’équipe</li><li>Qu’est-ce que la médecine environnementale ?</li><li>Ce qui peut s’accumuler dans le sang</li><li>Comment fonctionne l’INUSpherese®</li><li>Quelles autres possibilités existent</li></ul></div>
+</div></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Forfaits</span><h2>Forfaits INUSpherese®</h2><p class="muted" style="max-width:720px">Les forfaits sont progressifs. Chaque prix couvre l’ensemble du forfait.</p>
+<div style="margin-top:24px"><div class="stufen-desktop"><div class="stufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">Tout ce que comprend INUSpherese +, plus une deuxième série après six semaines.</p></div><p class="stufe-preis">env. 8 990 €</p></div><div class="stufe-reihe"><div class="stufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">Tout ce que comprend INUSpherese, plus une séance d’hyperthermie corps entier.</p></div><p class="stufe-preis">env. 5 710 €</p></div><div class="stufe-reihe"><div class="stufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.</p></div><p class="stufe-preis">env. 5 340 €</p></div><ul class="checklist"><li>Consultation d’information préalable (185 €, comprise dans le prix du forfait)</li><li>2 traitements INUSpherese® en 3 à 4 jours</li><li>2 perfusions d’accompagnement avec vitamine C, glutathion et complexe de vitamines B, une par traitement (comprises dans le prix)</li><li>Microscopie à fond noir avant et après<sup class="stern">*</sup></li><li>Gazométrie sanguine (BGA) avant et après<sup class="stern">*</sup></li><li>Analyse de l’éluat facultative, env. 81 € à 925 € selon l’étendue (non comprise dans le prix du forfait)</li></ul></div><div class="stufe-dazu"><span class="stufe-plus">+ en supplément</span><ul class="checklist"><li>1 séance d’hyperthermie corps entier</li></ul></div></div></div><div class="stufe-dazu"><span class="stufe-plus">+ en supplément</span><ul class="checklist"><li>1 séance supplémentaire d’hyperthermie corps entier (2 au total)</li><li>Après 6 semaines : 1 séance supplémentaire d’INUSpherese®, 1 perfusion d’accompagnement et 1 séance d’hyperthermie corps entier</li></ul></div></div></div></div><div class="stufen-mobil"><div class="mstufe s1"><div class="stufe-kopf"><div><h3>INUSpherese</h3><p class="small muted" style="margin:0">Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.</p></div><p class="stufe-preis">env. 5 340 €</p></div><ul class="checklist"><li>Consultation d’information préalable (185 €, comprise dans le prix du forfait)</li><li>2 traitements INUSpherese® en 3 à 4 jours</li><li>2 perfusions d’accompagnement avec vitamine C, glutathion et complexe de vitamines B, une par traitement (comprises dans le prix)</li><li>Microscopie à fond noir avant et après<sup class="stern">*</sup></li><li>Gazométrie sanguine (BGA) avant et après<sup class="stern">*</sup></li><li>Analyse de l’éluat facultative, env. 81 € à 925 € selon l’étendue (non comprise dans le prix du forfait)</li></ul></div><div class="mstufe s2"><div class="stufe-kopf"><div><h3>INUSpherese +</h3><p class="small muted" style="margin:0">Tout ce que comprend INUSpherese, plus une séance d’hyperthermie corps entier.</p></div><p class="stufe-preis">env. 5 710 €</p></div><span class="stufe-plus">+ en supplément</span><ul class="checklist"><li>1 séance d’hyperthermie corps entier</li></ul></div><div class="mstufe s3"><div class="stufe-kopf"><div><h3>INUSpherese ++</h3><p class="small muted" style="margin:0">Tout ce que comprend INUSpherese +, plus une deuxième série après six semaines.</p></div><p class="stufe-preis">env. 8 990 €</p></div><span class="stufe-plus">+ en supplément</span><ul class="checklist"><li>1 séance supplémentaire d’hyperthermie corps entier (2 au total)</li><li>Après 6 semaines : 1 séance supplémentaire d’INUSpherese®, 1 perfusion d’accompagnement et 1 séance d’hyperthermie corps entier</li></ul></div></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> disponible à partir de début 2027</p><div class="hint" style="margin-top:20px"><p><b>Nos forfaits sont des propositions.</b> Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.</p></div><p class="small muted" style="margin-top:16px">Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Est-ce une dialyse ?</summary><div>Non. La dialyse remplace la fonction rénale et filtre les petites substances du sang total. L’INUSpherese® filtre de manière sélective les grosses molécules du plasma.</div></details><details><summary>L’INUSpherese® est-elle un « lavage du sang » ?</summary><div>On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration.</div></details><details><summary>Est-ce que je reçois le plasma de quelqu’un d’autre ?</summary><div>Non. Votre propre plasma est filtré et restitué ; aucun liquide de substitution n’est nécessaire.</div></details><details><summary>Est-ce douloureux et bien toléré ?</summary><div>Vous sentez surtout la piqûre au pli du coude ; le traitement lui-même est peu douloureux. Comme pour tout traitement sollicitant la circulation, des effets indésirables tels qu’un malaise ou des hématomes peuvent survenir. Nous vous en informons en détail au préalable.</div></details><details><summary>De combien de traitements ai-je besoin ?</summary><div>Cela dépend de vos valeurs et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos valeurs et de l’évolution.</div></details><details><summary>Combien coûte l’INUSpherese® ?</summary><div>Coûts prévisionnels : consultation d’information 185 €, deux traitements en 3 à 4 jours 5 150 €, traitements suivants 2 575 € chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.</div></details><details><summary>Mon assurance maladie prend-elle en charge les frais ?</summary><div>En règle générale, non : dans notre cabinet, l’INUSpherese® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.</div></details><details><summary>Puis-je réserver une seule séance ?</summary><div>Oui, des séances individuelles sont possibles. Nous vous indiquons les coûts à l’avance. Les forfaits s’adressent à celles et ceux qui souhaitent un cadre fixe avec diagnostic.</div></details><details><summary>Dois-je passer la nuit à Stuttgart ?</summary><div>Pas nécessairement. Si vous venez de loin, nous pouvons vous recommander des hébergements à proximité.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Nous décidons ensemble si l’INUSpherese® vous convient,</b> après une consultation médicale et au regard de vos valeurs.</p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une première consultation</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="./">INUSpherese®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

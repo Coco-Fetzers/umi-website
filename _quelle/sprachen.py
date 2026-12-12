@@ -19,7 +19,7 @@ import posixpath
 import re
 import sys
 
-SPRACHEN = ["en"]  # Reihenfolge = Reihenfolge im Sprachumschalter
+SPRACHEN = ["en", "fr", "it", "tr", "ru", "ar"]  # Reihenfolge = Reihenfolge im Sprachumschalter
 
 
 def aktiv():
@@ -177,6 +177,31 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
         t = _ATTR.sub(attr, t)
         t = _LINK.sub(link, t)
         teile[i] = t
+    return "".join(teile)
+
+
+_LRM = "\u200e"
+_BIDI = re.compile(r"(®|H\.E\.L\.P\.|(?<=[A-Za-z0-9])\+{1,2}|(?<= )\+{1,2}(?=\s|$))(?!\u200e)")
+
+
+def bidi(html):
+    """Rechts-nach-links-Seiten: nach lateinischen Namen mit Schlusszeichen (INUSpherese®, H.E.L.P., NAD+,
+    INUSpherese ++) eine unsichtbare Richtungsmarke setzen, sonst springt das Zeichen an den Wortanfang."""
+    teile = re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', html, flags=re.S)
+    for i in range(0, len(teile), 2):
+        teile[i] = _BIDI.sub(lambda m: m.group(1) + _LRM, teile[i])
+    return "".join(teile)
+
+
+_MARKEN_I = re.compile(r"(?<![\w>])(Longevity|Insight|Vitalprofil|Vital|Zellprofil|Kernprofil|Mikronährstoffe|Energie|Winter|Mito|Recharge|Night Out|Phytopraktikerin|Heilpraktikerin|Fokus Energie)(?![\w<])")
+
+
+def marken_lateinisch(html):
+    """Türkisch: lateinische Markennamen als lang="en" auszeichnen, sonst macht die Großschreibung
+    (Überschriften, Logo) aus i ein İ (LONGEVİTY)."""
+    teile = re.split(r'(<script.*?</script>|<style.*?</style>|<title>.*?</title>|<[^>]+>)', html, flags=re.S)
+    for i in range(0, len(teile), 2):
+        teile[i] = _MARKEN_I.sub(r'<span lang="en">\1</span>', teile[i])
     return "".join(teile)
 
 

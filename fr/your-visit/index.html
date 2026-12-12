@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votre visite : accès et déroulement · UMI Stuttgart</title>
+<meta name="description" content="Comment trouver UMI Stuttgart à Stuttgart-Vaihingen et à quoi vous attendre lors de votre premier rendez-vous.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/your-visit/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ihr-besuch/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/your-visit/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/your-visit/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/your-visit/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/your-visit/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/your-visit/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/your-visit/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ihr-besuch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Votre visite : accès et déroulement · UMI Stuttgart">
+<meta property="og:description" content="Comment trouver UMI Stuttgart à Stuttgart-Vaihingen et à quoi vous attendre lors de votre premier rendez-vous.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je venir accompagné(e) ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, bien sûr. Pour les traitements plus longs comme l’aphérèse, il est judicieux que quelqu’un vous raccompagne."}}, {"@type": "Question", "name": "Puis-je conduire moi-même après le traitement ?", "acceptedAnswer": {"@type": "Answer", "text": "Après une aphérèse ou une hyperthermie corps entier, nous vous recommandons de ne pas conduire vous-même. Nous en parlons avec vous au préalable."}}, {"@type": "Question", "name": "Que dois-je apporter à mon premier rendez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Vos résultats antérieurs, courriers médicaux, résultats d’analyses, une liste de vos médicaments et compléments alimentaires et, le cas échéant, votre bon cadeau."}}, {"@type": "Question", "name": "Le cabinet est-il accessible aux personnes à mobilité réduite ?", "acceptedAnswer": {"@type": "Answer", "text": "Appelez-nous brièvement et nous verrons ensemble comment préparer au mieux votre visite."}}]}</script>
+</head>
+<body class="dach" data-seite="fr/your-visit">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../ihr-besuch/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/your-visit/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/your-visit/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/your-visit/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/your-visit/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/your-visit/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="./" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › Votre visite</nav><span class="eyebrow">Votre visite</span>
+<h1>Accès, stationnement et déroulement</h1>
+<p class="lead">Vous nous trouverez à Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Nos patientes et patients viennent de toute la région de Stuttgart et de plus loin.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a><a class="btn ghost" href="tel:+4971140795002">Appeler</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-flur.jpg" alt="Couloir lumineux avec des tableaux dans le cabinet" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Adresse</h3><p>UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart, Allemagne</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Ouvrir dans Google Maps</a></p></div>
+<div class="box"><h3>En transports en commun</h3><p>Les informations sur l’arrêt le plus proche et le trajet à pied suivront.</p></div>
+<div class="box"><h3>En voiture</h3><p>Les informations sur le stationnement suivront.</p></div>
+</div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-flur.jpg" alt="Couloir lumineux avec des tableaux et des fauteuils" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><div class="split">
+<div><h2>Votre premier rendez-vous</h2><ol class="steps"><li><b>Arrivée</b> À l’accueil, nous enregistrons vos données. Merci d’arriver environ 10 minutes en avance.</li><li><b>Consultation</b> Anamnèse détaillée et examen avec notre médecin.</li><li><b>Diagnostic</b> Prise de sang et mesures, souvent le jour même selon le motif.</li><li><b>Plan</b> Vous recevez une proposition, avec devis si vous le souhaitez, et décidez en toute tranquillité.</li></ol></div>
+<div><h2>Le jour du traitement</h2><p>Prévoyez suffisamment de temps pour l’aphérèse, l’hyperthermie corps entier et les perfusions. Une aphérèse dure environ deux à trois heures, une hyperthermie corps entier, phase de repos comprise, environ deux heures. Buvez suffisamment avant et mangez léger.</p>
+<p>Si vous venez de loin, nous vous indiquons volontiers des hébergements à proximité.</p></div>
+</div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Puis-je venir accompagné(e) ?</summary><div>Oui, bien sûr. Pour les traitements plus longs comme l’aphérèse, il est judicieux que quelqu’un vous raccompagne.</div></details><details><summary>Puis-je conduire moi-même après le traitement ?</summary><div>Après une aphérèse ou une hyperthermie corps entier, nous vous recommandons de ne pas conduire vous-même. Nous en parlons avec vous au préalable.</div></details><details><summary>Que dois-je apporter à mon premier rendez-vous ?</summary><div>Vos résultats antérieurs, courriers médicaux, résultats d’analyses, une liste de vos médicaments et compléments alimentaires et, le cas échéant, votre bon cadeau.</div></details><details><summary>Le cabinet est-il accessible aux personnes à mobilité réduite ?</summary><div>Appelez-nous brièvement et nous verrons ensemble comment préparer au mieux votre visite.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="./">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

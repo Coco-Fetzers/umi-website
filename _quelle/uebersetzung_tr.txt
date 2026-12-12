@@ -1,0 +1,2413 @@
+# Türkische Übersetzung der Website UMI Stuttgart (Stand 12.12.2026)
+#
+# Aufbau: je Textbaustein "DE:" (deutscher Text wie auf der Seite) und darunter "TR:".
+# "TR: =" heißt: bleibt gleich. {€} = Betrag aus config.py, wird automatisch eingesetzt.
+# Fehlende Bausteine: python3 _quelle/build.py --fehlend tr
+# HWG: nur freigegebene deutsche Aussagen übersetzen, nichts hinzufügen oder zuspitzen.
+# Vor dem Livegang von einer Muttersprachlerin / einem Muttersprachler gegenlesen lassen.
+
+DE: Termin buchen
+TR: Randevu al
+
+DE: Anrufen
+TR: Ara
+
+DE: Telefon
+TR: Telefon
+
+DE: E-Mail
+TR: E-posta
+
+DE: Home
+TR: =
+
+DE: Brotkrumen
+TR: Sayfa yolu
+
+DE: UMI Medizin
+TR: UMI Tıp
+
+DE: UMI Longevity
+TR: =
+
+DE: Kosten
+TR: Maliyetler
+
+DE: Kosten und Erstattung
+TR: Maliyetler ve geri ödeme (Almanca)
+
+DE: Mehr zu Kosten und Erstattung
+TR: Maliyetler ve geri ödeme hakkında daha fazlası (Almanca)
+
+DE: Fragen und Antworten
+TR: Sorular ve cevaplar
+
+DE: Pakete
+TR: Paketler
+
+DE: Labor
+TR: Laboratuvar
+
+DE: Plan
+TR: Plan
+
+DE: Plus
+TR: =
+
+DE: Vital
+TR: =
+
+DE: Kompass
+TR: =
+
+DE: Kompass Plus
+TR: =
+
+DE: Gespräch
+TR: Görüşme
+
+DE: Diagnostik
+TR: Tanı
+
+DE: Begleitung
+TR: Eşlik
+
+DE: Auswertung
+TR: Değerlendirme
+
+DE: Behandlung
+TR: Tedavi
+
+DE: Messen
+TR: Ölçmek
+
+DE: Check-in
+TR: =
+
+DE: Mehr erfahren →
+TR: Daha fazla bilgi (Almanca) →
+
+DE: Vereinfachte Darstellung
+TR: Basitleştirilmiş gösterim
+
+DE: verfügbar ab Anfang 2027
+TR: 2027 başından itibaren mevcut
+
+DE: Verfügbar ab Anfang 2027
+TR: 2027 başından itibaren mevcut
+
+DE: ab Anfang 2027
+TR: 2027 başından itibaren
+
+DE: ja
+TR: evet
+
+DE: nein
+TR: hayır
+
+DE: + zusätzlich
+TR: + ek olarak
+
+DE: Cookies und Statistik
+TR: Çerezler ve istatistik
+
+DE: Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der
+TR: Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için
+
+DE: Datenschutzerklärung
+TR: gizlilik politikamıza bakın
+
+DE: Alle akzeptieren
+TR: Tümünü kabul et
+
+DE: Nur notwendige
+TR: Yalnızca gerekli olanlar
+
+DE: Einstellungen
+TR: Ayarlar
+
+DE: Notwendig:
+TR: Gerekli:
+
+DE: speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.
+TR: yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.
+
+DE: Statistik
+TR: İstatistik
+
+DE: (Google Analytics)
+TR: =
+
+DE: Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.
+TR: Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.
+
+DE: Marketing
+TR: Pazarlama
+
+DE: (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)
+TR: (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)
+
+DE: Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.
+TR: Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.
+
+DE: Auswahl speichern
+TR: Seçimi kaydet
+
+DE: Namrata Kafle
+TR: =
+
+DE: Aurelia Bürgler
+TR: =
+
+DE: Michaela Gusic
+TR: =
+
+DE: Evelyn Gentsch
+TR: =
+
+DE: Namrata Kafle, Ärztliche Leitung, Innere Medizin
+TR: Namrata Kafle, Tıbbi Direktör, İç Hastalıkları
+
+DE: Ärztliche Leitung, Innere Medizin
+TR: Tıbbi Direktör, İç Hastalıkları
+
+DE: Aurelia Bürgler, Heilpraktikerin
+TR: Aurelia Bürgler, Heilpraktikerin (devlet onaylı, hekim olmayan sağlık uygulayıcısı)
+
+DE: Heilpraktikerin
+TR: Heilpraktikerin (devlet onaylı, hekim olmayan sağlık uygulayıcısı)
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum
+TR: Michaela Gusic, INUSpherese® Merkezi Sorumlusu
+
+DE: Leitung INUSpherese-Zentrum
+TR: INUSpherese® Merkezi Sorumlusu
+
+DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
+TR: Evelyn Gentsch, Diplomalı Çocuk Hemşiresi, Phytopraktikerin (bitkisel danışman)
+
+DE: Examinierte Kinderkrankenschwester, Phytopraktikerin
+TR: Diplomalı Çocuk Hemşiresi, Phytopraktikerin (bitkisel danışman)
+
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin
+TR: Namrata Kafle, Tıbbi Direktör, İç Hastalıkları Hekimi
+
+DE: Ärztliche Leitung, Ärztin für Innere Medizin
+TR: Tıbbi Direktör, İç Hastalıkları Hekimi
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+TR: Michaela Gusic, INUSpherese® Merkezi Sorumlusu, Nefroloji Hemşiresi
+
+DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+TR: INUSpherese® Merkezi Sorumlusu, Nefroloji Hemşiresi
+
+DE: Wer Sie betreut
+TR: Sizinle kim ilgilenir
+
+DE: Wer dich betreut
+TR: Sizinle kim ilgilenir
+
+DE: Das ganze Team kennenlernen
+TR: Tüm ekibi tanıyın (Almanca)
+
+DE: Alle im Team kennenlernen
+TR: Tüm ekibi tanıyın (Almanca)
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+TR: Tıbbi hizmetler Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Belirtilen fiyat tahmini bir tutardır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
+TR: Tıbbi hizmetler, ücreti kendiniz ödeseniz bile Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Bu nedenle belirtilen fiyat tahmini bir tutardır. Bize sorun, sizi önceden neyin beklediğini açıkça söyleriz. İsterseniz yazılı maliyet tahmini alırsınız. Özel sağlık sigortaları önleyici hizmetleri genellikle karşılamaz.
+
+DE: Unsere Pakete sind Vorschläge.
+TR: Paketlerimiz birer öneridir.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.
+TR: Yaklaşık 500 laboratuvar değeri kullanımımızdadır. Tıbbi açıdan anlamlıysa veya siz isterseniz, danışmanlıkta başka değerleri de memnuniyetle seçeriz. Kapsamı sizinle önceden konuşuruz.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder du es wünschst. Den Umfang besprechen wir vorab mit dir.
+TR: Yaklaşık 500 laboratuvar değeri kullanımımızdadır. Tıbbi açıdan anlamlıysa veya siz isterseniz, danışmanlıkta başka değerleri de memnuniyetle seçeriz. Kapsamı sizinle önceden konuşuruz.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+TR: Tüm fiyatlar yaklaşıktır: Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
+TR: Tüm fiyatlar yaklaşıktır: Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
+
+DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
+TR: Yaklaşık 500 laboratuvar değeri mevcut. Danışmanlıkta başka değerleri de memnuniyetle seçeriz.
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.
+TR: Yaklaşık 500 laboratuvar değeri mevcut, danışmanlıkta istek üzerine başka değerler de.
+
+DE: Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+TR: Birine sağlığı için zaman hediye etmek ister misiniz? Hediye çeklerimiz {€}’dan başlar ve tüm hizmetlerde kullanılabilir.
+
+DE: Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+TR: Birine sağlığı için zaman hediye etmek ister misiniz? Hediye çeklerimiz {€}’dan başlar ve tüm hizmetlerde kullanılabilir.
+
+DE: Zu den Gutscheinen
+TR: Hediye çeklerine git
+
+DE: ca. {€}
+TR: yakl. {€}
+
+DE: ab ca. {€}
+TR: yakl. {€}’dan başlayan
+
+DE: ca. {€} je Infusion
+TR: infüzyon başına yakl. {€}
+
+DE: Preis: ca. {€}
+TR: Fiyat: yakl. {€}
+
+DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
+TR: · GOÄ’ye göre, istek üzerine maliyet tahmini
+
+DE: Zahlen in der Tabelle: Anzahl im Paket.
+TR: Tablodaki sayılar: pakete dahil adet.
+
+DE: Im Paket enthalten
+TR: Pakete dahil
+
+DE: Alle Laborwerte im Detail
+TR: Tüm laboratuvar değerleri ayrıntılı
+
+DE: Und danach
+TR: Ve sonrası
+
+DE: Der nächste Schritt
+TR: Bir sonraki adım
+
+DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
+TR: Stuttgart Çevre Hekimliği Enstitüsü · Vaihingen’de özel muayenehane ve INUSpherese® merkezi
+
+DE: Medizin, die nach Ursachen sucht.
+TR: Nedenleri arayan tıp.
+
+DE: Prävention für langfristige Gesundheit.
+TR: Uzun vadeli sağlık için önleme.
+
+DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+TR: UMI Stuttgart kapsamlı tanıyı bölgede başka yerde pek bulunmayan yöntemlerle birleştirir. Süregelen şikâyetleri olan kişiler ve sağlıklı kalmak isteyen herkes için. Klasik tıbbi tanıyı çevre hekimliği, aferez ve doğal tıp ile birleştiriyoruz.
+
+DE: Team kennenlernen
+TR: Ekibi tanıyın (Almanca)
+
+DE: Ich habe Beschwerden
+TR: Şikâyetlerim var
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
+TR: Değerleriniz normal olduğu hâlde kendinizi iyi hissetmediğinizde kapsamlı bir inceleme. Aferez, ısı tedavisi ve doğal tıp ile.
+
+DE: Ursachen finden →
+TR: Nedenleri bulun (Almanca) →
+
+DE: Ich will gesund bleiben
+TR: Sağlıklı kalmak istiyorum
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.
+TR: Ölçmek, anlamak, hedefli bir şeyler yapmak. Hekim gözetiminde, vaat olmadan ve günlük hayatınıza uyan bir planla.
+
+DE: Wissen, wo du stehst →
+TR: Nerede durduğunuzu bilin →
+
+DE: Wertgutscheine ab {€}
+TR: {€}’dan başlayan hediye çekleri
+
+DE: Schenken Sie Zeit für Gesundheit.
+TR: Sağlık için zaman hediye edin.
+
+DE: Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.
+TR: Tüm hizmetlerde geçerli, üç yıl geçerlilik. E-posta ile PDF olarak.
+
+DE: Gutschein wählen
+TR: Hediye çeki seçin
+
+DE: Immer müde, aber die Werte sind normal?
+TR: Hep yorgun, ama değerler normal mi?
+
+DE: Der Energie-Kompass schaut genauer hin.
+TR: Energie-Kompass daha yakından bakar.
+
+DE: Zum Energie-Kompass
+TR: Energie-Kompass’a git (Almanca)
+
+DE: Umweltmedizin
+TR: Çevre hekimliği
+
+DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nicht in unseren Körper: Sie stehen im Verdacht, viele moderne Zivilisationskrankheiten wie beispielsweise viele neurodegenerative Erkrankungen zu begünstigen.
+TR: Mikroplastik, PFAS, pestisitler ve ağır metaller gibi çevresel toksinlerin vücudumuzda yeri yoktur: Örneğin birçok nörodejeneratif hastalık gibi pek çok modern uygarlık hastalığını kolaylaştırdığından şüphelenilmektedir.
+
+DE: Was die Studien zeigen
+TR: Çalışmalar ne gösteriyor (Almanca)
+
+DE: Mehr zur Umweltmedizin
+TR: Çevre hekimliği hakkında daha fazlası (Almanca)
+
+DE: Apherese in Stuttgart
+TR: Stuttgart’ta aferez
+
+DE: INUSpherese und H.E.L.P.-Apherese
+TR: INUSpherese® ve H.E.L.P. aferezi
+
+DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
+TR: Aferezde kan plazması vücut dışında filtrelenir; halk arasında sıklıkla “kan yıkama” denir. UMI Stuttgart her iki yöntemi de sunar. Sertifikalı INUS ortağı olarak Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.
+
+DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
+TR: Uzun yıllık diyaliz deneyimine sahip bir ekip sizinle ilgilenir. İsterseniz eluat analizi, plazmanızdan nelerin filtrelenebildiğini gösterir.
+
+DE: Mehr zur Apherese
+TR: Aferez hakkında daha fazlası
+
+DE: Was kostet das?
+TR: Ücreti ne kadar?
+
+DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
+TR: INUSpherese® döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir. Filtrede kalanlar istek üzerine eluat olarak laboratuvarda incelenebilir.
+
+DE: Sie
+TR: Siz
+
+DE: liegen bequem
+TR: rahatça uzanırsınız
+
+DE: Trennung
+TR: Ayırma
+
+DE: Plasma und Blutzellen
+TR: plazma ve kan hücreleri
+
+DE: Filter
+TR: Filtre
+
+DE: INUSpherese® TKM58
+TR: =
+
+DE: Eluat
+TR: Eluat
+
+DE: auf Wunsch
+TR: istek üzerine
+
+DE: Analyse im Labor
+TR: laboratuvar analizi
+
+DE: mit Begleitinfusion
+TR: eşlik eden infüzyonla
+
+DE: Blut
+TR: Kan
+
+DE: Plasma
+TR: Plazma
+
+DE: Blutzellen
+TR: Kan hücreleri
+
+DE: gereinigtes Plasma
+TR: temizlenmiş plazma
+
+DE: zurück in den Körper
+TR: vücuda geri
+
+DE: So arbeiten wir
+TR: Nasıl çalışıyoruz
+
+DE: Zuhören, genau hinschauen, gemeinsam planen
+TR: Dinlemek, yakından bakmak, birlikte planlamak
+
+DE: Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.
+TR: Ayrıntılı, hikâyeniz ve sorularınız için zaman ayırarak.
+
+DE: Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.
+TR: Yaklaşık 500 laboratuvar değeri, rutin kontrolün ötesine geçen muayene ve ölçümler.
+
+DE: Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.
+TR: Yazılı bir plan, isterseniz maliyet tahminiyle. Kararınızı acele etmeden verirsiniz.
+
+DE: Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.
+TR: Tedavi, kontroller ve takip randevuları, sabit muhataplarla.
+
+DE: Unser Team
+TR: Ekibimiz
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
+TR: Bir hekim, bir Heilpraktikerin ve aferez deneyimli diplomalı hemşireler
+
+DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
+TR: Resepsiyonda Umweltmedizinisches Institut Stuttgart tabelası
+
+DE: Behandlungsraum für Apherese
+TR: Aferez tedavi odası
+
+DE: Heller Flur mit Bildern
+TR: Tablolu aydınlık koridor
+
+DE: Unsere Räume ansehen
+TR: Mekânlarımızı görün (Almanca)
+
+DE: Ihr Besuch bei uns
+TR: Ziyaretiniz
+
+DE: Mitten in Stuttgart-Vaihingen
+TR: Stuttgart-Vaihingen’in merkezinde
+
+DE: Schulze-Delitzsch-Str. 38
+TR: =
+
+DE: 70565 Stuttgart
+TR: 70565 Stuttgart, Almanya
+
+DE: Montag bis Freitag, 8:30 bis 16:30 Uhr
+TR: Pazartesi–Cuma, 08:30–16:30
+
+DE: info@umi-stuttgart.de
+TR: =
+
+DE: Anfahrt und Ablauf
+TR: Ulaşım ve süreç
+
+DE: Sprechzimmer der Praxis
+TR: Muayenehanenin görüşme odası
+
+DE: Wir sind eine Privatpraxis
+TR: Özel bir muayenehaneyiz
+
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
+TR: Özel sigortalıları, Beihilfe hakkı olanları ve ücreti kendisi ödeyen hastaları tedavi ediyoruz. Maliyetler hakkında önceden memnuniyetle bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da.
+
+DE: › Gutscheine
+TR: › Hediye çekleri
+
+DE: Wertgutscheine von UMI Stuttgart
+TR: UMI Stuttgart hediye çekleri
+
+DE: Schenken Sie
+TR: Hediye edin:
+
+DE: Zeit für Gesundheit.
+TR: sağlık için zaman.
+
+DE: Wertgutscheine zu 150, 300 und {€} oder als Wunschbetrag ab {€}, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.
+TR: 150 €, 300 € ve {€} değerinde ya da {€}’dan başlayan dilediğiniz tutarda hediye çekleri; UMI Stuttgart’ın tüm hizmetlerinde geçerli ve üç yıl geçerli. Çevrimiçi satın alın, güvenle ödeyin, yazdırmak veya iletmek için e-posta ile PDF olarak alın. Çekin kendisi Almancadır.
+
+DE: Gutschein auswählen
+TR: Hediye çeki seçin
+
+DE: So kaufen Sie
+TR: Nasıl satın alınır
+
+DE: Wertgutscheine
+TR: Hediye çekleri
+
+DE: Drei feste Werte und ein Wunschbetrag
+TR: Üç sabit tutar ve bir serbest tutar
+
+DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
+TR: Tutar sabittir; hediye alan kişi hizmeti daha sonra hekimimizle birlikte seçer. Size en çok hitap eden motifi seçmeniz yeterli.
+
+DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
+TR: “Kleine Gesundheitspause” {€} hediye çekini büyük görüntüle
+
+DE: Ansehen
+TR: Görüntüle
+
+DE: Kleine Gesundheitspause
+TR: =
+
+DE: Eine Pause nur für dich und deine Gesundheit.
+TR: Yalnızca sizin ve sağlığınız için bir mola.
+
+DE: {€} kaufen
+TR: Satın al {€}
+
+DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
+TR: “Zeit für deine Gesundheit” {€} hediye çekini büyük görüntüle
+
+DE: Zeit für deine Gesundheit
+TR: =
+
+DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+TR: Sağlığınıza sakin bir şekilde bakmak için zaman.
+
+DE: Gutschein Gesundheit im Blick {€} groß ansehen
+TR: “Gesundheit im Blick” {€} hediye çekini büyük görüntüle
+
+DE: Gesundheit im Blick
+TR: =
+
+DE: Wissen, wo du stehst, und was du selbst tun kannst.
+TR: Nerede durduğunuzu ve kendiniz neler yapabileceğinizi bilmek.
+
+DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
+TR: “Gesundheit nach Wunsch” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
+
+DE: Gesundheit nach Wunsch
+TR: =
+
+DE: Ein Wert ganz nach deinem Wunsch.
+TR: Tamamen sizin seçeceğiniz bir tutar.
+
+DE: Wunschbetrag
+TR: Serbest tutar
+
+DE: ab {€}
+TR: {€}’dan başlayan
+
+DE: Betrag wählen
+TR: Tutarı seçin
+
+DE: Gutschein Insight {€} groß ansehen
+TR: “Insight” {€} hediye çekini büyük görüntüle
+
+DE: Insight
+TR: =
+
+DE: Ein Geschenk an dein zukünftiges Ich.
+TR: Geleceğinize bir hediye.
+
+DE: Gutschein Atempause {€} groß ansehen
+TR: “Atempause” {€} hediye çekini büyük görüntüle
+
+DE: Atempause
+TR: =
+
+DE: Gutschein Fokus {€} groß ansehen
+TR: “Fokus” {€} hediye çekini büyük görüntüle
+
+DE: Fokus
+TR: =
+
+DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
+TR: “Aufbruch” hediye çekini ({€}’dan başlayan serbest tutar) büyük görüntüle
+
+DE: Aufbruch
+TR: =
+
+DE: Gutschein ansehen
+TR: Hediye çekini görüntüle
+
+DE: Gutschein
+TR: Hediye çeki
+
+DE: Schließen
+TR: Kapat
+
+DE: Vorderseite
+TR: Ön yüz
+
+DE: Vorderseite des Gutscheins
+TR: Hediye çekinin ön yüzü
+
+DE: Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein
+TR: Arka yüz: adı, mesajınızı ve çek numarasını sizin için biz yazarız
+
+DE: Rückseite des Gutscheins
+TR: Hediye çekinin arka yüzü
+
+DE: Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab {€}. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.
+TR: Serbest tutarda tutarı bir sonraki adımda {€}’dan başlayarak kendiniz belirlersiniz. Tutar daha sonra yazdırılabilir çekinizde otomatik olarak görünür. Karttaki örnekler yol göstericidir, belirli bir hizmet hakkı doğurmaz.
+
+DE: Was man damit buchen kann
+TR: Ne için kullanılabilir
+
+DE: Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:
+TR: Sunduğumuz her şey için. Tutarların neleri karşılayabileceğine birkaç örnek:
+
+DE: Wert
+TR: Tutar
+
+DE: zum Beispiel
+TR: örneğin
+
+DE: eine Infusion aus dem
+TR: bir infüzyon, seçenekler:
+
+DE: Infusionsmenü
+TR: infüzyon menüsü (Almanca)
+
+DE: oder ein Vorgespräch
+TR: veya bir ön görüşme
+
+DE: mehrere
+TR: birkaç
+
+DE: Infusionen
+TR: infüzyon (Almanca)
+
+DE: oder einen kleinen
+TR: veya küçük bir
+
+DE: Gesundheitscheck
+TR: sağlık kontrolü
+
+DE: einen
+TR: bir
+
+DE: , eine
+TR: , bir
+
+DE: NAD+-Infusion
+TR: NAD+ infüzyonu (Almanca)
+
+DE: oder eine Sitzung
+TR: veya bir seans
+
+DE: Ganzkörperhyperthermie
+TR: tüm vücut hipertermisi (Almanca)
+
+DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
+TR: {€}’dan başlayan her tutar; örneğin küçük bir jest, katkı olarak ya da daha kapsamlı programlar için:
+
+DE: NAD+-Kur
+TR: NAD+ kürü (Almanca)
+
+DE: oder die
+TR: veya
+
+DE: Apherese
+TR: aferez
+
+DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
+TR: Hangi hizmetin uygun olduğunu hekim görüşmesinde acele etmeden konuşuruz.
+
+DE: Online
+TR: Çevrimiçi
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
+TR: Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güvenli ödeme sayfasında ödeyin. Orada hediye alan kişinin adını ve kişisel bir mesaj da girebilirsiniz. Çeki numarasıyla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü, e-posta ile PDF olarak göndeririz.
+
+DE: In der Praxis
+TR: Muayenehanede
+
+DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
+TR: Tutarı ve motifi resepsiyonda seçin ve orada ödeyin; Pazartesi–Cuma, 08:30–16:30. PDF’i size e-posta ile göndeririz.
+
+DE: Am Telefon
+TR: Telefonla
+
+DE: Rufen Sie uns an unter
+TR: Bizi şu numaradan arayın:
+
+DE: . Wir schicken Ihnen den Gutschein als PDF per E-Mail.
+TR: . Hediye çekini size e-posta ile PDF olarak göndeririz.
+
+DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere
+TR: Her hediye çekinin bir numarası, bir tutarı ve bir düzenlenme tarihi vardır. Geçerli olan:
+
+DE: Gutscheinbedingungen
+TR: hediye çeki koşullarımız (Almanca)
+
+DE: Drei Jahre gültig
+TR: Üç yıl geçerli
+
+DE: Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.
+TR: Satın alma yılını izleyen üçüncü yılın 31 Aralık tarihine kadar. Randevu bulmak için bolca zaman.
+
+DE: Für alle Leistungen
+TR: Tüm hizmetler için
+
+DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
+TR: UMI Tıp ve UMI Longevity. Kalan bakiye korunur.
+
+DE: Ärztlich begleitet
+TR: Hekim gözetiminde
+
+DE: Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.
+TR: Her tedavi bir görüşmeyle başlar. Size uygun olmayan bir şeyi yapmayız.
+
+DE: Sie haben einen Gutschein bekommen?
+TR: Hediye çeki mi aldınız?
+
+DE: So lösen Sie ihn ein.
+TR: Nasıl kullanacağınız burada.
+
+DE: Gutschein einlösen
+TR: Hediye çekini kullan (Almanca)
+
+DE: Wofür kann man den Gutschein einlösen?
+TR: Hediye çeki ne için kullanılabilir?
+
+DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
+TR: UMI Stuttgart’ın UMI Tıp ve UMI Longevity alanlarındaki tüm hizmetleri için. Hangi hizmetin uygun olduğunu hediye alan kişiyle hekim görüşmesinde acele etmeden konuşuruz.
+
+DE: Wie lange gilt der Gutschein?
+TR: Hediye çeki ne kadar süre geçerli?
+
+DE: Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.
+TR: Satın alma yılını izleyen üçüncü yılın 31 Aralık tarihine kadar. 2026’da satın alınan bir çek bu nedenle 31 Aralık 2029’a kadar geçerlidir.
+
+DE: Wie bekomme ich den Gutschein?
+TR: Hediye çekini nasıl alırım?
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
+TR: Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta ile PDF olarak. Çevrimiçi alımdan sonra çekinizi bir çek numarasıyla, isterseniz hediye alan kişinin adı ve mesajınızla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü göndeririz. Doğrudan yazdırabilir veya iletebilirsiniz.
+
+DE: Wie kann ich bezahlen?
+TR: Nasıl ödeyebilirim?
+
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+TR: Ödeme hizmeti sağlayıcımız Stripe üzerinden çevrimiçi, örneğin kredi kartı, PayPal, Apple Pay veya Google Pay ile. Ödeme onayı hemen e-posta ile gelir, PDF çek kısa süre sonra.
+
+DE: Kann ich einen online gekauften Gutschein widerrufen?
+TR: Çevrimiçi aldığım bir hediye çekinden cayabilir miyim?
+
+DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über
+TR: Evet, satın almadan itibaren 14 gün içinde gerekçe göstermeden. En kolay yol:
+
+DE: Vertrag widerrufen
+TR: Sözleşmeden cayma (Almanca)
+
+DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
+TR: ; size bir alındı onayı gönderilir. Tutarı aynı ödeme yöntemiyle iade ederiz.
+
+DE: Was passiert, wenn eine Behandlung mehr oder weniger kostet?
+TR: Bir tedavi daha pahalı veya daha ucuzsa ne olur?
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.
+TR: Hediye çeki faturadan düşülür. Kalan tutar alacak olarak korunur; ek tutar her zamanki gibi ödenir.
+
+DE: Kann ich den Betrag selbst wählen?
+TR: Tutarı kendim seçebilir miyim?
+
+DE: Ja, beim Wunschbetrag, ab {€}. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.
+TR: Evet, {€}’dan başlayan serbest tutarla. Tutarı “Tutarı seçin”e tıkladıktan sonra seçersiniz. Daha sonra çekinizde otomatik olarak görünür.
+
+DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
+TR: İndirim veya belirli bir tedavi için hediye çeki var mı?
+
+DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
+TR: Hayır. Bir muayenehane olarak yalnızca tam değerli hediye çekleri sunuyoruz. Hangi tedavinin anlamlı olduğuna ancak hekim görüşmesinde karar verilebilir.
+
+DE: Kann ich den Gutschein weiterschenken?
+TR: Hediye çekini başkasına verebilir miyim?
+
+DE: Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.
+TR: Evet, hediye çeki devredilebilir. Kaybolursa, çek numarasıyla satın alma kanıtı sunulduğunda yenisini veririz.
+
+DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
+TR: Sağlık sigortası hediye çekiyle ödenen hizmetleri karşılar mı?
+
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
+TR: Bu, sigortanın veya Beihilfe’nin koşullarına bağlıdır. Önleyici hizmetler genellikle karşılanmaz.
+
+DE: › Termin und Kontakt
+TR: › Randevu ve iletişim
+
+DE: Termin und Kontakt
+TR: Randevu ve iletişim
+
+DE: Termin vereinbaren
+TR: Randevu alın
+
+DE: Am schnellsten online über Doctolib. Sie erreichen uns auch telefonisch oder per E-Mail, wir melden uns schnellstmöglich zurück.
+TR: En hızlısı Doctolib üzerinden çevrimiçi. Bize telefonla veya e-posta ile de ulaşabilirsiniz; en kısa sürede size dönüş yaparız.
+
+DE: Online buchen bei Doctolib
+TR: Doctolib ile çevrimiçi randevu
+
+DE: Anrufen: 0711 40 79 50 02
+TR: Arayın: +49 711 40795002
+
+DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
+TR: İlk görüşmeler, longevity görüşmeleri, ön görüşmeler ve takip randevuları Doctolib (Almanca site) üzerinden günün her saati alınabilir. Yakınlar için de.
+
+DE: Zu Doctolib
+TR: Doctolib’e git
+
+DE: Fax 0711 40 18 92 96
+TR: Faks +49 711 40189296
+
+DE: Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+TR: Lütfen tıbbi raporları şifrelenmemiş e-posta ile göndermeyin. Randevunuza getirmeniz yeterli.
+
+DE: Noch unsicher, was passt?
+TR: Size neyin uygun olduğundan henüz emin değil misiniz?
+
+DE: Im
+TR: Bir
+
+DE: Vorgespräch
+TR: ön görüşmede
+
+DE: klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.
+TR: size yardımcı olup olamayacağımızı ve nasıl olabileceğimizi netleştiririz. Baden-Württemberg dışında yaşayan hastalar için telefonla veya görüntülü görüşmeyle de mümkündür.
+
+DE: Für Angehörige bieten wir ein eigenes
+TR: Yakınlar için ayrıca bir
+
+DE: Angehörigengespräch
+TR: yakın görüşmesi
+
+DE: an.
+TR: sunuyoruz.
+
+DE: Adresse
+TR: Adres
+
+DE: UMI Stuttgart – Umweltmedizinisches Institut
+TR: UMI Stuttgart – Çevre Hekimliği Enstitüsü
+
+DE: Anfahrt, Parken und Ablauf
+TR: Ulaşım, otopark ve süreç
+
+DE: › Ihr Besuch bei uns
+TR: › Ziyaretiniz
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.
+TR: Bizi Stuttgart-Vaihingen’de, Schulze-Delitzsch-Str. 38 adresinde bulabilirsiniz. Hastalarımız tüm Stuttgart bölgesinden ve daha uzaklardan gelir.
+
+DE: Heller Flur mit Bildern in der Praxis
+TR: Muayenehanede tablolu aydınlık koridor
+
+DE: In Google Maps öffnen
+TR: Google Haritalar’da aç
+
+DE: Mit Bus und Bahn
+TR: Toplu taşımayla
+
+DE: Angaben zu Haltestelle und Fußweg folgen.
+TR: En yakın durak ve yürüyüş yolu hakkında bilgiler eklenecektir.
+
+DE: Mit dem Auto
+TR: Arabayla
+
+DE: Angaben zum Parken folgen.
+TR: Otopark bilgileri eklenecektir.
+
+DE: Heller Flur mit Bildern und Sesseln
+TR: Tablolu ve koltuklu aydınlık koridor
+
+DE: So läuft Ihr erster Termin
+TR: İlk randevunuz
+
+DE: Ankommen
+TR: Varış
+
+DE: Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.
+TR: Resepsiyonda bilgilerinizi alırız. Lütfen yaklaşık 10 dakika önce gelin.
+
+DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
+TR: Hekimimizle ayrıntılı anamnez ve muayene.
+
+DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
+TR: Kan alımı ve ölçümler, nedene göre çoğu zaman aynı gün.
+
+DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
+TR: İsterseniz maliyet tahminiyle birlikte bir öneri alırsınız ve acele etmeden karar verirsiniz.
+
+DE: Am Behandlungstag
+TR: Tedavi günü
+
+DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
+TR: Aferez, tüm vücut hipertermisi ve infüzyonlar için yeterli zaman ayırın. Bir aferez yaklaşık iki ila üç saat, tüm vücut hipertermisi dinlenme aşaması dahil yaklaşık iki saat sürer. Öncesinde yeterince su için ve hafif yiyin.
+
+DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
+TR: Uzaktan geliyorsanız, yakındaki konaklama yerlerini memnuniyetle öneririz.
+
+DE: Kann ich eine Begleitperson mitbringen?
+TR: Yanımda birini getirebilir miyim?
+
+DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
+TR: Evet, elbette. Aferez gibi uzun tedavilerde birinin sizi eve götürmesi mantıklıdır.
+
+DE: Darf ich nach der Behandlung selbst Auto fahren?
+TR: Tedaviden sonra kendim araç kullanabilir miyim?
+
+DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
+TR: Aferez ve tüm vücut hipertermisinden sonra kendiniz araç kullanmamanızı öneririz. Bunu sizinle önceden konuşuruz.
+
+DE: Was soll ich zum ersten Termin mitbringen?
+TR: İlk randevuma ne getirmeliyim?
+
+DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrungsergänzungen und, falls vorhanden, Ihren Gutschein.
+TR: Önceki bulgular, doktor raporları, laboratuvar sonuçları, ilaçlarınızın ve takviyelerinizin listesi ve varsa hediye çekiniz.
+
+DE: Ist die Praxis barrierefrei?
+TR: Muayenehane engelsiz mi?
+
+DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
+TR: Lütfen kısaca arayın, ziyaretinizi en iyi nasıl hazırlayacağımızı birlikte konuşalım.
+
+DE: › Impressum
+TR: › Künye
+
+DE: Impressum
+TR: Künye (Impressum)
+
+DE: Angaben gemäß § 5 DDG
+TR: Alman Dijital Hizmetler Yasası’nın (DDG) 5. maddesi uyarınca bilgiler. Bu bir nezaket çevirisidir; yalnızca Almanca metin hukuken bağlayıcıdır.
+
+DE: UMI Stuttgart GmbH
+TR: =
+
+DE: Umweltmedizinisches Institut Stuttgart
+TR: Umweltmedizinisches Institut Stuttgart (Stuttgart Çevre Hekimliği Enstitüsü)
+
+DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
+TR: Ticaret sicili: HRB 788067, Stuttgart Sulh Mahkemesi (Amtsgericht Stuttgart)
+
+DE: Umsatzsteuer-Identifikationsnummer: DE359171405
+TR: KDV kimlik numarası: DE359171405
+
+DE: Vertreten durch die Geschäftsführung: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+TR: Temsil eden genel müdürler: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+
+DE: Kontakt
+TR: İletişim
+
+DE: Telefon:
+TR: Telefon:
+
+DE: Fax: 0711 40 18 92 96
+TR: Faks: +49 711 40189296
+
+DE: E-Mail:
+TR: E-posta:
+
+DE: Ärztliche Leitung
+TR: Tıbbi Direktör
+
+DE: Namrata Kafle, Ärztin
+TR: Namrata Kafle, hekim
+
+DE: Berufsrechtliche Angaben
+TR: Meslek kuralları
+
+DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
+TR: Yasal meslek unvanı: Ärztin/Arzt (hekim), Federal Almanya Cumhuriyeti’nde verilmiştir.
+
+DE: Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597 Stuttgart,
+TR: Yetkili meslek odası: Landesärztekammer Baden-Württemberg (Eyalet Tabip Odası), Jahnstraße 40, 70597 Stuttgart,
+
+DE: www.aerztekammer-bw.de
+TR: =
+
+DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
+TR: Landesärztekammer Baden-Württemberg meslek kuralları, Baden-Württemberg Sağlık Meslekleri Odası Yasası (Heilberufe-Kammergesetz) ve Alman Hekim Ücret Tarifesi (GOÄ) geçerlidir. Düzenlemeler Landesärztekammer’in web sitesinde yer alır.
+
+DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
+TR: Heilpraktikerin: Aurelia Bürgler. Meslek unvanı Heilpraktikerin, Alman Heilpraktiker Yasası’na (Heilpraktikergesetz) göre izinli. Faturalandırma Heilpraktiker ücret tarifesine (GebüH) göre.
+
+DE: Berufshaftpflichtversicherung
+TR: Mesleki sorumluluk sigortası
+
+DE: Allianz, Reutlingen. Räumlicher Geltungsbereich: Deutschland.
+TR: Allianz, Reutlingen. Coğrafi kapsam: Almanya.
+
+DE: Verantwortlich für den Inhalt
+TR: İçerikten sorumlu
+
+DE: Andreas Braig, UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart
+TR: =
+
+DE: Verbraucherstreitbeilegung
+TR: Tüketici uyuşmazlıklarının çözümü
+
+DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+TR: Bir tüketici hakem kurulu önünde uyuşmazlık çözüm sürecine katılmaya istekli ya da yükümlü değiliz.
+
+DE: Haftung für Inhalte und Links
+TR: İçerik ve bağlantılar için sorumluluk
+
+DE: Wir erstellen die Inhalte dieser Website mit Sorgfalt. Sie ersetzen keine ärztliche Beratung. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.
+TR: Bu web sitesinin içeriğini özenle hazırlıyoruz. İçerik tıbbi danışmanlığın yerini tutmaz. Bağlantı verdiğimiz harici sitelerin içeriğinden o sitelerin işletmecileri sorumludur. Bir ihlalden haberdar olursak bu bağlantıları derhal kaldırırız.
+
+DE: Urheberrecht
+TR: Telif hakkı
+
+DE: Texte, Bilder und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer Zustimmung.
+TR: Bu web sitesindeki metinler, görseller ve tasarım telif hakkıyla korunmaktadır. Telif hukukunun sınırlarını aşan her kullanım iznimize tabidir.
+
+DE: › Datenschutz
+TR: › Gizlilik
+
+DE: Datenschutz
+TR: Gizlilik politikası
+
+DE: Stand: Dezember 2026
+TR: Sürüm: Aralık 2026. Bu bir nezaket çevirisidir; yalnızca Almanca metin hukuken bağlayıcıdır.
+
+DE: 1. Verantwortlich
+TR: 1. Veri sorumlusu
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+TR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Almanya, telefon
+
+DE: , E-Mail
+TR: , e-posta
+
+DE: 2. Aufruf der Website
+TR: 2. Web sitesinin ziyareti
+
+DE: Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.
+TR: Web sitesini ziyaret ettiğinizde barındırma sağlayıcımız (Host Europe GmbH) teknik olarak gerekli verileri sunucu kayıtlarında saklar: IP adresi, tarih ve saat, ziyaret edilen sayfa, tarayıcı ve işletim sistemi. Bu, web sitesinin güvenli işletimine hizmet eder (GDPR md. 6/1 f). Kayıtlar kısa süre sonra silinir. Sağlayıcıyla bir veri işleme sözleşmemiz vardır.
+
+DE: 3. Cookies, Statistik und Anzeigenmessung
+TR: 3. Çerezler, istatistik ve reklam ölçümü
+
+DE: 3.1 Ihre Einwilligung
+TR: 3.1 Onayınız
+
+DE: Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.
+TR: İstatistik ve pazarlama hizmetlerini yalnızca “Çerezler ve istatistik” bildirimimiz üzerinden onay verdiyseniz kullanırız (TDDDG § 25/1, GDPR md. 6/1 a). Onay olmadan web sitesi Google’dan hiçbir içerik yüklemez. Yazı tipleri kendi sunucumuzdan yüklenir.
+
+DE: Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.
+TR: Seçiminizi tarayıcınızın yerel depolamasında saklarız (seçim, bildirim sürümü ve tarih). Bu, kararınıza uyabilmemiz için teknik olarak gereklidir (TDDDG § 25/2 no. 2). 12 ay sonra veya amaçlar ya da kullanılan hizmetler değişirse yeniden sorarız. Onayınızı sayfanın altındaki “Çerez ayarları” bağlantısıyla istediğiniz zaman gelecekte geçerli olmak üzere değiştirebilir veya geri alabilirsiniz. Geri aldığınızda bu sitenin Google çerezlerini (_ga, _gid, _gcl) tarayıcınızdan sileriz. İstatistiğe veya pazarlamaya onay verdiyseniz, bir hediye çeki alımından sonra satın almanın iki kez sayılmaması için satın alma kimliğinin kısaltılmış bir sağlama toplamını tarihle birlikte ayrıca saklarız. Bu 30 gün boyunca dikkate alınır.
+
+DE: 3.2 Google Tag Manager
+TR: =
+
+DE: Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.
+TR: Onayınızdan sonra Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, İrlanda (“Google”) tarafından sunulan Google Tag Manager’ı yükleriz. Aşağıda listelenen hizmetlerden hangilerinin yükleneceğini yönetir ve kendisi çerez yerleştirmez. Bu sırada IP adresiniz Google’a iletilir.
+
+DE: 3.3 Statistik mit Google Analytics
+TR: 3.3 Google Analytics ile istatistik
+
+DE: Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.
+TR: Yalnızca “İstatistik” onayınızla. Web sitemizin nasıl kullanıldığını anlamak istiyoruz; örneğin hangi sayfaların ziyaret edildiğini ve bir randevu bağlantısına, telefon numarasına veya e-posta adresine tıklanıp tıklanmadığını. Bunun için Google Analytics çerezler yerleştirir (_ga ve kimlikli _ga_, en fazla 2 yıl saklanır) ve cihazınız, tarayıcınız, yaklaşık konumunuz ve web sitesini kullanımınız hakkındaki bilgileri işler. Google’a göre Google Analytics IP adresini saklamaz. Google Signals kullanmıyoruz. Veriler 14 ay sonra silinir. Seçilen hediye çeki tutarı dışında hiçbir form girişini iletmeyiz.
+
+DE: 3.4 Anzeigenmessung mit Google Ads
+TR: 3.4 Google Ads ile reklam ölçümü
+
+DE: Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.
+TR: Yalnızca “Pazarlama” onayınızla. Google’da reklam veririz ve bir reklamın ziyarete, randevu bağlantısına ya da telefon numarasına tıklamaya veya hediye çeki alımına yol açıp açmadığını ölçeriz. Bunun için Google çerezler yerleştirir (örneğin _gcl_au, en fazla 90 gün saklanır). Kişiselleştirilmiş reklam veya yeniden pazarlama kullanmıyoruz.
+
+DE: 3.5 Google Consent Mode
+TR: =
+
+DE: Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.
+TR: Google’ın onay modunu (Consent Mode) kullanıyoruz. Bu mod, Google hizmetlerine onay verip vermediğinizi ve ne için verdiğinizi bildirir; böylece hizmetler buna göre davranır.
+
+DE: 3.6 Verantwortung und Übermittlung in die USA
+TR: 3.6 Sorumluluk ve ABD’ye aktarım
+
+DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
+TR: Google Analytics için Google verileri bizim adımıza işler (GDPR md. 28). Google Ads ile reklam ölçümünde Google kısmen kendisi sorumludur; Google Ads veri koruma koşulları geçerlidir. Google verileri ABD’deki Google LLC’ye aktarabilir. Google LLC, AB-ABD Veri Gizliliği Çerçevesi (Data Privacy Framework) kapsamında sertifikalıdır. Bu aktarımlar için AB Komisyonu’nun bir yeterlilik kararı vardır (GDPR md. 45). Daha fazla bilgi:
+
+DE: Datenschutzerklärung von Google
+TR: Google gizlilik politikası
+
+DE: 4. Kontakt per Telefon und E-Mail
+TR: 4. Telefon ve e-posta ile iletişim
+
+DE: Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.
+TR: Bizi aradığınızda veya bize yazdığınızda, talebinizi yanıtlamak için bilgilerinizi işleriz (GDPR md. 6/1 b, sağlık verileri için GDPR md. 9/2 h). Lütfen tıbbi raporları şifrelenmemiş e-posta ile göndermeyin.
+
+DE: 5. Terminbuchung über Doctolib
+TR: 5. Doctolib üzerinden randevu
+
+DE: Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.
+TR: Çevrimiçi randevu için Doctolib’e bağlantı veriyoruz. Web sitemizden yalnızca bağlantıya tıkladığınızda ayrılırsınız. Oradaki işlemler için Doctolib’in gizlilik politikası geçerlidir.
+
+DE: 6. Gutscheinkauf
+TR: 6. Hediye çeki alımı
+
+DE: Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.
+TR: Hediye çeklerinin çevrimiçi alımı için sizi Stripe’ın bir ödeme sayfasına yönlendiririz (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, İrlanda). Orada e-posta adresinizi, ödeme bilgilerinizi ve isteğe bağlı olarak hediye alan kişinin adını ve kişisel bir mesajı girersiniz. Stripe ödemeyi işler; çeki hazırlamak ve göndermek için adı, e-posta adresini, tutarı ve çek bilgilerinizi alırız (GDPR md. 6/1 b). Fatura verilerini yasal saklama sürelerine göre saklarız (GDPR md. 6/1 c). Stripe tarafından yapılan işlemler için ayrıca Stripe’ın gizlilik politikası geçerlidir. Hediye çeki alımında sağlık verisi istemeyiz.
+
+DE: 7. Links zu sozialen Netzwerken
+TR: 7. Sosyal ağlara bağlantılar
+
+DE: Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.
+TR: Instagram ve Facebook sayfalarımıza bağlantı veriyoruz. Bunlar basit bağlantılardır; tıklamadan önce hiçbir veri iletilmez.
+
+DE: 8. Ihre Rechte
+TR: 8. Haklarınız
+
+DE: Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+TR: Bilgi alma, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği ve itiraz haklarına ve bir denetim makamına, örneğin Baden-Württemberg Veri Koruma ve Bilgi Edinme Özgürlüğü Komiserliği’ne şikâyette bulunma hakkına sahipsiniz.
+
+DE: › Innere Medizin
+TR: › İç hastalıkları
+
+DE: Schwerpunkt · UMI Medizin
+TR: Uzmanlık alanı · UMI Tıp
+
+DE: Innere Medizin in Stuttgart-Vaihingen
+TR: Stuttgart-Vaihingen’de iç hastalıkları
+
+DE: Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.
+TR: Laboratuvar, istirahat EKG’si ve üst karın ultrasonu ile kapsamlı bir dahiliye muayenesi. Şikâyetleri açıklığa kavuşturmak ve kapsamlı bir önleyici check-up olarak.
+
+DE: Erstgespräch buchen
+TR: İlk görüşme için randevu al
+
+DE: EKG-Kurve auf Papier
+TR: Kâğıt üzerinde EKG eğrisi
+
+DE: Für wen dieser Schwerpunkt da ist
+TR: Kimler için
+
+DE: Sie möchten Beschwerden internistisch abklären lassen
+TR: Şikâyetlerinizi bir iç hastalıkları uzmanına değerlendirtmek istiyorsunuz
+
+DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
+TR: Özel hasta veya ücreti kendisi ödeyen hasta olarak kapsamlı bir önleyici check-up istiyorsunuz
+
+DE: Sie suchen eine zweite Meinung zu Befunden
+TR: Bulgular hakkında ikinci bir görüş arıyorsunuz
+
+DE: So gehen wir vor
+TR: Nasıl ilerliyoruz
+
+DE: Erstgespräch und Untersuchung
+TR: İlk görüşme ve muayene
+
+DE: Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung.
+TR: Anamnez, fizik muayene, tansiyon, nabız ve oksijen satürasyonu.
+
+DE: Technische Untersuchungen
+TR: Teknik incelemeler
+
+DE: Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf.
+TR: İstirahat EKG’si, üst karın ultrasonu (karaciğer, safra kesesi, pankreas, böbrekler), gerekirse solunum fonksiyon testi.
+
+DE: Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung.
+TR: Karaciğer, böbrek ve tiroit fonksiyonlarının taranması, soruya göre genişletilir.
+
+DE: Befundgespräch
+TR: Sonuç görüşmesi
+
+DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
+TR: Sonuçlar, öneriler ve gerekirse bir tedavi planı.
+
+DE: Untersuchungszimmer mit Liege
+TR: Muayene sedyeli muayene odası
+
+DE: Passend dazu
+TR: İlgili konular
+
+DE: Energie-Kompass
+TR: =
+
+DE: Bei anhaltender Erschöpfung ohne klaren Befund.
+TR: Belirgin bir bulgu olmadan süregelen tükenmişlikte.
+
+DE: Zum Energie-Kompass →
+TR: Energie-Kompass’a git (Almanca) →
+
+DE: UMI Kompass: Start, Plus und Vital
+TR: UMI Kompass: Start, Plus ve Vital
+
+DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
+TR: Birbiri üzerine kurulan üç seviye: ölçümlü görüşmeden kapsamlı laboratuvar profiline.
+
+DE: Stufe 1
+TR: Seviye 1
+
+DE: Stufe 2
+TR: Seviye 2
+
+DE: Stufe 3
+TR: Seviye 3
+
+DE: UMI Kompass Start
+TR: =
+
+DE: UMI Kompass Plus
+TR: =
+
+DE: UMI Kompass Vital
+TR: =
+
+DE: ohne Labor
+TR: laboratuvarsız
+
+DE: Gesundheitscheck mit Arztgespräch und VNS-Analyse.
+TR: Hekim görüşmesi ve otonom sinir sistemi (OSS) analiziyle sağlık kontrolü.
+
+DE: rund 35 Laborwerte
+TR: yaklaşık 35 laboratuvar değeri
+
+DE: rund 50 Laborwerte
+TR: yaklaşık 50 laboratuvar değeri
+
+DE: Gesundheitscheck mit UMI Kernprofil.
+TR: UMI Kernprofil (temel profil) ile sağlık kontrolü.
+
+DE: Gesundheitscheck mit UMI Vitalprofil.
+TR: UMI Vitalprofil ile sağlık kontrolü.
+
+DE: (darin enthalten Labor UMI Kernprofil ca. {€})
+TR: (UMI Kernprofil laboratuvarı dahil, yakl. {€})
+
+DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
+TR: (UMI Vitalprofil laboratuvarı dahil, yakl. {€})
+
+DE: Start
+TR: =
+
+DE: Ärztliches Gespräch (ca. 60 Minuten)
+TR: Hekim görüşmesi (yakl. 60 dakika)
+
+DE: Messung des vegetativen Nervensystems (VNS)
+TR: Otonom sinir sistemi (OSS) ölçümü
+
+DE: Blutgasanalyse (BGA)
+TR: Kan gazı analizi (BGA)
+
+DE: Befundbesprechung (ca. 30 Minuten)
+TR: Sonuç görüşmesi (yakl. 30 dakika)
+
+DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
+TR: UMI Kernprofil: kan sayımı, böbrek ve karaciğer değerleri, mineraller, D vitamini, kan yağları, HbA1c, hs-CRP, ferritin
+
+DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
+TR: UMI Vitalprofil ek olarak: Lp(a), B vitaminleri ve folik asit, omega-3 indeksi, eser elementler, oksidatif stres, transferrin satürasyonu
+
+DE: UMI Kernprofil
+TR: =
+
+DE: Großes Blutbild
+TR: Diferansiyelli tam kan sayımı
+
+DE: Nieren- und Leberwerte
+TR: Böbrek ve karaciğer değerleri
+
+DE: Natrium, Kalium, Calcium, Magnesium
+TR: Sodyum, potasyum, kalsiyum, magnezyum
+
+DE: Vitamin D
+TR: D vitamini
+
+DE: Cholesterin, HDL, LDL, Triglyceride
+TR: Kolesterol, HDL, LDL, trigliseritler
+
+DE: HbA1c (Langzeitzucker)
+TR: HbA1c (uzun dönem kan şekeri)
+
+DE: hs-CRP
+TR: =
+
+DE: Ferritin
+TR: Ferritin
+
+DE: UMI Vitalprofil, zusätzlich
+TR: UMI Vitalprofil, ek olarak
+
+DE: Lipoprotein(a)
+TR: =
+
+DE: Vitamine B1, B2, B6, B12 und Folsäure
+TR: B1, B2, B6, B12 vitaminleri ve folik asit
+
+DE: Omega-3-Index
+TR: Omega-3 indeksi
+
+DE: Selen, Zink, Kupfer, Mangan
+TR: Selenyum, çinko, bakır, manganez
+
+DE: Malondialdehyd (MDA) und oxidiertes LDL
+TR: Malondialdehit (MDA) ve okside LDL
+
+DE: Transferrinsättigung
+TR: Transferrin satürasyonu
+
+DE: Ersetzt das den Hausarzt?
+TR: Bu aile hekimimin yerini tutar mı?
+
+DE: Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht.
+TR: Hayır. Aile hekiminizle memnuniyetle çalışırız ve isterseniz ona bir bulgu raporu göndeririz.
+
+DE: Wird die Untersuchung erstattet?
+TR: Muayene geri ödenir mi?
+
+DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
+TR: Tıbbi bir neden varsa özel sigortalar ve Beihilfe genellikle koşullarına göre öder. Salt önleyici check-up’lar çoğu zaman yalnızca kısmen karşılanır.
+
+DE: › Apherese
+TR: › Aferez
+
+DE: Apherese in Stuttgart · INUSpherese-Zentrum
+TR: Stuttgart’ta aferez · INUSpherese® merkezi
+
+DE: INUSpherese®-Zentrum Stuttgart
+TR: INUSpherese® Merkezi Stuttgart
+
+DE: Blutplasma filtern, Belastungsstoffe reduzieren
+TR: Kan plazmasını filtrelemek, zararlı maddeleri azaltmak
+
+DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
+TR: Halk arasında sıklıkla “kan yıkama” denen INUSpherese®’de kan plazmanız vücut dışında ince bir özel filtreden geçirilir ve ardından geri verilir. Filtre büyük proteinleri, yağları ve bunlara bağlı maddeleri tutar. Filtrede kalanlar laboratuvarda incelenebilir. Stuttgart bölgesinde INUSpherese®’in tek sağlayıcısıyız.
+
+DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
+TR: Kendi plazmanızın filtrelenmesi, yerine koyma sıvısı yok
+
+DE: Ambulant, etwa 2 bis 3 Stunden
+TR: Ayakta, yaklaşık 2–3 saat
+
+DE: Wichtige Eiweiße und Elektrolyte bleiben erhalten
+TR: Önemli proteinler ve elektrolitler korunur
+
+DE: Preise und Pakete ansehen ↓
+TR: Fiyatlara ve paketlere bakın ↓
+
+DE: Erstgespräch vereinbaren
+TR: İlk görüşme için randevu al
+
+DE: Info-Abend am 13. Januar
+TR: 13 Ocak’ta bilgilendirme akşamı (Almanca)
+
+DE: Patientin entspannt während einer Apherese-Behandlung
+TR: Aferez tedavisi sırasında dinlenen hasta
+
+DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
+TR: 2023’ten beri sertifikalı INUS ortağı. Stuttgart bölgesindeki tek INUSpherese® merkezi; yöntemin geliştirildiği Cham’daki INUS Medical Center ile yakın iş birliği içinde.
+
+DE: Behandlungsraum für die INUSpherese mit Liegesesseln
+TR: Yatar koltuklu INUSpherese® tedavi odası
+
+DE: Teil 1
+TR: Bölüm 1
+
+DE: Teil 2
+TR: Bölüm 2
+
+DE: Teil 3
+TR: Bölüm 3
+
+DE: Was sich im Blut ansammeln kann
+TR: Kanda neler birikebilir
+
+DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
+TR: Kanımız yalnızca besin ve oksijen taşımaz. Zamanla besinler, su, hava ve günlük ürünler yoluyla aldığımız ya da vücudun kendisinin ürettiği maddeler de kanda birikebilir. Genel bir bakış:
+
+DE: Entzündungsbotenstoffe
+TR: İltihap habercileri
+
+DE: z. B. Interleukine, CRP
+TR: ör. interlökinler, CRP
+
+DE: Woher:
+TR: Kaynağı:
+
+DE: Der Körper bildet sie selbst, wenn das Immunsystem aktiv ist.
+TR: Bağışıklık sistemi aktif olduğunda vücut bunları kendisi üretir.
+
+DE: Was man weiß:
+TR: Bilinenler:
+
+DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
+TR: Uzun süre hafif yüksek kalırlarsa araştırmacılar sessiz iltihaptan söz eder. Bu durum süregelen tükenmişlik ile eklem ve kas şikâyetleriyle ilişkilendirilir.
+
+DE: Autoantikörper
+TR: Otoantikorlar
+
+DE: fehlgeleitete Antikörper
+TR: yanlış yönlenmiş antikorlar
+
+DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
+TR: Bağışıklık sistemi vücudun kendi yapılarına yönelik antikorlar üretir.
+
+DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
+TR: Otoantikorlar otoimmün hastalıklarda rol oynar. Bazıları sinir sistemi ve dolaşım şikâyetleri ile tükenmişlikle ilişkilendirilir.
+
+DE: Umweltstoffe
+TR: Çevresel maddeler
+
+DE: PFAS, Mikroplastik, Schwermetalle
+TR: PFAS, mikroplastik, ağır metaller
+
+DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
+TR: Ambalajlardan, kaplamalı tavalardan, giysilerden, sudan, havadan ve besinlerden. Vücut bunların çoğunu çok yavaş parçalar.
+
+DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
+TR: Bugün herkes kanında bunların izlerini taşır. Hangilerinin hangi miktarda sağlık için önemli olduğu yoğun araştırmaların konusudur.
+
+DE: Blutfette
+TR: Kan yağları
+
+DE: Fette im Blut
+TR: kandaki yağlar
+
+DE: Teils aus der Ernährung, teils erblich bedingt.
+TR: Kısmen beslenmeden, kısmen kalıtsal.
+
+DE: Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.
+TR: Yüksek değerler, damar daralması ve kalp-damar hastalıkları için kabul görmüş bir risk faktörüdür.
+
+DE: Fibrinogen
+TR: Fibrinojen
+
+DE: Gerinnungseiweiß
+TR: pıhtılaşma proteini
+
+DE: Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.
+TR: Vücudun ürettiği, kan pıhtılaşması için önemli bir protein.
+
+DE: Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.
+TR: Yüksek değerler kanı koyulaştırır ve dolaşım bozuklukları ile daha yüksek kalp-damar riskiyle ilişkilendirilir.
+
+DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur im Einzelfall beurteilen. Ein Teil davon lässt sich im Blut messen.
+TR: Bu tür maddelerin sizde rol oynayıp oynamadığı ve ne ölçüde oynadığı ancak bireysel olarak değerlendirilebilir. Bazıları kanda ölçülebilir.
+
+DE: Was die INUSpherese® aus dem Plasma filtert
+TR: INUSpherese® plazmadan neleri filtreler
+
+DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
+TR: Kandaki pek çok madde serbest dolaşmaz, büyük proteinlere ve yağlara bağlıdır. Filtre tam da burada devreye girer. Su, tuzlar ve besinlerin çoğu gibi küçük bileşenleri geçirir; daha büyük molekülleri ve onlarla birlikte bunlara bağlı olanların büyük kısmını tutar.
+
+DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
+TR: Plazma değişiminin aksine, kayda değer miktarda elektrolit veya hayati protein kaybetmezsiniz.
+
+DE: Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.
+TR: Teknik olarak: Kan önce kan hücreleri ve plazma olarak ayrılır. Yalnızca plazma, seçici membranlı TKM58 ikincil filtresinden geçer ve ardından kan hücreleriyle yeniden birleştirilir.
+
+DE: Prinzip des Filters: Kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe gehen durch den Filter, große Eiweiße und Fette und daran gebundene Stoffe bleiben zurück.
+TR: Filtrenin işleyişi: Su, tuzlar ve besinlerin çoğu gibi küçük bileşenler filtreden geçer; büyük proteinler, yağlar ve bunlara bağlı maddeler tutulur.
+
+DE: Plasma vor dem Filter
+TR: Filtre öncesi plazma
+
+DE: Gereinigtes Plasma, zurück zu Ihnen
+TR: Temizlenmiş plazma, size geri
+
+DE: große Eiweiße und Fette
+TR: büyük proteinler ve yağlar
+
+DE: daran gebundene Stoffe
+TR: bunlara bağlı maddeler
+
+DE: Wasser, Salze, die meisten Nährstoffe
+TR: su, tuzlar, besinlerin çoğu
+
+DE: In Studien gemessen
+TR: Çalışmalarda ölçülenler
+
+DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
+TR: İnterlökin-6 ve CRP tedaviden sonra belirgin şekilde daha düşüktü.
+
+DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
+TR: Bazı otoantikorlar tedaviden sonra daha düşüktü.
+
+DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
+TR: İlk küçük çalışmalarda plazmadaki PFAS daha düşüktü. Filtratta mikroplastik izleri bulundu.
+
+DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
+TR: Kan yağları tedaviden sonra belirgin şekilde daha düşüktü.
+
+DE: Fibrinogen war nach der Behandlung deutlich niedriger.
+TR: Fibrinojen tedaviden sonra belirgin şekilde daha düşüktü.
+
+DE: Was der Filter außerdem zurückhalten kann
+TR: Filtrenin tutabildiği diğer maddeler
+
+DE: Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:
+TR: Filtre, büyük proteinlere veya yağlara bağlı olmaları hâlinde başka maddeleri de tutabilir:
+
+DE: Chemikalien wie Pestizide und organische Lösemittel
+TR: Pestisitler ve organik çözücüler gibi kimyasallar
+
+DE: Schwermetalle und an Metalle gebundene Stoffe
+TR: Ağır metaller ve metale bağlı maddeler
+
+DE: Entzündungsbotenstoffe wie Zytokine
+TR: Sitokinler gibi iltihap habercileri
+
+DE: Immunkomplexe, Autoantikörper und Allergene
+TR: Bağışıklık kompleksleri, otoantikorlar ve alerjenler
+
+DE: an Eiweiße oder Fette gebundene Stoffwechselprodukte
+TR: Proteinlere veya yağlara bağlı metabolizma ürünleri
+
+DE: Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.
+TR: Bunlar tekil olgu raporları ve ölçümler ya da üretici bilgileridir. Daha kapsamlı uzun süreli çalışmalar henüz yoktur.
+
+DE: Zur Studienlage:
+TR: Kanıt durumu hakkında:
+
+DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
+TR: Çalışmalar bu değerlerin tedaviden hemen sonra belirgin şekilde düştüğünü göstermektedir. Bunun bireysel şikâyetlere etki edip etmediği ve nasıl ettiği henüz büyük kontrollü çalışmalarda incelenmemiştir.
+
+DE: Alle Studien mit Quellen und Grenzen
+TR: Kaynakları ve sınırlarıyla tüm çalışmalar (Almanca)
+
+DE: Eluat-Analyse
+TR: Eluat analizi
+
+DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
+TR: Önceki değerleriniz. Sonraki değerleriniz. Ve arada filtrede kalanlar.
+
+DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
+TR: Filtrenin tuttuğu maddeler bir laboratuvarda incelenebilir. Böylece plazmanızdan nelerin filtrelendiğini siyah beyaz görürsünüz. Seyri karşılaştırmak ve sonraki tedavileri hedefli planlamak için sonuçları belgeleriz.
+
+DE: Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. {€} bis {€}.
+TR: Eluat analizi isteğe bağlıdır ve incelenen değerlere göre yakl. {€} ile {€} arasındadır.
+
+DE: Erkennen Sie sich wieder?
+TR: Bu size tanıdık geliyor mu?
+
+DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
+TR: INUSpherese® herkese uygun bir tedavi değildir ve gerekli hiçbir tedavinin yerini tutmaz. Ancak tamamlayıcı olarak düşünülebilir. Belki şu noktalardan biri size uyuyordur:
+
+DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
+TR: İltihap değerleriniz, belirgin bir neden bulunmadan tekrar tekrar hafif yüksek mi çıkıyor?
+
+DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
+TR: Uzun süredir kendinizi tükenmiş hissediyorsunuz ve olağan muayeneler bir açıklama getirmedi mi?
+
+DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
+TR: Otoimmün bir hastalıkla yaşıyorsunuz ve mevcut tedavinize tamamlayıcı bir şey mi arıyorsunuz?
+
+DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösungsmitteln, Metallen oder PFAS?
+TR: İş yerinde veya özel hayatınızda örneğin çözücüler, metaller veya PFAS gibi çevresel maddelere maruz kaldınız mı?
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
+TR: Kokulara, kimyasallara veya buharlara diğerlerinden daha hassas mı tepki veriyorsunuz?
+
+DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
+TR: İltihapla ilişkili olabilecek süregelen eklem veya kas şikâyetleriniz mi var?
+
+DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen, bei denen Antikörper oder Umweltstoffe eine Rolle spielen könnten?
+TR: Ellerinizde ve ayaklarınızda karıncalanma veya uyuşma gibi, antikorların ya da çevresel maddelerin rol oynayabileceği his bozuklukları mı yaşıyorsunuz?
+
+DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
+TR: INUSpherese®’in sizin için bir seçenek olup olmadığını ilk görüşmede netleştiririz.
+
+DE: Sie müssen das nicht selbst einschätzen.
+TR: Bunu kendiniz değerlendirmek zorunda değilsiniz.
+
+DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
+TR: İlk görüşmede tıbbi geçmişinize ve laboratuvar değerlerinize bakar ve INUSpherese®’in sizin için bir seçenek olup olmadığını ya da başka bir şeyin daha uygun olup olmayacağını açıkça söyleriz.
+
+DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
+TR: Başka şikâyetleriniz mi var? Yine de bize ulaşın:
+
+DE: So läuft es ab
+TR: Süreç nasıl işler
+
+DE: Aufklärungsgespräch
+TR: Bilgilendirme görüşmesi
+
+DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
+TR: Tıbbi geçmiş, şikâyetler, hedefler ve olası kontrendikasyonlar. Hekim görüşmesi ilk tedaviden en az 24 saat önce yapılır; uzaktan geliyorsanız telefonla.
+
+DE: Labor vorher (optional)
+TR: Öncesinde laboratuvar (isteğe bağlı)
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
+TR: Sizin durumunuzda önemli olan değerleri ölçeriz.
+
+DE: Zwei Behandlungen
+TR: İki tedavi
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
+TR: Rahatça uzanırsınız, her iki dirsek içine birer erişim yerleştirilir. Yaklaşık 2–3 saat; ekibimiz tüm süre boyunca yanınızdadır. Genellikle iki ila üç gün arayla iki tedavi.
+
+DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
+TR: Önceki ve sonraki değerlerin karşılaştırılması, isterseniz eluat analiziyle.
+
+DE: Was dazugehört
+TR: Neler dahil
+
+DE: Ausführliche Anamnese vor dem ersten Termin
+TR: İlk randevudan önce ayrıntılı anamnez
+
+DE: Körperliche Untersuchung und Arztgespräch vor jeder Behandlung
+TR: Her tedaviden önce fizik muayene ve hekim görüşmesi
+
+DE: Überwachung von Kreislauf und Vitalwerten während der Behandlung
+TR: Tedavi sırasında dolaşım ve hayati bulguların izlenmesi
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten
+TR: Her tedavide C vitamini, glutatyon ve B vitamini kompleksi içeren bir eşlik eden infüzyon, fiyata dahil
+
+DE: Auf Wunsch Analyse des Eluats in einem externen Labor, ca. {€} bis {€} je nach Umfang
+TR: İsteğe bağlı olarak eluatın harici bir laboratuvarda analizi, kapsama göre yakl. {€} ile {€} arası
+
+DE: Nachgespräch
+TR: Kontrol görüşmesi
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
+TR: 3–4 gün içinde iki tedavi
+
+DE: Folgebehandlungen je
+TR: Takip tedavileri, her biri
+
+DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
+TR: GOÄ’ye göre tahmini maliyetler, istek üzerine maliyet tahmini
+
+DE: Als festes Paket:
+TR: Sabit paket olarak:
+
+DE: INUSpherese-Pakete
+TR: INUSpherese® paketleri
+
+DE: Wann wir keine INUSpherese® machen
+TR: INUSpherese®’i ne zaman uygulamayız
+
+DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
+TR: Hekimimiz her tedaviden önce engel bir durum olup olmadığını kontrol eder. Örneğin:
+
+DE: instabiler Kreislauf oder eine schwere akute Erkrankung
+TR: dengesiz dolaşım veya ağır akut bir hastalık
+
+DE: eine aktive schwere Infektion
+TR: aktif ağır bir enfeksiyon
+
+DE: ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung
+TR: belirgin bir pıhtılaşma bozukluğu veya artmış kanama eğilimi
+
+DE: Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen
+TR: kullanılan pıhtılaşma önleyicilere karşı intolerans
+
+DE: schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen
+TR: zor damarlar veya önemli bir kalp-damar hastalığı
+
+DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.
+TR: Lütfen ilaçlarınızın bir listesini getirin. Bazılarının, örneğin yüksek tansiyon için ACE inhibitörlerinin, önceden kontrol edilmesi gerekir.
+
+DE: INUSpherese, H.E.L.P. und andere Verfahren
+TR: INUSpherese®, H.E.L.P. ve diğer yöntemler
+
+DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
+TR: Aferez, kanın vücut dışında işlenip geri verildiği yöntemlerin genel adıdır. Kandan neyi filtrelediklerine göre farklılık gösterirler. Hangisinin sizin için bir seçenek olduğunu bir görüşmede netleştiririz.
+
+DE: Verfahren
+TR: Yöntem
+
+DE: Kurz erklärt
+TR: Kısaca
+
+DE: Bei UMI
+TR: UMI’de
+
+DE: INUSpherese®
+TR: =
+
+DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
+TR: Plazmanın çift filtrasyonu, PFAS ve ağır metaller gibi protein ve yağa bağlı maddeleri tutar
+
+DE: H.E.L.P.-Apherese
+TR: H.E.L.P. aferezi
+
+DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
+TR: Küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağlarını ve pıhtılaşma proteinlerini süzer
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
+TR: Endikasyon dışı kullanım, yalnızca hekim değerlendirmesinden sonra ·
+
+DE: Mehr zur H.E.L.P.-Apherese
+TR: H.E.L.P. aferezi hakkında daha fazlası
+
+DE: Lipidapherese
+TR: Lipid aferezi
+
+DE: Sammelbegriff für Verfahren, die vor allem Blutfette senken
+TR: Esas olarak kan yağlarını düşüren yöntemlerin ortak adı
+
+DE: Immunadsorption
+TR: İmmünoadsorpsiyon
+
+DE: bindet gezielt Antikörper an eine Säule
+TR: antikorları seçici olarak bir kolona bağlar
+
+DE: Plasmaaustausch
+TR: Plazma değişimi
+
+DE: Plasma wird verworfen und durch eine Lösung ersetzt
+TR: plazma atılır ve bir solüsyonla değiştirilir
+
+DE: Dialyse
+TR: Diyaliz
+
+DE: ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut
+TR: böbrek fonksiyonunun yerini alır, normalde idrarla atılan küçük maddeleri kandan süzer
+
+DE: Unser Team und Ihre Sicherheit
+TR: Ekibimiz ve güvenliğiniz
+
+DE: Ihre INUSpherese® betreut unsere Ärztin
+TR: INUSpherese® tedavinizi hekimimiz
+
+DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+TR: , iç hastalıkları hekimi, iki diplomalı hemşireyle birlikte yürütür.
+
+DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
+TR: INUSpherese® merkezimizi yönetiyor ve en son Klinikum Stuttgart’ta diyaliz ünitesi sorumlusu olarak olmak üzere 25 yılı aşkın diyaliz deneyimine sahip.
+
+DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
+TR: diplomalı çocuk hemşiresidir ve Tübingen Üniversite Hastanesi’nde çocuk diyalizinde uzun yıllık deneyime sahiptir.
+
+DE: Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.
+TR: Birlikte size ön görüşmeden değerlendirmeye kadar eşlik ederler.
+
+DE: Kostenloser Info-Abend
+TR: Ücretsiz bilgilendirme akşamı (Almanca)
+
+DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
+TR: Çarşamba, 13 Ocak 2027, saat 17:00
+
+DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
+TR: Bizi tanıyın: INUSpherese®’in nasıl çalıştığını, laboratuvarda neyin ölçüldüğünü ve kimler için uygun olabileceğini anlatıyoruz. Yaklaşık 45 dakikalık sunum, ardından sorularınız için 30 dakika. Akşam Almanca yapılır.
+
+DE: Zum Info-Abend anmelden
+TR: Bilgilendirme akşamına kaydolun
+
+DE: Anmelden per Telefon
+TR: Telefonla kaydolun
+
+DE: Programm
+TR: Program
+
+DE: Vorstellung Praxis und Team
+TR: Muayenehane ve ekibin tanıtımı
+
+DE: Was ist Umweltmedizin?
+TR: Çevre hekimliği nedir?
+
+DE: So funktioniert die INUSpherese®
+TR: INUSpherese® nasıl çalışır
+
+DE: Was ergänzend möglich ist
+TR: Başka neler mümkün
+
+DE: Pakete zur INUSpherese
+TR: INUSpherese® paketleri
+
+DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
+TR: Paketler birbiri üzerine kuruludur. Her fiyat paketin tamamını kapsar.
+
+DE: INUSpherese ++
+TR: =
+
+DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
+TR: INUSpherese + içindeki her şey, artı altı hafta sonra ikinci bir tur.
+
+DE: INUSpherese +
+TR: =
+
+DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
+TR: INUSpherese içindeki her şey, artı bir tüm vücut hipertermisi seansı.
+
+DE: INUSpherese
+TR: =
+
+DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
+TR: Başlangıç noktası: 3–4 gün içinde eşlik eden tanıyla iki tedavi.
+
+DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
+TR: Öncesinde bilgilendirme görüşmesi ({€}, paket fiyatına dahil)
+
+DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
+TR: 3–4 gün içinde 2 INUSpherese® tedavisi
+
+DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
+TR: C vitamini, glutatyon ve B vitamini kompleksi içeren 2 eşlik eden infüzyon, tedavi başına bir (fiyata dahil)
+
+DE: Dunkelfeldmikroskopie vorher und nachher
+TR: Öncesinde ve sonrasında karanlık alan mikroskopisi
+
+DE: Blutgasanalyse (BGA) vorher und nachher
+TR: Öncesinde ve sonrasında kan gazı analizi (BGA)
+
+DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpreis enthalten)
+TR: Eluat analizi isteğe bağlı, kapsama göre yakl. {€} ile {€} arası (paket fiyatına dahil değil)
+
+DE: 1 Sitzung Ganzkörperhyperthermie
+TR: 1 tüm vücut hipertermisi seansı
+
+DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
+TR: 1 ek tüm vücut hipertermisi seansı (toplam 2)
+
+DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
+TR: 6 hafta sonra: 1 ek INUSpherese® seansı, 1 eşlik eden infüzyon ve 1 tüm vücut hipertermisi seansı
+
+DE: Ist das eine Dialyse?
+TR: Bu diyaliz mi?
+
+DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
+TR: Hayır. Diyaliz böbrek fonksiyonunun yerini alır ve tam kandan küçük maddeleri süzer. INUSpherese® plazmadan büyük molekülleri seçici olarak süzer.
+
+DE: Ist die INUSpherese® eine Blutwäsche?
+TR: INUSpherese® “kan yıkama” mı?
+
+DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
+TR: Halk arasında sıklıkla böyle denir. Aslında tam kan yıkanmaz: Plazmanız kan hücrelerinden ayrılır, ince bir özel filtreden geçirilir ve kan hücreleriyle birlikte geri verilir. Yöntemin teknik adı çift filtrasyon aferezidir.
+
+DE: Bekomme ich fremdes Plasma?
+TR: Başkasının plazmasını mı alırım?
+
+DE: Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig.
+TR: Hayır. Kendi plazmanız filtrelenir ve geri verilir; yerine koyma sıvısı gerekmez.
+
+DE: Tut das weh und ist es gut verträglich?
+TR: Acıtır mı, iyi tolere edilir mi?
+
+DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
+TR: Esas olarak dirsek içindeki iğneyi hissedersiniz; tedavinin kendisi az ağrılıdır. Dolaşımı etkileyen her tedavide olduğu gibi baygınlık hissi veya morarma gibi yan etkiler görülebilir. Bu konuda sizi önceden ayrıntılı bilgilendiririz.
+
+DE: Wie viele Behandlungen brauche ich?
+TR: Kaç tedaviye ihtiyacım var?
+
+DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+TR: Bu değerlerinize ve hedeflerinize bağlıdır. Genellikle iki ila üç gün arayla iki tedaviyle başlarız. Ek tedavilerin anlamlı olup olmadığına değerleriniz ve seyre göre karar verilir.
+
+DE: Was kostet die INUSpherese®?
+TR: INUSpherese®’in maliyeti nedir?
+
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+TR: Tahmini maliyetler: bilgilendirme görüşmesi {€}, 3–4 gün içinde iki tedavi {€}, takip tedavileri her biri {€}. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
+
+DE: Zahlt das meine Krankenkasse?
+TR: Sağlık sigortam bunu karşılar mı?
+
+DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
+TR: Kural olarak hayır: Muayenehanemizde INUSpherese® ücreti hastanın ödediği bir hizmettir. Poliçeye ve nedene bağlı olarak özel sigortalar ve Beihilfe tekil durumlarda maliyetin bir kısmını karşılar. Sizi bu konuda bilgilendirir ve başvurunuz için belgeleri hazırlarız.
+
+DE: Kann ich auch nur eine Sitzung buchen?
+TR: Yalnızca tek bir seans alabilir miyim?
+
+DE: Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten.
+TR: Evet, tek seanslar mümkündür. Maliyetleri size önceden söyleriz. Paketler, tanı içeren sabit bir çerçeve isteyenler içindir.
+
+DE: Muss ich in Stuttgart übernachten?
+TR: Stuttgart’ta konaklamam gerekir mi?
+
+DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe.
+TR: Şart değil. Uzaktan geliyorsanız yakındaki konaklama yerlerini önerebiliriz.
+
+DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
+TR: INUSpherese®’in size uygun olup olmadığına birlikte karar veririz,
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
+TR: bir hekim görüşmesinden sonra ve değerlerinizi göz önünde bulundurarak.
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
+TR: bir hekim görüşmesinden sonra ve değerlerinizi göz önünde bulundurarak. Telefon
+
+DE: › H.E.L.P.-Apherese
+TR: › H.E.L.P. aferezi
+
+DE: Apherese · UMI Medizin
+TR: Aferez · UMI Tıp
+
+DE: H.E.L.P.-Apherese in Stuttgart
+TR: Stuttgart’ta H.E.L.P. aferezi
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
+TR: Endikasyon dışı kullanım, yalnızca hekim değerlendirmesinden sonra
+
+DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+TR: H.E.L.P. aferezi, 30 yılı aşkın süredir yerleşik bir aferez yöntemidir. Kan plazmanız vücut dışında işlenir: Küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağları ve pıhtılaşma proteinleri çöktürülür ve süzülür. Ardından plazmanızı geri alırsınız.
+
+DE: Nur nach ärztlicher Prüfung
+TR: Yalnızca hekim değerlendirmesinden sonra
+
+DE: Aufklärungsgespräch vereinbaren
+TR: Bilgilendirme görüşmesi için randevu al
+
+DE: Vergleich der Verfahren
+TR: Yöntemlerin karşılaştırması
+
+DE: Behandlungsraum für Apherese bei UMI Stuttgart
+TR: UMI Stuttgart’ta aferez tedavi odası
+
+DE: So funktioniert es
+TR: Nasıl çalışır
+
+DE: Ausfällen statt nur filtern
+TR: Yalnızca süzmek değil, çöktürmek
+
+DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
+TR: Kan önce kan hücreleri ve plazma olarak ayrılır. Plazmaya heparin ve asidik bir tampon eklenir. Böylece pH değeri değişir ve kan yağları ile pıhtılaşma proteinleri (örneğin fibrinojen) gibi bazı bileşenler çöker. Bir filtre bunları tutar. Bu proteinler küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilir.
+
+DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
+TR: Ardından plazma yeniden nötrleştirilir, kan hücrelerinizle birleştirilir ve diğer kolunuzdaki damardan geri verilir.
+
+DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
+TR: H.E.L.P. aferezi döngüsü: Kan alınır, plazma ve kan hücreleri ayrılır, plazma filtrede temizlenir ve kan hücreleriyle birlikte geri verilir.
+
+DE: H.E.L.P.
+TR: =
+
+DE: Was ausgefällt wird
+TR: Neler çöktürülür
+
+DE: Welche Bestandteile das Verfahren erfasst
+TR: Yöntemin hedeflediği bileşenler
+
+DE: CRP
+TR: =
+
+DE: ein Entzündungswert
+TR: bir iltihap değeri
+
+DE: ein Gerinnungseiweiß
+TR: bir pıhtılaşma proteini
+
+DE: Microclots
+TR: Mikropıhtılar
+
+DE: kleinste Gerinnsel im Blut
+TR: kandaki küçük pıhtılar
+
+DE: Inflammatorische Mediatoren
+TR: İltihap aracıları
+
+DE: Botenstoffe, die an Entzündungen beteiligt sind
+TR: iltihapta rol oynayan haberciler
+
+DE: bestimmte Fette im Blut
+TR: kandaki belirli yağlar
+
+DE: Nur als Off-Label-Anwendung:
+TR: Yalnızca endikasyon dışı kullanım olarak:
+
+DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
+TR: H.E.L.P. aferezini yalnızca tekil durumlarda, onaylı endikasyonunun dışında kullanıyoruz. Sizin için bir seçenek olup olmadığını ve risklerin neler olduğunu bir hekim görüşmesinde ayrıntılı konuşuruz.
+
+DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
+TR: Tıbbi geçmiş, laboratuvar değerleri, kontrendikasyonlar. H.E.L.P. aferezinin sizin için bir seçenek olup olmadığını kontrol eder ve sizi ayrıntılı bilgilendiririz.
+
+DE: Labor vorher
+TR: Öncesinde laboratuvar
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.
+TR: Kan yağları, fibrinojen, iltihap değerleri ve pıhtılaşma.
+
+DE: Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.
+TR: Yatarak, yaklaşık 2–3 saat, ekibimizin sürekli gözetiminde.
+
+DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.
+TR: Önceki ve sonraki değerlerin karşılaştırılması ve ek tedavilerin anlamlı olup olmadığı sorusu.
+
+DE: Die H.E.L.P.-Apherese ist
+TR: H.E.L.P. aferezi
+
+DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
+TR: mevcut olacaktır. GOÄ’ye göre tahmini maliyetler:
+
+DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
+TR: Birkaç gün içinde iki seans, bilgilendirme görüşmesi dahil
+
+DE: Jede weitere Sitzung
+TR: Her ek seans
+
+DE: Kostenvoranschlag auf Wunsch.
+TR: İstek üzerine maliyet tahmini.
+
+DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+TR: Özel sağlık sigortanızın veya Beihilfe’nin maliyetleri karşılayıp karşılamayacağı poliçenize ve nedene bağlıdır. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
+
+DE: Paket zur H.E.L.P.-Apherese
+TR: H.E.L.P. aferezi paketi
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
+TR: Eşlik eden tanıyla H.E.L.P. aferezi, 2027 başından itibaren mevcut.
+
+DE: Beratungsgespräch
+TR: Danışma görüşmesi
+
+DE: 3 Sitzungen H.E.L.P.-Apherese
+TR: 3 H.E.L.P. aferezi seansı
+
+DE: Was ist der Unterschied zur INUSpherese®?
+TR: INUSpherese®’den farkı nedir?
+
+DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
+TR: Her iki yöntem de kan plazmasını vücut dışında işler. INUSpherese® molekül büyüklüğüne göre filtreler. H.E.L.P. aferezinde belirli bileşenler heparin ve asidik bir tamponla çöktürülür ve ardından süzülür. Esas olarak, küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağlarını ve fibrinojen gibi pıhtılaşma proteinlerini süzer.
+
+DE: Was bedeutet „außerhalb der Zulassung“?
+TR: “Onaylı endikasyonun dışında” (endikasyon dışı, off-label) ne demektir?
+
+DE: Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.
+TR: Bir yöntem, açıkça onaylanmadığı bir amaç için kullanılır. Bu tıpta izinlidir, ancak tekil durumun dikkatli bir hekim değerlendirmesini ve hastanın ayrıntılı bilgilendirilmesini gerektirir. Bunu sizinle açıkça konuşuruz.
+
+DE: Wie lange dauert eine Behandlung?
+TR: Bir tedavi ne kadar sürer?
+
+DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
+TR: Yaklaşık iki ila üç saat. Rahatça uzanırsınız ve ekibimiz tüm süre boyunca dolaşımınızı ve değerlerinizi izler.
+
+DE: Ist die Behandlung gut verträglich?
+TR: Tedavi iyi tolere edilir mi?
+
+DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
+TR: Dolaşımı etkileyen her tedavide olduğu gibi yan etkiler görülebilir; örneğin baygınlık hissi veya morarma. Heparin kullanıldığı için pıhtılaşmanızı da önceden kontrol ederiz. Tüm riskler hakkında sizi önceden ayrıntılı bilgilendiririz.
+
+DE: Was kostet die H.E.L.P.-Apherese?
+TR: H.E.L.P. aferezinin maliyeti nedir?
+
+DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+TR: H.E.L.P. aferezini 2027 başından itibaren sunacağız. GOÄ’ye göre tahmini maliyetler: bilgilendirme görüşmesi yakl. {€}, bilgilendirme görüşmesi dahil birkaç gün içinde iki seans yakl. {€}, her ek seans yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
+
+DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
+TR: H.E.L.P. aferezinin size uygun olup olmadığına birlikte karar veririz,
+
+DE: › UMI Longevity
+TR: › UMI Longevity
+
+DE: Wissen, wo du stehst.
+TR: Nerede durduğunuzu bilin.
+
+DE: Gezielt etwas tun.
+TR: Hedefli harekete geçin.
+
+DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
+TR: Sağlık durumunu anlamak ve bunu sürdürmek isteyen sağlıklı kişiler için. Hekim gözetiminde, vaatler yerine ölçümlerle ve günlük hayatınıza uyan bir planla.
+
+DE: Longevity-Gespräch buchen
+TR: Longevity görüşmesi için randevu al
+
+DE: Alle Preise
+TR: Tüm fiyatlar (Almanca)
+
+DE: Frau steht mit ausgebreiteten Armen in der Natur
+TR: Doğada kollarını açmış duran kadın
+
+DE: Longevity-Gespräch
+TR: Longevity görüşmesi
+
+DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
+TR: hekimimizle: hedefleriniz, geçmişiniz, şimdiden yaptıklarınız.
+
+DE: Labor und Messungen, die über den Routine-Check hinausgehen.
+TR: Rutin kontrolün ötesine geçen laboratuvar ve ölçümler.
+
+DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
+TR: Değerleri açıklar ve günlük hayatınıza uyan bir plan yaparız.
+
+DE: Nach einigen Monaten wird nachgemessen.
+TR: Birkaç ay sonra yeniden ölçeriz.
+
+DE: Besprechungsecke mit Orchidee
+TR: Orkideli danışma köşesi
+
+DE: Wissen, wo du stehst
+TR: Nerede durduğunuzu bilin
+
+DE: Supplements?
+TR: Takviyeler?
+
+DE: Nährstoff-Kompass
+TR: =
+
+DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
+TR: Neyin eksik olduğu, neleri zaten aldığınız ve bunlardan hangisinin anlamlı olduğu. Yazılı bir planla.
+
+DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
+TR: (UMI Fokus Mikronährstoffe laboratuvarı dahil, yakl. {€})
+
+DE: Immer müde?
+TR: Hep yorgun musunuz?
+
+DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
+TR: Sürekli tükenmiş hissediyorsanız tıbbi ekibimiz daha yakından bakar.
+
+DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
+TR: (UMI Fokus Energie laboratuvarı dahil, yakl. {€})
+
+DE: Start hier
+TR: Buradan başlayın
+
+DE: Longevity Kompass
+TR: =
+
+DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
+TR: Longevity görüşmesi, UMI Zellprofil ile laboratuvar (yaklaşık 45 değer: hücresel enerji, hücre koruması, sessiz iltihap), OSS ölçümü, ultrason ve kişisel planla değerlendirme.
+
+DE: (darin enthalten Labor UMI Zellprofil ca. {€})
+TR: (UMI Zellprofil laboratuvarı dahil, yakl. {€})
+
+DE: Mehr messen
+TR: Daha fazla ölçün
+
+DE: Longevity Kompass Plus
+TR: =
+
+DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
+TR: UMI Zellprofil Plus ile check-up: ek olarak ağır metaller.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
+TR: (UMI Zellprofil Plus laboratuvarı dahil, yakl. {€})
+
+DE: Auftanken
+TR: Enerji toplayın
+
+DE: Infusionen und Regeneration
+TR: İnfüzyonlar ve yenilenme
+
+DE: Menü
+TR: Menü
+
+DE: 17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.
+TR: Winter ve Night Out’tan NAD+’ya kadar net bileşimli 17 infüzyon. Önceden form yok, kısa bir hekim görüşmesiyle.
+
+DE: Infusion
+TR: İnfüzyon
+
+DE: NAD+-Infusion und NAD+-Kur
+TR: NAD+ infüzyonu ve NAD+ kürü
+
+DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
+TR: NAD+ 250 mg, tek tek veya 5 ya da 10 infüzyonluk kür olarak; ilk infüzyondan önce hekim görüşmesiyle.
+
+DE: Kur
+TR: Kür
+
+DE: Regenerationskuren
+TR: Yenilenme kürleri
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
+TR: Tüm vücut hipertermisi, oksivenasyon veya renkli lazer: dinlenmeye ayırdığınız sabit randevular.
+
+DE: Check-up · Messen
+TR: Check-up · Ölçmek
+
+DE: Longevity Kompass: messen, wo du stehst
+TR: Longevity Kompass: nerede durduğunuzu ölçün
+
+DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
+TR: İki ölçüm seviyesi: Nerede duruyorsunuz ve vücudunuzun neye ihtiyacı var? Laboratuvar profili, ultrason ve ayrıntılı sonuç görüşmesiyle.
+
+DE: rund 45 Laborwerte
+TR: yaklaşık 45 laboratuvar değeri
+
+DE: Longevity-Check mit UMI Zellprofil.
+TR: UMI Zellprofil ile longevity check-up’ı.
+
+DE: rund 45 Laborwerte + Schwermetalle
+TR: yaklaşık 45 laboratuvar değeri + ağır metaller
+
+DE: Longevity-Check mit UMI Zellprofil Plus.
+TR: UMI Zellprofil Plus ile longevity check-up’ı.
+
+DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+TR: Üst karın ultrasonu (karaciğer, safra kesesi, pankreas, böbrekler)
+
+DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
+TR: UMI Zellprofil: temel profil artı hücresel enerji, hücre koruması, sessiz iltihap, HOMA indeksi
+
+DE: Schwermetalle (UMI Zellprofil Plus)
+TR: Ağır metaller (UMI Zellprofil Plus)
+
+DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
+TR: Longevity Kompass Plus’ta istek üzerine ek ücretle 6 ay sonra kontrol mümkündür.
+
+DE: UMI Zellprofil
+TR: =
+
+DE: alle Werte aus dem UMI Kernprofil
+TR: UMI Kernprofil’deki tüm değerler
+
+DE: HOMA-Index (Insulinresistenz)
+TR: HOMA indeksi (insülin direnci)
+
+DE: Mitochondrienfunktion
+TR: Mitokondri fonksiyonu
+
+DE: Coenzym Q10
+TR: Koenzim Q10
+
+DE: Glutathion (oxidiert und reduziert)
+TR: Glutatyon (okside ve indirgenmiş)
+
+DE: Interleukin-6
+TR: İnterlökin-6
+
+DE: Nitrotyrosin
+TR: Nitrotirozin
+
+DE: Lipidperoxidation und oxidiertes LDL
+TR: Lipid peroksidasyonu ve okside LDL
+
+DE: UMI Zellprofil Plus, zusätzlich
+TR: UMI Zellprofil Plus, ek olarak
+
+DE: Schwermetalle
+TR: Ağır metaller
+
+DE: Behandlungspakete · Messen und behandeln
+TR: Tedavi paketleri · Ölçmek ve tedavi etmek
+
+DE: Longevity Behandlungspakete
+TR: Longevity tedavi paketleri
+
+DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
+TR: Her iki paket de Longevity Kompass Plus ile başlar ve ölçümü hedefli tedavilerle birleştirir. Her fiyat paketin tamamını kapsar.
+
+DE: Behandlungspaket
+TR: Tedavi paketi
+
+DE: Longevity Aufbruch
+TR: =
+
+DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
+TR: Kapsamlı tanı artı bir infüzyon ve iki hipertermi seansı.
+
+DE: Jahresbegleitung
+TR: Yıl boyu eşlik
+
+DE: Longevity 365
+TR: =
+
+DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
+TR: Kapsamlı tanı ve çeşitli tedavilerle bir yıllık hekim eşliği.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
+TR: (UMI Zellprofil Plus laboratuvarı 2× dahil, yakl. {€})
+
+DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
+TR: Longevity Kompass Plus (görüşme, OSS analizi, ultrason,
+
+DE: UMI Zellprofil Plus
+TR: =
+
+DE: mit Schwermetallen, Befundbesprechung)
+TR: ağır metallerle, sonuç görüşmesi)
+
+DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
+TR: Mito Plus infüzyonu (spermidinli mitokondri formülü)
+
+DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
+TR: Eşlik eden infüzyonla INUSpherese® (C vitamini, glutatyon, B kompleksi)
+
+DE: Beratung
+TR: Danışmanlık
+
+DE: Pflanzenwissen
+TR: Bitki bilgisi
+
+DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
+TR: Phytopraktikerin’imizle (bitkisel danışman) şifalı bitkileri anlamak ve güvenle kullanmak. Menopoz döneminde de.
+
+DE: › Longevity Kompass
+TR: › Longevity Kompass
+
+DE: Paket · UMI Longevity
+TR: Paket · UMI Longevity
+
+DE: Longevity Kompass: dein Longevity-Check in Stuttgart
+TR: Longevity Kompass: Stuttgart’ta longevity check-up’ınız
+
+DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
+TR: Nerede durduğunuzu bilin. Longevity Kompass sağlıklı yaşlanma için önemli olanı ölçer: iltihap, kan şekeri, kan yağları, mikro besinler ve sinir sisteminiz. Ardından kişisel bir plan alırsınız.
+
+DE: Entspannte Frau auf dem Sofa
+TR: Kanepede rahatlamış kadın
+
+DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
+TR: Bu laboratuvar değerleri Longevity Kompass’ın (UMI Zellprofil) parçasıdır
+
+DE: Alle UMI Laborprofile
+TR: Tüm UMI laboratuvar profilleri (Almanca)
+
+DE: Longevity Kompass Plus (UMI Zellprofil Plus)
+TR: =
+
+DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
+TR: Ek olarak ağır metaller, istek üzerine ek ücretle 6 ay sonra kontrol. Fiyat yakl. {€} (UMI Zellprofil Plus laboratuvarı dahil, yakl. {€}).
+
+DE: Die Wechseljahre mit Pflanzenwissen begleiten.
+TR: Menopoza bitki bilgisiyle eşlik etmek.
+
+DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
+TR: Sıcak basmaları, huzursuz geceler, değişen ruh hâli: Birçok kadın bu dönemde kendisinin neler yapabileceğini bilmek ister. Evelyn Gentsch, Phytopraktikerin (bitkisel danışman) eğitimi sırasında menopozda kullanılan bitkileri derinlemesine incelemiştir. Hangi bitkilerin geleneksel olarak kullanıldığını, bunlar hakkında neler bilindiğini ve kalite ile etkileşimler konusunda nelere dikkat edilmesi gerektiğini anlatır.
+
+DE: Zur Beratung Pflanzenwissen
+TR: Bitki bilgisi danışmanlığına git (Almanca)
+
+DE: Sprechzimmer der Praxis UMI Stuttgart
+TR: UMI Stuttgart’ta görüşme odası
+
+DE: Was enthalten ist
+TR: Neler dahil
+
+DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
+TR: Hekimle longevity görüşmesi (yakl. 45 dakika)
+
+DE: Laborprofil
+TR: Laboratuvar profili
+
+DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
+TR: : yaklaşık 45 değer, temel profil artı hücresel enerji, hücre koruması, sessiz iltihap ve HOMA indeksi
+
+DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
+TR: Böbrek değerleri: kreatinin, üre, sistatin C, ürik asit
+
+DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
+TR: Karaciğer değerleri: GGT, AST (GOT), ALT (GPT), bilirubin, ALP, CHE
+
+DE: Vitamin D (25-OH)
+TR: D vitamini (25-OH)
+
+DE: hs-CRP (stille Entzündung)
+TR: hs-CRP (sessiz iltihap)
+
+DE: Ferritin (Eisenspeicher)
+TR: Ferritin (demir depoları)
+
+DE: Alle UMI Laborprofile →
+TR: Tüm UMI laboratuvar profilleri (Almanca) →
+
+DE: Nervensystem-Messung (VNS)
+TR: Sinir sistemi ölçümü (OSS)
+
+DE: Auswertung mit persönlichem Plan
+TR: Kişisel planla değerlendirme
+
+DE: Ziele, Vorgeschichte, Lebensstil.
+TR: Hedefler, tıbbi geçmiş, yaşam tarzı.
+
+DE: Blutabnahme und VNS-Messung
+TR: Kan alımı ve OSS ölçümü
+
+DE: am selben Termin, nüchtern.
+TR: aynı randevuda, aç karnına.
+
+DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+TR: yaklaşık iki ila üç hafta sonra muayenehanede. Baden-Württemberg dışında yaşıyorsanız telefonla veya görüntülü görüşmeyle de mümkündür.
+
+DE: nach 3 oder 6 Monaten, wenn du magst.
+TR: isterseniz 3 veya 6 ay sonra.
+
+DE: Passt zu dir, wenn …
+TR: Size uygunsa, eğer …
+
+DE: Passt zu Ihnen, wenn …
+TR: Size uygunsa, eğer …
+
+DE: du gesund bist und wissen willst, wo du stehst
+TR: sağlıklıysanız ve nerede durduğunuzu bilmek istiyorsanız
+
+DE: du gezielt etwas tun willst statt zu raten
+TR: tahmin yürütmek yerine hedefli harekete geçmek istiyorsanız
+
+DE: du Wert auf eine ärztliche Einordnung legst
+TR: hekim değerlendirmesine önem veriyorsanız
+
+DE: Eher nicht, wenn …
+TR: Daha az uygunsa, eğer …
+
+DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
+TR: akut şikâyetleriniz varsa; o zaman Energie-Kompass veya UMI Tıp’ta bir ilk görüşme daha uygundur
+
+DE: du nur einzelne Werte ohne Gespräch willst
+TR: görüşme olmadan yalnızca tekil değerler istiyorsanız
+
+DE: Muss ich nüchtern kommen?
+TR: Aç karnına mı gelmeliyim?
+
+DE: Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt.
+TR: Evet, kan alımına lütfen aç karnına gelin. Su içebilirsiniz.
+
+DE: Zahlt die Krankenversicherung?
+TR: Sağlık sigortası öder mi?
+
+DE: Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+TR: Şikâyet olmadan yapılan önleyici check-up’lar genellikle karşılanmaz. Maliyetleri size önceden memnuniyetle söyleriz, isterseniz maliyet tahmini olarak da.
+
+DE: Was passiert nach dem Check?
+TR: Check-up’tan sonra ne olur?
+
+DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
+TR: Bir plan alırsınız. Sonuçlara göre bu beslenme, hareket, mikro besinler, bir infüzyon veya altı ay sonra yalnızca bir kontrol görüşmesi olabilir.
+
+DE: Nach dem Check: gezielt auftanken.
+TR: Check-up’tan sonra: hedefli enerji toplayın.
+
+DE: Zur NAD+-Kur
+TR: NAD+ kürüne git (Almanca)

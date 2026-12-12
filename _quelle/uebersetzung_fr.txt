@@ -1,0 +1,2413 @@
+# Französische Übersetzung der Website UMI Stuttgart (Stand 12.12.2026)
+#
+# Aufbau: je Textbaustein "DE:" (deutscher Text wie auf der Seite) und darunter "FR:".
+# "FR: =" heißt: bleibt gleich. {€} = Betrag aus config.py, wird automatisch eingesetzt.
+# Fehlende Bausteine: python3 _quelle/build.py --fehlend fr
+# HWG: nur freigegebene deutsche Aussagen übersetzen, nichts hinzufügen oder zuspitzen.
+# Vor dem Livegang von einer Muttersprachlerin / einem Muttersprachler gegenlesen lassen.
+
+DE: Termin buchen
+FR: Prendre rendez-vous
+
+DE: Anrufen
+FR: Appeler
+
+DE: Telefon
+FR: Téléphone
+
+DE: E-Mail
+FR: E-mail
+
+DE: Home
+FR: =
+
+DE: Brotkrumen
+FR: Fil d’Ariane
+
+DE: UMI Medizin
+FR: UMI Médecine
+
+DE: UMI Longevity
+FR: =
+
+DE: Kosten
+FR: Coûts
+
+DE: Kosten und Erstattung
+FR: Coûts et remboursement (en allemand)
+
+DE: Mehr zu Kosten und Erstattung
+FR: En savoir plus sur les coûts et le remboursement (en allemand)
+
+DE: Fragen und Antworten
+FR: Questions et réponses
+
+DE: Pakete
+FR: Forfaits
+
+DE: Labor
+FR: Analyses de laboratoire
+
+DE: Plan
+FR: Plan
+
+DE: Plus
+FR: =
+
+DE: Vital
+FR: =
+
+DE: Kompass
+FR: =
+
+DE: Kompass Plus
+FR: =
+
+DE: Gespräch
+FR: Consultation
+
+DE: Diagnostik
+FR: Diagnostic
+
+DE: Begleitung
+FR: Accompagnement
+
+DE: Auswertung
+FR: Évaluation
+
+DE: Behandlung
+FR: Traitement
+
+DE: Messen
+FR: Mesurer
+
+DE: Check-in
+FR: =
+
+DE: Mehr erfahren →
+FR: En savoir plus (en allemand) →
+
+DE: Vereinfachte Darstellung
+FR: Représentation simplifiée
+
+DE: verfügbar ab Anfang 2027
+FR: disponible à partir de début 2027
+
+DE: Verfügbar ab Anfang 2027
+FR: Disponible à partir de début 2027
+
+DE: ab Anfang 2027
+FR: à partir de début 2027
+
+DE: ja
+FR: oui
+
+DE: nein
+FR: non
+
+DE: + zusätzlich
+FR: + en supplément
+
+DE: Cookies und Statistik
+FR: Cookies et statistiques
+
+DE: Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der
+FR: Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre
+
+DE: Datenschutzerklärung
+FR: politique de confidentialité
+
+DE: Alle akzeptieren
+FR: Tout accepter
+
+DE: Nur notwendige
+FR: Uniquement les nécessaires
+
+DE: Einstellungen
+FR: Paramètres
+
+DE: Notwendig:
+FR: Nécessaires :
+
+DE: speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.
+FR: enregistre uniquement votre choix sur cet appareil. Toujours actif.
+
+DE: Statistik
+FR: Statistiques
+
+DE: (Google Analytics)
+FR: =
+
+DE: Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.
+FR: Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.
+
+DE: Marketing
+FR: =
+
+DE: (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)
+FR: (Google Ads, mesure des annonces, sans publicité personnalisée)
+
+DE: Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.
+FR: Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.
+
+DE: Auswahl speichern
+FR: Enregistrer la sélection
+
+DE: Namrata Kafle
+FR: =
+
+DE: Aurelia Bürgler
+FR: =
+
+DE: Michaela Gusic
+FR: =
+
+DE: Evelyn Gentsch
+FR: =
+
+DE: Namrata Kafle, Ärztliche Leitung, Innere Medizin
+FR: Namrata Kafle, Direction médicale, médecine interne
+
+DE: Ärztliche Leitung, Innere Medizin
+FR: Direction médicale, médecine interne
+
+DE: Aurelia Bürgler, Heilpraktikerin
+FR: Aurelia Bürgler, Heilpraktikerin (praticienne de santé non médecin, agréée par l’État)
+
+DE: Heilpraktikerin
+FR: Heilpraktikerin (praticienne de santé non médecin, agréée par l’État)
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum
+FR: Michaela Gusic, Responsable du centre INUSpherese®
+
+DE: Leitung INUSpherese-Zentrum
+FR: Responsable du centre INUSpherese®
+
+DE: Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin
+FR: Evelyn Gentsch, Infirmière puéricultrice diplômée d’État, Phytopraktikerin (conseillère en phytothérapie)
+
+DE: Examinierte Kinderkrankenschwester, Phytopraktikerin
+FR: Infirmière puéricultrice diplômée d’État, Phytopraktikerin (conseillère en phytothérapie)
+
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin
+FR: Namrata Kafle, Direction médicale, médecin spécialiste en médecine interne
+
+DE: Ärztliche Leitung, Ärztin für Innere Medizin
+FR: Direction médicale, médecin spécialiste en médecine interne
+
+DE: Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+FR: Michaela Gusic, Responsable du centre INUSpherese®, infirmière en néphrologie
+
+DE: Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie
+FR: Responsable du centre INUSpherese®, infirmière en néphrologie
+
+DE: Wer Sie betreut
+FR: Qui s’occupe de vous
+
+DE: Wer dich betreut
+FR: Qui s’occupe de vous
+
+DE: Das ganze Team kennenlernen
+FR: Découvrir toute l’équipe (en allemand)
+
+DE: Alle im Team kennenlernen
+FR: Découvrir toute l’équipe (en allemand)
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou par la Beihilfe dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
+
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
+FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ), même si vous payez vous-même. Le prix indiqué est donc un montant prévisionnel. N’hésitez pas à nous demander : nous vous disons franchement à l’avance à quoi vous attendre. Sur demande, vous recevez un devis écrit. Les assurances maladie privées ne remboursent généralement pas les prestations de prévention.
+
+DE: Unsere Pakete sind Vorschläge.
+FR: Nos forfaits sont des propositions.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.
+FR: Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder du es wünschst. Den Umfang besprechen wir vorab mit dir.
+FR: Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+FR: Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
+FR: Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.
+
+DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
+FR: Environ 500 paramètres de laboratoire disponibles. Lors de la consultation, nous choisissons volontiers d’autres paramètres.
+
+DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.
+FR: Environ 500 paramètres de laboratoire disponibles, d’autres paramètres sur demande lors de la consultation.
+
+DE: Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+FR: Vous souhaitez offrir à quelqu’un du temps pour sa santé ? Nos bons cadeaux sont disponibles à partir de {€} et valables pour toutes les prestations.
+
+DE: Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab {€}, einlösbar für alle Leistungen.
+FR: Vous souhaitez offrir à quelqu’un du temps pour sa santé ? Nos bons cadeaux sont disponibles à partir de {€} et valables pour toutes les prestations.
+
+DE: Zu den Gutscheinen
+FR: Vers les bons cadeaux
+
+DE: ca. {€}
+FR: env. {€}
+
+DE: ab ca. {€}
+FR: à partir d’env. {€}
+
+DE: ca. {€} je Infusion
+FR: env. {€} par perfusion
+
+DE: Preis: ca. {€}
+FR: Prix : env. {€}
+
+DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
+FR: · selon la GOÄ, devis sur demande
+
+DE: Zahlen in der Tabelle: Anzahl im Paket.
+FR: Chiffres du tableau : nombre inclus dans le forfait.
+
+DE: Im Paket enthalten
+FR: Inclus dans le forfait
+
+DE: Alle Laborwerte im Detail
+FR: Tous les paramètres de laboratoire en détail
+
+DE: Und danach
+FR: Et ensuite
+
+DE: Der nächste Schritt
+FR: L’étape suivante
+
+DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
+FR: Institut de médecine environnementale de Stuttgart · Cabinet privé et centre INUSpherese® à Vaihingen
+
+DE: Medizin, die nach Ursachen sucht.
+FR: Une médecine qui cherche les causes.
+
+DE: Prävention für langfristige Gesundheit.
+FR: La prévention pour une santé durable.
+
+DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
+FR: UMI Stuttgart associe un diagnostic approfondi à des procédés rarement proposés ailleurs dans la région. Pour les personnes souffrant de troubles persistants et pour toutes celles et ceux qui veulent rester en bonne santé. Nous associons le diagnostic de la médecine conventionnelle à la médecine environnementale, à l’aphérèse et à la naturopathie.
+
+DE: Team kennenlernen
+FR: Découvrir l’équipe (en allemand)
+
+DE: Ich habe Beschwerden
+FR: J’ai des troubles
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
+FR: Un bilan approfondi lorsque vos résultats sont normaux mais que vous ne vous sentez pas bien. Avec aphérèse, thérapie par la chaleur et naturopathie.
+
+DE: Ursachen finden →
+FR: Trouver les causes (en allemand) →
+
+DE: Ich will gesund bleiben
+FR: Je veux rester en bonne santé
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.
+FR: Mesurer, comprendre, agir de manière ciblée. Avec un suivi médical, sans promesses, et avec un plan adapté à votre quotidien.
+
+DE: Wissen, wo du stehst →
+FR: Savoir où vous en êtes →
+
+DE: Wertgutscheine ab {€}
+FR: Bons cadeaux à partir de {€}
+
+DE: Schenken Sie Zeit für Gesundheit.
+FR: Offrez du temps pour la santé.
+
+DE: Einlösbar für alle Leistungen, drei Jahre gültig. Als PDF per E-Mail.
+FR: Valables pour toutes les prestations, pendant trois ans. Envoyés en PDF par e-mail.
+
+DE: Gutschein wählen
+FR: Choisir un bon cadeau
+
+DE: Immer müde, aber die Werte sind normal?
+FR: Toujours fatigué(e), mais des résultats normaux ?
+
+DE: Der Energie-Kompass schaut genauer hin.
+FR: L’Energie-Kompass y regarde de plus près.
+
+DE: Zum Energie-Kompass
+FR: Vers l’Energie-Kompass (en allemand)
+
+DE: Umweltmedizin
+FR: Médecine environnementale
+
+DE: Umweltgifte wie Mikroplastik, PFAS, Pestizide und Schwermetalle gehören nicht in unseren Körper: Sie stehen im Verdacht, viele moderne Zivilisationskrankheiten wie beispielsweise viele neurodegenerative Erkrankungen zu begünstigen.
+FR: Les toxines environnementales telles que les microplastiques, les PFAS, les pesticides et les métaux lourds n’ont rien à faire dans notre corps : elles sont soupçonnées de favoriser de nombreuses maladies de civilisation modernes, par exemple de nombreuses maladies neurodégénératives.
+
+DE: Was die Studien zeigen
+FR: Ce que montrent les études (en allemand)
+
+DE: Mehr zur Umweltmedizin
+FR: En savoir plus sur la médecine environnementale (en allemand)
+
+DE: Apherese in Stuttgart
+FR: Aphérèse à Stuttgart
+
+DE: INUSpherese und H.E.L.P.-Apherese
+FR: INUSpherese® et aphérèse H.E.L.P.
+
+DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
+FR: Lors d’une aphérèse, le plasma sanguin est filtré à l’extérieur du corps ; on parle souvent familièrement de « lavage du sang ». UMI Stuttgart propose les deux procédés. En tant que partenaire INUS certifié, nous sommes le seul prestataire de l’INUSpherese® dans la région de Stuttgart.
+
+DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
+FR: Vous êtes pris(e) en charge par une équipe forte de longues années d’expérience en dialyse. Si vous le souhaitez, l’analyse de l’éluat montre ce qui a pu être filtré de votre plasma.
+
+DE: Mehr zur Apherese
+FR: En savoir plus sur l’aphérèse
+
+DE: Was kostet das?
+FR: Combien cela coûte-t-il ?
+
+DE: Kreislauf der INUSpherese®: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben. Was im Filter bleibt, kann auf Wunsch als Eluat im Labor untersucht werden.
+FR: Le circuit de l’INUSpherese® : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines. Ce qui reste dans le filtre peut, sur demande, être analysé en laboratoire sous forme d’éluat.
+
+DE: Sie
+FR: Vous
+
+DE: liegen bequem
+FR: êtes confortablement allongé(e)
+
+DE: Trennung
+FR: Séparation
+
+DE: Plasma und Blutzellen
+FR: plasma et cellules sanguines
+
+DE: Filter
+FR: Filtre
+
+DE: INUSpherese® TKM58
+FR: =
+
+DE: Eluat
+FR: Éluat
+
+DE: auf Wunsch
+FR: sur demande
+
+DE: Analyse im Labor
+FR: analyse en laboratoire
+
+DE: mit Begleitinfusion
+FR: avec perfusion d’accompagnement
+
+DE: Blut
+FR: Sang
+
+DE: Plasma
+FR: Plasma
+
+DE: Blutzellen
+FR: Cellules sanguines
+
+DE: gereinigtes Plasma
+FR: plasma purifié
+
+DE: zurück in den Körper
+FR: retour dans le corps
+
+DE: So arbeiten wir
+FR: Notre façon de travailler
+
+DE: Zuhören, genau hinschauen, gemeinsam planen
+FR: Écouter, regarder de près, planifier ensemble
+
+DE: Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.
+FR: En détail, avec du temps pour votre histoire et vos questions.
+
+DE: Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.
+FR: Environ 500 paramètres de laboratoire, examens et mesures qui vont au-delà d’un bilan de routine.
+
+DE: Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.
+FR: Un plan écrit, avec devis si vous le souhaitez. Vous décidez en toute tranquillité.
+
+DE: Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.
+FR: Traitement, contrôles et rendez-vous de suivi, avec des interlocutrices attitrées.
+
+DE: Unser Team
+FR: Notre équipe
+
+DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
+FR: Une médecin, une Heilpraktikerin et des infirmières diplômées d’État expérimentées en aphérèse
+
+DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
+FR: Plaque de l’Umweltmedizinisches Institut Stuttgart à l’accueil
+
+DE: Behandlungsraum für Apherese
+FR: Salle de traitement pour l’aphérèse
+
+DE: Heller Flur mit Bildern
+FR: Couloir lumineux avec des tableaux
+
+DE: Unsere Räume ansehen
+FR: Voir nos locaux (en allemand)
+
+DE: Ihr Besuch bei uns
+FR: Votre visite
+
+DE: Mitten in Stuttgart-Vaihingen
+FR: Au cœur de Stuttgart-Vaihingen
+
+DE: Schulze-Delitzsch-Str. 38
+FR: =
+
+DE: 70565 Stuttgart
+FR: 70565 Stuttgart, Allemagne
+
+DE: Montag bis Freitag, 8:30 bis 16:30 Uhr
+FR: Du lundi au vendredi, de 8 h 30 à 16 h 30
+
+DE: info@umi-stuttgart.de
+FR: =
+
+DE: Anfahrt und Ablauf
+FR: Accès et déroulement
+
+DE: Sprechzimmer der Praxis
+FR: Cabinet de consultation
+
+DE: Wir sind eine Privatpraxis
+FR: Nous sommes un cabinet privé
+
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
+FR: Nous traitons les patients assurés à titre privé, les bénéficiaires de la Beihilfe et les patients qui paient eux-mêmes. Nous vous informons volontiers à l’avance sur les coûts, également sous forme de devis écrit si vous le souhaitez.
+
+DE: › Gutscheine
+FR: › Bons cadeaux
+
+DE: Wertgutscheine von UMI Stuttgart
+FR: Bons cadeaux d’UMI Stuttgart
+
+DE: Schenken Sie
+FR: Offrez
+
+DE: Zeit für Gesundheit.
+FR: du temps pour la santé.
+
+DE: Wertgutscheine zu 150, 300 und {€} oder als Wunschbetrag ab {€}, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.
+FR: Bons cadeaux de 150 €, 300 € et {€}, ou d’un montant libre à partir de {€}, valables pour toutes les prestations d’UMI Stuttgart pendant trois ans. Achetez en ligne, payez en toute sécurité et recevez-le en PDF par e-mail, à imprimer ou à transférer. Le bon lui-même est rédigé en allemand.
+
+DE: Gutschein auswählen
+FR: Choisir un bon cadeau
+
+DE: So kaufen Sie
+FR: Comment acheter
+
+DE: Wertgutscheine
+FR: Bons cadeaux
+
+DE: Drei feste Werte und ein Wunschbetrag
+FR: Trois montants fixes et un montant au choix
+
+DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
+FR: Le montant est fixe ; la personne bénéficiaire choisit la prestation plus tard, avec notre médecin. Choisissez simplement le motif qui vous plaît le plus.
+
+DE: Gutschein Kleine Gesundheitspause {€} groß ansehen
+FR: Agrandir le bon « Kleine Gesundheitspause » {€}
+
+DE: Ansehen
+FR: Voir
+
+DE: Kleine Gesundheitspause
+FR: =
+
+DE: Eine Pause nur für dich und deine Gesundheit.
+FR: Une pause rien que pour vous et votre santé.
+
+DE: {€} kaufen
+FR: Acheter {€}
+
+DE: Gutschein Zeit für deine Gesundheit {€} groß ansehen
+FR: Agrandir le bon « Zeit für deine Gesundheit » {€}
+
+DE: Zeit für deine Gesundheit
+FR: =
+
+DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+FR: Le temps de faire tranquillement le point sur sa santé.
+
+DE: Gutschein Gesundheit im Blick {€} groß ansehen
+FR: Agrandir le bon « Gesundheit im Blick » {€}
+
+DE: Gesundheit im Blick
+FR: =
+
+DE: Wissen, wo du stehst, und was du selbst tun kannst.
+FR: Savoir où l’on en est et ce que l’on peut faire soi-même.
+
+DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
+FR: Agrandir le bon « Gesundheit nach Wunsch », montant libre à partir de {€}
+
+DE: Gesundheit nach Wunsch
+FR: =
+
+DE: Ein Wert ganz nach deinem Wunsch.
+FR: Un montant entièrement à votre choix.
+
+DE: Wunschbetrag
+FR: Montant libre
+
+DE: ab {€}
+FR: à partir de {€}
+
+DE: Betrag wählen
+FR: Choisir le montant
+
+DE: Gutschein Insight {€} groß ansehen
+FR: Agrandir le bon « Insight » {€}
+
+DE: Insight
+FR: =
+
+DE: Ein Geschenk an dein zukünftiges Ich.
+FR: Un cadeau à son futur soi.
+
+DE: Gutschein Atempause {€} groß ansehen
+FR: Agrandir le bon « Atempause » {€}
+
+DE: Atempause
+FR: =
+
+DE: Gutschein Fokus {€} groß ansehen
+FR: Agrandir le bon « Fokus » {€}
+
+DE: Fokus
+FR: =
+
+DE: Gutschein Aufbruch Wunschbetrag ab {€} groß ansehen
+FR: Agrandir le bon « Aufbruch », montant libre à partir de {€}
+
+DE: Aufbruch
+FR: =
+
+DE: Gutschein ansehen
+FR: Voir le bon
+
+DE: Gutschein
+FR: Bon cadeau
+
+DE: Schließen
+FR: Fermer
+
+DE: Vorderseite
+FR: Recto
+
+DE: Vorderseite des Gutscheins
+FR: Recto du bon
+
+DE: Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein
+FR: Verso : nous y inscrivons pour vous le nom, votre message et le numéro du bon
+
+DE: Rückseite des Gutscheins
+FR: Verso du bon
+
+DE: Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab {€}. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.
+FR: Avec le montant libre, vous fixez vous-même le montant à l’étape suivante, à partir de {€}. Il apparaît ensuite automatiquement sur votre bon imprimable. Les exemples figurant sur la carte sont indicatifs et ne donnent pas droit à une prestation précise.
+
+DE: Was man damit buchen kann
+FR: Ce qu’on peut en faire
+
+DE: Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:
+FR: Tout ce que nous proposons. Quelques exemples de ce que couvrent les montants :
+
+DE: Wert
+FR: Montant
+
+DE: zum Beispiel
+FR: par exemple
+
+DE: eine Infusion aus dem
+FR: une perfusion du
+
+DE: Infusionsmenü
+FR: menu des perfusions (en allemand)
+
+DE: oder ein Vorgespräch
+FR: ou une consultation préalable
+
+DE: mehrere
+FR: plusieurs
+
+DE: Infusionen
+FR: perfusions (en allemand)
+
+DE: oder einen kleinen
+FR: ou un petit
+
+DE: Gesundheitscheck
+FR: bilan de santé
+
+DE: einen
+FR: un
+
+DE: , eine
+FR: , une
+
+DE: NAD+-Infusion
+FR: perfusion de NAD+ (en allemand)
+
+DE: oder eine Sitzung
+FR: ou une séance d’
+
+DE: Ganzkörperhyperthermie
+FR: hyperthermie corps entier (en allemand)
+
+DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
+FR: tout montant à partir de {€}, par exemple comme petite attention, comme participation ou pour des programmes plus importants comme la
+
+DE: NAD+-Kur
+FR: cure de NAD+ (en allemand)
+
+DE: oder die
+FR: ou l’
+
+DE: Apherese
+FR: aphérèse
+
+DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
+FR: Nous discutons de la prestation adaptée lors d’une consultation médicale, en prenant le temps.
+
+DE: Online
+FR: En ligne
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
+FR: Choisissez le motif et le montant, cliquez sur « Acheter » et payez sur la page de paiement sécurisée de Stripe. Vous pouvez y indiquer le nom de la personne bénéficiaire et un message personnel. Nous établissons le bon avec un numéro et vous l’envoyons en PDF par e-mail sous 24 heures, le week-end le jour ouvrable suivant.
+
+DE: In der Praxis
+FR: Au cabinet
+
+DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
+FR: Choisissez le montant et le motif à l’accueil et payez sur place, du lundi au vendredi de 8 h 30 à 16 h 30. Nous vous envoyons le PDF par e-mail.
+
+DE: Am Telefon
+FR: Par téléphone
+
+DE: Rufen Sie uns an unter
+FR: Appelez-nous au
+
+DE: . Wir schicken Ihnen den Gutschein als PDF per E-Mail.
+FR: . Nous vous envoyons le bon en PDF par e-mail.
+
+DE: Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere
+FR: Chaque bon comporte un numéro, un montant et une date d’émission. Nos
+
+DE: Gutscheinbedingungen
+FR: conditions des bons cadeaux (en allemand) s’appliquent
+
+DE: Drei Jahre gültig
+FR: Valable trois ans
+
+DE: Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.
+FR: Jusqu’au 31 décembre de la troisième année suivant l’achat. Largement le temps de trouver un rendez-vous.
+
+DE: Für alle Leistungen
+FR: Pour toutes les prestations
+
+DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
+FR: UMI Médecine et UMI Longevity. Un éventuel solde reste acquis.
+
+DE: Ärztlich begleitet
+FR: Avec suivi médical
+
+DE: Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.
+FR: Chaque traitement commence par une consultation. Si quelque chose ne vous convient pas, nous ne le faisons pas.
+
+DE: Sie haben einen Gutschein bekommen?
+FR: Vous avez reçu un bon cadeau ?
+
+DE: So lösen Sie ihn ein.
+FR: Voici comment l’utiliser.
+
+DE: Gutschein einlösen
+FR: Utiliser un bon (en allemand)
+
+DE: Wofür kann man den Gutschein einlösen?
+FR: Pour quoi le bon peut-il être utilisé ?
+
+DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
+FR: Pour toutes les prestations d’UMI Stuttgart, aussi bien UMI Médecine qu’UMI Longevity. Nous discutons de la prestation adaptée avec la personne bénéficiaire lors d’une consultation médicale, en prenant le temps.
+
+DE: Wie lange gilt der Gutschein?
+FR: Combien de temps le bon est-il valable ?
+
+DE: Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.
+FR: Jusqu’au 31 décembre de la troisième année suivant l’achat. Un bon acheté en 2026 est donc valable jusqu’au 31 décembre 2029.
+
+DE: Wie bekomme ich den Gutschein?
+FR: Comment est-ce que je reçois le bon ?
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
+FR: Toujours en PDF par e-mail, que vous l’achetiez en ligne, au cabinet ou par téléphone. Après un achat en ligne, nous établissons votre bon avec un numéro, avec le nom de la personne bénéficiaire et votre message si vous le souhaitez, et l’envoyons sous 24 heures, le week-end le jour ouvrable suivant. Vous pouvez l’imprimer ou le transférer directement.
+
+DE: Wie kann ich bezahlen?
+FR: Comment puis-je payer ?
+
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+FR: En ligne via notre prestataire de paiement Stripe, par exemple par carte bancaire, PayPal, Apple Pay ou Google Pay. La confirmation de paiement arrive immédiatement par e-mail, le bon en PDF peu après.
+
+DE: Kann ich einen online gekauften Gutschein widerrufen?
+FR: Puis-je me rétracter d’un bon acheté en ligne ?
+
+DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über
+FR: Oui, dans les 14 jours suivant l’achat, sans avoir à vous justifier. Le plus simple est de passer par
+
+DE: Vertrag widerrufen
+FR: Résilier un contrat (en allemand)
+
+DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
+FR: ; vous recevez un accusé de réception. Nous remboursons le montant par le même moyen de paiement.
+
+DE: Was passiert, wenn eine Behandlung mehr oder weniger kostet?
+FR: Que se passe-t-il si un traitement coûte plus ou moins cher ?
+
+DE: Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.
+FR: Le bon est déduit de la facture. Un éventuel reste demeure disponible sous forme d’avoir ; un supplément se règle normalement.
+
+DE: Kann ich den Betrag selbst wählen?
+FR: Puis-je choisir le montant moi-même ?
+
+DE: Ja, beim Wunschbetrag, ab {€}. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.
+FR: Oui, avec le montant libre, à partir de {€}. Vous choisissez le montant après avoir cliqué sur « Choisir le montant ». Il apparaît ensuite automatiquement sur votre bon.
+
+DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
+FR: Y a-t-il des réductions ou des bons pour un traitement précis ?
+
+DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
+FR: Non. En tant que cabinet médical, nous proposons uniquement des bons cadeaux à leur pleine valeur. Le traitement pertinent ne peut être déterminé que lors d’une consultation médicale.
+
+DE: Kann ich den Gutschein weiterschenken?
+FR: Puis-je transmettre le bon ?
+
+DE: Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.
+FR: Oui, le bon est cessible. En cas de perte, nous le remplaçons sur présentation d’une preuve d’achat avec le numéro du bon.
+
+DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
+FR: L’assurance maladie rembourse-t-elle les prestations payées avec le bon ?
+
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
+FR: Cela dépend des conditions de l’assureur ou de la Beihilfe. Les prestations de prévention ne sont généralement pas remboursées.
+
+DE: › Termin und Kontakt
+FR: › Rendez-vous et contact
+
+DE: Termin und Kontakt
+FR: Rendez-vous et contact
+
+DE: Termin vereinbaren
+FR: Prendre rendez-vous
+
+DE: Am schnellsten online über Doctolib. Sie erreichen uns auch telefonisch oder per E-Mail, wir melden uns schnellstmöglich zurück.
+FR: Le plus rapide : en ligne via Doctolib. Vous pouvez aussi nous joindre par téléphone ou par e-mail, nous vous répondons dans les meilleurs délais.
+
+DE: Online buchen bei Doctolib
+FR: Réserver en ligne sur Doctolib
+
+DE: Anrufen: 0711 40 79 50 02
+FR: Appeler : +49 711 40795002
+
+DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
+FR: Premières consultations, consultations longévité, consultations préalables et rendez-vous de suivi peuvent être réservés 24 h/24 via Doctolib (site en allemand). Également pour les proches.
+
+DE: Zu Doctolib
+FR: Vers Doctolib
+
+DE: Fax 0711 40 18 92 96
+FR: Fax +49 711 40189296
+
+DE: Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+FR: Merci de ne pas nous envoyer de comptes rendus médicaux par e-mail non chiffré. Apportez-les simplement à votre rendez-vous.
+
+DE: Noch unsicher, was passt?
+FR: Vous ne savez pas encore ce qui vous convient ?
+
+DE: Im
+FR: Lors d’une
+
+DE: Vorgespräch
+FR: consultation préalable
+
+DE: klären wir, ob und wie wir Ihnen weiterhelfen können. Für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist es auch am Telefon oder per Video möglich.
+FR: nous examinons si et comment nous pouvons vous aider. Pour les patientes et patients qui habitent en dehors du Bade-Wurtemberg, elle est également possible par téléphone ou en vidéo.
+
+DE: Für Angehörige bieten wir ein eigenes
+FR: Pour les proches, nous proposons un
+
+DE: Angehörigengespräch
+FR: entretien dédié aux proches
+
+DE: an.
+FR: .
+
+DE: Adresse
+FR: Adresse
+
+DE: UMI Stuttgart – Umweltmedizinisches Institut
+FR: UMI Stuttgart – Institut de médecine environnementale
+
+DE: Anfahrt, Parken und Ablauf
+FR: Accès, stationnement et déroulement
+
+DE: › Ihr Besuch bei uns
+FR: › Votre visite
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.
+FR: Vous nous trouverez à Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Nos patientes et patients viennent de toute la région de Stuttgart et de plus loin.
+
+DE: Heller Flur mit Bildern in der Praxis
+FR: Couloir lumineux avec des tableaux dans le cabinet
+
+DE: In Google Maps öffnen
+FR: Ouvrir dans Google Maps
+
+DE: Mit Bus und Bahn
+FR: En transports en commun
+
+DE: Angaben zu Haltestelle und Fußweg folgen.
+FR: Les informations sur l’arrêt le plus proche et le trajet à pied suivront.
+
+DE: Mit dem Auto
+FR: En voiture
+
+DE: Angaben zum Parken folgen.
+FR: Les informations sur le stationnement suivront.
+
+DE: Heller Flur mit Bildern und Sesseln
+FR: Couloir lumineux avec des tableaux et des fauteuils
+
+DE: So läuft Ihr erster Termin
+FR: Votre premier rendez-vous
+
+DE: Ankommen
+FR: Arrivée
+
+DE: Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.
+FR: À l’accueil, nous enregistrons vos données. Merci d’arriver environ 10 minutes en avance.
+
+DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
+FR: Anamnèse détaillée et examen avec notre médecin.
+
+DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
+FR: Prise de sang et mesures, souvent le jour même selon le motif.
+
+DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
+FR: Vous recevez une proposition, avec devis si vous le souhaitez, et décidez en toute tranquillité.
+
+DE: Am Behandlungstag
+FR: Le jour du traitement
+
+DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
+FR: Prévoyez suffisamment de temps pour l’aphérèse, l’hyperthermie corps entier et les perfusions. Une aphérèse dure environ deux à trois heures, une hyperthermie corps entier, phase de repos comprise, environ deux heures. Buvez suffisamment avant et mangez léger.
+
+DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
+FR: Si vous venez de loin, nous vous indiquons volontiers des hébergements à proximité.
+
+DE: Kann ich eine Begleitperson mitbringen?
+FR: Puis-je venir accompagné(e) ?
+
+DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
+FR: Oui, bien sûr. Pour les traitements plus longs comme l’aphérèse, il est judicieux que quelqu’un vous raccompagne.
+
+DE: Darf ich nach der Behandlung selbst Auto fahren?
+FR: Puis-je conduire moi-même après le traitement ?
+
+DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
+FR: Après une aphérèse ou une hyperthermie corps entier, nous vous recommandons de ne pas conduire vous-même. Nous en parlons avec vous au préalable.
+
+DE: Was soll ich zum ersten Termin mitbringen?
+FR: Que dois-je apporter à mon premier rendez-vous ?
+
+DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrungsergänzungen und, falls vorhanden, Ihren Gutschein.
+FR: Vos résultats antérieurs, courriers médicaux, résultats d’analyses, une liste de vos médicaments et compléments alimentaires et, le cas échéant, votre bon cadeau.
+
+DE: Ist die Praxis barrierefrei?
+FR: Le cabinet est-il accessible aux personnes à mobilité réduite ?
+
+DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
+FR: Appelez-nous brièvement et nous verrons ensemble comment préparer au mieux votre visite.
+
+DE: › Impressum
+FR: › Mentions légales
+
+DE: Impressum
+FR: Mentions légales (Impressum)
+
+DE: Angaben gemäß § 5 DDG
+FR: Informations conformément au § 5 de la loi allemande sur les services numériques (DDG). Il s’agit d’une traduction de courtoisie ; seule la version allemande fait foi.
+
+DE: UMI Stuttgart GmbH
+FR: =
+
+DE: Umweltmedizinisches Institut Stuttgart
+FR: Umweltmedizinisches Institut Stuttgart (Institut de médecine environnementale de Stuttgart)
+
+DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
+FR: Registre du commerce : HRB 788067, tribunal d’instance de Stuttgart (Amtsgericht Stuttgart)
+
+DE: Umsatzsteuer-Identifikationsnummer: DE359171405
+FR: Numéro de TVA intracommunautaire : DE359171405
+
+DE: Vertreten durch die Geschäftsführung: Andreas Braig, Bettina Fetzer, Dirk Fetzer
+FR: Représentée par les gérants : Andreas Braig, Bettina Fetzer, Dirk Fetzer
+
+DE: Kontakt
+FR: Contact
+
+DE: Telefon:
+FR: Téléphone :
+
+DE: Fax: 0711 40 18 92 96
+FR: Fax : +49 711 40189296
+
+DE: E-Mail:
+FR: E-mail :
+
+DE: Ärztliche Leitung
+FR: Direction médicale
+
+DE: Namrata Kafle, Ärztin
+FR: Namrata Kafle, médecin
+
+DE: Berufsrechtliche Angaben
+FR: Règles professionnelles
+
+DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
+FR: Titre professionnel légal : Ärztin/Arzt (médecin), délivré en République fédérale d’Allemagne.
+
+DE: Zuständige Kammer: Landesärztekammer Baden-Württemberg, Jahnstraße 40, 70597 Stuttgart,
+FR: Ordre compétent : Landesärztekammer Baden-Württemberg (ordre des médecins du Land), Jahnstraße 40, 70597 Stuttgart,
+
+DE: www.aerztekammer-bw.de
+FR: =
+
+DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
+FR: S’appliquent le code de déontologie de la Landesärztekammer Baden-Württemberg, la loi du Bade-Wurtemberg sur les ordres des professions de santé (Heilberufe-Kammergesetz) et la nomenclature allemande des honoraires médicaux (GOÄ). Les textes sont disponibles sur le site de la Landesärztekammer.
+
+DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
+FR: Heilpraktikerin : Aurelia Bürgler. Titre professionnel Heilpraktikerin, autorisation selon la loi allemande sur les Heilpraktiker (Heilpraktikergesetz). Facturation selon la nomenclature des honoraires des Heilpraktiker (GebüH).
+
+DE: Berufshaftpflichtversicherung
+FR: Assurance responsabilité civile professionnelle
+
+DE: Allianz, Reutlingen. Räumlicher Geltungsbereich: Deutschland.
+FR: Allianz, Reutlingen. Champ d’application territorial : Allemagne.
+
+DE: Verantwortlich für den Inhalt
+FR: Responsable du contenu
+
+DE: Andreas Braig, UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart
+FR: =
+
+DE: Verbraucherstreitbeilegung
+FR: Règlement des litiges de consommation
+
+DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+FR: Nous ne sommes ni disposés ni tenus à participer à une procédure de règlement des litiges devant un organisme de médiation de la consommation.
+
+DE: Haftung für Inhalte und Links
+FR: Responsabilité pour les contenus et les liens
+
+DE: Wir erstellen die Inhalte dieser Website mit Sorgfalt. Sie ersetzen keine ärztliche Beratung. Für Inhalte externer Websites, auf die wir verlinken, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.
+FR: Nous élaborons les contenus de ce site avec soin. Ils ne remplacent pas un avis médical. Les exploitants des sites externes vers lesquels nous renvoyons sont responsables de leurs contenus. Si nous avons connaissance d’infractions, nous supprimons immédiatement ces liens.
+
+DE: Urheberrecht
+FR: Droits d’auteur
+
+DE: Texte, Bilder und Gestaltung dieser Website unterliegen dem Urheberrecht. Eine Verwendung außerhalb der Grenzen des Urheberrechts bedarf unserer Zustimmung.
+FR: Les textes, images et la conception de ce site sont protégés par le droit d’auteur. Toute utilisation au-delà des limites du droit d’auteur nécessite notre accord.
+
+DE: › Datenschutz
+FR: › Confidentialité
+
+DE: Datenschutz
+FR: Politique de confidentialité
+
+DE: Stand: Dezember 2026
+FR: Version : décembre 2026. Il s’agit d’une traduction de courtoisie ; seule la version allemande fait foi.
+
+DE: 1. Verantwortlich
+FR: 1. Responsable du traitement
+
+DE: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Telefon
+FR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, téléphone
+
+DE: , E-Mail
+FR: , e-mail
+
+DE: 2. Aufruf der Website
+FR: 2. Consultation du site
+
+DE: Beim Aufruf speichert unser Hosting-Anbieter (Host Europe GmbH) technisch notwendige Daten in Server-Protokollen: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das dient dem sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Protokolle werden nach kurzer Zeit gelöscht. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung.
+FR: Lorsque vous consultez le site, notre hébergeur (Host Europe GmbH) enregistre dans des journaux serveur des données techniquement nécessaires : adresse IP, date et heure, page consultée, navigateur et système d’exploitation. Cela sert au fonctionnement sécurisé du site (art. 6, par. 1, point f du RGPD). Les journaux sont supprimés après une courte durée. Nous avons conclu un contrat de sous-traitance avec l’hébergeur.
+
+DE: 3. Cookies, Statistik und Anzeigenmessung
+FR: 3. Cookies, statistiques et mesure des annonces
+
+DE: 3.1 Ihre Einwilligung
+FR: 3.1 Votre consentement
+
+DE: Statistik- und Marketingdienste nutzen wir nur, wenn Sie über unseren Hinweis „Cookies und Statistik“ eingewilligt haben (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Ohne Einwilligung lädt die Website keine Inhalte von Google. Schriften werden von unserem eigenen Server geladen.
+FR: Nous n’utilisons des services de statistiques et de marketing que si vous y avez consenti via notre bandeau « Cookies et statistiques » (§ 25, al. 1 TDDDG, art. 6, par. 1, point a du RGPD). Sans consentement, le site ne charge aucun contenu de Google. Les polices sont chargées depuis notre propre serveur.
+
+DE: Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers (Auswahl, Fassung des Hinweises und Datum). Das ist technisch notwendig, damit wir Ihre Entscheidung beachten können (§ 25 Abs. 2 Nr. 2 TDDDG). Nach 12 Monaten oder wenn sich Zwecke oder eingesetzte Dienste ändern, fragen wir erneut. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft ändern oder widerrufen: über den Link „Cookie-Einstellungen“ im Seitenfuß. Beim Widerruf löschen wir die Google-Cookies dieser Website (_ga, _gid, _gcl) in Ihrem Browser. Haben Sie in Statistik oder Marketing eingewilligt, speichern wir nach einem Gutscheinkauf außerdem eine gekürzte Prüfsumme der Kaufkennung mit Datum, damit der Kauf nicht doppelt gezählt wird. Sie wird 30 Tage lang berücksichtigt.
+FR: Nous enregistrons votre choix dans le stockage local de votre navigateur (choix, version du bandeau et date). Cela est techniquement nécessaire pour respecter votre décision (§ 25, al. 2, n° 2 TDDDG). Après 12 mois, ou si les finalités ou les services utilisés changent, nous vous redemandons votre avis. Vous pouvez modifier ou retirer votre consentement à tout moment pour l’avenir via le lien « Paramètres des cookies » en bas de page. En cas de retrait, nous supprimons les cookies Google de ce site (_ga, _gid, _gcl) dans votre navigateur. Si vous avez consenti aux statistiques ou au marketing, nous enregistrons en outre, après l’achat d’un bon, une somme de contrôle abrégée de l’identifiant d’achat avec la date, afin que l’achat ne soit pas compté deux fois. Elle est prise en compte pendant 30 jours.
+
+DE: 3.2 Google Tag Manager
+FR: =
+
+DE: Nach Ihrer Einwilligung laden wir den Google Tag Manager der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“). Er steuert, welche der unten genannten Dienste geladen werden, und setzt selbst keine Cookies. Dabei wird Ihre IP-Adresse an Google übermittelt.
+FR: Après votre consentement, nous chargeons Google Tag Manager de Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande (« Google »). Il gère lesquels des services mentionnés ci-dessous sont chargés et ne dépose lui-même aucun cookie. Votre adresse IP est alors transmise à Google.
+
+DE: 3.3 Statistik mit Google Analytics
+FR: 3.3 Statistiques avec Google Analytics
+
+DE: Nur mit Ihrer Einwilligung in „Statistik“. Wir möchten verstehen, wie unsere Website genutzt wird, zum Beispiel welche Seiten aufgerufen werden und ob ein Terminlink, eine Telefonnummer oder eine E-Mail-Adresse angeklickt wird. Google Analytics setzt dazu Cookies (_ga und _ga_ mit Kennung, Speicherdauer bis zu 2 Jahre) und verarbeitet Angaben zu Gerät und Browser, den ungefähren Standort und Ihre Nutzung der Website. Die IP-Adresse speichert Google Analytics nach Angaben von Google nicht. Google Signals nutzen wir nicht. Die Daten werden nach 14 Monaten gelöscht. Außer dem gewählten Gutscheinbetrag übermitteln wir keine Eingaben aus Formularen.
+FR: Uniquement avec votre consentement aux « Statistiques ». Nous souhaitons comprendre comment notre site est utilisé, par exemple quelles pages sont consultées et si un lien de rendez-vous, un numéro de téléphone ou une adresse e-mail est cliqué. Pour cela, Google Analytics dépose des cookies (_ga et _ga_ avec un identifiant, conservés jusqu’à 2 ans) et traite des informations sur votre appareil et votre navigateur, votre localisation approximative et votre utilisation du site. Selon Google, Google Analytics n’enregistre pas l’adresse IP. Nous n’utilisons pas Google Signals. Les données sont supprimées après 14 mois. À part le montant du bon choisi, nous ne transmettons aucune saisie de formulaire.
+
+DE: 3.4 Anzeigenmessung mit Google Ads
+FR: 3.4 Mesure des annonces avec Google Ads
+
+DE: Nur mit Ihrer Einwilligung in „Marketing“. Wir schalten Anzeigen bei Google und messen, ob eine Anzeige zu einem Besuch, einem Klick auf einen Terminlink oder eine Telefonnummer oder zu einem Gutscheinkauf geführt hat. Dazu setzt Google Cookies (zum Beispiel _gcl_au, Speicherdauer bis zu 90 Tage). Personalisierte Werbung und Remarketing nutzen wir nicht.
+FR: Uniquement avec votre consentement au « Marketing ». Nous diffusons des annonces sur Google et mesurons si une annonce a conduit à une visite, à un clic sur un lien de rendez-vous ou un numéro de téléphone, ou à l’achat d’un bon. Pour cela, Google dépose des cookies (par exemple _gcl_au, conservés jusqu’à 90 jours). Nous n’utilisons ni publicité personnalisée ni remarketing.
+
+DE: 3.5 Google Consent Mode
+FR: =
+
+DE: Wir nutzen den Consent Mode von Google. Er teilt den Google-Diensten mit, ob und wofür Sie eingewilligt haben, damit sie sich danach richten.
+FR: Nous utilisons le mode Consentement de Google. Il indique aux services Google si et pour quoi vous avez donné votre consentement, afin qu’ils agissent en conséquence.
+
+DE: 3.6 Verantwortung und Übermittlung in die USA
+FR: 3.6 Responsabilité et transfert vers les États-Unis
+
+DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
+FR: Pour Google Analytics, Google traite les données pour notre compte (art. 28 du RGPD). Pour la mesure des annonces avec Google Ads, Google est en partie lui-même responsable ; les conditions de protection des données de Google Ads s’appliquent. Google peut transférer des données à Google LLC aux États-Unis. Google LLC est certifiée selon le cadre de protection des données UE–États-Unis (Data Privacy Framework). Une décision d’adéquation de la Commission européenne existe pour ces transferts (art. 45 du RGPD). Plus d’informations :
+
+DE: Datenschutzerklärung von Google
+FR: Politique de confidentialité de Google
+
+DE: 4. Kontakt per Telefon und E-Mail
+FR: 4. Contact par téléphone et e-mail
+
+DE: Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.
+FR: Si vous nous appelez ou nous écrivez, nous traitons vos données pour répondre à votre demande (art. 6, par. 1, point b du RGPD, pour les données de santé art. 9, par. 2, point h du RGPD). Merci de ne pas nous envoyer de comptes rendus médicaux par e-mail non chiffré.
+
+DE: 5. Terminbuchung über Doctolib
+FR: 5. Prise de rendez-vous via Doctolib
+
+DE: Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.
+FR: Pour la prise de rendez-vous en ligne, nous renvoyons vers Doctolib. Vous ne quittez notre site qu’en cliquant sur le lien. Le traitement des données y est régi par la politique de confidentialité de Doctolib.
+
+DE: 6. Gutscheinkauf
+FR: 6. Achat de bons cadeaux
+
+DE: Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.
+FR: Pour l’achat en ligne de bons, nous vous redirigeons vers une page de paiement de Stripe (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irlande). Vous y saisissez votre adresse e-mail, vos données de paiement et, de manière facultative, le nom de la personne bénéficiaire et un message personnel. Stripe traite le paiement ; nous recevons le nom, l’adresse e-mail, le montant et les informations relatives à votre bon afin d’établir et d’envoyer le bon (art. 6, par. 1, point b du RGPD). Nous conservons les données de facturation conformément aux délais légaux de conservation (art. 6, par. 1, point c du RGPD). Le traitement par Stripe est en outre régi par la politique de confidentialité de Stripe. Nous ne demandons aucune donnée de santé lors de l’achat d’un bon.
+
+DE: 7. Links zu sozialen Netzwerken
+FR: 7. Liens vers les réseaux sociaux
+
+DE: Wir verlinken auf unsere Seiten bei Instagram und Facebook. Es handelt sich um einfache Links, es werden keine Daten übertragen, bevor Sie sie anklicken.
+FR: Nous renvoyons vers nos pages Instagram et Facebook. Il s’agit de simples liens ; aucune donnée n’est transmise avant que vous ne cliquiez dessus.
+
+DE: 8. Ihre Rechte
+FR: 8. Vos droits
+
+DE: Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
+FR: Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation du traitement, de portabilité des données et d’opposition, ainsi que du droit d’introduire une réclamation auprès d’une autorité de contrôle, par exemple le délégué à la protection des données et à la liberté d’information du Bade-Wurtemberg.
+
+DE: › Innere Medizin
+FR: › Médecine interne
+
+DE: Schwerpunkt · UMI Medizin
+FR: Spécialité · UMI Médecine
+
+DE: Innere Medizin in Stuttgart-Vaihingen
+FR: Médecine interne à Stuttgart-Vaihingen
+
+DE: Gründliche internistische Abklärung mit Labor, Ruhe-EKG und Ultraschall des Oberbauchs. Für die Klärung von Beschwerden und als ausführliche Vorsorge-Untersuchung.
+FR: Un bilan de médecine interne approfondi avec analyses de laboratoire, ECG de repos et échographie de l’abdomen supérieur. Pour clarifier des troubles et comme bilan de prévention complet.
+
+DE: Erstgespräch buchen
+FR: Prendre rendez-vous pour une première consultation
+
+DE: EKG-Kurve auf Papier
+FR: Tracé d’ECG sur papier
+
+DE: Für wen dieser Schwerpunkt da ist
+FR: Pour qui
+
+DE: Sie möchten Beschwerden internistisch abklären lassen
+FR: Vous souhaitez faire évaluer vos troubles par une médecin spécialiste en médecine interne
+
+DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
+FR: Vous souhaitez un bilan de prévention complet en tant que patient privé ou payant vous-même
+
+DE: Sie suchen eine zweite Meinung zu Befunden
+FR: Vous cherchez un deuxième avis sur des résultats
+
+DE: So gehen wir vor
+FR: Notre démarche
+
+DE: Erstgespräch und Untersuchung
+FR: Première consultation et examen
+
+DE: Anamnese, körperliche Untersuchung, Blutdruck, Puls und Sauerstoffsättigung.
+FR: Anamnèse, examen clinique, tension artérielle, pouls et saturation en oxygène.
+
+DE: Technische Untersuchungen
+FR: Examens techniques
+
+DE: Ruhe-EKG, Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren), Lungenfunktion nach Bedarf.
+FR: ECG de repos, échographie de l’abdomen supérieur (foie, vésicule biliaire, pancréas, reins), exploration fonctionnelle respiratoire si nécessaire.
+
+DE: Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung.
+FR: Dépistage des fonctions hépatique, rénale et thyroïdienne, élargi selon la question posée.
+
+DE: Befundgespräch
+FR: Consultation de résultats
+
+DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
+FR: Résultats, recommandations et, si nécessaire, plan de traitement.
+
+DE: Untersuchungszimmer mit Liege
+FR: Salle d’examen avec table d’examen
+
+DE: Passend dazu
+FR: À voir aussi
+
+DE: Energie-Kompass
+FR: =
+
+DE: Bei anhaltender Erschöpfung ohne klaren Befund.
+FR: En cas d’épuisement persistant sans résultat clair.
+
+DE: Zum Energie-Kompass →
+FR: Vers l’Energie-Kompass (en allemand) →
+
+DE: UMI Kompass: Start, Plus und Vital
+FR: UMI Kompass : Start, Plus et Vital
+
+DE: Drei Stufen, die aufeinander aufbauen: vom Gespräch mit Messung bis zum ausführlichen Laborprofil.
+FR: Trois niveaux progressifs : de la consultation avec mesure au profil de laboratoire complet.
+
+DE: Stufe 1
+FR: Niveau 1
+
+DE: Stufe 2
+FR: Niveau 2
+
+DE: Stufe 3
+FR: Niveau 3
+
+DE: UMI Kompass Start
+FR: =
+
+DE: UMI Kompass Plus
+FR: =
+
+DE: UMI Kompass Vital
+FR: =
+
+DE: ohne Labor
+FR: sans analyses de laboratoire
+
+DE: Gesundheitscheck mit Arztgespräch und VNS-Analyse.
+FR: Bilan de santé avec consultation médicale et analyse du système nerveux autonome (SNA).
+
+DE: rund 35 Laborwerte
+FR: environ 35 paramètres de laboratoire
+
+DE: rund 50 Laborwerte
+FR: environ 50 paramètres de laboratoire
+
+DE: Gesundheitscheck mit UMI Kernprofil.
+FR: Bilan de santé avec l’UMI Kernprofil (profil de base).
+
+DE: Gesundheitscheck mit UMI Vitalprofil.
+FR: Bilan de santé avec l’UMI Vitalprofil.
+
+DE: (darin enthalten Labor UMI Kernprofil ca. {€})
+FR: (dont laboratoire UMI Kernprofil env. {€})
+
+DE: (darin enthalten Labor UMI Vitalprofil ca. {€})
+FR: (dont laboratoire UMI Vitalprofil env. {€})
+
+DE: Start
+FR: =
+
+DE: Ärztliches Gespräch (ca. 60 Minuten)
+FR: Consultation médicale (env. 60 minutes)
+
+DE: Messung des vegetativen Nervensystems (VNS)
+FR: Mesure du système nerveux autonome (SNA)
+
+DE: Blutgasanalyse (BGA)
+FR: Gazométrie sanguine (BGA)
+
+DE: Befundbesprechung (ca. 30 Minuten)
+FR: Consultation de résultats (env. 30 minutes)
+
+DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
+FR: UMI Kernprofil : numération sanguine, valeurs rénales et hépatiques, minéraux, vitamine D, lipides sanguins, HbA1c, CRP ultrasensible, ferritine
+
+DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
+FR: UMI Vitalprofil en plus : Lp(a), vitamines B et acide folique, indice oméga-3, oligo-éléments, stress oxydatif, saturation de la transferrine
+
+DE: UMI Kernprofil
+FR: =
+
+DE: Großes Blutbild
+FR: Hémogramme complet avec formule leucocytaire
+
+DE: Nieren- und Leberwerte
+FR: Valeurs rénales et hépatiques
+
+DE: Natrium, Kalium, Calcium, Magnesium
+FR: Sodium, potassium, calcium, magnésium
+
+DE: Vitamin D
+FR: Vitamine D
+
+DE: Cholesterin, HDL, LDL, Triglyceride
+FR: Cholestérol, HDL, LDL, triglycérides
+
+DE: HbA1c (Langzeitzucker)
+FR: HbA1c (glycémie à long terme)
+
+DE: hs-CRP
+FR: CRP ultrasensible
+
+DE: Ferritin
+FR: Ferritine
+
+DE: UMI Vitalprofil, zusätzlich
+FR: UMI Vitalprofil, en plus
+
+DE: Lipoprotein(a)
+FR: =
+
+DE: Vitamine B1, B2, B6, B12 und Folsäure
+FR: Vitamines B1, B2, B6, B12 et acide folique
+
+DE: Omega-3-Index
+FR: Indice oméga-3
+
+DE: Selen, Zink, Kupfer, Mangan
+FR: Sélénium, zinc, cuivre, manganèse
+
+DE: Malondialdehyd (MDA) und oxidiertes LDL
+FR: Malondialdéhyde (MDA) et LDL oxydé
+
+DE: Transferrinsättigung
+FR: Saturation de la transferrine
+
+DE: Ersetzt das den Hausarzt?
+FR: Cela remplace-t-il mon médecin traitant ?
+
+DE: Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht.
+FR: Non. Nous travaillons volontiers avec votre médecin traitant et lui envoyons un compte rendu si vous le souhaitez.
+
+DE: Wird die Untersuchung erstattet?
+FR: L’examen est-il remboursé ?
+
+DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
+FR: En cas de motif médical, les assurances privées et la Beihilfe remboursent généralement selon leurs conditions. Les bilans purement préventifs ne sont souvent remboursés qu’en partie.
+
+DE: › Apherese
+FR: › Aphérèse
+
+DE: Apherese in Stuttgart · INUSpherese-Zentrum
+FR: Aphérèse à Stuttgart · Centre INUSpherese®
+
+DE: INUSpherese®-Zentrum Stuttgart
+FR: Centre INUSpherese® Stuttgart
+
+DE: Blutplasma filtern, Belastungsstoffe reduzieren
+FR: Filtrer le plasma sanguin, réduire les substances nocives
+
+DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
+FR: Lors de l’INUSpherese®, souvent appelée familièrement « lavage du sang », votre plasma sanguin passe à l’extérieur du corps par un filtre spécial très fin, puis vous est restitué. Le filtre retient les grosses protéines, les graisses et les substances qui y sont liées. Ce qui reste dans le filtre peut être analysé en laboratoire. Nous sommes le seul prestataire de l’INUSpherese® dans la région de Stuttgart.
+
+DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
+FR: Filtration de votre propre plasma, sans liquide de substitution
+
+DE: Ambulant, etwa 2 bis 3 Stunden
+FR: En ambulatoire, environ 2 à 3 heures
+
+DE: Wichtige Eiweiße und Elektrolyte bleiben erhalten
+FR: Les protéines et électrolytes importants sont conservés
+
+DE: Preise und Pakete ansehen ↓
+FR: Voir les prix et forfaits ↓
+
+DE: Erstgespräch vereinbaren
+FR: Prendre rendez-vous pour une première consultation
+
+DE: Info-Abend am 13. Januar
+FR: Soirée d’information le 13 janvier (en allemand)
+
+DE: Patientin entspannt während einer Apherese-Behandlung
+FR: Patiente se détendant pendant une aphérèse
+
+DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
+FR: Partenaire INUS certifié depuis 2023. Seul centre INUSpherese® de la région de Stuttgart, en étroite collaboration avec l’INUS Medical Center de Cham, où le procédé a été développé.
+
+DE: Behandlungsraum für die INUSpherese mit Liegesesseln
+FR: Salle de traitement INUSpherese® avec fauteuils inclinables
+
+DE: Teil 1
+FR: Partie 1
+
+DE: Teil 2
+FR: Partie 2
+
+DE: Teil 3
+FR: Partie 3
+
+DE: Was sich im Blut ansammeln kann
+FR: Ce qui peut s’accumuler dans le sang
+
+DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
+FR: Notre sang ne transporte pas seulement des nutriments et de l’oxygène. Au fil du temps, des substances peuvent aussi s’y accumuler, que nous absorbons par l’alimentation, l’eau, l’air et les produits du quotidien, ou que le corps produit lui-même. Un aperçu :
+
+DE: Entzündungsbotenstoffe
+FR: Messagers de l’inflammation
+
+DE: z. B. Interleukine, CRP
+FR: p. ex. interleukines, CRP
+
+DE: Woher:
+FR: Origine :
+
+DE: Der Körper bildet sie selbst, wenn das Immunsystem aktiv ist.
+FR: Le corps les produit lui-même lorsque le système immunitaire est actif.
+
+DE: Was man weiß:
+FR: Ce que l’on sait :
+
+DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
+FR: S’ils restent légèrement élevés pendant longtemps, les chercheurs parlent d’inflammation silencieuse. Elle est associée à un épuisement persistant et à des troubles articulaires et musculaires.
+
+DE: Autoantikörper
+FR: Auto-anticorps
+
+DE: fehlgeleitete Antikörper
+FR: anticorps mal dirigés
+
+DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
+FR: Le système immunitaire produit des anticorps dirigés contre les propres structures du corps.
+
+DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
+FR: Les auto-anticorps jouent un rôle dans les maladies auto-immunes. Certains sont associés à des troubles du système nerveux et de la circulation ainsi qu’à l’épuisement.
+
+DE: Umweltstoffe
+FR: Substances environnementales
+
+DE: PFAS, Mikroplastik, Schwermetalle
+FR: PFAS, microplastiques, métaux lourds
+
+DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
+FR: Issues des emballages, des poêles à revêtement, des vêtements, de l’eau, de l’air et de l’alimentation. Le corps n’en élimine beaucoup que très lentement.
+
+DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
+FR: Aujourd’hui, chacun en porte des traces dans le sang. Lesquelles comptent pour la santé, et à partir de quelle quantité, fait l’objet de recherches intensives.
+
+DE: Blutfette
+FR: Lipides sanguins
+
+DE: Fette im Blut
+FR: graisses dans le sang
+
+DE: Teils aus der Ernährung, teils erblich bedingt.
+FR: En partie d’origine alimentaire, en partie héréditaires.
+
+DE: Erhöhte Werte gelten als anerkannter Risikofaktor für Gefäßverengungen und Herz-Kreislauf-Erkrankungen.
+FR: Des taux élevés sont un facteur de risque reconnu de rétrécissement des vaisseaux et de maladies cardiovasculaires.
+
+DE: Fibrinogen
+FR: Fibrinogène
+
+DE: Gerinnungseiweiß
+FR: protéine de la coagulation
+
+DE: Ein körpereigenes Eiweiß, wichtig für die Blutgerinnung.
+FR: Une protéine produite par le corps, importante pour la coagulation du sang.
+
+DE: Hohe Werte machen das Blut zähflüssiger und werden mit Durchblutungsstörungen und einem höheren Herz-Kreislauf-Risiko in Verbindung gebracht.
+FR: Des taux élevés rendent le sang plus visqueux et sont associés à des troubles circulatoires et à un risque cardiovasculaire accru.
+
+DE: Ob und wie stark solche Stoffe bei Ihnen eine Rolle spielen, lässt sich nur im Einzelfall beurteilen. Ein Teil davon lässt sich im Blut messen.
+FR: Si et dans quelle mesure de telles substances jouent un rôle chez vous ne peut être évalué qu’au cas par cas. Certaines peuvent être mesurées dans le sang.
+
+DE: Was die INUSpherese® aus dem Plasma filtert
+FR: Ce que l’INUSpherese® filtre du plasma
+
+DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
+FR: De nombreuses substances du sang ne circulent pas librement, mais sont liées à de grosses protéines et à des graisses. C’est précisément là qu’intervient le filtre. Il laisse passer les petits composants comme l’eau, les sels et la plupart des nutriments, et retient les molécules plus grosses, et avec elles une grande partie de ce qui y est lié.
+
+DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
+FR: Contrairement à l’échange plasmatique, vous ne perdez pas de quantités notables d’électrolytes ni de protéines vitales.
+
+DE: Technisch: Das Blut wird zuerst in Blutzellen und Plasma getrennt. Nur das Plasma läuft durch den Sekundärfilter TKM58 mit seiner selektiven Membran und wird danach wieder mit den Blutzellen zusammengeführt.
+FR: Sur le plan technique : le sang est d’abord séparé en cellules sanguines et en plasma. Seul le plasma passe par le filtre secondaire TKM58 et sa membrane sélective, puis il est réuni aux cellules sanguines.
+
+DE: Prinzip des Filters: Kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe gehen durch den Filter, große Eiweiße und Fette und daran gebundene Stoffe bleiben zurück.
+FR: Fonctionnement du filtre : les petits composants comme l’eau, les sels et la plupart des nutriments traversent le filtre ; les grosses protéines et les graisses ainsi que les substances qui y sont liées sont retenues.
+
+DE: Plasma vor dem Filter
+FR: Plasma avant le filtre
+
+DE: Gereinigtes Plasma, zurück zu Ihnen
+FR: Plasma purifié, qui vous est restitué
+
+DE: große Eiweiße und Fette
+FR: grosses protéines et graisses
+
+DE: daran gebundene Stoffe
+FR: substances qui y sont liées
+
+DE: Wasser, Salze, die meisten Nährstoffe
+FR: eau, sels, la plupart des nutriments
+
+DE: In Studien gemessen
+FR: Mesuré dans des études
+
+DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
+FR: L’interleukine-6 et la CRP étaient nettement plus basses après le traitement.
+
+DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
+FR: Certains auto-anticorps étaient plus bas après le traitement.
+
+DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
+FR: Les PFAS dans le plasma étaient plus bas dans de premières petites études. Des traces de microplastiques ont été trouvées dans le filtrat.
+
+DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
+FR: Les lipides sanguins étaient nettement plus bas après le traitement.
+
+DE: Fibrinogen war nach der Behandlung deutlich niedriger.
+FR: Le fibrinogène était nettement plus bas après le traitement.
+
+DE: Was der Filter außerdem zurückhalten kann
+FR: Ce que le filtre peut encore retenir
+
+DE: Der Filter kann auch weitere Stoffe zurückhalten, wenn sie an große Eiweiße oder Fette gebunden sind:
+FR: Le filtre peut aussi retenir d’autres substances si elles sont liées à de grosses protéines ou à des graisses :
+
+DE: Chemikalien wie Pestizide und organische Lösemittel
+FR: Produits chimiques comme les pesticides et les solvants organiques
+
+DE: Schwermetalle und an Metalle gebundene Stoffe
+FR: Métaux lourds et substances liées aux métaux
+
+DE: Entzündungsbotenstoffe wie Zytokine
+FR: Messagers de l’inflammation comme les cytokines
+
+DE: Immunkomplexe, Autoantikörper und Allergene
+FR: Complexes immuns, auto-anticorps et allergènes
+
+DE: an Eiweiße oder Fette gebundene Stoffwechselprodukte
+FR: Produits du métabolisme liés aux protéines ou aux graisses
+
+DE: Dies bezieht sich auf einzelne Fallberichte und Messungen bzw. Angaben des Herstellers. Größere Langzeitstudien liegen derzeit noch nicht vor.
+FR: Il s’agit de rapports de cas isolés et de mesures ou d’informations du fabricant. Des études à long terme plus importantes ne sont pas encore disponibles.
+
+DE: Zur Studienlage:
+FR: Sur l’état des connaissances :
+
+DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
+FR: Des études montrent que ces valeurs sont nettement plus basses juste après le traitement. Si et comment cela agit sur les troubles individuels n’a pas encore été examiné dans de grandes études contrôlées.
+
+DE: Alle Studien mit Quellen und Grenzen
+FR: Toutes les études avec sources et limites (en allemand)
+
+DE: Eluat-Analyse
+FR: Analyse de l’éluat
+
+DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
+FR: Vos valeurs avant. Vos valeurs après. Et ce qui est resté dans le filtre entre les deux.
+
+DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
+FR: Ce que le filtre retient peut être analysé par un laboratoire. Vous voyez ainsi noir sur blanc ce qui a été filtré de votre plasma. Nous documentons les résultats afin de comparer l’évolution et de planifier les traitements suivants de manière ciblée.
+
+DE: Die Eluat-Analyse ist optional und kostet je nach Umfang der untersuchten Werte ca. {€} bis {€}.
+FR: L’analyse de l’éluat est facultative et coûte env. {€} à {€} selon les paramètres analysés.
+
+DE: Erkennen Sie sich wieder?
+FR: Cela vous parle ?
+
+DE: Die INUSpherese® ist keine Behandlung für jeden und ersetzt keine notwendige Therapie. Sie kann aber ergänzend in Frage kommen. Vielleicht trifft einer dieser Punkte auf Sie zu:
+FR: L’INUSpherese® n’est pas un traitement pour tout le monde et ne remplace aucune thérapie nécessaire. Elle peut toutefois être envisagée en complément. Peut-être l’un de ces points vous concerne-t-il :
+
+DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klarer Grund gefunden wurde?
+FR: Vos marqueurs d’inflammation sont régulièrement légèrement élevés sans qu’une cause claire ait été trouvée ?
+
+DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
+FR: Vous vous sentez épuisé(e) depuis longtemps et les examens habituels n’ont apporté aucune explication ?
+
+DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
+FR: Vous vivez avec une maladie auto-immune et cherchez un complément à votre traitement actuel ?
+
+DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösungsmitteln, Metallen oder PFAS?
+FR: Vous avez été exposé(e) professionnellement ou dans votre vie privée à des substances environnementales, par exemple des solvants, des métaux ou des PFAS ?
+
+DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
+FR: Vous réagissez plus sensiblement que d’autres aux parfums, aux produits chimiques ou aux vapeurs ?
+
+DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
+FR: Vous souffrez de troubles articulaires ou musculaires persistants qui pourraient être liés à une inflammation ?
+
+DE: Sie haben Missempfindungen wie Kribbeln oder Taubheit in Händen und Füßen, bei denen Antikörper oder Umweltstoffe eine Rolle spielen könnten?
+FR: Vous avez des sensations anormales comme des fourmillements ou un engourdissement des mains et des pieds, dans lesquelles des anticorps ou des substances environnementales pourraient jouer un rôle ?
+
+DE: Ob die INUSpherese® für Sie infrage kommt, klären wir im Erstgespräch.
+FR: Lors de la première consultation, nous examinons si l’INUSpherese® est envisageable pour vous.
+
+DE: Sie müssen das nicht selbst einschätzen.
+FR: Vous n’avez pas à en juger vous-même.
+
+DE: Im Erstgespräch sehen wir uns Ihre Vorgeschichte und Ihre Laborwerte an und sagen Ihnen offen, ob die INUSpherese® für Sie in Frage kommt oder ob etwas anderes besser passt.
+FR: Lors de la première consultation, nous examinons vos antécédents et vos résultats d’analyses et vous disons franchement si l’INUSpherese® est envisageable pour vous ou si autre chose serait plus adapté.
+
+DE: Andere Beschwerden? Sprechen Sie uns trotzdem an:
+FR: D’autres troubles ? N’hésitez pas à nous contacter :
+
+DE: So läuft es ab
+FR: Déroulement
+
+DE: Aufklärungsgespräch
+FR: Consultation d’information
+
+DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
+FR: Antécédents, troubles, objectifs et contre-indications éventuelles. La consultation médicale a lieu au moins 24 heures avant le premier traitement, par téléphone si vous venez de loin.
+
+DE: Labor vorher (optional)
+FR: Analyses préalables (facultatives)
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
+FR: Nous mesurons les valeurs pertinentes dans votre cas.
+
+DE: Zwei Behandlungen
+FR: Deux traitements
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
+FR: Vous êtes confortablement allongé(e), un accès est posé au pli de chaque coude. Environ 2 à 3 heures, notre équipe reste auprès de vous tout le temps. En général, deux traitements à deux ou trois jours d’intervalle.
+
+DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
+FR: Comparaison des valeurs avant et après, avec analyse de l’éluat si vous le souhaitez.
+
+DE: Was dazugehört
+FR: Ce qui est inclus
+
+DE: Ausführliche Anamnese vor dem ersten Termin
+FR: Anamnèse détaillée avant le premier rendez-vous
+
+DE: Körperliche Untersuchung und Arztgespräch vor jeder Behandlung
+FR: Examen clinique et consultation médicale avant chaque traitement
+
+DE: Überwachung von Kreislauf und Vitalwerten während der Behandlung
+FR: Surveillance de la circulation et des fonctions vitales pendant le traitement
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex, im Preis enthalten
+FR: Une perfusion d’accompagnement avec vitamine C, glutathion et complexe de vitamines B à chaque traitement, comprise dans le prix
+
+DE: Auf Wunsch Analyse des Eluats in einem externen Labor, ca. {€} bis {€} je nach Umfang
+FR: Sur demande, analyse de l’éluat dans un laboratoire externe, env. {€} à {€} selon l’étendue
+
+DE: Nachgespräch
+FR: Consultation de suivi
+
+DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
+FR: Deux traitements en 3 à 4 jours
+
+DE: Folgebehandlungen je
+FR: Traitements suivants, chacun
+
+DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
+FR: Coûts prévisionnels selon la GOÄ, devis sur demande
+
+DE: Als festes Paket:
+FR: En forfait fixe :
+
+DE: INUSpherese-Pakete
+FR: Forfaits INUSpherese®
+
+DE: Wann wir keine INUSpherese® machen
+FR: Quand nous ne pratiquons pas l’INUSpherese®
+
+DE: Vor jeder Behandlung prüft unsere Ärztin, ob etwas dagegen spricht. Zum Beispiel:
+FR: Avant chaque traitement, notre médecin vérifie que rien ne s’y oppose. Par exemple :
+
+DE: instabiler Kreislauf oder eine schwere akute Erkrankung
+FR: circulation instable ou maladie aiguë grave
+
+DE: eine aktive schwere Infektion
+FR: infection grave en cours
+
+DE: ausgeprägte Gerinnungsstörung oder erhöhte Blutungsneigung
+FR: trouble prononcé de la coagulation ou tendance accrue aux saignements
+
+DE: Unverträglichkeit gegenüber den gerinnungshemmenden Mitteln, die wir einsetzen
+FR: intolérance aux anticoagulants utilisés
+
+DE: schwierige Venenverhältnisse oder relevante Herz-Kreislauf-Erkrankungen
+FR: veines difficiles ou maladie cardiovasculaire importante
+
+DE: Bitte bringen Sie eine Liste Ihrer Medikamente mit. Manche, zum Beispiel ACE-Hemmer gegen Bluthochdruck, müssen wir vorher prüfen.
+FR: Merci d’apporter une liste de vos médicaments. Certains, par exemple les inhibiteurs de l’ECA contre l’hypertension, doivent être vérifiés au préalable.
+
+DE: INUSpherese, H.E.L.P. und andere Verfahren
+FR: INUSpherese®, H.E.L.P. et autres procédés
+
+DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
+FR: L’aphérèse est le terme générique désignant les procédés dans lesquels le sang est traité à l’extérieur du corps puis restitué. Ils se distinguent par ce qu’ils filtrent du sang. Nous déterminons lors d’une consultation lequel est envisageable pour vous.
+
+DE: Verfahren
+FR: Procédé
+
+DE: Kurz erklärt
+FR: En bref
+
+DE: Bei UMI
+FR: Chez UMI
+
+DE: INUSpherese®
+FR: =
+
+DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurück, wie z. B. PFAS und Schwermetalle
+FR: La double filtration du plasma retient les substances liées aux protéines et aux graisses, comme les PFAS et les métaux lourds
+
+DE: H.E.L.P.-Apherese
+FR: Aphérèse H.E.L.P.
+
+DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
+FR: Filtre les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots)
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
+FR: Usage hors AMM, uniquement après évaluation médicale ·
+
+DE: Mehr zur H.E.L.P.-Apherese
+FR: En savoir plus sur l’aphérèse H.E.L.P.
+
+DE: Lipidapherese
+FR: Aphérèse des lipides
+
+DE: Sammelbegriff für Verfahren, die vor allem Blutfette senken
+FR: Terme collectif pour les procédés qui abaissent principalement les lipides sanguins
+
+DE: Immunadsorption
+FR: Immunoadsorption
+
+DE: bindet gezielt Antikörper an eine Säule
+FR: fixe sélectivement les anticorps sur une colonne
+
+DE: Plasmaaustausch
+FR: Échange plasmatique
+
+DE: Plasma wird verworfen und durch eine Lösung ersetzt
+FR: le plasma est éliminé et remplacé par une solution
+
+DE: Dialyse
+FR: Dialyse
+
+DE: ersetzt die Nierenfunktion, filtert kleine, harnpflichtige Substanzen aus dem Blut
+FR: remplace la fonction rénale, filtre du sang les petites substances normalement éliminées par l’urine
+
+DE: Unser Team und Ihre Sicherheit
+FR: Notre équipe et votre sécurité
+
+DE: Ihre INUSpherese® betreut unsere Ärztin
+FR: Votre INUSpherese® est encadrée par notre médecin
+
+DE: , Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+FR: , médecin spécialiste en médecine interne, avec deux infirmières diplômées d’État.
+
+DE: leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart.
+FR: dirige notre centre INUSpherese® et possède plus de 25 ans d’expérience en dialyse, en dernier lieu comme responsable du service de dialyse du Klinikum Stuttgart.
+
+DE: ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.
+FR: est infirmière puéricultrice diplômée d’État et possède de longues années d’expérience en dialyse pédiatrique au CHU de Tübingen.
+
+DE: Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.
+FR: Ensemble, elles vous accompagnent de la consultation préalable à l’évaluation.
+
+DE: Kostenloser Info-Abend
+FR: Soirée d’information gratuite (en allemand)
+
+DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
+FR: Mercredi 13 janvier 2027, 17 h
+
+DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
+FR: Faites notre connaissance : nous expliquons le fonctionnement de l’INUSpherese®, ce qui est mesuré en laboratoire et à qui elle pourrait convenir. Environ 45 minutes d’exposé, puis 30 minutes pour vos questions. La soirée se déroule en allemand.
+
+DE: Zum Info-Abend anmelden
+FR: S’inscrire à la soirée d’information
+
+DE: Anmelden per Telefon
+FR: S’inscrire par téléphone
+
+DE: Programm
+FR: Programme
+
+DE: Vorstellung Praxis und Team
+FR: Présentation du cabinet et de l’équipe
+
+DE: Was ist Umweltmedizin?
+FR: Qu’est-ce que la médecine environnementale ?
+
+DE: So funktioniert die INUSpherese®
+FR: Comment fonctionne l’INUSpherese®
+
+DE: Was ergänzend möglich ist
+FR: Quelles autres possibilités existent
+
+DE: Pakete zur INUSpherese
+FR: Forfaits INUSpherese®
+
+DE: Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket.
+FR: Les forfaits sont progressifs. Chaque prix couvre l’ensemble du forfait.
+
+DE: INUSpherese ++
+FR: =
+
+DE: Alles aus INUSpherese +, plus eine zweite Runde nach sechs Wochen.
+FR: Tout ce que comprend INUSpherese +, plus une deuxième série après six semaines.
+
+DE: INUSpherese +
+FR: =
+
+DE: Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.
+FR: Tout ce que comprend INUSpherese, plus une séance d’hyperthermie corps entier.
+
+DE: INUSpherese
+FR: =
+
+DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
+FR: Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.
+
+DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
+FR: Consultation d’information préalable ({€}, comprise dans le prix du forfait)
+
+DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
+FR: 2 traitements INUSpherese® en 3 à 4 jours
+
+DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
+FR: 2 perfusions d’accompagnement avec vitamine C, glutathion et complexe de vitamines B, une par traitement (comprises dans le prix)
+
+DE: Dunkelfeldmikroskopie vorher und nachher
+FR: Microscopie à fond noir avant et après
+
+DE: Blutgasanalyse (BGA) vorher und nachher
+FR: Gazométrie sanguine (BGA) avant et après
+
+DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpreis enthalten)
+FR: Analyse de l’éluat facultative, env. {€} à {€} selon l’étendue (non comprise dans le prix du forfait)
+
+DE: 1 Sitzung Ganzkörperhyperthermie
+FR: 1 séance d’hyperthermie corps entier
+
+DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
+FR: 1 séance supplémentaire d’hyperthermie corps entier (2 au total)
+
+DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
+FR: Après 6 semaines : 1 séance supplémentaire d’INUSpherese®, 1 perfusion d’accompagnement et 1 séance d’hyperthermie corps entier
+
+DE: Ist das eine Dialyse?
+FR: Est-ce une dialyse ?
+
+DE: Nein. Die Dialyse ersetzt die Nierenfunktion und filtert kleine Stoffe aus Vollblut. Die INUSpherese® filtert gezielt große Moleküle aus dem Plasma.
+FR: Non. La dialyse remplace la fonction rénale et filtre les petites substances du sang total. L’INUSpherese® filtre de manière sélective les grosses molécules du plasma.
+
+DE: Ist die INUSpherese® eine Blutwäsche?
+FR: L’INUSpherese® est-elle un « lavage du sang » ?
+
+DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
+FR: On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration.
+
+DE: Bekomme ich fremdes Plasma?
+FR: Est-ce que je reçois le plasma de quelqu’un d’autre ?
+
+DE: Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig.
+FR: Non. Votre propre plasma est filtré et restitué ; aucun liquide de substitution n’est nécessaire.
+
+DE: Tut das weh und ist es gut verträglich?
+FR: Est-ce douloureux et bien toléré ?
+
+DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
+FR: Vous sentez surtout la piqûre au pli du coude ; le traitement lui-même est peu douloureux. Comme pour tout traitement sollicitant la circulation, des effets indésirables tels qu’un malaise ou des hématomes peuvent survenir. Nous vous en informons en détail au préalable.
+
+DE: Wie viele Behandlungen brauche ich?
+FR: De combien de traitements ai-je besoin ?
+
+DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+FR: Cela dépend de vos valeurs et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos valeurs et de l’évolution.
+
+DE: Was kostet die INUSpherese®?
+FR: Combien coûte l’INUSpherese® ?
+
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+FR: Coûts prévisionnels : consultation d’information {€}, deux traitements en 3 à 4 jours {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
+
+DE: Zahlt das meine Krankenkasse?
+FR: Mon assurance maladie prend-elle en charge les frais ?
+
+DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
+FR: En règle générale, non : dans notre cabinet, l’INUSpherese® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.
+
+DE: Kann ich auch nur eine Sitzung buchen?
+FR: Puis-je réserver une seule séance ?
+
+DE: Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten.
+FR: Oui, des séances individuelles sont possibles. Nous vous indiquons les coûts à l’avance. Les forfaits s’adressent à celles et ceux qui souhaitent un cadre fixe avec diagnostic.
+
+DE: Muss ich in Stuttgart übernachten?
+FR: Dois-je passer la nuit à Stuttgart ?
+
+DE: Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe.
+FR: Pas nécessairement. Si vous venez de loin, nous pouvons vous recommander des hébergements à proximité.
+
+DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
+FR: Nous décidons ensemble si l’INUSpherese® vous convient,
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
+FR: après une consultation médicale et au regard de vos valeurs.
+
+DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
+FR: après une consultation médicale et au regard de vos valeurs. Téléphone
+
+DE: › H.E.L.P.-Apherese
+FR: › Aphérèse H.E.L.P.
+
+DE: Apherese · UMI Medizin
+FR: Aphérèse · UMI Médecine
+
+DE: H.E.L.P.-Apherese in Stuttgart
+FR: Aphérèse H.E.L.P. à Stuttgart
+
+DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
+FR: Usage hors AMM, uniquement après évaluation médicale
+
+DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+FR: L’aphérèse H.E.L.P. est un procédé d’aphérèse établi depuis plus de 30 ans. Votre plasma sanguin est traité à l’extérieur du corps : les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots) sont précipités et filtrés. Vous recevez ensuite votre plasma en retour.
+
+DE: Nur nach ärztlicher Prüfung
+FR: Uniquement après évaluation médicale
+
+DE: Aufklärungsgespräch vereinbaren
+FR: Prendre rendez-vous pour une consultation d’information
+
+DE: Vergleich der Verfahren
+FR: Comparaison des procédés
+
+DE: Behandlungsraum für Apherese bei UMI Stuttgart
+FR: Salle de traitement pour l’aphérèse chez UMI Stuttgart
+
+DE: So funktioniert es
+FR: Fonctionnement
+
+DE: Ausfällen statt nur filtern
+FR: Précipiter, pas seulement filtrer
+
+DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
+FR: Le sang est d’abord séparé en cellules sanguines et en plasma. On ajoute au plasma de l’héparine et un tampon acide. Le pH change alors et certains composants comme les lipides sanguins et les protéines de la coagulation (par exemple le fibrinogène) précipitent. Un filtre les retient. Ces protéines peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).
+
+DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
+FR: Le plasma est ensuite neutralisé, réuni à vos cellules sanguines et restitué par la veine de l’autre bras.
+
+DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
+FR: Le circuit de l’aphérèse H.E.L.P. : le sang est prélevé, le plasma et les cellules sanguines sont séparés, le plasma est purifié dans le filtre puis restitué avec les cellules sanguines.
+
+DE: H.E.L.P.
+FR: =
+
+DE: Was ausgefällt wird
+FR: Ce qui est précipité
+
+DE: Welche Bestandteile das Verfahren erfasst
+FR: Les composants visés par le procédé
+
+DE: CRP
+FR: =
+
+DE: ein Entzündungswert
+FR: un marqueur d’inflammation
+
+DE: ein Gerinnungseiweiß
+FR: une protéine de la coagulation
+
+DE: Microclots
+FR: Micro-caillots
+
+DE: kleinste Gerinnsel im Blut
+FR: minuscules caillots dans le sang
+
+DE: Inflammatorische Mediatoren
+FR: Médiateurs de l’inflammation
+
+DE: Botenstoffe, die an Entzündungen beteiligt sind
+FR: messagers impliqués dans l’inflammation
+
+DE: bestimmte Fette im Blut
+FR: certaines graisses du sang
+
+DE: Nur als Off-Label-Anwendung:
+FR: Uniquement en usage hors AMM :
+
+DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
+FR: Nous utilisons l’aphérèse H.E.L.P. exclusivement au cas par cas en dehors de son indication autorisée. Si elle est envisageable pour vous et quels en sont les risques, nous en discutons en détail lors d’une consultation médicale.
+
+DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
+FR: Antécédents, résultats d’analyses, contre-indications. Nous vérifions si l’aphérèse H.E.L.P. est envisageable pour vous et vous informons en détail.
+
+DE: Labor vorher
+FR: Analyses préalables
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.
+FR: Lipides sanguins, fibrinogène, marqueurs d’inflammation et coagulation.
+
+DE: Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.
+FR: En position allongée, environ 2 à 3 heures, sous surveillance constante de notre équipe.
+
+DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.
+FR: Comparaison des valeurs avant et après, et la question de savoir si d’autres traitements sont pertinents.
+
+DE: Die H.E.L.P.-Apherese ist
+FR: L’aphérèse H.E.L.P. sera disponible
+
+DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
+FR: . Coûts prévisionnels selon la GOÄ :
+
+DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
+FR: Deux séances en quelques jours, consultation d’information comprise
+
+DE: Jede weitere Sitzung
+FR: Chaque séance supplémentaire
+
+DE: Kostenvoranschlag auf Wunsch.
+FR: Devis sur demande.
+
+DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+FR: Le remboursement par votre assurance maladie privée ou la Beihilfe dépend de votre contrat et du motif. Les assureurs ne remboursent généralement pas un usage hors AMM.
+
+DE: Paket zur H.E.L.P.-Apherese
+FR: Forfait aphérèse H.E.L.P.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
+FR: Aphérèse H.E.L.P. avec diagnostic d’accompagnement, disponible à partir de début 2027.
+
+DE: Beratungsgespräch
+FR: Consultation de conseil
+
+DE: 3 Sitzungen H.E.L.P.-Apherese
+FR: 3 séances d’aphérèse H.E.L.P.
+
+DE: Was ist der Unterschied zur INUSpherese®?
+FR: Quelle est la différence avec l’INUSpherese® ?
+
+DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
+FR: Les deux procédés traitent le plasma sanguin à l’extérieur du corps. L’INUSpherese® filtre selon la taille des molécules. Dans l’aphérèse H.E.L.P., certains composants sont précipités avec de l’héparine et un tampon acide, puis filtrés. Elle filtre principalement les lipides sanguins et les protéines de la coagulation comme le fibrinogène, qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots).
+
+DE: Was bedeutet „außerhalb der Zulassung“?
+FR: Que signifie « en dehors de l’indication autorisée » (hors AMM) ?
+
+DE: Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.
+FR: Un procédé est utilisé dans un but pour lequel il n’est pas expressément autorisé. C’est permis en médecine, mais cela exige une évaluation médicale soigneuse du cas individuel et une information détaillée du patient. Nous en parlons ouvertement avec vous.
+
+DE: Wie lange dauert eine Behandlung?
+FR: Combien de temps dure un traitement ?
+
+DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
+FR: Environ deux à trois heures. Vous êtes confortablement allongé(e) et notre équipe surveille en permanence votre circulation et vos valeurs.
+
+DE: Ist die Behandlung gut verträglich?
+FR: Le traitement est-il bien toléré ?
+
+DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
+FR: Comme pour tout traitement sollicitant la circulation, des effets indésirables peuvent survenir, par exemple un malaise ou des hématomes. Comme on utilise de l’héparine, nous contrôlons aussi votre coagulation au préalable. Nous vous informons en détail sur tous les risques à l’avance.
+
+DE: Was kostet die H.E.L.P.-Apherese?
+FR: Combien coûte l’aphérèse H.E.L.P. ?
+
+DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+FR: Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : consultation d’information env. {€}, deux séances en quelques jours consultation d’information comprise env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
+
+DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
+FR: Nous décidons ensemble si l’aphérèse H.E.L.P. vous convient,
+
+DE: › UMI Longevity
+FR: › UMI Longevity
+
+DE: Wissen, wo du stehst.
+FR: Savoir où vous en êtes.
+
+DE: Gezielt etwas tun.
+FR: Agir de manière ciblée.
+
+DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
+FR: Pour les personnes en bonne santé qui veulent comprendre l’état de leur santé et persévérer. Avec un suivi médical, des mesures plutôt que des promesses, et un plan adapté à votre quotidien.
+
+DE: Longevity-Gespräch buchen
+FR: Prendre rendez-vous pour une consultation longévité
+
+DE: Alle Preise
+FR: Tous les prix (en allemand)
+
+DE: Frau steht mit ausgebreiteten Armen in der Natur
+FR: Femme debout dans la nature, les bras ouverts
+
+DE: Longevity-Gespräch
+FR: Consultation longévité
+
+DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
+FR: avec notre médecin : vos objectifs, votre histoire, ce que vous faites déjà.
+
+DE: Labor und Messungen, die über den Routine-Check hinausgehen.
+FR: Analyses et mesures qui vont au-delà d’un bilan de routine.
+
+DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
+FR: Nous expliquons les valeurs et établissons un plan adapté à votre quotidien.
+
+DE: Nach einigen Monaten wird nachgemessen.
+FR: Au bout de quelques mois, nous mesurons à nouveau.
+
+DE: Besprechungsecke mit Orchidee
+FR: Coin de consultation avec une orchidée
+
+DE: Wissen, wo du stehst
+FR: Savoir où vous en êtes
+
+DE: Supplements?
+FR: Des compléments alimentaires ?
+
+DE: Nährstoff-Kompass
+FR: =
+
+DE: Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.
+FR: Ce qui vous manque, ce que vous prenez déjà et ce qui est utile. Avec un plan écrit.
+
+DE: (darin enthalten Labor UMI Fokus Mikronährstoffe ca. {€})
+FR: (dont laboratoire UMI Fokus Mikronährstoffe env. {€})
+
+DE: Immer müde?
+FR: Toujours fatigué(e) ?
+
+DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
+FR: Si vous vous sentez constamment épuisé(e), notre équipe médicale y regarde de plus près.
+
+DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
+FR: (dont laboratoire UMI Fokus Energie env. {€})
+
+DE: Start hier
+FR: Commencer ici
+
+DE: Longevity Kompass
+FR: =
+
+DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
+FR: Consultation longévité, analyses avec l’UMI Zellprofil (environ 45 valeurs : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.
+
+DE: (darin enthalten Labor UMI Zellprofil ca. {€})
+FR: (dont laboratoire UMI Zellprofil env. {€})
+
+DE: Mehr messen
+FR: Mesurer davantage
+
+DE: Longevity Kompass Plus
+FR: =
+
+DE: Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.
+FR: Le bilan avec l’UMI Zellprofil Plus : les métaux lourds en plus.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus ca. {€})
+FR: (dont laboratoire UMI Zellprofil Plus env. {€})
+
+DE: Auftanken
+FR: Recharger
+
+DE: Infusionen und Regeneration
+FR: Perfusions et régénération
+
+DE: Menü
+FR: Menu
+
+DE: 17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.
+FR: 17 perfusions aux compositions claires, de Winter et Night Out à NAD+. Sans formulaire préalable, avec une courte consultation médicale.
+
+DE: Infusion
+FR: Perfusion
+
+DE: NAD+-Infusion und NAD+-Kur
+FR: Perfusion de NAD+ et cure de NAD+
+
+DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
+FR: NAD+ 250 mg, à l’unité ou en cure de 5 ou 10 perfusions, avec une consultation médicale avant la première perfusion.
+
+DE: Kur
+FR: Cure
+
+DE: Regenerationskuren
+FR: Cures de régénération
+
+DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
+FR: Hyperthermie corps entier, oxyvénation ou laser coloré : des rendez-vous fixes que vous réservez à votre récupération.
+
+DE: Check-up · Messen
+FR: Bilan · Mesurer
+
+DE: Longevity Kompass: messen, wo du stehst
+FR: Longevity Kompass : mesurer où vous en êtes
+
+DE: Zwei Stufen zum Messen: Wo stehst du, was braucht dein Körper? Mit Laborprofil, Ultraschall und ausführlicher Befundbesprechung.
+FR: Deux niveaux de mesure : où en êtes-vous, et de quoi votre corps a-t-il besoin ? Avec profil de laboratoire, échographie et consultation de résultats détaillée.
+
+DE: rund 45 Laborwerte
+FR: environ 45 paramètres de laboratoire
+
+DE: Longevity-Check mit UMI Zellprofil.
+FR: Bilan longévité avec l’UMI Zellprofil.
+
+DE: rund 45 Laborwerte + Schwermetalle
+FR: environ 45 paramètres de laboratoire + métaux lourds
+
+DE: Longevity-Check mit UMI Zellprofil Plus.
+FR: Bilan longévité avec l’UMI Zellprofil Plus.
+
+DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
+FR: Échographie de l’abdomen supérieur (foie, vésicule biliaire, pancréas, reins)
+
+DE: UMI Zellprofil: Kernprofil plus Zellenergie, Zellschutz, stille Entzündung, HOMA-Index
+FR: UMI Zellprofil : profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse, indice HOMA
+
+DE: Schwermetalle (UMI Zellprofil Plus)
+FR: Métaux lourds (UMI Zellprofil Plus)
+
+DE: Beim Longevity Kompass Plus auf Wunsch Kontrolle nach 6 Monaten, gegen Aufpreis.
+FR: Avec le Longevity Kompass Plus, un contrôle après 6 mois est possible sur demande, moyennant supplément.
+
+DE: UMI Zellprofil
+FR: =
+
+DE: alle Werte aus dem UMI Kernprofil
+FR: toutes les valeurs de l’UMI Kernprofil
+
+DE: HOMA-Index (Insulinresistenz)
+FR: Indice HOMA (résistance à l’insuline)
+
+DE: Mitochondrienfunktion
+FR: Fonction mitochondriale
+
+DE: Coenzym Q10
+FR: Coenzyme Q10
+
+DE: Glutathion (oxidiert und reduziert)
+FR: Glutathion (oxydé et réduit)
+
+DE: Interleukin-6
+FR: Interleukine-6
+
+DE: Nitrotyrosin
+FR: Nitrotyrosine
+
+DE: Lipidperoxidation und oxidiertes LDL
+FR: Peroxydation lipidique et LDL oxydé
+
+DE: UMI Zellprofil Plus, zusätzlich
+FR: UMI Zellprofil Plus, en plus
+
+DE: Schwermetalle
+FR: Métaux lourds
+
+DE: Behandlungspakete · Messen und behandeln
+FR: Forfaits de traitement · Mesurer et traiter
+
+DE: Longevity Behandlungspakete
+FR: Forfaits de traitement longévité
+
+DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
+FR: Les deux forfaits commencent par le Longevity Kompass Plus et associent la mesure à des traitements ciblés. Chaque prix couvre l’ensemble du forfait.
+
+DE: Behandlungspaket
+FR: Forfait de traitement
+
+DE: Longevity Aufbruch
+FR: =
+
+DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
+FR: Diagnostic approfondi plus une perfusion et deux séances d’hyperthermie.
+
+DE: Jahresbegleitung
+FR: Accompagnement sur l’année
+
+DE: Longevity 365
+FR: =
+
+DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
+FR: Une année d’accompagnement médical avec diagnostic approfondi et diverses thérapies.
+
+DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
+FR: (dont laboratoire UMI Zellprofil Plus 2× env. {€})
+
+DE: Longevity Kompass Plus (Gespräch, VNS-Analyse, Ultraschall,
+FR: Longevity Kompass Plus (consultation, analyse du SNA, échographie,
+
+DE: UMI Zellprofil Plus
+FR: =
+
+DE: mit Schwermetallen, Befundbesprechung)
+FR: avec métaux lourds, consultation de résultats)
+
+DE: Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)
+FR: Perfusion Mito Plus (formule mitochondries avec spermidine)
+
+DE: INUSpherese mit Begleitinfusion (Vitamin C, Glutathion, B-Komplex)
+FR: INUSpherese® avec perfusion d’accompagnement (vitamine C, glutathion, complexe B)
+
+DE: Beratung
+FR: Conseil
+
+DE: Pflanzenwissen
+FR: Savoir des plantes
+
+DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
+FR: Comprendre les plantes médicinales et les utiliser en toute sécurité, avec notre Phytopraktikerin (conseillère en phytothérapie). Aussi pendant la ménopause.
+
+DE: › Longevity Kompass
+FR: › Longevity Kompass
+
+DE: Paket · UMI Longevity
+FR: Forfait · UMI Longevity
+
+DE: Longevity Kompass: dein Longevity-Check in Stuttgart
+FR: Longevity Kompass : votre bilan longévité à Stuttgart
+
+DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
+FR: Savoir où vous en êtes. Le Longevity Kompass mesure ce qui compte pour bien vieillir : inflammation, glycémie, lipides sanguins, micronutriments et votre système nerveux. Vous recevez ensuite un plan personnel.
+
+DE: Entspannte Frau auf dem Sofa
+FR: Femme détendue sur un canapé
+
+DE: Diese Laborwerte gehören zum Longevity Kompass (UMI Zellprofil)
+FR: Ces paramètres de laboratoire font partie du Longevity Kompass (UMI Zellprofil)
+
+DE: Alle UMI Laborprofile
+FR: Tous les profils de laboratoire UMI (en allemand)
+
+DE: Longevity Kompass Plus (UMI Zellprofil Plus)
+FR: =
+
+DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Aufpreis. Preis ca. {€} (darin enthalten Labor UMI Zellprofil Plus ca. {€}).
+FR: Métaux lourds en plus, contrôle après 6 mois sur demande moyennant supplément. Prix env. {€} (dont laboratoire UMI Zellprofil Plus env. {€}).
+
+DE: Die Wechseljahre mit Pflanzenwissen begleiten.
+FR: Accompagner la ménopause avec le savoir des plantes.
+
+DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
+FR: Bouffées de chaleur, nuits agitées, humeur changeante : beaucoup de femmes veulent savoir ce qu’elles peuvent faire elles-mêmes pendant cette période. Evelyn Gentsch a étudié en profondeur les plantes de la ménopause au cours de sa formation de Phytopraktikerin (conseillère en phytothérapie). Elle explique quelles plantes sont traditionnellement utilisées, ce que l’on en sait et à quoi faire attention en matière de qualité et d’interactions.
+
+DE: Zur Beratung Pflanzenwissen
+FR: Vers la consultation « savoir des plantes » (en allemand)
+
+DE: Sprechzimmer der Praxis UMI Stuttgart
+FR: Cabinet de consultation chez UMI Stuttgart
+
+DE: Was enthalten ist
+FR: Ce qui est inclus
+
+DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
+FR: Consultation longévité avec la médecin (env. 45 minutes)
+
+DE: Laborprofil
+FR: Profil de laboratoire
+
+DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
+FR: : environ 45 valeurs, profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse et indice HOMA
+
+DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
+FR: Valeurs rénales : créatinine, urée, cystatine C, acide urique
+
+DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
+FR: Valeurs hépatiques : GGT, ASAT (GOT), ALAT (GPT), bilirubine, PAL, CHE
+
+DE: Vitamin D (25-OH)
+FR: Vitamine D (25-OH)
+
+DE: hs-CRP (stille Entzündung)
+FR: CRP ultrasensible (inflammation silencieuse)
+
+DE: Ferritin (Eisenspeicher)
+FR: Ferritine (réserves en fer)
+
+DE: Alle UMI Laborprofile →
+FR: Tous les profils de laboratoire UMI (en allemand) →
+
+DE: Nervensystem-Messung (VNS)
+FR: Mesure du système nerveux (SNA)
+
+DE: Auswertung mit persönlichem Plan
+FR: Évaluation avec un plan personnel
+
+DE: Ziele, Vorgeschichte, Lebensstil.
+FR: Objectifs, antécédents, mode de vie.
+
+DE: Blutabnahme und VNS-Messung
+FR: Prise de sang et mesure du SNA
+
+DE: am selben Termin, nüchtern.
+FR: lors du même rendez-vous, à jeun.
+
+DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+FR: environ deux à trois semaines plus tard au cabinet. Si vous habitez en dehors du Bade-Wurtemberg, elle est aussi possible par téléphone ou en vidéo.
+
+DE: nach 3 oder 6 Monaten, wenn du magst.
+FR: après 3 ou 6 mois, si vous le souhaitez.
+
+DE: Passt zu dir, wenn …
+FR: Fait pour vous si …
+
+DE: Passt zu Ihnen, wenn …
+FR: Fait pour vous si …
+
+DE: du gesund bist und wissen willst, wo du stehst
+FR: vous êtes en bonne santé et voulez savoir où vous en êtes
+
+DE: du gezielt etwas tun willst statt zu raten
+FR: vous voulez agir de manière ciblée plutôt que deviner
+
+DE: du Wert auf eine ärztliche Einordnung legst
+FR: vous attachez de l’importance à une évaluation médicale
+
+DE: Eher nicht, wenn …
+FR: Moins adapté si …
+
+DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
+FR: vous avez des troubles aigus ; l’Energie-Kompass ou une première consultation chez UMI Médecine conviennent alors mieux
+
+DE: du nur einzelne Werte ohne Gespräch willst
+FR: vous voulez seulement des valeurs isolées sans consultation
+
+DE: Muss ich nüchtern kommen?
+FR: Dois-je venir à jeun ?
+
+DE: Ja, bitte komm zur Blutabnahme nüchtern. Wasser ist erlaubt.
+FR: Oui, venez à jeun pour la prise de sang. L’eau est autorisée.
+
+DE: Zahlt die Krankenversicherung?
+FR: L’assurance maladie paie-t-elle ?
+
+DE: Vorsorge ohne Beschwerden wird in der Regel nicht erstattet. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+FR: Les bilans de prévention sans troubles ne sont généralement pas remboursés. Nous vous indiquons volontiers les coûts à l’avance, également sous forme de devis si vous le souhaitez.
+
+DE: Was passiert nach dem Check?
+FR: Que se passe-t-il après le bilan ?
+
+DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
+FR: Vous recevez un plan. Selon les résultats, il peut s’agir d’alimentation, d’activité physique, de micronutriments, d’une perfusion ou simplement d’un point d’étape au bout de six mois.
+
+DE: Nach dem Check: gezielt auftanken.
+FR: Après le bilan : recharger de manière ciblée.
+
+DE: Zur NAD+-Kur
+FR: Vers la cure de NAD+ (en allemand)

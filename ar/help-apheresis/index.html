@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فصادة H.E.L.P.‎ في شتوتغارت · UMI الطب</title>
+<meta name="description" content="فصادة H.E.L.P. في UMI Stuttgart: استخدام خارج دواعي الاستعمال المعتمدة فقط بعد تقييم طبي. طريقة العمل وسير العلاج والتكاليف المتوقعة.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/help-apheresis/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/help-apheresis/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/help-apheresis/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/help-apheresis/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/help-apheresis/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/help-apheresis/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/help-apheresis/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="فصادة H.E.L.P. في شتوتغارت · UMI الطب">
+<meta property="og:description" content="فصادة H.E.L.P. في UMI Stuttgart: استخدام خارج دواعي الاستعمال المعتمدة فقط بعد تقييم طبي. طريقة العمل وسير العلاج والتكاليف المتوقعة.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ما الفرق عن INUSpherese®؟", "acceptedAnswer": {"@type": "Answer", "text": "يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpherese® بحسب حجم الجزيئات. أما في فصادة H.E.L.P. فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة)."}}, {"@type": "Question", "name": "ماذا يعني «خارج دواعي الاستعمال المعتمدة» (off-label)؟", "acceptedAnswer": {"@type": "Answer", "text": "يُستخدم إجراء لغرض لم يُعتمد له صراحةً. وهذا مسموح به في الطب، لكنه يتطلب تقييمًا طبيًا دقيقًا للحالة الفردية وتوعية مفصّلة للمريض. نتحدث معكم عن ذلك بصراحة."}}, {"@type": "Question", "name": "كم يستغرق العلاج؟", "acceptedAnswer": {"@type": "Answer", "text": "نحو ساعتين إلى ثلاث ساعات. تستلقون براحة، ويراقب فريقنا دورتكم الدموية وقيمكم طوال الوقت."}}, {"@type": "Question", "name": "هل يُتحمّل العلاج جيدًا؟", "acceptedAnswer": {"@type": "Answer", "text": "كما في أي علاج يؤثر في الدورة الدموية، قد تحدث آثار جانبية، مثل الشعور بالدوار أو الكدمات. وبما أنه يُستخدم الهيبارين، نتحقق أيضًا من تخثّر دمكم مسبقًا. نُطلعكم بالتفصيل على جميع المخاطر مسبقًا."}}, {"@type": "Question", "name": "كم تكلّف فصادة H.E.L.P.؟", "acceptedAnswer": {"@type": "Answer", "text": "سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: استشارة التوعية نحو 185 €، وجلستان خلال أيام قليلة تشمل استشارة التوعية نحو 4.285 €، وكل جلسة إضافية نحو 2.050 €. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة."}}]}</script>
+</head>
+<body class="med" data-seite="ar/help-apheresis">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../medizin/help-apherese/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/help-apheresis/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/help-apheresis/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/help-apheresis/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/help-apheresis/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/help-apheresis/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpherese®‎</a><a href="./" aria-current="page">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="../vouchers/" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › <a href="../../medizin/">UMI الطب</a> › فصادة H.E.L.P.‎</nav><span class="eyebrow">الفصادة · UMI الطب</span>
+<h1>فصادة H.E.L.P.‎ في شتوتغارت<span class="h1-sub">استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي</span></h1>
+<p class="lead">فصادة H.E.L.P.‎ إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.</p><ul class="pills"><li>ترشيح البلازما الخاصة بكم، دون سائل تعويضي</li><li>علاج خارجي، نحو 2 إلى 3 ساعات</li><li>فقط بعد تقييم طبي</li><li>متاح ابتداءً من مطلع 2027</li></ul>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة توعية</a><a href="../inuspherese/#verfahren" class="btn ghost">مقارنة الإجراءات</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-apherese-raum-help.jpg" alt="غرفة علاج الفصادة في UMI Stuttgart" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+
+<section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
+<div><span class="eyebrow">كيف تعمل</span><h2>الترسيب، لا الترشيح فقط</h2>
+<p>يُفصل الدم أولًا إلى خلايا دم وبلازما. ويُضاف إلى البلازما الهيبارين ومحلول منظِّم حمضي. فيتغيّر الرقم الهيدروجيني، وتترسّب بعض المكوّنات مثل دهون الدم وبروتينات التخثّر (مثل الفيبرينوجين). ويحتجزها مرشّح. قد تشارك هذه البروتينات في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).</p>
+<p>ثم تُعادَل البلازما من جديد، وتُجمع مع خلايا دمكم، وتُعاد عبر وريد الذراع الأخرى.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="دورة فصادة H.E.L.P.: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pfh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pfh)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pfh)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pfh)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pfh)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">أنتم</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">مستلقون براحة</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">الفصل</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">البلازما وخلايا الدم</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">المرشّح</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">H.E.L.P.‎</text>
+
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">الدم</text><text x="375" y="62">البلازما</text>
+<text x="300" y="215">خلايا الدم</text><text x="330" y="334">البلازما المنقّاة</text><text x="30" y="384">العودة إلى الجسم</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">رسم مبسّط</text></svg></div></div></div></section>
+
+<section id="werte"><div class="wrap">
+<span class="eyebrow">ما الذي يُرسَّب</span><h2>المكوّنات التي يستهدفها الإجراء</h2>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>CRP</h3><p class="sub">مؤشر للالتهاب</p></div><div class="stoff filter"><span class="nr">2</span><h3>الفيبرينوجين</h3><p class="sub">بروتين تخثّر</p></div><div class="stoff filter"><span class="nr">3</span><h3>الجلطات الدقيقة</h3><p class="sub">جلطات صغيرة جدًا في الدم</p></div><div class="stoff filter"><span class="nr">4</span><h3>وسائط الالتهاب</h3><p class="sub">نواقل تشارك في الالتهاب</p></div><div class="stoff filter"><span class="nr">5</span><h3>دهون الدم</h3><p class="sub">دهون معيّنة في الدم</p></div></div>
+<div class="note" style="font-size:17px;margin-top:28px"><b>فقط كاستخدام خارج دواعي الاستعمال المعتمدة:</b> نستخدم فصادة H.E.L.P.‎ حصريًا في حالات فردية خارج دواعي استعمالها المعتمدة. ونناقش بالتفصيل في استشارة طبية ما إذا كانت خيارًا لكم وما هي مخاطرها.</div>
+</div></section>
+
+<section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
+<div><h2>سير العلاج</h2><ol class="steps"><li><b>استشارة التوعية</b> التاريخ المرضي ونتائج التحاليل وموانع الاستعمال. نتحقق مما إذا كانت فصادة H.E.L.P.‎ خيارًا لكم ونُطلعكم بالتفصيل.</li><li><b>تحاليل مخبرية مسبقة</b> دهون الدم والفيبرينوجين ومؤشرات الالتهاب والتخثّر.</li><li><b>العلاج</b> في وضعية الاستلقاء، نحو 2 إلى 3 ساعات، تحت مراقبة مستمرة من فريقنا.</li><li><b>التقييم</b> مقارنة القيم قبل العلاج وبعده، والنظر فيما إذا كانت علاجات إضافية مفيدة.</li></ol></div>
+<div class="box"><h3>التكاليف</h3><p>ستكون فصادة H.E.L.P.‎ متاحة <b>ابتداءً من مطلع 2027</b> . التكاليف المتوقعة وفق GOÄ:</p>
+<table class="price-table" style="margin:0 0 8px"><tr><td>استشارة التوعية</td><td>نحو 185 €</td></tr><tr><td>جلستان خلال أيام قليلة، تشمل استشارة التوعية</td><td>نحو 4.285 €</td></tr><tr><td>كل جلسة إضافية</td><td>نحو 2.050 €</td></tr></table>
+<p class="small muted">تقدير التكاليف عند الطلب.</p>
+<p>يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف على عقدكم وعلى السبب. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.</p>
+<p style="margin:0"><a href="../../kosten/">المزيد عن التكاليف والتعويض (بالألمانية)</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle، المديرة الطبية، طبيبة الطب الباطني" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>المديرة الطبية، طبيبة الطب الباطني</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic، رئيسة مركز INUSpherese®، ممرضة أمراض الكلى" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>رئيسة مركز INUSpherese®‎، ممرضة أمراض الكلى</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../ueber-uns/">تعرّفوا على الفريق كاملًا (بالألمانية)</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">الباقات</span><h2>باقة فصادة H.E.L.P.‎</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>فصادة H.E.L.P.‎</h3><p>فصادة H.E.L.P.‎ مع تشخيص مرافق، متاحة ابتداءً من مطلع 2027.</p><ul class="checklist"><li>استشارة</li><li>3 جلسات فصادة H.E.L.P.‎</li><li>الفحص المجهري بالحقل المظلم قبل العلاج وبعده<sup class="stern">*</sup></li><li>تحليل غازات الدم (BGA) قبل العلاج وبعده<sup class="stern">*</sup></li></ul><p class="price">نحو 6.335 €</p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> متاح ابتداءً من مطلع 2027</p><div class="hint" style="margin-top:20px"><p><b>باقاتنا مجرد اقتراحات.</b> تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.</p></div><p class="small muted" style="margin-top:16px">جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>ما الفرق عن INUSpherese®‎؟</summary><div>يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpherese®‎ بحسب حجم الجزيئات. أما في فصادة H.E.L.P.‎ فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).</div></details><details><summary>ماذا يعني «خارج دواعي الاستعمال المعتمدة» (off-label)؟</summary><div>يُستخدم إجراء لغرض لم يُعتمد له صراحةً. وهذا مسموح به في الطب، لكنه يتطلب تقييمًا طبيًا دقيقًا للحالة الفردية وتوعية مفصّلة للمريض. نتحدث معكم عن ذلك بصراحة.</div></details><details><summary>كم يستغرق العلاج؟</summary><div>نحو ساعتين إلى ثلاث ساعات. تستلقون براحة، ويراقب فريقنا دورتكم الدموية وقيمكم طوال الوقت.</div></details><details><summary>هل يُتحمّل العلاج جيدًا؟</summary><div>كما في أي علاج يؤثر في الدورة الدموية، قد تحدث آثار جانبية، مثل الشعور بالدوار أو الكدمات. وبما أنه يُستخدم الهيبارين، نتحقق أيضًا من تخثّر دمكم مسبقًا. نُطلعكم بالتفصيل على جميع المخاطر مسبقًا.</div></details><details><summary>كم تكلّف فصادة H.E.L.P.‎؟</summary><div>سنقدّم فصادة H.E.L.P.‎ ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: استشارة التوعية نحو 185 €، وجلستان خلال أيام قليلة تشمل استشارة التوعية نحو 4.285 €، وكل جلسة إضافية نحو 2.050 €. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>نقرّر معًا ما إذا كانت فصادة H.E.L.P.‎ مناسبة لكم،</b> بعد استشارة طبية ومع مراعاة قيمكم. الهاتف <a href="tel:+4971140795002">0711 40 79 50 02</a></p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة توعية</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®‎</a></li><li><a href="./">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../gutscheinbedingungen/">شروط القسائم (بالألمانية)</a> · <a href="../../widerruf/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

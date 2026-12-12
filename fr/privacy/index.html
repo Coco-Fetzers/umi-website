@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · UMI Stuttgart</title>
+<meta name="description" content="Politique de confidentialité d’UMI Stuttgart GmbH (traduction française).">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/privacy/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/datenschutzerklaerung-umi-stuttgart-gmbh/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/privacy/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/privacy/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/privacy/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/privacy/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/privacy/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/datenschutzerklaerung-umi-stuttgart-gmbh/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Politique de confidentialité · UMI Stuttgart">
+<meta property="og:description" content="Politique de confidentialité d’UMI Stuttgart GmbH (traduction française).">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="fr/privacy">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="./#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/privacy/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/privacy/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/privacy/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/privacy/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/privacy/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../longevity/">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section><div class="wrap narrow legal-text"><nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › Confidentialité</nav>
+<h1>politique de confidentialité</h1>
+<p class="muted small">Version : décembre 2026. Il s’agit d’une traduction de courtoisie ; seule la version allemande fait foi.</p>
+<h2>1. Responsable du traitement</h2>
+<p>UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, téléphone <a href="tel:+4971140795002">0711 40 79 50 02</a>, e-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</p>
+<h2>2. Consultation du site</h2>
+<p>Lorsque vous consultez le site, notre hébergeur (Host Europe GmbH) enregistre dans des journaux serveur des données techniquement nécessaires : adresse IP, date et heure, page consultée, navigateur et système d’exploitation. Cela sert au fonctionnement sécurisé du site (art. 6, par. 1, point f du RGPD). Les journaux sont supprimés après une courte durée. Nous avons conclu un contrat de sous-traitance avec l’hébergeur.</p>
+<h2 id="cookies">3. Cookies, statistiques et mesure des annonces</h2>
+<h3>3.1 Votre consentement</h3>
+<p>Nous n’utilisons des services de statistiques et de marketing que si vous y avez consenti via notre bandeau « Cookies et statistiques » (§ 25, al. 1 TDDDG, art. 6, par. 1, point a du RGPD). Sans consentement, le site ne charge aucun contenu de Google. Les polices sont chargées depuis notre propre serveur.</p>
+<p>Nous enregistrons votre choix dans le stockage local de votre navigateur (choix, version du bandeau et date). Cela est techniquement nécessaire pour respecter votre décision (§ 25, al. 2, n° 2 TDDDG). Après 12 mois, ou si les finalités ou les services utilisés changent, nous vous redemandons votre avis. Vous pouvez modifier ou retirer votre consentement à tout moment pour l’avenir via le lien « Paramètres des cookies » en bas de page. En cas de retrait, nous supprimons les cookies Google de ce site (_ga, _gid, _gcl) dans votre navigateur. Si vous avez consenti aux statistiques ou au marketing, nous enregistrons en outre, après l’achat d’un bon, une somme de contrôle abrégée de l’identifiant d’achat avec la date, afin que l’achat ne soit pas compté deux fois. Elle est prise en compte pendant 30 jours.</p>
+<h3>3.2 Google Tag Manager</h3>
+<p>Après votre consentement, nous chargeons Google Tag Manager de Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irlande (« Google »). Il gère lesquels des services mentionnés ci-dessous sont chargés et ne dépose lui-même aucun cookie. Votre adresse IP est alors transmise à Google.</p>
+<h3>3.3 Statistiques avec Google Analytics</h3>
+<p>Uniquement avec votre consentement aux « Statistiques ». Nous souhaitons comprendre comment notre site est utilisé, par exemple quelles pages sont consultées et si un lien de rendez-vous, un numéro de téléphone ou une adresse e-mail est cliqué. Pour cela, Google Analytics dépose des cookies (_ga et _ga_ avec un identifiant, conservés jusqu’à 2 ans) et traite des informations sur votre appareil et votre navigateur, votre localisation approximative et votre utilisation du site. Selon Google, Google Analytics n’enregistre pas l’adresse IP. Nous n’utilisons pas Google Signals. Les données sont supprimées après 14 mois. À part le montant du bon choisi, nous ne transmettons aucune saisie de formulaire.</p>
+<h3>3.4 Mesure des annonces avec Google Ads</h3>
+<p>Uniquement avec votre consentement au « Marketing ». Nous diffusons des annonces sur Google et mesurons si une annonce a conduit à une visite, à un clic sur un lien de rendez-vous ou un numéro de téléphone, ou à l’achat d’un bon. Pour cela, Google dépose des cookies (par exemple _gcl_au, conservés jusqu’à 90 jours). Nous n’utilisons ni publicité personnalisée ni remarketing.</p>
+<h3>3.5 Google Consent Mode</h3>
+<p>Nous utilisons le mode Consentement de Google. Il indique aux services Google si et pour quoi vous avez donné votre consentement, afin qu’ils agissent en conséquence.</p>
+<h3>3.6 Responsabilité et transfert vers les États-Unis</h3>
+<p>Pour Google Analytics, Google traite les données pour notre compte (art. 28 du RGPD). Pour la mesure des annonces avec Google Ads, Google est en partie lui-même responsable ; les conditions de protection des données de Google Ads s’appliquent. Google peut transférer des données à Google LLC aux États-Unis. Google LLC est certifiée selon le cadre de protection des données UE–États-Unis (Data Privacy Framework). Une décision d’adéquation de la Commission européenne existe pour ces transferts (art. 45 du RGPD). Plus d’informations : <a href="https://policies.google.com/privacy?hl=de" rel="noopener" target="_blank">Politique de confidentialité de Google</a>.</p>
+<h2>4. Contact par téléphone et e-mail</h2>
+<p>Si vous nous appelez ou nous écrivez, nous traitons vos données pour répondre à votre demande (art. 6, par. 1, point b du RGPD, pour les données de santé art. 9, par. 2, point h du RGPD). Merci de ne pas nous envoyer de comptes rendus médicaux par e-mail non chiffré.</p>
+<h2>5. Prise de rendez-vous via Doctolib</h2>
+<p>Pour la prise de rendez-vous en ligne, nous renvoyons vers Doctolib. Vous ne quittez notre site qu’en cliquant sur le lien. Le traitement des données y est régi par la politique de confidentialité de Doctolib.</p>
+<h2>6. Achat de bons cadeaux</h2>
+<p>Pour l’achat en ligne de bons, nous vous redirigeons vers une page de paiement de Stripe (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irlande). Vous y saisissez votre adresse e-mail, vos données de paiement et, de manière facultative, le nom de la personne bénéficiaire et un message personnel. Stripe traite le paiement ; nous recevons le nom, l’adresse e-mail, le montant et les informations relatives à votre bon afin d’établir et d’envoyer le bon (art. 6, par. 1, point b du RGPD). Nous conservons les données de facturation conformément aux délais légaux de conservation (art. 6, par. 1, point c du RGPD). Le traitement par Stripe est en outre régi par la politique de confidentialité de Stripe. Nous ne demandons aucune donnée de santé lors de l’achat d’un bon.</p>
+<h2>7. Liens vers les réseaux sociaux</h2>
+<p>Nous renvoyons vers nos pages Instagram et Facebook. Il s’agit de simples liens ; aucune donnée n’est transmise avant que vous ne cliquiez dessus.</p>
+<h2>8. Vos droits</h2>
+<p>Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation du traitement, de portabilité des données et d’opposition, ainsi que du droit d’introduire une réclamation auprès d’une autorité de contrôle, par exemple le délégué à la protection des données et à la liberté d’information du Bade-Wurtemberg.</p>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Vue d’ensemble</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="./">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longévité à Stuttgart avec suivi médical · UMI Longevity</title>
+<meta name="description" content="UMI Longevity à Stuttgart : mesurer, comprendre, agir. Bilans médicaux, profils de laboratoire, perfusions et forfaits, sans promesses.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/longevity/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Longévité à Stuttgart avec suivi médical · UMI Longevity">
+<meta property="og:description" content="UMI Longevity à Stuttgart : mesurer, comprendre, agir. Bilans médicaux, profils de laboratoire, perfusions et forfaits, sans promesses.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=150da5e6">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="lon" data-seite="fr/longevity">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../longevity/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/longevity/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../it/longevity/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/longevity/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/longevity/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/longevity/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../inuspherese/">INUSpherese®</a><a href="../help-apheresis/">Aphérèse H.E.L.P.</a><a href="./" aria-current="page">Longévité</a><a href="../internal-medicine/">Bilans de santé</a><a href="../vouchers/" class="hl">Bons cadeaux</a><a href="../your-visit/" class="mob-only">Votre visite</a><a href="../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../">Accueil</a> › UMI Longevity</nav><span class="eyebrow">UMI Longevity</span>
+<h1>Savoir où vous en êtes. <em>Agir de manière ciblée.</em></h1>
+<p class="lead">Pour les personnes en bonne santé qui veulent comprendre l’état de leur santé et persévérer. Avec un suivi médical, des mesures plutôt que des promesses, et un plan adapté à votre quotidien.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15817047&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=check-ups-und-pakete&utm_term=umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous pour une consultation longévité</a><a href="../../longevity/preise/" class="btn ghost">Tous les prix (en allemand)</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/longevity-weite.jpg" alt="Femme debout dans la nature, les bras ouverts" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-soft"><div class="wrap"><div style="max-width:760px">
+<div><h2>Notre façon de travailler</h2><ol class="steps"><li><b>Consultation longévité</b> avec notre médecin : vos objectifs, votre histoire, ce que vous faites déjà.</li><li><b>Mesurer</b> Analyses et mesures qui vont au-delà d’un bilan de routine.</li><li><b>Évaluation</b> Nous expliquons les valeurs et établissons un plan adapté à votre quotidien.</li><li><b>Check-in</b> Au bout de quelques mois, nous mesurons à nouveau.</li></ol></div>
+</div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-besprechung.jpg" alt="Coin de consultation avec une orchidée" width="2000" height="800" loading="lazy"></section>
+<section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Mesurer</span><h2>Savoir où vous en êtes</h2>
+<div class="grid g4" style="margin-top:24px">
+<a href="../../longevity/supplement-analyse/" class="card"><span class="tag">Des compléments alimentaires ?</span><h3>Nährstoff-Kompass</h3><p>Ce qui vous manque, ce que vous prenez déjà et ce qui est utile. Avec un plan écrit.</p><span class="price">env. 560 €<span class="preis-davon">(dont laboratoire UMI Fokus Mikronährstoffe env. 335 €)</span></span><span class="more">En savoir plus (en allemand) →</span></a>
+<a href="../../energie-check/" class="card"><span class="tag">Toujours fatigué(e) ?</span><h3>Energie-Kompass</h3><p>Si vous vous sentez constamment épuisé(e), notre équipe médicale y regarde de plus près.</p><span class="price">env. 913 €<span class="preis-davon">(dont laboratoire UMI Fokus Energie env. 688 €)</span></span><span class="more">Vers l’Energie-Kompass (en allemand) →</span></a>
+<a href="check/" class="card"><span class="tag">Commencer ici</span><h3>Longevity Kompass</h3><p>Consultation longévité, analyses avec l’UMI Zellprofil (environ 45 valeurs : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.</p><span class="price">env. 782 €<span class="preis-davon">(dont laboratoire UMI Zellprofil env. 442 €)</span></span><span class="more">En savoir plus (en allemand) →</span></a>
+<a href="./#pakete" class="card"><span class="tag">Mesurer davantage</span><h3>Longevity Kompass Plus</h3><p>Le bilan avec l’UMI Zellprofil Plus : les métaux lourds en plus.</p><span class="price">env. 906 €<span class="preis-davon">(dont laboratoire UMI Zellprofil Plus env. 566 €)</span></span><span class="more">En savoir plus (en allemand) →</span></a>
+</div></div></section>
+<section id="auftanken"><div class="wrap"><span class="eyebrow">Recharger</span><h2>Perfusions et régénération</h2>
+<div class="grid g3" style="margin-top:24px">
+<a href="../../longevity/infusionen/" class="card"><span class="tag">Menu</span><h3>menu des perfusions (en allemand)</h3><p>17 perfusions aux compositions claires, de Winter et Night Out à NAD+. Sans formulaire préalable, avec une courte consultation médicale.</p><span class="price">à partir d’env. 55 €</span><span class="more">En savoir plus (en allemand) →</span></a>
+<a href="../../longevity/nad-infusion/" class="card"><span class="tag">Perfusion</span><h3>Perfusion de NAD+ et cure de NAD+</h3><p>NAD+ 250 mg, à l’unité ou en cure de 5 ou 10 perfusions, avec une consultation médicale avant la première perfusion.</p><span class="price">env. 349 € par perfusion</span><span class="more">En savoir plus (en allemand) →</span></a>
+<a href="../../longevity/regenerationskuren/" class="card"><span class="tag">Cure</span><h3>Cures de régénération</h3><p>Hyperthermie corps entier, oxyvénation ou laser coloré : des rendez-vous fixes que vous réservez à votre récupération.</p><span class="price">à partir d’env. 350 €</span><span class="more">En savoir plus (en allemand) →</span></a>
+</div></div></section>
+<section class="bg-white" id="kompass"><div class="wrap"><span class="eyebrow">Bilan · Mesurer</span><h2>Longevity Kompass : mesurer où vous en êtes</h2><p class="muted" style="max-width:720px">Deux niveaux de mesure : où en êtes-vous, et de quoi votre corps a-t-il besoin ? Avec profil de laboratoire, échographie et consultation de résultats détaillée.</p>
+<div style="margin-top:24px"><div class="treppe n2"><div class="treppe-karte t1"><span class="treppe-stufe">Niveau 1</span><h3>Longevity Kompass</h3><p class="treppe-labor"><b>environ 45 paramètres de laboratoire</b></p><p class="small muted">Bilan longévité avec l’UMI Zellprofil.</p><p class="price">env. 782 €<span class="preis-davon">(dont laboratoire UMI Zellprofil env. 442 €)</span></p></div><div class="treppe-karte t2"><span class="treppe-stufe">Niveau 2</span><h3>Longevity Kompass Plus</h3><p class="treppe-labor"><b>environ 45 paramètres de laboratoire + métaux lourds</b></p><p class="small muted">Bilan longévité avec l’UMI Zellprofil Plus.</p><p class="price">env. 906 €<span class="preis-davon">(dont laboratoire UMI Zellprofil Plus env. 566 €)</span></p></div></div><div class="treppe-tabelle n2"><table><thead><tr><th>Inclus dans le forfait</th><th>Kompass</th><th>Kompass Plus</th></tr></thead><tbody><tr><td>Consultation médicale (env. 60 minutes)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Mesure du système nerveux autonome (SNA)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Échographie de l’abdomen supérieur (foie, vésicule biliaire, pancréas, reins)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Consultation de résultats (env. 30 minutes)</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>UMI Zellprofil : profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse, indice HOMA</td><td class="ja">✓</td><td class="ja">✓</td></tr><tr><td>Métaux lourds (UMI Zellprofil Plus)</td><td class="nein">–</td><td class="ja">✓</td></tr></tbody></table></div><p class="small muted" style="margin:8px 0 0">Avec le Longevity Kompass Plus, un contrôle après 6 mois est possible sur demande, moyennant supplément.</p><details class="labor" style="margin-top:12px"><summary>Tous les paramètres de laboratoire en détail</summary><p class="small" style="margin:8px 0 4px"><b>UMI Zellprofil</b></p><ul class="checklist"><li>toutes les valeurs de l’UMI Kernprofil</li><li>Indice HOMA (résistance à l’insuline)</li><li>Fonction mitochondriale</li><li>Coenzyme Q10</li><li>Glutathion (oxydé et réduit)</li><li>Interleukine-6</li><li>Nitrotyrosine</li><li>Peroxydation lipidique et LDL oxydé</li></ul><p class="small" style="margin:8px 0 4px"><b>UMI Zellprofil Plus, en plus</b></p><ul class="checklist"><li>Métaux lourds</li></ul><p class="small muted" style="margin:10px 0 0">Environ 500 paramètres de laboratoire disponibles. Lors de la consultation, nous choisissons volontiers d’autres paramètres.</p></details></div>
+</div></section><section class="bg-soft" id="pakete"><div class="wrap"><span class="eyebrow">Forfaits de traitement · Mesurer et traiter</span><h2>Forfaits de traitement longévité</h2><p class="muted" style="max-width:720px">Les deux forfaits commencent par le Longevity Kompass Plus et associent la mesure à des traitements ciblés. Chaque prix couvre l’ensemble du forfait.</p>
+<div style="margin-top:24px"><div class="treppe n2"><div class="treppe-karte t1"><span class="treppe-stufe">Forfait de traitement</span><h3>Longevity Aufbruch</h3><p class="small muted">Diagnostic approfondi plus une perfusion et deux séances d’hyperthermie.</p><p class="price">env. 1 880 €<span class="preis-davon">(dont laboratoire UMI Zellprofil Plus env. 566 €)</span></p></div><div class="treppe-karte t2"><span class="treppe-stufe">Accompagnement sur l’année</span><h3>Longevity 365</h3><p class="small muted">Une année d’accompagnement médical avec diagnostic approfondi et diverses thérapies.</p><p class="price">env. 23 330 €<span class="preis-davon">(dont laboratoire UMI Zellprofil Plus 2× env. 1 131 €)</span></p></div></div><div class="treppe-tabelle n2"><table><thead><tr><th>Inclus dans le forfait</th><th>Aufbruch</th><th>365</th></tr></thead><tbody><tr><td>Longevity Kompass Plus (consultation, analyse du SNA, échographie, <a href="../../labordiagnostik/#umi-zellprofil-plus" style="text-decoration:underline">UMI Zellprofil Plus</a> avec métaux lourds, consultation de résultats)</td><td class="ja">✓</td><td class="ja">2×</td></tr><tr><td>Perfusion Mito Plus (formule mitochondries avec spermidine)</td><td class="ja">✓</td><td class="ja">4×</td></tr><tr><td>hyperthermie corps entier (en allemand)</td><td class="ja">2×</td><td class="ja">4×</td></tr><tr><td>INUSpherese® avec perfusion d’accompagnement (vitamine C, glutathion, complexe B)</td><td class="nein">–</td><td class="ja">5×</td></tr><tr><td>Aphérèse H.E.L.P.<sup class="stern">*</sup></td><td class="nein">–</td><td class="ja">3×</td></tr></tbody></table></div><p class="small muted" style="margin:8px 0 0">Chiffres du tableau : nombre inclus dans le forfait.</p></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> disponible à partir de début 2027</p><div class="hint" style="margin-top:20px"><p><b>Nos forfaits sont des propositions.</b> Nous disposons d’environ 500 paramètres de laboratoire. Lors de la consultation, nous choisissons volontiers d’autres paramètres si cela est médicalement pertinent ou si vous le souhaitez. Nous convenons de l’étendue avec vous à l’avance.</p></div><p class="small muted" style="margin-top:16px">Tous les prix sont approximatifs : nous facturons selon la nomenclature allemande des honoraires médicaux (GOÄ) et le montant dépend de l’étendue réelle. Sur demande, vous recevez un devis à l’avance.</p></div></section><!--PAKETE-->
+<section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2 gleich">
+<div><span class="eyebrow">Conseil</span><h2>Savoir des plantes</h2>
+<a href="../../longevity/pflanzenwissen/" class="card"><span class="tag">Conseil</span><h3>Savoir des plantes</h3><p>Comprendre les plantes médicinales et les utiliser en toute sécurité, avec notre Phytopraktikerin (conseillère en phytothérapie). Aussi pendant la ménopause.</p><span class="price">à partir de 49 €</span><span class="more">En savoir plus (en allemand) →</span></a></div>
+
+</div></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p>Vous souhaitez offrir à quelqu’un du temps pour sa santé ? Nos bons cadeaux sont disponibles à partir de 50 € et valables pour toutes les prestations.</p><a href="../vouchers/" class="btn ghost small">Vers les bons cadeaux</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../inuspherese/">INUSpherese®</a></li><li><a href="../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="./">Vue d’ensemble</a></li><li><a href="check/">Longevity Kompass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../contact/">Rendez-vous et contact</a></li><li><a href="../your-visit/">Votre visite</a></li>
+<li><a href="../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Mentions légales</a> · <a href="../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../gutscheinbedingungen/">Conditions des bons cadeaux (en allemand)</a> · <a href="../../widerruf/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../assets/js/umi.js?v=2ac275bc" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

@@ -2,6 +2,13 @@
 
 @font-face{font-family:"Noto Serif";src:url(../fonts/noto-serif-vf.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Noto Sans";src:url(../fonts/noto-sans-vf.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* Weitere Schriftzeichen für die Sprachfassungen (Türkisch, Russisch, Arabisch), lädt nur bei Bedarf */
+@font-face{font-family:"Noto Sans";src:url(../fonts/noto-sans-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Noto Sans";src:url(../fonts/noto-sans-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Noto Sans";src:url(../fonts/noto-sans-arabic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Serif";src:url(../fonts/noto-serif-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Noto Serif";src:url(../fonts/noto-serif-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Noto Serif";src:url(../fonts/noto-naskh-arabic.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Hanken Grotesk";src:url(../fonts/hanken-grotesk-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -617,6 +624,46 @@ details.profil-auf ul.punkte li::before{content:none}
 .sprachleiste{background:var(--flax);font-size:13px;line-height:1.2}
 .sprachleiste .wrap{display:flex;justify-content:flex-end;gap:16px;padding-top:6px;padding-bottom:6px}
 .sprachleiste a{color:inherit}
-.sprachleiste span{font-weight:600}
+.sprachleiste b{font-weight:600}
+.sprachleiste .sl-kurz{display:none}
+@media (max-width:760px){.sprachleiste .sl-lang{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.sprachleiste .sl-kurz{display:inline}.sprachleiste .wrap{justify-content:center;gap:18px}}
 .sprach-hinweis{background:var(--flax);font-size:15px;padding:12px 0;line-height:1.5}
 .sprach-hinweis a{font-weight:600}
+
+/* ---------- Rechts-nach-links (Arabisch, ab 12.12.2026): Spiegelungen zu den Regeln oben ---------- */
+[dir=rtl] .skip{left:auto;right:16px;top:-200px}
+[dir=rtl] .skip:focus{left:auto;right:16px;top:16px}
+[dir=rtl] ul,[dir=rtl] ol{padding-left:0;padding-right:1.2em}
+[dir=rtl] .nav{margin-left:0;margin-right:auto}
+[dir=rtl] .price-table th,[dir=rtl] .price-table td{text-align:right}
+[dir=rtl] .steps li{padding:20px 76px 20px 24px}
+[dir=rtl] .steps li::before{left:auto;right:22px}
+[dir=rtl] .checklist li{padding-left:0;padding-right:30px}
+[dir=rtl] .checklist li::before{left:auto;right:4px}
+[dir=rtl] .faq summary{padding-right:22px;padding-left:50px}
+[dir=rtl] .faq summary::after{right:auto;left:22px}
+[dir=rtl] .voucher svg{right:auto;left:-26px}
+[dir=rtl] .voucher .vzoom{right:auto;left:14px}
+[dir=rtl] .fragen li{padding:16px 56px 16px 20px}
+[dir=rtl] .fragen li::before{left:auto;right:18px}
+[dir=rtl] .dd-btn::after{margin:0 8px 3px 0}
+[dir=rtl] .treppe-tabelle th:first-child,[dir=rtl] .treppe-tabelle td:first-child{text-align:right}
+[dir=rtl] details.aufklapp summary::after,[dir=rtl] details.profil-auf summary::after{margin-left:0;margin-right:4px}
+[dir=rtl] .hint>.btn,[dir=rtl] .hint>.btns{margin-left:0;margin-right:auto}
+[dir=rtl] .split>.box.nicht-tun{border-left:0;border-right:4px solid var(--euca-deep)}
+[dir=rtl] .studien-hg{padding-left:0;padding-right:20px}
+[dir=rtl] details.profil-auf ul.punkte{padding-left:0;padding-right:18px}
+[dir=rtl] .hero-start .slot{left:0;right:auto;-webkit-mask:linear-gradient(270deg,transparent 0,#000 30%);mask:linear-gradient(270deg,transparent 0,#000 30%)}
+[dir=rtl] a[href^="tel:"],[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate}
+@media (max-width:760px){
+  [dir=rtl] .steps li{padding-left:24px;padding-right:64px}
+  [dir=rtl] .steps li::before{left:auto;right:16px}
+  [dir=rtl] .stufen-mobil{padding-left:0;padding-right:22px}
+  [dir=rtl] .stufen-mobil:before{left:auto;right:7px}
+  [dir=rtl] .mstufe:before{left:auto;right:-22px}
+  [dir=rtl] .hero-start .slot{left:0;-webkit-mask:none;mask:none}
+}
+@media (max-width:1060px){
+  [dir=rtl] .menu-toggle{margin-left:0;margin-right:auto}
+  [dir=rtl] .dd-btn{text-align:right}
+}
