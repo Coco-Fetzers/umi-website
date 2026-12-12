@@ -35,7 +35,7 @@ PFADE = {
     "longevity/infusionen": "longevity/infusions",
     "ganzkoerperhyperthermie": "whole-body-hyperthermia",
     "gutscheinbedingungen": "voucher-terms",
-    "longevity/pflanzenwissen": "longevity/plant-wisdom",
+    "longevity/pflanzenwissen": "longevity/herbal-medicine",
     "longevity/nad-infusion": "longevity/nad-infusion",
     "sub-health-syndrom": "sub-health-syndrome",
     "energie-check": "energy-check",

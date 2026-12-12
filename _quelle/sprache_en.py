@@ -53,7 +53,7 @@ TITEL = {
         "Hyperthermia in Stuttgart-Vaihingen: moderate whole-body hyperthermia up to 40.5 °C with wIRA, medically supervised. Procedure, contraindications and cost per session."),
     "gutscheinbedingungen": ("Voucher terms · UMI Stuttgart",
         "Terms for UMI Stuttgart value vouchers: validity, redemption, remaining value, transferability (English courtesy translation)."),
-    "longevity/pflanzenwissen": ("Plant Wisdom: advice on medicinal plants in Stuttgart · UMI Longevity",
+    "longevity/pflanzenwissen": ("Herbal Medicine: advice on medicinal plants in Stuttgart · UMI Longevity",
         "Understanding medicinal plants, using them safely, preparing them yourself: advice from our phytopractitioner Evelyn Gentsch, including on menopause. UMI Stuttgart."),
     "longevity/nad-infusion": ("NAD+ infusion in Stuttgart · UMI Longevity",
         "NAD+ infusion (250 mg) and NAD+ course in Stuttgart, with a medical consultation and under supervision. Procedure, duration and estimated cost approx. €349."),
