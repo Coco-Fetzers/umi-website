@@ -41,5 +41,33 @@
   document.querySelectorAll('a[aria-disabled="true"]').forEach(function (a) {
     a.addEventListener('click', function (e) { e.preventDefault(); });
   });
+  // Gutschein-Hinweis unten rechts: nach 8 s oder beim Scrollen, einmal pro Besuch, läuft am "bis"-Tag aus
+  var gs = document.getElementById('gs-hinweis');
+  if (gs) {
+    var gsBis = new Date(gs.getAttribute('data-bis') + 'T00:00:00');
+    var gsMerker = 'umi_gs_hinweis';
+    var gsGesehen = false;
+    try { gsGesehen = sessionStorage.getItem(gsMerker) === '1'; } catch (e) {}
+    if (new Date() < gsBis && !gsGesehen) {
+      var gsZeigen = function () {
+        var einw = document.getElementById('einwilligung');
+        if (einw && !einw.hidden) { setTimeout(gsZeigen, 2000); return; }  // erst nach dem Cookie-Banner
+        if (!gs.hidden) return;
+        var mb = document.querySelector('.mobile-bar');  // Handy: über der festen Buchungsleiste
+        gs.style.bottom = (mb && mb.offsetHeight) ? (mb.offsetHeight + 12) + 'px' : '';
+        gs.hidden = false;
+        requestAnimationFrame(function () { gs.classList.add('zu-sehen'); });
+        try { sessionStorage.setItem(gsMerker, '1'); } catch (e) {}
+        window.removeEventListener('scroll', gsScroll);
+      };
+      var gsScroll = function () { if (window.scrollY > 500) gsZeigen(); };
+      setTimeout(gsZeigen, 8000);
+      window.addEventListener('scroll', gsScroll, { passive: true });
+      gs.querySelector('.gs-zu').addEventListener('click', function () {
+        gs.classList.remove('zu-sehen');
+        setTimeout(function () { gs.hidden = true; }, 300);
+      });
+    }
+  }
 })();
 

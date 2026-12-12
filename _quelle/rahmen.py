@@ -504,6 +504,20 @@ def _alternativen(de_pfad):
     return "\n".join(zeilen) + "\n"
 
 
+def gutschein_hinweis(page):
+    """Kleiner Gutschein-Hinweis (versteckt; umi.js blendet ihn ein). Nur deutsche Seiten."""
+    g = getattr(C, "GUTSCHEIN_HINWEIS", None)
+    if not g or page.path in g["ohne"]:
+        return ""
+    import datetime
+    if datetime.date.today().isoformat() >= g["bis"]:
+        return ""
+    return (f'<aside class="gs-hinweis" id="gs-hinweis" data-bis="{g["bis"]}" aria-label="{g["titel"]}" hidden>'
+            f'<button type="button" class="gs-zu" aria-label="Hinweis schließen">&times;</button>'
+            f'<p class="gs-titel">{g["titel"]}</p><p class="gs-text">{g["text"]}</p>'
+            f'<a class="btn small" href="{rel("gutscheine/")}">{g["knopf"]}</a></aside>\n')
+
+
 def sprachleiste(page, lang):
     """Schmale Leiste ganz oben auf jeder Seite (CoCo 12.12.2026): Deutsch | English | … Läuft beim Scrollen mit weg.
     Auf schmalen Bildschirmen nur die Kürzel (DE EN FR …)."""
@@ -588,7 +602,7 @@ def _dokument(page, body, lds, lang, ziel):
 {body}
 </main>
 {fuss}
-<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
+{"" if m else gutschein_hinweis(page)}<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
 </body>
 </html>
 """

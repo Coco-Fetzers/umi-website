@@ -667,3 +667,14 @@ details.profil-auf ul.punkte li::before{content:none}
   [dir=rtl] .menu-toggle{margin-left:0;margin-right:auto}
   [dir=rtl] .dd-btn{text-align:right}
 }
+
+/* Gutschein-Hinweis unten rechts (bis 24.12.2026) */
+.gs-hinweis{position:fixed;right:24px;bottom:24px;z-index:60;width:320px;max-width:calc(100% - 32px);background:var(--paper);border:1px solid var(--flax);border-left:4px solid var(--euca-deep);border-radius:var(--radius);box-shadow:0 12px 36px rgba(46,58,66,.16);padding:18px 20px 20px;opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s}
+.gs-hinweis.zu-sehen{opacity:1;transform:none}
+.gs-hinweis[hidden]{display:none}
+.gs-titel{font-family:var(--serif);font-style:italic;font-weight:600;font-size:20px;margin:0 28px 4px 0;color:var(--slate-deep)}
+.gs-text{font-size:15px;line-height:1.5;margin:0 0 14px;color:var(--muted)}
+.gs-zu{position:absolute;top:8px;right:10px;background:none;border:0;font-size:24px;line-height:1;color:var(--muted);cursor:pointer;padding:4px 8px;border-radius:999px}
+.gs-zu:hover{background:var(--flax);color:var(--slate-deep)}
+@media (max-width:600px){.gs-hinweis{right:16px;left:16px;bottom:16px;width:auto;max-width:none;padding:14px 16px 16px}.gs-titel{font-size:18px}.gs-text{font-size:14px;margin-bottom:10px}}
+@media (prefers-reduced-motion:reduce){.gs-hinweis{transition:none}}
