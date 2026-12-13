@@ -14,7 +14,7 @@ TITEL = {
          "UMI Stuttgart 的 H.E.L.P. 血液分离：仅在医生评估后作超适应症使用。原理、流程与预计费用。"),
     "longevity": ("斯图加特医生指导下的长寿健康 · UMI Longevity",
          "斯图加特 UMI Longevity：测量、了解、行动。医学检查、实验室套餐、输液与套餐，不作承诺。"),
-    "longevity/check": ("Longevity Compass：斯图加特长寿健康检查 · UMI Longevity",
+    "longevity/check": ("Longevity Compass：斯图加特Longevity 检查 · UMI Longevity",
          "UMI Stuttgart 的 Longevity Compass：包含实验室指标、测量与个人计划的长寿医学检查。"),
     "internistische-sprechstunde": ("斯图加特内科与健康检查 · UMI 医学",
          "斯图加特-法伊欣根的全面内科检查，包括化验、静息心电图和上腹部超声。UMI Compass Start、Plus 与 Vital 检查。"),
@@ -90,7 +90,7 @@ UI = dict(
     land="德国", internal="内科与健康检查", overview="概览", practice="诊所",
     reviews="Google 评价", hours_label="营业时间", hours="周一至周五 8:30–16:30",
     legal="法律声明", privacy="隐私", cookie="Cookie 设置",
-    voucher_terms="礼券条款", cancel="撤销合同", kompass="Longevity Compass",
+    voucher_terms="礼券条款", cancel="撤回合同", kompass="Longevity Compass",
 )
 
 B.einrichten(
@@ -98,3 +98,6 @@ B.einrichten(
     hinweis="本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。"
             "请发送邮件至 {mail}。",
 )
+
+# Nach chinesischen Satzzeichen kein Leerzeichen (z. B. Startseiten-Überschrift „…。 <em>…“)
+NACH = [(r"([。！？；：，、])[  ]+(?=<|\S)", r"\1")]

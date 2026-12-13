@@ -172,10 +172,10 @@ DE: Ärztliche Leitung, Innere Medizin
 IT: Direzione medica, medicina interna
 
 DE: Aurelia Bürgler, Heilpraktikerin
-IT: Aurelia Bürgler, Heilpraktikerin (operatrice sanitaria non medico, abilitata dallo Stato)
+IT: Aurelia Bürgler, Heilpraktikerin (professionista sanitaria non medico, abilitata dallo Stato)
 
 DE: Heilpraktikerin
-IT: Heilpraktikerin (operatrice sanitaria non medico, abilitata dallo Stato)
+IT: Heilpraktikerin (professionista sanitaria non medico, abilitata dallo Stato)
 
 DE: Michaela Gusic, Leitung INUSpherese-Zentrum
 IT: Michaela Gusic, Responsabile del centro INUSpheresis®
@@ -208,10 +208,10 @@ DE: Wer dich betreut
 IT: Chi si prende cura di Lei
 
 DE: Das ganze Team kennenlernen
-IT: Conosca tutto il team
+IT: Scopri tutto il team
 
 DE: Alle im Team kennenlernen
-IT: Conosca tutto il team
+IT: Scopri tutto il team
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il prezzo indicato è un importo previsto. Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.
@@ -292,7 +292,7 @@ DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der 
 IT: UMI Stuttgart unisce una diagnostica approfondita a procedure altrimenti poco diffuse nella regione. Per persone con disturbi persistenti e per tutti coloro che vogliono restare in salute. Uniamo la diagnostica della medicina convenzionale alla medicina ambientale, all’aferesi e alla naturopatia.
 
 DE: Team kennenlernen
-IT: Conosca il team
+IT: Scopri il team
 
 DE: Ich habe Beschwerden
 IT: Ho dei disturbi
@@ -445,7 +445,7 @@ DE: Heller Flur mit Bildern
 IT: Corridoio luminoso con quadri
 
 DE: Unsere Räume ansehen
-IT: Guardi i nostri locali
+IT: Vedi i nostri locali
 
 DE: Ihr Besuch bei uns
 IT: La Sua visita
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 IT: Sì, entro 14 giorni dall’acquisto senza indicarne i motivi. Il modo più semplice è tramite
 
 DE: Vertrag widerrufen
-IT: Recedere da un contratto
+IT: Recedere dal contratto
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 IT: ; riceverà una conferma di ricezione. Rimborsiamo l’importo con lo stesso mezzo di pagamento.
@@ -1327,7 +1327,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 IT: Centro INUSpheresis® Stoccarda
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-IT: Filtrare il plasma sanguigno, ridurre le sostanze nocive
+IT: Filtrare il plasma sanguigno, ridurre il carico di sostanze indesiderate
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 IT: Nell’INUSpheresis®, spesso chiamata colloquialmente «lavaggio del sangue», il Suo plasma sanguigno viene fatto passare all’esterno del corpo attraverso un sottile filtro speciale e poi restituito. Il filtro trattiene grandi proteine, grassi e le sostanze legate a essi. Ciò che resta nel filtro può essere analizzato in laboratorio. Siamo l’unico centro che offre l’INUSpheresis® nell’area di Stoccarda.
@@ -1477,19 +1477,19 @@ DE: In Studien gemessen
 IT: Misurato negli studi
 
 DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
-IT: Interleuchina-6 e PCR erano significativamente più basse dopo il trattamento.
+IT: Interleuchina-6 e PCR erano nettamente più basse dopo il trattamento.
 
 DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 IT: Alcuni autoanticorpi erano più bassi dopo il trattamento.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-IT: I PFAS nel plasma erano più bassi in primi piccoli studi. Nel filtrato sono state trovate tracce di microplastiche.
+IT: I PFAS nel plasma erano più bassi in primi piccoli studi. Nel filtrato sono emersi indizi di microplastiche.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
-IT: I lipidi nel sangue erano significativamente più bassi dopo il trattamento.
+IT: I lipidi nel sangue erano nettamente più bassi dopo il trattamento.
 
 DE: Fibrinogen war nach der Behandlung deutlich niedriger.
-IT: Il fibrinogeno era significativamente più basso dopo il trattamento.
+IT: Il fibrinogeno era nettamente più basso dopo il trattamento.
 
 DE: Was der Filter außerdem zurückhalten kann
 IT: Cos’altro può trattenere il filtro
@@ -1519,7 +1519,7 @@ DE: Zur Studienlage:
 IT: Sullo stato delle evidenze:
 
 DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
-IT: Gli studi mostrano che questi valori sono significativamente più bassi subito dopo il trattamento. Se e come ciò influisca sui singoli disturbi non è ancora stato esaminato in grandi studi controllati.
+IT: Gli studi mostrano che questi valori sono nettamente più bassi subito dopo il trattamento. Se e come ciò influisca sui singoli disturbi non è ancora stato esaminato in grandi studi controllati.
 
 DE: Alle Studien mit Quellen und Grenzen
 IT: Tutti gli studi con fonti e limiti
@@ -1579,10 +1579,10 @@ DE: So läuft es ab
 IT: Come funziona
 
 DE: Aufklärungsgespräch
-IT: Colloquio informativo
+IT: Colloquio di consenso informato
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-IT: Anamnesi, disturbi, obiettivi ed eventuali controindicazioni. Il colloquio medico si svolge almeno 24 ore prima del primo trattamento, per telefono se arriva da lontano.
+IT: Anamnesi, disturbi, obiettivi ed eventuali controindicazioni. Il colloquio di consenso informato si svolge almeno 24 ore prima del primo trattamento, per telefono se arriva da lontano.
 
 DE: Labor vorher (optional)
 IT: Esami di laboratorio preliminari (facoltativi)
@@ -1789,7 +1789,7 @@ DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiag
 IT: Il punto di partenza: due trattamenti in 3–4 giorni, con diagnostica di accompagnamento.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
-IT: Colloquio informativo preliminare ({€}, incluso nel prezzo del pacchetto)
+IT: Colloquio di consenso informato preliminare ({€}, incluso nel prezzo del pacchetto)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
 IT: 2 trattamenti INUSpheresis® in 3–4 giorni
@@ -1849,13 +1849,13 @@ DE: Was kostet die INUSpherese®?
 IT: Quanto costa l’INUSpheresis®?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-IT: Costi previsti: colloquio informativo {€}, due trattamenti in 3–4 giorni {€}, trattamenti successivi {€} ciascuno. I due trattamenti comprendono esami, monitoraggio e infusioni di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
+IT: Costi previsti: colloquio di consenso informato {€}, due trattamenti in 3–4 giorni {€}, trattamenti successivi {€} ciascuno. I due trattamenti comprendono esami, monitoraggio e infusioni di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
 
 DE: Zahlt das meine Krankenkasse?
 IT: La mia assicurazione sanitaria copre i costi?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-IT: Di regola no: nel nostro studio l’INUSpheresis® è una prestazione a pagamento. A seconda della polizza e del motivo, le assicurazioni private e la Beihilfe rimborsano in singoli casi una parte dei costi. La consigliamo e prepariamo i documenti per la Sua domanda.
+IT: Di regola no: nel nostro studio l’INUSpheresis® è una prestazione a carico del paziente. A seconda della polizza e del motivo, le assicurazioni private e la Beihilfe rimborsano in singoli casi una parte dei costi. La consigliamo e prepariamo i documenti per la Sua domanda.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 IT: Posso prenotare una sola seduta?
@@ -1897,7 +1897,7 @@ DE: Nur nach ärztlicher Prüfung
 IT: Solo dopo valutazione medica
 
 DE: Aufklärungsgespräch vereinbaren
-IT: Prenota un colloquio informativo
+IT: Prenota un colloquio di consenso informato
 
 DE: Vergleich der Verfahren
 IT: Confronto delle procedure
@@ -1981,7 +1981,7 @@ DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
 IT: . Costi previsti secondo la GOÄ:
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
-IT: Due sedute in pochi giorni, incluso il colloquio informativo
+IT: Due sedute in pochi giorni, incluso il colloquio di consenso informato
 
 DE: Jede weitere Sitzung
 IT: Ogni seduta aggiuntiva
@@ -2032,7 +2032,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 IT: Quanto costa l’aferesi H.E.L.P.?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-IT: Offriremo l’aferesi H.E.L.P. da inizio 2027. Costi previsti secondo la GOÄ: colloquio informativo ca. {€}, due sedute in pochi giorni incluso il colloquio informativo ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.
+IT: Offriremo l’aferesi H.E.L.P. da inizio 2027. Costi previsti secondo la GOÄ: colloquio di consenso informato ca. {€}, due sedute in pochi giorni incluso il colloquio di consenso informato ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 IT: Decidiamo insieme se l’aferesi H.E.L.P. fa per Lei,
@@ -2047,7 +2047,7 @@ DE: Gezielt etwas tun.
 IT: Agire in modo mirato.
 
 DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.
-IT: Per persone sane che vogliono capire lo stato della propria salute e non mollare. Con supervisione medica, con misurazioni invece di promesse e con un piano adatto alla Sua vita quotidiana.
+IT: Per persone sane che vogliono capire lo stato della propria salute e mantenere i progressi nel tempo. Con supervisione medica, con misurazioni invece di promesse e con un piano adatto alla Sua vita quotidiana.
 
 DE: Longevity-Gespräch buchen
 IT: Prenota una consulenza longevità
@@ -2775,7 +2775,7 @@ DE: 3 · Infusionen
 IT: 3 · Infusioni
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
-IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. La stessa infusione entro 4 settimane costa ca. {€} in meno, NAD+ ca. {€} in meno, perché il colloquio non viene addebitato di nuovo. Prima della prima infusione di NAD+ c’è un colloquio informativo approfondito, compreso nel prezzo. Un ciclo costa la somma delle singole infusioni.
+IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. La stessa infusione entro 4 settimane costa ca. {€} in meno, NAD+ ca. {€} in meno, perché il colloquio non viene addebitato di nuovo. Prima della prima infusione di NAD+ c’è un colloquio di consenso informato approfondito, compreso nel prezzo. Un ciclo costa la somma delle singole infusioni.
 
 DE: Winter
 IT: =
@@ -2889,7 +2889,7 @@ DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese 
 IT: Trattamenti singoli e cicli. Le infusioni di accompagnamento sono comprese nel prezzo dell’INUSpheresis®.
 
 DE: INUSpherese, Aufklärungsgespräch
-IT: INUSpheresis®, colloquio informativo
+IT: INUSpheresis®, colloquio di consenso informato
 
 DE: einmalig
 IT: una tantum
@@ -2907,7 +2907,7 @@ DE: je Behandlung, mit Begleitinfusion
 IT: per trattamento, con infusione di accompagnamento
 
 DE: H.E.L.P.-Apherese, Aufklärungsgespräch
-IT: Aferesi H.E.L.P., colloquio informativo
+IT: Aferesi H.E.L.P., colloquio di consenso informato
 
 DE: H.E.L.P.-Apherese, Sitzung
 IT: Aferesi H.E.L.P., seduta
@@ -3003,7 +3003,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 IT: Quanto costa una depurazione del sangue (aferesi)?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-IT: INUSpheresis® secondo la GOÄ: colloquio informativo ca. {€}, due trattamenti entro 3–4 giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
+IT: INUSpheresis® secondo la GOÄ: colloquio di consenso informato ca. {€}, due trattamenti entro 3–4 giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
 
 DE: Zahlt die private Krankenversicherung?
 IT: L’assicurazione sanitaria privata paga?
@@ -3510,7 +3510,7 @@ DE: Fragen zur Studienlage?
 IT: Domande sugli studi?
 
 DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
-IT: Ne parliamo volentieri nel colloquio informativo sull’INUSpheresis®.
+IT: Ne parliamo volentieri nel colloquio di consenso informato sull’INUSpheresis®.
 
 DE: Zur INUSpherese®
 IT: All’INUSpheresis®
@@ -3582,7 +3582,7 @@ DE: Paket
 IT: Pacchetto
 
 DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-IT: Due trattamenti entro 3–4 giorni con misurazioni prima e dopo e infusioni di accompagnamento. In più, una tantum, il colloquio informativo per ca. {€}.
+IT: Due trattamenti entro 3–4 giorni con misurazioni prima e dopo e infusioni di accompagnamento. In più, una tantum, il colloquio di consenso informato per ca. {€}.
 
 DE: Zum Paket →
 IT: Al pacchetto →
@@ -4188,7 +4188,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 IT: per infusione, colloquio medico compreso.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-IT: * Prima della prima infusione, la nostra dottoressa svolge un colloquio informativo approfondito, compreso nel prezzo. Se riceve l’infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo e l’infusione costa ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
+IT: * Prima della prima infusione, la nostra dottoressa svolge un colloquio di consenso informato approfondito, compreso nel prezzo. Se riceve l’infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo e l’infusione costa ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 IT: A integrazione dell’assistenza medica, la nostra fitopratica Evelyn Gentsch offre una consulenza sulle piante medicinali nella vita quotidiana, ad esempio sulla preparazione o sulle interazioni. Non sostituisce un trattamento.
@@ -4293,7 +4293,7 @@ DE: Schilddrüsenhormone
 IT: Ormoni tiroidei
 
 DE: hs-CRP und Interleukin-6
-IT: hs-CRP e interleuchina-6
+IT: PCR-hs e interleuchina-6
 
 DE: Früher hieß das Sub-Health-Sprechstunde?
 IT: Prima si chiamava ambulatorio sub-health?
@@ -4461,7 +4461,7 @@ DE: ca. {€} je Sitzung
 IT: ca. {€} per seduta
 
 DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-IT: più una tantum ca. {€} per il colloquio informativo. Quante sedute abbiano senso lo decidiamo insieme.
+IT: più una tantum ca. {€} per il colloquio di consenso informato. Quante sedute abbiano senso lo decidiamo insieme.
 
 DE: nach Regelsberger, 12 Sitzungen
 IT: secondo Regelsberger, 12 sedute
@@ -4470,7 +4470,7 @@ DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene g
 IT: Ossigeno medicale viene somministrato lentamente in piccole porzioni in una vena, con un apparecchio costruito appositamente. La somministrazione dura circa 10–30 minuti.
 
 DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
-IT: Seduta singola ca. {€}, più una tantum ca. {€} per il colloquio informativo (compreso nel prezzo del ciclo)
+IT: Seduta singola ca. {€}, più una tantum ca. {€} per il colloquio di consenso informato (compreso nel prezzo del ciclo)
 
 DE: Oxyvenierung buchen
 IT: Prenotare l’ossivenazione
@@ -4620,7 +4620,7 @@ DE: Je Sitzung ca. {€}
 IT: Per seduta ca. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-IT: , più una tantum ca. {€} per il colloquio informativo · secondo la GOÄ
+IT: , più una tantum ca. {€} per il colloquio di consenso informato · secondo la GOÄ
 
 DE: Zu den Regenerationskuren
 IT: Ai Regeneration Programmes
@@ -4629,7 +4629,7 @@ DE: Wie läuft eine Sitzung ab?
 IT: Come si svolge una seduta?
 
 DE: Vorgespräch und Aufklärung
-IT: Colloquio preliminare e informazione
+IT: Colloquio preliminare e consenso informato
 
 DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
 IT: Visita medica, esclusione delle controindicazioni.
@@ -4752,7 +4752,7 @@ DE: Was kostet eine Ganzkörperhyperthermie?
 IT: Quanto costa un’ipertermia total body?
 
 DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-IT: Una seduta costa ca. {€}, più una tantum ca. {€} per il colloquio informativo. Quante sedute abbiano senso lo decidiamo insieme.
+IT: Una seduta costa ca. {€}, più una tantum ca. {€} per il colloquio di consenso informato. Quante sedute abbiano senso lo decidiamo insieme.
 
 DE: › Diagnostik
 IT: › Diagnostica
@@ -4842,7 +4842,7 @@ DE: Zeigt, wie sich Dauerstress in Zellenergie, Entzündung und Stresshormonen s
 IT: Mostra come lo stress cronico si riflette su energia cellulare, infiammazione e ormoni dello stress.
 
 DE: hs-CRP, Interleukin-6, Nitrotyrosin
-IT: hs-CRP, interleuchina-6, nitrotirosina
+IT: PCR-hs, interleuchina-6, nitrotirosina
 
 DE: Bild der Darmflora, der Schleimhautbarriere, von Entzündung und Histaminbelastung.
 IT: Quadro della flora intestinale, della barriera mucosa, dell’infiammazione e del carico di istamina.
@@ -4872,7 +4872,7 @@ DE: Entzündungsstatus
 IT: Stato infiammatorio
 
 DE: hsCRP, IL-6, optional TNF-α, Lipidperoxidation und Nitrotyrosin
-IT: hsCRP, IL-6, opzionale TNF-α, perossidazione lipidica e nitrotirosina
+IT: PCR-hs, IL-6, opzionale TNF-α, perossidazione lipidica e nitrotirosina
 
 DE: Belastungsscreening
 IT: Screening delle esposizioni
@@ -5037,7 +5037,7 @@ DE: NAD+-Infusion und NAD+-Kur in Stuttgart
 IT: Infusione di NAD+ e ciclo di NAD+ a Stoccarda
 
 DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
-IT: Il NAD+ è un coenzima coinvolto nel metabolismo energetico di ogni cellula. Da UMI riceve 250 mg di NAD+ come infusione, lentamente in circa 3 ore. Prima della prima infusione la dottoressa svolge con Lei un colloquio informativo approfondito. Singolarmente o come ciclo di 5 o 10 infusioni.
+IT: Il NAD+ è un coenzima coinvolto nel metabolismo energetico di ogni cellula. Da UMI riceve 250 mg di NAD+ come infusione, lentamente in circa 3 ore. Prima della prima infusione la dottoressa svolge con Lei un colloquio di consenso informato approfondito. Singolarmente o come ciclo di 5 o 10 infusioni.
 
 DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
 IT: Prezzo: ca. {€} per infusione, colloquio medico compreso
@@ -5049,7 +5049,7 @@ DE: Frau entspannt sich mit einer Tasse Tee
 IT: Donna che si rilassa con una tazza di tè
 
 DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
-IT: Colloquio informativo approfondito prima della prima infusione con verifica se il NAD+ fa per Lei, breve colloquio prima di ogni infusione successiva
+IT: Colloquio di consenso informato approfondito prima della prima infusione con verifica se il NAD+ fa per Lei, breve colloquio prima di ogni infusione successiva
 
 DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
 IT: NAD+ 250 mg in un’atmosfera tranquilla, lentamente in circa 3 ore
@@ -5178,7 +5178,7 @@ DE: Kurzes ärztliches Gespräch
 IT: Breve colloquio medico
 
 DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
-IT: prima di ogni infusione: come sta, l’infusione va bene oggi? Per il NAD+ la dottoressa svolge un colloquio informativo approfondito prima della prima infusione.**
+IT: prima di ogni infusione: come sta, l’infusione va bene oggi? Per il NAD+ la dottoressa svolge un colloquio di consenso informato approfondito prima della prima infusione.**
 
 DE: in Ruhe, unter Aufsicht.
 IT: con calma, sotto sorveglianza.
@@ -5187,7 +5187,7 @@ DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erh�
 IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. Se riceve la stessa infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca. {€} in meno, il NAD+ ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
-IT: Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito. È compreso nel prezzo.
+IT: Prima della prima infusione la nostra dottoressa svolge un colloquio di consenso informato approfondito. È compreso nel prezzo.
 
 DE: Warum ärztlich?
 IT: Perché con il medico?
@@ -5208,7 +5208,7 @@ DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
 IT: Per quali infusioni il colloquio è più approfondito?
 
 DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
-IT: Per il NAD+. Prima della prima infusione la nostra dottoressa svolge un colloquio informativo approfondito, per cui al primo appuntamento prevediamo più tempo. Anche questo è compreso nel prezzo.
+IT: Per il NAD+. Prima della prima infusione la nostra dottoressa svolge un colloquio di consenso informato approfondito, per cui al primo appuntamento prevediamo più tempo. Anche questo è compreso nel prezzo.
 
 DE: Muss ich vorher ein Formular ausfüllen?
 IT: Devo compilare un modulo prima?
@@ -5437,3 +5437,27 @@ IT: Prezzi in sintesi
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 IT: Tutti i prezzi sono costi indicativi secondo il tariffario medico tedesco (GOÄ). Ci chieda pure in anticipo, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto. Da noi non ci sono sconti, ma prezzi chiari.
+
+DE: <h1>Datenschutzerklärung
+IT: Informativa sulla privacy
+
+DE: <h1>Gutscheinbedingungen
+IT: Condizioni dei buoni
+
+DE: <h2>Ganzkörperhyperthermie
+IT: Ipertermia total body
+
+DE: <h2>Infusionen
+IT: Infusioni
+
+DE: <h2>Apherese
+IT: Aferesi
+
+DE: <h3>Ganzkörperhyperthermie
+IT: Ipertermia total body
+
+DE: <h3>Infusionen
+IT: Infusioni
+
+DE: <h3>Apherese
+IT: Aferesi

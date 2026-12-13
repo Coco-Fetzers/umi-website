@@ -37,7 +37,7 @@ DE: Kosten und Erstattung
 ZH: 费用与报销
 
 DE: Mehr zu Kosten und Erstattung
-ZH: 更多费用与报销信息（德语）
+ZH: 更多费用与报销信息
 
 DE: Fragen und Antworten
 ZH: 问与答
@@ -70,7 +70,7 @@ DE: Diagnostik
 ZH: 诊断
 
 DE: Begleitung
-ZH: 陪伴
+ZH: 随访
 
 DE: Auswertung
 ZH: 评估
@@ -343,7 +343,7 @@ DE: Was die Studien zeigen
 ZH: 研究结果
 
 DE: Mehr zur Umweltmedizin
-ZH: 更多环境医学信息（德语）
+ZH: 更多环境医学信息
 
 DE: Apherese in Stuttgart
 ZH: 斯图加特的血液分离
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 ZH: 可以，购买后 14 天内无需说明理由。最简便的方式是通过
 
 DE: Vertrag widerrufen
-ZH: 撤销合同
+ZH: 撤回合同
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 ZH: ，您会收到收件确认。我们将通过原支付方式退款。
@@ -811,7 +811,7 @@ DE: Anrufen: 0711 40 79 50 02
 ZH: 致电：+49 711 40795002
 
 DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
-ZH: 首诊、长寿健康咨询、预先咨询和复诊均可通过 Doctolib（德语网站）全天候预约。也可为家属预约。
+ZH: 首诊、Longevity 咨询、预先咨询和复诊均可通过 Doctolib（德语网站）全天候预约。也可为家属预约。
 
 DE: Zu Doctolib
 ZH: 前往 Doctolib
@@ -1327,7 +1327,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 ZH: 斯图加特 INUSpheresis® 中心
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-ZH: 过滤血浆，减少有害物质
+ZH: 过滤血浆，减轻不良物质的负担
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 ZH: INUSpheresis® 俗称“洗血”，您的血浆在体外通过精细的特殊过滤器后再回输。过滤器会截留大分子蛋白、脂肪及与之结合的物质。留在过滤器中的物质可在实验室检测。我们是斯图加特地区唯一提供 INUSpheresis® 的机构。
@@ -1447,7 +1447,7 @@ DE: Was die INUSpherese® aus dem Plasma filtert
 ZH: INUSpheresis® 从血浆中过滤什么
 
 DE: Viele Stoffe im Blut schwimmen nicht frei, sondern sind an große Eiweiße und Fette gebunden. Genau hier setzt der Filter an. Er lässt kleine Bestandteile wie Wasser, Salze und die meisten Nährstoffe durch und hält größere Moleküle zurück, und mit ihnen vieles, was daran gebunden ist.
-ZH: 血液中的许多物质并非自由漂浮，而是与大分子蛋白和脂肪结合。过滤器正是在此发挥作用。它让水、盐和大多数营养物质等小成分通过，截留较大的分子，以及与之结合的大部分物质。
+ZH: 血液中的许多物质并非自由漂浮，而是与大分子蛋白和脂肪结合。过滤器正是在此发挥作用。它让水、盐和大多数营养物质等小成分通过，截留较大的分子，以及与之结合的许多物质。
 
 DE: Anders als beim Plasmaaustausch verlieren Sie dabei keine nennenswerten Mengen an Elektrolyten oder lebenswichtigen Eiweißen.
 ZH: 与血浆置换不同，您不会损失大量电解质或重要蛋白质。
@@ -1477,19 +1477,19 @@ DE: In Studien gemessen
 ZH: 研究中的测量结果
 
 DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
-ZH: 治疗后白细胞介素-6 和 CRP 明显降低。
+ZH: 治疗后白细胞介素-6 和 CRP 明显下降。
 
 DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 ZH: 治疗后某些自身抗体降低。
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-ZH: 在初步的小型研究中，血浆中的 PFAS 降低。在滤液中发现了微塑料痕迹。
+ZH: 在初步的小型研究中，血浆中的 PFAS 降低。滤液中出现了微塑料存在的迹象。
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
-ZH: 治疗后血脂明显降低。
+ZH: 治疗后血脂明显下降。
 
 DE: Fibrinogen war nach der Behandlung deutlich niedriger.
-ZH: 治疗后纤维蛋白原明显降低。
+ZH: 治疗后纤维蛋白原明显下降。
 
 DE: Was der Filter außerdem zurückhalten kann
 ZH: 过滤器还能截留什么
@@ -1519,7 +1519,7 @@ DE: Zur Studienlage:
 ZH: 关于证据现状：
 
 DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
-ZH: 研究表明，这些数值在治疗后立即明显降低。这是否以及如何影响个人的不适症状，尚未在大型对照研究中得到检验。
+ZH: 研究表明，这些数值在治疗后立即明显下降。这是否以及如何影响个人的不适症状，尚未在大型对照研究中得到检验。
 
 DE: Alle Studien mit Quellen und Grenzen
 ZH: 全部研究及来源与局限
@@ -1837,7 +1837,7 @@ DE: Tut das weh und ist es gut verträglich?
 ZH: 会疼吗？耐受性如何？
 
 DE: Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf.
-ZH: 您主要会感到肘窝处的针刺；治疗本身疼痛很轻。与所有涉及循环的治疗一样，可能出现头晕或淤青等副作用。我们会事先详细告知。
+ZH: 您主要会感到肘窝处的针刺；治疗本身疼痛很轻。与所有涉及循环的治疗一样，可能出现循环虚弱或淤青等副作用。我们会事先详细告知。
 
 DE: Wie viele Behandlungen brauche ich?
 ZH: 我需要多少次治疗？
@@ -2026,7 +2026,7 @@ DE: Ist die Behandlung gut verträglich?
 ZH: 治疗耐受性好吗？
 
 DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.
-ZH: 与所有涉及循环的治疗一样，可能出现副作用，例如头晕或淤青。由于使用肝素，我们还会事先检查您的凝血功能。我们会事先详细告知所有风险。
+ZH: 与所有涉及循环的治疗一样，可能出现副作用，例如循环虚弱或淤青。由于使用肝素，我们还会事先检查您的凝血功能。我们会事先详细告知所有风险。
 
 DE: Was kostet die H.E.L.P.-Apherese?
 ZH: H.E.L.P. 血液分离费用多少？
@@ -2050,7 +2050,7 @@ DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dra
 ZH: 面向希望了解自身健康状况并坚持下去的健康人群。在医生指导下，以测量代替承诺，并配以适合您日常生活的计划。
 
 DE: Longevity-Gespräch buchen
-ZH: 预约长寿健康咨询
+ZH: 预约Longevity 咨询
 
 DE: Alle Preise
 ZH: 全部价格
@@ -2059,7 +2059,7 @@ DE: Frau steht mit ausgebreiteten Armen in der Natur
 ZH: 在大自然中张开双臂站立的女性
 
 DE: Longevity-Gespräch
-ZH: 长寿健康咨询
+ZH: Longevity 咨询
 
 DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
 ZH: 与我们的医生一起：您的目标、您的经历、您已经在做的事。
@@ -2107,7 +2107,7 @@ DE: Longevity Kompass
 ZH: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-ZH: 长寿健康咨询、UMI Cell Profile 化验（约 45 项：细胞能量、细胞保护、隐性炎症）、ANS 测量、超声检查以及附个人计划的评估。
+ZH: Longevity 咨询、UMI Cell Profile 化验（约 45 项：细胞能量、细胞保护、隐性炎症）、ANS 测量、超声检查以及附个人计划的评估。
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
 ZH: （含 UMI Cell Profile 化验约 {€}）
@@ -2167,13 +2167,13 @@ DE: rund 45 Laborwerte
 ZH: 约 45 项实验室指标
 
 DE: Longevity-Check mit UMI Zellprofil.
-ZH: 使用 UMI Cell Profile 的长寿健康检查。
+ZH: 使用 UMI Cell Profile 的Longevity 检查。
 
 DE: rund 45 Laborwerte + Schwermetalle
 ZH: 约 45 项实验室指标 + 重金属
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-ZH: 使用 UMI Cell Profile Plus 的长寿健康检查。
+ZH: 使用 UMI Cell Profile Plus 的Longevity 检查。
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 ZH: 上腹部超声（肝、胆囊、胰腺、肾）
@@ -2224,7 +2224,7 @@ DE: Behandlungspakete · Messen und behandeln
 ZH: 治疗套餐 · 测量与治疗
 
 DE: Longevity Behandlungspakete
-ZH: 长寿健康治疗套餐
+ZH: Longevity 治疗套餐
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
 ZH: 两个套餐都从 Longevity Compass Plus 开始，将测量与有针对性的治疗相结合。每个价格涵盖整个套餐。
@@ -2239,13 +2239,13 @@ DE: Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.
 ZH: 全面诊断，另加一次输液和两次热疗。
 
 DE: Jahresbegleitung
-ZH: 全年陪伴
+ZH: 全年随访
 
 DE: Longevity 365
 ZH: =
 
 DE: Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.
-ZH: 为期一年的医疗陪伴，包括全面诊断和多种疗法。
+ZH: 为期一年的医疗随访，包括全面诊断和多种疗法。
 
 DE: (darin enthalten Labor UMI Zellprofil Plus 2× ca. {€})
 ZH: （含 UMI Cell Profile Plus 化验 2 次约 {€}）
@@ -2281,7 +2281,7 @@ DE: Paket · UMI Longevity
 ZH: 套餐 · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-ZH: Longevity Compass：您在斯图加特的长寿健康检查
+ZH: Longevity Compass：您在斯图加特的Longevity 检查
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
 ZH: 了解您的状况。Longevity Compass 测量对健康老龄化重要的内容：炎症、血糖、血脂、微量营养素和您的神经系统。之后您会获得一份个人计划。
@@ -2302,7 +2302,7 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 ZH: 另加重金属，可应要求另付费用在 6 个月后复查。价格约 {€}（含 UMI Cell Profile Plus 化验约 {€}）。
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-ZH: 以 Herbal Medicine 陪伴更年期。
+ZH: 借助草本知识度过更年期。
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 ZH: 潮热、夜不安眠、情绪起伏：许多女性想知道自己在这一阶段能做些什么。Evelyn Gentsch 在接受 Phytopraktikerin（植物疗法顾问）培训期间深入研究了更年期相关植物。她会介绍哪些植物在传统上被使用、目前对它们有哪些了解，以及在质量和相互作用方面需要注意什么。
@@ -2317,7 +2317,7 @@ DE: Was enthalten ist
 ZH: 包含内容
 
 DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
-ZH: 与医生进行长寿健康咨询（约 45 分钟）
+ZH: 与医生进行Longevity 咨询（约 45 分钟）
 
 DE: Laborprofil
 ZH: 实验室套餐
@@ -3561,7 +3561,7 @@ DE: Beschwerden nach Infektionen
 ZH: 感染后的不适
 
 DE: Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.
-ZH: 当感染或接种疫苗后不适持续存在。全面检查与陪伴。
+ZH: 当感染或接种疫苗后不适持续存在。全面检查与随访。
 
 DE: Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.
 ZH: 重金属、溶剂、PFAS：我们询问您的生活环境并进行针对性检测。
@@ -3696,7 +3696,7 @@ DE: Naturheilkunde und ganzheitliche Begleitung
 ZH: 自然疗法与整体陪伴
 
 DE: Begleitung bei anhaltender Erschöpfung
-ZH: 长期疲惫的陪伴
+ZH: 长期疲惫的随访与支持
 
 DE: Bei Interesse melden Sie sich bitte telefonisch.
 ZH: 如有兴趣，请致电联系我们。
@@ -5437,3 +5437,27 @@ ZH: 价格一览
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 ZH: 所有价格均为按德国医师收费标准（GOÄ）的预计费用。欢迎提前询问，我们会透明告知。如您希望，可获得书面费用估算。我们不提供折扣，但价格清晰。
+
+DE: <h1>Datenschutzerklärung
+ZH: 隐私政策
+
+DE: <h1>Gutscheinbedingungen
+ZH: 礼券条款
+
+DE: <h2>Ganzkörperhyperthermie
+ZH: 全身热疗
+
+DE: <h2>Infusionen
+ZH: 输液
+
+DE: <h2>Apherese
+ZH: 血液分离
+
+DE: <h3>Ganzkörperhyperthermie
+ZH: 全身热疗
+
+DE: <h3>Infusionen
+ZH: 输液
+
+DE: <h3>Apherese
+ZH: 血液分离

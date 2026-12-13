@@ -60,7 +60,7 @@ TITEL = {
     "energie-check": ("Energy Compass: sempre stanco? · UMI Stoccarda",
         "Energy Compass presso UMI Stoccarda: valutare l’esaurimento con neurostress, energia cellulare, micronutrienti, analisi del SNA e piano terapeutico. Prenotazione online."),
     "ueber-uns": ("Team · UMI Stoccarda",
-        "Conosca il team di UMI Stoccarda: dottoressa, naturopata e infermiere diplomate con esperienza in dialisi e aferesi."),
+        "Scopri il team di UMI Stoccarda: dottoressa, naturopata e infermiere diplomate con esperienza in dialisi e aferesi."),
     "long-covid-sprechstunde": ("Disturbi dopo infezioni · UMI Medicina Stoccarda",
         "Disturbi persistenti dopo un’infezione o una vaccinazione: valutazione approfondita e accompagnamento a Stoccarda-Vaihingen. Colloquio preliminare anche in video in caso di viaggio lungo."),
     "longevity/supplement-analyse": ("Analisi dei micronutrienti a Stoccarda · UMI Longevity",
@@ -91,7 +91,7 @@ UI = dict(
     internal="Medicina interna e check-up", overview="Panoramica", practice="Studio",
     reviews="Recensioni su Google", hours_label="Orari di apertura", hours="Dal lunedì al venerdì, dalle 8:30 alle 16:30",
     legal="Note legali", privacy="Privacy", cookie="Impostazioni cookie",
-    voucher_terms="Condizioni dei buoni", cancel="Recedere da un contratto", kompass="Longevity Compass",
+    voucher_terms="Condizioni dei buoni", cancel="Recedere dal contratto", kompass="Longevity Compass",
 )
 
 B.einrichten(

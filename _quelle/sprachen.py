@@ -100,14 +100,19 @@ def _fuellen(vorlage, betraege, lang):
     return vorlage
 
 
-def text(lang, roh, seite=""):
-    """Einen Textbaustein übersetzen. Gibt None zurück, wenn nichts zu tun ist (nur Zahlen/Zeichen)."""
+def text(lang, roh, seite="", tag=""):
+    """Einen Textbaustein übersetzen. Gibt None zurück, wenn nichts zu tun ist (nur Zahlen/Zeichen).
+
+    tag: Name des umschließenden Elements (z. B. h1). Steht in der Tabelle ein Eintrag
+    „DE: <h1>Text“, gilt er nur für diesen Text in diesem Element (z. B. Überschrift vs. Linktext)."""
     m = modul(lang)
     k, betraege = schluessel(roh)
     if not k or not re.search(r"[A-Za-zÄÖÜäöüß]", k):
         if betraege:
             return _fuellen(k, betraege, lang)
         return None
+    if tag and f"<{tag}>{k}" in m.T:
+        return _fuellen(m.T[f"<{tag}>{k}"], betraege, lang)
     if k in m.GLEICH:
         return _fuellen(k, betraege, lang) if betraege else None
     if k in m.T:
@@ -159,7 +164,8 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
     for i, t in enumerate(teile):
         if i % 2 == 0:
             if t.strip():
-                neu = text(lang, t, de_seite)
+                vor = re.match(r"<([a-zA-Z0-9]+)", teile[i - 1]) if i else None
+                neu = text(lang, t, de_seite, vor.group(1).lower() if vor else "")
                 if neu is not None:
                     vorne = t[:len(t) - len(t.lstrip())]
                     hinten = t[len(t.rstrip()):]
@@ -177,7 +183,10 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
         t = _ATTR.sub(attr, t)
         t = _LINK.sub(link, t)
         teile[i] = t
-    return "".join(teile)
+    html = "".join(teile)
+    for muster, ersatz in getattr(m, "NACH", []):  # Nacharbeit am übersetzten HTML (z. B. Leerzeichen nach 。)
+        html = re.sub(muster, ersatz, html)
+    return html
 
 
 _LRM = "\u200e"

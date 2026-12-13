@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 FR: Oui, dans les 14 jours suivant l’achat, sans avoir à vous justifier. Le plus simple est de passer par
 
 DE: Vertrag widerrufen
-FR: Résilier un contrat
+FR: Se rétracter du contrat
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 FR: ; vous recevez un accusé de réception. Nous remboursons le montant par le même moyen de paiement.
@@ -946,7 +946,7 @@ DE: Umweltmedizinisches Institut Stuttgart
 FR: Umweltmedizinisches Institut Stuttgart (Institut de médecine environnementale de Stuttgart)
 
 DE: Handelsregister: HRB 788067, Amtsgericht Stuttgart
-FR: Registre du commerce : HRB 788067, tribunal d’instance de Stuttgart (Amtsgericht Stuttgart)
+FR: Registre du commerce : HRB 788067, tribunal de première instance de Stuttgart (Amtsgericht Stuttgart)
 
 DE: Umsatzsteuer-Identifikationsnummer: DE359171405
 FR: Numéro de TVA intracommunautaire : DE359171405
@@ -1327,7 +1327,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 FR: Centre INUSpheresis® Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-FR: Filtrer le plasma sanguin, réduire les substances nocives
+FR: Filtrer le plasma sanguin, réduire la charge en substances indésirables
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 FR: Lors de l’INUSpheresis®, souvent appelée familièrement « lavage du sang », votre plasma sanguin passe à l’extérieur du corps par un filtre spécial très fin, puis vous est restitué. Le filtre retient les grosses protéines, les graisses et les substances qui y sont liées. Ce qui reste dans le filtre peut être analysé en laboratoire. Nous sommes le seul prestataire de l’INUSpheresis® dans la région de Stuttgart.
@@ -1396,7 +1396,7 @@ DE: Autoantikörper
 FR: Auto-anticorps
 
 DE: fehlgeleitete Antikörper
-FR: anticorps mal dirigés
+FR: anticorps dirigés contre l’organisme
 
 DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen richten.
 FR: Le système immunitaire produit des anticorps dirigés contre les propres structures du corps.
@@ -1483,7 +1483,7 @@ DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 FR: Certains auto-anticorps étaient plus bas après le traitement.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-FR: Les PFAS dans le plasma étaient plus bas dans de premières petites études. Des traces de microplastiques ont été trouvées dans le filtrat.
+FR: Les PFAS dans le plasma étaient plus bas dans de premières petites études. Des indices de microplastiques ont été relevés dans le filtrat.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
 FR: Les lipides sanguins étaient nettement plus bas après le traitement.
@@ -1579,10 +1579,10 @@ DE: So läuft es ab
 FR: Déroulement
 
 DE: Aufklärungsgespräch
-FR: Consultation d’information
+FR: Entretien d’information préalable (consentement éclairé)
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-FR: Antécédents, troubles, objectifs et contre-indications éventuelles. La consultation médicale a lieu au moins 24 heures avant le premier traitement, par téléphone si vous venez de loin.
+FR: Antécédents, troubles, objectifs et contre-indications éventuelles. L’entretien d’information médical a lieu au moins 24 heures avant le premier traitement, par téléphone si vous venez de loin.
 
 DE: Labor vorher (optional)
 FR: Analyses préalables (facultatives)
@@ -1789,7 +1789,7 @@ DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiag
 FR: Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
-FR: Consultation d’information préalable ({€}, comprise dans le prix du forfait)
+FR: Entretien d’information préalable ({€}, compris dans le prix du forfait)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
 FR: 2 traitements INUSpheresis® en 3 à 4 jours
@@ -1849,7 +1849,7 @@ DE: Was kostet die INUSpherese®?
 FR: Combien coûte l’INUSpheresis® ?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-FR: Coûts prévisionnels : consultation d’information {€}, deux traitements en 3 à 4 jours {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
+FR: Coûts prévisionnels : entretien d’information {€}, deux traitements en 3 à 4 jours {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
 
 DE: Zahlt das meine Krankenkasse?
 FR: Mon assurance maladie prend-elle en charge les frais ?
@@ -1897,7 +1897,7 @@ DE: Nur nach ärztlicher Prüfung
 FR: Uniquement après évaluation médicale
 
 DE: Aufklärungsgespräch vereinbaren
-FR: Prendre rendez-vous pour une consultation d’information
+FR: Prendre rendez-vous pour un entretien d’information
 
 DE: Vergleich der Verfahren
 FR: Comparaison des procédés
@@ -1981,7 +1981,7 @@ DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
 FR: . Coûts prévisionnels selon la GOÄ :
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
-FR: Deux séances en quelques jours, consultation d’information comprise
+FR: Deux séances en quelques jours, entretien d’information compris
 
 DE: Jede weitere Sitzung
 FR: Chaque séance supplémentaire
@@ -2032,7 +2032,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 FR: Combien coûte l’aphérèse H.E.L.P. ?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-FR: Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : consultation d’information env. {€}, deux séances en quelques jours consultation d’information comprise env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
+FR: Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : entretien d’information env. {€}, deux séances en quelques jours entretien d’information compris env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 FR: Nous décidons ensemble si l’aphérèse H.E.L.P. vous convient,
@@ -4629,7 +4629,7 @@ DE: Wie läuft eine Sitzung ab?
 FR: Comment se déroule une séance ?
 
 DE: Vorgespräch und Aufklärung
-FR: Entretien préalable et information
+FR: Entretien préalable et information (consentement éclairé)
 
 DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
 FR: Examen médical, exclusion des contre-indications.
@@ -5437,3 +5437,27 @@ FR: Les prix en un coup d’œil
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 FR: Tous les prix sont des coûts prévisionnels selon la nomenclature allemande des honoraires médicaux (GOÄ). N’hésitez pas à nous interroger à l’avance, nous vous renseignons en toute transparence. Sur demande, vous recevez un devis écrit. Pas de remises chez nous, mais des prix clairs.
+
+DE: <h1>Datenschutzerklärung
+FR: Politique de confidentialité
+
+DE: <h1>Gutscheinbedingungen
+FR: Conditions des bons cadeaux
+
+DE: <h2>Ganzkörperhyperthermie
+FR: Hyperthermie corps entier
+
+DE: <h2>Infusionen
+FR: Perfusions
+
+DE: <h2>Apherese
+FR: Aphérèse
+
+DE: <h3>Ganzkörperhyperthermie
+FR: Hyperthermie corps entier
+
+DE: <h3>Infusionen
+FR: Perfusions
+
+DE: <h3>Apherese
+FR: Aphérèse

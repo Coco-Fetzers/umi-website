@@ -1006,7 +1006,7 @@ DE: Verbraucherstreitbeilegung
 RU: Урегулирование потребительских споров
 
 DE: Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
-RU: Мы не готовы и не обязаны участвовать в процедуре урегулирования споров в арбитражной комиссии по защите прав потребителей.
+RU: Мы не готовы и не обязаны участвовать в процедуре урегулирования споров в органе по внесудебному урегулированию потребительских споров.
 
 DE: Haftung für Inhalte und Links
 RU: Ответственность за содержание и ссылки
@@ -1183,7 +1183,7 @@ DE: Energie-Kompass
 RU: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
-RU: При длительном истощении без ясной причины.
+RU: При длительном истощении без чётких результатов обследований.
 
 DE: Zum Energie-Kompass →
 RU: К Energy Compass →
@@ -1327,7 +1327,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 RU: Центр INUSpheresis® Штутгарт
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-RU: Фильтровать плазму крови, снижать вредные вещества
+RU: Фильтрация плазмы крови, снижение нагрузки нежелательными веществами
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 RU: При INUSpheresis®, которую в обиходе часто называют «очисткой крови», Ваша плазма крови пропускается вне организма через тонкий специальный фильтр и затем возвращается. Фильтр задерживает крупные белки, жиры и связанные с ними вещества. То, что остаётся в фильтре, можно исследовать в лаборатории. Мы единственный центр INUSpheresis® в регионе Штутгарта.
@@ -1477,19 +1477,19 @@ DE: In Studien gemessen
 RU: Измерено в исследованиях
 
 DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
-RU: Интерлейкин-6 и CRP после лечения были значительно ниже.
+RU: Интерлейкин-6 и CRP после лечения были заметно ниже.
 
 DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 RU: Некоторые аутоантитела после лечения были ниже.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-RU: В первых небольших исследованиях PFAS в плазме были ниже. В фильтрате обнаружены следы микропластика.
+RU: В первых небольших исследованиях PFAS в плазме были ниже. В фильтрате были обнаружены признаки присутствия микропластика.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
-RU: Липиды крови после лечения были значительно ниже.
+RU: Липиды крови после лечения были заметно ниже.
 
 DE: Fibrinogen war nach der Behandlung deutlich niedriger.
-RU: Фибриноген после лечения был значительно ниже.
+RU: Фибриноген после лечения был заметно ниже.
 
 DE: Was der Filter außerdem zurückhalten kann
 RU: Что ещё может задерживать фильтр
@@ -1519,7 +1519,7 @@ DE: Zur Studienlage:
 RU: О доказательной базе:
 
 DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
-RU: Исследования показывают, что эти значения сразу после лечения значительно ниже. Влияет ли это на индивидуальные жалобы и как, в крупных контролируемых исследованиях ещё не изучалось.
+RU: Исследования показывают, что эти значения сразу после лечения заметно ниже. Влияет ли это на индивидуальные жалобы и как, в крупных контролируемых исследованиях ещё не изучалось.
 
 DE: Alle Studien mit Quellen und Grenzen
 RU: Все исследования с источниками и ограничениями
@@ -1582,7 +1582,7 @@ DE: Aufklärungsgespräch
 RU: Разъяснительная консультация
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-RU: Анамнез, жалобы, цели и возможные противопоказания. Консультация врача проходит не менее чем за 24 часа до первой процедуры, при приезде издалека — по телефону.
+RU: Анамнез, жалобы, цели и возможные противопоказания. Консультация врача проходит не менее чем за 24 часа до первой процедуры, при приезде издалека возможно также по телефону.
 
 DE: Labor vorher (optional)
 RU: Предварительные анализы (по желанию)
@@ -1594,7 +1594,7 @@ DE: Zwei Behandlungen
 RU: Две процедуры
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
-RU: Вы удобно лежите, в локтевой сгиб каждой руки ставится доступ. Около 2–3 часов, наша команда всё время рядом. Обычно две процедуры с интервалом в два-три дня.
+RU: Вы удобно лежите, в локтевой сгиб каждой руки устанавливается венозный катетер. Около 2–3 часов, наша команда всё время рядом. Обычно две процедуры с интервалом в два-три дня.
 
 DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
 RU: Сравнение показателей до и после, по желанию с анализом элюата.
@@ -1684,7 +1684,7 @@ DE: H.E.L.P.-Apherese
 RU: Аферез H.E.L.P.
 
 DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
-RU: Отфильтровывает липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов)
+RU: Отфильтровывает липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (microclots)
 
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
 RU: Применение вне зарегистрированных показаний, только после врачебной оценки ·
@@ -1891,7 +1891,7 @@ DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 RU: Применение вне зарегистрированных показаний, только после врачебной оценки
 
 DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-RU: Аферез H.E.L.P. — метод афереза, применяемый уже более 30 лет. Ваша плазма крови обрабатывается вне организма: липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов), осаждаются и отфильтровываются. Затем Вы получаете свою плазму обратно.
+RU: Аферез H.E.L.P. — метод афереза, применяемый уже более 30 лет. Ваша плазма крови обрабатывается вне организма: липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (microclots), осаждаются и отфильтровываются. Затем Вы получаете свою плазму обратно.
 
 DE: Nur nach ärztlicher Prüfung
 RU: Только после врачебной оценки
@@ -1912,7 +1912,7 @@ DE: Ausfällen statt nur filtern
 RU: Осаждать, а не только фильтровать
 
 DE: Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.
-RU: Сначала кровь разделяется на клетки крови и плазму. В плазму добавляют гепарин и кислый буфер. Из-за этого меняется pH, и некоторые компоненты, такие как липиды крови и белки свёртывания (например, фибриноген), выпадают в осадок. Фильтр их задерживает. Эти белки могут участвовать в образовании мельчайших сгустков крови (микротромбов).
+RU: Сначала кровь разделяется на клетки крови и плазму. В плазму добавляют гепарин и кислый буфер. Из-за этого меняется pH, и некоторые компоненты, такие как липиды крови и белки свёртывания (например, фибриноген), выпадают в осадок. Фильтр их задерживает. Эти белки могут участвовать в образовании мельчайших сгустков крови (microclots).
 
 DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.
 RU: Затем плазма снова нейтрализуется, соединяется с Вашими клетками крови и возвращается через вену другой руки.
@@ -1939,7 +1939,7 @@ DE: ein Gerinnungseiweiß
 RU: белок свёртывания
 
 DE: Microclots
-RU: Микротромбы
+RU: Микросгустки (microclots)
 
 DE: kleinste Gerinnsel im Blut
 RU: мельчайшие сгустки в крови
@@ -2008,7 +2008,7 @@ DE: Was ist der Unterschied zur INUSpherese®?
 RU: Чем он отличается от INUSpheresis®?
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-RU: Оба метода обрабатывают плазму крови вне организма. INUSpheresis® фильтрует по размеру молекул. При аферезе H.E.L.P. определённые компоненты осаждаются с помощью гепарина и кислого буфера, а затем отфильтровываются. В основном отфильтровываются липиды крови и белки свёртывания, например фибриноген, которые могут участвовать в образовании мельчайших сгустков крови (микротромбов).
+RU: Оба метода обрабатывают плазму крови вне организма. INUSpheresis® фильтрует по размеру молекул. При аферезе H.E.L.P. определённые компоненты осаждаются с помощью гепарина и кислого буфера, а затем отфильтровываются. В основном отфильтровываются липиды крови и белки свёртывания, например фибриноген, которые могут участвовать в образовании мельчайших сгустков крови (microclots).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 RU: Что означает «вне зарегистрированных показаний» (off-label)?
@@ -2167,13 +2167,13 @@ DE: rund 45 Laborwerte
 RU: около 45 лабораторных показателей
 
 DE: Longevity-Check mit UMI Zellprofil.
-RU: Чек-ап долголетия с UMI Cell Profile.
+RU: Longevity-чек-ап с UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 RU: около 45 лабораторных показателей + тяжёлые металлы
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-RU: Чек-ап долголетия с UMI Cell Profile Plus.
+RU: Longevity-чек-ап с UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 RU: УЗИ верхней части живота (печень, желчный пузырь, поджелудочная железа, почки)
@@ -2281,10 +2281,10 @@ DE: Paket · UMI Longevity
 RU: Пакет · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-RU: Longevity Compass: Ваш чек-ап долголетия в Штутгарте
+RU: Longevity Compass: Ваш Longevity-чек-ап в Штутгарте
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
-RU: Узнайте, где Вы находитесь. Longevity Compass измеряет то, что важно для здорового старения: воспаление, сахар крови, липиды крови, микроэлементы и Вашу нервную систему. После этого Вы получаете личный план.
+RU: Узнайте, где Вы находитесь. Longevity Compass измеряет то, что важно для здорового старения: воспаление, сахар крови, липиды крови, микронутриенты и Вашу нервную систему. После этого Вы получаете личный план.
 
 DE: Entspannte Frau auf dem Sofa
 RU: Расслабленная женщина на диване
@@ -2404,7 +2404,7 @@ DE: Was passiert nach dem Check?
 RU: Что будет после чек-апа?
 
 DE: Du bekommst einen Plan. Je nach Ergebnis kann das Ernährung, Bewegung, Mikronährstoffe, eine Infusion oder einfach ein Check-in in sechs Monaten sein.
-RU: Вы получаете план. В зависимости от результатов это может касаться питания, движения, микроэлементов, инфузии или просто контрольной встречи через шесть месяцев.
+RU: Вы получаете план. В зависимости от результатов это может касаться питания, движения, микронутриентов, инфузии или просто контрольной встречи через шесть месяцев.
 
 DE: Nach dem Check: gezielt auftanken.
 RU: После чек-апа: целенаправленно восполнить силы.
@@ -4497,7 +4497,7 @@ DE: Oxyvenierung nach Dr. Regelsberger
 RU: Оксивенация по д-ру Регельсбергеру
 
 DE: Bei der Oxyvenierung, auch intravenöse Sauerstofftherapie genannt, gibt ein spezielles Gerät medizinischen Sauerstoff in sehr kleinen Portionen langsam über einen Zugang in die Vene. Dort verteilen sich die feinen Sauerstoffbläschen und werden vom Blut aufgenommen. Nach dem Behandlungskonzept von Dr. Regelsberger geht es dabei um die Regulation der Gefäße und der feinsten Blutgefäße (Mikrozirkulation). Sie liegen dabei bequem und werden die ganze Zeit betreut.
-RU: При оксивенации, также называемой внутривенной кислородной терапией, специальный аппарат медленно вводит медицинский кислород очень маленькими порциями через доступ в вену. Там мелкие пузырьки кислорода распределяются и поглощаются кровью. По концепции лечения д-ра Регельсбергера речь идёт о регуляции сосудов и мельчайших кровеносных сосудов (микроциркуляции). Вы удобно лежите, и за Вами всё время наблюдают.
+RU: При оксивенации, также называемой внутривенной кислородной терапией, специальный аппарат медленно вводит медицинский кислород очень маленькими порциями через венозный катетер. Там мелкие пузырьки кислорода распределяются и поглощаются кровью. По концепции лечения д-ра Регельсбергера речь идёт о регуляции сосудов и мельчайших кровеносных сосудов (микроциркуляции). Вы удобно лежите, и за Вами всё время наблюдают.
 
 DE: Dauer:
 RU: Продолжительность:
@@ -4539,7 +4539,7 @@ DE: erhöhte Blutungsneigung oder Gerinnungsstörung
 RU: повышенная кровоточивость или нарушение свёртывания
 
 DE: Unverträglichkeit gegenüber Materialien des Zugangs
-RU: Непереносимость материалов доступа
+RU: Непереносимость материалов венозного катетера
 
 DE: Medikamente, die lichtempfindlich machen, prüfen wir vorher
 RU: Лекарства, повышающие светочувствительность, мы проверяем заранее
@@ -5437,3 +5437,27 @@ RU: Цены в обзоре
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 RU: Все цены — ориентировочная стоимость по немецкому тарифу врачебных услуг (GOÄ). Спрашивайте нас заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету. Скидок у нас нет, зато есть понятные цены.
+
+DE: <h1>Datenschutzerklärung
+RU: Политика конфиденциальности
+
+DE: <h1>Gutscheinbedingungen
+RU: Условия сертификатов
+
+DE: <h2>Ganzkörperhyperthermie
+RU: Общая гипертермия
+
+DE: <h2>Infusionen
+RU: Инфузии
+
+DE: <h2>Apherese
+RU: Аферез
+
+DE: <h3>Ganzkörperhyperthermie
+RU: Общая гипертермия
+
+DE: <h3>Infusionen
+RU: Инфузии
+
+DE: <h3>Apherese
+RU: Аферез

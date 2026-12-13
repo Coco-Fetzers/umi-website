@@ -91,7 +91,7 @@ UI = dict(
     internal="Médecine interne et bilans de santé", overview="Vue d’ensemble", practice="Cabinet",
     reviews="Avis sur Google", hours_label="Horaires d’ouverture", hours="Du lundi au vendredi, de 8 h 30 à 16 h 30",
     legal="Mentions légales", privacy="Confidentialité", cookie="Paramètres des cookies",
-    voucher_terms="Conditions des bons cadeaux", cancel="Résilier un contrat", kompass="Longevity Compass",
+    voucher_terms="Conditions des bons cadeaux", cancel="Se rétracter du contrat", kompass="Longevity Compass",
 )
 
 B.einrichten(

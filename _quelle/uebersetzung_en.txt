@@ -637,7 +637,7 @@ DE: eine Infusion aus dem
 EN: an infusion from the
 
 DE: Infusionsmenü
-EN: infusion menu
+EN: Infusion Menu
 
 DE: oder ein Vorgespräch
 EN: or a preliminary consultation
@@ -769,7 +769,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 EN: Yes, within 14 days of purchase without giving reasons. The easiest way is via
 
 DE: Vertrag widerrufen
-EN: Cancel a contract
+EN: Withdraw from contract
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 EN: ; you will receive a confirmation of receipt. We refund the amount using the same means of payment.
@@ -1104,7 +1104,7 @@ DE: 3.6 Verantwortung und Übermittlung in die USA
 EN: 3.6 Responsibility and transfer to the USA
 
 DE: Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu:
-EN: For Google Analytics, Google processes the data on our behalf (Art. 28 GDPR). For ad measurement with Google Ads, Google is partly responsible itself; the Google Ads data protection terms apply. Google may transfer data to Google LLC in the USA. Google LLC is certified under the EU-US Data Privacy Framework. An adequacy decision of the EU Commission exists for these transfers (Art. 45 GDPR). More information:
+EN: For Google Analytics, Google processes the data on our behalf (Art. 28 GDPR). For ad measurement with Google Ads, Google is partly an independent controller; the Google Ads data protection terms apply. Google may transfer data to Google LLC in the USA. Google LLC is certified under the EU-US Data Privacy Framework. An adequacy decision of the EU Commission exists for these transfers (Art. 45 GDPR). More information:
 
 DE: Datenschutzerklärung von Google
 EN: Google privacy policy
@@ -1351,7 +1351,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 EN: INUSpheresis® Centre Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-EN: Filtering blood plasma, reducing harmful substances
+EN: Filtering blood plasma, reducing the burden of unwanted substances
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 EN: In INUSpheresis®, often colloquially called “blood washing”, your blood plasma is passed through a fine special filter outside the body and then returned. The filter retains large proteins, fats and substances bound to them. What remains in the filter can be examined in the lab. We are the only provider of INUSpheresis® in the Stuttgart region.
@@ -1501,19 +1501,19 @@ DE: In Studien gemessen
 EN: Measured in studies
 
 DE: Interleukin-6 und CRP waren nach der Behandlung deutlich niedriger.
-EN: Interleukin-6 and CRP were significantly lower after treatment.
+EN: Interleukin-6 and CRP were markedly lower after treatment.
 
 DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 EN: Certain autoantibodies were lower after treatment.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-EN: PFAS in plasma were lower in first small studies. Traces of microplastics were found in the filtrate.
+EN: PFAS in plasma were lower in first small studies. Indications of microplastics were found in the filtrate.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
-EN: Blood lipids were significantly lower after treatment.
+EN: Blood lipids were markedly lower after treatment.
 
 DE: Fibrinogen war nach der Behandlung deutlich niedriger.
-EN: Fibrinogen was significantly lower after treatment.
+EN: Fibrinogen was markedly lower after treatment.
 
 DE: Was der Filter außerdem zurückhalten kann
 EN: What else the filter can retain
@@ -1543,7 +1543,7 @@ DE: Zur Studienlage:
 EN: On the evidence:
 
 DE: Studien zeigen, dass diese Werte direkt nach der Behandlung deutlich niedriger sind. Ob und wie sich das auf einzelne Beschwerden auswirkt, ist in großen kontrollierten Studien noch nicht untersucht.
-EN: Studies show that these values are significantly lower directly after treatment. Whether and how this affects individual complaints has not yet been examined in large controlled studies.
+EN: Studies show that these values are markedly lower directly after treatment. Whether and how this affects individual complaints has not yet been examined in large controlled studies.
 
 DE: Alle Studien mit Quellen und Grenzen
 EN: All studies with sources and limitations
@@ -1603,10 +1603,10 @@ DE: So läuft es ab
 EN: How it works
 
 DE: Aufklärungsgespräch
-EN: Informed consent consultation
+EN: Informed-consent discussion
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-EN: Medical history, complaints, goals and possible contraindications. The medical consultation takes place at least 24 hours before the first treatment, and by phone if you are travelling from far away.
+EN: Medical history, complaints, goals and possible contraindications. The medical informed-consent discussion takes place at least 24 hours before the first treatment, and by phone if you are travelling from far away.
 
 DE: Labor vorher (optional)
 EN: Lab tests beforehand (optional)
@@ -1813,7 +1813,7 @@ DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiag
 EN: The starting point: two treatments within 3 to 4 days, with accompanying diagnostics.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
-EN: Informed consent consultation beforehand ({€}, included in the package price)
+EN: Informed-consent discussion beforehand ({€}, included in the package price)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
 EN: 2 INUSpheresis® treatments within 3 to 4 days
@@ -1873,7 +1873,7 @@ DE: Was kostet die INUSpherese®?
 EN: How much does INUSpheresis® cost?
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-EN: Expected costs: informed consent consultation {€}, two treatments within 3 to 4 days {€}, follow-up treatments {€} each. The two treatments include examinations, monitoring and accompanying infusions. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
+EN: Expected costs: informed-consent discussion {€}, two treatments within 3 to 4 days {€}, follow-up treatments {€} each. The two treatments include examinations, monitoring and accompanying infusions. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
 
 DE: Zahlt das meine Krankenkasse?
 EN: Will my health insurance pay for it?
@@ -1923,7 +1923,7 @@ DE: Nur nach ärztlicher Prüfung
 EN: Only after medical assessment
 
 DE: Aufklärungsgespräch vereinbaren
-EN: Book an informed consent consultation
+EN: Book an informed-consent discussion
 
 DE: Vergleich der Verfahren
 EN: Comparison of procedures
@@ -2007,7 +2007,7 @@ DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
 EN: . Expected costs according to GOÄ:
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
-EN: Two sessions within a few days, including informed consent consultation
+EN: Two sessions within a few days, including informed-consent discussion
 
 DE: Jede weitere Sitzung
 EN: Each further session
@@ -2058,7 +2058,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 EN: How much does H.E.L.P. apheresis cost?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-EN: We will offer H.E.L.P. apheresis from early 2027. Expected costs according to GOÄ: informed consent consultation approx. {€}, two sessions within a few days including the informed consent consultation approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
+EN: We will offer H.E.L.P. apheresis from early 2027. Expected costs according to GOÄ: informed-consent discussion approx. {€}, two sessions within a few days including the informed-consent discussion approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 EN: We decide together whether H.E.L.P. apheresis is right for you,
@@ -2332,7 +2332,7 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 EN: Heavy metals in addition, with a follow-up check after 6 months on request for an extra charge. Price approx. {€} (includes lab UMI Cell Profile Plus approx. {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-EN: Supporting the menopause with herbal medicine.
+EN: Navigating the menopause with herbal knowledge.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
 EN: Hot flushes, restless nights, changing moods: many women want to know what they can do themselves during this time. Evelyn Gentsch studied plants in the menopause in depth during her training as a Phytopraktikerin (herbal consultant). She explains which plants are traditionally used, what is known about them and what to look out for regarding quality and interactions.
@@ -2529,13 +2529,13 @@ DE: Gültigkeit, Restwert und alle Regeln:
 EN: Validity, remaining value and all rules:
 
 DE: › Vertrag widerrufen
-EN: › Withdraw from a contract
+EN: › Withdraw from contract
 
 DE: Sie haben online einen Gutschein bei UMI Stuttgart gekauft und möchten den Kauf widerrufen? Das geht innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Füllen Sie bitte die drei Felder aus und klicken Sie auf „Widerruf bestätigen“. Den Betrag erstatten wir über dasselbe Zahlungsmittel, spätestens innerhalb von 14 Tagen. Details in der
 EN: Have you bought a voucher from UMI Stuttgart online and would like to withdraw from the purchase? You can do so within 14 days of purchase without giving reasons. Please fill in the three fields and click “Confirm withdrawal”. We refund the amount using the same means of payment, at the latest within 14 days. Details in the
 
 DE: Widerrufsbelehrung
-EN: cancellation policy
+EN: withdrawal information
 
 DE: Ihr Name
 EN: Your name
@@ -2631,7 +2631,7 @@ DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sic
 EN: Reimbursement by private health insurers or government allowance schemes (Beihilfe) depends on their terms. Preventive services are usually not reimbursed.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
-EN: Cancellation policy for vouchers bought online
+EN: Information on withdrawal for vouchers bought online
 
 DE: Widerrufsrecht
 EN: Right of withdrawal
@@ -2805,7 +2805,7 @@ DE: 3 · Infusionen
 EN: 3 · Infusions
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
-EN: Every price includes a short medical consultation before the infusion. The same infusion again within 4 weeks costs approx. {€} less, NAD+ approx. {€} less, because the consultation is then not charged again. Before the first NAD+ infusion there is a detailed information consultation, included in the price. A course costs the sum of the individual infusions.
+EN: Every price includes a short medical consultation before the infusion. The same infusion again within 4 weeks costs approx. {€} less, NAD+ approx. {€} less, because the consultation is then not charged again. Before the first NAD+ infusion there is a detailed informed-consent discussion, included in the price. A course costs the sum of the individual infusions.
 
 DE: Winter
 EN: =
@@ -2919,7 +2919,7 @@ DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese 
 EN: Individual treatments and courses. Accompanying infusions are included in the price for INUSpheresis®.
 
 DE: INUSpherese, Aufklärungsgespräch
-EN: INUSpheresis®, information consultation
+EN: INUSpheresis®, informed-consent discussion
 
 DE: einmalig
 EN: one-off
@@ -2937,7 +2937,7 @@ DE: je Behandlung, mit Begleitinfusion
 EN: per treatment, with accompanying infusion
 
 DE: H.E.L.P.-Apherese, Aufklärungsgespräch
-EN: H.E.L.P. apheresis, information consultation
+EN: H.E.L.P. apheresis, informed-consent discussion
 
 DE: H.E.L.P.-Apherese, Sitzung
 EN: H.E.L.P. apheresis, session
@@ -3033,7 +3033,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 EN: What does blood purification (apheresis) cost?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-EN: INUSpheresis® under the GOÄ: information consultation approx. {€}, two treatments within 3 to 4 days approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
+EN: INUSpheresis® under the GOÄ: informed-consent discussion approx. {€}, two treatments within 3 to 4 days approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
 
 DE: Zahlt die private Krankenversicherung?
 EN: Will private health insurance pay?
@@ -3540,7 +3540,7 @@ DE: Fragen zur Studienlage?
 EN: Questions about the evidence?
 
 DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
-EN: We are happy to discuss them in the information consultation on INUSpheresis®.
+EN: We are happy to discuss them in the informed-consent discussion on INUSpheresis®.
 
 DE: Zur INUSpherese®
 EN: To INUSpheresis®
@@ -3612,7 +3612,7 @@ DE: Paket
 EN: Package
 
 DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-EN: Two treatments within 3 to 4 days with measurements before and after and accompanying infusions. Plus a one-off information consultation for approx. {€}.
+EN: Two treatments within 3 to 4 days with measurements before and after and accompanying infusions. Plus a one-off informed-consent discussion for approx. {€}.
 
 DE: Zum Paket →
 EN: To the package →
@@ -4218,7 +4218,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 EN: per infusion, including a medical consultation.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-EN: * Before the first infusion, our doctor holds a detailed information consultation, included in the price. If you receive the infusion again within 4 weeks, the consultation is not charged again and the infusion costs approx. {€} less. Billed under the GOÄ after treatment.
+EN: * Before the first infusion, our doctor holds a detailed informed-consent discussion, included in the price. If you receive the infusion again within 4 weeks, the consultation is not charged again and the infusion costs approx. {€} less. Billed under the GOÄ after treatment.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 EN: In addition to medical care, our phytopractitioner Evelyn Gentsch offers advice on medicinal plants in everyday life, for example on preparation or interactions. It does not replace treatment.
@@ -4491,7 +4491,7 @@ DE: ca. {€} je Sitzung
 EN: approx. {€} per session
 
 DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-EN: plus a one-off approx. {€} for the information consultation. We decide together how many sessions make sense.
+EN: plus a one-off approx. {€} for the informed-consent discussion. We decide together how many sessions make sense.
 
 DE: nach Regelsberger, 12 Sitzungen
 EN: according to Regelsberger, 12 sessions
@@ -4500,7 +4500,7 @@ DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene g
 EN: Medical oxygen is given slowly in small portions via a vein, using a purpose-built device. The oxygen administration takes about 10 to 30 minutes.
 
 DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
-EN: Single session approx. {€}, plus a one-off approx. {€} for the information consultation (included in the course price)
+EN: Single session approx. {€}, plus a one-off approx. {€} for the informed-consent discussion (included in the course price)
 
 DE: Oxyvenierung buchen
 EN: Book oxyvenation
@@ -4650,7 +4650,7 @@ DE: Je Sitzung ca. {€}
 EN: Per session approx. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-EN: , plus a one-off approx. {€} for the information consultation · under the GOÄ
+EN: , plus a one-off approx. {€} for the informed-consent discussion · under the GOÄ
 
 DE: Zu den Regenerationskuren
 EN: To the Regeneration Programmes
@@ -4659,7 +4659,7 @@ DE: Wie läuft eine Sitzung ab?
 EN: What happens in a session?
 
 DE: Vorgespräch und Aufklärung
-EN: Preliminary consultation and information
+EN: Preliminary consultation and informed-consent discussion
 
 DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
 EN: Medical examination, ruling out contraindications.
@@ -4782,7 +4782,7 @@ DE: Was kostet eine Ganzkörperhyperthermie?
 EN: What does whole-body hyperthermia cost?
 
 DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-EN: A session costs approx. {€}, plus a one-off approx. {€} for the information consultation. We decide together how many sessions make sense.
+EN: A session costs approx. {€}, plus a one-off approx. {€} for the informed-consent discussion. We decide together how many sessions make sense.
 
 DE: › Diagnostik
 EN: › Diagnostics
@@ -5067,7 +5067,7 @@ DE: NAD+-Infusion und NAD+-Kur in Stuttgart
 EN: NAD+ infusion and NAD+ course in Stuttgart
 
 DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
-EN: NAD+ is a coenzyme involved in energy metabolism in every cell. At UMI you receive 250 mg of NAD+ as an infusion, slowly over about 3 hours. Before the first infusion, the doctor holds a detailed information consultation with you. Individually or as a course of 5 or 10 infusions.
+EN: NAD+ is a coenzyme involved in energy metabolism in every cell. At UMI you receive 250 mg of NAD+ as an infusion, slowly over about 3 hours. Before the first infusion, the doctor holds a detailed informed-consent discussion with you. Individually or as a course of 5 or 10 infusions.
 
 DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
 EN: Price: approx. {€} per infusion, including a medical consultation
@@ -5079,7 +5079,7 @@ DE: Frau entspannt sich mit einer Tasse Tee
 EN: Woman relaxing with a cup of tea
 
 DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
-EN: Detailed information consultation before the first infusion, checking whether NAD+ suits you, a short consultation before each further one
+EN: Detailed informed-consent discussion before the first infusion, checking whether NAD+ suits you, a short consultation before each further one
 
 DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
 EN: NAD+ 250 mg in a calm atmosphere, slowly over about 3 hours
@@ -5208,7 +5208,7 @@ DE: Kurzes ärztliches Gespräch
 EN: Short medical consultation
 
 DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
-EN: before each infusion: How are you, is the infusion right for you today? For NAD+, the doctor holds a detailed information consultation before the first infusion.**
+EN: before each infusion: How are you, is the infusion right for you today? For NAD+, the doctor holds a detailed informed-consent discussion before the first infusion.**
 
 DE: in Ruhe, unter Aufsicht.
 EN: calmly, under supervision.
@@ -5217,7 +5217,7 @@ DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erh�
 EN: Every price includes a short medical consultation before the infusion. If you receive the same infusion again within 4 weeks, the consultation is not charged again. The infusion then costs approx. {€} less, NAD+ approx. {€} less. Billed under the GOÄ after treatment.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
-EN: Before the first infusion, our doctor holds a detailed information consultation. It is included in the price.
+EN: Before the first infusion, our doctor holds a detailed informed-consent discussion. It is included in the price.
 
 DE: Warum ärztlich?
 EN: Why medical?
@@ -5238,7 +5238,7 @@ DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
 EN: For which infusions is the consultation more detailed?
 
 DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
-EN: For NAD+. Before the first infusion, our doctor holds a detailed information consultation, so we plan more time for the first appointment. This is also included in the price.
+EN: For NAD+. Before the first infusion, our doctor holds a detailed informed-consent discussion, so we plan more time for the first appointment. This is also included in the price.
 
 DE: Muss ich vorher ein Formular ausfüllen?
 EN: Do I have to fill in a form beforehand?
@@ -5467,3 +5467,27 @@ EN: Prices at a glance
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 EN: All prices are estimated costs under the German fee schedule for physicians (GOÄ). Feel free to ask us in advance; we will give you transparent information. On request you will receive a written cost estimate. We do not give discounts, but we do have clear prices.
+
+DE: <h1>Datenschutzerklärung
+EN: Privacy Policy
+
+DE: <h1>Gutscheinbedingungen
+EN: Voucher Terms
+
+DE: <h2>Ganzkörperhyperthermie
+EN: Whole-body hyperthermia
+
+DE: <h2>Infusionen
+EN: Infusions
+
+DE: <h2>Apherese
+EN: Apheresis
+
+DE: <h3>Ganzkörperhyperthermie
+EN: Whole-body hyperthermia
+
+DE: <h3>Infusionen
+EN: Infusions
+
+DE: <h3>Apherese
+EN: Apheresis

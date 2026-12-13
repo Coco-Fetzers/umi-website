@@ -25,7 +25,7 @@ DE: Brotkrumen
 AR: مسار التنقل
 
 DE: UMI Medizin
-AR: UMI الطب
+AR: UMI Medicine
 
 DE: UMI Longevity
 AR: =
@@ -289,7 +289,7 @@ DE: Prävention für langfristige Gesundheit.
 AR: وقاية من أجل صحة طويلة الأمد.
 
 DE: UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
-AR: يجمع UMI Stuttgart بين التشخيص الشامل وإجراءات نادرًا ما تتوفر في مكان آخر في المنطقة. للأشخاص الذين يعانون من شكاوى مستمرة، ولكل من يريد أن يبقى بصحة جيدة. نجمع بين تشخيص الطب التقليدي والطب البيئي والفصادة والعلاج الطبيعي.
+AR: يجمع UMI Stuttgart بين التشخيص الشامل وإجراءات نادرًا ما تتوفر في مكان آخر في المنطقة. للأشخاص الذين يعانون من شكاوى مستمرة، ولكل من يريد أن يبقى بصحة جيدة. نجمع بين تشخيص الطب الحديث والطب البيئي وفصادة البلازما والطب الطبيعي.
 
 DE: Team kennenlernen
 AR: تعرّفوا على الفريق
@@ -298,7 +298,7 @@ DE: Ich habe Beschwerden
 AR: أعاني من شكاوى صحية
 
 DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.
-AR: فحص شامل عندما تكون نتائجكم طبيعية ومع ذلك لا تشعرون بأنكم بخير. مع الفصادة والعلاج بالحرارة والعلاج الطبيعي.
+AR: فحص شامل عندما تكون نتائجكم طبيعية ومع ذلك لا تشعرون بأنكم بخير. مع فصادة البلازما والعلاج بالحرارة والطب الطبيعي.
 
 DE: Ursachen finden →
 AR: العثور على الأسباب ←
@@ -346,19 +346,19 @@ DE: Mehr zur Umweltmedizin
 AR: المزيد عن الطب البيئي
 
 DE: Apherese in Stuttgart
-AR: الفصادة في شتوتغارت
+AR: فصادة البلازما في شتوتغارت
 
 DE: INUSpherese und H.E.L.P.-Apherese
 AR: INUSpheresis® وفصادة H.E.L.P.
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-AR: في الفصادة تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
+AR: في فصادة البلازما تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 AR: يعتني بكم فريق ذو خبرة طويلة في غسيل الكلى. وإن رغبتم، يُظهر تحليل الإيلوات ما أمكن ترشيحه من البلازما لديكم.
 
 DE: Mehr zur Apherese
-AR: المزيد عن الفصادة
+AR: المزيد عن فصادة البلازما
 
 DE: Was kostet das?
 AR: كم يكلّف ذلك؟
@@ -433,13 +433,13 @@ DE: Unser Team
 AR: فريقنا
 
 DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
-AR: طبيبة وHeilpraktikerin وممرضات مُجازات ذوات خبرة في الفصادة
+AR: طبيبة وHeilpraktikerin وممرضات مُجازات ذوات خبرة في فصادة البلازما
 
 DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
 AR: لافتة Umweltmedizinisches Institut Stuttgart عند الاستقبال
 
 DE: Behandlungsraum für Apherese
-AR: غرفة علاج الفصادة
+AR: غرفة علاج فصادة البلازما
 
 DE: Heller Flur mit Bildern
 AR: ممر مضيء مع لوحات
@@ -655,19 +655,19 @@ DE: oder eine Sitzung
 AR: أو جلسة
 
 DE: Ganzkörperhyperthermie
-AR: فرط الحرارة لكامل الجسم
+AR: العلاج بالحرارة لكامل الجسم
 
 DE: jeder Betrag ab {€}, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die
 AR: أي مبلغ ابتداءً من {€}، مثلًا كلفتة صغيرة أو كمساهمة أو لبرامج أكبر مثل
 
 DE: NAD+-Kur
-AR: كورس NAD+
+AR: دورة علاجية NAD+
 
 DE: oder die
 AR: أو
 
 DE: Apherese
-AR: الفصادة
+AR: فصادة البلازما
 
 DE: Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.
 AR: نناقش الخدمة المناسبة بهدوء في الاستشارة الطبية.
@@ -709,7 +709,7 @@ DE: Für alle Leistungen
 AR: لجميع الخدمات
 
 DE: UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.
-AR: UMI الطب وUMI Longevity. ويبقى الرصيد المتبقي محفوظًا.
+AR: UMI Medicine وUMI Longevity. ويبقى الرصيد المتبقي محفوظًا.
 
 DE: Ärztlich begleitet
 AR: بإشراف طبي
@@ -730,7 +730,7 @@ DE: Wofür kann man den Gutschein einlösen?
 AR: فيمَ يمكن استخدام القسيمة؟
 
 DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
-AR: لجميع خدمات UMI Stuttgart، في UMI الطب وUMI Longevity على حدّ سواء. نناقش الخدمة المناسبة مع متلقّي القسيمة بهدوء في الاستشارة الطبية.
+AR: لجميع خدمات UMI Stuttgart، في UMI Medicine وUMI Longevity على حدّ سواء. نناقش الخدمة المناسبة مع متلقّي القسيمة بهدوء في الاستشارة الطبية.
 
 DE: Wie lange gilt der Gutschein?
 AR: ما مدة صلاحية القسيمة؟
@@ -757,7 +757,7 @@ DE: Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfac
 AR: نعم، خلال 14 يومًا من الشراء ودون ذكر أسباب. الطريقة الأسهل عبر
 
 DE: Vertrag widerrufen
-AR: إلغاء عقد
+AR: العدول عن العقد
 
 DE: , Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.
 AR: ، وستتلقون تأكيدًا بالاستلام. نعيد المبلغ بوسيلة الدفع نفسها.
@@ -811,7 +811,7 @@ DE: Anrufen: 0711 40 79 50 02
 AR: اتصال: ‎+49 711 40795002
 
 DE: Termine für Erstgespräch, Longevity-Gespräch, Vorgespräch und Folgetermine buchen Sie rund um die Uhr über Doctolib. Auch für Angehörige.
-AR: يمكن حجز الاستشارات الأولى واستشارات طول العمر والاستشارات التمهيدية ومواعيد المتابعة على مدار الساعة عبر Doctolib (موقع بالألمانية). وكذلك للأقارب.
+AR: يمكن حجز الاستشارات الأولى واستشارات Longevity والاستشارات التمهيدية ومواعيد المتابعة على مدار الساعة عبر Doctolib (موقع بالألمانية). وكذلك للأقارب.
 
 DE: Zu Doctolib
 AR: إلى Doctolib
@@ -901,7 +901,7 @@ DE: Am Behandlungstag
 AR: يوم العلاج
 
 DE: Für Apherese, Ganzkörperhyperthermie und Infusionen planen Sie bitte genug Zeit ein. Eine Apherese dauert etwa zwei bis drei Stunden, eine Ganzkörperhyperthermie mit Ruhephase etwa zwei Stunden. Trinken Sie vorher ausreichend und essen Sie leicht.
-AR: خصّصوا وقتًا كافيًا للفصادة وفرط الحرارة لكامل الجسم والتسريبات الوريدية. تستغرق الفصادة نحو ساعتين إلى ثلاث ساعات، وفرط الحرارة لكامل الجسم مع مرحلة الراحة نحو ساعتين. اشربوا ما يكفي مسبقًا وتناولوا طعامًا خفيفًا.
+AR: خصّصوا وقتًا كافيًا لفصادة البلازما والعلاج بالحرارة لكامل الجسم والتسريبات الوريدية. تستغرق فصادة البلازما نحو ساعتين إلى ثلاث ساعات، والعلاج بالحرارة لكامل الجسم مع مرحلة الراحة نحو ساعتين. اشربوا ما يكفي مسبقًا وتناولوا طعامًا خفيفًا.
 
 DE: Wer von weiter her anreist, bekommt von uns gern Hinweise zur Übernachtung in der Nähe.
 AR: إذا كنتم قادمين من مكان بعيد، يسعدنا اقتراح أماكن إقامة قريبة.
@@ -910,13 +910,13 @@ DE: Kann ich eine Begleitperson mitbringen?
 AR: هل يمكنني اصطحاب مرافق؟
 
 DE: Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll.
-AR: نعم، بالتأكيد. في العلاجات الأطول مثل الفصادة يُستحسن أن يرافقكم أحد إلى المنزل.
+AR: نعم، بالتأكيد. في العلاجات الأطول مثل فصادة البلازما يُستحسن أن يرافقكم أحد إلى المنزل.
 
 DE: Darf ich nach der Behandlung selbst Auto fahren?
 AR: هل يمكنني القيادة بنفسي بعد العلاج؟
 
 DE: Nach Apherese und Ganzkörperhyperthermie empfehlen wir, nicht selbst zu fahren. Wir besprechen das vorher mit Ihnen.
-AR: بعد الفصادة وفرط الحرارة لكامل الجسم ننصحكم بعدم القيادة بأنفسكم. نناقش ذلك معكم مسبقًا.
+AR: بعد فصادة البلازما والعلاج بالحرارة لكامل الجسم ننصحكم بعدم القيادة بأنفسكم. نناقش ذلك معكم مسبقًا.
 
 DE: Was soll ich zum ersten Termin mitbringen?
 AR: ماذا أحضر معي إلى موعدي الأول؟
@@ -1123,7 +1123,7 @@ DE: › Innere Medizin
 AR: › الطب الباطني
 
 DE: Schwerpunkt · UMI Medizin
-AR: تخصّص · UMI الطب
+AR: تخصّص · UMI Medicine
 
 DE: Innere Medizin in Stuttgart-Vaihingen
 AR: الطب الباطني في شتوتغارت-فايهنغن
@@ -1318,16 +1318,16 @@ DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in de
 AR: إذا وُجد سبب طبي، تعوّض شركات التأمين الخاص والـ Beihilfe عادةً وفق شروطها. أما الفحوصات الوقائية البحتة فغالبًا ما تُعوَّض جزئيًا فقط.
 
 DE: › Apherese
-AR: › الفصادة
+AR: › فصادة البلازما
 
 DE: Apherese in Stuttgart · INUSpherese-Zentrum
-AR: الفصادة في شتوتغارت · مركز INUSpheresis®
+AR: فصادة البلازما في شتوتغارت · مركز INUSpheresis®
 
 DE: INUSpherese®-Zentrum Stuttgart
 AR: مركز INUSpheresis® في شتوتغارت
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-AR: ترشيح بلازما الدم وتقليل المواد الضارة
+AR: ترشيح بلازما الدم وتخفيف عبء المواد غير المرغوب فيها
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 AR: في INUSpheresis®، التي تُسمّى في اللغة الدارجة غالبًا «غسيل الدم»، تُمرَّر بلازما دمكم خارج الجسم عبر مرشّح خاص دقيق ثم تُعاد إليكم. يحتجز المرشّح البروتينات الكبيرة والدهون والمواد المرتبطة بها. ويمكن فحص ما يبقى في المرشّح في المختبر. نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
@@ -1351,7 +1351,7 @@ DE: Info-Abend am 13. Januar
 AR: أمسية إعلامية في 13 يناير (بالألمانية)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
-AR: مريضة تسترخي أثناء علاج بالفصادة
+AR: مريضة تسترخي أثناء علاج بفصادة البلازما
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
 AR: شريك معتمد لـ INUS منذ 2023. المركز الوحيد لـ INUSpheresis® في منطقة شتوتغارت، بتعاون وثيق مع INUS Medical Center في مدينة كام، حيث طُوِّر الإجراء.
@@ -1375,7 +1375,7 @@ DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit 
 AR: لا ينقل دمنا العناصر الغذائية والأكسجين فحسب. فمع الوقت قد تتراكم فيه أيضًا مواد نتناولها عبر الغذاء والماء والهواء والمنتجات اليومية، أو ينتجها الجسم بنفسه. نظرة عامة:
 
 DE: Entzündungsbotenstoffe
-AR: نواقل الالتهاب
+AR: وسائط الالتهاب
 
 DE: z. B. Interleukine, CRP
 AR: مثل الإنترلوكينات وCRP
@@ -1483,7 +1483,7 @@ DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 AR: كانت بعض الأجسام المضادة الذاتية أقل بعد العلاج.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-AR: كانت PFAS في البلازما أقل في دراسات أولى صغيرة. وعُثر على آثار جسيمات بلاستيكية دقيقة في الراشح.
+AR: كانت PFAS في البلازما أقل في دراسات أولى صغيرة. وظهرت في الراشح مؤشرات على وجود جسيمات بلاستيكية دقيقة.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
 AR: كانت دهون الدم أقل بشكل ملحوظ بعد العلاج.
@@ -1504,7 +1504,7 @@ DE: Schwermetalle und an Metalle gebundene Stoffe
 AR: المعادن الثقيلة والمواد المرتبطة بالمعادن
 
 DE: Entzündungsbotenstoffe wie Zytokine
-AR: نواقل الالتهاب مثل السيتوكينات
+AR: وسائط الالتهاب مثل السيتوكينات
 
 DE: Immunkomplexe, Autoantikörper und Allergene
 AR: المعقّدات المناعية والأجسام المضادة الذاتية ومسبّبات الحساسية
@@ -1579,10 +1579,10 @@ DE: So läuft es ab
 AR: سير العلاج
 
 DE: Aufklärungsgespräch
-AR: استشارة التوعية
+AR: جلسة الشرح الطبي والموافقة المستنيرة
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-AR: التاريخ المرضي والشكاوى والأهداف وموانع الاستعمال المحتملة. تُجرى الاستشارة الطبية قبل العلاج الأول بـ 24 ساعة على الأقل، وبالهاتف إذا كنتم قادمين من مكان بعيد.
+AR: التاريخ المرضي والشكاوى والأهداف وموانع الاستعمال المحتملة. تُجرى جلسة الشرح الطبي قبل العلاج الأول بـ 24 ساعة على الأقل، وبالهاتف إذا كنتم قادمين من مكان بعيد.
 
 DE: Labor vorher (optional)
 AR: تحاليل مخبرية مسبقة (اختيارية)
@@ -1663,7 +1663,7 @@ DE: INUSpherese, H.E.L.P. und andere Verfahren
 AR: INUSpheresis® وH.E.L.P. وإجراءات أخرى
 
 DE: Apherese ist der Oberbegriff für Verfahren, bei denen Blut außerhalb des Körpers behandelt und wieder zurückgeführt wird. Sie unterscheiden sich darin, was sie aus dem Blut filtern. Welches für Sie in Frage kommt, klären wir im Gespräch.
-AR: الفصادة مصطلح جامع للإجراءات التي يُعالَج فيها الدم خارج الجسم ثم يُعاد إليه. وتختلف بحسب ما ترشّحه من الدم. نوضّح في استشارة أيّها خيار مناسب لكم.
+AR: فصادة البلازما مصطلح جامع للإجراءات التي يُعالَج فيها الدم خارج الجسم ثم يُعاد إليه. وتختلف بحسب ما ترشّحه من الدم. نوضّح في استشارة أيّها خيار مناسب لكم.
 
 DE: Verfahren
 AR: الإجراء
@@ -1789,7 +1789,7 @@ DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiag
 AR: نقطة البداية: علاجان خلال 3 إلى 4 أيام مع تشخيص مرافق.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
-AR: استشارة توعية مسبقة ({€}، مشمولة في سعر الباقة)
+AR: جلسة شرح طبي وموافقة مستنيرة مسبقة ({€}، مشمولة في سعر الباقة)
 
 DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
 AR: علاجان بـ INUSpheresis® خلال 3 إلى 4 أيام
@@ -1807,10 +1807,10 @@ DE: Eluat-Analyse optional, ca. {€} bis {€} je nach Umfang (nicht im Paketpr
 AR: تحليل الإيلوات اختياري، نحو {€} إلى {€} بحسب النطاق (غير مشمول في سعر الباقة)
 
 DE: 1 Sitzung Ganzkörperhyperthermie
-AR: جلسة واحدة لفرط الحرارة لكامل الجسم
+AR: جلسة واحدة لالعلاج بالحرارة لكامل الجسم
 
 DE: 1 weitere Sitzung Ganzkörperhyperthermie (insgesamt 2)
-AR: جلسة إضافية لفرط الحرارة لكامل الجسم (2 إجمالًا)
+AR: جلسة إضافية لالعلاج بالحرارة لكامل الجسم (2 إجمالًا)
 
 DE: Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 Ganzkörperhyperthermie
 AR: بعد 6 أسابيع: جلسة INUSpheresis® إضافية وتسريب وريدي مرافق وجلسة فرط حرارة لكامل الجسم
@@ -1825,7 +1825,7 @@ DE: Ist die INUSpherese® eine Blutwäsche?
 AR: هل INUSpheresis® «غسيل للدم»؟
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
-AR: كثيرًا ما تُسمّى كذلك في اللغة الدارجة. لكن بدقة لا يُغسل الدم الكامل: تُفصل البلازما عن خلايا الدم، وتُمرَّر عبر مرشّح خاص دقيق، ثم تُعاد مع خلايا الدم. والمصطلح العلمي للإجراء هو الفصادة بالترشيح المزدوج.
+AR: كثيرًا ما تُسمّى كذلك في اللغة الدارجة. لكن بدقة لا يُغسل الدم الكامل: تُفصل البلازما عن خلايا الدم، وتُمرَّر عبر مرشّح خاص دقيق، ثم تُعاد مع خلايا الدم. والمصطلح العلمي للإجراء هو فصادة البلازما بالترشيح المزدوج.
 
 DE: Bekomme ich fremdes Plasma?
 AR: هل أتلقى بلازما شخص آخر؟
@@ -1849,7 +1849,7 @@ DE: Was kostet die INUSpherese®?
 AR: كم تكلّف INUSpheresis®؟
 
 DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-AR: التكاليف المتوقعة: استشارة التوعية {€}، وعلاجان خلال 3 إلى 4 أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
+AR: التكاليف المتوقعة: جلسة الشرح الطبي والموافقة المستنيرة {€}، وعلاجان خلال 3 إلى 4 أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
 
 DE: Zahlt das meine Krankenkasse?
 AR: هل يدفع تأميني الصحي التكاليف؟
@@ -1882,7 +1882,7 @@ DE: › H.E.L.P.-Apherese
 AR: › فصادة H.E.L.P.
 
 DE: Apherese · UMI Medizin
-AR: الفصادة · UMI الطب
+AR: فصادة البلازما · UMI Medicine
 
 DE: H.E.L.P.-Apherese in Stuttgart
 AR: فصادة H.E.L.P. في شتوتغارت
@@ -1897,13 +1897,13 @@ DE: Nur nach ärztlicher Prüfung
 AR: فقط بعد تقييم طبي
 
 DE: Aufklärungsgespräch vereinbaren
-AR: حجز استشارة توعية
+AR: حجز جلسة شرح طبي وموافقة مستنيرة
 
 DE: Vergleich der Verfahren
 AR: مقارنة الإجراءات
 
 DE: Behandlungsraum für Apherese bei UMI Stuttgart
-AR: غرفة علاج الفصادة في UMI Stuttgart
+AR: غرفة علاج فصادة البلازما في UMI Stuttgart
 
 DE: So funktioniert es
 AR: كيف تعمل
@@ -1981,7 +1981,7 @@ DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
 AR: . التكاليف المتوقعة وفق GOÄ:
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
-AR: جلستان خلال أيام قليلة، تشمل استشارة التوعية
+AR: جلستان خلال أيام قليلة، تشمل جلسة الشرح الطبي والموافقة المستنيرة
 
 DE: Jede weitere Sitzung
 AR: كل جلسة إضافية
@@ -2032,7 +2032,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 AR: كم تكلّف فصادة H.E.L.P.؟
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: استشارة التوعية نحو {€}، وجلستان خلال أيام قليلة تشمل استشارة التوعية نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 AR: نقرّر معًا ما إذا كانت فصادة H.E.L.P. مناسبة لكم،
@@ -2050,7 +2050,7 @@ DE: Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dra
 AR: للأشخاص الأصحاء الذين يريدون فهم حالتهم الصحية والمواظبة على ذلك. بإشراف طبي، وبقياسات بدلًا من الوعود، ومع خطة تناسب حياتكم اليومية.
 
 DE: Longevity-Gespräch buchen
-AR: حجز استشارة طول العمر
+AR: حجز استشارة Longevity
 
 DE: Alle Preise
 AR: جميع الأسعار
@@ -2059,7 +2059,7 @@ DE: Frau steht mit ausgebreiteten Armen in der Natur
 AR: امرأة تقف في الطبيعة فاتحة ذراعيها
 
 DE: Longevity-Gespräch
-AR: استشارة طول العمر
+AR: استشارة Longevity
 
 DE: mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.
 AR: مع طبيبتنا: أهدافكم وقصتكم وما تفعلونه بالفعل.
@@ -2107,7 +2107,7 @@ DE: Longevity Kompass
 AR: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-AR: استشارة طول العمر، وتحاليل مخبرية مع UMI Cell Profile (نحو 45 قيمة: طاقة الخلايا وحماية الخلايا والالتهاب الصامت)، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتقييم مع خطة شخصية.
+AR: استشارة Longevity، وتحاليل مخبرية مع UMI Cell Profile (نحو 45 قيمة: طاقة الخلايا وحماية الخلايا والالتهاب الصامت)، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتقييم مع خطة شخصية.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
 AR: (يشمل مختبر UMI Cell Profile بنحو {€})
@@ -2140,19 +2140,19 @@ DE: Infusion
 AR: تسريب وريدي
 
 DE: NAD+-Infusion und NAD+-Kur
-AR: تسريب NAD+ وكورس NAD+
+AR: تسريب NAD+ ودورة علاجية NAD+
 
 DE: NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.
-AR: NAD+ 250 ملغ، مفردًا أو ككورس من 5 أو 10 تسريبات، مع استشارة طبية قبل التسريب الأول.
+AR: NAD+ 250 ملغ، مفردًا أو كدورة علاجية من 5 أو 10 تسريبات، مع استشارة طبية قبل التسريب الأول.
 
 DE: Kur
-AR: كورس
+AR: دورة علاجية
 
 DE: Regenerationskuren
 AR: Regeneration Programmes
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.
-AR: فرط الحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن: مواعيد ثابتة تخصّصونها للتعافي.
+AR: العلاج بالحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن: مواعيد ثابتة تخصّصونها للتعافي.
 
 DE: Check-up · Messen
 AR: فحص · القياس
@@ -2167,13 +2167,13 @@ DE: rund 45 Laborwerte
 AR: نحو 45 قيمة مخبرية
 
 DE: Longevity-Check mit UMI Zellprofil.
-AR: فحص طول العمر مع UMI Cell Profile.
+AR: فحص Longevity مع UMI Cell Profile.
 
 DE: rund 45 Laborwerte + Schwermetalle
 AR: نحو 45 قيمة مخبرية + المعادن الثقيلة
 
 DE: Longevity-Check mit UMI Zellprofil Plus.
-AR: فحص طول العمر مع UMI Cell Profile Plus.
+AR: فحص Longevity مع UMI Cell Profile Plus.
 
 DE: Ultraschall des Oberbauchs (Leber, Gallenblase, Bauchspeicheldrüse, Nieren)
 AR: تصوير بالموجات فوق الصوتية للجزء العلوي من البطن (الكبد والمرارة والبنكرياس والكلى)
@@ -2224,7 +2224,7 @@ DE: Behandlungspakete · Messen und behandeln
 AR: باقات العلاج · القياس والعلاج
 
 DE: Longevity Behandlungspakete
-AR: باقات علاج طول العمر
+AR: باقات علاج Longevity
 
 DE: Beide Pakete beginnen mit dem Longevity Kompass Plus und verbinden die Messung mit gezielten Behandlungen. Der Preis gilt jeweils für das ganze Paket.
 AR: تبدأ الباقتان بـ Longevity Compass Plus وتجمعان بين القياس والعلاجات الهادفة. كل سعر يشمل الباقة بأكملها.
@@ -2272,7 +2272,7 @@ DE: Pflanzenwissen
 AR: Herbal Medicine
 
 DE: Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.
-AR: فهم النباتات الطبية واستخدامها بأمان، مع Phytopraktikerin لدينا (مستشارة في طب الأعشاب). وكذلك في سن اليأس.
+AR: فهم النباتات الطبية واستخدامها بأمان، مع Phytopraktikerin لدينا (مستشارة في طب الأعشاب). وكذلك في مرحلة انقطاع الطمث.
 
 DE: › Longevity Kompass
 AR: › Longevity Compass
@@ -2281,7 +2281,7 @@ DE: Paket · UMI Longevity
 AR: باقة · UMI Longevity
 
 DE: Longevity Kompass: dein Longevity-Check in Stuttgart
-AR: Longevity Compass: فحص طول العمر الخاص بكم في شتوتغارت
+AR: Longevity Compass: فحص Longevity الخاص بكم في شتوتغارت
 
 DE: Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.
 AR: اعرفوا أين تقفون. يقيس Longevity Compass ما يهمّ للتقدم في العمر بصحة: الالتهاب وسكر الدم ودهون الدم والعناصر الغذائية الدقيقة وجهازكم العصبي. بعد ذلك تحصلون على خطة شخصية.
@@ -2302,10 +2302,10 @@ DE: Zusätzlich Schwermetalle, auf Wunsch mit Kontrolle nach 6 Monaten gegen Auf
 AR: إضافةً إلى المعادن الثقيلة، مع فحص متابعة بعد 6 أشهر عند الطلب ومقابل رسوم إضافية. السعر نحو {€} (يشمل مختبر UMI Cell Profile Plus بنحو {€}).
 
 DE: Die Wechseljahre mit Pflanzenwissen begleiten.
-AR: مرافقة سن اليأس مع Herbal Medicine.
+AR: مرافقة مرحلة انقطاع الطمث مع Herbal Medicine.
 
 DE: Hitzewallungen, unruhige Nächte, wechselnde Stimmung: Viele Frauen möchten in dieser Zeit wissen, was sie selbst tun können. Evelyn Gentsch hat sich in ihrer Ausbildung zur Phytopraktikerin intensiv mit Pflanzen in den Wechseljahren beschäftigt. Sie erklärt dir, welche Pflanzen traditionell verwendet werden, was über sie bekannt ist und worauf du bei Qualität und Wechselwirkungen achten solltest.
-AR: هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.
+AR: هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في مرحلة انقطاع الطمث بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.
 
 DE: Zur Beratung Pflanzenwissen
 AR: إلى استشارة Herbal Medicine
@@ -2317,7 +2317,7 @@ DE: Was enthalten ist
 AR: ما المشمول
 
 DE: Longevity-Gespräch mit der Ärztin (ca. 45 Minuten)
-AR: استشارة طول العمر مع الطبيبة (نحو 45 دقيقة)
+AR: استشارة Longevity مع الطبيبة (نحو 45 دقيقة)
 
 DE: Laborprofil
 AR: الملف المخبري
@@ -2383,7 +2383,7 @@ DE: Eher nicht, wenn …
 AR: أقل ملاءمة إذا …
 
 DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgespräch in der Medizin besser
-AR: كانت لديكم شكاوى حادة؛ عندها يكون Energy Compass أو استشارة أولى في UMI الطب أنسب
+AR: كانت لديكم شكاوى حادة؛ عندها يكون Energy Compass أو استشارة أولى في UMI Medicine أنسب
 
 DE: du nur einzelne Werte ohne Gespräch willst
 AR: كنتم تريدون قيمًا منفردة فقط دون استشارة
@@ -2410,7 +2410,7 @@ DE: Nach dem Check: gezielt auftanken.
 AR: بعد الفحص: استعادة الطاقة بشكل هادف.
 
 DE: Zur NAD+-Kur
-AR: إلى كورس NAD+
+AR: إلى دورة علاجية NAD+
 
 # --- Weitere Seiten (12.12.2026) ---
 
@@ -2487,7 +2487,7 @@ DE: Ursachen finden, gründlich und ärztlich.
 AR: البحث عن الأسباب، بدقة وبإشراف طبي.
 
 DE: Zu UMI Medizin →
-AR: إلى UMI الطب ←
+AR: إلى UMI Medicine ←
 
 DE: Wissen, wo du stehst. Gezielt etwas tun.
 AR: اعرفوا أين تقفون. وافعلوا شيئًا بهدف.
@@ -2700,7 +2700,7 @@ DE: UMI Vitalprofil
 AR: UMI Vital Profile
 
 DE: rund 50 Laborwerte, UMI Medizin
-AR: حوالي 50 قيمة مخبرية، UMI الطب
+AR: حوالي 50 قيمة مخبرية، UMI Medicine
 
 DE: rund 45 Laborwerte, UMI Longevity
 AR: حوالي 45 قيمة مخبرية، UMI Longevity
@@ -2775,7 +2775,7 @@ DE: 3 · Infusionen
 AR: 3 · الحقن الوريدية
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. تكرار الحقنة نفسها خلال 4 أسابيع أرخص بحوالي {€}، وNAD+ أرخص بحوالي {€}، لأن الاستشارة لا تُحتسب مرة أخرى. قبل أول حقنة NAD+ تُجرى استشارة توعية مفصّلة، مشمولة في السعر. يكلّف الكورس مجموع الحقن الفردية.
+AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. تكرار الحقنة نفسها خلال 4 أسابيع أرخص بحوالي {€}، وNAD+ أرخص بحوالي {€}، لأن الاستشارة لا تُحتسب مرة أخرى. قبل أول حقنة NAD+ تُجرى جلسة شرح طبي مفصّلة للموافقة المستنيرة، مشمولة في السعر. يكلّف الدورة العلاجية مجموع الحقن الفردية.
 
 DE: Winter
 AR: Winter
@@ -2886,10 +2886,10 @@ DE: Therapien
 AR: العلاجات
 
 DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
-AR: علاجات فردية وكورسات. الحقن المرافقة مشمولة في سعر INUSpheresis®.
+AR: علاجات فردية ودورات علاجية. الحقن المرافقة مشمولة في سعر INUSpheresis®.
 
 DE: INUSpherese, Aufklärungsgespräch
-AR: INUSpheresis®، استشارة التوعية
+AR: INUSpheresis®، جلسة الشرح الطبي والموافقة المستنيرة
 
 DE: einmalig
 AR: مرة واحدة
@@ -2907,7 +2907,7 @@ DE: je Behandlung, mit Begleitinfusion
 AR: لكل جلسة، مع حقنة مرافقة
 
 DE: H.E.L.P.-Apherese, Aufklärungsgespräch
-AR: فصادة H.E.L.P.، استشارة التوعية
+AR: فصادة H.E.L.P.، جلسة الشرح الطبي والموافقة المستنيرة
 
 DE: H.E.L.P.-Apherese, Sitzung
 AR: فصادة H.E.L.P.، جلسة
@@ -2922,7 +2922,7 @@ DE: Oxyvenierung
 AR: الأكسجة الوريدية
 
 DE: Kur mit 12 Sitzungen
-AR: كورس من 12 جلسة
+AR: دورة علاجية من 12 جلسة
 
 DE: Farblaser
 AR: الليزر الملوّن
@@ -2973,7 +2973,7 @@ DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher 
 AR: جلستان خلال 3 إلى 4 أيام، مع تشخيص مرافق قبلها وبعدها.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
-AR: باقة INUSpheresis® مع فرط الحرارة لكامل الجسم.
+AR: باقة INUSpheresis® مع العلاج بالحرارة لكامل الجسم.
 
 DE: Mit einer zweiten Runde nach sechs Wochen.
 AR: مع جولة ثانية بعد ستة أسابيع.
@@ -3000,10 +3000,10 @@ DE: Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen 
 AR: مرحبًا بكم كمرضى تدفعون على نفقتكم الخاصة. نقدّم لكم مسبقًا استشارة صريحة عن التكاليف.
 
 DE: Was kostet eine Blutwäsche (Apherese)?
-AR: كم تكلّف تنقية الدم (الفصادة)؟
+AR: كم تكلّف تنقية الدم (فصادة البلازما)؟
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-AR: INUSpheresis® وفق GOÄ: استشارة التوعية حوالي {€}، جلستان خلال 3 إلى 4 أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
+AR: INUSpheresis® وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة حوالي {€}، جلستان خلال 3 إلى 4 أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
 
 DE: Zahlt die private Krankenversicherung?
 AR: هل يدفع التأمين الصحي الخاص؟
@@ -3060,7 +3060,7 @@ DE: Das Team von UMI Stuttgart
 AR: فريق UMI Stuttgart
 
 DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
-AR: طبيبة وHeilpraktikerin وممرضات مُجازات بخبرة طويلة في غسيل الكلى والفصادة. نخصص الوقت ونستمع ونشرح ما نفعله.
+AR: طبيبة وHeilpraktikerin وممرضات مُجازات بخبرة طويلة في غسيل الكلى وفصادة البلازما. نخصص الوقت ونستمع ونشرح ما نفعله.
 
 DE: Namrata Kafle, Ärztin für Innere Medizin
 AR: Namrata Kafle، طبيبة باطنية
@@ -3090,7 +3090,7 @@ DE: 2023 Assistenzärztin, Filderklinik Stuttgart
 AR: 2023 طبيبة مساعدة، Filderklinik Stuttgart
 
 DE: Naturheilkunde
-AR: العلاج الطبيعي
+AR: الطب الطبيعي
 
 DE: Aurelia Bürgler, Heilpraktikerin, Entspannungstherapeutin
 AR: Aurelia Bürgler، Heilpraktikerin، معالجة استرخاء
@@ -3195,7 +3195,7 @@ DE: Ruhige Räume für Gespräch und Behandlung
 AR: غرف هادئة للاستشارة والعلاج
 
 DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
-AR: تضم عيادتنا في شتوتغارت-فايهنغن غرفًا خاصة للاستشارات والحقن والعلاج الحراري والفصادة. إليكم انطباعًا أوليًا.
+AR: تضم عيادتنا في شتوتغارت-فايهنغن غرفًا خاصة للاستشارات والحقن والعلاج الحراري وفصادة البلازما. إليكم انطباعًا أوليًا.
 
 DE: Empfang
 AR: الاستقبال
@@ -3222,13 +3222,13 @@ DE: Flur
 AR: الممر
 
 DE: Behandlungsraum mit Apherese-Geräten und Liegen
-AR: غرفة علاج مع أجهزة الفصادة وأسرّة
+AR: غرفة علاج مع أجهزة فصادة البلازما وأسرّة
 
 DE: Apherese-Raum
-AR: غرفة الفصادة
+AR: غرفة فصادة البلازما
 
 DE: Liege für die Ganzkörperhyperthermie
-AR: سرير فرط الحرارة لكامل الجسم
+AR: سرير العلاج بالحرارة لكامل الجسم
 
 DE: Hyperthermie
 AR: فرط الحرارة
@@ -3252,7 +3252,7 @@ DE: Voll- oder Teilzeit
 AR: دوام كامل أو جزئي
 
 DE: Dialyse- oder Apheresefachkraft (m/w/d)
-AR: أخصائي/ة غسيل الكلى أو الفصادة (ذ/أ/م)
+AR: أخصائي/ة غسيل الكلى أو فصادة البلازما (ذ/أ/م)
 
 DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
 AR: ترعون المرضى خلال INUSpheresis® وفصادة H.E.L.P.. لديكم تدريب في التمريض، ويُفضَّل خبرة في غسيل الكلى. نقدّم ساعات عمل منتظمة دون مناوبات المستشفيات التقليدية.
@@ -3291,19 +3291,19 @@ DE: › Studien
 AR: › الدراسات
 
 DE: Forschung · Apherese
-AR: البحث · الفصادة
+AR: البحث · فصادة البلازما
 
 DE: Was Studien zeigen
 AR: ماذا تُظهر الدراسات
 
 DE: Die meisten Studien zur INUSpherese® und zu verwandten Apherese-Verfahren vergleichen Werte vor und nach der Behandlung. Wir haben sie nach Messwerten geordnet und bei jeder Studie dazugeschrieben, wo ihre Grenzen liegen. Ob ein Verfahren für Sie infrage kommt, klärt unsere Ärztin im persönlichen Gespräch.
-AR: تقارن معظم الدراسات حول INUSpheresis® وأساليب الفصادة المشابهة القيم قبل العلاج وبعده. رتّبناها حسب القيم المقيسة وكتبنا بجانب كل دراسة حدودها. تحدّد طبيبتنا في استشارة شخصية ما إذا كان أسلوب ما مناسبًا لكم.
+AR: تقارن معظم الدراسات حول INUSpheresis® وأساليب فصادة البلازما المشابهة القيم قبل العلاج وبعده. رتّبناها حسب القيم المقيسة وكتبنا بجانب كل دراسة حدودها. تحدّد طبيبتنا في استشارة شخصية ما إذا كان أسلوب ما مناسبًا لكم.
 
 DE: Umweltstoffe: PFAS und Mikroplastik
 AR: المواد البيئية: PFAS والجسيمات البلاستيكية الدقيقة
 
 DE: Ob sich Umweltstoffe, die an Eiweiße und Fette im Blut gebunden sind, mit Apherese-Verfahren verringern lassen, wird seit einigen Jahren untersucht.
-AR: يُدرَس منذ بضع سنوات ما إذا كان يمكن تقليل المواد البيئية المرتبطة ببروتينات الدم ودهونه بأساليب الفصادة.
+AR: يُدرَس منذ بضع سنوات ما إذا كان يمكن تقليل المواد البيئية المرتبطة ببروتينات الدم ودهونه بأساليب فصادة البلازما.
 
 DE: Bornstein SR u. a. · Brain Health 2026 · TU Dresden
 AR: Bornstein SR وآخرون · Brain Health 2026 · TU Dresden
@@ -3414,7 +3414,7 @@ DE: Blutfette und Lipoprotein(a)
 AR: دهون الدم والبروتين الدهني (a)
 
 DE: Die Lipoprotein-Apherese bei stark erhöhtem Lp(a) ist das am besten untersuchte Einsatzgebiet der Apherese.
-AR: فصادة البروتينات الدهنية عند ارتفاع Lp(a) الشديد هي مجال استخدام الفصادة الأكثر دراسة.
+AR: فصادة البروتينات الدهنية عند ارتفاع Lp(a) الشديد هي مجال استخدام فصادة البلازما الأكثر دراسة.
 
 DE: LDL-Cholesterin und Lp(a) waren nach jeder Sitzung niedriger.
 AR: كان كوليسترول LDL وLp(a) أقل بعد كل جلسة.
@@ -3438,10 +3438,10 @@ DE: Yin X u. a. · Thieme 2022
 AR: Yin X وآخرون · Thieme 2022
 
 DE: Fachartikel zur Präzisionsmedizin in der Apherese
-AR: مقال متخصص حول الطب الدقيق في الفصادة
+AR: مقال متخصص حول الطب الدقيق في فصادة البلازما
 
 DE: Beschreibt, welche Blutfett- und Stoffwechselwerte bei der therapeutischen Apherese gemessen und gezielt gesenkt werden können.
-AR: يصف قيم دهون الدم والأيض التي يمكن قياسها وخفضها بشكل موجّه في الفصادة العلاجية.
+AR: يصف قيم دهون الدم والأيض التي يمكن قياسها وخفضها بشكل موجّه في فصادة البلازما العلاجية.
 
 DE: Übersicht, keine eigene Behandlungsstudie.
 AR: مراجعة، وليست دراسة علاجية خاصة.
@@ -3462,7 +3462,7 @@ DE: Biologisches Altern: aktuelle Forschung
 AR: الشيخوخة البيولوجية: أبحاث حالية
 
 DE: Ob Apherese-Verfahren Werte beeinflussen, die mit dem Älterwerden zusammenhängen, ist ein junges Forschungsfeld. Ein Versprechen lässt sich daraus nicht ableiten.
-AR: ما إذا كانت أساليب الفصادة تؤثر في قيم مرتبطة بالتقدم في العمر هو مجال بحثي حديث. ولا يمكن استنتاج وعد من ذلك.
+AR: ما إذا كانت أساليب فصادة البلازما تؤثر في قيم مرتبطة بالتقدم في العمر هو مجال بحثي حديث. ولا يمكن استنتاج وعد من ذلك.
 
 DE: Buck Institute u. a. · Aging Cell 2025 · USA
 AR: Buck Institute وآخرون · Aging Cell 2025 · الولايات المتحدة
@@ -3510,19 +3510,19 @@ DE: Fragen zur Studienlage?
 AR: أسئلة حول الدراسات؟
 
 DE: Wir besprechen sie gern im Aufklärungsgespräch zur INUSpherese®.
-AR: يسعدنا مناقشتها في استشارة التوعية حول INUSpheresis®.
+AR: يسعدنا مناقشتها في جلسة الشرح الطبي والموافقة المستنيرة حول INUSpheresis®.
 
 DE: Zur INUSpherese®
 AR: إلى INUSpheresis®
 
 DE: › UMI Medizin
-AR: › UMI الطب
+AR: › UMI Medicine
 
 DE: Ursachen finden.
 AR: البحث عن الأسباب.
 
 DE: Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.
-AR: للأشخاص الذين يعانون من شكاوى مستمرة ويبحثون عن فحص دقيق وعلاج نادر الوجود في شتوتغارت. نجمع بين التشخيص الطبي التقليدي والطب البيئي والفصادة والعلاج الطبيعي.
+AR: للأشخاص الذين يعانون من شكاوى مستمرة ويبحثون عن فحص دقيق وعلاج نادر الوجود في شتوتغارت. نجمع بين التشخيص الطبي الحديث والطب البيئي وفصادة البلازما والطب الطبيعي.
 
 DE: Ärztliches Gespräch am Schreibtisch
 AR: استشارة طبية على المكتب
@@ -3582,7 +3582,7 @@ DE: Paket
 AR: الباقة
 
 DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-AR: جلستان خلال 3 إلى 4 أيام مع قياسات قبل وبعد وحقن مرافقة. بالإضافة إلى استشارة التوعية لمرة واحدة بحوالي {€}.
+AR: جلستان خلال 3 إلى 4 أيام مع قياسات قبل وبعد وحقن مرافقة. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة لمرة واحدة بحوالي {€}.
 
 DE: Zum Paket →
 AR: إلى الباقة ←
@@ -3591,7 +3591,7 @@ DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und
 AR: فحص دقيق عند الإرهاق المستمر، مع مناقشة النتائج وخطة علاج.
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
-AR: فرط الحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن ككورس بمسار ثابت.
+AR: العلاج بالحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن كدورة علاجية بمسار ثابت.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
 AR: جميع الأسعار تقريبية وفق GOÄ، ويتحدد المبلغ حسب النطاق الفعلي. نذكر تكاليف المختبر بشكل منفصل.
@@ -3621,13 +3621,13 @@ DE: Oxyvenierung nach Regelsberger
 AR: الأكسجة الوريدية وفق Regelsberger
 
 DE: Kleine Mengen Sauerstoff über die Vene, als Kur.
-AR: كميات صغيرة من الأكسجين عبر الوريد، ككورس.
+AR: كميات صغيرة من الأكسجين عبر الوريد، كدورة علاجية.
 
 DE: Intravasale Farblasertherapie
 AR: العلاج بالليزر الملوّن داخل الأوعية
 
 DE: Licht über eine feine Faser in der Vene, als Kur.
-AR: ضوء عبر ليف رفيع في الوريد، ككورس.
+AR: ضوء عبر ليف رفيع في الوريد، كدورة علاجية.
 
 DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
 AR: وخز الأذن بإبر رفيعة جدًا، مثلًا كمرافقة عند الآلام. غالبًا لا يكاد يُحَس، حتى لمن يخافون الإبر. {€} لكل جلسة، لدى Heilpraktikerin لدينا.
@@ -3648,7 +3648,7 @@ DE: Bei unserer Heilpraktikerin
 AR: لدى Heilpraktikerin لدينا
 
 DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
-AR: ترافقكم Aurelia Bürgler بأساليب العلاج الطبيعي، وأيضًا كمكمّل للعلاج الطبي. المواضيع:
+AR: ترافقكم Aurelia Bürgler بأساليب الطب الطبيعي، وأيضًا كمكمّل للعلاج الطبي. المواضيع:
 
 DE: Akupunktur und Schmerzbegleitung
 AR: الوخز بالإبر ومرافقة الألم
@@ -3666,7 +3666,7 @@ DE: Akupunktur: {€} je Sitzung.
 AR: الوخز بالإبر: {€} لكل جلسة.
 
 DE: Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.
-AR: في العلاج العصبي وفق Huneke يُحقن مخدّر موضعي بشكل موجّه في المنطقة المصابة. والهدف تهدئة البنى المتهيّجة عبر الجهاز العصبي اللاإرادي. يجمع الأسلوب بين تفكير العلاج الطبيعي وتقنية طبية تقليدية، وغالبًا ما يكون قليل الألم.
+AR: في العلاج العصبي وفق Huneke يُحقن مخدّر موضعي بشكل موجّه في المنطقة المصابة. والهدف تهدئة البنى المتهيّجة عبر الجهاز العصبي اللاإرادي. يجمع الأسلوب بين تفكير الطب الطبيعي وتقنية طبية حديثة، وغالبًا ما يكون قليل الألم.
 
 DE: Segmenttherapie:
 AR: العلاج القطعي:
@@ -3693,7 +3693,7 @@ DE: Kindergesundheit
 AR: صحة الطفل
 
 DE: Naturheilkunde und ganzheitliche Begleitung
-AR: العلاج الطبيعي والمرافقة الشمولية
+AR: الطب الطبيعي والمرافقة الشمولية
 
 DE: Begleitung bei anhaltender Erschöpfung
 AR: المرافقة عند الإرهاق المستمر
@@ -3723,13 +3723,13 @@ DE: › Kinder
 AR: › الأطفال
 
 DE: UMI Medizin · bei unserer Heilpraktikerin
-AR: UMI الطب · لدى Heilpraktikerin لدينا
+AR: UMI Medicine · لدى Heilpraktikerin لدينا
 
 DE: Kinder sind keine kleinen Erwachsenen.
 AR: الأطفال ليسوا بالغين صغارًا.
 
 DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
-AR: أعلى، أسرع، أبعد: حتى الأطفال اليوم عالقون بين الشاشة وضغط الأداء وجدول مزدحم. وغالبًا لا يبقى لروح الطفل وقت كافٍ لتنمو بإيقاعها الخاص. ترافق Heilpraktikerin لدينا Aurelia Bürgler الأطفال وآباءهم بأساليب العلاج الطبيعي، بلطف ومع الكثير من الوقت.
+AR: أعلى، أسرع، أبعد: حتى الأطفال اليوم عالقون بين الشاشة وضغط الأداء وجدول مزدحم. وغالبًا لا يبقى لروح الطفل وقت كافٍ لتنمو بإيقاعها الخاص. ترافق Heilpraktikerin لدينا Aurelia Bürgler الأطفال وآباءهم بأساليب الطب الطبيعي، بلطف ومع الكثير من الوقت.
 
 DE: Zwei Kinder liegen entspannt im Gras
 AR: طفلان مستلقيان باسترخاء على العشب
@@ -3783,7 +3783,7 @@ DE: mit sanften naturheilkundlichen Methoden und Übungen, die Ihr Kind auch zu 
 AR: بأساليب علاج طبيعي لطيفة وتمارين يمكن لطفلكم القيام بها في المنزل أيضًا.
 
 DE: Naturheilkunde für Kinder
-AR: العلاج الطبيعي للأطفال
+AR: الطب الطبيعي للأطفال
 
 DE: Womit wir arbeiten
 AR: بماذا نعمل
@@ -3819,7 +3819,7 @@ DE: Bei Kindern sehr beliebt: So machen sie bei ihrer Begleitung selbst aktiv mi
 AR: محبوبة جدًا لدى الأطفال: هكذا يشاركون بنشاط في مرافقتهم.
 
 DE: Für Homöopathie und Bachblüten gibt es keinen wissenschaftlichen Wirksamkeitsnachweis im Sinne der Schulmedizin. Wir setzen sie ergänzend ein und sagen Ihnen offen, was sie leisten können und was nicht.
-AR: لا يوجد للمعالجة المثلية وأزهار باخ دليل علمي على الفعالية بمفهوم الطب التقليدي. نستخدمها بشكل مكمّل ونخبركم بصراحة بما يمكنها فعله وما لا يمكنها.
+AR: لا يوجد للمعالجة المثلية وأزهار باخ دليل علمي على الفعالية بمفهوم الطب الحديث. نستخدمها بشكل مكمّل ونخبركم بصراحة بما يمكنها فعله وما لا يمكنها.
 
 DE: „Als Therapeutin und Mutter erlebe ich, wie gern Kinder bei sanften Methoden mitmachen. Kinder sind empfindsame Wesen. Sie sollten alle Zeit und alle Liebe bekommen, gerade in dieser schnellen Welt.“
 AR: «بصفتي معالجة وأمًّا أرى كم يحب الأطفال المشاركة في الأساليب اللطيفة. الأطفال كائنات حساسة. يستحقون كل الوقت وكل الحب، خاصة في هذا العالم السريع.»
@@ -3828,7 +3828,7 @@ DE: Ersetzt das den Besuch beim Kinderarzt?
 AR: هل يغني ذلك عن زيارة طبيب الأطفال؟
 
 DE: Nein. Bei akuten, starken oder unklaren Beschwerden gehört Ihr Kind zuerst zur Kinderärztin oder zum Kinderarzt. Die naturheilkundliche Begleitung ist ein ergänzendes Angebot, in Absprache mit der ärztlichen Behandlung.
-AR: لا. عند الشكاوى الحادة أو الشديدة أو غير الواضحة يجب أن يذهب طفلكم أولًا إلى طبيب الأطفال. المرافقة بالعلاج الطبيعي خدمة مكمّلة، بالتنسيق مع العلاج الطبي.
+AR: لا. عند الشكاوى الحادة أو الشديدة أو غير الواضحة يجب أن يذهب طفلكم أولًا إلى طبيب الأطفال. المرافقة بالطب الطبيعي خدمة مكمّلة، بالتنسيق مع العلاج الطبي.
 
 DE: Ab welchem Alter kann ich mein Kind bringen?
 AR: من أي عمر يمكنني إحضار طفلي؟
@@ -3855,7 +3855,7 @@ DE: Ganzheitliche Medizin in Stuttgart
 AR: الطب الشمولي في شتوتغارت
 
 DE: Viele Beschwerden passen in keine Schublade. Im Schwerpunkt Ganzheitliche Medizin nehmen wir uns Zeit für Ihre ganze Geschichte und verbinden schulmedizinische Diagnostik mit naturheilkundlichen Verfahren.
-AR: كثير من الشكاوى لا تنتمي إلى أي خانة. في تخصص الطب الشمولي نخصص الوقت لقصتكم كاملة ونجمع بين التشخيص الطبي التقليدي وأساليب العلاج الطبيعي.
+AR: كثير من الشكاوى لا تنتمي إلى أي خانة. في تخصص الطب الشمولي نخصص الوقت لقصتكم كاملة ونجمع بين التشخيص الطبي الحديث وأساليب الطب الطبيعي.
 
 DE: Ärztin fühlt den Puls am Handgelenk
 AR: الطبيبة تجسّ النبض على المعصم
@@ -3867,7 +3867,7 @@ DE: Sie wünschen sich eine Ärztin, die zuhört und Zusammenhänge sucht
 AR: تريدون طبيبة تستمع وتبحث عن الروابط
 
 DE: Sie möchten Schulmedizin und Naturheilkunde verbinden
-AR: تريدون الجمع بين الطب التقليدي والعلاج الطبيعي
+AR: تريدون الجمع بين الطب الحديث والطب الطبيعي
 
 DE: Sie wissen nicht, welcher Schwerpunkt der richtige ist
 AR: لا تعرفون أي تخصص هو المناسب
@@ -3900,7 +3900,7 @@ DE: Was ist der Unterschied zur Inneren Medizin?
 AR: ما الفرق عن الطب الباطني؟
 
 DE: Die Innere Medizin klärt gezielt Organe und Stoffwechsel ab. Die Ganzheitliche Medizin ist der breitere Einstieg und bezieht Lebensumstände, Umwelt und Naturheilkunde mit ein.
-AR: يفحص الطب الباطني الأعضاء والأيض بشكل موجّه. الطب الشمولي مدخل أوسع ويشمل ظروف الحياة والبيئة والعلاج الطبيعي.
+AR: يفحص الطب الباطني الأعضاء والأيض بشكل موجّه. الطب الشمولي مدخل أوسع ويشمل ظروف الحياة والبيئة والطب الطبيعي.
 
 DE: Bringe ich Vorbefunde mit?
 AR: هل أحضر نتائج سابقة؟
@@ -4035,7 +4035,7 @@ DE: Ernährung, Darm und Lebensstil
 AR: التغذية والأمعاء ونمط الحياة
 
 DE: Wenn es passt: Ganzkörperhyperthermie oder
-AR: إذا كان مناسبًا: فرط الحرارة لكامل الجسم أو
+AR: إذا كان مناسبًا: العلاج بالحرارة لكامل الجسم أو
 
 DE: , jeweils nach ärztlicher Prüfung
 AR: ، كلٌّ منها بعد تقييم طبي
@@ -4188,7 +4188,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 AR: لكل حقنة، شاملة الاستشارة الطبية.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-AR: * قبل الحقنة الأولى تجري طبيبتنا استشارة توعية مفصّلة، وهي مشمولة في السعر. إذا حصلتم على الحقنة مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، وتكلّف الحقنة حوالي {€} أقل. تتم المحاسبة وفق GOÄ، بعد العلاج.
+AR: * قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، وهي مشمولة في السعر. إذا حصلتم على الحقنة مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، وتكلّف الحقنة حوالي {€} أقل. تتم المحاسبة وفق GOÄ، بعد العلاج.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 AR: مكمّلًا للرعاية الطبية تقدّم مستشارتنا في طب الأعشاب Evelyn Gentsch استشارة حول النباتات الطبية في الحياة اليومية، مثل التحضير أو التداخلات. وهي لا تغني عن العلاج.
@@ -4320,7 +4320,7 @@ DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
 AR: تبحثون عن عيادة لديها خبرة بالإرهاق المستمر
 
 DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
-AR: تريدون معرفة ما إذا كانت الفصادة مناسبة لكم
+AR: تريدون معرفة ما إذا كانت فصادة البلازما مناسبة لكم
 
 DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
 AR: في العيادة، وللمقيمين خارج بادن-فورتمبيرغ أيضًا هاتفيًا أو بالفيديو.
@@ -4332,7 +4332,7 @@ DE: Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messu
 AR: حسب الصورة: الحالة المناعية، قيم الالتهاب، طاقة الخلايا، قياس الجهاز العصبي.
 
 DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.
-AR: بلطف وخطوة بخطوة، وعند الطلب مع تقدير للتكاليف. نناقش بصراحة ما إذا كانت الفصادة قد تكون مفيدة.
+AR: بلطف وخطوة بخطوة، وعند الطلب مع تقدير للتكاليف. نناقش بصراحة ما إذا كانت فصادة البلازما قد تكون مفيدة.
 
 DE: Therapie
 AR: العلاج
@@ -4341,7 +4341,7 @@ DE: Wie INUSpherese und H.E.L.P. funktionieren.
 AR: كيف تعمل INUSpheresis® وH.E.L.P..
 
 DE: Zur Apherese →
-AR: إلى الفصادة ←
+AR: إلى فصادة البلازما ←
 
 DE: Behandeln Sie Long-COVID und Post-Vac?
 AR: هل تعالجون كوفيد طويل الأمد وPost-Vac؟
@@ -4356,16 +4356,16 @@ DE: Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohn
 AR: نعم، للمرضى المقيمين خارج بادن-فورتمبيرغ تتاح الاستشارة التمهيدية هاتفيًا أو بالفيديو.
 
 DE: Was ist mit der Apherese?
-AR: وماذا عن الفصادة؟
+AR: وماذا عن فصادة البلازما؟
 
 DE: Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.
-AR: الفصادة إحدى عدة إمكانيات. نفحص في الاستشارة ما إذا كانت مناسبة لكم. وهي غير معتمدة لبعض الاستخدامات. نُطلعكم على ذلك مسبقًا.
+AR: فصادة البلازما إحدى عدة إمكانيات. نفحص في الاستشارة ما إذا كانت مناسبة لكم. وهي غير معتمدة لبعض الاستخدامات. نُطلعكم على ذلك مسبقًا.
 
 DE: › Energie-Kompass
 AR: › Energy Compass
 
 DE: Paket · UMI Medizin
-AR: باقة · UMI الطب
+AR: باقة · UMI Medicine
 
 DE: Energie-Kompass: wenn Sie immer müde sind
 AR: Energy Compass: عندما تشعرون بالتعب دائمًا
@@ -4446,7 +4446,7 @@ DE: › Regenerationskuren
 AR: › Regeneration Programmes
 
 DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Preis: Ganzkörperhyperthermie, Oxyvenierung und intravasaler Farblaser. Jede Kur beginnt mit einem ärztlichen Gespräch, in dem wir prüfen, ob sie zu Ihnen passt.
-AR: ثلاثة أساليب، كلٌّ منها ككورس بمسار ثابت وسعر متوقع: فرط الحرارة لكامل الجسم والأكسجة الوريدية والليزر الملوّن داخل الأوعية. يبدأ كل كورس باستشارة طبية نفحص فيها ما إذا كان مناسبًا لكم.
+AR: ثلاثة أساليب، كلٌّ منها كدورة علاجية بمسار ثابت وسعر متوقع: العلاج بالحرارة لكامل الجسم والأكسجة الوريدية والليزر الملوّن داخل الأوعية. يبدأ كل دورة علاجية باستشارة طبية نفحص فيها ما إذا كان مناسبًا لكم.
 
 DE: Hyperthermie-Liege in der Praxis
 AR: سرير فرط الحرارة في العيادة
@@ -4461,7 +4461,7 @@ DE: ca. {€} je Sitzung
 AR: حوالي {€} لكل جلسة
 
 DE: zzgl. einmalig ca. {€} Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-AR: بالإضافة إلى حوالي {€} لمرة واحدة للتوعية. نناقش معًا عدد الجلسات المفيد.
+AR: بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة. نناقش معًا عدد الجلسات المفيد.
 
 DE: nach Regelsberger, 12 Sitzungen
 AR: وفق Regelsberger، 12 جلسة
@@ -4470,7 +4470,7 @@ DE: Medizinischer Sauerstoff wird in kleinen Portionen langsam über eine Vene g
 AR: يُعطى الأكسجين الطبي على دفعات صغيرة ببطء عبر الوريد بجهاز مصمَّم خصيصًا لذلك. يستغرق إعطاء الأكسجين حوالي 10 إلى 30 دقيقة.
 
 DE: Einzelsitzung ca. {€}, zzgl. einmalig ca. {€} Aufklärung (im Kurpreis enthalten)
-AR: الجلسة المنفردة حوالي {€}، بالإضافة إلى حوالي {€} لمرة واحدة للتوعية (مشمولة في سعر الكورس)
+AR: الجلسة المنفردة حوالي {€}، بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة (مشمولة في سعر الدورة العلاجية)
 
 DE: Oxyvenierung buchen
 AR: حجز الأكسجة الوريدية
@@ -4485,7 +4485,7 @@ DE: Farblaser buchen
 AR: حجز الليزر الملوّن
 
 DE: Alles zur Ganzkörperhyperthermie
-AR: كل شيء عن فرط الحرارة لكامل الجسم
+AR: كل شيء عن العلاج بالحرارة لكامل الجسم
 
 DE: Die Verfahren im Detail
 AR: الأساليب بالتفصيل
@@ -4548,10 +4548,10 @@ DE: Ob ein Verfahren für Sie passt, wie viele Sitzungen sinnvoll sind und was d
 AR: تفحص طبيبتنا دائمًا بشكل فردي قبل العلاج الأول ما إذا كان الأسلوب مناسبًا لكم، وكم جلسة مفيدة، وما الذي يمنع ذلك.
 
 DE: So läuft eine Kur ab
-AR: كيف يجري الكورس
+AR: كيف يجري الدورة العلاجية
 
 DE: Wir klären, ob und welche Kur passt, und schließen Gegenanzeigen aus.
-AR: نوضّح ما إذا كان كورس مناسبًا وأيّه، ونستبعد موانع الاستعمال.
+AR: نوضّح ما إذا كانت دورة علاجية مناسبة وأيّها، ونستبعد موانع الاستعمال.
 
 DE: Wir nennen Ihnen den voraussichtlichen Preis, auf Wunsch schriftlich als Kostenvoranschlag.
 AR: نذكر لكم السعر المتوقع، وعند الطلب كتابيًا على شكل تقدير للتكاليف.
@@ -4569,7 +4569,7 @@ DE: Gespräch zum Verlauf und zu weiteren Schritten.
 AR: حديث عن المسار والخطوات التالية.
 
 DE: Alle drei Kuren in einem Paket
-AR: الكورسات الثلاثة في باقة واحدة
+AR: الدورات العلاجية الثلاث في باقة واحدة
 
 DE: UMI Vitalprofil · rund 50 Werte
 AR: UMI Vital Profile · حوالي 50 قيمة
@@ -4578,7 +4578,7 @@ DE: Labordiagnostik: UMI Vitalprofil
 AR: التشخيص المخبري: UMI Vital Profile
 
 DE: Ganzkörperhyperthermie, 6 Sitzungen
-AR: فرط الحرارة لكامل الجسم، 6 جلسات
+AR: العلاج بالحرارة لكامل الجسم، 6 جلسات
 
 DE: Oxyvenierung, 12 Sitzungen
 AR: الأكسجة الوريدية، 12 جلسة
@@ -4587,13 +4587,13 @@ DE: Farblaser, 12 Sitzungen
 AR: الليزر الملوّن، 12 جلسة
 
 DE: Welche Kur passt zu mir?
-AR: أي كورس يناسبني؟
+AR: أي دورة علاجية تناسبني؟
 
 DE: Das besprechen wir im Erstgespräch. Wichtig sind Ihre Beschwerden, Vorerkrankungen und wie viel Zeit Sie haben.
 AR: نناقش ذلك في الاستشارة الأولى. المهم شكاواكم وأمراضكم السابقة وكم لديكم من وقت.
 
 DE: Kann ich Kuren kombinieren?
-AR: هل يمكنني الجمع بين الكورسات؟
+AR: هل يمكنني الجمع بين الدورات العلاجية؟
 
 DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
 AR: نعم، مثلًا مع الحقن. ننسّق المسار معكم.
@@ -4602,25 +4602,25 @@ DE: Wie oft komme ich?
 AR: كم مرة آتي؟
 
 DE: Die Ganzkörperhyperthermie buchen Sie einzeln, die Anzahl der Sitzungen besprechen wir gemeinsam, meist im Abstand von einigen Tagen bis Wochen. Oxyvenierung und Farblaser haben je 12 Termine, meist mehrmals pro Woche über einige Wochen. Den genauen Plan legen wir gemeinsam fest.
-AR: تحجزون فرط الحرارة لكامل الجسم بشكل منفرد، ونناقش عدد الجلسات معًا، غالبًا بفاصل بضعة أيام إلى أسابيع. للأكسجة الوريدية والليزر الملوّن 12 موعدًا لكلٍّ منهما، غالبًا عدة مرات أسبوعيًا على مدى بضعة أسابيع. نحدد الخطة الدقيقة معًا.
+AR: تحجزون العلاج بالحرارة لكامل الجسم بشكل منفرد، ونناقش عدد الجلسات معًا، غالبًا بفاصل بضعة أيام إلى أسابيع. للأكسجة الوريدية والليزر الملوّن 12 موعدًا لكلٍّ منهما، غالبًا عدة مرات أسبوعيًا على مدى بضعة أسابيع. نحدد الخطة الدقيقة معًا.
 
 DE: › Ganzkörperhyperthermie
-AR: › فرط الحرارة لكامل الجسم
+AR: › العلاج بالحرارة لكامل الجسم
 
 DE: Hyperthermie · UMI Medizin
-AR: فرط الحرارة · UMI الطب
+AR: فرط الحرارة · UMI Medicine
 
 DE: Ganzkörperhyperthermie in Stuttgart
-AR: فرط الحرارة لكامل الجسم في شتوتغارت
+AR: العلاج بالحرارة لكامل الجسم في شتوتغارت
 
 DE: Bei der Ganzkörperhyperthermie wird der Körper kontrolliert erwärmt, ähnlich wie bei Fieber. Wir arbeiten mit dem IRATHERM 1000M von Ardenne und wassergefilterter Infrarot-A-Strahlung (wIRA), moderat bis etwa 40,5 °C und ärztlich überwacht. Die Temperatur wird die ganze Zeit gemessen, die Wärmezufuhr passen wir laufend an. Viele kennen das Verfahren auch als „Fieberbett“ oder „Fiebertherapie“.
-AR: في فرط الحرارة لكامل الجسم يُسخَّن الجسم بشكل مضبوط، على نحو مشابه للحمى. نعمل بجهاز IRATHERM 1000M من von Ardenne وأشعة تحت حمراء A مرشّحة بالماء (wIRA)، بشكل معتدل حتى حوالي 40,5 °م وتحت إشراف طبي. تُقاس الحرارة طوال الوقت، ونعدّل إمداد الحرارة باستمرار. يعرف كثيرون هذا الأسلوب أيضًا باسم «سرير الحمى» أو «العلاج بالحمى».
+AR: في العلاج بالحرارة لكامل الجسم يُسخَّن الجسم بشكل مضبوط، على نحو مشابه للحمى. نعمل بجهاز IRATHERM 1000M من von Ardenne وأشعة تحت حمراء A مرشّحة بالماء (wIRA)، بشكل معتدل حتى حوالي 40,5 °م وتحت إشراف طبي. تُقاس الحرارة طوال الوقت، ونعدّل إمداد الحرارة باستمرار. يعرف كثيرون هذا الأسلوب أيضًا باسم «سرير الحمى» أو «العلاج بالحمى».
 
 DE: Je Sitzung ca. {€}
 AR: لكل جلسة حوالي {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-AR: ، بالإضافة إلى حوالي {€} لمرة واحدة للتوعية · وفق GOÄ
+AR: ، بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة · وفق GOÄ
 
 DE: Zu den Regenerationskuren
 AR: إلى Regeneration Programmes
@@ -4629,7 +4629,7 @@ DE: Wie läuft eine Sitzung ab?
 AR: كيف تجري الجلسة؟
 
 DE: Vorgespräch und Aufklärung
-AR: الاستشارة التمهيدية والتوعية
+AR: الاستشارة التمهيدية والشرح الطبي (الموافقة المستنيرة)
 
 DE: Ärztliche Untersuchung, Gegenanzeigen ausschließen.
 AR: فحص طبي، استبعاد موانع الاستعمال.
@@ -4704,7 +4704,7 @@ DE: Auch bei UMI Longevity
 AR: أيضًا في UMI Longevity
 
 DE: Ganzkörperhyperthermie zur Erholung
-AR: فرط الحرارة لكامل الجسم للاستجمام
+AR: العلاج بالحرارة لكامل الجسم للاستجمام
 
 DE: Für Gesunde, die sich bewusst Zeit für Regeneration nehmen.
 AR: للأصحاء الذين يخصصون وقتًا للتجدد عن وعي.
@@ -4713,7 +4713,7 @@ DE: Zu Longevity →
 AR: إلى Longevity ←
 
 DE: Wie fühlt sich eine Ganzkörperhyperthermie an?
-AR: كيف يكون الشعور بفرط الحرارة لكامل الجسم؟
+AR: كيف يكون الشعور بالعلاج بالحرارة لكامل الجسم؟
 
 DE: Wie ein künstliches Fieber: Es wird warm, Sie schwitzen. Viele empfinden die Ruhephase danach als angenehm entspannend.
 AR: مثل حمى اصطناعية: يصبح الجو دافئًا وتتعرّقون. يجد كثيرون مرحلة الراحة بعدها مريحة ومسترخية.
@@ -4749,16 +4749,16 @@ DE: Wir empfehlen, sich abholen zu lassen oder öffentliche Verkehrsmittel zu nu
 AR: نوصي بأن يصطحبكم أحد أو باستخدام المواصلات العامة.
 
 DE: Was kostet eine Ganzkörperhyperthermie?
-AR: كم يكلّف فرط الحرارة لكامل الجسم؟
+AR: كم يكلّف العلاج بالحرارة لكامل الجسم؟
 
 DE: Eine Sitzung kostet ca. {€}, dazu einmalig ca. {€} für die Aufklärung. Wie viele Sitzungen sinnvoll sind, besprechen wir gemeinsam.
-AR: تكلّف الجلسة حوالي {€}، بالإضافة إلى حوالي {€} لمرة واحدة للتوعية. نناقش معًا عدد الجلسات المفيد.
+AR: تكلّف الجلسة حوالي {€}، بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة. نناقش معًا عدد الجلسات المفيد.
 
 DE: › Diagnostik
 AR: › التشخيص
 
 DE: Diagnostik · UMI Medizin
-AR: التشخيص · UMI الطب
+AR: التشخيص · UMI Medicine
 
 DE: Labordiagnostik in Stuttgart: genau hinschauen
 AR: التشخيص المخبري في شتوتغارت: النظر بدقة
@@ -4797,7 +4797,7 @@ DE: Solider Überblick über Blutbildung, Organe, Stoffwechsel, Eisen, Vitamin D
 AR: نظرة عامة موثوقة على تكوين الدم والأعضاء والأيض والحديد وفيتامين D والالتهاب الصامت.
 
 DE: Stufe 2 · UMI Medizin
-AR: المستوى 2 · UMI الطب
+AR: المستوى 2 · UMI Medicine
 
 DE: Kernprofil plus Versorgung mit B-Vitaminen, Omega-3-Index und Spurenelementen sowie Hinweise auf Gefäßrisiko und oxidativen Stress.
 AR: Core Profile بالإضافة إلى الإمداد بفيتامينات B ومؤشر أوميغا-3 والعناصر النزرة، وإشارات إلى خطر الأوعية والإجهاد التأكسدي.
@@ -5034,10 +5034,10 @@ DE: Infusion · UMI Longevity
 AR: حقنة · UMI Longevity
 
 DE: NAD+-Infusion und NAD+-Kur in Stuttgart
-AR: حقنة NAD+ وكورس NAD+ في شتوتغارت
+AR: حقنة NAD+ ودورة علاجية NAD+ في شتوتغارت
 
 DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
-AR: NAD+ إنزيم مساعد يشارك في أيض الطاقة في كل خلية. في UMI تحصلون على NAD+ بجرعة 250 ملغ كحقنة، ببطء على مدى حوالي 3 ساعات. قبل الحقنة الأولى تجري الطبيبة معكم استشارة توعية مفصّلة. بشكل منفرد أو ككورس من 5 أو 10 حقن.
+AR: NAD+ إنزيم مساعد يشارك في أيض الطاقة في كل خلية. في UMI تحصلون على NAD+ بجرعة 250 ملغ كحقنة، ببطء على مدى حوالي 3 ساعات. قبل الحقنة الأولى تجري الطبيبة معكم جلسة شرح طبي مفصّلة للموافقة المستنيرة. بشكل منفرد أو كدورة علاجية من 5 أو 10 حقن.
 
 DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
 AR: السعر: حوالي {€} لكل حقنة، شاملة الاستشارة الطبية
@@ -5049,7 +5049,7 @@ DE: Frau entspannt sich mit einer Tasse Tee
 AR: امرأة تسترخي مع كوب شاي
 
 DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
-AR: استشارة توعية مفصّلة قبل الحقنة الأولى مع تقييم ما إذا كان NAD+ مناسبًا لكم، واستشارة قصيرة قبل كل حقنة تالية
+AR: جلسة شرح طبي مفصّلة للموافقة المستنيرة قبل الحقنة الأولى مع تقييم ما إذا كان NAD+ مناسبًا لكم، واستشارة قصيرة قبل كل حقنة تالية
 
 DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
 AR: NAD+ ‏250 ملغ في جو هادئ، ببطء على مدى حوالي 3 ساعات
@@ -5058,7 +5058,7 @@ DE: Überwachung durch unser Team
 AR: المراقبة من قبل فريقنا
 
 DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
-AR: الكورس: 5 أو 10 حقن، السعر = مجموع الحقن الفردية
+AR: الدورة العلاجية: 5 أو 10 حقن، السعر = مجموع الحقن الفردية
 
 DE: Gesundheitsbogen und Gespräch
 AR: استبيان صحي واستشارة
@@ -5076,7 +5076,7 @@ DE: Weitere Termine
 AR: المواعيد التالية
 
 DE: bei einer Kur meist ein- bis zweimal pro Woche.
-AR: في الكورس غالبًا مرة إلى مرتين أسبوعيًا.
+AR: في الدورة العلاجية غالبًا مرة إلى مرتين أسبوعيًا.
 
 DE: Wie ging es dir, wie geht es weiter?
 AR: كيف كان شعوركم، وما الخطوة التالية؟
@@ -5118,7 +5118,7 @@ DE: Wie viele Infusionen brauche ich?
 AR: كم حقنة أحتاج؟
 
 DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: نناقش ذلك قبل الحقنة الأولى. يبدأ كثيرون بحقنة واحدة. يكلّف الكورس مجموع الحقن الفردية.
+AR: نناقش ذلك قبل الحقنة الأولى. يبدأ كثيرون بحقنة واحدة. يكلّف الدورة العلاجية مجموع الحقن الفردية.
 
 DE: Noch mehr wissen?
 AR: تريدون معرفة المزيد؟
@@ -5178,7 +5178,7 @@ DE: Kurzes ärztliches Gespräch
 AR: استشارة طبية قصيرة
 
 DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
-AR: قبل كل حقنة: كيف حالكم، هل تناسبكم الحقنة اليوم؟ في NAD+ تجري الطبيبة قبل الحقنة الأولى استشارة توعية مفصّلة.**
+AR: قبل كل حقنة: كيف حالكم، هل تناسبكم الحقنة اليوم؟ في NAD+ تجري الطبيبة قبل الحقنة الأولى جلسة شرح طبي مفصّلة للموافقة المستنيرة.**
 
 DE: in Ruhe, unter Aufsicht.
 AR: بهدوء، تحت الإشراف.
@@ -5187,7 +5187,7 @@ DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erh�
 AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. تكلّف الحقنة حينها حوالي {€} أقل، وNAD+ حوالي {€} أقل. تتم المحاسبة وفق GOÄ، بعد العلاج.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
-AR: قبل الحقنة الأولى تجري طبيبتنا استشارة توعية مفصّلة. وهي مشمولة في السعر.
+AR: قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة. وهي مشمولة في السعر.
 
 DE: Warum ärztlich?
 AR: لماذا بإشراف طبي؟
@@ -5196,7 +5196,7 @@ DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusione
 AR: حذّر المعهد الاتحادي الألماني للأدوية في 2026 من الحقن غير الخاضعة للرقابة في drip bars. لدينا تُعطى كل حقنة فقط بعد استشارة طبية، مع تقييم موانع الاستعمال وتحت الإشراف. لا نعد بأي تأثير.
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: يشمل كل سعر الاستشارة الطبية القصيرة قبل الحقنة. يكلّف الكورس مجموع الحقن الفردية.
+AR: يشمل كل سعر الاستشارة الطبية القصيرة قبل الحقنة. يكلّف الدورة العلاجية مجموع الحقن الفردية.
 
 DE: Gibt es vor jeder Infusion ein Arztgespräch?
 AR: هل توجد استشارة طبية قبل كل حقنة؟
@@ -5208,7 +5208,7 @@ DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
 AR: في أي الحقن تكون الاستشارة أكثر تفصيلًا؟
 
 DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
-AR: في NAD+. قبل الحقنة الأولى تجري طبيبتنا استشارة توعية مفصّلة، ولذلك نخطط مزيدًا من الوقت في الموعد الأول. وهذا أيضًا مشمول في السعر.
+AR: في NAD+. قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، ولذلك نخطط مزيدًا من الوقت في الموعد الأول. وهذا أيضًا مشمول في السعر.
 
 DE: Muss ich vorher ein Formular ausfüllen?
 AR: هل يجب ملء استمارة مسبقًا؟
@@ -5229,22 +5229,22 @@ DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einma
 AR: لأن الاستشارة الطبية وفق GOÄ لا يجوز احتسابها إلا مرة واحدة خلال 4 أسابيع. هذا ليس خصمًا، بل تسقط خدمة واحدة فقط.
 
 DE: Was kostet eine Kur?
-AR: كم يكلّف الكورس؟
+AR: كم يكلّف الدورة العلاجية؟
 
 DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
-AR: يكلّف الكورس مجموع الحقن الفردية. لا توجد خصومات لدينا.
+AR: يكلّف الدورة العلاجية مجموع الحقن الفردية. لا توجد خصومات لدينا.
 
 DE: Regenerationskuren: Zeit für Erholung
 AR: Regeneration Programmes: وقت للاستجمام
 
 DE: Feste Termine, die du dir für dich freihältst. Ganzkörperhyperthermie, Oxyvenierung oder Farblaser, jeweils als Kur mit festem Ablauf und nach ärztlichem Vorgespräch.
-AR: مواعيد ثابتة تخصصونها لأنفسكم. فرط الحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن، كلٌّ منها ككورس بمسار ثابت وبعد استشارة طبية تمهيدية.
+AR: مواعيد ثابتة تخصصونها لأنفسكم. العلاج بالحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن، كلٌّ منها كدورة علاجية بمسار ثابت وبعد استشارة طبية تمهيدية.
 
 DE: Mehr zur Hyperthermie
 AR: المزيد عن فرط الحرارة
 
 DE: Passt die Kur zu dir? Gibt es Gegenanzeigen?
-AR: هل يناسبكم الكورس؟ هل توجد موانع استعمال؟
+AR: هل يناسبكم الدورة العلاجية؟ هل توجد موانع استعمال؟
 
 DE: über einige Wochen, ein- bis zweimal pro Woche.
 AR: على مدى بضعة أسابيع، مرة إلى مرتين أسبوعيًا.
@@ -5301,7 +5301,7 @@ DE: du vegan oder vegetarisch lebst
 AR: كنتم نباتيين
 
 DE: du Beschwerden abklären lassen möchtest, dann ist UMI Medizin der bessere Start
-AR: تريدون فحص شكاوى، فحينها يكون UMI الطب البداية الأفضل
+AR: تريدون فحص شكاوى، فحينها يكون UMI Medicine البداية الأفضل
 
 DE: Verkauft ihr Supplemente?
 AR: هل تبيعون المكمّلات؟
@@ -5349,7 +5349,7 @@ DE: Tees, Küchenkräuter und Gewohnheiten für die kalte Jahreszeit.
 AR: أنواع الشاي وأعشاب المطبخ والعادات للموسم البارد.
 
 DE: Frühjahrskur mit Kräutern
-AR: كورس ربيعي بالأعشاب
+AR: دورة علاجية ربيعية بالأعشاب
 
 DE: Bitterstoffe, Wildkräuter und eine leichte Frühjahrsküche.
 AR: المواد المُرّة والأعشاب البرية ومطبخ ربيعي خفيف.
@@ -5437,3 +5437,27 @@ AR: الأسعار في لمحة
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 AR: جميع الأسعار تكاليف متوقعة وفق جدول أتعاب الأطباء الألماني (GOÄ). اسألونا مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف. لا توجد لدينا خصومات، بل أسعار واضحة.
+
+DE: <h1>Datenschutzerklärung
+AR: سياسة الخصوصية
+
+DE: <h1>Gutscheinbedingungen
+AR: شروط القسائم
+
+DE: <h2>Ganzkörperhyperthermie
+AR: العلاج بالحرارة لكامل الجسم
+
+DE: <h2>Infusionen
+AR: التسريبات الوريدية
+
+DE: <h2>Apherese
+AR: فصادة البلازما
+
+DE: <h3>Ganzkörperhyperthermie
+AR: العلاج بالحرارة لكامل الجسم
+
+DE: <h3>Infusionen
+AR: التسريبات الوريدية
+
+DE: <h3>Apherese
+AR: فصادة البلازما

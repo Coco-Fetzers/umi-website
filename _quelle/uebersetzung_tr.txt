@@ -85,7 +85,7 @@ DE: Check-in
 TR: =
 
 DE: Mehr erfahren →
-TR: Daha fazla bilgi (Almanca) →
+TR: Daha fazla bilgi →
 
 DE: Vereinfachte Darstellung
 TR: Basitleştirilmiş gösterim
@@ -892,7 +892,7 @@ DE: Ausführliche Anamnese und Untersuchung mit unserer Ärztin.
 TR: Hekimimizle ayrıntılı anamnez ve muayene.
 
 DE: Blutabnahme und Messungen, je nach Anlass gleich am selben Tag.
-TR: Kan alımı ve ölçümler, nedene göre çoğu zaman aynı gün.
+TR: Kan alımı ve ölçümler, nedene göre aynı gün.
 
 DE: Sie bekommen einen Vorschlag, auf Wunsch mit Kostenvoranschlag, und entscheiden in Ruhe.
 TR: İsterseniz maliyet tahminiyle birlikte bir öneri alırsınız ve acele etmeden karar verirsiniz.
@@ -973,7 +973,7 @@ DE: Namrata Kafle, Ärztin
 TR: Namrata Kafle, hekim
 
 DE: Berufsrechtliche Angaben
-TR: Meslek kuralları
+TR: Mesleki mevzuata ilişkin bilgiler
 
 DE: Gesetzliche Berufsbezeichnung: Ärztin bzw. Arzt, verliehen in der Bundesrepublik Deutschland.
 TR: Yasal meslek unvanı: Ärztin/Arzt (hekim), Federal Almanya Cumhuriyeti’nde verilmiştir.
@@ -1174,7 +1174,7 @@ DE: Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.
 TR: Sonuçlar, öneriler ve gerekirse bir tedavi planı.
 
 DE: Untersuchungszimmer mit Liege
-TR: Muayene sedyeli muayene odası
+TR: Muayene sedyesi bulunan oda
 
 DE: Passend dazu
 TR: İlgili konular
@@ -1183,7 +1183,7 @@ DE: Energie-Kompass
 TR: Energy Compass
 
 DE: Bei anhaltender Erschöpfung ohne klaren Befund.
-TR: Belirgin bir bulgu olmadan süregelen tükenmişlikte.
+TR: Belirgin bir bulgu olmadan süregelen bitkinlikte.
 
 DE: Zum Energie-Kompass →
 TR: Energy Compass’a git →
@@ -1327,7 +1327,7 @@ DE: INUSpherese®-Zentrum Stuttgart
 TR: INUSpheresis® Merkezi Stuttgart
 
 DE: Blutplasma filtern, Belastungsstoffe reduzieren
-TR: Kan plazmasını filtrelemek, zararlı maddeleri azaltmak
+TR: Kan plazmasını filtrelemek, istenmeyen maddelerin yükünü azaltmak
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
 TR: Halk arasında sıklıkla “kan yıkama” denen INUSpheresis®’de kan plazmanız vücut dışında ince bir özel filtreden geçirilir ve ardından geri verilir. Filtre büyük proteinleri, yağları ve bunlara bağlı maddeleri tutar. Filtrede kalanlar laboratuvarda incelenebilir. Stuttgart bölgesinde INUSpheresis®’in tek sağlayıcısıyız.
@@ -1390,7 +1390,7 @@ DE: Was man weiß:
 TR: Bilinenler:
 
 DE: Bleiben sie dauerhaft leicht erhöht, spricht die Forschung von einer stillen Entzündung. Sie wird mit anhaltender Erschöpfung, Gelenk- und Muskelbeschwerden in Verbindung gebracht.
-TR: Uzun süre hafif yüksek kalırlarsa araştırmacılar sessiz iltihaptan söz eder. Bu durum süregelen tükenmişlik ile eklem ve kas şikâyetleriyle ilişkilendirilir.
+TR: Uzun süre hafif yüksek kalırlarsa araştırmacılar sessiz iltihaptan söz eder. Bu durum süregelen bitkinlik ile eklem ve kas şikâyetleriyle ilişkilendirilir.
 
 DE: Autoantikörper
 TR: Otoantikorlar
@@ -1402,7 +1402,7 @@ DE: Das Immunsystem bildet Antikörper, die sich gegen körpereigene Strukturen 
 TR: Bağışıklık sistemi vücudun kendi yapılarına yönelik antikorlar üretir.
 
 DE: Autoantikörper spielen bei Autoimmunerkrankungen eine Rolle. Einige werden mit Beschwerden des Nervensystems, des Kreislaufs und mit Erschöpfung in Verbindung gebracht.
-TR: Otoantikorlar otoimmün hastalıklarda rol oynar. Bazıları sinir sistemi ve dolaşım şikâyetleri ile tükenmişlikle ilişkilendirilir.
+TR: Otoantikorlar otoimmün hastalıklarda rol oynar. Bazıları sinir sistemi ve dolaşım şikâyetleri ile bitkinlikle ilişkilendirilir.
 
 DE: Umweltstoffe
 TR: Çevresel maddeler
@@ -1483,7 +1483,7 @@ DE: Bestimmte Autoantikörper waren nach der Behandlung niedriger.
 TR: Bazı otoantikorlar tedaviden sonra daha düşüktü.
 
 DE: PFAS im Plasma waren in ersten kleinen Studien niedriger. Im Filtrat fanden sich Hinweise auf Mikroplastik.
-TR: İlk küçük çalışmalarda plazmadaki PFAS daha düşüktü. Filtratta mikroplastik izleri bulundu.
+TR: İlk küçük çalışmalarda plazmadaki PFAS daha düşüktü. Filtratta mikroplastiğe dair bulgular vardı.
 
 DE: Die Blutfette waren nach der Behandlung deutlich niedriger.
 TR: Kan yağları tedaviden sonra belirgin şekilde daha düşüktü.
@@ -1546,7 +1546,7 @@ DE: Ihre Entzündungswerte sind immer wieder leicht erhöht, ohne dass ein klare
 TR: İltihap değerleriniz, belirgin bir neden bulunmadan tekrar tekrar hafif yüksek mi çıkıyor?
 
 DE: Sie fühlen sich seit Langem erschöpft, und die üblichen Untersuchungen haben keine Erklärung gebracht?
-TR: Uzun süredir kendinizi tükenmiş hissediyorsunuz ve olağan muayeneler bir açıklama getirmedi mi?
+TR: Uzun süredir kendinizi bitkin hissediyorsunuz ve olağan muayeneler bir açıklama getirmedi mi?
 
 DE: Sie leben mit einer Autoimmunerkrankung und suchen eine Ergänzung zu Ihrer bisherigen Behandlung?
 TR: Otoimmün bir hastalıkla yaşıyorsunuz ve mevcut tedavinize tamamlayıcı bir şey mi arıyorsunuz?
@@ -1582,7 +1582,7 @@ DE: Aufklärungsgespräch
 TR: Bilgilendirme görüşmesi
 
 DE: Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.
-TR: Tıbbi geçmiş, şikâyetler, hedefler ve olası kontrendikasyonlar. Hekim görüşmesi ilk tedaviden en az 24 saat önce yapılır; uzaktan geliyorsanız telefonla.
+TR: Tıbbi geçmiş, şikâyetler, hedefler ve olası kontrendikasyonlar. Hekim görüşmesi ilk tedaviden en az 24 saat önce yapılır; uzaktan geliyorsanız telefonla da yapılabilir.
 
 DE: Labor vorher (optional)
 TR: Öncesinde laboratuvar (isteğe bağlı)
@@ -1594,7 +1594,7 @@ DE: Zwei Behandlungen
 TR: İki tedavi
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
-TR: Rahatça uzanırsınız, her iki dirsek içine birer erişim yerleştirilir. Yaklaşık 2–3 saat; ekibimiz tüm süre boyunca yanınızdadır. Genellikle iki ila üç gün arayla iki tedavi.
+TR: Rahatça uzanırsınız, her iki dirsek içinden birer damar yolu açılır. Yaklaşık 2–3 saat; ekibimiz tüm süre boyunca yanınızdadır. Genellikle iki ila üç gün arayla iki tedavi.
 
 DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
 TR: Önceki ve sonraki değerlerin karşılaştırılması, isterseniz eluat analiziyle.
@@ -2095,7 +2095,7 @@ DE: Immer müde?
 TR: Hep yorgun musunuz?
 
 DE: Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.
-TR: Sürekli tükenmiş hissediyorsanız tıbbi ekibimiz daha yakından bakar.
+TR: Sürekli bitkin hissediyorsanız tıbbi ekibimiz daha yakından bakar.
 
 DE: (darin enthalten Labor UMI Fokus Energie ca. {€})
 TR: (UMI Focus Energy laboratuvarı dahil, yakl. {€})
@@ -2958,7 +2958,7 @@ DE: Stress-Neustart
 TR: Stress Reset
 
 DE: Stress und Erschöpfung verstehen.
-TR: Stresi ve tükenmişliği anlamak.
+TR: Stresi ve bitkinliği anlamak.
 
 DE: (darin enthalten Labor UMI Fokus Stress ca. {€})
 TR: (laboratuvar UMI Focus Stress yakl. {€} dahil)
@@ -3552,7 +3552,7 @@ DE: Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.
 TR: Laboratuvar, EKG ve ultrason ile değerlendirme. Koruyucu muayene olarak da.
 
 DE: Erschöpfung und Energie
-TR: Tükenmişlik ve enerji
+TR: Bitkinlik ve enerji
 
 DE: Immer müde, aber die Werte sind normal? Wir schauen genauer hin.
 TR: Hep yorgun ama değerler normal mi? Daha yakından bakıyoruz.
@@ -3588,7 +3588,7 @@ DE: Zum Paket →
 TR: Pakete git →
 
 DE: Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.
-TR: Kalıcı tükenmişlikte kapsamlı değerlendirme, sonuç görüşmesi ve tedavi planı ile.
+TR: Kalıcı bitkinlikte kapsamlı değerlendirme, sonuç görüşmesi ve tedavi planı ile.
 
 DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.
 TR: Tüm vücut hipertermisi, oksivenasyon veya renkli lazer, sabit akışlı kür olarak.
@@ -3696,7 +3696,7 @@ DE: Naturheilkunde und ganzheitliche Begleitung
 TR: Doğal tedavi ve bütüncül eşlik
 
 DE: Begleitung bei anhaltender Erschöpfung
-TR: Kalıcı tükenmişlikte eşlik
+TR: Kalıcı bitkinlikte eşlik
 
 DE: Bei Interesse melden Sie sich bitte telefonisch.
 TR: İlgileniyorsanız lütfen telefonla bize ulaşın.
@@ -4248,19 +4248,19 @@ DE: Nein. Wenn Präparate sinnvoll sind, sagen wir Ihnen, welche und in welcher 
 TR: Hayır. Preparatlar anlamlıysa hangilerini ve hangi dozda olduğunu söyleriz. İstediğiniz yerden satın alabilirsiniz.
 
 DE: › Erschöpfung und Energie
-TR: › Tükenmişlik ve enerji
+TR: › Bitkinlik ve enerji
 
 DE: Erschöpfung und Energie: wenn Sie ständig müde sind
-TR: Tükenmişlik ve enerji: sürekli yorgun olduğunuzda
+TR: Bitkinlik ve enerji: sürekli yorgun olduğunuzda
 
 DE: Viele Menschen fühlen sich dauerhaft erschöpft, obwohl die Routinewerte unauffällig sind. Diese Beschwerden zwischen den Befunden nehmen wir ernst. Wir suchen wir gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
-TR: Birçok kişi, rutin değerleri normal olmasına rağmen kendini sürekli tükenmiş hisseder. Bulgular arasında kalan bu şikâyetleri ciddiye alırız. Hücre enerjisi, mikro besinler, hormonlar ve stres düzenlemesi gibi alanlarda nedenleri hedefli olarak ararız.
+TR: Birçok kişi, rutin değerleri normal olmasına rağmen kendini sürekli bitkin hisseder. Bulgular arasında kalan bu şikâyetleri ciddiye alırız. Hücre enerjisi, mikro besinler, hormonlar ve stres düzenlemesi gibi alanlarda nedenleri hedefli olarak ararız.
 
 DE: Erschöpfte Frau liegt im Bett
 TR: Yatakta uzanan yorgun kadın
 
 DE: Sie sind seit Monaten müde und erschöpft
-TR: Aylardır yorgun ve tükenmişsiniz
+TR: Aylardır yorgun ve bitkinsiniz
 
 DE: Die Werte beim Hausarzt sind „normal“
 TR: Aile hekimindeki değerler „normal“
@@ -4272,10 +4272,10 @@ DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
 TR: Bir şey almadan önce nedenini anlamak istiyorsunuz
 
 DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
-TR: Stresi ve tükenmişliği anlamak: görüşme, nörostres profili, mikro besinler, HRV ölçümü, sonuç görüşmesi ve bir infüzyon.
+TR: Stresi ve bitkinliği anlamak: görüşme, nörostres profili, mikro besinler, HRV ölçümü, sonuç görüşmesi ve bir infüzyon.
 
 DE: Paket bei Stress und Erschöpfung
-TR: Stres ve tükenmişlik paketi
+TR: Stres ve bitkinlik paketi
 
 DE: Neurostress-Profil
 TR: Nörostres profili
@@ -4305,7 +4305,7 @@ DE: › Beschwerden nach Infektionen
 TR: › Enfeksiyon sonrası şikâyetler
 
 DE: Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.
-TR: Bazı şikâyetler bir enfeksiyon veya aşıdan sonra haftalarca ve aylarca sürer, örneğin tükenmişlik, konsantrasyon sorunları veya efor intoleransı. Kapsamlı değerlendirir ve dayanıklılığınıza uygun bir planla size eşlik ederiz.
+TR: Bazı şikâyetler bir enfeksiyon veya aşıdan sonra haftalarca ve aylarca sürer, örneğin bitkinlik, konsantrasyon sorunları veya efor intoleransı. Kapsamlı değerlendirir ve dayanıklılığınıza uygun bir planla size eşlik ederiz.
 
 DE: Zwei Hände halten sich
 TR: Birbirini tutan iki el
@@ -4317,7 +4317,7 @@ DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
 TR: Açıklama bulunmadan birçok muayeneden geçtiniz
 
 DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
-TR: Kalıcı tükenmişlik konusunda deneyimli bir muayenehane arıyorsunuz
+TR: Kalıcı bitkinlik konusunda deneyimli bir muayenehane arıyorsunuz
 
 DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
 TR: Aferezin sizin için uygun olup olmadığını öğrenmek istiyorsunuz
@@ -4371,13 +4371,13 @@ DE: Energie-Kompass: wenn Sie immer müde sind
 TR: Energy Compass: hep yorgun olduğunuzda
 
 DE: Für alle, die sich seit Langem erschöpft fühlen, obwohl die Routinewerte normal sind. Der Energie-Kompass schaut auf Stressregulation, Zellenergie, Mikronährstoffe und Schilddrüse und endet mit einem Therapieplan.
-TR: Rutin değerleri normal olmasına rağmen uzun süredir kendini tükenmiş hisseden herkes için. Energy Compass stres düzenlemesine, hücre enerjisine, mikro besinlere ve tiroide bakar ve bir tedavi planıyla sona erer.
+TR: Rutin değerleri normal olmasına rağmen uzun süredir kendini bitkin hisseden herkes için. Energy Compass stres düzenlemesine, hücre enerjisine, mikro besinlere ve tiroide bakar ve bir tedavi planıyla sona erer.
 
 DE: Müder Mann fasst sich an die Stirn
 TR: Alnını tutan yorgun adam
 
 DE: Erstgespräch im Schwerpunkt Erschöpfung und Energie
-TR: Tükenmişlik ve enerji odak alanında ilk görüşme
+TR: Bitkinlik ve enerji odak alanında ilk görüşme
 
 DE: : Neurostress, Zellenergie, Mikronährstoffe und Schilddrüse
 TR: : nörostres, hücre enerjisi, mikro besinler ve tiroid
@@ -4413,7 +4413,7 @@ DE: Ergebnisse verstehen, Plan festlegen.
 TR: Sonuçları anlamak, planı belirlemek.
 
 DE: Sie sind seit Monaten erschöpft
-TR: Aylardır tükenmişsiniz
+TR: Aylardır bitkinsiniz
 
 DE: Ihre Werte beim Hausarzt sind unauffällig
 TR: Aile hekimindeki değerleriniz normal
@@ -4941,7 +4941,7 @@ DE: Neuro- und Autoimmunprofile
 TR: Nöro ve otoimmün profiller
 
 DE: spezielle Antikörper- und Botenstoffprofile, z. B. bei anhaltender Erschöpfung nach Infektionen
-TR: özel antikor ve haberci madde profilleri, örn. enfeksiyon sonrası kalıcı tükenmişlikte
+TR: özel antikor ve haberci madde profilleri, örn. enfeksiyon sonrası kalıcı bitkinlikte
 
 DE: VNS-Analyse
 TR: VNS analizi
@@ -5437,3 +5437,27 @@ TR: Fiyatlara genel bakış
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
 TR: Tüm fiyatlar Alman Hekim Ücret Tarifesi’ne (GOÄ) göre muhtemel maliyetlerdir. Önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız. Bizde indirim yoktur, bunun yerine net fiyatlar vardır.
+
+DE: <h1>Datenschutzerklärung
+TR: Gizlilik Politikası
+
+DE: <h1>Gutscheinbedingungen
+TR: Hediye Çeki Koşulları
+
+DE: <h2>Ganzkörperhyperthermie
+TR: Tüm vücut hipertermisi
+
+DE: <h2>Infusionen
+TR: İnfüzyonlar
+
+DE: <h2>Apherese
+TR: Aferez
+
+DE: <h3>Ganzkörperhyperthermie
+TR: Tüm vücut hipertermisi
+
+DE: <h3>Infusionen
+TR: İnfüzyonlar
+
+DE: <h3>Apherese
+TR: Aferez
