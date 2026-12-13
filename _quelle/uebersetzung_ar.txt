@@ -2414,3 +2414,6 @@ AR: إلى كورس NAD+ (بالألمانية)
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 AR: لعيد الميلاد: اطلبوا حتى 23 ديسمبر الساعة 12 ظهرًا واطبعوا القسيمة مباشرة بعد الشراء.
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+AR: ابتداءً من {€} فقط، مثلًا لجلسة تسريب من قائمة التسريب لدينا (التسريب ابتداءً من {€} تقريبًا).

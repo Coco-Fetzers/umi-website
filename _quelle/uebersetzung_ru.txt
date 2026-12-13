@@ -2414,3 +2414,6 @@ RU: К курсу NAD+ (на немецком)
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 RU: К Рождеству: закажите до 12:00 23 декабря и распечатайте сертификат сразу после покупки.
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+RU: Уже от {€}, например на инфузию из нашего меню инфузий (инфузии от прибл. {€}).

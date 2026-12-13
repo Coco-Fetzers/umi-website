@@ -2414,3 +2414,6 @@ TR: NAD+ kürüne git (Almanca)
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 TR: Noel için: 23 Aralık saat 12’ye kadar sipariş verin, çeki satın aldıktan hemen sonra yazdırın.
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+TR: Yalnızca {€}’dan başlayan tutarlarla, örneğin infüzyon menümüzden bir infüzyon için (infüzyonlar yaklaşık {€}’dan başlar).

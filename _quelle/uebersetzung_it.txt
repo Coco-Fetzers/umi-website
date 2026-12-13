@@ -2414,3 +2414,6 @@ IT: Al ciclo di NAD+ (in tedesco)
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 IT: Per Natale: ordini entro il 23 dicembre alle 12 e stampi il buono subito dopo l’acquisto.
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+IT: Già da {€}, ad esempio per un’infusione dal nostro menù infusioni (infusioni da ca. {€}).

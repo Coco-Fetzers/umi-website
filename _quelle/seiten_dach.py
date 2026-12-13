@@ -377,6 +377,7 @@ def gutscheine():
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
+<p class="gs-ab" style="font-size:19px;font-weight:600;margin:6px 0 14px">Schon ab 50 €, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {price('infusion_ab', '')}).</p>
 {weihnacht}<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
 <div class="btns">{a('#werte', 'Gutschein auswählen', 'btn')}{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div></div>
 <div class="hero-mark">{mark('lon')}</div></div></section>

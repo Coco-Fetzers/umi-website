@@ -2414,3 +2414,6 @@ FR: Vers la cure de NAD+ (en allemand)
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 FR: Pour Noël : commandez jusqu’au 23 décembre, 12 h, et imprimez le bon dès l’achat.
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+FR: Dès {€}, par exemple pour une perfusion de notre menu de perfusions (perfusions à partir d’env. {€}).

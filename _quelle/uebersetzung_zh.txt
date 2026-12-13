@@ -2414,3 +2414,6 @@ ZH: 前往 NAD+ 疗程（德语）
 
 DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
 ZH: 圣诞礼物：12 月 23 日 12 点前下单，购买后即可立即打印礼券。
+
+DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
+ZH: {€} 起即可购买，例如用于我们输液菜单中的一次输液（输液约 {€} 起）。
