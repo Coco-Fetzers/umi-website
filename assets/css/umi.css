@@ -508,6 +508,7 @@ body.lon #pakete{background:#E4EAE2}
 .brand>div>span:not(.brand-sub){text-transform:uppercase;letter-spacing:.3em;font-size:12px;margin-top:3px}
 .brand .brand-sub{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:5px;padding-top:4px;border-top:1.5px solid rgba(62,69,77,.22);font-size:9.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1}
 .brand .brand-sub em{font-style:normal}
+.brand .brand-sub em span{display:inline;font:inherit;letter-spacing:inherit;color:inherit}  /* Türkisch: lang="en"-Hülle um Longevity darf nicht die 13px von .brand span erben */
 .brand .brand-sub .m{color:#6F8796}.brand .brand-sub .l{color:#6F806E}
 .brand .brand-sub i{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.4}
 .brand .brand-sub.dunkel{border-color:rgba(247,243,237,.3)}.brand .brand-sub.dunkel .m{color:#BCC8CF}.brand .brand-sub.dunkel .l{color:#A8B5A5}
