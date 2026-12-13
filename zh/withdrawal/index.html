@@ -136,13 +136,13 @@
 </form>
 <div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">您的撤销</h2>
 <dl><dt>姓名</dt><dd id="wf-n"></dd><dt>购买</dt><dd id="wf-v"></dd><dt>电子邮件</dt><dd id="wf-m"></dd><dt>时间</dt><dd id="wf-z"></dd></dl>
-<p>您的邮件程序已打开撤销邮件。<b>请发送该邮件。</b> 我们会立即通过电子邮件确认收到。如果邮件程序没有打开：<a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">点击这里</a> 或将撤销声明发送至 verwaltung@umi-stuttgart.de。</p><p><button class="btn ghost small" type="button" onclick="window.print()">打印这些信息</button></p></div>
-<p class="small muted" style="margin-top:28px">您也可以通过邮寄（UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart）或发送电子邮件至 <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> 撤销。您的信息仅用于处理撤销。</p>
+<p>您的邮件程序已打开撤销邮件。<b>请发送该邮件。</b> 我们会立即通过电子邮件确认收到。如果邮件程序没有打开：<a id="wf-mail" href="mailto:gutschein@umi-stuttgart.de">点击这里</a> 或将撤销声明发送至 gutschein@umi-stuttgart.de。</p><p><button class="btn ghost small" type="button" onclick="window.print()">打印这些信息</button></p></div>
+<p class="small muted" style="margin-top:28px">您也可以通过邮寄（UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart）或发送电子邮件至 <a href="mailto:gutschein@umi-stuttgart.de">gutschein@umi-stuttgart.de</a> 撤销。您的信息仅用于处理撤销。</p>
 </div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
 
 <script>
 (function(){
- var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="gutschein@umi-stuttgart.de";
  if(!f)return;
  f.addEventListener('submit',function(e){
   var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();

@@ -136,13 +136,13 @@
 </form>
 <div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Il Suo recesso</h2>
 <dl><dt>Nome</dt><dd id="wf-n"></dd><dt>Acquisto</dt><dd id="wf-v"></dd><dt>E-mail</dt><dd id="wf-m"></dd><dt>Data e ora</dt><dd id="wf-z"></dd></dl>
-<p>Il Suo programma di posta si è aperto con il Suo recesso. <b>Invii l’e-mail.</b> Confermiamo la ricezione senza indugio per e-mail. Se non si è aperto nessun programma di posta: <a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">clicchi qui</a> oppure invii il recesso a verwaltung@umi-stuttgart.de.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Stampa questi dati</button></p></div>
-<p class="small muted" style="margin-top:28px">Può recedere anche per posta (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania) o per e-mail a <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> . Usiamo i Suoi dati solo per gestire il recesso.</p>
+<p>Il Suo programma di posta si è aperto con il Suo recesso. <b>Invii l’e-mail.</b> Confermiamo la ricezione senza indugio per e-mail. Se non si è aperto nessun programma di posta: <a id="wf-mail" href="mailto:gutschein@umi-stuttgart.de">clicchi qui</a> oppure invii il recesso a gutschein@umi-stuttgart.de.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Stampa questi dati</button></p></div>
+<p class="small muted" style="margin-top:28px">Può recedere anche per posta (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania) o per e-mail a <a href="mailto:gutschein@umi-stuttgart.de">gutschein@umi-stuttgart.de</a> . Usiamo i Suoi dati solo per gestire il recesso.</p>
 </div></section><div class="sprach-hinweis"><div class="wrap">Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. Ci scriva a <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
 
 <script>
 (function(){
- var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="gutschein@umi-stuttgart.de";
  if(!f)return;
  f.addEventListener('submit',function(e){
   var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();

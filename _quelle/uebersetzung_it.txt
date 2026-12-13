@@ -2561,8 +2561,8 @@ IT: Confermiamo la ricezione senza indugio per e-mail. Se non si è aperto nessu
 DE: hier klicken
 IT: clicchi qui
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-IT: oppure invii il recesso a verwaltung@umi-stuttgart.de.
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+IT: oppure invii il recesso a gutschein@umi-stuttgart.de.
 
 DE: Diese Angaben drucken
 IT: Stampa questi dati
@@ -2642,8 +2642,8 @@ IT: Modulo tipo di recesso
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 IT: (Compili e restituisca il presente modulo solo se desidera recedere dal contratto.)
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-IT: A UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, e-mail verwaltung@umi-stuttgart.de:
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+IT: A UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stoccarda, Germania, e-mail gutschein@umi-stuttgart.de:
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 IT: Con la presente io/noi (*) notifichiamo il recesso dal mio/nostro (*) contratto di acquisto del seguente buono (numero del buono o importo):
@@ -5467,3 +5467,6 @@ IT: Infusioni
 
 DE: <h3>Apherese
 IT: Aferesi
+
+DE: gutschein@umi-stuttgart.de
+IT: =

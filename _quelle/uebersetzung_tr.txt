@@ -2561,8 +2561,8 @@ TR: Alındığını e-posta ile gecikmeden onaylarız. E-posta programı açılm
 DE: hier klicken
 TR: buraya tıklayın
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-TR: veya cayma beyanını verwaltung@umi-stuttgart.de adresine gönderin.
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+TR: veya cayma beyanını gutschein@umi-stuttgart.de adresine gönderin.
 
 DE: Diese Angaben drucken
 TR: Bu bilgileri yazdır
@@ -2642,8 +2642,8 @@ TR: Örnek cayma formu
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 TR: (Sözleşmeden caymak istiyorsanız lütfen bu formu doldurup geri gönderin.)
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-TR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, e-posta verwaltung@umi-stuttgart.de adresine:
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+TR: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, e-posta gutschein@umi-stuttgart.de adresine:
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 TR: İşbu beyanla, benim/bizim (*) tarafımdan/tarafımızdan (*) yapılan aşağıdaki değer çekinin satın alımına ilişkin sözleşmeden cayıyorum/cayıyoruz (*) (hediye çeki numarası veya tutar):
@@ -5467,3 +5467,6 @@ TR: İnfüzyonlar
 
 DE: <h3>Apherese
 TR: Aferez
+
+DE: gutschein@umi-stuttgart.de
+TR: =

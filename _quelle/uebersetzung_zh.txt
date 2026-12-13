@@ -2561,8 +2561,8 @@ ZH: 我们会立即通过电子邮件确认收到。如果邮件程序没有打�
 DE: hier klicken
 ZH: 点击这里
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-ZH: 或将撤销声明发送至 verwaltung@umi-stuttgart.de。
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+ZH: 或将撤销声明发送至 gutschein@umi-stuttgart.de。
 
 DE: Diese Angaben drucken
 ZH: 打印这些信息
@@ -2642,8 +2642,8 @@ ZH: 撤销表格范本
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 ZH: （如您希望撤销合同，请填写本表格并寄回。）
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-ZH: 致 UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart，电子邮件 verwaltung@umi-stuttgart.de：
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+ZH: 致 UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart，电子邮件 gutschein@umi-stuttgart.de：
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 ZH: 本人/我们（*）特此撤销本人/我们（*）所订立的购买以下金额礼券的合同（礼券编号或金额）：
@@ -5467,3 +5467,6 @@ ZH: 输液
 
 DE: <h3>Apherese
 ZH: 血液分离
+
+DE: gutschein@umi-stuttgart.de
+ZH: =

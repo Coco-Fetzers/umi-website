@@ -136,13 +136,13 @@
 </form>
 <div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Cayma beyanınız</h2>
 <dl><dt>Ad</dt><dd id="wf-n"></dd><dt>Satın alma</dt><dd id="wf-v"></dd><dt>E-posta</dt><dd id="wf-m"></dd><dt>Zaman</dt><dd id="wf-z"></dd></dl>
-<p>E-posta programınız cayma beyanınızla açıldı. <b>Lütfen e-postayı gönderin.</b> Alındığını e-posta ile gecikmeden onaylarız. E-posta programı açılmadıysa: <a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">buraya tıklayın</a> veya cayma beyanını verwaltung@umi-stuttgart.de adresine gönderin.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Bu bilgileri yazdır</button></p></div>
-<p class="small muted" style="margin-top:28px">Cayma beyanınızı posta yoluyla (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) veya e-posta ile şu adrese de iletebilirsiniz: <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> . Bilgilerinizi yalnızca cayma işleminin yürütülmesi için kullanırız.</p>
+<p>E-posta programınız cayma beyanınızla açıldı. <b>Lütfen e-postayı gönderin.</b> Alındığını e-posta ile gecikmeden onaylarız. E-posta programı açılmadıysa: <a id="wf-mail" href="mailto:gutschein@umi-stuttgart.de">buraya tıklayın</a> veya cayma beyanını gutschein@umi-stuttgart.de adresine gönderin.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Bu bilgileri yazdır</button></p></div>
+<p class="small muted" style="margin-top:28px">Cayma beyanınızı posta yoluyla (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart) veya e-posta ile şu adrese de iletebilirsiniz: <a href="mailto:gutschein@umi-stuttgart.de">gutschein@umi-stuttgart.de</a> . Bilgilerinizi yalnızca cayma işleminin yürütülmesi için kullanırız.</p>
 </div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
 
 <script>
 (function(){
- var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="gutschein@umi-stuttgart.de";
  if(!f)return;
  f.addEventListener('submit',function(e){
   var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();

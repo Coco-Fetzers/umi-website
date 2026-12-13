@@ -2561,8 +2561,8 @@ FR: Nous confirmons la réception sans délai par e-mail. Si aucune messagerie n
 DE: hier klicken
 FR: cliquez ici
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-FR: ou envoyez la rétractation à verwaltung@umi-stuttgart.de.
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+FR: ou envoyez la rétractation à gutschein@umi-stuttgart.de.
 
 DE: Diese Angaben drucken
 FR: Imprimer ces informations
@@ -2642,8 +2642,8 @@ FR: Modèle de formulaire de rétractation
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 FR: (Veuillez compléter et renvoyer le présent formulaire uniquement si vous souhaitez vous rétracter du contrat.)
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-FR: À l’attention de UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, e-mail verwaltung@umi-stuttgart.de :
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+FR: À l’attention de UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne, e-mail gutschein@umi-stuttgart.de :
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 FR: Je/nous (*) vous notifie/notifions (*) par la présente ma/notre (*) rétractation du contrat portant sur l’achat du bon cadeau suivant (numéro du bon ou montant) :
@@ -5467,3 +5467,6 @@ FR: Perfusions
 
 DE: <h3>Apherese
 FR: Aphérèse
+
+DE: gutschein@umi-stuttgart.de
+FR: =

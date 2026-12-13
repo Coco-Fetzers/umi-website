@@ -24,7 +24,7 @@ TEL_INTL = "+49 711 40795002"
 FAX = "0711 40 18 92 96"
 MAIL = "info@umi-stuttgart.de"
 MAIL_BEWERBUNG = "verwaltung@umi-stuttgart.de"
-MAIL_GUTSCHEIN = "verwaltung@umi-stuttgart.de"  # Gutscheinprozess (CoCo 10.12.2026)
+MAIL_GUTSCHEIN = "gutschein@umi-stuttgart.de"  # Gutscheinprozess (CoCo 10.12.2026; Adresse gutschein@ seit 13.12.2026)
 # Widerrufsfunktion § 356a BGB (CoCo 10.12.2026). Formular /widerruf/ sendet an dieses Skript (PHP-Webspace nötig).
 # None = Notlösung: Formular öffnet eine vorausgefüllte E-Mail an MAIL_GUTSCHEIN (keine automatische Eingangsbestätigung).
 WIDERRUF_ENDPOINT = None  # nach Go-live auf PHP-Webspace: "widerruf/senden.php"

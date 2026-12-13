@@ -2561,8 +2561,8 @@ RU: Мы незамедлительно подтвердим получение 
 DE: hier klicken
 RU: нажмите здесь
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-RU: или отправьте отказ на verwaltung@umi-stuttgart.de.
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+RU: или отправьте отказ на gutschein@umi-stuttgart.de.
 
 DE: Diese Angaben drucken
 RU: Распечатать эти данные
@@ -2642,8 +2642,8 @@ RU: Образец формы отказа
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 RU: (Если Вы хотите отказаться от договора, пожалуйста, заполните эту форму и отправьте её нам.)
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-RU: Кому: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, e-mail verwaltung@umi-stuttgart.de:
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+RU: Кому: UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, e-mail gutschein@umi-stuttgart.de:
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 RU: Настоящим я/мы (*) отказываюсь/отказываемся (*) от заключённого мной/нами (*) договора о покупке следующего денежного сертификата (номер сертификата или сумма):
@@ -5467,3 +5467,6 @@ RU: Инфузии
 
 DE: <h3>Apherese
 RU: Аферез
+
+DE: gutschein@umi-stuttgart.de
+RU: =

@@ -6,7 +6,7 @@
 // Voraussetzung: PHP mit funktionierendem mail() auf dem Webspace, Absender-Adresse existiert.
 
 date_default_timezone_set('Europe/Berlin');
-const EMPFAENGER = 'verwaltung@umi-stuttgart.de';
+const EMPFAENGER = 'gutschein@umi-stuttgart.de';
 const ABSENDER   = 'verwaltung@umi-stuttgart.de';
 
 function feld($k, $max) {

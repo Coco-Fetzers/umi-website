@@ -2561,8 +2561,8 @@ AR: نؤكد الاستلام دون تأخير عبر البريد الإلكت
 DE: hier klicken
 AR: انقروا هنا
 
-DE: oder den Widerruf an verwaltung@umi-stuttgart.de schicken.
-AR: أو أرسلوا العدول إلى verwaltung@umi-stuttgart.de.
+DE: oder den Widerruf an gutschein@umi-stuttgart.de schicken.
+AR: أو أرسلوا العدول إلى gutschein@umi-stuttgart.de.
 
 DE: Diese Angaben drucken
 AR: طباعة هذه البيانات
@@ -2642,8 +2642,8 @@ AR: نموذج العدول
 DE: (Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)
 AR: (إذا أردتم العدول عن العقد، يُرجى ملء هذا النموذج وإعادته إلينا.)
 
-DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail verwaltung@umi-stuttgart.de:
-AR: إلى UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart، البريد الإلكتروني verwaltung@umi-stuttgart.de:
+DE: An UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, E-Mail gutschein@umi-stuttgart.de:
+AR: إلى UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart، البريد الإلكتروني gutschein@umi-stuttgart.de:
 
 DE: Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf des folgenden Wertgutscheins (Gutscheinnummer bzw. Betrag):
 AR: أعلن/نعلن (*) بموجب هذا عدولي/عدولنا (*) عن العقد الذي أبرمته/أبرمناه (*) لشراء قسيمة القيمة التالية (رقم القسيمة أو المبلغ):
@@ -5467,3 +5467,6 @@ AR: التسريبات الوريدية
 
 DE: <h3>Apherese
 AR: فصادة البلازما
+
+DE: gutschein@umi-stuttgart.de
+AR: =

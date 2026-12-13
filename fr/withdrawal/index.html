@@ -136,13 +136,13 @@
 </form>
 <div class="wf-ok wf-druck" id="wf-ok" role="status" hidden><h2 style="margin-top:0">Votre rétractation</h2>
 <dl><dt>Nom</dt><dd id="wf-n"></dd><dt>Achat</dt><dd id="wf-v"></dd><dt>E-mail</dt><dd id="wf-m"></dd><dt>Date et heure</dt><dd id="wf-z"></dd></dl>
-<p>Votre messagerie s’est ouverte avec votre rétractation. <b>Veuillez envoyer l’e-mail.</b> Nous confirmons la réception sans délai par e-mail. Si aucune messagerie ne s’est ouverte : <a id="wf-mail" href="mailto:verwaltung@umi-stuttgart.de">cliquez ici</a> ou envoyez la rétractation à verwaltung@umi-stuttgart.de.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Imprimer ces informations</button></p></div>
-<p class="small muted" style="margin-top:28px">Vous pouvez aussi vous rétracter par courrier (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne) ou par e-mail à <a href="mailto:verwaltung@umi-stuttgart.de">verwaltung@umi-stuttgart.de</a> . Nous utilisons vos données uniquement pour traiter la rétractation.</p>
+<p>Votre messagerie s’est ouverte avec votre rétractation. <b>Veuillez envoyer l’e-mail.</b> Nous confirmons la réception sans délai par e-mail. Si aucune messagerie ne s’est ouverte : <a id="wf-mail" href="mailto:gutschein@umi-stuttgart.de">cliquez ici</a> ou envoyez la rétractation à gutschein@umi-stuttgart.de.</p><p><button class="btn ghost small" type="button" onclick="window.print()">Imprimer ces informations</button></p></div>
+<p class="small muted" style="margin-top:28px">Vous pouvez aussi vous rétracter par courrier (UMI Stuttgart GmbH, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Allemagne) ou par e-mail à <a href="mailto:gutschein@umi-stuttgart.de">gutschein@umi-stuttgart.de</a> . Nous utilisons vos données uniquement pour traiter la rétractation.</p>
 </div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
 
 <script>
 (function(){
- var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="verwaltung@umi-stuttgart.de";
+ var f=document.getElementById('wf'),ok=document.getElementById('wf-ok'),EP=false,MAIL="gutschein@umi-stuttgart.de";
  if(!f)return;
  f.addEventListener('submit',function(e){
   var d=new FormData(f),n=(d.get('name')||'').trim(),v=(d.get('vertrag')||'').trim(),m=(d.get('email')||'').trim();
