@@ -675,8 +675,8 @@ ZH: 适合哪项服务，我们会在医生咨询中从容商定。
 DE: Online
 ZH: 在线
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-ZH: 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。我们会制作带编号的礼券，并在 24 小时内（周末则在下一个工作日）以 PDF 形式通过电子邮件发送给您。
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+ZH: 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。付款后即可立即打印礼券或另存为 PDF。礼券编号将在 24 小时内（周末则在下一个工作日）连同完整的 PDF 礼券通过电子邮件发送给您。
 
 DE: In der Praxis
 ZH: 在诊所
@@ -2411,3 +2411,6 @@ ZH: 检查之后：有针对性地补充能量。
 
 DE: Zur NAD+-Kur
 ZH: 前往 NAD+ 疗程（德语）
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+ZH: 圣诞礼物：12 月 23 日 12 点前下单，购买后即可立即打印礼券。

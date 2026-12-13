@@ -675,8 +675,8 @@ TR: Hangi hizmetin uygun olduğunu hekim görüşmesinde acele etmeden konuşuru
 DE: Online
 TR: Çevrimiçi
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-TR: Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güvenli ödeme sayfasında ödeyin. Orada hediye alan kişinin adını ve kişisel bir mesaj da girebilirsiniz. Çeki numarasıyla hazırlar ve 24 saat içinde, hafta sonları bir sonraki iş günü, e-posta ile PDF olarak göndeririz.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+TR: Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güvenli ödeme sayfasında ödeyin. Orada hediye alan kişinin adını ve kişisel bir mesaj da girebilirsiniz. Ödemeden hemen sonra çeki yazdırabilir veya PDF olarak kaydedebilirsiniz. Çek numarasını 24 saat içinde, hafta sonları bir sonraki iş günü, hazır çekin PDF’iyle birlikte e-posta ile göndeririz.
 
 DE: In der Praxis
 TR: Muayenehanede
@@ -2411,3 +2411,6 @@ TR: Check-up’tan sonra: hedefli enerji toplayın.
 
 DE: Zur NAD+-Kur
 TR: NAD+ kürüne git (Almanca)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+TR: Noel için: 23 Aralık saat 12’ye kadar sipariş verin, çeki satın aldıktan hemen sonra yazdırın.

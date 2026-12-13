@@ -675,8 +675,8 @@ AR: نناقش الخدمة المناسبة بهدوء في الاستشارة 
 DE: Online
 AR: عبر الإنترنت
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-AR: اختاروا التصميم والمبلغ، وانقروا على «شراء» وادفعوا عبر صفحة الدفع الآمنة لدى Stripe. هناك يمكنكم أيضًا إدخال اسم متلقّي القسيمة ورسالة شخصية. نُعدّ القسيمة برقم ونرسلها إليكم بصيغة PDF عبر البريد الإلكتروني خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+AR: اختاروا التصميم والمبلغ، وانقروا على «شراء» وادفعوا عبر صفحة الدفع الآمنة لدى Stripe. هناك يمكنكم أيضًا إدخال اسم متلقّي القسيمة ورسالة شخصية. مباشرة بعد الدفع يمكنكم طباعة القسيمة أو حفظها بصيغة PDF. نرسل إليكم رقم القسيمة عبر البريد الإلكتروني خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي، مع القسيمة الجاهزة بصيغة PDF.
 
 DE: In der Praxis
 AR: في العيادة
@@ -2411,3 +2411,6 @@ AR: بعد الفحص: استعادة الطاقة بشكل هادف.
 
 DE: Zur NAD+-Kur
 AR: إلى كورس NAD+ (بالألمانية)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+AR: لعيد الميلاد: اطلبوا حتى 23 ديسمبر الساعة 12 ظهرًا واطبعوا القسيمة مباشرة بعد الشراء.

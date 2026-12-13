@@ -687,8 +687,8 @@ EN: We discuss which service is right in an unhurried medical consultation.
 DE: Online
 EN: =
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-EN: Choose a design and amount, click “Buy” and pay on Stripe’s secure payment page. There you can also enter the recipient’s name and a personal message. We create the voucher with a number and send it to you as a PDF by e-mail within 24 hours, at weekends on the next working day.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+EN: Choose a design and amount, click “Buy” and pay on Stripe’s secure payment page. There you can also enter the recipient’s name and a personal message. Right after payment you can print the voucher or save it as a PDF. We send you the voucher number by e-mail within 24 hours, at weekends on the next working day, together with the finished voucher as a PDF.
 
 DE: In der Praxis
 EN: At the practice
@@ -2441,3 +2441,6 @@ EN: After the check-up: recharge in a targeted way.
 
 DE: Zur NAD+-Kur
 EN: To the NAD+ course (German)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+EN: For Christmas: order by 23 December, 12 noon, and print the voucher straight after purchase.

@@ -364,11 +364,20 @@ def gutscheine():
         ("Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?",
          "Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet."),
     ])
+    # Weihnachtszeile oben auf der Gutscheinseite (CoCo 13.12.2026), läuft mit GUTSCHEIN_HINWEIS["bis"] aus
+    import datetime
+    _g = getattr(C, "GUTSCHEIN_HINWEIS", None) or {}
+    weihnacht = ""
+    if _g.get("bis") and datetime.date.today().isoformat() < _g["bis"]:
+        weihnacht = (f'<p class="note gs-weihnacht" data-bis="{_g["bis"]}" style="margin:4px 0 20px;padding:14px 18px">'
+                     'Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.</p>'
+                     '<script>(function(){var e=document.currentScript.previousElementSibling;'
+                     'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
     body = f"""
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
-<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
+{weihnacht}<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
 <div class="btns">{a('#werte', 'Gutschein auswählen', 'btn')}{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div></div>
 <div class="hero-mark">{mark('lon')}</div></div></section>
 
@@ -394,7 +403,7 @@ def gutscheine():
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
-    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn {C.GUTSCHEIN_LIEFERZEIT} als PDF per E-Mail.'),
+    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen {C.GUTSCHEIN_LIEFERZEIT} per E-Mail, zusammen mit dem fertigen Gutschein als PDF.'),
     ('In der Praxis', f' Betrag und Motiv am Empfang wählen und bezahlen, {C.OEFFNUNGSZEITEN}. Das PDF schicken wir Ihnen per E-Mail.'),
     ('Am Telefon', f' Rufen Sie uns an unter {tel()}. Wir schicken Ihnen den Gutschein als PDF per E-Mail.'),
 ])}

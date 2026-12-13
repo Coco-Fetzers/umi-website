@@ -675,8 +675,8 @@ IT: Quale prestazione sia adatta lo discutiamo con calma nel colloquio medico.
 DE: Online
 IT: =
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-IT: Scelga motivo e importo, clicchi su «Acquista» e paghi sulla pagina di pagamento sicura di Stripe. Lì può anche indicare il nome della persona che riceve il buono e un messaggio personale. Prepariamo il buono con un numero e glielo inviamo in PDF via e-mail entro 24 ore, nel fine settimana il giorno lavorativo successivo.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+IT: Scelga motivo e importo, clicchi su «Acquista» e paghi sulla pagina di pagamento sicura di Stripe. Lì può anche indicare il nome della persona che riceve il buono e un messaggio personale. Subito dopo il pagamento può stampare il buono o salvarlo in PDF. Il numero del buono glielo inviamo via e-mail entro 24 ore, nel fine settimana il giorno lavorativo successivo, insieme al buono completo in PDF.
 
 DE: In der Praxis
 IT: In studio
@@ -2411,3 +2411,6 @@ IT: Dopo il check-up: ricaricarsi in modo mirato.
 
 DE: Zur NAD+-Kur
 IT: Al ciclo di NAD+ (in tedesco)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+IT: Per Natale: ordini entro il 23 dicembre alle 12 e stampi il buono subito dopo l’acquisto.

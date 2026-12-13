@@ -675,8 +675,8 @@ RU: Какая услуга подходит, мы спокойно обсуди
 DE: Online
 RU: Онлайн
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-RU: Выберите дизайн и сумму, нажмите «Купить» и оплатите на защищённой платёжной странице Stripe. Там же можно указать имя получателя и личное пожелание. Мы оформим сертификат с номером и отправим его Вам в формате PDF по электронной почте в течение 24 часов, в выходные — в следующий рабочий день.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+RU: Выберите дизайн и сумму, нажмите «Купить» и оплатите на защищённой платёжной странице Stripe. Там же можно указать имя получателя и личное пожелание. Сразу после оплаты Вы можете распечатать сертификат или сохранить его в формате PDF. Номер сертификата мы отправим Вам по электронной почте в течение 24 часов, в выходные — в следующий рабочий день, вместе с готовым сертификатом в формате PDF.
 
 DE: In der Praxis
 RU: В практике
@@ -2411,3 +2411,6 @@ RU: После чек-апа: целенаправленно восполнит�
 
 DE: Zur NAD+-Kur
 RU: К курсу NAD+ (на немецком)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+RU: К Рождеству: закажите до 12:00 23 декабря и распечатайте сертификат сразу после покупки.

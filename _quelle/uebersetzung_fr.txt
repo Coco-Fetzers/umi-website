@@ -675,8 +675,8 @@ FR: Nous discutons de la prestation adaptée lors d’une consultation médicale
 DE: Online
 FR: En ligne
 
-DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.
-FR: Choisissez le motif et le montant, cliquez sur « Acheter » et payez sur la page de paiement sécurisée de Stripe. Vous pouvez y indiquer le nom de la personne bénéficiaire et un message personnel. Nous établissons le bon avec un numéro et vous l’envoyons en PDF par e-mail sous 24 heures, le week-end le jour ouvrable suivant.
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen innerhalb von 24 Stunden, am Wochenende am nächsten Werktag per E-Mail, zusammen mit dem fertigen Gutschein als PDF.
+FR: Choisissez le motif et le montant, cliquez sur « Acheter » et payez sur la page de paiement sécurisée de Stripe. Vous pouvez y indiquer le nom de la personne bénéficiaire et un message personnel. Juste après le paiement, vous pouvez imprimer le bon ou l’enregistrer en PDF. Nous vous envoyons le numéro du bon par e-mail sous 24 heures, le week-end le jour ouvrable suivant, avec le bon finalisé en PDF.
 
 DE: In der Praxis
 FR: Au cabinet
@@ -2411,3 +2411,6 @@ FR: Après le bilan : recharger de manière ciblée.
 
 DE: Zur NAD+-Kur
 FR: Vers la cure de NAD+ (en allemand)
+
+DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
+FR: Pour Noël : commandez jusqu’au 23 décembre, 12 h, et imprimez le bon dès l’achat.
