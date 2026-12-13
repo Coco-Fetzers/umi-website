@@ -184,6 +184,10 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
         t = _LINK.sub(link, t)
         teile[i] = t
     html = "".join(teile)
+    # Kleine Zeile über der Startseiten-Überschrift: in Fremdsprachen länger als deutsch, daher am „·“ in zwei Zeilen
+    # (sonst läuft sie auf breiten Bildschirmen in die helle Bildhälfte, CoCo 13.12.2026)
+    html = re.sub(r'(<span class="eyebrow nur-desktop">)([^<]*?) · ([^<]*)<',
+                  r'\1<span class="eb-teil">\2</span><span class="eb-teil">\3</span><', html)
     for muster, ersatz in getattr(m, "NACH", []):  # Nacharbeit am übersetzten HTML (z. B. Leerzeichen nach 。)
         html = re.sub(muster, ersatz, html)
     return html
