@@ -71,8 +71,8 @@ GRUPPEN = [
     ]),
     ("apherese", "Apherese",
      "Im Raum Stuttgart gibt es die INUSpherese® nur bei uns. Jedes Paket beginnt mit einem Beratungsgespräch, in dem wir prüfen, ob die Apherese für Sie passt.", [
-        ("INUSpherese", "apherese_programm", "Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.",
-         ["Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
+        ("INUSpherese", "apherese_programm", "Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.",
+         ["Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)", "2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S, "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Eluat-Analyse optional, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("INUSpherese +", "paket_inus_plus", "Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.",
          ["Alles aus dem Paket INUSpherese", f"1 Sitzung {GKHT}"], "ganzkoerperhyperthermie/", "Mehr zur Hyperthermie", []),
@@ -100,7 +100,7 @@ GRUPPEN = [
         ("Longevity Aufbruch", "paket_longevity_package", "Ausführliche Diagnostik plus Infusion und zwei Hyperthermie-Sitzungen.",
          ["Alles aus dem Longevity Kompass Plus", "1 Infusion Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"2 Sitzungen {GKHT}"], None, None, []),
         ("Longevity 365", "paket_longevity_jahr", "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien.",
-         ["Alles aus dem Longevity Kompass Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 innerhalb von 3 bis 4 Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
+         ["Alles aus dem Longevity Kompass Plus", "Labor zweimal im Abstand von 6 Monaten, jeweils mit Befundgespräch", "4 Infusionen Mito Plus (Mitochondrien-Rezeptur mit Spermidin)", f"4 Sitzungen {GKHT}", "5 Sitzungen INUSpherese: 2 im Abstand von zwei bis drei Tagen, einige Wochen später die 3., nach 6 Monaten noch einmal 2 hintereinander", "5 Begleitinfusionen zur INUSpherese, eine je Sitzung", "3 Sitzungen H.E.L.P.-Apherese" + S],
          None, None, []),
     ]),
 ]
@@ -227,8 +227,8 @@ PAGES = []
 # Stufe 1 listet alles, jede weitere Stufe nur, was hinzukommt.
 STUFEN = {
     "inus": [
-        ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.",
-         ["Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)", "2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
+        ("INUSpherese", "apherese_programm", "Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.",
+         ["Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)", "2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen", INUS_INF, "Dunkelfeldmikroskopie vorher und nachher" + S,
           "Blutgasanalyse (BGA) vorher und nachher" + S,
           "Eluat-Analyse optional, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"], []),
         ("INUSpherese +", "paket_inus_plus", "Alles aus INUSpherese, plus eine Ganzkörperhyperthermie.",
@@ -497,7 +497,7 @@ def preisuebersicht():
     ]
     therapien = [
         ("inuspherese-zentrum-stuttgart/", "INUSpherese, Aufklärungsgespräch", "einmalig", price("inus_aufklaerung", "ca.")),
-        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen", price("apherese_programm", "ca.")),
+        ("inuspherese-zentrum-stuttgart/", "INUSpherese, zwei Behandlungen", "im Abstand von zwei bis drei Tagen, mit Begleitinfusionen", price("apherese_programm", "ca.")),
         ("inuspherese-zentrum-stuttgart/", "INUSpherese, Folgebehandlung", "je Behandlung, mit Begleitinfusion", price("apherese_sitzung", "ca.")),
         ("medizin/help-apherese/", "H.E.L.P.-Apherese, Aufklärungsgespräch", "verfügbar ab Anfang 2027", price("help_aufklaerung", "ca.")),
         ("medizin/help-apherese/", "H.E.L.P.-Apherese, Sitzung", "verfügbar ab Anfang 2027, je Sitzung", price("help_sitzung", "ca.")),

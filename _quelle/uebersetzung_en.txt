@@ -1644,8 +1644,8 @@ EN: On request, analysis of the eluate in an external laboratory, approx. {€} 
 DE: Nachgespräch
 EN: Follow-up consultation
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-EN: Two treatments within 3 to 4 days
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+EN: Two treatments two to three days apart
 
 DE: Folgebehandlungen je
 EN: Follow-up treatments, each
@@ -1809,14 +1809,14 @@ EN: Everything in INUSpheresis, plus one whole-body hyperthermia session.
 DE: INUSpherese
 EN: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-EN: The starting point: two treatments within 3 to 4 days, with accompanying diagnostics.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+EN: The starting point: two treatments two to three days apart, with accompanying diagnostics.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 EN: Informed-consent discussion beforehand ({€}, included in the package price)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-EN: 2 INUSpheresis® treatments within 3 to 4 days
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+EN: 2 INUSpheresis® treatments two to three days apart
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 EN: 2 accompanying infusions with vitamin C, glutathione and vitamin B complex, one per treatment (included in the price)
@@ -1872,8 +1872,8 @@ EN: That depends on your values and goals. We usually start with two treatments 
 DE: Was kostet die INUSpherese®?
 EN: How much does INUSpheresis® cost?
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-EN: Expected costs: informed-consent discussion {€}, two treatments within 3 to 4 days {€}, follow-up treatments {€} each. The two treatments include examinations, monitoring and accompanying infusions. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+EN: Expected costs: informed-consent discussion {€}, two treatments two to three days apart {€}, follow-up treatments {€} each. The two treatments include examinations, monitoring and accompanying infusions. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
 
 DE: Zahlt das meine Krankenkasse?
 EN: Will my health insurance pay for it?
@@ -2927,8 +2927,8 @@ EN: one-off
 DE: INUSpherese, zwei Behandlungen
 EN: INUSpheresis®, two treatments
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-EN: within 3 to 4 days, with accompanying infusions
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+EN: two to three days apart, with accompanying infusions
 
 DE: INUSpherese, Folgebehandlung
 EN: INUSpheresis®, follow-up treatment
@@ -2999,8 +2999,8 @@ EN: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 EN: Health check with UMI Vital Profile plus a Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-EN: Two treatments within 3 to 4 days, with accompanying diagnostics before and after.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+EN: Two treatments two to three days apart, with accompanying diagnostics before and after.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 EN: The INUSpheresis® package, with an added whole-body hyperthermia session.
@@ -3032,8 +3032,8 @@ EN: You are very welcome as a self-paying patient. We will advise you openly on 
 DE: Was kostet eine Blutwäsche (Apherese)?
 EN: What does blood purification (apheresis) cost?
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-EN: INUSpheresis® under the GOÄ: informed-consent discussion approx. {€}, two treatments within 3 to 4 days approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+EN: INUSpheresis® under the GOÄ: informed-consent discussion approx. {€}, two treatments two to three days apart approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
 
 DE: Zahlt die private Krankenversicherung?
 EN: Will private health insurance pay?
@@ -3611,8 +3611,8 @@ EN: For a better overview, we also offer our diagnostics and therapies as packag
 DE: Paket
 EN: Package
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-EN: Two treatments within 3 to 4 days with measurements before and after and accompanying infusions. Plus a one-off informed-consent discussion for approx. {€}.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+EN: Two treatments two to three days apart with measurements before and after and accompanying infusions. Plus a one-off informed-consent discussion for approx. {€}.
 
 DE: Zum Paket →
 EN: To the package →

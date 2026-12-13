@@ -1620,8 +1620,8 @@ RU: По желанию анализ элюата во внешней лабор
 DE: Nachgespräch
 RU: Контрольная консультация
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-RU: Две процедуры за 3–4 дня
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+RU: Две процедуры с интервалом в два-три дня
 
 DE: Folgebehandlungen je
 RU: Последующие процедуры, каждая
@@ -1785,14 +1785,14 @@ RU: Всё из INUSpheresis, плюс один сеанс общей гипер
 DE: INUSpherese
 RU: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-RU: Отправная точка: две процедуры за 3–4 дня с сопутствующей диагностикой.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+RU: Отправная точка: две процедуры с интервалом в два-три дня с сопутствующей диагностикой.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 RU: Предварительная разъяснительная консультация ({€}, входит в цену пакета)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-RU: 2 процедуры INUSpheresis® за 3–4 дня
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+RU: 2 процедуры INUSpheresis® с интервалом в два-три дня
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 RU: 2 сопроводительные инфузии с витамином C, глутатионом и комплексом витаминов группы B, по одной на процедуру (входят в цену)
@@ -1848,8 +1848,8 @@ RU: Это зависит от Ваших показателей и целей. 
 DE: Was kostet die INUSpherese®?
 RU: Сколько стоит INUSpheresis®?
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-RU: Ориентировочная стоимость: разъяснительная консультация {€}, две процедуры за 3–4 дня {€}, последующие процедуры по {€}. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+RU: Ориентировочная стоимость: разъяснительная консультация {€}, две процедуры с интервалом в два-три дня {€}, последующие процедуры по {€}. В две процедуры входят обследования, контроль и сопроводительные инфузии. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету.
 
 DE: Zahlt das meine Krankenkasse?
 RU: Оплатит ли это моя медицинская страховка?
@@ -2897,8 +2897,8 @@ RU: однократно
 DE: INUSpherese, zwei Behandlungen
 RU: INUSpheresis®, две процедуры
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-RU: в течение 3–4 дней, с сопровождающими инфузиями
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+RU: с интервалом в два-три дня, с сопровождающими инфузиями
 
 DE: INUSpherese, Folgebehandlung
 RU: INUSpheresis®, повторная процедура
@@ -2969,8 +2969,8 @@ RU: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 RU: Чек-ап с UMI Vital Profile плюс Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-RU: Две процедуры в течение 3–4 дней, с сопровождающей диагностикой до и после.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+RU: Две процедуры с интервалом в два-три дня, с сопровождающей диагностикой до и после.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 RU: Пакет INUSpheresis®, дополненный общей гипертермией.
@@ -3002,8 +3002,8 @@ RU: Мы рады принять Вас как пациента, оплачив�
 DE: Was kostet eine Blutwäsche (Apherese)?
 RU: Сколько стоит очищение крови (аферез)?
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-RU: INUSpheresis® по GOÄ: разъяснительная консультация ок. {€}, две процедуры в течение 3–4 дней ок. {€}, повторные процедуры ок. {€} каждая. По желанию Вы заранее получите смету.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+RU: INUSpheresis® по GOÄ: разъяснительная консультация ок. {€}, две процедуры с интервалом в два-три дня ок. {€}, повторные процедуры ок. {€} каждая. По желанию Вы заранее получите смету.
 
 DE: Zahlt die private Krankenversicherung?
 RU: Платит ли частная медицинская страховка?
@@ -3581,8 +3581,8 @@ RU: Для лучшего обзора мы предлагаем нашу диа
 DE: Paket
 RU: Пакет
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-RU: Две процедуры в течение 3–4 дней с измерениями до и после и сопровождающими инфузиями. Плюс однократная разъяснительная консультация ок. {€}.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+RU: Две процедуры с интервалом в два-три дня с измерениями до и после и сопровождающими инфузиями. Плюс однократная разъяснительная консультация ок. {€}.
 
 DE: Zum Paket →
 RU: К пакету →

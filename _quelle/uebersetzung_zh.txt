@@ -1620,8 +1620,8 @@ ZH: 应要求在外部实验室进行洗脱液分析，视范围约 {€} 至 {�
 DE: Nachgespräch
 ZH: 复查咨询
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-ZH: 3 至 4 天内两次治疗
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+ZH: 两次治疗间隔两到三天
 
 DE: Folgebehandlungen je
 ZH: 后续治疗，每次
@@ -1785,14 +1785,14 @@ ZH: 包含 INUSpheresis 的全部内容，另加一次全身热疗。
 DE: INUSpherese
 ZH: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-ZH: 起点：3 至 4 天内两次治疗，配合伴随诊断。
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+ZH: 起点：两次治疗间隔两到三天，配合伴随诊断。
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 ZH: 事先知情告知咨询（{€}，已含在套餐价格中）
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-ZH: 3 至 4 天内 2 次 INUSpheresis® 治疗
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+ZH: 2 次 INUSpheresis® 治疗，间隔两到三天
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 ZH: 2 次含维生素 C、谷胱甘肽和 B 族维生素的伴随输液，每次治疗一次（已含在价格中）
@@ -1848,8 +1848,8 @@ ZH: 这取决于您的数值和目标。我们通常从间隔两到三天的两�
 DE: Was kostet die INUSpherese®?
 ZH: INUSpheresis® 费用多少？
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-ZH: 预计费用：知情告知咨询 {€}，3 至 4 天内两次治疗 {€}，后续治疗每次 {€}。两次治疗包括检查、监测和伴随输液。您不需要的项目不收费。如您希望，可事先获得书面费用估算。
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+ZH: 预计费用：知情告知咨询 {€}，两次治疗间隔两到三天 {€}，后续治疗每次 {€}。两次治疗包括检查、监测和伴随输液。您不需要的项目不收费。如您希望，可事先获得书面费用估算。
 
 DE: Zahlt das meine Krankenkasse?
 ZH: 医疗保险会支付吗？
@@ -2897,8 +2897,8 @@ ZH: 一次性
 DE: INUSpherese, zwei Behandlungen
 ZH: INUSpheresis®，两次治疗
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-ZH: 3 至 4 天内完成，含辅助输液
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+ZH: 间隔两到三天，含辅助输液
 
 DE: INUSpherese, Folgebehandlung
 ZH: INUSpheresis®，后续治疗
@@ -2969,8 +2969,8 @@ ZH: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 ZH: 含 UMI Vital Profile 的健康检查，加 Regeneration Programme。
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-ZH: 3 至 4 天内两次治疗，前后均有辅助诊断。
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+ZH: 两次治疗间隔两到三天，前后均有辅助诊断。
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 ZH: INUSpheresis® 套餐，另加一次全身热疗。
@@ -3002,8 +3002,8 @@ ZH: 欢迎您作为自费患者就诊。我们会事先坦诚说明费用。
 DE: Was kostet eine Blutwäsche (Apherese)?
 ZH: 血液净化（血液分离）需要多少费用？
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-ZH: 按 GOÄ 计算的 INUSpheresis®：知情告知咨询约 {€}，3 至 4 天内两次治疗约 {€}，后续治疗每次约 {€}。如您希望，可事先获得费用估算。
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+ZH: 按 GOÄ 计算的 INUSpheresis®：知情告知咨询约 {€}，两次治疗间隔两到三天约 {€}，后续治疗每次约 {€}。如您希望，可事先获得费用估算。
 
 DE: Zahlt die private Krankenversicherung?
 ZH: 私人医疗保险会支付吗？
@@ -3581,8 +3581,8 @@ ZH: 为了便于了解，我们也以套餐形式提供诊断和疗法。当然�
 DE: Paket
 ZH: 套餐
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-ZH: 3 至 4 天内两次治疗，前后进行测量并配合辅助输液。另加一次性知情告知咨询，约 {€}。
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+ZH: 两次治疗间隔两到三天，前后进行测量并配合辅助输液。另加一次性知情告知咨询，约 {€}。
 
 DE: Zum Paket →
 ZH: 查看套餐 →

@@ -1620,8 +1620,8 @@ FR: Sur demande, analyse de l’éluat dans un laboratoire externe, env. {€} �
 DE: Nachgespräch
 FR: Consultation de suivi
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-FR: Deux traitements en 3 à 4 jours
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+FR: Deux traitements à deux ou trois jours d’intervalle
 
 DE: Folgebehandlungen je
 FR: Traitements suivants, chacun
@@ -1785,14 +1785,14 @@ FR: Tout ce que comprend INUSpheresis, plus une séance d’hyperthermie corps e
 DE: INUSpherese
 FR: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-FR: Le point de départ : deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+FR: Le point de départ : deux traitements à deux ou trois jours d’intervalle, avec diagnostic d’accompagnement.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 FR: Entretien d’information préalable ({€}, compris dans le prix du forfait)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-FR: 2 traitements INUSpheresis® en 3 à 4 jours
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+FR: 2 traitements INUSpheresis® à deux ou trois jours d’intervalle
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 FR: 2 perfusions d’accompagnement avec vitamine C, glutathion et complexe de vitamines B, une par traitement (comprises dans le prix)
@@ -1848,8 +1848,8 @@ FR: Cela dépend de vos valeurs et de vos objectifs. Nous commençons générale
 DE: Was kostet die INUSpherese®?
 FR: Combien coûte l’INUSpheresis® ?
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-FR: Coûts prévisionnels : entretien d’information {€}, deux traitements en 3 à 4 jours {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+FR: Coûts prévisionnels : entretien d’information {€}, deux traitements à deux ou trois jours d’intervalle {€}, traitements suivants {€} chacun. Les deux traitements comprennent les examens, la surveillance et les perfusions d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
 
 DE: Zahlt das meine Krankenkasse?
 FR: Mon assurance maladie prend-elle en charge les frais ?
@@ -2897,8 +2897,8 @@ FR: une seule fois
 DE: INUSpherese, zwei Behandlungen
 FR: INUSpheresis®, deux traitements
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-FR: en 3 à 4 jours, avec perfusions d’accompagnement
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+FR: à deux ou trois jours d’intervalle, avec perfusions d’accompagnement
 
 DE: INUSpherese, Folgebehandlung
 FR: INUSpheresis®, traitement de suivi
@@ -2969,8 +2969,8 @@ FR: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 FR: Bilan de santé avec UMI Vital Profile plus un Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-FR: Deux traitements en 3 à 4 jours, avec diagnostic d’accompagnement avant et après.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+FR: Deux traitements à deux ou trois jours d’intervalle, avec diagnostic d’accompagnement avant et après.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 FR: Le forfait INUSpheresis®, complété par une hyperthermie du corps entier.
@@ -3002,8 +3002,8 @@ FR: Vous êtes le bienvenu en tant que patient payant vous-même. Nous vous cons
 DE: Was kostet eine Blutwäsche (Apherese)?
 FR: Combien coûte une épuration du sang (aphérèse) ?
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-FR: INUSpheresis® selon la GOÄ : entretien d’information env. {€}, deux traitements en 3 à 4 jours env. {€}, traitements de suivi env. {€} chacun. Sur demande, vous recevez un devis à l’avance.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+FR: INUSpheresis® selon la GOÄ : entretien d’information env. {€}, deux traitements à deux ou trois jours d’intervalle env. {€}, traitements de suivi env. {€} chacun. Sur demande, vous recevez un devis à l’avance.
 
 DE: Zahlt die private Krankenversicherung?
 FR: L’assurance maladie privée paie-t-elle ?
@@ -3581,8 +3581,8 @@ FR: Pour plus de clarté, nous proposons aussi notre diagnostic et nos thérapie
 DE: Paket
 FR: Forfait
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-FR: Deux traitements en 3 à 4 jours avec mesures avant et après et perfusions d’accompagnement. En plus, une seule fois, l’entretien d’information pour env. {€}.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+FR: Deux traitements à deux ou trois jours d’intervalle avec mesures avant et après et perfusions d’accompagnement. En plus, une seule fois, l’entretien d’information pour env. {€}.
 
 DE: Zum Paket →
 FR: Vers le forfait →

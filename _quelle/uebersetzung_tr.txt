@@ -1620,8 +1620,8 @@ TR: İsteğe bağlı olarak eluatın harici bir laboratuvarda analizi, kapsama g
 DE: Nachgespräch
 TR: Kontrol görüşmesi
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-TR: 3–4 gün içinde iki tedavi
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+TR: iki-üç gün arayla iki tedavi
 
 DE: Folgebehandlungen je
 TR: Takip tedavileri, her biri
@@ -1785,14 +1785,14 @@ TR: INUSpheresis içindeki her şey, artı bir tüm vücut hipertermisi seansı.
 DE: INUSpherese
 TR: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-TR: Başlangıç noktası: 3–4 gün içinde eşlik eden tanıyla iki tedavi.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+TR: Başlangıç noktası: iki-üç gün arayla eşlik eden tanıyla iki tedavi.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 TR: Öncesinde bilgilendirme görüşmesi ({€}, paket fiyatına dahil)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-TR: 3–4 gün içinde 2 INUSpheresis® tedavisi
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+TR: iki-üç gün arayla 2 INUSpheresis® tedavisi
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 TR: C vitamini, glutatyon ve B vitamini kompleksi içeren 2 eşlik eden infüzyon, tedavi başına bir (fiyata dahil)
@@ -1848,8 +1848,8 @@ TR: Bu değerlerinize ve hedeflerinize bağlıdır. Genellikle iki ila üç gün
 DE: Was kostet die INUSpherese®?
 TR: INUSpheresis®’in maliyeti nedir?
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-TR: Tahmini maliyetler: bilgilendirme görüşmesi {€}, 3–4 gün içinde iki tedavi {€}, takip tedavileri her biri {€}. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+TR: Tahmini maliyetler: bilgilendirme görüşmesi {€}, iki-üç gün arayla iki tedavi {€}, takip tedavileri her biri {€}. İki tedaviye muayeneler, izleme ve eşlik eden infüzyonlar dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
 
 DE: Zahlt das meine Krankenkasse?
 TR: Sağlık sigortam bunu karşılar mı?
@@ -2897,8 +2897,8 @@ TR: bir kez
 DE: INUSpherese, zwei Behandlungen
 TR: INUSpheresis®, iki tedavi
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-TR: 3 ila 4 gün içinde, eşlik eden infüzyonlarla
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+TR: iki-üç gün arayla, eşlik eden infüzyonlarla
 
 DE: INUSpherese, Folgebehandlung
 TR: INUSpheresis®, takip tedavisi
@@ -2969,8 +2969,8 @@ TR: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 TR: UMI Vital Profile ile sağlık kontrolü artı Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-TR: 3 ila 4 gün içinde iki tedavi, öncesinde ve sonrasında eşlik eden teşhis ile.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+TR: iki-üç gün arayla iki tedavi, öncesinde ve sonrasında eşlik eden teşhis ile.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 TR: Tüm vücut hipertermisi ile tamamlanan INUSpheresis® paketi.
@@ -3002,8 +3002,8 @@ TR: Kendi ödeyen hasta olarak memnuniyetle bekleriz. Maliyetler konusunda sizi 
 DE: Was kostet eine Blutwäsche (Apherese)?
 TR: Kan yıkama (aferez) ne kadar tutar?
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-TR: GOÄ’ye göre INUSpheresis®: bilgilendirme görüşmesi yakl. {€}, 3 ila 4 gün içinde iki tedavi yakl. {€}, takip tedavileri her biri yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+TR: GOÄ’ye göre INUSpheresis®: bilgilendirme görüşmesi yakl. {€}, iki-üç gün arayla iki tedavi yakl. {€}, takip tedavileri her biri yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
 
 DE: Zahlt die private Krankenversicherung?
 TR: Özel sağlık sigortası öder mi?
@@ -3581,8 +3581,8 @@ TR: Daha iyi bir genel bakış için teşhis ve tedavilerimizi paketler halinde 
 DE: Paket
 TR: Paket
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-TR: 3 ila 4 gün içinde öncesi ve sonrası ölçümler ile eşlik eden infüzyonlarla iki tedavi. Buna ek olarak bir kerelik yakl. {€} tutarında bilgilendirme görüşmesi.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+TR: iki-üç gün arayla öncesi ve sonrası ölçümler ile eşlik eden infüzyonlarla iki tedavi. Buna ek olarak bir kerelik yakl. {€} tutarında bilgilendirme görüşmesi.
 
 DE: Zum Paket →
 TR: Pakete git →

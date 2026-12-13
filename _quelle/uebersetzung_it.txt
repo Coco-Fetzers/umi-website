@@ -1620,8 +1620,8 @@ IT: Su richiesta, analisi dell’eluato in un laboratorio esterno, ca. da {€} 
 DE: Nachgespräch
 IT: Colloquio di controllo
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-IT: Due trattamenti in 3–4 giorni
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+IT: Due trattamenti a distanza di due o tre giorni
 
 DE: Folgebehandlungen je
 IT: Trattamenti successivi, ciascuno
@@ -1785,14 +1785,14 @@ IT: Tutto quanto in INUSpheresis, più una seduta di ipertermia total body.
 DE: INUSpherese
 IT: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-IT: Il punto di partenza: due trattamenti in 3–4 giorni, con diagnostica di accompagnamento.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+IT: Il punto di partenza: due trattamenti a distanza di due o tre giorni, con diagnostica di accompagnamento.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 IT: Colloquio di consenso informato preliminare ({€}, incluso nel prezzo del pacchetto)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-IT: 2 trattamenti INUSpheresis® in 3–4 giorni
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+IT: 2 trattamenti INUSpheresis® a distanza di due o tre giorni
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 IT: 2 infusioni di accompagnamento con vitamina C, glutatione e complesso di vitamine B, una per trattamento (incluse nel prezzo)
@@ -1848,8 +1848,8 @@ IT: Dipende dai Suoi valori e obiettivi. Di solito iniziamo con due trattamenti 
 DE: Was kostet die INUSpherese®?
 IT: Quanto costa l’INUSpheresis®?
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-IT: Costi previsti: colloquio di consenso informato {€}, due trattamenti in 3–4 giorni {€}, trattamenti successivi {€} ciascuno. I due trattamenti comprendono esami, monitoraggio e infusioni di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+IT: Costi previsti: colloquio di consenso informato {€}, due trattamenti a distanza di due o tre giorni {€}, trattamenti successivi {€} ciascuno. I due trattamenti comprendono esami, monitoraggio e infusioni di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
 
 DE: Zahlt das meine Krankenkasse?
 IT: La mia assicurazione sanitaria copre i costi?
@@ -2897,8 +2897,8 @@ IT: una tantum
 DE: INUSpherese, zwei Behandlungen
 IT: INUSpheresis®, due trattamenti
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-IT: entro 3–4 giorni, con infusioni di accompagnamento
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+IT: a distanza di due o tre giorni, con infusioni di accompagnamento
 
 DE: INUSpherese, Folgebehandlung
 IT: INUSpheresis®, trattamento successivo
@@ -2969,8 +2969,8 @@ IT: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 IT: Check-up con UMI Vital Profile più un Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-IT: Due trattamenti entro 3–4 giorni, con diagnostica di accompagnamento prima e dopo.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+IT: Due trattamenti a distanza di due o tre giorni, con diagnostica di accompagnamento prima e dopo.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 IT: Il pacchetto INUSpheresis®, integrato da un’ipertermia total body.
@@ -3002,8 +3002,8 @@ IT: È il benvenuto come paziente pagante in proprio. La consigliamo apertamente
 DE: Was kostet eine Blutwäsche (Apherese)?
 IT: Quanto costa una depurazione del sangue (aferesi)?
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-IT: INUSpheresis® secondo la GOÄ: colloquio di consenso informato ca. {€}, due trattamenti entro 3–4 giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+IT: INUSpheresis® secondo la GOÄ: colloquio di consenso informato ca. {€}, due trattamenti a distanza di due o tre giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
 
 DE: Zahlt die private Krankenversicherung?
 IT: L’assicurazione sanitaria privata paga?
@@ -3581,8 +3581,8 @@ IT: Per una migliore panoramica offriamo la nostra diagnostica e le nostre terap
 DE: Paket
 IT: Pacchetto
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-IT: Due trattamenti entro 3–4 giorni con misurazioni prima e dopo e infusioni di accompagnamento. In più, una tantum, il colloquio di consenso informato per ca. {€}.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+IT: Due trattamenti a distanza di due o tre giorni con misurazioni prima e dopo e infusioni di accompagnamento. In più, una tantum, il colloquio di consenso informato per ca. {€}.
 
 DE: Zum Paket →
 IT: Al pacchetto →

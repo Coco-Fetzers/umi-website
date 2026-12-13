@@ -1620,8 +1620,8 @@ AR: عند الطلب، تحليل الإيلوات في مختبر خارجي،
 DE: Nachgespräch
 AR: استشارة متابعة
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen
-AR: علاجان خلال 3 إلى 4 أيام
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen
+AR: علاجان بفاصل يومين إلى ثلاثة أيام
 
 DE: Folgebehandlungen je
 AR: العلاجات اللاحقة، لكل منها
@@ -1785,14 +1785,14 @@ AR: كل ما في INUSpheresis، إضافةً إلى جلسة فرط حرارة
 DE: INUSpherese
 AR: INUSpheresis
 
-DE: Der Einstieg: zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik.
-AR: نقطة البداية: علاجان خلال 3 إلى 4 أيام مع تشخيص مرافق.
+DE: Der Einstieg: zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik.
+AR: نقطة البداية: علاجان بفاصل يومين إلى ثلاثة أيام مع تشخيص مرافق.
 
 DE: Aufklärungsgespräch vorab ({€}, im Paketpreis enthalten)
 AR: جلسة شرح طبي وموافقة مستنيرة مسبقة ({€}، مشمولة في سعر الباقة)
 
-DE: 2 Behandlungen INUSpherese innerhalb von 3 bis 4 Tagen
-AR: علاجان بـ INUSpheresis® خلال 3 إلى 4 أيام
+DE: 2 Behandlungen INUSpherese im Abstand von zwei bis drei Tagen
+AR: علاجان بـ INUSpheresis® بفاصل يومين إلى ثلاثة أيام
 
 DE: 2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)
 AR: تسريبان وريديان مرافقان بفيتامين C والغلوتاثيون ومركّب فيتامين B، واحد لكل علاج (مشمولان في السعر)
@@ -1848,8 +1848,8 @@ AR: يتوقف ذلك على قيمكم وأهدافكم. نبدأ عادةً ب
 DE: Was kostet die INUSpherese®?
 AR: كم تكلّف INUSpheresis®؟
 
-DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-AR: التكاليف المتوقعة: جلسة الشرح الطبي والموافقة المستنيرة {€}، وعلاجان خلال 3 إلى 4 أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
+DE: Voraussichtlich: Aufklärungsgespräch {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen {€}, Folgebehandlungen je {€}. Die zwei Behandlungen umfassen Untersuchungen, Überwachung und begleitende Infusionen. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+AR: التكاليف المتوقعة: جلسة الشرح الطبي والموافقة المستنيرة {€}، وعلاجان بفاصل يومين إلى ثلاثة أيام {€}، والعلاجات اللاحقة {€} لكل منها. يشمل العلاجان الفحوصات والمراقبة والتسريبات الوريدية المرافقة. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
 
 DE: Zahlt das meine Krankenkasse?
 AR: هل يدفع تأميني الصحي التكاليف؟
@@ -2897,8 +2897,8 @@ AR: مرة واحدة
 DE: INUSpherese, zwei Behandlungen
 AR: INUSpheresis®، جلستان
 
-DE: innerhalb von 3 bis 4 Tagen, mit Begleitinfusionen
-AR: خلال 3 إلى 4 أيام، مع حقن مرافقة
+DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
+AR: بفاصل يومين إلى ثلاثة أيام، مع حقن مرافقة
 
 DE: INUSpherese, Folgebehandlung
 AR: INUSpheresis®، جلسة متابعة
@@ -2969,8 +2969,8 @@ AR: UMI Restart
 DE: Gesundheitscheck mit UMI Vitalprofil plus Regenerationskur.
 AR: فحص صحي مع UMI Vital Profile بالإضافة إلى Regeneration Programme.
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen, mit Begleitdiagnostik vorher und nachher.
-AR: جلستان خلال 3 إلى 4 أيام، مع تشخيص مرافق قبلها وبعدها.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen, mit Begleitdiagnostik vorher und nachher.
+AR: جلستان بفاصل يومين إلى ثلاثة أيام، مع تشخيص مرافق قبلها وبعدها.
 
 DE: Das INUSpherese-Paket, ergänzt um eine Ganzkörperhyperthermie.
 AR: باقة INUSpheresis® مع العلاج بالحرارة لكامل الجسم.
@@ -3002,8 +3002,8 @@ AR: مرحبًا بكم كمرضى تدفعون على نفقتكم الخاصة
 DE: Was kostet eine Blutwäsche (Apherese)?
 AR: كم تكلّف تنقية الدم (فصادة البلازما)؟
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen innerhalb von 3 bis 4 Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-AR: INUSpheresis® وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة حوالي {€}، جلستان خلال 3 إلى 4 أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+AR: INUSpheresis® وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة حوالي {€}، جلستان بفاصل يومين إلى ثلاثة أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
 
 DE: Zahlt die private Krankenversicherung?
 AR: هل يدفع التأمين الصحي الخاص؟
@@ -3581,8 +3581,8 @@ AR: لوضوح أفضل نقدّم تشخيصنا وعلاجاتنا أيضًا 
 DE: Paket
 AR: الباقة
 
-DE: Zwei Behandlungen innerhalb von 3 bis 4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-AR: جلستان خلال 3 إلى 4 أيام مع قياسات قبل وبعد وحقن مرافقة. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة لمرة واحدة بحوالي {€}.
+DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
+AR: جلستان بفاصل يومين إلى ثلاثة أيام مع قياسات قبل وبعد وحقن مرافقة. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة لمرة واحدة بحوالي {€}.
 
 DE: Zum Paket →
 AR: إلى الباقة ←
