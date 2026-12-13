@@ -100,14 +100,19 @@ def _fuellen(vorlage, betraege, lang):
     return vorlage
 
 
-def text(lang, roh, seite=""):
-    """Einen Textbaustein übersetzen. Gibt None zurück, wenn nichts zu tun ist (nur Zahlen/Zeichen)."""
+def text(lang, roh, seite="", tag=""):
+    """Einen Textbaustein übersetzen. Gibt None zurück, wenn nichts zu tun ist (nur Zahlen/Zeichen).
+
+    tag: Name des umschließenden Elements (z. B. h1). Steht in der Tabelle ein Eintrag
+    „DE: <h1>Text“, gilt er nur für diesen Text in diesem Element (z. B. Überschrift vs. Linktext)."""
     m = modul(lang)
     k, betraege = schluessel(roh)
     if not k or not re.search(r"[A-Za-zÄÖÜäöüß]", k):
         if betraege:
             return _fuellen(k, betraege, lang)
         return None
+    if tag and f"<{tag}>{k}" in m.T:
+        return _fuellen(m.T[f"<{tag}>{k}"], betraege, lang)
     if k in m.GLEICH:
         return _fuellen(k, betraege, lang) if betraege else None
     if k in m.T:
@@ -159,7 +164,8 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
     for i, t in enumerate(teile):
         if i % 2 == 0:
             if t.strip():
-                neu = text(lang, t, de_seite)
+                vor = re.match(r"<([a-zA-Z0-9]+)", teile[i - 1]) if i else None
+                neu = text(lang, t, de_seite, vor.group(1).lower() if vor else "")
                 if neu is not None:
                     vorne = t[:len(t) - len(t.lstrip())]
                     hinten = t[len(t.rstrip()):]
@@ -177,7 +183,14 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
         t = _ATTR.sub(attr, t)
         t = _LINK.sub(link, t)
         teile[i] = t
-    return "".join(teile)
+    html = "".join(teile)
+    # Kleine Zeile über der Startseiten-Überschrift: in Fremdsprachen länger als deutsch, daher am „·“ in zwei Zeilen
+    # (sonst läuft sie auf breiten Bildschirmen in die helle Bildhälfte, CoCo 13.12.2026)
+    html = re.sub(r'(<span class="eyebrow nur-desktop">)([^<]*?) · ([^<]*)<',
+                  r'\1<span class="eb-teil">\2</span><span class="eb-teil">\3</span><', html)
+    for muster, ersatz in getattr(m, "NACH", []):  # Nacharbeit am übersetzten HTML (z. B. Leerzeichen nach 。)
+        html = re.sub(muster, ersatz, html)
+    return html
 
 
 _LRM = "\u200e"
@@ -193,7 +206,7 @@ def bidi(html):
     return "".join(teile)
 
 
-_MARKEN_I = re.compile(r"(?<![\w>])(Longevity|Insight|Vitalprofil|Vital|Zellprofil|Kernprofil|Mikronährstoffe|Energie|Winter|Mito|Recharge|Night Out|Phytopraktikerin|Heilpraktikerin|Fokus Energie)(?![\w<])")
+_MARKEN_I = re.compile(r"(?<![\w>])(Regeneration Programmes|Environmental Compass|A Little Health Break|Time for Your Health|Focus Micronutrients|Supplement Analysis|Health as You Wish|Focus Environment|Phytopraktikerin|Nutrient Compass|Mikronährstoffe|Heilpraktikerin|Herbal Medicine|Health in Focus|Energy Compass|Fokus Energie|Vital Profile|Infusion Menu|Compass Vital|INUSpheresis|Cell Profile|Core Profile|Focus Energy|Focus Stress|Stress Reset|Vitalprofil|UMI Restart|Gut Balance|Zellprofil|Kernprofil|Longevity|Night Out|Kickstart|Focus Gut|Recharge|Breather|Insight|Energie|Winter|Vital|Mito)(?![\w<])")
 
 
 def marken_lateinisch(html):

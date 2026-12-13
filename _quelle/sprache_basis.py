@@ -23,6 +23,32 @@ PFADE = {
     "ihr-besuch": "your-visit",
     "impressum": "legal-notice",
     "datenschutzerklaerung-umi-stuttgart-gmbh": "privacy",
+    "medizin": "medicine",
+    "medizin/regenerationskuren": "medicine/regeneration-programmes",
+    "medizin/kinder": "medicine/children",
+    "umweltmedizin": "environmental-medicine",
+    "labordiagnostik": "laboratory-diagnostics",
+    "kosten": "costs",
+    "studien": "studies",
+    "longevity/preise": "longevity/prices",
+    "darmgesundheit": "gut-health",
+    "longevity/infusionen": "longevity/infusions",
+    "ganzkoerperhyperthermie": "whole-body-hyperthermia",
+    "gutscheinbedingungen": "voucher-terms",
+    "longevity/pflanzenwissen": "longevity/herbal-medicine",
+    "longevity/nad-infusion": "longevity/nad-infusion",
+    "sub-health-syndrom": "sub-health-syndrome",
+    "energie-check": "energy-check",
+    "ueber-uns": "about-us",
+    "long-covid-sprechstunde": "after-infections",
+    "longevity/supplement-analyse": "longevity/supplement-analysis",
+    "longevity/regenerationskuren": "longevity/regeneration-programmes",
+    "ganzheitliche-sprechstunde": "holistic-medicine",
+    "karriere-stellenangebote-jobs": "careers",
+    "widerruf": "withdrawal",
+    "einloesen": "redeem",
+    "gutscheine/wunschbetrag": "vouchers/custom-amount",
+    "praxis": "practice",
 }
 
 
@@ -97,10 +123,10 @@ def einrichten(g, *, lang, name, kurz, locale, ui, titel, geld, richtung="ltr", 
 <p class="small" style="margin-top:16px">{ui['institut']}<br>{C.STRASSE}<br>{C.PLZ} {C.ORT_LANG}, {ui['land']}</p>
 <p class="small">{ui['phone']} {tel(text=C.TEL_INTL)}<br>{ui['email']} <a href="mailto:{C.MAIL}">{C.MAIL}</a></p></div>
 <div><h4>UMI {ui['medicine_lang']}</h4><ul>
-<li>{a(L + 'inuspherese/', 'INUSpherese®')}</li><li>{a(L + 'help-apheresis/', ui['nav_help'])}</li>
+<li>{a(L + 'inuspherese/', ui['nav_inus'])}</li><li>{a(L + 'help-apheresis/', ui['nav_help'])}</li>
 <li>{a(L + 'internal-medicine/', ui['internal'])}</li></ul></div>
 <div><h4>UMI Longevity</h4><ul>
-<li>{a(L + 'longevity/', ui['overview'])}</li><li>{a(L + 'longevity/check/', 'Longevity Kompass')}</li></ul></div>
+<li>{a(L + 'longevity/', ui['overview'])}</li><li>{a(L + 'longevity/check/', ui.get('kompass', 'Longevity Kompass'))}</li></ul></div>
 <div><h4>{ui['practice']}</h4><ul>
 <li>{a(L + 'contact/', ui['contact'])}</li><li>{a(L + 'your-visit/', ui['your_visit'])}</li>
 <li>{a(L + 'vouchers/', ui['nav_vouchers'])}</li>
@@ -109,7 +135,7 @@ def einrichten(g, *, lang, name, kurz, locale, ui, titel, geld, richtung="ltr", 
 </div>
 <p class="small" style="margin-top:28px">{ui['hours_label']}: {ui['hours']}</p>
 <div class="legal"><span>© {C.JAHR} UMI Stuttgart GmbH</span>
-<span>{a(L + 'legal-notice/', ui['legal'])} · {a(L + 'privacy/', ui['privacy'])}{cookie} · {a('gutscheinbedingungen/', ui['voucher_terms'])} · <a href="{rel('widerruf/')}" class="widerruf-link">{ui['cancel']}</a> · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
+<span>{a(L + 'legal-notice/', ui['legal'])} · {a(L + 'privacy/', ui['privacy'])}{cookie} · {a(L + 'voucher-terms/', ui['voucher_terms'])} · <a href="{rel(L + 'withdrawal/')}" class="widerruf-link">{ui['cancel']}</a> · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
 <div class="mobile-bar">{tel('btn ghost', ui['call'])}{book(ui['book'])}</div>"""
 

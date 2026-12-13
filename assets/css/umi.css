@@ -421,12 +421,13 @@ h1 em,h2 em{color:var(--muted)}
 /* Startseite: großes Foto über die ganze Breite, Kopfzeile darüber durchsichtig */
 .hero-start{position:relative;overflow:hidden;color:#fff;margin-top:-84px;min-height:min(860px,calc(100svh - 34px));padding:150px 0 72px;display:flex;background:var(--slate-deep)}
 .hero-start .slot{left:30%;width:70%;object-position:60% 50%;-webkit-mask:linear-gradient(90deg,transparent 0,#000 30%);mask:linear-gradient(90deg,transparent 0,#000 30%)}
-.hero-start::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,52,58,.6) 0%,rgba(46,52,58,.35) 40%,rgba(46,52,58,0) 65%),linear-gradient(180deg,rgba(46,52,58,.55) 0%,rgba(46,52,58,0) 22%)}
+.hero-start::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,52,58,.68) 0%,rgba(46,52,58,.45) 45%,rgba(46,52,58,0) 70%),linear-gradient(180deg,rgba(46,52,58,.55) 0%,rgba(46,52,58,0) 22%)}
 .hero-start .wrap{display:flex!important;gap:0;flex-direction:column;align-items:flex-start;justify-content:flex-end;width:100%;position:relative;z-index:2}
 .hero-start h1{max-width:760px;color:#fff}
-.hero-start h1 em{color:rgba(255,255,255,.75)}
+.hero-start h1 em{color:#fff;text-shadow:0 1px 14px rgba(46,52,58,.55)}
 .hero-start .lead{max-width:620px;color:rgba(255,255,255,.92)}
-.hero-start .eyebrow{color:#fff}
+.hero-start .eyebrow{color:#fff;text-shadow:0 1px 10px rgba(46,52,58,.6)}
+.eyebrow .eb-teil{display:block}.eyebrow .eb-teil+.eb-teil{margin-top:4px}
 .hero-start .btn{background:var(--shell);color:var(--slate-deep);border-color:var(--shell)}
 .hero-start .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .hero-start .btn:hover{background:#fff;color:var(--slate-deep)}
