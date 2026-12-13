@@ -645,7 +645,7 @@ def extras(pages):
     urls = "".join(f"<url><loc>{C.DOMAIN}/{p.path + '/' if p.path else ''}</loc></url>\n"
                    for p in pages if p.path != "404" and p.path not in NOINDEX)
     urls += "".join(f"<url><loc>{C.DOMAIN}/{z}/</loc></url>\n"
-                    for p in pages for z in _ALT.get(p.path, {}).values())
+                    for p in pages if p.path not in NOINDEX for z in _ALT.get(p.path, {}).values())
     with open(os.path.join(ROOT, "sitemap.xml"), "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
