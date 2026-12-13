@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تكاليف الفصادة وGOÄ والتعويض · UMI Stuttgart</title>
+<meta name="description" content="كم تكلّف الفصادة وفرط الحرارة وLongevity Compass؟ تكاليف تقريبية وفق GOÄ، تقدير للتكاليف عند الطلب، مساعدة في طلب التعويض.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/costs/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/kosten/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/costs/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/costs/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/costs/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/costs/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/costs/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/costs/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/costs/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/kosten/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="تكاليف الفصادة وGOÄ والتعويض · UMI Stuttgart">
+<meta property="og:description" content="كم تكلّف الفصادة وفرط الحرارة وLongevity Compass؟ تكاليف تقريبية وفق GOÄ، تقدير للتكاليف عند الطلب، مساعدة في طلب التعويض.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كم تكلّف تنقية الدم (الفصادة)؟", "acceptedAnswer": {"@type": "Answer", "text": "INUSpheresis® وفق GOÄ: استشارة التوعية حوالي 185 €، جلستان خلال 3 إلى 4 أيام حوالي 5.150 €، جلسات المتابعة حوالي 2.575 € لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا."}}, {"@type": "Question", "name": "هل يدفع التأمين الصحي الخاص؟", "acceptedAnswer": {"@type": "Answer", "text": "يعتمد ذلك على تعرفتكم والمبرر الطبي. في العلاجات بسبب مرض تعوّض شركات التأمين وBeihilfe جزءًا في كثير من الأحيان. خدمات الوقاية وLongevity لا تُعوَّض في الغالب. الأفضل أن تسألوا شركة التأمين مسبقًا. للاستفسار نُعدّ لكم تقديرًا للتكاليف عند الطلب."}}, {"@type": "Question", "name": "هل تعالجون المؤمَّنين في التأمين الحكومي؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، كمرضى يدفعون على نفقتهم الخاصة. نحن عيادة خاصة ولا نحاسب صندوق التأمين الصحي الحكومي."}}, {"@type": "Question", "name": "لماذا تسبق الأسعار كلمة «متوقَّع»؟", "acceptedAnswer": {"@type": "Answer", "text": "يجب احتساب الخدمات الطبية وفق GOÄ. يتحدد المبلغ الدقيق من الخدمات المقدَّمة فعليًا. تصف أسعارنا ما تكلّفه الباقة عادةً."}}, {"@type": "Question", "name": "هل توجد خصومات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، فإنها أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ."}}]}</script>
+</head>
+<body class="dach" data-seite="ar/costs">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../kosten/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/costs/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/costs/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/costs/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/costs/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/costs/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../zh/costs/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpheresis®‎</a><a href="../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="../vouchers/" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › التكاليف والتعويض</nav><span class="eyebrow">التكاليف والتعويض</span>
+<h1>كم تكلّف المعالجة في UMI Stuttgart؟</h1>
+<p class="lead">نحن عيادة خاصة ونحاسب وفق جدول أتعاب الأطباء الألماني (GOÄ). اسألونا عن التكاليف مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=13494310&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=inus-beratung&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة تمهيدية</a><a class="btn ghost" href="tel:+4971140795002">اتصال</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="laborprofile"><div class="wrap narrow"><span class="eyebrow">1 · المختبر</span><h2>ملفات UMI المخبرية</h2><p class="muted">تتوفر حوالي 500 قيمة مخبرية، وفي الاستشارة يسعدنا اختيار قيم أخرى أيضًا. تكاليف المختبر وفق GOÄ، يحاسب عليها المختبر مباشرةً أو عبر UMI.</p><table class="price-table" style="margin-top:16px"><tr><th>الخدمة</th><th>السعر</th></tr><tr><td><a href="../laboratory-diagnostics/#umi-kernprofil">UMI Core Profile</a><br><span class="small muted">حوالي 35 قيمة مخبرية، أساس للخطّين</span></td><td>نحو 136 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-vitalprofil">UMI Vital Profile</a><br><span class="small muted">حوالي 50 قيمة مخبرية، UMI الطب</span></td><td>نحو 631 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-zellprofil">UMI Cell Profile</a><br><span class="small muted">حوالي 45 قيمة مخبرية، UMI Longevity</span></td><td>نحو 442 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-zellprofil-plus">UMI Cell Profile Plus</a><br><span class="small muted">UMI Cell Profile مع المعادن الثقيلة</span></td><td>نحو 566 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-mikronährstoffe">UMI Focus Micronutrients</a><br><span class="small muted">ملف التركيز</span></td><td>نحو 335 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-energie">UMI Focus Energy</a><br><span class="small muted">ملف التركيز</span></td><td>نحو 688 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-stress">UMI Focus Stress</a><br><span class="small muted">ملف التركيز</span></td><td>نحو 527 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-darm">UMI Focus Gut</a><br><span class="small muted">ملف التركيز</span></td><td>نحو 222 €</td></tr><tr><td><a href="../laboratory-diagnostics/#umi-fokus-umwelt">UMI Focus Environment</a><br><span class="small muted">ملف التركيز</span></td><td>ابتداءً من 63 €، حسب السؤال</td></tr></table></div></section>
+<section id="checkups"><div class="wrap narrow"><span class="eyebrow">2 · الفحوص الشاملة</span><h2>فحوص UMI الشاملة</h2><p class="muted">باقات Compass لدينا: استشارة وقياسات ومختبر في مسار واحد. حصة المختبر مذكورة أسفل كل منها.</p><table class="price-table" style="margin-top:16px"><tr><th>الخدمة</th><th>السعر</th></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Start</a><br><span class="small muted">استشارة طبية وتحليل VNS ومناقشة النتائج، بدون مختبر</span></td><td>نحو 280 €</td></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Plus</a><br><span class="small muted">مثل Start، مع UMI Core Profile</span></td><td>نحو 416 €<span class="preis-davon">(يشمل مختبر UMI Core Profile بنحو 136 €)</span></td></tr><tr><td><a href="../internal-medicine/#pakete">UMI Compass Vital</a><br><span class="small muted">مثل Start، مع UMI Vital Profile</span></td><td>نحو 910 €<span class="preis-davon">(يشمل مختبر UMI Vital Profile بنحو 631 €)</span></td></tr><tr><td><a href="../longevity/check/">Longevity Compass</a><br><span class="small muted">استشارة، UMI Cell Profile، تحليل VNS، تصوير بالموجات فوق الصوتية، مناقشة النتائج</span></td><td>نحو 782 €<span class="preis-davon">(يشمل مختبر UMI Cell Profile بنحو 442 €)</span></td></tr><tr><td><a href="../longevity/check/#pakete">Longevity Compass Plus</a><br><span class="small muted">مثل Longevity Compass، مع UMI Cell Profile Plus</span></td><td>نحو 906 €<span class="preis-davon">(يشمل مختبر UMI Cell Profile Plus بنحو 566 €)</span></td></tr><tr><td><a href="../longevity/supplement-analysis/">Nutrient Compass</a><br><span class="small muted">المغذيات الدقيقة في المختبر، فحص المستحضرات المتناولة، خطة مكتوبة</span></td><td>نحو 560 €<span class="preis-davon">(يشمل مختبر UMI Focus Micronutrients بنحو 335 €)</span></td></tr><tr><td><a href="../energy-check/">Energy Compass</a><br><span class="small muted">إيجاد أسباب نقص الطاقة</span></td><td>نحو 913 €<span class="preis-davon">(يشمل مختبر UMI Focus Energy بنحو 688 €)</span></td></tr><tr><td><a href="../environmental-medicine/#pakete">Environmental Compass</a><br><span class="small muted">فحص العبء البيئي، المختبر حسب السؤال</span></td><td>حوالي 225 € بالإضافة إلى المختبر<span class="preis-davon">(مختبر UMI Focus Environment ابتداءً من 63 €، حسب السؤال)</span></td></tr></table></div></section>
+<section class="bg-white" id="infusionen"><div class="wrap narrow"><span class="eyebrow">3 · الحقن الوريدية</span><h2>تسريبات وريدية</h2><p class="muted">يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. تكرار الحقنة نفسها خلال 4 أسابيع أرخص بحوالي 10 €، وNAD+‎ أرخص بحوالي 30 €، لأن الاستشارة لا تُحتسب مرة أخرى. قبل أول حقنة NAD+‎ تُجرى استشارة توعية مفصّلة، مشمولة في السعر. يكلّف الكورس مجموع الحقن الفردية.</p><table class="price-table" style="margin-top:16px"><tr><th>الخدمة</th><th>السعر</th></tr><tr><td><a href="../longevity/infusions/">Winter</a><br><span class="small muted">فيتامين C ‏7,5 غ، زنك، ليسين</span></td><td>نحو 79 €</td></tr><tr><td><a href="../longevity/infusions/">Winter Plus</a><br><span class="small muted">Eumetabol Immun: مستحضر جاهز بالفيتامينات والعناصر النزرة والأحماض الأمينية</span></td><td>نحو 169 €</td></tr><tr><td><a href="../longevity/infusions/">حقنة مايرز</a><br><span class="small muted">فيتامين C، فيتامينات B، حمض الفوليك</span></td><td>نحو 139 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge</a><br><span class="small muted">تركيبة مغذيات دقيقة كمستحضر جاهز</span></td><td>نحو 79 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge Plus</a><br><span class="small muted">تركيبة مغذيات دقيقة موسّعة وفق بروتوكول العيادة</span></td><td>نحو 139 €</td></tr><tr><td><a href="../longevity/infusions/">Recharge Premium</a><br><span class="small muted">Eumetabol Fatigue: مستحضر جاهز بالمغذيات الدقيقة</span></td><td>نحو 169 €</td></tr><tr><td><a href="../longevity/infusions/">Sport</a><br><span class="small muted">أربعة أحماض أمينية</span></td><td>نحو 55 €</td></tr><tr><td><a href="../longevity/infusions/">Sport Plus</a><br><span class="small muted">L-كارنيتين، غلوتاثيون، معادن، فيتامين C، فيتامينات B وغيرها</span></td><td>نحو 135 €</td></tr><tr><td><a href="../longevity/infusions/">Night Out</a><br><span class="small muted">إلكتروليتات، غلوكوز، مغنيسيوم · الأفضل قبل السهرة</span></td><td>نحو 60 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity</a><br><span class="small muted">Eumetabol Detox: مستحضر جاهز بالمغذيات الدقيقة</span></td><td>نحو 139 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity Plus</a><br><span class="small muted">مع السبيرميدين</span></td><td>نحو 179 €</td></tr><tr><td><a href="../longevity/infusions/">Longevity Premium</a><br><span class="small muted">مع بوليفينولات الزيتون (Oliphenolia)</span></td><td>نحو 219 €</td></tr><tr><td><a href="../longevity/infusions/">Glow</a><br><span class="small muted">تركيبة للبشرة والشعر</span></td><td>نحو 55 €</td></tr><tr><td><a href="../longevity/infusions/">Glow Plus</a><br><span class="small muted">تركيبة للبشرة والشعر مع السبيرميدين</span></td><td>نحو 185 €</td></tr><tr><td><a href="../longevity/infusions/">Mito</a><br><span class="small muted">تركيبة للميتوكوندريا</span></td><td>نحو 109 €</td></tr><tr><td><a href="../longevity/infusions/">Mito Plus</a><br><span class="small muted">تركيبة للميتوكوندريا مع السبيرميدين</span></td><td>نحو 239 €</td></tr><tr><td><a href="../longevity/nad-infusion/">NAD+‎</a><br><span class="small muted">NAD+‎ ‏250 ملغ، ببطء على مدى حوالي 3 ساعات</span></td><td>نحو 349 €</td></tr></table></div></section>
+<section id="therapien"><div class="wrap narrow"><span class="eyebrow">4 · العلاجات</span><h2>العلاجات</h2><p class="muted">علاجات فردية وكورسات. الحقن المرافقة مشمولة في سعر INUSpheresis®‎.</p><table class="price-table" style="margin-top:16px"><tr><th>الخدمة</th><th>السعر</th></tr><tr><td><a href="../inuspherese/">INUSpheresis®‎، استشارة التوعية</a><br><span class="small muted">مرة واحدة</span></td><td>نحو 185 €</td></tr><tr><td><a href="../inuspherese/">INUSpheresis®‎، جلستان</a><br><span class="small muted">خلال 3 إلى 4 أيام، مع حقن مرافقة</span></td><td>نحو 5.150 €</td></tr><tr><td><a href="../inuspherese/">INUSpheresis®‎، جلسة متابعة</a><br><span class="small muted">لكل جلسة، مع حقنة مرافقة</span></td><td>نحو 2.575 €</td></tr><tr><td><a href="../help-apheresis/">فصادة H.E.L.P.‎، استشارة التوعية</a><br><span class="small muted">متاح ابتداءً من مطلع 2027</span></td><td>نحو 185 €</td></tr><tr><td><a href="../help-apheresis/">فصادة H.E.L.P.‎، جلسة</a><br><span class="small muted">متاحة ابتداءً من مطلع 2027، لكل جلسة</span></td><td>نحو 2.050 €</td></tr><tr><td><a href="../whole-body-hyperthermia/">فرط الحرارة لكامل الجسم</a><br><span class="small muted">لكل جلسة</span></td><td>نحو 350 €</td></tr><tr><td><a href="../medicine/regeneration-programmes/">الأكسجة الوريدية</a><br><span class="small muted">كورس من 12 جلسة</span></td><td>نحو 810 €</td></tr><tr><td><a href="../medicine/regeneration-programmes/">الليزر الملوّن</a><br><span class="small muted">كورس من 12 جلسة</span></td><td>نحو 1.290 €</td></tr><tr><td><a href="../medicine/#heilpraktikerin">الوخز بالإبر</a><br><span class="small muted">لدى Heilpraktikerin لدينا، لكل جلسة</span></td><td>90 €</td></tr><tr><td><a href="../longevity/herbal-medicine/">Herbal Medicine</a><br><span class="small muted">استشارة لدى مستشارتنا في طب الأعشاب، 30 أو 45 أو 60 دقيقة</span></td><td>49 € / 69 € / 89 €</td></tr></table></div></section>
+<section class="bg-white" id="behandlungspakete"><div class="wrap narrow"><span class="eyebrow">5 · باقات العلاج</span><h2>باقات العلاج</h2><p class="muted">التشخيص والعلاجات في باقة واحدة. السعر للباقة كاملة.</p><table class="price-table" style="margin-top:16px"><tr><th>الخدمة</th><th>السعر</th></tr><tr><td><a href="../gut-health/#pakete">Gut Balance</a><br><span class="small muted">فلورا الأمعاء والغشاء المخاطي: تحليل وعلاجات مرافقة.</span></td><td>نحو 556 €<span class="preis-davon">(يشمل مختبر UMI Focus Gut بحوالي 222 €)</span></td></tr><tr><td><a href="../sub-health-syndrome/#pakete">Stress Reset</a><br><span class="small muted">فهم الإجهاد والإرهاق.</span></td><td>نحو 916 €<span class="preis-davon">(يشمل مختبر UMI Focus Stress بحوالي 527 €)</span></td></tr><tr><td><a href="../medicine/regeneration-programmes/#pakete">UMI Restart</a><br><span class="small muted">فحص صحي مع UMI Vital Profile بالإضافة إلى Regeneration Programme.</span></td><td>نحو 5.140 €<span class="preis-davon">(يشمل مختبر UMI Vital Profile بنحو 631 €)</span></td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis</a><br><span class="small muted">جلستان خلال 3 إلى 4 أيام، مع تشخيص مرافق قبلها وبعدها.</span></td><td>نحو 5.340 €</td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis +‎</a><br><span class="small muted">باقة INUSpheresis®‎ مع فرط الحرارة لكامل الجسم.</span></td><td>نحو 5.710 €</td></tr><tr><td><a href="../inuspherese/#pakete">INUSpheresis ++‎</a><br><span class="small muted">مع جولة ثانية بعد ستة أسابيع.</span></td><td>نحو 8.990 €</td></tr><tr><td><a href="../help-apheresis/#pakete">فصادة H.E.L.P.‎</a><br><span class="small muted">فصادة H.E.L.P.‎ مع تشخيص مرافق، متاحة ابتداءً من مطلع 2027.</span></td><td>نحو 6.335 €</td></tr><tr><td><a href="../longevity/#pakete">Longevity Kickstart</a><br><span class="small muted">تشخيص شامل إضافةً إلى تسريب وريدي وجلستي فرط حرارة.</span></td><td>نحو 1.880 €<span class="preis-davon">(يشمل مختبر UMI Cell Profile Plus بنحو 566 €)</span></td></tr><tr><td><a href="../longevity/#pakete">Longevity 365</a><br><span class="small muted">عام من المتابعة الطبية مع تشخيص شامل وعلاجات متنوعة.</span></td><td>نحو 23.330 €<span class="preis-davon">(يشمل مختبر UMI Cell Profile Plus مرتين بنحو 1.131 €)</span></td></tr></table></div></section>
+<section class="tight"><div class="wrap narrow"><p class="small muted">جميع الأسعار تقريبية وفق جدول أتعاب الأطباء الألماني (GOÄ)، ويتحدد المبلغ حسب النطاق الفعلي. استشارة Herbal Medicine شاملة ضريبة القيمة المضافة، وليست خدمة وفق GOÄ. لا يعوّض التأمين الصحي الخاص خدمات الوقاية في الغالب.</p></div></section>
+<section><div class="wrap"><div class="grid g3">
+<div class="box"><h3>تقدير التكاليف عند الطلب</h3><p>اسألونا قبل العلاج عن تكلفته المتوقعة. نعطيكم معلومات شفافة. إذا أردتموها كتابيًا، مثلًا لشركة التأمين، نُعدّ لكم تقديرًا للتكاليف.</p></div>
+<div class="box"><h3>المساعدة في طلب التعويض</h3><p>نجمع لكم الوثائق اللازمة لتأمينكم الصحي الخاص أو Beihilfe ونشرح ما تقدّمونه.</p></div>
+<div class="box"><h3>مؤمَّنون في التأمين الحكومي؟</h3><p>مرحبًا بكم كمرضى تدفعون على نفقتكم الخاصة. نقدّم لكم مسبقًا استشارة صريحة عن التكاليف.</p></div>
+</div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>كم تكلّف تنقية الدم (الفصادة)؟</summary><div>INUSpheresis®‎ وفق GOÄ: استشارة التوعية حوالي 185 €، جلستان خلال 3 إلى 4 أيام حوالي 5.150 €، جلسات المتابعة حوالي 2.575 € لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.</div></details><details><summary>هل يدفع التأمين الصحي الخاص؟</summary><div>يعتمد ذلك على تعرفتكم والمبرر الطبي. في العلاجات بسبب مرض تعوّض شركات التأمين وBeihilfe جزءًا في كثير من الأحيان. خدمات الوقاية وLongevity لا تُعوَّض في الغالب. الأفضل أن تسألوا شركة التأمين مسبقًا. للاستفسار نُعدّ لكم تقديرًا للتكاليف عند الطلب.</div></details><details><summary>هل تعالجون المؤمَّنين في التأمين الحكومي؟</summary><div>نعم، كمرضى يدفعون على نفقتهم الخاصة. نحن عيادة خاصة ولا نحاسب صندوق التأمين الصحي الحكومي.</div></details><details><summary>لماذا تسبق الأسعار كلمة «متوقَّع»؟</summary><div>يجب احتساب الخدمات الطبية وفق GOÄ. يتحدد المبلغ الدقيق من الخدمات المقدَّمة فعليًا. تصف أسعارنا ما تكلّفه الباقة عادةً.</div></details><details><summary>هل توجد خصومات؟</summary><div>لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، فإنها أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®‎</a></li><li><a href="../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../voucher-terms/">شروط القسائم</a> · <a href="../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

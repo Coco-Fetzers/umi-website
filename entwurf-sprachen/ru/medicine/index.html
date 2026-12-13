@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Экологическая и холистическая медицина в Штутгарте · UMI Медицина</title>
+<meta name="description" content="UMI Медицина в Штутгарте-Файингене: находить причины длительных жалоб. Направления, аферез, диагностика, гипертермия. Первичная консультация онлайн.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Экологическая и холистическая медицина в Штутгарте · UMI Медицина">
+<meta property="og:description" content="UMI Медицина в Штутгарте-Файингене: находить причины длительных жалоб. Направления, аферез, диагностика, гипертермия. Первичная консультация онлайн.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="med" data-seite="ru/medicine">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../medizin/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/medicine/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/medicine/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/medicine/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › UMI Медицина</nav><span class="eyebrow">UMI Медицина</span>
+<h1>Находить причины.</h1>
+<p class="lead">Для людей с длительными жалобами, которые ищут тщательное обследование и терапию, которую в Штутгарте почти нигде больше не найти. Мы сочетаем диагностику классической медицины с экологической медициной, аферезом и натуропатией.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a><a class="btn ghost" href="tel:+4971140795002">Позвонить: +49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/arztgespraech.jpg" alt="Беседа с врачом за письменным столом" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="schwerpunkte"><div class="wrap">
+<span class="eyebrow">Направления</span><h2>С чего мы начинаем?</h2>
+<p class="lead">В каждом направлении лечение начинается с подробной первичной консультации. Затем следуют диагностика и план. О стоимости мы информируем Вас в любое время, по желанию в виде сметы.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../holistic-medicine/" class="card"><span class="tag">Направление</span><h3>Холистическая медицина</h3><p>Для всех, кто не знает, куда обратиться. Мы выслушиваем всю Вашу историю и ищем взаимосвязи.</p><span class="more">Подробнее →</span></a><a href="../internal-medicine/" class="card"><span class="tag">Направление</span><h3>Внутренняя медицина</h3><p>Обследование с анализами, ЭКГ и УЗИ. Также как профилактическое обследование.</p><span class="more">Подробнее →</span></a><a href="../sub-health-syndrome/" class="card"><span class="tag">Направление</span><h3>Истощение и энергия</h3><p>Постоянно устаёте, а показатели в норме? Мы смотрим внимательнее.</p><span class="more">Подробнее →</span></a><a href="../after-infections/" class="card"><span class="tag">Направление</span><h3>Жалобы после инфекций</h3><p>Если жалобы сохраняются после инфекции или прививки. Тщательное обследование и сопровождение.</p><span class="more">Подробнее →</span></a><a href="../environmental-medicine/" class="card"><span class="tag">Направление</span><h3>Экологическая медицина</h3><p>Тяжёлые металлы, растворители, PFAS: мы расспрашиваем о Вашем окружении и проводим целенаправленные измерения.</p><span class="more">Подробнее →</span></a><a href="../gut-health/" class="card"><span class="tag">Направление</span><h3>Кишечник и пищеварение</h3><p>Вздутие, непереносимости, живот, который никак не успокоится? С анализом микробиома и планом.</p><span class="more">Подробнее →</span></a></div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-sprechzimmer-1.jpg" alt="Кабинет врача в UMI Stuttgart" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><span class="eyebrow">Пакеты</span><h2>Чёткие процессы, ориентировочная стоимость заранее</h2>
+<p class="lead">Для лучшего обзора мы предлагаем нашу диагностику и терапии также в пакетах. Разумеется, по согласованию с нашим врачом Вы в любое время можете получить все обследования и терапии и по отдельности.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese/#pakete" class="card"><span class="tag">Пакет</span><h3>Пакеты INUSpheresis®</h3><p>Две процедуры в течение 3–4 дней с измерениями до и после и сопровождающими инфузиями. Плюс однократная разъяснительная консультация ок. 185 €.</p><span class="price">ок. 5 150 €</span><span class="more">К пакету →</span></a><a href="../energy-check/" class="card"><span class="tag">Пакет</span><h3>Energy Compass</h3><p>Тщательное обследование при длительном истощении, с обсуждением результатов и планом терапии.</p><span class="price">ок. 913 €<span class="preis-davon">(в том числе лаборатория UMI Focus Energy ок. 688 €)</span></span><span class="more">К пакету →</span></a><a href="regeneration-programmes/" class="card"><span class="tag">Пакет</span><h3>Regeneration Programmes</h3><p>Общая гипертермия, оксивенация или цветной лазер как курс с фиксированным порядком.</p><span class="price">от ок. 350 €</span><span class="more">К пакету →</span></a></div>
+<p class="small muted" style="margin-top:16px">Все цены — ориентировочные по GOÄ, сумма зависит от фактического объёма. Стоимость анализов мы указываем отдельно.</p></div></section>
+<section class="bg-white" id="therapien"><div class="wrap">
+<span class="eyebrow">Терапии</span><h2>Что мы предлагаем в практике</h2>
+<p class="lead">Какая терапия Вам подходит, мы решаем вместе после первичной консультации и диагностики.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese/" class="card"><span class="tag">аферез</span><h3>INUSpheresis®</h3><p>Фильтрация плазмы крови вне организма, с анализом элюата. Единственный провайдер в районе Штутгарта.</p><span class="more">Подробнее →</span></a><a href="../help-apheresis/" class="card"><span class="tag">аферез</span><h3>Аферез H.E.L.P.</h3><p>Применение off-label, только после проверки врачом.</p><span class="more">Подробнее →</span></a><a href="../whole-body-hyperthermia/" class="card"><span class="tag">Гипертермия</span><h3>общей гипертермии</h3><p>Контролируемое нагревание тела под наблюдением врача.</p><span class="more">Подробнее →</span></a><div class="card"><span class="tag">инфузий</span><h3>Инфузионная терапия</h3><p>По назначению врача, с учётом Ваших результатов.</p></div><a href="regeneration-programmes/" class="card"><span class="tag">Курс</span><h3>Оксивенация по Регельсбергеру</h3><p>Небольшие количества кислорода через вену, курсом.</p><span class="more">Подробнее →</span></a><a href="regeneration-programmes/" class="card"><span class="tag">Курс</span><h3>Внутрисосудистая терапия цветным лазером</h3><p>Свет через тонкое волокно в вене, курсом.</p><span class="more">Подробнее →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Натуропатия</span><h3>Акупунктура</h3><p>Аурикулярная акупунктура очень тонкими иглами, например как сопровождение при болях. Обычно почти не ощущается, в том числе для людей, боящихся игл. 90 € за сеанс, у нашей Heilpraktikerin.</p><span class="more">Подробнее →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Натуропатия</span><h3>Нейротерапия</h3><p>Целенаправленные инъекции местного анестетика, у нашей Heilpraktikerin.</p><span class="more">Подробнее →</span></a><a href="../laboratory-diagnostics/" class="card"><span class="tag">Диагностика</span><h3>Лабораторная диагностика</h3><p>Около 500 лабораторных показателей: иммунный статус, воспаление, микробиом, микронутриенты, вещества окружающей среды и многое другое.</p><span class="more">Подробнее →</span></a></div>
+<div class="split" style="margin-top:48px">
+<div class="box" id="heilpraktikerin"><h3>У нашей Heilpraktikerin</h3><p>Aurelia Bürgler сопровождает Вас методами натуропатии, в том числе в дополнение к врачебному лечению. Темы:</p><ul class="checklist"><li><details class="aufklapp"><summary>Акупунктура и сопровождение при болях</summary><p style="margin:8px 0 0">Кто долго живёт с болью, часто годами принимает обезболивающие. Aurelia Bürgler в качестве сопровождения применяет аурикулярную акупунктуру очень тонкими иглами, в зависимости от жалоб в сочетании с пульсационным массажем. Одновременно стоит взглянуть на причину, ведь боль — это сигнал. При нервных болях или мигрени, например, может играть роль дефицит микронутриентов, который покажет <a href="../laboratory-diagnostics/">анализ крови</a> . Пожалуйста, меняйте приём лекарств только по согласованию с Вашим врачом.</p><p style="margin:8px 0 0">Акупунктура: 90 € за сеанс.</p></details></li><li><details class="aufklapp"><summary>Нейротерапия</summary><p style="margin:8px 0 0">При нейротерапии по Хунеке местный анестетик целенаправленно вводится в поражённую область. Цель — через вегетативную нервную систему успокоить раздражённые структуры. Метод сочетает натуропатическое мышление с техникой классической медицины и обычно малоболезнен.</p><p style="margin:8px 0 0"><b>Сегментарная терапия:</b> небольшие инъекции или инфильтрации в том участке тела, где находятся жалобы.<br><b>Терапия очагов помех:</b> применяется, если сегментарная терапия не помогает, например на рубцах.</p><p style="margin:8px 0 0">Частые области применения — болезненные мышечные уплотнения, раздражённые связки, сухожилия и места прикрепления мышц, боли в спине и суставах, а также рубцы. Подходит ли Вам нейротерапия, мы выясним в беседе.</p></details></li><li>Стресс и расслабление</li><li>Женское здоровье</li><li><a href="children/">Детское здоровье</a></li><li>Натуропатия и холистическое сопровождение</li><li>Сопровождение при длительном истощении</li></ul><p style="margin:12px 0 0"><b>Если Вас это интересует, пожалуйста, позвоните нам.</b></p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Позвонить: +49 711 40795002</a></div></div>
+<div class="stapel">
+<div class="box"><h3>Экологическая медицина</h3><p>«U» в UMI (Umwelt — окружающая среда): мы спрашиваем о жилье, работе и повседневной жизни и там, где это имеет смысл, измеряем в организме вещества окружающей среды, такие как тяжёлые металлы, пестициды или отдельные PFAS.</p><p style="margin:0"><a href="../environmental-medicine/">Подробнее об экологической медицине</a></p></div>
+<div class="box"><h3>Для родственников</h3><p>Вы ищете помощь для матери, отца или партнёра? На <b>консультацию для родственников</b> мы ответим на Ваши вопросы, в том числе о нагрузке, порядке и поездке. Записаться можно и для другого человека.</p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Позвонить</a></div></div>
+</div>
+</div></div></section>
+<section><div class="wrap"><div class="hint"><p><b>Ещё сомневаетесь?</b> На предварительной консультации мы выясним, можем ли мы Вам помочь. Те, кто живёт за пределами Баден-Вюртемберга, могут провести её также по телефону или по видео.</p><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на предварительную консультацию</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../voucher-terms/">Условия сертификатов</a> · <a href="../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

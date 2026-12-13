@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regeneration Programmes: гипертермия, оксивенация, цветной лазер · UMI</title>
+<meta name="description" content="Regeneration Programmes в Штутгарте: общая гипертермия, оксивенация и цветной лазер курсом с фиксированным порядком и ориентировочной ценой.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Regeneration Programmes: гипертермия, оксивенация, цветной лазер · UMI">
+<meta property="og:description" content="Regeneration Programmes в Штутгарте: общая гипертермия, оксивенация и цветной лазер курсом с фиксированным порядком и ориентировочной ценой.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Какой курс мне подходит?", "acceptedAnswer": {"@type": "Answer", "text": "Это мы обсуждаем на первичной консультации. Важны Ваши жалобы, предшествующие заболевания и сколько у Вас времени."}}, {"@type": "Question", "name": "Можно ли комбинировать курсы?", "acceptedAnswer": {"@type": "Answer", "text": "Да, например с инфузиями. Порядок мы согласуем с Вами."}}, {"@type": "Question", "name": "Как часто мне приходить?", "acceptedAnswer": {"@type": "Answer", "text": "На общую гипертермию Вы записываетесь на отдельные сеансы, их количество мы обсуждаем вместе, обычно с интервалом от нескольких дней до недель. Оксивенация и цветной лазер включают по 12 приёмов, обычно несколько раз в неделю в течение нескольких недель. Точный план мы определяем вместе."}}]}</script>
+</head>
+<body class="med" data-seite="ru/medicine/regeneration-programmes">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../../medizin/regenerationskuren/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/medicine/regeneration-programmes/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/medicine/regeneration-programmes/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/medicine/regeneration-programmes/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/medicine/regeneration-programmes/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../../ar/medicine/regeneration-programmes/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/medicine/regeneration-programmes/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">Аферез H.E.L.P.</a><a href="../../longevity/">Longevity</a><a href="../../internal-medicine/">Чек-апы</a><a href="../../vouchers/" class="hl">Сертификаты</a><a href="../../your-visit/" class="mob-only">Ваш визит</a><a href="../../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../../">Главная</a> › <a href="../">UMI Медицина</a> › Regeneration Programmes</nav><span class="eyebrow">Пакет · UMI Медицина</span>
+<h1>Regeneration Programmes</h1>
+<p class="lead">Три метода, каждый курсом с фиксированным порядком и ориентировочной ценой: общая гипертермия, оксивенация и внутрисосудистый цветной лазер. Каждый курс начинается с беседы с врачом, на которой мы проверяем, подходит ли он Вам.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на первичную консультацию</a><a class="btn ghost" href="tel:+4971140795002">Позвонить</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/praxis-hyperthermie-liege.jpg" alt="Кушетка для гипертермии в практике" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3"><div class="card" id="hyperthermie"><span class="tag">можно записаться на отдельные сеансы</span><h3>общей гипертермии</h3><p>Контролируемое нагревание всего тела примерно до 38,5–40,5 °C водно-фильтрованным инфракрасным излучением A (аппарат von Ardenne) под наблюдением врача. Каждый сеанс около 1,5–3 часов с фазой отдыха.</p><span class="price">ок. 350 € за сеанс</span><p class="small muted" style="margin:6px 0 0">плюс однократно ок. 30 € за разъяснительную консультацию. Сколько сеансов имеет смысл, мы обсуждаем вместе.</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15415853&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=beratungsgespraech-ganzkoerperhyperthermie&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на предварительную консультацию</a></p></div><div class="card" id="oxyvenierung"><span class="tag">по Регельсбергеру, 12 сеансов</span><h3>Оксивенация</h3><p>Медицинский кислород вводится небольшими порциями медленно через вену специально созданным для этого аппаратом. Введение кислорода длится около 10–30 минут.</p><span class="price">ок. 810 €</span><p class="small muted" style="margin:6px 0 0">Отдельный сеанс ок. 65 €, плюс однократно ок. 30 € за разъяснительную консультацию (входит в цену курса)</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997982&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=oxyvenierung&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на оксивенацию</a></p></div><div class="card" id="farblaser"><span class="tag">внутрисосудистая терапия цветным лазером, 12 сеансов</span><h3>Цветной лазер</h3><p>Лазерный свет определённых длин волн подаётся через стерильное световое волокно прямо в вене (аппарат Weber Medical). Сеанс длится около 20–60 минут.</p><span class="price">ок. 1 290 €</span><p class="small muted" style="margin:6px 0 0">Отдельный сеанс ок. 105 €, плюс однократно ок. 30 € за разъяснительную консультацию (входит в цену курса)</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997983&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=farblaser&utm_term=umi-stuttgart" rel="noopener" target="_blank">Записаться на цветной лазер</a></p></div></div>
+<p style="margin-top:20px"><a href="../../whole-body-hyperthermia/">Всё об общей гипертермии</a></p></div></section><section class="bildband"><img src="../../../assets/img/fotos/band-hyperthermie.jpg" alt="Кушетка для общей гипертермии" width="2000" height="800" loading="lazy"></section>
+<section id="verfahren"><div class="wrap"><span class="eyebrow">Методы подробно</span><h2>Как работают оксивенация и цветной лазер</h2>
+<div class="grid g2" style="margin-top:24px"><div class="box" id="oxyvenierung-details"><h3>Оксивенация по д-ру Регельсбергеру</h3><p>При оксивенации, также называемой внутривенной кислородной терапией, специальный аппарат медленно вводит медицинский кислород очень маленькими порциями через доступ в вену. Там мелкие пузырьки кислорода распределяются и поглощаются кровью. По концепции лечения д-ра Регельсбергера речь идёт о регуляции сосудов и мельчайших кровеносных сосудов (микроциркуляции). Вы удобно лежите, и за Вами всё время наблюдают.</p><p><b>Продолжительность:</b> Введение кислорода длится около 10–30 минут. Обычно проводится несколько сеансов в неделю в течение нескольких недель.</p>
+<p style="margin-bottom:6px"><b>Когда мы не проводим лечение:</b></p><ul class="checklist"><li>острые тяжёлые заболевания, например недавний инфаркт или инсульт</li><li>острая инфекция с высокой температурой или пневмония</li><li>дефект перегородки сердца, в том числе открытое овальное окно (PFO)</li><li>болезнь Ослера</li><li>Беременность</li><li>после тромбоэмболии лёгочной артерии и при других заболеваниях сердца или лёгких только после тщательной проверки врачом</li></ul></div><div class="box" id="farblaser-details"><h3>Внутрисосудистая терапия цветным лазером</h3><p>При внутрисосудистой лазерной терапии, также называемой лазерным облучением крови, стерильное очень тонкое световое волокно вводится через венозный доступ. Через волокно лазерный свет определённой длины волны подаётся прямо в протекающую кровь, в зависимости от программы синий, зелёный, жёлтый, красный или ближний инфракрасный. Метод относится к фотобиомодуляции: свет определённых длин волн должен стимулировать светозависимые процессы в клетках. Мы работаем с аппаратом Weber Medical.</p><p><b>Продолжительность:</b> Сеанс длится около 20–60 минут. Обычно проводится серия сеансов с интервалом от одного до нескольких дней.</p>
+<p style="margin-bottom:6px"><b>Когда мы не проводим лечение:</b></p><ul class="checklist"><li>Воспаление, инфекция или повреждение в месте укола</li><li>повышенная кровоточивость или нарушение свёртывания</li><li>нестабильное кровообращение или тяжёлое острое заболевание</li><li>Непереносимость материалов доступа</li><li>Лекарства, повышающие светочувствительность, мы проверяем заранее</li></ul></div></div>
+<p class="small muted" style="margin-top:16px">Подходит ли Вам метод, сколько сеансов имеет смысл и что против этого говорит, наш врач всегда проверяет индивидуально перед первой процедурой.</p></div></section>
+<section><div class="wrap"><div class="split"><div><h2>Как проходит курс</h2><ol class="steps"><li><b>Первичная консультация</b> Мы выясняем, подходит ли курс и какой, и исключаем противопоказания.</li><li><b>Стоимость</b> Мы называем Вам ориентировочную цену, по желанию письменно в виде сметы.</li><li><b>Приёмы</b> Фиксированные даты в течение нескольких недель, удобно онлайн или на ресепшне.</li><li><b>Завершение</b> Беседа о ходе лечения и дальнейших шагах.</li></ol></div>
+<div class="box"><h3>Стоимость</h3><p>Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.</p><p style="margin:0"><a href="../../costs/">Подробнее о стоимости и возмещении</a></p></div></div></div></section>
+<section><div class="wrap"><h2>Кто о Вас заботится</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, медицинский руководитель, врач-терапевт" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Медицинский руководитель, врач-терапевт</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic, руководитель центра INUSpheresis®, медсестра нефрологии" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>Руководитель центра INUSpheresis®, медсестра нефрологии</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, дипломированная детская медсестра, Phytopraktikerin (консультант по фитотерапии)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>Дипломированная детская медсестра, Phytopraktikerin (консультант по фитотерапии)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Познакомиться со всей командой</a></p></div></section><section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Пакеты</span><h2>Все три курса в одном пакете</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><span class="tag">UMI Vital Profile · около 50 показателей</span><h3>UMI Restart</h3><p>Чек-ап с UMI Vital Profile плюс Regeneration Programme.</p><ul class="checklist"><li>Консультация врача</li><li>Измерение вегетативной нервной системы (ВНС)</li><li>Лабораторная диагностика: UMI Vital Profile</li><li>Анализ газов крови (BGA)<sup class="stern">*</sup></li><li>Обсуждение результатов</li><li>Общая гипертермия, 6 сеансов</li><li>Оксивенация, 12 сеансов</li><li>Цветной лазер, 12 сеансов</li></ul><details class="labor"><summary>Диагностика подробно</summary><ul class="checklist"><li>все показатели UMI Core Profile</li><li>Липопротеин(a)</li><li>Витамины B1, B2, B6, B12 и фолиевая кислота</li><li>Индекс омега-3</li><li>Селен, цинк, медь, марганец</li><li>Малоновый диальдегид (МДА) и окисленные ЛПНП</li><li>Насыщение трансферрина</li></ul><p class="small muted" style="margin:10px 0 0">Доступно около 500 лабораторных показателей. На консультации мы охотно выберем и другие.</p></details><p class="price">ок. 5 140 €<span class="preis-davon">(в том числе лаборатория UMI Vital Profile ок. 631 €)</span></p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> доступно с начала 2027 года</p><div class="hint" style="margin-top:20px"><p><b>Наши пакеты — это предложения.</b> В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.</p></div><p class="small muted" style="margin-top:16px">Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Какой курс мне подходит?</summary><div>Это мы обсуждаем на первичной консультации. Важны Ваши жалобы, предшествующие заболевания и сколько у Вас времени.</div></details><details><summary>Можно ли комбинировать курсы?</summary><div>Да, например с инфузиями. Порядок мы согласуем с Вами.</div></details><details><summary>Как часто мне приходить?</summary><div>На общую гипертермию Вы записываетесь на отдельные сеансы, их количество мы обсуждаем вместе, обычно с интервалом от нескольких дней до недель. Оксивенация и цветной лазер включают по 12 приёмов, обычно несколько раз в неделю в течение нескольких недель. Точный план мы определяем вместе.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Хотите подарить кому-то время для здоровья? Наши подарочные сертификаты — от 50 €, действуют на все услуги.</p><a href="../../vouchers/" class="btn ghost small">К сертификатам</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">Обзор</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../../contact/">Запись и контакты</a></li><li><a href="../../your-visit/">Ваш визит</a></li>
+<li><a href="../../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Выходные данные</a> · <a href="../../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../../voucher-terms/">Условия сертификатов</a> · <a href="../../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

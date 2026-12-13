@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team · UMI Stuttgart</title>
+<meta name="description" content="Meet the UMI Stuttgart team: doctor, naturopath and registered nurses with dialysis and apheresis experience.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/en/about-us/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ueber-uns/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/about-us/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/about-us/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/about-us/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/about-us/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/about-us/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/about-us/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/about-us/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ueber-uns/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Team · UMI Stuttgart">
+<meta property="og:description" content="Meet the UMI Stuttgart team: doctor, naturopath and registered nurses with dialysis and apheresis experience.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="en/about-us">
+<a class="skip" href="#inhalt">Skip to content</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies and statistics</h2>
+<p class="einw-text" id="einw-text">We would like to understand how our website is used and which ads bring patients to us. For this, and only with your consent, we use Google Analytics and Google Ads. You can change your choice at any time under “Cookie settings” at the bottom of the page. More in our <a href="../privacy/#cookies">privacy policy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accept all</button>
+<button type="button" class="btn small" data-einw="notwendig">Necessary only</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Settings</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessary:</b> only stores your choice on this device. Always active.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistics</b> (Google Analytics)<small>Shows us which pages are visited and where people find it hard to find their way.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, ad measurement, no personalised advertising)<small>Shows us whether visits via our Google ads lead to calls, appointment bookings or voucher purchases.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Save selection</button>
+</div>
+</div>
+<div class="preview-bar">Preview of the new website · not public</div><nav class="sprachleiste" aria-label="Language"><div class="wrap"><a href="../../ueber-uns/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><b aria-current="true" lang="en"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></b><a href="../../fr/about-us/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/about-us/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/about-us/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/about-us/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/about-us/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/about-us/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, home page"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Main menu"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">H.E.L.P. Apheresis</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Check-ups</a><a href="../vouchers/" class="hl">Vouchers</a><a href="../your-visit/" class="mob-only">Your visit</a><a href="../contact/" class="mob-only">Appointments and contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../">Home</a> › About us</nav><span class="eyebrow">Institute for Environmental Medicine Stuttgart · Private practice and INUSpheresis® centre in Vaihingen</span>
+<h1>About UMI Stuttgart</h1>
+<p class="lead">The Umweltmedizinisches Institut Stuttgart (Institute for Environmental Medicine), UMI for short, has been a private practice in Stuttgart-Vaihingen since 2023. Our approach: we ask not only which complaints you have, but also where they may come from, for example the environment, diet, metabolism or lifestyle.</p><p>Under the UMI Stuttgart umbrella, two areas work together. <b>UMI Medicine</b> stands for medical diagnostics and therapy, with focus areas such as internal medicine, environmental medicine and regeneration procedures. This includes our INUSpheresis® Center, one of the few in the region. <b>UMI Longevity</b> is for people who are healthy and want to stay that way, with check-ups, infusions and advice.</p><p>Our small team of doctor, registered nurses and practice management takes time for you. We work with detailed consultations, modern laboratory diagnostics and procedures that we explain to you openly and clearly.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a><a href="../practice/" class="btn ghost">Our rooms</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-besprechung.jpg" alt="Patient waiting room in the practice" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">This is an English translation of our German website. Our practice team is happy to correspond with you in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="team"><div class="wrap"><h2>The UMI Stuttgart team</h2>
+<p class="lead" style="max-width:760px">Doctor, naturopath and registered nurses with many years of experience in dialysis and apheresis. We take time, listen and explain what we do.</p><h2 style="margin-top:12px">Medical Director</h2><div class="team" style="margin:20px 0 48px"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, physician for internal medicine" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Namrata Kafle</h3><p>Physician for internal medicine</p><details><summary>Career</summary><ul class=""><li>2011 Bachelor of Medicine, Bangladesh</li><li>2013 Junior doctor, emergency and internal medicine, Kathmandu, Nepal</li><li>2017 Junior doctor, AMEOS Group, Halberstadt</li><li>2019 Licence to practise medicine in Germany</li><li>2022 Junior doctor, internal medicine, RKH Bietigheim-Bissingen</li><li>2023 Junior doctor, Filderklinik Stuttgart</li></ul></details></div></div></div><h2 style="margin-top:12px">Naturopathy</h2><div class="team" style="margin:20px 0 48px"><div class="person"><div class="ph"><img src="../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, naturopath (Heilpraktikerin), relaxation therapist" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Aurelia Bürgler</h3><p>Naturopath (Heilpraktikerin), relaxation therapist</p><details><summary>Career</summary><ul class=""><li>2012 Relaxation therapist, Stuttgart</li><li>2015 Licensed as a naturopath (Heilpraktikerin), Tübingen</li><li>own practice since 2015</li><li>2023 to 2026 therapist at Börner Lebenswerk, Tübingen</li></ul></details></div></div></div><h2 style="margin-top:12px">INUSpheresis® Center and nursing</h2><div class="team" style="margin:20px 0 48px"><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic, head of the INUSpheresis® Center, registered nurse specialising in nephrology" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Michaela Gusic</h3><p>Head of the INUSpheresis® Center, registered nurse specialising in nephrology</p><details><summary>Career</summary><ul class=""><li>1998 Registered nurse</li><li>1998 Dialysis, Klinikum Stuttgart</li><li>2017 Head of the dialysis unit, Klinikum Stuttgart</li><li>since 2021 certified quality management officer</li></ul></details></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Registered Paediatric Nurse, Phytopraktikerin (herbal consultant)" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Evelyn Gentsch</h3><p>Registered Paediatric Nurse, Phytopraktikerin (herbal consultant)</p><details><summary>Career</summary><ul class=""><li>1999 Registered paediatric nurse</li><li>2001 Paediatric surgery, Schwäbisch Hall</li><li>2004 Paediatric dialysis, Tübingen University Hospital</li><li>2019 General practice, Herrenberg</li><li>2025 Training in medicinal plants and phytotherapy</li></ul></details></div></div></div><h2 style="margin-top:12px">Administration</h2><div class="team" style="margin:20px 0 48px"><div class="person"><div class="ph"><img src="../../assets/img/team-bini-goeller.jpg" alt="Bini Göller, practice management, graduate in business administration (Dipl.-Betriebswirtin FH)" loading="lazy" width="480" height="720"></div><div class="tx"><h3>Bini Göller</h3><p>Practice management, graduate in business administration (Dipl.-Betriebswirtin FH)</p><details><summary>Career</summary><ul class=""><li>2003 Graduate in business administration (Dipl.-Betriebswirtin FH), Reutlingen</li><li>Sales and controlling at Bosch and Daimler AG</li><li>2018 Head of secretariat, Institute for Psychoanalysis of the DPG Stuttgart</li></ul></details></div></div></div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-empfang.jpg" alt="Sign of the Umweltmedizinisches Institut Stuttgart at reception" width="2000" height="800" loading="lazy"></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>To find out what patients say about us,</b> read our reviews on Google. The reviews come from Google users; we have no influence on their content.</p><a class="btn ghost small" href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></div></div></section>
+<section><div class="wrap"><div class="hint"><p><b>We are hiring</b> for our nursing and medical team.</p><a href="../careers/" class="btn ghost small">To the vacancies</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institute for Environmental Medicine<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germany</p>
+<p class="small">Phone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">H.E.L.P. Apheresis</a></li>
+<li><a href="../internal-medicine/">Internal medicine and check-ups</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Overview</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Practice</h4><ul>
+<li><a href="../contact/">Appointments and contact</a></li><li><a href="../your-visit/">Your visit</a></li>
+<li><a href="../vouchers/">Vouchers</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Opening hours: Monday to Friday, 8:30 am to 4:30 pm</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Legal notice</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie settings</button></span> · <a href="../voucher-terms/">Voucher terms</a> · <a href="../withdrawal/" class="widerruf-link">Cancel a contract</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Call</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

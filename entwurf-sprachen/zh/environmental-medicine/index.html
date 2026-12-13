@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斯图加特环境医学：重金属与有害物质检测 · UMI</title>
+<meta name="description" content="斯图加特-法伊欣根的重金属检测：环境医学病史，检测血液或尿液中的重金属、农药和 PFAS，UMI Focus Environment 套餐，解读与方案。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/environmental-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/umweltmedizin/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/environmental-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/environmental-medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/environmental-medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/environmental-medicine/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/environmental-medicine/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/environmental-medicine/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/environmental-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/umweltmedizin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="斯图加特环境医学：重金属与有害物质检测 · UMI">
+<meta property="og:description" content="斯图加特-法伊欣根的重金属检测：环境医学病史，检测血液或尿液中的重金属、农药和 PFAS，UMI Focus Environment 套餐，解读与方案。">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "什么是环境医学？", "acceptedAnswer": {"@type": "Answer", "text": "环境医学研究环境中的物质如何作用于人体。在 UMI，它是医生寻找病因的一部分：我们询问可能的负荷，检测体内的特定物质，并结合您的不适解读数值。"}}, {"@type": "Question", "name": "你们也检测我家里的有害物质吗？", "acceptedAnswer": {"@type": "Answer", "text": "不检测。我们检查的是体内能否检出相关物质。室内测量请联系建筑生物学家或专业鉴定人员。"}}, {"@type": "Question", "name": "体内的环境物质可以检测吗？", "acceptedAnswer": {"@type": "Answer", "text": "很多可以，例如重金属、某些农药和特定 PFAS，视物质而定在血液、尿液或洗脱液中检测。洗脱液是 INUSpheresis® 时留在过滤器中的残留物。我们会在首诊后确定适合您的检测，只做有帮助的项目。"}}, {"@type": "Question", "name": "如何检测重金属负荷？", "acceptedAnswer": {"@type": "Answer", "text": "根据金属种类和具体问题，通过全血或尿液的实验室检查。哪些金属有意义，我们在首诊中确定。我们的 UMI Focus Environment 套餐（见本页下方）汇总了最常见的指标，并加入霉菌和微塑料。之后我们会与您讨论结果。"}}, {"@type": "Question", "name": "如果发现数值升高怎么办？", "acceptedAnswer": {"@type": "Answer", "text": "我们首先讨论负荷可能来自哪里，以及您如何在日常中减少它。之后共同决定哪些进一步措施有意义。"}}, {"@type": "Question", "name": "INUSpheresis® 也包括在内吗？", "acceptedAnswer": {"@type": "Answer", "text": "它是多种选择之一。是否适合您，我们会在单独的医生咨询中说明。"}}, {"@type": "Question", "name": "费用由谁承担？", "acceptedAnswer": {"@type": "Answer", "text": "环境医学诊断大多为自费项目。私人保险根据条款和原因报销。我们乐意事先告知费用，如您希望，可提供费用估算。"}}]}</script>
+</head>
+<body class="med" data-seite="zh/environmental-medicine">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../umweltmedizin/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/environmental-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/environmental-medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/environmental-medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/environmental-medicine/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/environmental-medicine/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/environmental-medicine/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">H.E.L.P. 血液分离</a><a href="../longevity/">长寿健康</a><a href="../internal-medicine/">健康检查</a><a href="../vouchers/" class="hl">礼券</a><a href="../your-visit/" class="mob-only">您的来访</a><a href="../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../">首页</a> › <a href="../medicine/">UMI 医学</a> › 环境医学</nav><span class="eyebrow">专业方向 · UMI 医学</span>
+<h1>斯图加特的环境医学</h1>
+<p class="lead">来自环境的物质，例如金属、农药或增塑剂，可能给身体带来负担。在 UMI，这个问题是我们寻找病因的固定部分：我们会查看此类负荷是否可能与您的不适有关，并在血液、尿液或洗脱液中进行针对性检测。UMI 中的“U”正代表这一点。</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约首诊</a><a class="btn ghost" href="tel:+4971140795002">致电</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/baum.jpg" alt="晨光中的一棵树" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+<section style="padding-top:0"><div class="wrap"><div class="hint"><p><b>重要：</b> 我们检查的是人，而不是住所。现场测量室内空气、霉菌或建材属于建筑生物学，不在我们的服务范围内。如有必要，我们会告诉您。</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>适合人群</h2><ul class="checklist"><li>您有长期不适，想知道是否与生活环境有关</li><li>您在工作或生活中接触过金属、溶剂或农药</li><li>您对香料、化学品或挥发物比别人更敏感</li><li>您想知道血液、尿液或洗脱液中能否测出环境物质，以及哪些</li></ul></div>
+<div><h2>我们的流程</h2><ol class="steps"><li><b>首诊</b> 详细的环境医学病史：住所、工作场所、爱好、饮食、牙科材料、既往接触。</li><li><b>诊断</b> 针对性检测，例如血液、尿液或洗脱液中的重金属、农药和特定 PFAS，以及氧化应激和细胞能量。</li><li><b>结果咨询</b> 我们解读数值，并坦诚告诉您其意义与局限。</li><li><b>计划</b> 识别并减少日常负荷，辅助营养治疗，如合适可采用其他方法。如您希望，附费用估算。</li></ol></div></div></div></section>
+<section id="quellen"><div class="wrap">
+<span class="eyebrow">负荷可能来自哪里</span><h2>我们在咨询中询问什么</h2>
+<p>在首诊中，我们会询问您可能接触过哪些物质。这有助于我们决定哪些实验室指标有意义。</p>
+<div class="grid g4" style="margin-top:24px">
+<div class="card"><span class="tag">住所</span><h3>家中</h3><p>可能来源的线索，例如装修、木材防护剂或潮湿。这些信息会用于选择实验室指标。</p></div>
+<div class="card"><span class="tag">职业</span><h3>工作场所</h3><p>金属、溶剂、农药或粉尘，包括以前的工作。</p></div>
+<div class="card"><span class="tag">日常</span><h3>产品</h3><p>涂层锅具、包装、纺织品和化妆品，例如含 PFAS 的产品。</p></div>
+<div class="card"><span class="tag">饮食</span><h3>水和食物</h3><p>食品、鱼类、饮用水和旧管道中的残留物。</p></div>
+</div></div></section>
+<section class="bg-white" id="messen"><div class="wrap"><div class="split">
+<div><h2>我们可以检测什么</h2><p class="small muted">根据具体问题在血液、尿液或洗脱液中检测。</p><ul class="checklist"><li>重金属，例如铝、铅、镉、汞、砷</li><li>农药和特定 PFAS</li><li>氧化应激、谷胱甘肽、Q10</li><li>细胞能量和线粒体功能</li><li>炎症和免疫状态</li><li>身体应对负荷所需的微量营养素</li></ul></div>
+<div><h2>我们如何陪伴</h2><ul class="checklist"><li>识别并减少日常负荷来源</li><li>正分子与功能性营养治疗</li><li>饮食、肠道与生活方式</li><li>如合适：全身热疗或 <a href="../inuspherese/">INUSpheresis®</a>，均需医生评估</li></ul>
+<p class="small muted">我们不承诺“排毒”。我们检测、解读，并共同规划有意义的措施。</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="grid g2"><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">UMI 专项套餐</span><h3>UMI Focus Environment</h3><p class="small">环境物质负荷，根据您的问题针对性检测。</p><details class="labor" open><summary>指标详情</summary><ul class="checklist"><li>全血或尿液中的重金属</li><li>霉菌</li><li>微塑料</li><li>范围视具体问题而定</li></ul></details><p class="small muted" style="margin:10px 0 0">可提供约 500 项实验室指标，咨询时也可按需选择其他指标。</p><p class="small" style="margin:auto 0 0;padding-top:10px">包含于： <a href="./#pakete">Environmental Compass</a></p></div><div class="box"><h3>费用</h3><p>医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。</p><p style="margin:0"><a href="../costs/">更多费用与报销信息（德语）</a></p></div></div></div></section>
+<section><div class="wrap"><h2>为您服务的团队</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科医生" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科医生</p></div></div></div>
+<p style="margin-top:20px"><a href="../about-us/">认识整个团队</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">套餐</span><h2>环境医学套餐</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><span class="tag">UMI Focus Environment</span><h3>Environmental Compass</h3><p>检查环境负荷：我接触了哪些物质？</p><ul class="checklist"><li>医生咨询</li><li>针对重金属、霉菌或微塑料等环境负荷的实验室诊断</li><li>结果解读</li><li>诊断范围和价格根据您的不适而定</li></ul><p class="price">约 €225，另加实验室费用<span class="preis-davon">（实验室 UMI Focus Environment €63 起，视具体问题而定）</span></p></div></div>
+<div class="hint" style="margin-top:20px"><p><b>我们的套餐仅为建议。</b> 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。</p></div><p class="small muted" style="margin-top:16px">所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>什么是环境医学？</summary><div>环境医学研究环境中的物质如何作用于人体。在 UMI，它是医生寻找病因的一部分：我们询问可能的负荷，检测体内的特定物质，并结合您的不适解读数值。</div></details><details><summary>你们也检测我家里的有害物质吗？</summary><div>不检测。我们检查的是体内能否检出相关物质。室内测量请联系建筑生物学家或专业鉴定人员。</div></details><details><summary>体内的环境物质可以检测吗？</summary><div>很多可以，例如重金属、某些农药和特定 PFAS，视物质而定在血液、尿液或洗脱液中检测。洗脱液是 INUSpheresis® 时留在过滤器中的残留物。我们会在首诊后确定适合您的检测，只做有帮助的项目。</div></details><details><summary>如何检测重金属负荷？</summary><div>根据金属种类和具体问题，通过全血或尿液的实验室检查。哪些金属有意义，我们在首诊中确定。我们的 UMI Focus Environment 套餐（见本页下方）汇总了最常见的指标，并加入霉菌和微塑料。之后我们会与您讨论结果。</div></details><details><summary>如果发现数值升高怎么办？</summary><div>我们首先讨论负荷可能来自哪里，以及您如何在日常中减少它。之后共同决定哪些进一步措施有意义。</div></details><details><summary>INUSpheresis® 也包括在内吗？</summary><div>它是多种选择之一。是否适合您，我们会在单独的医生咨询中说明。</div></details><details><summary>费用由谁承担？</summary><div>环境医学诊断大多为自费项目。私人保险根据条款和原因报销。我们乐意事先告知费用，如您希望，可提供费用估算。</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>想送给别人一份关注健康的时间吗？我们的礼券 €50 起，适用于所有服务。</p><a href="../vouchers/" class="btn ghost small">前往礼券</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">概览</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../contact/">预约与联系</a></li><li><a href="../your-visit/">您的来访</a></li>
+<li><a href="../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">法律声明</a> · <a href="../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../voucher-terms/">礼券条款</a> · <a href="../withdrawal/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

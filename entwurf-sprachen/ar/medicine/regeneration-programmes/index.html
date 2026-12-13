@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regeneration Programmes: فرط الحرارة، الأكسجة الوريدية، الليزر الملوّن · UMI</title>
+<meta name="description" content="Regeneration Programmes في شتوتغارت: فرط الحرارة لكامل الجسم والأكسجة الوريدية والليزر الملوّن ككورس بمسار ثابت وسعر تقريبي.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Regeneration Programmes: فرط الحرارة، الأكسجة الوريدية، الليزر الملوّن · UMI">
+<meta property="og:description" content="Regeneration Programmes في شتوتغارت: فرط الحرارة لكامل الجسم والأكسجة الوريدية والليزر الملوّن ككورس بمسار ثابت وسعر تقريبي.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "أي كورس يناسبني؟", "acceptedAnswer": {"@type": "Answer", "text": "نناقش ذلك في الاستشارة الأولى. المهم شكاواكم وأمراضكم السابقة وكم لديكم من وقت."}}, {"@type": "Question", "name": "هل يمكنني الجمع بين الكورسات؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، مثلًا مع الحقن. ننسّق المسار معكم."}}, {"@type": "Question", "name": "كم مرة آتي؟", "acceptedAnswer": {"@type": "Answer", "text": "تحجزون فرط الحرارة لكامل الجسم بشكل منفرد، ونناقش عدد الجلسات معًا، غالبًا بفاصل بضعة أيام إلى أسابيع. للأكسجة الوريدية والليزر الملوّن 12 موعدًا لكلٍّ منهما، غالبًا عدة مرات أسبوعيًا على مدى بضعة أسابيع. نحدد الخطة الدقيقة معًا."}}]}</script>
+</head>
+<body class="med" data-seite="ar/medicine/regeneration-programmes">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../../medizin/regenerationskuren/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/medicine/regeneration-programmes/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/medicine/regeneration-programmes/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/medicine/regeneration-programmes/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/medicine/regeneration-programmes/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/medicine/regeneration-programmes/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../../zh/medicine/regeneration-programmes/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../../inuspherese/">INUSpheresis®‎</a><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../../longevity/">طول العمر</a><a href="../../internal-medicine/">الفحوصات الشاملة</a><a href="../../vouchers/" class="hl">قسائم الهدايا</a><a href="../../your-visit/" class="mob-only">زيارتكم</a><a href="../../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a> › <a href="../">UMI الطب</a> › Regeneration Programmes</nav><span class="eyebrow">باقة · UMI الطب</span>
+<h1>Regeneration Programmes</h1>
+<p class="lead">ثلاثة أساليب، كلٌّ منها ككورس بمسار ثابت وسعر متوقع: فرط الحرارة لكامل الجسم والأكسجة الوريدية والليزر الملوّن داخل الأوعية. يبدأ كل كورس باستشارة طبية نفحص فيها ما إذا كان مناسبًا لكم.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة أولى</a><a class="btn ghost" href="tel:+4971140795002">اتصال</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/praxis-hyperthermie-liege.jpg" alt="سرير فرط الحرارة في العيادة" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3"><div class="card" id="hyperthermie"><span class="tag">يمكن حجزه بشكل منفرد</span><h3>فرط الحرارة لكامل الجسم</h3><p>تسخين الجسم كله بشكل مضبوط إلى حوالي 38,5 إلى 40,5 °م بأشعة تحت حمراء A مرشّحة بالماء (جهاز von Ardenne)، تحت إشراف طبي. كل جلسة حوالي 1,5 إلى 3 ساعات مع مرحلة راحة.</p><span class="price">حوالي 350 € لكل جلسة</span><p class="small muted" style="margin:6px 0 0">بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية. نناقش معًا عدد الجلسات المفيد.</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15415853&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=beratungsgespraech-ganzkoerperhyperthermie&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة تمهيدية</a></p></div><div class="card" id="oxyvenierung"><span class="tag">وفق Regelsberger، 12 جلسة</span><h3>الأكسجة الوريدية</h3><p>يُعطى الأكسجين الطبي على دفعات صغيرة ببطء عبر الوريد بجهاز مصمَّم خصيصًا لذلك. يستغرق إعطاء الأكسجين حوالي 10 إلى 30 دقيقة.</p><span class="price">نحو 810 €</span><p class="small muted" style="margin:6px 0 0">الجلسة المنفردة حوالي 65 €، بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية (مشمولة في سعر الكورس)</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997982&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=oxyvenierung&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز الأكسجة الوريدية</a></p></div><div class="card" id="farblaser"><span class="tag">العلاج بالليزر الملوّن داخل الأوعية، 12 جلسة</span><h3>الليزر الملوّن</h3><p>يُعطى ضوء ليزر بأطوال موجية محددة عبر ليف ضوئي معقّم مباشرة داخل الوريد (جهاز Weber Medical). تستغرق الجلسة حوالي 20 إلى 60 دقيقة.</p><span class="price">نحو 1.290 €</span><p class="small muted" style="margin:6px 0 0">الجلسة المنفردة حوالي 105 €، بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية (مشمولة في سعر الكورس)</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997983&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=farblaser&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز الليزر الملوّن</a></p></div></div>
+<p style="margin-top:20px"><a href="../../whole-body-hyperthermia/">كل شيء عن فرط الحرارة لكامل الجسم</a></p></div></section><section class="bildband"><img src="../../../assets/img/fotos/band-hyperthermie.jpg" alt="سرير فرط الحرارة لكامل الجسم" width="2000" height="800" loading="lazy"></section>
+<section id="verfahren"><div class="wrap"><span class="eyebrow">الأساليب بالتفصيل</span><h2>كيف تعمل الأكسجة الوريدية والليزر الملوّن</h2>
+<div class="grid g2" style="margin-top:24px"><div class="box" id="oxyvenierung-details"><h3>الأكسجة الوريدية وفق Dr. Regelsberger</h3><p>في الأكسجة الوريدية، التي تُسمّى أيضًا العلاج بالأكسجين الوريدي، يُعطي جهاز خاص الأكسجين الطبي على دفعات صغيرة جدًا ببطء عبر مدخل في الوريد. هناك تتوزع فقاعات الأكسجين الدقيقة ويمتصها الدم. وفق مفهوم العلاج لـDr. Regelsberger يتعلق الأمر بتنظيم الأوعية وأدق الأوعية الدموية (الدوران الدقيق). تكونون مستلقين براحة وتحت الرعاية طوال الوقت.</p><p><b>المدة:</b> يستغرق إعطاء الأكسجين حوالي 10 إلى 30 دقيقة. المعتاد عدة جلسات أسبوعيًا على مدى بضعة أسابيع.</p>
+<p style="margin-bottom:6px"><b>متى لا نعالج:</b></p><ul class="checklist"><li>الأمراض الحادة الخطيرة مثل نوبة قلبية أو سكتة دماغية حديثة</li><li>عدوى حادة مع حمى مرتفعة أو التهاب رئوي</li><li>ثقب في الحاجز القلبي، بما في ذلك الثقبة البيضوية السالكة (PFO)</li><li>مرض أوسلر</li><li>الحمل</li><li>بعد انصمام رئوي وفي أمراض القلب أو الرئة الأخرى فقط بعد تقييم طبي دقيق</li></ul></div><div class="box" id="farblaser-details"><h3>العلاج بالليزر الملوّن داخل الأوعية</h3><p>في العلاج بالليزر داخل الأوعية، ويُسمّى أيضًا تشعيع الدم بالليزر، يُدخل ليف ضوئي معقّم ورفيع جدًا عبر مدخل وريدي. عبر الليف يُعطى ضوء ليزر بطول موجي محدد مباشرة إلى الدم المار، حسب البرنامج أزرق أو أخضر أو أصفر أو أحمر أو في نطاق الأشعة تحت الحمراء القريبة. ينتمي الأسلوب إلى التعديل الحيوي الضوئي: يُفترض أن ينشّط الضوء بأطوال موجية محددة عمليات تعتمد على الضوء في الخلايا. نعمل بجهاز من Weber Medical.</p><p><b>المدة:</b> تستغرق الجلسة حوالي 20 إلى 60 دقيقة. المعتاد سلسلة جلسات بفاصل يوم إلى عدة أيام.</p>
+<p style="margin-bottom:6px"><b>متى لا نعالج:</b></p><ul class="checklist"><li>التهاب أو عدوى أو إصابة في موضع الوخز</li><li>ميل متزايد للنزف أو اضطراب في التخثر</li><li>دورة دموية غير مستقرة أو مرض حاد شديد</li><li>عدم تحمّل مواد المدخل الوريدي</li><li>نفحص مسبقًا الأدوية التي تزيد الحساسية للضوء</li></ul></div></div>
+<p class="small muted" style="margin-top:16px">تفحص طبيبتنا دائمًا بشكل فردي قبل العلاج الأول ما إذا كان الأسلوب مناسبًا لكم، وكم جلسة مفيدة، وما الذي يمنع ذلك.</p></div></section>
+<section><div class="wrap"><div class="split"><div><h2>كيف يجري الكورس</h2><ol class="steps"><li><b>الاستشارة الأولى</b> نوضّح ما إذا كان كورس مناسبًا وأيّه، ونستبعد موانع الاستعمال.</li><li><b>التكاليف</b> نذكر لكم السعر المتوقع، وعند الطلب كتابيًا على شكل تقدير للتكاليف.</li><li><b>المواعيد</b> مواعيد ثابتة على مدى بضعة أسابيع، تُحجز بسهولة عبر الإنترنت أو في الاستقبال.</li><li><b>الختام</b> حديث عن المسار والخطوات التالية.</li></ol></div>
+<div class="box"><h3>التكاليف</h3><p>تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.</p><p style="margin:0"><a href="../../costs/">المزيد عن التكاليف والتعويض</a></p></div></div></div></section>
+<section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle، المديرة الطبية، طبيبة الطب الباطني" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>المديرة الطبية، طبيبة الطب الباطني</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic، رئيسة مركز INUSpheresis®، ممرضة أمراض الكلى" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>رئيسة مركز INUSpheresis®‎، ممرضة أمراض الكلى</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">تعرّفوا على الفريق كاملًا</a></p></div></section><section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">الباقات</span><h2>الكورسات الثلاثة في باقة واحدة</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><span class="tag">UMI Vital Profile · حوالي 50 قيمة</span><h3>UMI Restart</h3><p>فحص صحي مع UMI Vital Profile بالإضافة إلى Regeneration Programme.</p><ul class="checklist"><li>استشارة طبية</li><li>قياس الجهاز العصبي اللاإرادي</li><li>التشخيص المخبري: UMI Vital Profile</li><li>تحليل غازات الدم (BGA)<sup class="stern">*</sup></li><li>مناقشة النتائج</li><li>فرط الحرارة لكامل الجسم، 6 جلسات</li><li>الأكسجة الوريدية، 12 جلسة</li><li>الليزر الملوّن، 12 جلسة</li></ul><details class="labor"><summary>التشخيص بالتفصيل</summary><ul class="checklist"><li>جميع قيم UMI Core Profile</li><li>البروتين الدهني (a)</li><li>فيتامينات B1 وB2 وB6 وB12 وحمض الفوليك</li><li>مؤشر أوميغا 3</li><li>السيلينيوم والزنك والنحاس والمنغنيز</li><li>المالونديالدهيد (MDA) وLDL المؤكسد</li><li>تشبّع الترانسفيرين</li></ul><p class="small muted" style="margin:10px 0 0">نحو 500 قيمة مخبرية متاحة. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا.</p></details><p class="price">نحو 5.140 €<span class="preis-davon">(يشمل مختبر UMI Vital Profile بنحو 631 €)</span></p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> متاح ابتداءً من مطلع 2027</p><div class="hint" style="margin-top:20px"><p><b>باقاتنا مجرد اقتراحات.</b> تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.</p></div><p class="small muted" style="margin-top:16px">جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>أي كورس يناسبني؟</summary><div>نناقش ذلك في الاستشارة الأولى. المهم شكاواكم وأمراضكم السابقة وكم لديكم من وقت.</div></details><details><summary>هل يمكنني الجمع بين الكورسات؟</summary><div>نعم، مثلًا مع الحقن. ننسّق المسار معكم.</div></details><details><summary>كم مرة آتي؟</summary><div>تحجزون فرط الحرارة لكامل الجسم بشكل منفرد، ونناقش عدد الجلسات معًا، غالبًا بفاصل بضعة أيام إلى أسابيع. للأكسجة الوريدية والليزر الملوّن 12 موعدًا لكلٍّ منهما، غالبًا عدة مرات أسبوعيًا على مدى بضعة أسابيع. نحدد الخطة الدقيقة معًا.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من 50 € وهي صالحة لجميع الخدمات.</p><a href="../../vouchers/" class="btn ghost small">إلى قسائم الهدايا</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®‎</a></li><li><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">نظرة عامة</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../../contact/">المواعيد والتواصل</a></li><li><a href="../../your-visit/">زيارتكم</a></li>
+<li><a href="../../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">البيانات القانونية</a> · <a href="../../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../voucher-terms/">شروط القسائم</a> · <a href="../../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

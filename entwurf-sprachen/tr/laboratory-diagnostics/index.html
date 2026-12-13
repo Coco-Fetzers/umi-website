@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stuttgart’ta özel laboratuvar teşhisi · UMI Tıp</title>
+<meta name="description" content="UMI Stuttgart’ta yaklaşık 500 değerle laboratuvar teşhisi: bağışıklık durumu, inflamasyon, hücre enerjisi, mikro besinler, ağır metaller, VNS analizi. İlk görüşmeden sonra hekim tarafından seçilir.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/tr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/labordiagnostik/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/laboratory-diagnostics/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/laboratory-diagnostics/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/laboratory-diagnostics/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/laboratory-diagnostics/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/laboratory-diagnostics/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/labordiagnostik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Stuttgart’ta özel laboratuvar teşhisi · UMI Tıp">
+<meta property="og:description" content="UMI Stuttgart’ta yaklaşık 500 değerle laboratuvar teşhisi: bağışıklık durumu, inflamasyon, hücre enerjisi, mikro besinler, ağır metaller, VNS analizi. İlk görüşmeden sonra hekim tarafından seçilir.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Tek tek laboratuvar değerleri isteyebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Yaklaşık 500 laboratuvar değeri elimizdedir. UMI laboratuvar profillerimiz kanıtlanmış kombinasyonlardır, ancak danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz. Tıpta teşhisi görüşmeden sonra oluştururuz, böylece yalnızca işe yarayan yapılır."}}, {"@type": "Question", "name": "Laboratuvar ne kadar tutar?", "acceptedAnswer": {"@type": "Answer", "text": "Laboratuvar maliyetleri seçilen değerlere bağlıdır ve GOÄ’ye göre hesaplanır. Bunları her zaman hekim hizmetlerinden ayrı belirtiriz. Tüm fiyatlar yaklaşık fiyatlardır, çünkü kesin tutar fiilî kapsama göre belirlenir."}}, {"@type": "Question", "name": "Laboratuvarı kim faturalandırır?", "acceptedAnswer": {"@type": "Answer", "text": "Bu iki şekilde mümkündür: Ya uzman laboratuvar doğrudan sizi faturalandırır ya da laboratuvar maliyetlerini UMI üzerinden alırsınız. Sizin durumunuzda hangi yolun geçerli olduğunu önceden söyleriz. Laboratuvar maliyetlerini her zaman hekim hizmetlerimizden ayrı gösteririz."}}]}</script>
+</head>
+<body class="med" data-seite="tr/laboratory-diagnostics">
+<a class="skip" href="#inhalt">İçeriğe geç</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Çerezler ve istatistik</h2>
+<p class="einw-text" id="einw-text">Sitemizin nasıl kullanıldığını ve hangi reklamların hastaları bize getirdiğini anlamak istiyoruz. Bunun için, yalnızca onayınızla, Google Analytics ve Google Ads kullanıyoruz. Seçiminizi istediğiniz zaman sayfanın altındaki “Çerez ayarları” bölümünden değiştirebilirsiniz. Daha fazlası için <a href="../privacy/#cookies">gizlilik politikamıza bakın</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tümünü kabul et</button>
+<button type="button" class="btn small" data-einw="notwendig">Yalnızca gerekli olanlar</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Ayarlar</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Gerekli:</b> yalnızca seçiminizi bu cihazda saklar. Her zaman etkin.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>İstatistik</b> (Google Analytics)<small>Hangi sayfaların ziyaret edildiğini ve nerede yolunu bulmanın zor olduğunu bize gösterir.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Pazarlama</b> (Google Ads, reklam ölçümü, kişiselleştirilmiş reklam olmadan)<small>Google reklamlarımız üzerinden gelen ziyaretlerin aramalara, randevulara veya hediye çeki alımlarına yol açıp açmadığını bize gösterir.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Seçimi kaydet</button>
+</div>
+</div>
+<div class="preview-bar">Yeni web sitesinin önizlemesi · herkese açık değil</div><nav class="sprachleiste" aria-label="Dil"><div class="wrap"><a href="../../labordiagnostik/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/laboratory-diagnostics/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/laboratory-diagnostics/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/laboratory-diagnostics/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><b aria-current="true" lang="tr"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></b><a href="../../ru/laboratory-diagnostics/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/laboratory-diagnostics/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/laboratory-diagnostics/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, ana sayfa"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Ana menü"><a href="../inuspherese/"><span lang="en">INUSpheresis</span>®</a><a href="../help-apheresis/">H.E.L.P. Aferezi</a><a href="../longevity/"><span lang="en">Longevity</span></a><a href="../internal-medicine/">Check-up</a><a href="../vouchers/" class="hl">Hediye çekleri</a><a href="../your-visit/" class="mob-only">Ziyaretiniz</a><a href="../contact/" class="mob-only">Randevu ve iletişim</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Sayfa yolu"><a href="../">Ana sayfa</a> › <a href="../medicine/">UMI Tıp</a> › Teşhis</nav><span class="eyebrow">Teşhis · UMI Tıp</span>
+<h1>Stuttgart’ta laboratuvar teşhisi: yakından bakmak</h1>
+<p class="lead">Kan, idrar, tükürük ve dışkıdan genetiğe kadar. İlk görüşmeden sonra hekimimiz sizin durumunuzda işe yarayacak modülleri seçer. Tanışmak için <a href="../internal-medicine/#pakete">UMI Compass Start</a>vardır, laboratuvarlı olarak UMI Compass Plus ve <span lang="en">Vital</span>.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17491181&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">Randevu al</a><a href="../energy-check/" class="btn ghost"><span lang="en">Energy Compass</span></a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/labor-mikroskop.jpg" alt="Laboratuvarda mikroskop" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a> adresinden yazabilirsiniz.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">Yalnızca belirtileri görmek yerine nedenleri bulmak.</h2><p style="margin:0">Bu ancak kapsamlı bir teşhisle mümkündür ve UMI’de buna özellikle önem veririz. Bu yüzden çoğu zaman olağandan daha fazla değer ölçeriz, her zaman hedefli ve açıklamalı. Bunun için yaklaşık 500 laboratuvar değeri elimizdedir.</p></div></div></section>
+<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">UMI laboratuvar profilleri</span><h2>Laboratuvar profillerimiz: kanıtlanmış kombinasyonlar</h2>
+<p class="muted" style="max-width:760px">Profiller birbirinin üzerine kurulur. Temel UMI <span lang="en">Core Profile</span>’dır; tıpta <span lang="en">Vital Profile</span> ve UMI <span lang="en">Longevity</span>’de <span lang="en">Cell Profile</span> bunun üzerine kurulur. Belirli sorular için odak profilleri vardır.</p>
+<div class="hint" style="margin-top:16px"><p><b>Yaklaşık 500 laboratuvar değeri mevcut.</b> Profillerimiz önerilerdir. Tıbben anlamlıysa veya siz isterseniz danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz.</p></div>
+<div class="profil-baum" style="margin-top:24px"><div class="profil p1" id="umi-kernprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Aşama 1 · Her iki hat için temel</span><h3>UMI <span lang="en">Core Profile</span></h3><p class="treppe-labor" style="margin:0"><b>yaklaşık 35 laboratuvar değeri</b></p><p class="small">Kan yapımı, organlar, metabolizma, demir, D vitamini ve sessiz inflamasyon hakkında sağlam bir genel bakış.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Diferansiyelli tam kan sayımı</li><li>Böbrek değerleri: kreatinin, üre, sistatin C, ürik asit</li><li>Karaciğer değerleri: GGT, AST (GOT), ALT (GPT), bilirubin, ALP, CHE</li><li>Sodyum, potasyum, kalsiyum, magnezyum</li><li>D vitamini (25-OH)</li><li>Kolesterol, HDL, LDL, trigliseritler</li><li>HbA1c (uzun dönem kan şekeri)</li><li>hs-CRP (sessiz iltihap)</li><li>Ferritin (demir depoları)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../internal-medicine/#pakete">UMI Compass Plus</a></p></div>
+<div class="profil-aeste"><div class="profil-ast"><span class="profil-linie">UMI Tıp</span><div class="profil p2" id="umi-vitalprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Aşama 2 · UMI Tıp</span><h3>UMI <span lang="en">Vital Profile</span></h3><p class="treppe-labor" style="margin:0"><b>yaklaşık 50 laboratuvar değeri</b></p><p class="small"><span lang="en">Core Profile</span> artı B vitaminleri, omega-3 indeksi ve eser elementlerle beslenme durumu, ayrıca damar riski ve oksidatif strese dair ipuçları.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>UMI <span lang="en">Core Profile</span>’deki tüm değerler</li><li>Lipoprotein(a)</li><li>B1, B2, B6, B12 vitaminleri ve folik asit</li><li>Omega-3 indeksi</li><li>Selenyum, çinko, bakır, manganez</li><li>Malondialdehit (MDA) ve okside LDL</li><li>Transferrin satürasyonu</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../internal-medicine/#pakete">UMI <span lang="en">Compass Vital</span></a>, <a href="../medicine/regeneration-programmes/#pakete"><span lang="en">UMI Restart</span></a></p></div></div>
+<div class="profil-ast"><span class="profil-linie">UMI <span lang="en">Longevity</span></span><div class="profil p2" id="umi-zellprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">Aşama 2 · UMI <span lang="en">Longevity</span></span><h3>UMI <span lang="en">Cell Profile</span></h3><p class="treppe-labor" style="margin:0"><b>yaklaşık 45 laboratuvar değeri</b></p><p class="small"><span lang="en">Core Profile</span> artı hücre düzeyi: hücre enerjisi, hücre koruması, sessiz inflamasyon ve başlangıç aşamasındaki insülin direnci.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>UMI <span lang="en">Core Profile</span>’deki tüm değerler</li><li>HOMA indeksi (insülin direnci)</li><li>Mitokondri fonksiyonu</li><li>Koenzim Q10</li><li>Glutatyon (okside ve indirgenmiş)</li><li>İnterlökin-6</li><li>Nitrotirozin</li><li>Lipid peroksidasyonu ve okside LDL</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../longevity/check/"><span lang="en">Longevity</span> Compass</a></p></div><span class="profil-pfeil">↓ ek olarak ağır metaller</span><div class="profil p3" id="umi-zellprofil-plus" style="scroll-margin-top:110px"><span class="treppe-stufe">Aşama 3 · UMI <span lang="en">Longevity</span></span><h3>UMI <span lang="en">Cell Profile</span> Plus</h3><p class="treppe-labor" style="margin:0"><b>yaklaşık 45 laboratuvar değeri + ağır metaller</b></p><p class="small">Hücre düzeyini ağır metal yükü ile tamamlar.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>UMI <span lang="en">Cell Profile</span>’ın tüm değerleri</li><li>Ağır metaller</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../longevity/check/#pakete"><span lang="en">Longevity</span> Compass Plus, <span lang="en">Kickstart</span> ve 365</a></p></div></div></div></div>
+<h3 style="margin-top:40px">Odak profilleri</h3>
+<div class="grid g3" style="margin-top:16px"><div class="profil pf" id="umi-fokus-mikronährstoffe" style="scroll-margin-top:110px"><span class="treppe-stufe">Odak profili</span><h3>UMI <span lang="en">Focus Micronutrients</span></h3><p class="small">Hedefli takviye için temel olarak mineraller, vitaminler, omega-3 indeksi ve amino asitlerle beslenme durumu.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Sodyum, potasyum, kalsiyum, magnezyum</li><li>D vitamini, B1, B2, B6, folik asit, B12</li><li>Omega-3 indeksi</li><li>Amino asit profili</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../longevity/supplement-analysis/"><span lang="en">Nutrient Compass</span></a></p></div><div class="profil pf" id="umi-fokus-energie" style="scroll-margin-top:110px"><span class="treppe-stufe">Odak profili</span><h3>UMI <span lang="en">Focus Energy</span></h3><p class="small">Enerji eksikliğinin nedenlerini arar: besin öğeleri, hücre enerjisi, tiroid, stres hormonları.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Mineraller, D vitamini ve B vitaminleri</li><li>Omega-3 indeksi</li><li>Mitokondri fonksiyonu ve koenzim Q10</li><li>Tiroid: TSH, fT3, fT4</li><li>Nörostres profili (tükürük ve idrar)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../energy-check/"><span lang="en">Energy Compass</span></a></p></div><div class="profil pf" id="umi-fokus-stress" style="scroll-margin-top:110px"><span class="treppe-stufe">Odak profili</span><h3>UMI <span lang="en">Focus Stress</span></h3><p class="small">Sürekli stresin hücre enerjisine, inflamasyona ve stres hormonlarına nasıl yansıdığını gösterir.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Mitokondri fonksiyonu ve koenzim Q10</li><li>Tiroid: TSH, fT3, fT4</li><li>Glutatyon (okside ve indirgenmiş)</li><li>hs-CRP, interlökin-6, nitrotirozin</li><li>Nörostres profili (tükürük ve idrar)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../sub-health-syndrome/#pakete"><span lang="en">Stress Reset</span></a></p></div><div class="profil pf" id="umi-fokus-darm" style="scroll-margin-top:110px"><span class="treppe-stufe">Odak profili</span><h3>UMI <span lang="en">Focus Gut</span></h3><p class="small">Bağırsak florası, mukoza bariyeri, inflamasyon ve histamin yükünün tablosu.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Dizileme ile mikrobiyom analizi</li><li>Endotoksin indeksi</li><li>Kalprotektin</li><li>Alfa-1-antitripsin</li><li>Dışkıda histamin</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../gut-health/#pakete"><span lang="en">Gut Balance</span></a></p></div><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">Odak profili</span><h3>UMI <span lang="en">Focus Environment</span></h3><p class="small">Çevresel madde yükü, sorunuza göre hedefli olarak.</p><details class="labor"><summary>Değerler ayrıntılı</summary><ul class="checklist"><li>Tam kanda veya idrarda ağır metaller</li><li>Küf</li><li>Mikroplastik</li><li>Kapsam soruya göre</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">İçeriği: <a href="../environmental-medicine/#pakete"><span lang="en">Environmental Compass</span></a></p></div></div>
+<p class="small muted" style="margin-top:16px">Laboratuvar maliyetlerini her zaman hekim hizmetlerinden ayrı gösteririz. Tüm fiyatlar GOÄ’ye göre yaklaşık fiyatlardır.</p>
+</div></section>
+<section class="tight"><div class="wrap"><h2 style="margin:0">Tüm laboratuvar modülleri</h2><p class="muted" style="max-width:760px;margin-bottom:0">Profillerin yanı sıra tek tek modülleri hedefli olarak kullanırız. Kan, idrar, tükürük ve dışkıdan yaklaşık 500 laboratuvar değeri elimizdedir.</p></div></section>
+<section class="" id="basisdiagnostik"><div class="wrap"><h2>Temel teşhis</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Bağışıklık durumu</h3><p class="small">İmmünoglobulinler IgG, IgA, IgM, IL-6, isteğe bağlı lenfosit profili, Th1/Th2 dengesi ve NK hücreleri</p></div><div class="card"><h3>İnflamasyon durumu</h3><p class="small">hsCRP, IL-6, isteğe bağlı TNF-α, lipid peroksidasyonu ve nitrotirozin</p></div><div class="card"><h3>Yük taraması</h3><p class="small">oksidatif stres, glutatyon, Q10, isteğe bağlı ağır metaller ve mitokondri fonksiyonu</p></div><div class="card"><h3>Organ taraması</h3><p class="small">Karaciğer, böbrek, tiroid</p></div><div class="card"><h3>Karanlık alan mikroskopisi<sup>*</sup></h3><p class="small">Taze bir kan damlasının mikroskop altında incelenmesi. 2027 başından itibaren mevcut.</p></div></div></div></section><section class="bg-white" id="erweitertediagnostik"><div class="wrap"><h2>Genişletilmiş teşhis</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Mikrobiyom analizi</h3><p class="small">Bağırsak florası, bakteri dengesi, inflamasyon ve bariyer fonksiyonu</p></div><div class="card"><h3>Gıda intoleransları</h3><p class="small">şikâyetlerinize göre hedefli testler</p></div><div class="card"><h3>Vitaminler</h3><p class="small">örn. D vitamini, B kompleksi, folat, B12</p></div><div class="card"><h3>Mineraller ve eser elementler</h3><p class="small">örn. magnezyum, çinko, selenyum</p></div><div class="card"><h3>Amino asit profili</h3><p class="small"></p></div><div class="card"><h3>Hücre enerjisi</h3><p class="small">oksidatif stres ve mitokondriler, örn. glutatyon, Q10, laktat/piruvat</p></div><div class="card"><h3>Omega-3 indeksi</h3><p class="small">Kandaki yağ asitlerinin oranı (AA/EPA)</p></div><div class="card"><h3>Hormon durumu</h3><p class="small">Sorunuza göre hormon eksenleri</p></div><div class="card"><h3>Nörostres profili</h3><p class="small">Stres hormonları ve haberci maddeler</p></div><div class="card"><h3>Nöro ve otoimmün profiller</h3><p class="small">özel antikor ve haberci madde profilleri, örn. enfeksiyon sonrası kalıcı tükenmişlikte</p></div><div class="card"><h3>VNS analizi</h3><p class="small">Otonom sinir sisteminin ölçümü</p></div><div class="card"><h3>Genişletilmiş laboratuvar</h3><p class="small">Kan pıhtılaşması, hormon eksenleri, histamin ve mast hücreleri</p></div></div></div></section><section class="" id="umwelt"><div class="wrap"><h2>Çevre hekimliği</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Ağır metaller</h3><p class="small">örn. alüminyum, kurşun, kadmiyum, cıva, arsenik, kanda, idrarda veya eluatta</p></div><div class="card"><h3>Çevresel yükler</h3><p class="small">örn. pestisitler ve seçilmiş PFAS, kanda, idrarda veya eluatta</p></div><div class="card"><h3>Eluat analizi</h3><p class="small"><span lang="en">INUSpheresis</span>® sonrasında filtrelenen kalıntıların analizi, isteğe bağlı, kapsama göre yakl. 81 € ila 925 €</p></div><div class="card"><h3>Çevre hekimliği</h3><p class="small">Anamnez, ölçüm ve yorum: <a href="../environmental-medicine/">odak alanına</a></p></div></div></div></section><section class="bg-white" id="untersuchungen"><div class="wrap"><h2>Muayenehanede yapılan muayeneler</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>Fizik muayene</h3><p class="small">ayrıntılı anamnez ile</p></div><div class="card"><h3>İstirahat EKG’si</h3><p class="small"></p></div><div class="card"><h3>Ultrason</h3><p class="small">Üst karın (karaciğer, safra kesesi, pankreas, böbrekler)</p></div><div class="card"><h3>Tansiyon ve dolaşım</h3><p class="small">Tansiyon analizi, nabız, oksijen satürasyonu</p></div><div class="card"><h3>Kalp-akciğer fonksiyonu</h3><p class="small">Akciğer fonksiyonu ve nabız oksimetrisi</p></div><div class="card"><h3>İdrar ve dışkı</h3><p class="small">soruya göre</p></div></div></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Sorular ve cevaplar</h2><details><summary>Tek tek laboratuvar değerleri isteyebilir miyim?</summary><div>Yaklaşık 500 laboratuvar değeri elimizdedir. UMI laboratuvar profillerimiz kanıtlanmış kombinasyonlardır, ancak danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz. Tıpta teşhisi görüşmeden sonra oluştururuz, böylece yalnızca işe yarayan yapılır.</div></details><details><summary>Laboratuvar ne kadar tutar?</summary><div>Laboratuvar maliyetleri seçilen değerlere bağlıdır ve GOÄ’ye göre hesaplanır. Bunları her zaman hekim hizmetlerinden ayrı belirtiriz. Tüm fiyatlar yaklaşık fiyatlardır, çünkü kesin tutar fiilî kapsama göre belirlenir.</div></details><details><summary>Laboratuvarı kim faturalandırır?</summary><div>Bu iki şekilde mümkündür: Ya uzman laboratuvar doğrudan sizi faturalandırır ya da laboratuvar maliyetlerini UMI üzerinden alırsınız. Sizin durumunuzda hangi yolun geçerli olduğunu önceden söyleriz. Laboratuvar maliyetlerini her zaman hekim hizmetlerimizden ayrı gösteririz.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Tıp</em><i></i><em class="l" lang="en"><span lang="en">Longevity</span></em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Çevre Hekimliği Enstitüsü<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Almanya</p>
+<p class="small">Telefon <a href="tel:+4971140795002">+49 711 40795002</a><br>E-posta <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Tıp</h4><ul>
+<li><a href="../inuspherese/"><span lang="en">INUSpheresis</span>®</a></li><li><a href="../help-apheresis/">H.E.L.P. Aferezi</a></li>
+<li><a href="../internal-medicine/">İç hastalıkları ve check-up</a></li></ul></div>
+<div><h4>UMI <span lang="en">Longevity</span></h4><ul>
+<li><a href="../longevity/">Genel bakış</a></li><li><a href="../longevity/check/"><span lang="en">Longevity</span> Compass</a></li></ul></div>
+<div><h4>Muayenehane</h4><ul>
+<li><a href="../contact/">Randevu ve iletişim</a></li><li><a href="../your-visit/">Ziyaretiniz</a></li>
+<li><a href="../vouchers/">Hediye çekleri</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google yorumları</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Çalışma saatleri: Pazartesi–Cuma, 08:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Künye</a> · <a href="../privacy/">Gizlilik</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Çerez ayarları</button></span> · <a href="../voucher-terms/">Hediye çeki koşulları</a> · <a href="../withdrawal/" class="widerruf-link">Sözleşmeden cayma</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Ara</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Randevu al</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

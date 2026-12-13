@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAD+ infusion in Stuttgart · UMI Longevity</title>
+<meta name="description" content="NAD+ infusion (250 mg) and NAD+ course in Stuttgart, with a medical consultation and under supervision. Procedure, duration and estimated cost approx. €349.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/en/longevity/nad-infusion/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/nad-infusion/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/nad-infusion/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/nad-infusion/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/nad-infusion/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/nad-infusion/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/nad-infusion/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/nad-infusion/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/longevity/nad-infusion/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/nad-infusion/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="NAD+ infusion in Stuttgart · UMI Longevity">
+<meta property="og:description" content="NAD+ infusion (250 mg) and NAD+ course in Stuttgart, with a medical consultation and under supervision. Procedure, duration and estimated cost approx. €349.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does an NAD+ infusion take?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 hours for 250 mg. Giving it too fast is unpleasant, so we take our time."}}, {"@type": "Question", "name": "What is included in the price?", "acceptedAnswer": {"@type": "Answer", "text": "The medical consultation (detailed the first time), the infusion itself and the monitoring. If you receive NAD+ again within 4 weeks, the consultation is not charged again. The infusion then costs approx. €30 less. This is not a discount; one service is simply dropped."}}, {"@type": "Question", "name": "Is NAD+ safe?", "acceptedAnswer": {"@type": "Answer", "text": "Infusions are a medical procedure. A feeling of pressure, nausea or circulatory reactions are common if NAD+ runs too fast. That is why we only give NAD+ after a medical consultation, slowly and under supervision."}}, {"@type": "Question", "name": "How many infusions do I need?", "acceptedAnswer": {"@type": "Answer", "text": "We discuss this before the first infusion. Many start with a single infusion. A course costs the sum of the individual infusions."}}]}</script>
+</head>
+<body class="lon" data-seite="en/longevity/nad-infusion">
+<a class="skip" href="#inhalt">Skip to content</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies and statistics</h2>
+<p class="einw-text" id="einw-text">We would like to understand how our website is used and which ads bring patients to us. For this, and only with your consent, we use Google Analytics and Google Ads. You can change your choice at any time under “Cookie settings” at the bottom of the page. More in our <a href="../../privacy/#cookies">privacy policy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accept all</button>
+<button type="button" class="btn small" data-einw="notwendig">Necessary only</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Settings</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessary:</b> only stores your choice on this device. Always active.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistics</b> (Google Analytics)<small>Shows us which pages are visited and where people find it hard to find their way.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, ad measurement, no personalised advertising)<small>Shows us whether visits via our Google ads lead to calls, appointment bookings or voucher purchases.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Save selection</button>
+</div>
+</div>
+<div class="preview-bar">Preview of the new website · not public</div><nav class="sprachleiste" aria-label="Language"><div class="wrap"><a href="../../../longevity/nad-infusion/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><b aria-current="true" lang="en"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></b><a href="../../../fr/longevity/nad-infusion/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/nad-infusion/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/nad-infusion/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/nad-infusion/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/longevity/nad-infusion/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/longevity/nad-infusion/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, home page"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Main menu"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">H.E.L.P. Apheresis</a><a href="../">Longevity</a><a href="../../internal-medicine/">Check-ups</a><a href="../../vouchers/" class="hl">Vouchers</a><a href="../../your-visit/" class="mob-only">Your visit</a><a href="../../contact/" class="mob-only">Appointments and contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../../">Home</a> › <a href="../">UMI Longevity</a> › NAD+</nav><span class="eyebrow">Infusion · UMI Longevity</span>
+<h1>NAD+ infusion and NAD+ course in Stuttgart</h1>
+<p class="lead">NAD+ is a coenzyme involved in energy metabolism in every cell. At UMI you receive 250 mg of NAD+ as an infusion, slowly over about 3 hours. Before the first infusion, the doctor holds a detailed information consultation with you. Individually or as a course of 5 or 10 infusions.</p><p class="price-line"><b>Price: approx. €349 per infusion, including a medical consultation<sup><a href="../infusions/#sterne" title="Notes on the price" style="text-decoration:none">*</a></sup></b> · according to GOÄ, cost estimate on request</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Book appointment</a><a class="btn ghost" href="tel:+4971140795002">Call: +49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/wohlfuehlen.jpg" alt="Woman relaxing with a cup of tea" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">This is an English translation of our German website. Our practice team is happy to correspond with you in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>What is included</h2><ul class="checklist"><li>Detailed information consultation before the first infusion, checking whether NAD+ suits you, a short consultation before each further one</li><li>NAD+ 250 mg in a calm atmosphere, slowly over about 3 hours</li><li>Monitoring by our team</li><li>Course: 5 or 10 infusions, price = sum of the individual infusions</li></ul></div>
+<div><h2>How it works</h2><ol class="steps"><li><b>Health form and consultation</b> Arrive 10 minutes early, fill in the form, then talk to the doctor.</li><li><b>First infusion</b> slowly, so that you tolerate it well.</li><li><b>Further appointments</b> for a course, usually once or twice a week.</li><li><b>Check-in</b> How did it go, what comes next?</li></ol></div></div></div></section><section><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Right for you if …</h3><ul class="checklist"><li>you are healthy and want to support your regeneration</li><li>you are looking for a medically supervised infusion, not a drip bar</li></ul></div>
+<div class="box"><h3>Less suitable if …</h3><ul class="checklist"><li>you are pregnant or breastfeeding</li><li>you are subject to anti-doping rules (infusions over 100 ml are prohibited there)</li><li>you expect a quick effect</li></ul></div>
+<div class="box"><h3>Costs</h3><p>Medical services are charged according to the German medical fee schedule (GOÄ), even if you pay yourself. The price shown is therefore an expected amount. Just ask us, and we will tell you openly in advance what to expect. On request you will receive a written cost estimate. Private health insurers usually do not reimburse preventive services.</p><p style="margin:0"><a href="../../costs/">More on costs and reimbursement</a></p></div></div></div></section><section><div class="wrap"><h2>Who will look after you</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Medical Director, physician for internal medicine" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Medical Director, physician for internal medicine</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, naturopath (Heilpraktikerin), relaxation therapist" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Naturopath (Heilpraktikerin), relaxation therapist</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Meet the whole team</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Questions and answers</h2><details><summary>How long does an NAD+ infusion take?</summary><div>About 3 hours for 250 mg. Giving it too fast is unpleasant, so we take our time.</div></details><details><summary>What is included in the price?</summary><div>The medical consultation (detailed the first time), the infusion itself and the monitoring. If you receive NAD+ again within 4 weeks, the consultation is not charged again. The infusion then costs approx. €30 less. This is not a discount; one service is simply dropped.</div></details><details><summary>Is NAD+ safe?</summary><div>Infusions are a medical procedure. A feeling of pressure, nausea or circulatory reactions are common if NAD+ runs too fast. That is why we only give NAD+ after a medical consultation, slowly and under supervision.</div></details><details><summary>How many infusions do I need?</summary><div>We discuss this before the first infusion. Many start with a single infusion. A course costs the sum of the individual infusions.</div></details></div></section><section class="bg-soft"><div class="wrap"><div class="split wide"><div>
+<span class="eyebrow">And then</span><h2>Want to know more?</h2></div>
+<div class="btns" style="align-self:center"><a href="../infusions/" class="btn">To the Infusion Menu</a><a class="btn ghost" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div></div></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Would you like to give someone time for their health? Our gift vouchers start at €50 and can be redeemed for all services.</p><a href="../../vouchers/" class="btn ghost small">To the vouchers</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institute for Environmental Medicine<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germany</p>
+<p class="small">Phone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">H.E.L.P. Apheresis</a></li>
+<li><a href="../../internal-medicine/">Internal medicine and check-ups</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">Overview</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>Practice</h4><ul>
+<li><a href="../../contact/">Appointments and contact</a></li><li><a href="../../your-visit/">Your visit</a></li>
+<li><a href="../../vouchers/">Vouchers</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Opening hours: Monday to Friday, 8:30 am to 4:30 pm</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Legal notice</a> · <a href="../../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie settings</button></span> · <a href="../../voucher-terms/">Voucher terms</a> · <a href="../../withdrawal/" class="widerruf-link">Cancel a contract</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Call</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

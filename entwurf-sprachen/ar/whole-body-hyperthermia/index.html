@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فرط الحرارة لكامل الجسم في شتوتغارت · UMI</title>
+<meta name="description" content="فرط الحرارة في شتوتغارت-فايهنغن: فرط حرارة معتدل لكامل الجسم حتى 40,5 °م مع wIRA، تحت إشراف طبي. المسار وموانع الاستعمال وتكلفة الجلسة.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ganzkoerperhyperthermie/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ganzkoerperhyperthermie/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="فرط الحرارة لكامل الجسم في شتوتغارت · UMI">
+<meta property="og:description" content="فرط الحرارة في شتوتغارت-فايهنغن: فرط حرارة معتدل لكامل الجسم حتى 40,5 °م مع wIRA، تحت إشراف طبي. المسار وموانع الاستعمال وتكلفة الجلسة.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "كيف يكون الشعور بفرط الحرارة لكامل الجسم؟", "acceptedAnswer": {"@type": "Answer", "text": "مثل حمى اصطناعية: يصبح الجو دافئًا وتتعرّقون. يجد كثيرون مرحلة الراحة بعدها مريحة ومسترخية."}}, {"@type": "Question", "name": "كم تستغرق الجلسة؟", "acceptedAnswer": {"@type": "Answer", "text": "إجمالًا حوالي 1,5 إلى 3 ساعات مع التسخين ومرحلة الثبات والراحة، حسب الحرارة المستهدفة والمسار."}}, {"@type": "Question", "name": "ما الذي يجب مراعاته مسبقًا؟", "acceptedAnswer": {"@type": "Answer", "text": "شرب كمية كافية، تناول طعام خفيف، ترك الحُلي المعدنية في المنزل. إحضار ملابس مريحة للتبديل."}}, {"@type": "Question", "name": "كيف تتم المراقبة؟", "acceptedAnswer": {"@type": "Answer", "text": "تُقاس الحرارة والنبض وتشبّع الأكسجين طوال العلاج."}}, {"@type": "Question", "name": "كم جلسة مفيدة؟", "acceptedAnswer": {"@type": "Answer", "text": "يعتمد ذلك على السبب. تحجزون بشكل منفرد، وغالبًا تكون عدة جلسات بفاصل بضعة أيام إلى أسابيع. المهم مدى تحمّلكم للحرارة."}}, {"@type": "Question", "name": "هل يمكنني القيادة بعد ذلك؟", "acceptedAnswer": {"@type": "Answer", "text": "نوصي بأن يصطحبكم أحد أو باستخدام المواصلات العامة."}}, {"@type": "Question", "name": "كم يكلّف فرط الحرارة لكامل الجسم؟", "acceptedAnswer": {"@type": "Answer", "text": "تكلّف الجلسة حوالي 350 €، بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية. نناقش معًا عدد الجلسات المفيد."}}]}</script>
+</head>
+<body class="med" data-seite="ar/whole-body-hyperthermia">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../ganzkoerperhyperthermie/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/whole-body-hyperthermia/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/whole-body-hyperthermia/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/whole-body-hyperthermia/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/whole-body-hyperthermia/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/whole-body-hyperthermia/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../zh/whole-body-hyperthermia/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpheresis®‎</a><a href="../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="../vouchers/" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › <a href="../medicine/">UMI الطب</a> › فرط الحرارة لكامل الجسم</nav><span class="eyebrow">فرط الحرارة · UMI الطب</span>
+<h1>فرط الحرارة لكامل الجسم في شتوتغارت</h1>
+<p class="lead">في فرط الحرارة لكامل الجسم يُسخَّن الجسم بشكل مضبوط، على نحو مشابه للحمى. نعمل بجهاز IRATHERM 1000M من von Ardenne وأشعة تحت حمراء A مرشّحة بالماء (wIRA)، بشكل معتدل حتى حوالي 40,5 °م وتحت إشراف طبي. تُقاس الحرارة طوال الوقت، ونعدّل إمداد الحرارة باستمرار. يعرف كثيرون هذا الأسلوب أيضًا باسم «سرير الحمى» أو «العلاج بالحمى».</p><p class="price-line"><b>لكل جلسة حوالي 350 €</b>، بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية · وفق GOÄ</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15415853&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=beratungsgespraech-ganzkoerperhyperthermie&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز استشارة أولى</a><a href="../medicine/regeneration-programmes/" class="btn ghost">إلى Regeneration Programmes</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/hyperthermie.jpg" alt="سرير فرط الحرارة لكامل الجسم" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>كيف تجري الجلسة؟</h2><ol class="steps"><li><b>الاستشارة التمهيدية والتوعية</b> فحص طبي، استبعاد موانع الاستعمال.</li><li><b>التحضير</b> في غرفة خاصة، نزع الحُلي المعدنية.</li><li><b>التسخين</b> ارتفاع بطيء في حرارة الجسم مع مراقبة الحرارة والنبض والأكسجين.</li><li><b>مرحلة الثبات</b> تُحافَظ على الحرارة المستهدفة لمدة محددة.</li><li><b>مرحلة الراحة</b> 15 إلى 30 دقيقة من الراحة، وعند الرغبة استحمام بماء فاتر.</li></ol></div>
+<div><h2>فرط الحرارة الخفيف والمعتدل</h2>
+<p>في الشكل الخفيف ترتفع حرارة الجسم إلى حوالي 38,5 °م، وفي المعتدل إلى 40,5 °م. تحدد الطبيبة الشكل المناسب لكم.</p>
+<p>بفعل الحرارة تتوسع الأوعية الدموية، ويستجيب الدوران والأيض على نحو مشابه للحمى.</p>
+<h3 style="margin-top:28px">متى لا نُجري فرط الحرارة</h3>
+<ul class="checklist"><li>عدوى حادة أو حمى أو التهاب حاد</li><li>قصور قلبي متقدم أو اضطرابات نظم قلبية مهمة</li><li>اضطرابات شديدة في الدورة الدموية الشريانية</li><li>قصور شديد في الأعضاء</li><li>ارتفاع ضغط دم غير مضبوط أو دورة دموية غير مستقرة</li><li>فرط نشاط الغدة الدرقية غير المضبوط</li><li>نقص شديد في السوائل</li><li>اضطراب تنظيم الحرارة أو إذا لم تستطيعوا التعبير عن الإحساس بالحرارة</li><li>الحمل</li><li>الصرع واضطرابات النوبات الأخرى</li></ul>
+<p class="small muted">بعد مرض سرطاني فقط بعد انتهاء العلاج الأولي وبالتنسيق مع الأطباء المعالجين.</p></div>
+</div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-hyperthermie.jpg" alt="سرير فرط الحرارة لكامل الجسم" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><div class="grid g2"><div class="box"><h3>التكاليف</h3><p>تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.</p><p style="margin:0"><a href="../costs/">المزيد عن التكاليف والتعويض</a></p></div>
+<a href="../longevity/regeneration-programmes/" class="card"><span class="tag">أيضًا في UMI Longevity</span><h3>فرط الحرارة لكامل الجسم للاستجمام</h3><p>للأصحاء الذين يخصصون وقتًا للتجدد عن وعي.</p><span class="more">إلى Longevity ←</span></a></div></div></section>
+<section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle، المديرة الطبية، طبيبة الطب الباطني" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>المديرة الطبية، طبيبة الطب الباطني</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic، رئيسة مركز INUSpheresis®، ممرضة أمراض الكلى" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>رئيسة مركز INUSpheresis®‎، ممرضة أمراض الكلى</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)</p></div></div></div>
+<p style="margin-top:20px"><a href="../about-us/">تعرّفوا على الفريق كاملًا</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>كيف يكون الشعور بفرط الحرارة لكامل الجسم؟</summary><div>مثل حمى اصطناعية: يصبح الجو دافئًا وتتعرّقون. يجد كثيرون مرحلة الراحة بعدها مريحة ومسترخية.</div></details><details><summary>كم تستغرق الجلسة؟</summary><div>إجمالًا حوالي 1,5 إلى 3 ساعات مع التسخين ومرحلة الثبات والراحة، حسب الحرارة المستهدفة والمسار.</div></details><details><summary>ما الذي يجب مراعاته مسبقًا؟</summary><div>شرب كمية كافية، تناول طعام خفيف، ترك الحُلي المعدنية في المنزل. إحضار ملابس مريحة للتبديل.</div></details><details><summary>كيف تتم المراقبة؟</summary><div>تُقاس الحرارة والنبض وتشبّع الأكسجين طوال العلاج.</div></details><details><summary>كم جلسة مفيدة؟</summary><div>يعتمد ذلك على السبب. تحجزون بشكل منفرد، وغالبًا تكون عدة جلسات بفاصل بضعة أيام إلى أسابيع. المهم مدى تحمّلكم للحرارة.</div></details><details><summary>هل يمكنني القيادة بعد ذلك؟</summary><div>نوصي بأن يصطحبكم أحد أو باستخدام المواصلات العامة.</div></details><details><summary>كم يكلّف فرط الحرارة لكامل الجسم؟</summary><div>تكلّف الجلسة حوالي 350 €، بالإضافة إلى حوالي 30 € لمرة واحدة للتوعية. نناقش معًا عدد الجلسات المفيد.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من 50 € وهي صالحة لجميع الخدمات.</p><a href="../vouchers/" class="btn ghost small">إلى قسائم الهدايا</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®‎</a></li><li><a href="../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../voucher-terms/">شروط القسائم</a> · <a href="../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

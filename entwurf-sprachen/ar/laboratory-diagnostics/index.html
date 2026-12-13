@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التشخيص المخبري الخاص في شتوتغارت · UMI الطب</title>
+<meta name="description" content="التشخيص المخبري في UMI Stuttgart بحوالي 500 قيمة: الحالة المناعية، الالتهاب، طاقة الخلايا، المغذيات الدقيقة، المعادن الثقيلة، تحليل VNS. تختارها الطبيبة بعد الاستشارة الأولى.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/laboratory-diagnostics/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/labordiagnostik/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/laboratory-diagnostics/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/laboratory-diagnostics/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/laboratory-diagnostics/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/laboratory-diagnostics/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/laboratory-diagnostics/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/laboratory-diagnostics/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/labordiagnostik/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="التشخيص المخبري الخاص في شتوتغارت · UMI الطب">
+<meta property="og:description" content="التشخيص المخبري في UMI Stuttgart بحوالي 500 قيمة: الحالة المناعية، الالتهاب، طاقة الخلايا، المغذيات الدقيقة، المعادن الثقيلة، تحليل VNS. تختارها الطبيبة بعد الاستشارة الأولى.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل يمكنني طلب قيم مخبرية منفردة؟", "acceptedAnswer": {"@type": "Answer", "text": "تتوفر لدينا حوالي 500 قيمة مخبرية. ملفات UMI المخبرية تركيبات مجرّبة، لكن يسعدنا في الاستشارة اختيار قيم أخرى أو إضافية أيضًا. في الطب نُعدّ التشخيص بعد الاستشارة، حتى لا يُجرى إلا ما يفيد."}}, {"@type": "Question", "name": "كم يكلّف المختبر؟", "acceptedAnswer": {"@type": "Answer", "text": "تعتمد تكاليف المختبر على القيم المختارة وتُحتسب وفق GOÄ. نذكرها دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية، لأن المبلغ الدقيق يتحدد حسب النطاق الفعلي."}}, {"@type": "Question", "name": "من يحاسب على المختبر؟", "acceptedAnswer": {"@type": "Answer", "text": "هذا ممكن بطريقتين: إما أن يحاسبكم المختبر المتخصص مباشرة، أو تحصلون على تكاليف المختبر عبر UMI. نخبركم مسبقًا بالطريقة المعتمدة في حالتكم. نذكر تكاليف المختبر دائمًا منفصلة عن خدماتنا الطبية."}}]}</script>
+</head>
+<body class="med" data-seite="ar/laboratory-diagnostics">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../labordiagnostik/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/laboratory-diagnostics/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/laboratory-diagnostics/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/laboratory-diagnostics/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/laboratory-diagnostics/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/laboratory-diagnostics/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../zh/laboratory-diagnostics/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpheresis®‎</a><a href="../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="../vouchers/" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › <a href="../medicine/">UMI الطب</a> › التشخيص</nav><span class="eyebrow">التشخيص · UMI الطب</span>
+<h1>التشخيص المخبري في شتوتغارت: النظر بدقة</h1>
+<p class="lead">من الدم والبول واللعاب والبراز، وصولًا إلى علم الوراثة. بعد الاستشارة الأولى تختار طبيبتنا الوحدات التي تفيد في حالتكم. وللتعارف يوجد <a href="../internal-medicine/#pakete">UMI Compass Start</a>، ومع المختبر كـUMI Compass Plus وVital.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17491181&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a><a href="../energy-check/" class="btn ghost">Energy Compass</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/labor-mikroskop.jpg" alt="مجهر في المختبر" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">البحث عن الأسباب بدلًا من رؤية الأعراض فقط.</h2><p style="margin:0">لا ينجح ذلك إلا بتشخيص دقيق، ونولي ذلك في UMI أهمية خاصة. لذلك نقيس غالبًا قيمًا أكثر من المعتاد، دائمًا بشكل موجّه ومع شرح. تتوفر لدينا لذلك حوالي 500 قيمة مخبرية.</p></div></div></section>
+<section class="bg-white" id="laborprofile"><div class="wrap"><span class="eyebrow">ملفات UMI المخبرية</span><h2>ملفاتنا المخبرية: تركيبات مجرّبة</h2>
+<p class="muted" style="max-width:760px">تُبنى الملفات بعضها على بعض. الأساس هو UMI Core Profile، ويُبنى عليه Vital Profile في الطب وCell Profile في UMI Longevity. ولأسئلة محددة توجد ملفات تركيز.</p>
+<div class="hint" style="margin-top:16px"><p><b>تتوفر حوالي 500 قيمة مخبرية.</b> ملفاتنا اقتراحات. في الاستشارة يسعدنا اختيار قيم أخرى أو إضافية إذا كان ذلك مفيدًا طبيًا أو رغبتم فيه.</p></div>
+<div class="profil-baum" style="margin-top:24px"><div class="profil p1" id="umi-kernprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">المستوى 1 · أساس للخطّين</span><h3>UMI Core Profile</h3><p class="treppe-labor" style="margin:0"><b>نحو 35 قيمة مخبرية</b></p><p class="small">نظرة عامة موثوقة على تكوين الدم والأعضاء والأيض والحديد وفيتامين D والالتهاب الصامت.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>تعداد دم كامل مع الصيغة التفريقية</li><li>قيم الكلى: الكرياتينين واليوريا والسيستاتين C وحمض اليوريك</li><li>قيم الكبد: GGT وAST (GOT) وALT (GPT) والبيليروبين وALP وCHE</li><li>الصوديوم والبوتاسيوم والكالسيوم والمغنيسيوم</li><li>فيتامين د (25-OH)</li><li>الكوليسترول وHDL وLDL والدهون الثلاثية</li><li>HbA1c (سكر الدم على المدى الطويل)</li><li>hs-CRP (الالتهاب الصامت)</li><li>الفيريتين (مخزون الحديد)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../internal-medicine/#pakete">UMI Compass Plus</a></p></div>
+<div class="profil-aeste"><div class="profil-ast"><span class="profil-linie">UMI الطب</span><div class="profil p2" id="umi-vitalprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">المستوى 2 · UMI الطب</span><h3>UMI Vital Profile</h3><p class="treppe-labor" style="margin:0"><b>نحو 50 قيمة مخبرية</b></p><p class="small">Core Profile بالإضافة إلى الإمداد بفيتامينات B ومؤشر أوميغا-3 والعناصر النزرة، وإشارات إلى خطر الأوعية والإجهاد التأكسدي.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>جميع قيم UMI Core Profile</li><li>البروتين الدهني (a)</li><li>فيتامينات B1 وB2 وB6 وB12 وحمض الفوليك</li><li>مؤشر أوميغا 3</li><li>السيلينيوم والزنك والنحاس والمنغنيز</li><li>المالونديالدهيد (MDA) وLDL المؤكسد</li><li>تشبّع الترانسفيرين</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../internal-medicine/#pakete">UMI Compass Vital</a>, <a href="../medicine/regeneration-programmes/#pakete">UMI Restart</a></p></div></div>
+<div class="profil-ast"><span class="profil-linie">UMI Longevity</span><div class="profil p2" id="umi-zellprofil" style="scroll-margin-top:110px"><span class="treppe-stufe">المستوى 2 · UMI Longevity</span><h3>UMI Cell Profile</h3><p class="treppe-labor" style="margin:0"><b>نحو 45 قيمة مخبرية</b></p><p class="small">Core Profile بالإضافة إلى المستوى الخلوي: طاقة الخلايا، حماية الخلايا، الالتهاب الصامت ومقاومة الإنسولين في بدايتها.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>جميع قيم UMI Core Profile</li><li>مؤشر HOMA (مقاومة الإنسولين)</li><li>وظيفة الميتوكوندريا</li><li>الإنزيم المساعد Q10</li><li>الغلوتاثيون (المؤكسد والمختزل)</li><li>الإنترلوكين 6</li><li>النيتروتيروزين</li><li>أكسدة الدهون الفوقية وLDL المؤكسد</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../longevity/check/">Longevity Compass</a></p></div><span class="profil-pfeil">↓ إضافةً إلى المعادن الثقيلة</span><div class="profil p3" id="umi-zellprofil-plus" style="scroll-margin-top:110px"><span class="treppe-stufe">المستوى 3 · UMI Longevity</span><h3>UMI Cell Profile Plus</h3><p class="treppe-labor" style="margin:0"><b>نحو 45 قيمة مخبرية +‎ المعادن الثقيلة</b></p><p class="small">يكمّل المستوى الخلوي بالعبء بالمعادن الثقيلة.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>جميع قيم UMI Cell Profile</li><li>المعادن الثقيلة</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../longevity/check/#pakete">Longevity Compass Plus وKickstart و365</a></p></div></div></div></div>
+<h3 style="margin-top:40px">ملفات التركيز</h3>
+<div class="grid g3" style="margin-top:16px"><div class="profil pf" id="umi-fokus-mikronährstoffe" style="scroll-margin-top:110px"><span class="treppe-stufe">ملف التركيز</span><h3>UMI Focus Micronutrients</h3><p class="small">الإمداد بالمعادن والفيتامينات ومؤشر أوميغا-3 والأحماض الأمينية كأساس للتكميل الموجّه.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>الصوديوم والبوتاسيوم والكالسيوم والمغنيسيوم</li><li>فيتامين D، B1، B2، B6، حمض الفوليك، B12</li><li>مؤشر أوميغا 3</li><li>ملف الأحماض الأمينية</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../longevity/supplement-analysis/">Nutrient Compass</a></p></div><div class="profil pf" id="umi-fokus-energie" style="scroll-margin-top:110px"><span class="treppe-stufe">ملف التركيز</span><h3>UMI Focus Energy</h3><p class="small">يبحث عن أسباب نقص الطاقة: المغذيات، طاقة الخلايا، الغدة الدرقية، هرمونات الإجهاد.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>المعادن، فيتامين D وفيتامينات B</li><li>مؤشر أوميغا 3</li><li>وظيفة الميتوكوندريا والإنزيم المساعد Q10</li><li>الغدة الدرقية: TSH، fT3، fT4</li><li>ملف الإجهاد العصبي (اللعاب والبول)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../energy-check/">Energy Compass</a></p></div><div class="profil pf" id="umi-fokus-stress" style="scroll-margin-top:110px"><span class="treppe-stufe">ملف التركيز</span><h3>UMI Focus Stress</h3><p class="small">يُظهر كيف ينعكس الإجهاد المزمن على طاقة الخلايا والالتهاب وهرمونات الإجهاد.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>وظيفة الميتوكوندريا والإنزيم المساعد Q10</li><li>الغدة الدرقية: TSH، fT3، fT4</li><li>الغلوتاثيون (المؤكسد والمختزل)</li><li>hs-CRP، الإنترلوكين-6، النيتروتيروزين</li><li>ملف الإجهاد العصبي (اللعاب والبول)</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../sub-health-syndrome/#pakete">Stress Reset</a></p></div><div class="profil pf" id="umi-fokus-darm" style="scroll-margin-top:110px"><span class="treppe-stufe">ملف التركيز</span><h3>UMI Focus Gut</h3><p class="small">صورة لفلورا الأمعاء وحاجز الغشاء المخاطي والالتهاب وعبء الهيستامين.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>تحليل الميكروبيوم بالتسلسل الجيني</li><li>مؤشر الذيفان الداخلي</li><li>الكالبروتكتين</li><li>ألفا-1-أنتيتربسين</li><li>الهيستامين في البراز</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../gut-health/#pakete">Gut Balance</a></p></div><div class="profil pf" id="umi-fokus-umwelt" style="scroll-margin-top:110px"><span class="treppe-stufe">ملف التركيز</span><h3>UMI Focus Environment</h3><p class="small">العبء بالمواد البيئية، بشكل موجّه حسب سؤالكم.</p><details class="labor"><summary>القيم بالتفصيل</summary><ul class="checklist"><li>المعادن الثقيلة في الدم الكامل أو البول</li><li>العفن</li><li>الجسيمات البلاستيكية الدقيقة</li><li>النطاق حسب السؤال</li></ul></details><p class="small" style="margin:auto 0 0;padding-top:10px">مشمول في: <a href="../environmental-medicine/#pakete">Environmental Compass</a></p></div></div>
+<p class="small muted" style="margin-top:16px">نذكر تكاليف المختبر دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية وفق GOÄ.</p>
+</div></section>
+<section class="tight"><div class="wrap"><h2 style="margin:0">جميع الوحدات المخبرية</h2><p class="muted" style="max-width:760px;margin-bottom:0">إلى جانب الملفات نستخدم وحدات منفردة بشكل موجّه. تتوفر لدينا حوالي 500 قيمة مخبرية من الدم والبول واللعاب والبراز.</p></div></section>
+<section class="" id="basisdiagnostik"><div class="wrap"><h2>التشخيص الأساسي</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>الحالة المناعية</h3><p class="small">الغلوبولينات المناعية IgG وIgA وIgM وIL-6، واختياريًا ملف الخلايا اللمفاوية وتوازن Th1/Th2 والخلايا القاتلة الطبيعية</p></div><div class="card"><h3>حالة الالتهاب</h3><p class="small">hsCRP وIL-6، واختياريًا TNF-α وبيروكسدة الدهون والنيتروتيروزين</p></div><div class="card"><h3>فحص الأعباء</h3><p class="small">الإجهاد التأكسدي، الغلوتاثيون، Q10، واختياريًا المعادن الثقيلة ووظيفة الميتوكوندريا</p></div><div class="card"><h3>فحص الأعضاء</h3><p class="small">الكبد، الكلى، الغدة الدرقية</p></div><div class="card"><h3>الفحص المجهري بالمجال المظلم<sup>*</sup></h3><p class="small">فحص قطرة دم طازجة تحت المجهر. متاح ابتداءً من مطلع 2027.</p></div></div></div></section><section class="bg-white" id="erweitertediagnostik"><div class="wrap"><h2>التشخيص الموسّع</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>تحليل الميكروبيوم</h3><p class="small">فلورا الأمعاء، توازن البكتيريا، الالتهاب ووظيفة الحاجز</p></div><div class="card"><h3>عدم تحمّل الأطعمة</h3><p class="small">اختبارات موجّهة وفق شكاواكم</p></div><div class="card"><h3>الفيتامينات</h3><p class="small">مثل فيتامين D، مركّب B، الفولات، B12</p></div><div class="card"><h3>المعادن والعناصر النزرة</h3><p class="small">مثل المغنيسيوم والزنك والسيلينيوم</p></div><div class="card"><h3>ملف الأحماض الأمينية</h3><p class="small"></p></div><div class="card"><h3>طاقة الخلايا</h3><p class="small">الإجهاد التأكسدي والميتوكوندريا، مثل الغلوتاثيون وQ10 واللاكتات/البيروفات</p></div><div class="card"><h3>مؤشر أوميغا 3</h3><p class="small">نسبة الأحماض الدهنية في الدم (AA/EPA)</p></div><div class="card"><h3>الحالة الهرمونية</h3><p class="small">المحاور الهرمونية، وفق سؤالكم</p></div><div class="card"><h3>ملف الإجهاد العصبي</h3><p class="small">هرمونات الإجهاد والنواقل</p></div><div class="card"><h3>الملفات العصبية والمناعية الذاتية</h3><p class="small">ملفات خاصة للأجسام المضادة والنواقل، مثلًا عند الإرهاق المستمر بعد العدوى</p></div><div class="card"><h3>تحليل VNS</h3><p class="small">قياس الجهاز العصبي اللاإرادي</p></div><div class="card"><h3>المختبر الموسّع</h3><p class="small">تخثر الدم، المحاور الهرمونية، الهيستامين والخلايا البدينة</p></div></div></div></section><section class="" id="umwelt"><div class="wrap"><h2>الطب البيئي</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>المعادن الثقيلة</h3><p class="small">مثل الألمنيوم والرصاص والكادميوم والزئبق والزرنيخ، في الدم أو البول أو الإيلوات</p></div><div class="card"><h3>الأعباء البيئية</h3><p class="small">مثل المبيدات ومركّبات PFAS مختارة، في الدم أو البول أو الإيلوات</p></div><div class="card"><h3>تحليل الإيلوات</h3><p class="small">تحليل البقايا المرشّحة بعد INUSpheresis®‎، اختياري، حوالي 81 € إلى 925 € حسب النطاق</p></div><div class="card"><h3>الطب البيئي</h3><p class="small">التاريخ المرضي والقياس والتفسير: <a href="../environmental-medicine/">إلى التخصص</a></p></div></div></div></section><section class="bg-white" id="untersuchungen"><div class="wrap"><h2>الفحوص في العيادة</h2><div class="grid g3" style="margin-top:20px"><div class="card"><h3>الفحص السريري</h3><p class="small">مع تاريخ مرضي مفصّل</p></div><div class="card"><h3>تخطيط القلب أثناء الراحة</h3><p class="small"></p></div><div class="card"><h3>الموجات فوق الصوتية</h3><p class="small">أعلى البطن (الكبد، المرارة، البنكرياس، الكلى)</p></div><div class="card"><h3>ضغط الدم والدورة الدموية</h3><p class="small">تحليل ضغط الدم، النبض، تشبّع الأكسجين</p></div><div class="card"><h3>وظيفة القلب والرئة</h3><p class="small">وظيفة الرئة وقياس التأكسج النبضي</p></div><div class="card"><h3>البول والبراز</h3><p class="small">حسب السؤال</p></div></div></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>هل يمكنني طلب قيم مخبرية منفردة؟</summary><div>تتوفر لدينا حوالي 500 قيمة مخبرية. ملفات UMI المخبرية تركيبات مجرّبة، لكن يسعدنا في الاستشارة اختيار قيم أخرى أو إضافية أيضًا. في الطب نُعدّ التشخيص بعد الاستشارة، حتى لا يُجرى إلا ما يفيد.</div></details><details><summary>كم يكلّف المختبر؟</summary><div>تعتمد تكاليف المختبر على القيم المختارة وتُحتسب وفق GOÄ. نذكرها دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية، لأن المبلغ الدقيق يتحدد حسب النطاق الفعلي.</div></details><details><summary>من يحاسب على المختبر؟</summary><div>هذا ممكن بطريقتين: إما أن يحاسبكم المختبر المتخصص مباشرة، أو تحصلون على تكاليف المختبر عبر UMI. نخبركم مسبقًا بالطريقة المعتمدة في حالتكم. نذكر تكاليف المختبر دائمًا منفصلة عن خدماتنا الطبية.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®‎</a></li><li><a href="../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../voucher-terms/">شروط القسائم</a> · <a href="../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

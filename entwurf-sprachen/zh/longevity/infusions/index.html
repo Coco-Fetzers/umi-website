@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斯图加特输液：Infusion Menu · UMI</title>
+<meta name="description" content="UMI Stuttgart 的 Infusion Menu：从 Winter 到 NAD+ 共 17 种输液，含简短医生咨询，无需事先填表。约 55 欧元起。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/longevity/infusions/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/infusionen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/infusions/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/infusions/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/infusions/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/infusions/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/infusions/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/infusions/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/longevity/infusions/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/infusionen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="斯图加特输液：Infusion Menu · UMI">
+<meta property="og:description" content="UMI Stuttgart 的 Infusion Menu：从 Winter 到 NAD+ 共 17 种输液，含简短医生咨询，无需事先填表。约 55 欧元起。">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "每次输液前都有医生咨询吗？", "acceptedAnswer": {"@type": "Answer", "text": "是的。我们是医生诊所，因此每次输液前都有简短的医生咨询，不能省略。费用已含在价格中。"}}, {"@type": "Question", "name": "哪些输液的咨询更详细？", "acceptedAnswer": {"@type": "Answer", "text": "NAD+。首次输液前，我们的医生会进行详细的知情告知咨询，因此首次预约会安排更多时间。这也已含在价格中。"}}, {"@type": "Question", "name": "需要事先填表吗？", "acceptedAnswer": {"@type": "Answer", "text": "不需要。只需提前 10 分钟到达，在我们这里填写简短的健康问卷。"}}, {"@type": "Question", "name": "“Plus”是什么意思？", "acceptedAnswer": {"@type": "Answer", "text": "Plus 和 Premium 版本采用含更高级制剂的扩展配方。"}}, {"@type": "Question", "name": "为什么 4 周内同一种输液更便宜？", "acceptedAnswer": {"@type": "Answer", "text": "因为按 GOÄ，医生咨询在 4 周内只能计费一次。这不是折扣，只是少了一项服务。"}}, {"@type": "Question", "name": "疗程需要多少费用？", "acceptedAnswer": {"@type": "Answer", "text": "疗程费用为各次输液之和。我们不提供折扣。"}}]}</script>
+</head>
+<body class="lon" data-seite="zh/longevity/infusions">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../../longevity/infusionen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/infusions/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/infusions/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/infusions/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/infusions/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/infusions/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/longevity/infusions/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">H.E.L.P. 血液分离</a><a href="../">长寿健康</a><a href="../../internal-medicine/">健康检查</a><a href="../../vouchers/" class="hl">礼券</a><a href="../../your-visit/" class="mob-only">您的来访</a><a href="../../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../../">首页</a> › <a href="../">UMI Longevity</a> › Infusion Menu</nav><span class="eyebrow">补充能量 · UMI Longevity</span>
+<h1>斯图加特的 Infusion Menu</h1>
+<p class="lead">17 种成分清晰的输液。每次输液前，您都会与我们的医生简短交谈，费用已含在价格中。无需事先填表。</p><p class="price-line"><b>输液约 €55 起<sup><a href="#sterne" style="text-decoration:none">*</a></sup></b> · 含医生咨询 · 按 GOÄ</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约输液</a><a href="#menue" class="btn ghost">查看菜单</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/infusion.jpg" alt="穿浴袍的女性在输液时放松" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+<section class="bg-white" id="menue"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">菜单</span><h2>全部输液</h2><div class="table-wrap"><table class="price-table"><tr><th>输液</th><th>成分</th><th>价格<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr><tr><td><b>Winter</b></td><td style="font-weight:400;white-space:normal">维生素 C 7.5 克、锌、赖氨酸</td><td style="white-space:nowrap">约 €79</td></tr><tr><td><b>Winter Plus</b></td><td style="font-weight:400;white-space:normal">Eumetabol Immun：含维生素、微量元素和氨基酸的成品制剂</td><td style="white-space:nowrap">约 €169</td></tr><tr><td><b>Myers 输液</b></td><td style="font-weight:400;white-space:normal">维生素 C、B 族维生素、叶酸</td><td style="white-space:nowrap">约 €139</td></tr><tr><td><b>Recharge</b></td><td style="font-weight:400;white-space:normal">微量营养素配方成品制剂</td><td style="white-space:nowrap">约 €79</td></tr><tr><td><b>Recharge Plus</b></td><td style="font-weight:400;white-space:normal">按诊所方案的扩展微量营养素配方</td><td style="white-space:nowrap">约 €139</td></tr><tr><td><b>Recharge Premium</b></td><td style="font-weight:400;white-space:normal">Eumetabol Fatigue：含微量营养素的成品制剂</td><td style="white-space:nowrap">约 €169</td></tr><tr><td><b>Sport</b></td><td style="font-weight:400;white-space:normal">四种氨基酸</td><td style="white-space:nowrap">约 €55</td></tr><tr><td><b>Sport Plus</b></td><td style="font-weight:400;white-space:normal">左旋肉碱、谷胱甘肽、矿物质、维生素 C、B 族维生素等</td><td style="white-space:nowrap">约 €135</td></tr><tr><td><b>Night Out</b></td><td style="font-weight:400;white-space:normal">电解质、葡萄糖、镁 · 最好在晚间活动前</td><td style="white-space:nowrap">约 €60</td></tr><tr><td><b>Longevity</b></td><td style="font-weight:400;white-space:normal">Eumetabol Detox：含微量营养素的成品制剂</td><td style="white-space:nowrap">约 €139</td></tr><tr><td><b>Longevity Plus</b></td><td style="font-weight:400;white-space:normal">含亚精胺</td><td style="white-space:nowrap">约 €179</td></tr><tr><td><b>Longevity Premium</b></td><td style="font-weight:400;white-space:normal">含橄榄多酚（Oliphenolia）</td><td style="white-space:nowrap">约 €219</td></tr><tr><td><b>Glow</b></td><td style="font-weight:400;white-space:normal">皮肤和头发配方</td><td style="white-space:nowrap">约 €55</td></tr><tr><td><b>Glow Plus</b></td><td style="font-weight:400;white-space:normal">含亚精胺的皮肤和头发配方</td><td style="white-space:nowrap">约 €185</td></tr><tr><td><b>Mito</b></td><td style="font-weight:400;white-space:normal">线粒体配方</td><td style="white-space:nowrap">约 €109</td></tr><tr><td><b>Mito Plus</b></td><td style="font-weight:400;white-space:normal">含亚精胺的线粒体配方</td><td style="white-space:nowrap">约 €239</td></tr><tr><td><b><a href="../nad-infusion/">NAD+</a></b><sup><a href="#sterne" style="text-decoration:none">**</a></sup></td><td style="font-weight:400;white-space:normal">NAD+ 250 毫克，缓慢输注约 3 小时</td><td style="white-space:nowrap">约 €349</td></tr></table></div><div class="btns" style="margin-top:20px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约输液</a></div></div>
+<div class="box"><h3>流程</h3><ol class="steps"><li><b>预约</b> 在线或电话预约，无需填表。</li><li><b>提前 10 分钟到达</b> 并填写简短的健康问卷。</li><li><b>简短的医生咨询</b> 每次输液前：您感觉如何，今天适合输液吗？NAD+ 首次输液前，医生会进行详细的知情告知咨询。**</li><li><b>输液</b> 安静地、在监护下进行。</li></ol></div>
+</div></div></section>
+
+<section class="tight" id="sterne"><div class="wrap"><div class="note"><p style="margin:0 0 8px"><b>*</b> 每项价格均包含输液前的简短医生咨询。如您在 4 周内再次接受同一种输液，咨询不再计费，输液约便宜 €10，NAD+ 约便宜 €30。按 GOÄ 在治疗后计费。</p><p style="margin:0"><b>**</b> 首次输液前，我们的医生会进行详细的知情告知咨询。已含在价格中。</p></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g2">
+<div class="box"><h3>为什么由医生主导？</h3><p>德国联邦药品研究所于 2026 年警告了输液吧中不受控制的输液。在我们这里，每次输液都只在医生咨询、排除禁忌症后并在监护下进行。我们不承诺任何效果。</p></div>
+<div class="box"><h3>费用</h3><p>即使您自费，医疗服务也按照德国医生收费标准（GOÄ）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险通常不报销预防性服务。</p><p>每项价格均包含输液前的简短医生咨询。疗程费用为各次输液之和。</p><p style="margin:0"><a href="../../costs/">更多费用与报销信息（德语）</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>为您服务的团队</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科医生" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科医生</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler，Heilpraktikerin，放松治疗师" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Heilpraktikerin，放松治疗师</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">认识整个团队</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>每次输液前都有医生咨询吗？</summary><div>是的。我们是医生诊所，因此每次输液前都有简短的医生咨询，不能省略。费用已含在价格中。</div></details><details><summary>哪些输液的咨询更详细？</summary><div>NAD+。首次输液前，我们的医生会进行详细的知情告知咨询，因此首次预约会安排更多时间。这也已含在价格中。</div></details><details><summary>需要事先填表吗？</summary><div>不需要。只需提前 10 分钟到达，在我们这里填写简短的健康问卷。</div></details><details><summary>“Plus”是什么意思？</summary><div>Plus 和 Premium 版本采用含更高级制剂的扩展配方。</div></details><details><summary>为什么 4 周内同一种输液更便宜？</summary><div>因为按 GOÄ，医生咨询在 4 周内只能计费一次。这不是折扣，只是少了一项服务。</div></details><details><summary>疗程需要多少费用？</summary><div>疗程费用为各次输液之和。我们不提供折扣。</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>想送给别人一份关注健康的时间吗？我们的礼券 €50 起，适用于所有服务。</p><a href="../../vouchers/" class="btn ghost small">前往礼券</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">概览</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../../contact/">预约与联系</a></li><li><a href="../../your-visit/">您的来访</a></li>
+<li><a href="../../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">法律声明</a> · <a href="../../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../../voucher-terms/">礼券条款</a> · <a href="../../withdrawal/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

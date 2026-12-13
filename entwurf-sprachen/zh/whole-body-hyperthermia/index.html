@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斯图加特全身热疗 · UMI</title>
+<meta name="description" content="斯图加特-法伊欣根的热疗：采用 wIRA 的中度全身热疗，最高 40.5 °C，由医生监护。流程、禁忌症和每次费用。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ganzkoerperhyperthermie/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/whole-body-hyperthermia/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ganzkoerperhyperthermie/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="斯图加特全身热疗 · UMI">
+<meta property="og:description" content="斯图加特-法伊欣根的热疗：采用 wIRA 的中度全身热疗，最高 40.5 °C，由医生监护。流程、禁忌症和每次费用。">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "全身热疗是什么感觉？", "acceptedAnswer": {"@type": "Answer", "text": "像人工发烧：身体变热，会出汗。许多人觉得之后的休息阶段非常放松舒适。"}}, {"@type": "Question", "name": "一次治疗需要多长时间？", "acceptedAnswer": {"@type": "Answer", "text": "包括加温、保持和休息阶段，总共约 1.5 至 3 小时，视目标温度和流程而定。"}}, {"@type": "Question", "name": "治疗前需要注意什么？", "acceptedAnswer": {"@type": "Answer", "text": "充分饮水，清淡饮食，金属饰品留在家中。带上舒适的替换衣物。"}}, {"@type": "Question", "name": "如何监护？", "acceptedAnswer": {"@type": "Answer", "text": "整个治疗过程中测量体温、脉搏和血氧饱和度。"}}, {"@type": "Question", "name": "多少次比较合适？", "acceptedAnswer": {"@type": "Answer", "text": "这取决于原因。您按次预约，通常是间隔数天到数周的多次治疗。关键在于您对热的耐受程度。"}}, {"@type": "Question", "name": "治疗后可以开车吗？", "acceptedAnswer": {"@type": "Answer", "text": "我们建议请人接送或乘坐公共交通。"}}, {"@type": "Question", "name": "全身热疗需要多少费用？", "acceptedAnswer": {"@type": "Answer", "text": "每次约 €350，另加一次性知情告知约 €30。需要多少次，我们共同商定。"}}]}</script>
+</head>
+<body class="med" data-seite="zh/whole-body-hyperthermia">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../ganzkoerperhyperthermie/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/whole-body-hyperthermia/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/whole-body-hyperthermia/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/whole-body-hyperthermia/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/whole-body-hyperthermia/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/whole-body-hyperthermia/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/whole-body-hyperthermia/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">H.E.L.P. 血液分离</a><a href="../longevity/">长寿健康</a><a href="../internal-medicine/">健康检查</a><a href="../vouchers/" class="hl">礼券</a><a href="../your-visit/" class="mob-only">您的来访</a><a href="../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../">首页</a> › <a href="../medicine/">UMI 医学</a> › 全身热疗</nav><span class="eyebrow">热疗 · UMI 医学</span>
+<h1>斯图加特的全身热疗</h1>
+<p class="lead">全身热疗是在受控条件下加温身体，类似发烧。我们使用 von Ardenne 的 IRATHERM 1000M 和水过滤红外线 A（wIRA），温和加温至约 40.5 °C，并由医生监护。全程测量体温，并持续调整供热。许多人也称其为“发热床”或“发热疗法”。</p><p class="price-line"><b>每次约 €350</b>，另加一次性知情告知约 €30 · 按 GOÄ</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15415853&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=beratungsgespraech-ganzkoerperhyperthermie&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约首诊</a><a href="../medicine/regeneration-programmes/" class="btn ghost">前往 Regeneration Programmes</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/hyperthermie.jpg" alt="全身热疗床" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>一次治疗如何进行？</h2><ol class="steps"><li><b>初步咨询与知情告知</b> 医生检查，排除禁忌症。</li><li><b>准备</b> 在单独的房间内，摘下金属饰品。</li><li><b>加温</b> 在监测体温、脉搏和血氧的情况下缓慢提高体温。</li><li><b>平台期</b> 目标温度保持一段设定的时间。</li><li><b>休息期</b> 休息 15 至 30 分钟，如需要可用温水淋浴。</li></ol></div>
+<div><h2>轻度和中度热疗</h2>
+<p>轻度热疗时体温升至约 38.5 °C，中度时最高升至 40.5 °C。哪种适合您，由医生决定。</p>
+<p>受热后血管扩张，循环和代谢的反应类似发烧。</p>
+<h3 style="margin-top:28px">以下情况我们不进行热疗</h3>
+<ul class="checklist"><li>急性感染、发烧或急性炎症</li><li>较严重的心力衰竭或明显的心律失常</li><li>严重的动脉循环障碍</li><li>严重的器官功能不全</li><li>未控制的高血压或循环不稳定</li><li>未控制的甲状腺功能亢进</li><li>严重缺水</li><li>体温调节障碍或无法表达热感</li><li>妊娠</li><li>癫痫和其他发作性疾病</li></ul>
+<p class="small muted">癌症后仅在初始治疗结束后，并与主治医生协商后进行。</p></div>
+</div></div></section><section class="bildband"><img src="../../assets/img/fotos/band-hyperthermie.jpg" alt="全身热疗床" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><div class="grid g2"><div class="box"><h3>费用</h3><p>医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。</p><p style="margin:0"><a href="../costs/">更多费用与报销信息（德语）</a></p></div>
+<a href="../longevity/regeneration-programmes/" class="card"><span class="tag">UMI Longevity 也提供</span><h3>用于休养的全身热疗</h3><p>适合有意识地为恢复留出时间的健康人。</p><span class="more">前往 Longevity →</span></a></div></div></section>
+<section><div class="wrap"><h2>为您服务的团队</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科医生" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科医生</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic，INUSpheresis® 中心负责人，肾内科护士" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>INUSpheresis® 中心负责人，肾内科护士</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch，注册儿科护士，Phytopraktikerin（植物疗法顾问）" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>注册儿科护士，Phytopraktikerin（植物疗法顾问）</p></div></div></div>
+<p style="margin-top:20px"><a href="../about-us/">认识整个团队</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>全身热疗是什么感觉？</summary><div>像人工发烧：身体变热，会出汗。许多人觉得之后的休息阶段非常放松舒适。</div></details><details><summary>一次治疗需要多长时间？</summary><div>包括加温、保持和休息阶段，总共约 1.5 至 3 小时，视目标温度和流程而定。</div></details><details><summary>治疗前需要注意什么？</summary><div>充分饮水，清淡饮食，金属饰品留在家中。带上舒适的替换衣物。</div></details><details><summary>如何监护？</summary><div>整个治疗过程中测量体温、脉搏和血氧饱和度。</div></details><details><summary>多少次比较合适？</summary><div>这取决于原因。您按次预约，通常是间隔数天到数周的多次治疗。关键在于您对热的耐受程度。</div></details><details><summary>治疗后可以开车吗？</summary><div>我们建议请人接送或乘坐公共交通。</div></details><details><summary>全身热疗需要多少费用？</summary><div>每次约 €350，另加一次性知情告知约 €30。需要多少次，我们共同商定。</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>想送给别人一份关注健康的时间吗？我们的礼券 €50 起，适用于所有服务。</p><a href="../vouchers/" class="btn ghost small">前往礼券</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">概览</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../contact/">预约与联系</a></li><li><a href="../your-visit/">您的来访</a></li>
+<li><a href="../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">法律声明</a> · <a href="../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../voucher-terms/">礼券条款</a> · <a href="../withdrawal/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

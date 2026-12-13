@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perfusions à Stuttgart : Infusion Menu · UMI</title>
+<meta name="description" content="Infusion Menu chez UMI Stuttgart : 17 perfusions de Winter à NAD+, avec un court entretien médical, sans formulaire préalable. À partir d’environ 55 €.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/fr/longevity/infusions/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/infusionen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/infusions/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/infusions/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/infusions/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/infusions/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/infusions/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/infusions/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/longevity/infusions/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/infusionen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Perfusions à Stuttgart : Infusion Menu · UMI">
+<meta property="og:description" content="Infusion Menu chez UMI Stuttgart : 17 perfusions de Winter à NAD+, avec un court entretien médical, sans formulaire préalable. À partir d’environ 55 €.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Y a-t-il un entretien médical avant chaque perfusion ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous sommes un cabinet médical, il y a donc un court entretien médical avant chaque perfusion. On ne peut pas y renoncer. Il est compris dans le prix."}}, {"@type": "Question", "name": "Pour quelles perfusions l’entretien est-il plus approfondi ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour le NAD+. Avant la première perfusion, notre médecin mène un entretien d’information approfondi ; nous prévoyons donc plus de temps au premier rendez-vous. C’est aussi compris dans le prix."}}, {"@type": "Question", "name": "Dois-je remplir un formulaire à l’avance ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Venez simplement 10 minutes plus tôt. Vous remplissez le court questionnaire de santé chez nous."}}, {"@type": "Question", "name": "Que signifie « Plus » ?", "acceptedAnswer": {"@type": "Answer", "text": "Les variantes Plus et Premium ont une formule étendue avec des préparations plus élaborées."}}, {"@type": "Question", "name": "Pourquoi la même perfusion coûte-t-elle moins cher dans les 4 semaines ?", "acceptedAnswer": {"@type": "Answer", "text": "Parce que, selon la GOÄ, l’entretien médical ne peut être facturé qu’une fois en 4 semaines. Ce n’est pas une remise, une prestation disparaît simplement."}}, {"@type": "Question", "name": "Combien coûte une cure ?", "acceptedAnswer": {"@type": "Answer", "text": "Une cure coûte la somme des perfusions individuelles. Nous n’accordons pas de remises."}}]}</script>
+</head>
+<body class="lon" data-seite="fr/longevity/infusions">
+<a class="skip" href="#inhalt">Aller au contenu</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies et statistiques</h2>
+<p class="einw-text" id="einw-text">Nous souhaitons comprendre comment notre site est utilisé et quelles annonces amènent les patientes et patients chez nous. Pour cela, et uniquement avec votre consentement, nous utilisons Google Analytics et Google Ads. Vous pouvez modifier votre choix à tout moment sous « Paramètres des cookies » en bas de page. Plus d’informations dans notre <a href="../../privacy/#cookies">politique de confidentialité</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Tout accepter</button>
+<button type="button" class="btn small" data-einw="notwendig">Uniquement les nécessaires</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Paramètres</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Nécessaires :</b> enregistre uniquement votre choix sur cet appareil. Toujours actif.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistiques</b> (Google Analytics)<small>Nous montre quelles pages sont consultées et où l’on a du mal à s’orienter.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, mesure des annonces, sans publicité personnalisée)<small>Nous montre si les visites via nos annonces Google mènent à des appels, des prises de rendez-vous ou des achats de bons cadeaux.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Enregistrer la sélection</button>
+</div>
+</div>
+<div class="preview-bar">Aperçu du nouveau site · non public</div><nav class="sprachleiste" aria-label="Langue"><div class="wrap"><a href="../../../longevity/infusionen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/infusions/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><b aria-current="true" lang="fr"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></b><a href="../../../it/longevity/infusions/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/infusions/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/infusions/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/longevity/infusions/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/longevity/infusions/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, page d’accueil"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Menu principal"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">Aphérèse H.E.L.P.</a><a href="../">Longévité</a><a href="../../internal-medicine/">Bilans de santé</a><a href="../../vouchers/" class="hl">Bons cadeaux</a><a href="../../your-visit/" class="mob-only">Votre visite</a><a href="../../contact/" class="mob-only">Rendez-vous et contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="../../">Accueil</a> › <a href="../">UMI Longevity</a> › Infusion Menu</nav><span class="eyebrow">Faire le plein · UMI Longevity</span>
+<h1>Infusion Menu à Stuttgart</h1>
+<p class="lead">17 perfusions aux composants clairs. Avant chaque perfusion, vous parlez brièvement avec notre médecin, c’est compris dans le prix. Sans formulaire préalable.</p><p class="price-line"><b>Perfusions à partir d’env. 55 €<sup><a href="#sterne" style="text-decoration:none">*</a></sup></b> · entretien médical compris · selon la GOÄ</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Réserver une perfusion</a><a href="#menue" class="btn ghost">Vers le menu</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/infusion.jpg" alt="Femme en peignoir se détendant pendant une perfusion" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Ceci est une traduction de notre site allemand. La correspondance avec le personnel du cabinet se fait en allemand ou en anglais. La prise de rendez-vous en ligne via Doctolib, les formulaires et les factures sont en allemand. Écrivez-nous à <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="menue"><div class="wrap"><div class="split wide">
+<div><span class="eyebrow">Le menu</span><h2>Toutes les perfusions</h2><div class="table-wrap"><table class="price-table"><tr><th>Perfusion</th><th>Composition</th><th>Prix<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr><tr><td><b>Winter</b></td><td style="font-weight:400;white-space:normal">Vitamine C 7,5 g, zinc, lysine</td><td style="white-space:nowrap">env. 79 €</td></tr><tr><td><b>Winter Plus</b></td><td style="font-weight:400;white-space:normal">Eumetabol Immun : préparation prête à l’emploi avec vitamines, oligo-éléments et acides aminés</td><td style="white-space:nowrap">env. 169 €</td></tr><tr><td><b>Perfusion de Myers</b></td><td style="font-weight:400;white-space:normal">Vitamine C, vitamines B, acide folique</td><td style="white-space:nowrap">env. 139 €</td></tr><tr><td><b>Recharge</b></td><td style="font-weight:400;white-space:normal">Formule de micronutriments, préparation prête à l’emploi</td><td style="white-space:nowrap">env. 79 €</td></tr><tr><td><b>Recharge Plus</b></td><td style="font-weight:400;white-space:normal">formule de micronutriments étendue selon le protocole du cabinet</td><td style="white-space:nowrap">env. 139 €</td></tr><tr><td><b>Recharge Premium</b></td><td style="font-weight:400;white-space:normal">Eumetabol Fatigue : préparation prête à l’emploi avec micronutriments</td><td style="white-space:nowrap">env. 169 €</td></tr><tr><td><b>Sport</b></td><td style="font-weight:400;white-space:normal">quatre acides aminés</td><td style="white-space:nowrap">env. 55 €</td></tr><tr><td><b>Sport Plus</b></td><td style="font-weight:400;white-space:normal">L-carnitine, glutathion, minéraux, vitamine C, vitamines B, etc.</td><td style="white-space:nowrap">env. 135 €</td></tr><tr><td><b>Night Out</b></td><td style="font-weight:400;white-space:normal">Électrolytes, glucose, magnésium · de préférence avant la soirée</td><td style="white-space:nowrap">env. 60 €</td></tr><tr><td><b>Longevity</b></td><td style="font-weight:400;white-space:normal">Eumetabol Detox : préparation prête à l’emploi avec micronutriments</td><td style="white-space:nowrap">env. 139 €</td></tr><tr><td><b>Longevity Plus</b></td><td style="font-weight:400;white-space:normal">avec spermidine</td><td style="white-space:nowrap">env. 179 €</td></tr><tr><td><b>Longevity Premium</b></td><td style="font-weight:400;white-space:normal">avec polyphénols d’olive (Oliphenolia)</td><td style="white-space:nowrap">env. 219 €</td></tr><tr><td><b>Glow</b></td><td style="font-weight:400;white-space:normal">Formule pour la peau et les cheveux</td><td style="white-space:nowrap">env. 55 €</td></tr><tr><td><b>Glow Plus</b></td><td style="font-weight:400;white-space:normal">Formule pour la peau et les cheveux avec spermidine</td><td style="white-space:nowrap">env. 185 €</td></tr><tr><td><b>Mito</b></td><td style="font-weight:400;white-space:normal">Formule mitochondries</td><td style="white-space:nowrap">env. 109 €</td></tr><tr><td><b>Mito Plus</b></td><td style="font-weight:400;white-space:normal">Formule mitochondries avec spermidine</td><td style="white-space:nowrap">env. 239 €</td></tr><tr><td><b><a href="../nad-infusion/">NAD+</a></b><sup><a href="#sterne" style="text-decoration:none">**</a></sup></td><td style="font-weight:400;white-space:normal">NAD+ 250 mg, lentement sur environ 3 heures</td><td style="white-space:nowrap">env. 349 €</td></tr></table></div><div class="btns" style="margin-top:20px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=17462551&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart" rel="noopener" target="_blank">Réserver une perfusion</a></div></div>
+<div class="box"><h3>Déroulement</h3><ol class="steps"><li><b>Réserver</b> en ligne ou par téléphone, sans formulaire.</li><li><b>Arriver 10 minutes plus tôt</b> et remplir le court questionnaire de santé.</li><li><b>Court entretien médical</b> avant chaque perfusion : comment allez-vous, la perfusion vous convient-elle aujourd’hui ? Pour le NAD+, la médecin mène un entretien d’information approfondi avant la première perfusion.**</li><li><b>Perfusion</b> au calme, sous surveillance.</li></ol></div>
+</div></div></section>
+
+<section class="tight" id="sterne"><div class="wrap"><div class="note"><p style="margin:0 0 8px"><b>*</b> Chaque prix comprend un court entretien médical avant la perfusion. Si vous recevez la même perfusion dans les 4 semaines, l’entretien n’est pas refacturé. La perfusion coûte alors env. 10 € de moins, le NAD+ env. 30 € de moins. Facturation selon la GOÄ, après le traitement.</p><p style="margin:0"><b>**</b> Avant la première perfusion, notre médecin mène un entretien d’information approfondi. Il est compris dans le prix.</p></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g2">
+<div class="box"><h3>Pourquoi un suivi médical ?</h3><p>En 2026, l’Institut fédéral allemand des médicaments a mis en garde contre les perfusions non contrôlées dans les bars à perfusions. Chez nous, chaque perfusion n’est donnée qu’après un entretien médical, avec vérification des contre-indications et sous surveillance. Nous ne promettons aucun effet.</p></div>
+<div class="box"><h3>Coûts</h3><p>Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ), même si vous payez vous-même. Le prix indiqué est donc un montant prévisionnel. N’hésitez pas à nous demander : nous vous disons franchement à l’avance à quoi vous attendre. Sur demande, vous recevez un devis écrit. Les assurances maladie privées ne remboursent généralement pas les prestations de prévention.</p><p>Chaque prix comprend le court entretien médical avant la perfusion. Une cure coûte la somme des perfusions individuelles.</p><p style="margin:0"><a href="../../costs/">En savoir plus sur les coûts et le remboursement</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Qui s’occupe de vous</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Direction médicale, médecin spécialiste en médecine interne" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Direction médicale, médecin spécialiste en médecine interne</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, naturopathe (Heilpraktikerin), thérapeute en relaxation" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Naturopathe (Heilpraktikerin), thérapeute en relaxation</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Découvrir toute l’équipe</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Questions et réponses</h2><details><summary>Y a-t-il un entretien médical avant chaque perfusion ?</summary><div>Oui. Nous sommes un cabinet médical, il y a donc un court entretien médical avant chaque perfusion. On ne peut pas y renoncer. Il est compris dans le prix.</div></details><details><summary>Pour quelles perfusions l’entretien est-il plus approfondi ?</summary><div>Pour le NAD+. Avant la première perfusion, notre médecin mène un entretien d’information approfondi ; nous prévoyons donc plus de temps au premier rendez-vous. C’est aussi compris dans le prix.</div></details><details><summary>Dois-je remplir un formulaire à l’avance ?</summary><div>Non. Venez simplement 10 minutes plus tôt. Vous remplissez le court questionnaire de santé chez nous.</div></details><details><summary>Que signifie « Plus » ?</summary><div>Les variantes Plus et Premium ont une formule étendue avec des préparations plus élaborées.</div></details><details><summary>Pourquoi la même perfusion coûte-t-elle moins cher dans les 4 semaines ?</summary><div>Parce que, selon la GOÄ, l’entretien médical ne peut être facturé qu’une fois en 4 semaines. Ce n’est pas une remise, une prestation disparaît simplement.</div></details><details><summary>Combien coûte une cure ?</summary><div>Une cure coûte la somme des perfusions individuelles. Nous n’accordons pas de remises.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Vous souhaitez offrir à quelqu’un du temps pour sa santé ? Nos bons cadeaux sont disponibles à partir de 50 € et valables pour toutes les prestations.</p><a href="../../vouchers/" class="btn ghost small">Vers les bons cadeaux</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Médecine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institut de médecine environnementale<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Allemagne</p>
+<p class="small">Téléphone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Médecine</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">Aphérèse H.E.L.P.</a></li>
+<li><a href="../../internal-medicine/">Médecine interne et bilans de santé</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">Vue d’ensemble</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>Cabinet</h4><ul>
+<li><a href="../../contact/">Rendez-vous et contact</a></li><li><a href="../../your-visit/">Votre visite</a></li>
+<li><a href="../../vouchers/">Bons cadeaux</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Avis sur Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Horaires d’ouverture: Du lundi au vendredi, de 8 h 30 à 16 h 30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Mentions légales</a> · <a href="../../privacy/">Confidentialité</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Paramètres des cookies</button></span> · <a href="../../voucher-terms/">Conditions des bons cadeaux</a> · <a href="../../withdrawal/" class="widerruf-link">Résilier un contrat</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Appeler</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Prendre rendez-vous</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

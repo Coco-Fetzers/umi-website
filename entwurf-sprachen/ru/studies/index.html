@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Что показывают исследования афереза · UMI Stuttgart</title>
+<meta name="description" content="Исследования INUSpheresis® и родственных методов афереза по измеряемым показателям: PFAS, микропластик, маркеры воспаления, жиры крови, Lp(a). С ограничениями каждого исследования.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/studies/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/studien/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/studies/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/studies/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/studies/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/studies/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/studies/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/studies/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/studies/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/studien/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Что показывают исследования афереза · UMI Stuttgart">
+<meta property="og:description" content="Исследования INUSpheresis® и родственных методов афереза по измеряемым показателям: PFAS, микропластик, маркеры воспаления, жиры крови, Lp(a). С ограничениями каждого исследования.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="med" data-seite="ru/studies">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../studien/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/studies/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/studies/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/studies/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/studies/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../ar/studies/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/studies/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">Аферез H.E.L.P.</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Чек-апы</a><a href="../vouchers/" class="hl">Сертификаты</a><a href="../your-visit/" class="mob-only">Ваш визит</a><a href="../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a> › <a href="../inuspherese/">INUSpheresis</a> › Исследования</nav><span class="eyebrow">Исследования · аферез</span>
+<h1>Что показывают исследования</h1>
+<p class="lead">Большинство исследований INUSpheresis® и родственных методов афереза сравнивают показатели до и после лечения. Мы упорядочили их по измеряемым показателям и к каждому исследованию дописали, в чём его ограничения. Подходит ли Вам метод, наш врач выясняет в личной беседе.</p>
+<div class="btns"></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#BCC8CF" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#5F6770" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#6F8796"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#6F8796"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap">
+<h2 style="margin-top:0px">Вещества окружающей среды: PFAS и микропластик</h2><p style="max-width:760px">Можно ли с помощью методов афереза уменьшить количество веществ окружающей среды, связанных с белками и жирами крови, исследуется уже несколько лет.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR и соавт. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Экспериментальное исследование с 34 участниками, по две двойные фильтрации (INUSpheresis®)</p>
+<p><b>Результат:</b> PFAS в крови после двух сеансов ниже до 25 % (подгруппа из 14 человек). Частицы полиэтилена у 4 человек измерены ниже.</p><p class="studie-grenze"><b>Ограничения:</b> Небольшие подгруппы, без контрольной группы. Авторы тесно работают с методом.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Liu WS и соавт. · Bioengineering 2023 · Тайвань</p><p class="studie-art">Исследование «до и после» двойной фильтрации (DFPP)</p>
+<p><b>Результат:</b> После двойной фильтрации PFOS, распространённое вещество группы PFAS, и показатели воспаления в крови были ниже.</p><p class="studie-grenze"><b>Ограничения:</b> Без контрольной группы. Независимо от производителя INUSpheresis®.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Gasiorowski R и соавт. · JAMA Network Open 2022 · Мельбурн</p><p class="studie-art">Рандомизированное исследование с 285 пожарными в течение 12 месяцев</p>
+<p><b>Результат:</b> Регулярная сдача плазмы каждые шесть недель снизила уровень PFAS в крови примерно на 30 %, значительно больше, чем в контрольной группе.</p><p class="studie-grenze"><b>Ограничения:</b> Другой метод (сдача плазмы), но показывает, что PFAS можно уменьшить через плазму.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994130/" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Journal of Clinical Apheresis 2025</p><p class="studie-art">Серия случаев двойной фильтрации</p>
+<p><b>Результат:</b> В фильтре (элюате) обнаружены тяжёлые металлы, летучие органические вещества и другие вещества окружающей среды. Количество сильно колебалось.</p><p class="studie-grenze"><b>Ограничения:</b> Малое число случаев.</p><p class="studie-link"><a href="https://doi.org/10.1002/jca.70060" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Scholkmann F, Gatti AM · Compounds 2022</p><p class="studie-art">Описание случая, один человек</p>
+<p><b>Результат:</b> В элюате двойной фильтрации с помощью электронного микроскопа обнаружены микро- и наночастицы.</p><p class="studie-grenze"><b>Ограничения:</b> Единичный случай, не говорит о количестве в организме.</p><p class="studie-link"><a href="https://doi.org/10.3390/compounds2040030" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">ClinicalTrials.gov NCT07658443 · продолжается</p><p class="studie-art">Зарегистрированное исследование двойной фильтрации (DFPP)</p>
+<p><b>Результат:</b> Изучает, уменьшает ли двойная фильтрация микропластик и PFAS в крови.</p><p class="studie-grenze"><b>Ограничения:</b> Результатов пока нет.</p><p class="studie-link"><a href="https://clinicaltrials.gov/study/NCT07658443" target="_blank" rel="noopener">К исследованию</a></p></div></div><h2 style="margin-top:48px">Показатели воспаления и белки свёртывания</h2><p style="max-width:760px">Показатели воспаления, такие как CRP, и белки свёртывания, такие как фибриноген, — крупные молекулы и поэтому задерживаются в фильтре.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR и соавт. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Экспериментальное исследование с 34 участниками, по две двойные фильтрации (INUSpheresis®)</p>
+<p><b>Результат:</b> CRP и фибриноген после процедур были ниже.</p><p class="studie-grenze"><b>Ограничения:</b> Без контрольной группы, измерение вскоре после процедуры.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Исследование 2025 · ретроспективный анализ</p><p class="studie-art">Двойная фильтрация (DFPP), анализ имеющихся данных лечения</p>
+<p><b>Результат:</b> Рассчитанные по анализу крови индексы воспаления после двойной фильтрации были ниже.</p><p class="studie-grenze"><b>Ограничения:</b> Ретроспективный анализ, без контрольной группы.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/41237811/" target="_blank" rel="noopener">К исследованию</a></p></div></div><h2 style="margin-top:48px">Жиры крови и липопротеин(a)</h2><p style="max-width:760px">Липопротеиновый аферез при сильно повышенном Lp(a) — наиболее изученная область применения афереза.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR и соавт. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Экспериментальное исследование с 34 участниками, по две двойные фильтрации (INUSpheresis®)</p>
+<p><b>Результат:</b> ЛПНП-холестерин и Lp(a) после каждого сеанса были ниже.</p><p class="studie-grenze"><b>Ограничения:</b> Без контрольной группы.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Klingel R и соавт. (Pro(a)LiFe) · Clinical Research in Cardiology 2017</p><p class="studie-art">Долгосрочное наблюдение 170 человек в течение пяти лет</p>
+<p><b>Результат:</b> Липопротеиновый аферез снижал Lp(a) за сеанс примерно на две трети. Тяжёлые сердечно-сосудистые события снизились с 0,41 до 0,06 в год.</p><p class="studie-grenze"><b>Ограничения:</b> Сравнение «до и после» без контрольной группы, липопротеиновый аферез вместо INUSpheresis®.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5352778/" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Yin X и соавт. · Thieme 2022</p><p class="studie-art">Специальная статья о прецизионной медицине в аферезе</p>
+<p><b>Результат:</b> Описывает, какие показатели жиров крови и обмена веществ можно измерять и целенаправленно снижать при терапевтическом аферезе.</p><p class="studie-grenze"><b>Ограничения:</b> Обзор, не собственное исследование лечения.</p><p class="studie-link"><a href="https://doi.org/10.1055/a-1776-7943" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Connelly-Smith L и соавт. · Journal of Clinical Apheresis 2023</p><p class="studie-art">Руководство American Society for Apheresis (ASFA)</p>
+<p><b>Результат:</b> Оценивает для каждого метода афереза и области применения, насколько хороши доказательства.</p><p class="studie-grenze"><b>Ограничения:</b> Руководство, оценивает прежде всего другие методы афереза, а не INUSpheresis®.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/37017433/" target="_blank" rel="noopener">К исследованию</a></p></div></div><h2 style="margin-top:48px">Биологическое старение: текущие исследования</h2><p style="max-width:760px">Влияют ли методы афереза на показатели, связанные со старением, — молодая область исследований. Обещаний из этого вывести нельзя.</p><div class="studien"><div class="studie"><p class="studie-quelle">Buck Institute и соавт. · Aging Cell 2025 · США</p><p class="studie-art">Рандомизированное слепое исследование с группой сравнения, 42 участника</p>
+<p><b>Результат:</b> После плазмообмена несколько эпигенетических измерений биологического возраста в среднем показали более низкие значения, чем до него.</p><p class="studie-grenze"><b>Ограничения:</b> Другой метод (плазмообмен с замещением альбумином). Улучшает ли это здоровье, неясно.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40424097/" target="_blank" rel="noopener">К исследованию</a></p></div><div class="studie"><p class="studie-quelle">Исследование 2025 · TU Dresden</p><p class="studie-art">Исследование «до и после» с 12 участниками после INUSpheresis®</p>
+<p><b>Результат:</b> Определённые белки, связываемые со старением, после процедуры изменились.</p><p class="studie-grenze"><b>Ограничения:</b> Очень маленькая группа, без контрольной группы.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40233791/" target="_blank" rel="noopener">К исследованию</a></p></div></div>
+<h2 style="margin-top:48px">Справка: как микропластик попадает в организм</h2>
+<ul class="studien-hg"><li><b>Qian N и соавт. · PNAS 2024:</b> В бутилированной воде обнаружено более 100 000 пластиковых частиц на литр, большинство из них — нанопластик. <a href="https://doi.org/10.1073/pnas.2300582121" target="_blank" rel="noopener">К исследованию</a></li><li><b>Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:</b> Обзор того, как микропластик из водоёмов попадает к человеку через продукты питания и какие вопросы для здоровья это вызывает. <a href="https://www.sciencedirect.com/science/article/pii/S0048969722008221" target="_blank" rel="noopener">К исследованию</a></li></ul>
+<p class="small muted" style="margin-top:32px">Состояние обзора: декабрь 2026. Ссылки ведут к оригинальным публикациям в научных журналах, в PubMed или в реестре исследований. Эта страница не заменяет консультацию врача.</p>
+</div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Вопросы о состоянии исследований?</b> Мы охотно обсудим их на разъяснительной консультации по INUSpheresis®.</p><a href="../inuspherese/" class="btn ghost small">К INUSpheresis®</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Обзор</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../contact/">Запись и контакты</a></li><li><a href="../your-visit/">Ваш визит</a></li>
+<li><a href="../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Выходные данные</a> · <a href="../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../voucher-terms/">Условия сертификатов</a> · <a href="../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

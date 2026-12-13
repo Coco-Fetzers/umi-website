@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H.E.L.P.-Apherese in Stuttgart · UMI Medizin</title>
+<meta name="description" content="H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/help-apheresis/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/help-apheresis/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/help-apheresis/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/help-apheresis/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/help-apheresis/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/help-apheresis/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/help-apheresis/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/help-apherese/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="H.E.L.P.-Apherese in Stuttgart · UMI Medizin">
+<meta property="og:description" content="H.E.L.P.-Apherese bei UMI Stuttgart: Off-Label-Anwendung nach ärztlicher Prüfung. Wie das Verfahren funktioniert, Ablauf, Kosten nach GOÄ.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist der Unterschied zur INUSpherese®?", "acceptedAnswer": {"@type": "Answer", "text": "Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können."}}, {"@type": "Question", "name": "Was bedeutet „außerhalb der Zulassung“?", "acceptedAnswer": {"@type": "Answer", "text": "Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen."}}, {"@type": "Question", "name": "Wie lange dauert eine Behandlung?", "acceptedAnswer": {"@type": "Answer", "text": "Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit."}}, {"@type": "Question", "name": "Ist die Behandlung gut verträglich?", "acceptedAnswer": {"@type": "Answer", "text": "Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf."}}, {"@type": "Question", "name": "Was kostet die H.E.L.P.-Apherese?", "acceptedAnswer": {"@type": "Answer", "text": "Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. 185 €, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. 4.285 €, jede weitere Sitzung ca. 2.050 €. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese", "description": "Apherese-Verfahren, bei UMI Stuttgart als Off-Label-Anwendung nach ärztlicher Prüfung."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "UMI Medizin", "item": "https://umi-stuttgart.de/medizin/"}, {"@type": "ListItem", "position": 3, "name": "H.E.L.P.-Apherese", "item": "https://umi-stuttgart.de/medizin/help-apherese/"}]}</script>
+</head>
+<body class="med" data-seite="medizin/help-apherese">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><nav class="sprachleiste" aria-label="Sprache"><div class="wrap"><b aria-current="true" lang="de"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></b><a href="../../en/help-apheresis/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/help-apheresis/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/help-apheresis/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/help-apheresis/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/help-apheresis/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/help-apheresis/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/help-apheresis/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü"><a href="../">UMI Medizin</a><a href="../../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostik</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../../internistische-sprechstunde/#pakete">UMI Kompass</a><a href="../../energie-check/">Energie-Kompass</a><a href="../../longevity/check/">Longevity Kompass</a><a href="../../longevity/supplement-analyse/">Nährstoff-Kompass</a></div><div class="dd-group"><span class="dd-h">Labor</span><a href="../../labordiagnostik/">Alle Laboruntersuchungen</a><a href="../../labordiagnostik/#laborprofile">UMI Laborprofile</a><a href="../../labordiagnostik/#basisdiagnostik">Basisdiagnostik</a><a href="../../labordiagnostik/#erweitertediagnostik">Erweiterte Diagnostik</a><a href="../../labordiagnostik/#umwelt">Umweltdiagnostik</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Therapien</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apherese</span><a href="../../inuspherese-zentrum-stuttgart/">INUSpherese®</a><a href="./">H.E.L.P.-Apherese</a></div><div class="dd-group"><span class="dd-h">Wärme, Sauerstoff, Licht</span><a href="../../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a><a href="../regenerationskuren/#oxyvenierung">Oxyvenierung</a><a href="../regenerationskuren/#farblaser">Farblaser</a></div><div class="dd-group"><span class="dd-h">Infusionen</span><a href="../../longevity/infusionen/">Infusionsmenü</a><a href="../../longevity/nad-infusion/">NAD+-Infusion</a></div><div class="dd-group"><span class="dd-h">Naturheilkunde</span><a href="../#therapien">Akupunktur und Neuraltherapie</a><span class="dd-gap"></span><span class="dd-h">Beratung</span><a href="../../longevity/pflanzenwissen/">Pflanzenwissen</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Behandlungspakete</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../../darmgesundheit/#pakete">Darm-Balance</a><a href="../../sub-health-syndrom/#pakete">Stress-Neustart</a><a href="../regenerationskuren/#pakete">UMI Neustart</a><a href="../../longevity/#pakete">Longevity</a></div></div></div><a href="../../gutscheine/" class="hl">Gutscheine</a><a href="../../ueber-uns/" class="mob-only">Über uns</a><a href="../../terminvereinbarung/" class="mob-only">Termin und Kontakt</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">0711 40 79 50 02</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../">UMI Medizin</a> › H.E.L.P.-Apherese</nav><span class="eyebrow">Apherese · UMI Medizin</span>
+<h1>H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span></h1>
+<p class="lead">Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.</p><ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis&nbsp;3 Stunden</li><li>Nur nach ärztlicher Prüfung</li><li>Verfügbar ab Anfang 2027</li></ul>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">Aufklärungsgespräch vereinbaren</a><a href="../../inuspherese-zentrum-stuttgart/#verfahren" class="btn ghost">Vergleich der Verfahren</a></div></div>
+<div class="hero-img"><img src="../../assets/img/fotos/praxis-apherese-raum-help.jpg" alt="Behandlungsraum für Apherese bei UMI Stuttgart" width="1200" height="800" fetchpriority="high"></div>
+</div></section>
+
+<section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
+<div><span class="eyebrow">So funktioniert es</span><h2>Ausfällen statt nur filtern</h2>
+<p>Das Blut wird zunächst in Blutzellen und Plasma getrennt. Dem Plasma werden Heparin und ein saurer Puffer zugesetzt. Dadurch ändert sich der pH-Wert, und bestimmte Bestandteile wie Blutfette und Gerinnungseiweiße (zum Beispiel Fibrinogen) fallen aus. Ein Filter hält sie zurück. Diese Eiweiße können an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein.</p>
+<p>Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zusammengeführt und über die andere Armvene zurückgegeben.</p></div>
+<div class="svg-schema"><svg class="grafik" viewBox="0 0 640 430" role="img" aria-label="Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben." style="width:100%;height:auto;font-family:inherit">
+<defs><marker id="pfh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="context-stroke" stroke-width="1.8"/></marker></defs>
+<g fill="none" stroke-width="3">
+<path d="M110 158 V75 H206" stroke="#5F6770" marker-end="url(#pfh)"/>
+<path d="M370 75 H426" stroke="#6F8796" marker-end="url(#pfh)"/>
+<path d="M480 120 V346 H206" stroke="#6F806E" marker-end="url(#pfh)"/>
+<path d="M290 120 V346" stroke="#5F6770"/>
+<path d="M206 346 H110 V272" stroke="#6F806E" marker-end="url(#pfh)"/></g>
+<circle cx="290" cy="346" r="6" fill="#6F806E"/>
+<rect x="30" y="160" width="160" height="110" rx="12" fill="#EBE1D3"/><text x="110.0" y="217.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Sie</text><text x="110.0" y="239.0" text-anchor="middle" font-size="14" fill="#3E454D">liegen bequem</text>
+<rect x="210" y="30" width="160" height="90" rx="12" fill="#BCC8CF"/><text x="290.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Trennung</text><text x="290.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">Plasma und Blutzellen</text>
+<rect x="430" y="30" width="190" height="90" rx="12" fill="#A8B5A5"/><text x="525.0" y="77.0" text-anchor="middle" font-size="18" font-weight="600" fill="#3E454D">Filter</text><text x="525.0" y="99.0" text-anchor="middle" font-size="14" fill="#3E454D">H.E.L.P.</text>
+
+
+<g font-size="14" fill="#5F6770"><text x="122" y="62">Blut</text><text x="375" y="62">Plasma</text>
+<text x="300" y="215">Blutzellen</text><text x="330" y="334">gereinigtes Plasma</text><text x="30" y="384">zurück in den Körper</text></g>
+<text x="30" y="416" font-size="13" fill="#5F6770">Vereinfachte Darstellung</text></svg></div></div></div></section>
+
+<section id="werte"><div class="wrap">
+<span class="eyebrow">Was ausgefällt wird</span><h2>Welche Bestandteile das Verfahren erfasst</h2>
+<div class="stoffe"><div class="stoff filter"><span class="nr">1</span><h3>CRP</h3><p class="sub">ein Entzündungswert</p></div><div class="stoff filter"><span class="nr">2</span><h3>Fibrinogen</h3><p class="sub">ein Gerinnungseiweiß</p></div><div class="stoff filter"><span class="nr">3</span><h3>Microclots</h3><p class="sub">kleinste Gerinnsel im Blut</p></div><div class="stoff filter"><span class="nr">4</span><h3>Inflammatorische Mediatoren</h3><p class="sub">Botenstoffe, die an Entzündungen beteiligt sind</p></div><div class="stoff filter"><span class="nr">5</span><h3>Blutfette</h3><p class="sub">bestimmte Fette im Blut</p></div></div>
+<div class="note" style="font-size:17px;margin-top:28px"><b>Nur als Off-Label-Anwendung:</b> Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.</div>
+</div></section>
+
+<section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
+<div><h2>So läuft es ab</h2><ol class="steps"><li><b>Aufklärungsgespräch</b> Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.</li><li><b>Labor vorher</b> Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.</li><li><b>Behandlung</b> Im Liegen, etwa 2 bis&nbsp;3 Stunden, mit ständiger Überwachung durch unser Team.</li><li><b>Auswertung</b> Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.</li></ol></div>
+<div class="box"><h3>Kosten</h3><p>Die H.E.L.P.-Apherese ist <b>ab Anfang 2027</b> verfügbar. Voraussichtliche Kosten nach GOÄ:</p>
+<table class="price-table" style="margin:0 0 8px"><tr><td>Aufklärungsgespräch</td><td>ca.&nbsp;185&nbsp;€</td></tr><tr><td>Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch</td><td>ca.&nbsp;4.285&nbsp;€</td></tr><tr><td>Jede weitere Sitzung</td><td>ca.&nbsp;2.050&nbsp;€</td></tr></table>
+<p class="small muted">Kostenvoranschlag auf Wunsch.</p>
+<p>Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
+<p style="margin:0"><a href="../../kosten/">Mehr zu Kosten und Erstattung</a></p></div>
+</div></div></section>
+<section><div class="wrap"><h2>Wer Sie betreut</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Ärztliche Leitung, Ärztin für Innere Medizin" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>Ärztliche Leitung, Ärztin für Innere Medizin</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic, Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie</p></div></div><div class="person"><div class="ph"><img src="../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch, Examinierte Kinderkrankenschwester, Phytopraktikerin" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>Examinierte Kinderkrankenschwester, Phytopraktikerin</p></div></div></div>
+<p style="margin-top:20px"><a href="../../ueber-uns/">Das ganze Team kennenlernen</a></p></div></section>
+<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>Paket zur H.E.L.P.-Apherese</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><h3>H.E.L.P.-Apherese</h3><p>Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.</p><ul class="checklist"><li>Beratungsgespräch</li><li>3 Sitzungen H.E.L.P.-Apherese</li><li>Dunkelfeldmikroskopie vorher und nachher<sup class="stern">*</sup></li><li>Blutgasanalyse (BGA) vorher und nachher<sup class="stern">*</sup></li></ul><p class="price">ca.&nbsp;6.335&nbsp;€</p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p><div class="hint" style="margin-top:20px"><p><b>Unsere Pakete sind Vorschläge.</b> Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir gern auch andere Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.</p></div><p class="small muted" style="margin-top:16px">Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>Fragen und Antworten</h2><details><summary>Was ist der Unterschied zur INUSpherese®?</summary><div>Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.</div></details><details><summary>Was bedeutet „außerhalb der Zulassung“?</summary><div>Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen.</div></details><details><summary>Wie lange dauert eine Behandlung?</summary><div>Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.</div></details><details><summary>Ist die Behandlung gut verträglich?</summary><div>Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf.</div></details><details><summary>Was kostet die H.E.L.P.-Apherese?</summary><div>Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca.&nbsp;185&nbsp;€, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca.&nbsp;4.285&nbsp;€, jede weitere Sitzung ca.&nbsp;2.050&nbsp;€. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</div></details></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a></p><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=14556240&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=sprechstunde-inuspherese&utm_term=umi-stuttgart" rel="noopener" target="_blank">Aufklärungsgespräch vereinbaren</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Umweltmedizinisches Institut<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen</p>
+<p class="small">Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medizin</h4><ul>
+<li><a href="../">Übersicht</a></li><li><a href="../#schwerpunkte">Schwerpunkte</a></li>
+<li><a href="../../inuspherese-zentrum-stuttgart/">INUSpherese®</a></li><li><a href="./">H.E.L.P.-Apherese</a></li><li><a href="../../umweltmedizin/">Umweltmedizin</a></li><li><a href="../../darmgesundheit/">Darm und Verdauung</a></li><li><a href="../../energie-check/">Energie-Kompass</a></li>
+<li><a href="../../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></li><li><a href="../../labordiagnostik/">Diagnostik</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">Übersicht</a></li><li><a href="../../longevity/check/">Longevity Kompass</a></li>
+<li><a href="../../longevity/nad-infusion/">NAD+</a></li><li><a href="../../longevity/infusionen/">Infusionsmenü</a></li>
+<li><a href="../../longevity/preise/">Preise</a></li></ul></div>
+<div><h4>Praxis</h4><ul>
+<li><a href="../../terminvereinbarung/">Termin und Kontakt</a></li><li><a href="../../ihr-besuch/">Ihr Besuch bei uns</a></li>
+<li><a href="../../kosten/">Kosten und Erstattung</a></li><li><a href="../../gutscheine/">Gutscheine</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<h4 style="margin-top:22px">Über uns</h4><ul>
+<li><a href="../../ueber-uns/">Über UMI Stuttgart</a></li><li><a href="../../ueber-uns/#team">Team</a></li><li><a href="../../praxis/">Unsere Räume</a></li>
+<li><a href="../../karriere-stellenangebote-jobs/">Karriere</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../impressum/">Impressum</a> · <a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="../../widerruf/" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

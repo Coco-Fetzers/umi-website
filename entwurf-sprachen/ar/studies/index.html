@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ماذا تُظهر دراسات الفصادة · UMI Stuttgart</title>
+<meta name="description" content="دراسات حول INUSpheresis® وأساليب الفصادة المشابهة، مرتّبة حسب القيم المقيسة: PFAS، الجسيمات البلاستيكية الدقيقة، مؤشرات الالتهاب، دهون الدم، Lp(a). مع حدود كل دراسة.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/studies/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/studien/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/studies/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/studies/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/studies/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/studies/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/studies/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/studies/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/studies/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/studien/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="ماذا تُظهر دراسات الفصادة · UMI Stuttgart">
+<meta property="og:description" content="دراسات حول INUSpheresis® وأساليب الفصادة المشابهة، مرتّبة حسب القيم المقيسة: PFAS، الجسيمات البلاستيكية الدقيقة، مؤشرات الالتهاب، دهون الدم، Lp(a). مع حدود كل دراسة.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="med" data-seite="ar/studies">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../studien/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../en/studies/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/studies/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/studies/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/studies/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/studies/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../zh/studies/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../inuspherese/">INUSpheresis®‎</a><a href="../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../longevity/">طول العمر</a><a href="../internal-medicine/">الفحوصات الشاملة</a><a href="../vouchers/" class="hl">قسائم الهدايا</a><a href="../your-visit/" class="mob-only">زيارتكم</a><a href="../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../">الرئيسية</a> › <a href="../inuspherese/">INUSpheresis</a> › الدراسات</nav><span class="eyebrow">البحث · الفصادة</span>
+<h1>ماذا تُظهر الدراسات</h1>
+<p class="lead">تقارن معظم الدراسات حول INUSpheresis®‎ وأساليب الفصادة المشابهة القيم قبل العلاج وبعده. رتّبناها حسب القيم المقيسة وكتبنا بجانب كل دراسة حدودها. تحدّد طبيبتنا في استشارة شخصية ما إذا كان أسلوب ما مناسبًا لكم.</p>
+<div class="btns"></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#BCC8CF" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#5F6770" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#6F8796"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#6F8796"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap">
+<h2 style="margin-top:0px">المواد البيئية: PFAS والجسيمات البلاستيكية الدقيقة</h2><p style="max-width:760px">يُدرَس منذ بضع سنوات ما إذا كان يمكن تقليل المواد البيئية المرتبطة ببروتينات الدم ودهونه بأساليب الفصادة.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR وآخرون · Brain Health 2026 · TU Dresden</p><p class="studie-art">دراسة تجريبية على 34 شخصًا، لكل منهم ترشيحان مزدوجان (INUSpheresis®‎)</p>
+<p><b>النتيجة:</b> انخفضت PFAS في الدم بعد جلستين بنسبة تصل إلى 25 % (مجموعة فرعية من 14 شخصًا). وقيست جسيمات البولي إيثيلين أقل لدى 4 أشخاص.</p><p class="studie-grenze"><b>الحدود:</b> مجموعات فرعية صغيرة، بدون مجموعة ضابطة. يعمل المؤلفون عن قرب مع هذا الأسلوب.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Liu WS وآخرون · Bioengineering 2023 · تايوان</p><p class="studie-art">دراسة قبل وبعد حول الترشيح المزدوج (DFPP)</p>
+<p><b>النتيجة:</b> بعد الترشيح المزدوج كانت PFOS، وهي مادة شائعة من PFAS، وقيم الالتهاب في الدم أقل.</p><p class="studie-grenze"><b>الحدود:</b> بدون مجموعة ضابطة. مستقلة عن الشركة المصنّعة لـINUSpheresis®‎.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Gasiorowski R وآخرون · JAMA Network Open 2022 · ملبورن</p><p class="studie-art">دراسة عشوائية على 285 رجل إطفاء على مدى 12 شهرًا</p>
+<p><b>النتيجة:</b> خفّض التبرع المنتظم بالبلازما كل ستة أسابيع مستويات PFAS في الدم بنحو 30 %، أكثر بوضوح من المجموعة الضابطة.</p><p class="studie-grenze"><b>الحدود:</b> أسلوب مختلف (التبرع بالبلازما)، لكنه يُظهر أن PFAS يمكن تقليلها عبر البلازما.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994130/" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Journal of Clinical Apheresis 2025</p><p class="studie-art">سلسلة حالات حول الترشيح المزدوج</p>
+<p><b>النتيجة:</b> وُجدت في المرشّح (الإيلوات) معادن ثقيلة ومواد عضوية متطايرة ومواد بيئية أخرى. وتفاوتت الكميات بشدة.</p><p class="studie-grenze"><b>الحدود:</b> عدد حالات صغير.</p><p class="studie-link"><a href="https://doi.org/10.1002/jca.70060" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Scholkmann F, Gatti AM · Compounds 2022</p><p class="studie-art">تقرير حالة، شخص واحد</p>
+<p><b>النتيجة:</b> رُصدت في إيلوات ترشيح مزدوج جسيمات دقيقة ونانوية بالمجهر الإلكتروني.</p><p class="studie-grenze"><b>الحدود:</b> حالة فردية، لا تدل على الكمية في الجسم.</p><p class="studie-link"><a href="https://doi.org/10.3390/compounds2040030" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">ClinicalTrials.gov NCT07658443 · جارية</p><p class="studie-art">دراسة مسجّلة حول الترشيح المزدوج (DFPP)</p>
+<p><b>النتيجة:</b> تدرس ما إذا كان الترشيح المزدوج يقلّل الجسيمات البلاستيكية الدقيقة وPFAS في الدم.</p><p class="studie-grenze"><b>الحدود:</b> لا توجد نتائج بعد.</p><p class="studie-link"><a href="https://clinicaltrials.gov/study/NCT07658443" target="_blank" rel="noopener">إلى الدراسة</a></p></div></div><h2 style="margin-top:48px">قيم الالتهاب وبروتينات التخثر</h2><p style="max-width:760px">قيم الالتهاب مثل CRP وبروتينات التخثر مثل الفيبرينوجين جزيئات كبيرة، ولذلك تُحتجز في المرشّح.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR وآخرون · Brain Health 2026 · TU Dresden</p><p class="studie-art">دراسة تجريبية على 34 شخصًا، لكل منهم ترشيحان مزدوجان (INUSpheresis®‎)</p>
+<p><b>النتيجة:</b> كانت CRP والفيبرينوجين أقل بعد العلاجات.</p><p class="studie-grenze"><b>الحدود:</b> بدون مجموعة ضابطة، والقياس بعد العلاج بوقت قصير.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">دراسة 2025 · تحليل استعادي</p><p class="studie-art">الترشيح المزدوج (DFPP)، تحليل بيانات علاج موجودة</p>
+<p><b>النتيجة:</b> كانت مؤشرات الالتهاب المحسوبة من تعداد الدم أقل بعد الترشيح المزدوج.</p><p class="studie-grenze"><b>الحدود:</b> تحليل استعادي، بدون مجموعة ضابطة.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/41237811/" target="_blank" rel="noopener">إلى الدراسة</a></p></div></div><h2 style="margin-top:48px">دهون الدم والبروتين الدهني (a)</h2><p style="max-width:760px">فصادة البروتينات الدهنية عند ارتفاع Lp(a) الشديد هي مجال استخدام الفصادة الأكثر دراسة.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR وآخرون · Brain Health 2026 · TU Dresden</p><p class="studie-art">دراسة تجريبية على 34 شخصًا، لكل منهم ترشيحان مزدوجان (INUSpheresis®‎)</p>
+<p><b>النتيجة:</b> كان كوليسترول LDL وLp(a) أقل بعد كل جلسة.</p><p class="studie-grenze"><b>الحدود:</b> بدون مجموعة ضابطة.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Klingel R وآخرون (Pro(a)LiFe) · Clinical Research in Cardiology 2017</p><p class="studie-art">متابعة طويلة الأمد لـ170 شخصًا على مدى خمس سنوات</p>
+<p><b>النتيجة:</b> خفّضت فصادة البروتينات الدهنية Lp(a) بنحو الثلثين في كل جلسة. وتراجعت أحداث القلب والأوعية الخطيرة من 0,41 إلى 0,06 سنويًا.</p><p class="studie-grenze"><b>الحدود:</b> مقارنة قبل وبعد بدون مجموعة ضابطة، فصادة البروتينات الدهنية بدلًا من INUSpheresis®‎.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5352778/" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Yin X وآخرون · Thieme 2022</p><p class="studie-art">مقال متخصص حول الطب الدقيق في الفصادة</p>
+<p><b>النتيجة:</b> يصف قيم دهون الدم والأيض التي يمكن قياسها وخفضها بشكل موجّه في الفصادة العلاجية.</p><p class="studie-grenze"><b>الحدود:</b> مراجعة، وليست دراسة علاجية خاصة.</p><p class="studie-link"><a href="https://doi.org/10.1055/a-1776-7943" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">Connelly-Smith L وآخرون · Journal of Clinical Apheresis 2023</p><p class="studie-art">إرشادات American Society for Apheresis ‏(ASFA)</p>
+<p><b>النتيجة:</b> تقيّم لكل أسلوب فصادة ومجال استخدام مدى جودة الأدلة.</p><p class="studie-grenze"><b>الحدود:</b> إرشادات، تقيّم أساسًا أساليب فصادة غير INUSpheresis®‎.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/37017433/" target="_blank" rel="noopener">إلى الدراسة</a></p></div></div><h2 style="margin-top:48px">الشيخوخة البيولوجية: أبحاث حالية</h2><p style="max-width:760px">ما إذا كانت أساليب الفصادة تؤثر في قيم مرتبطة بالتقدم في العمر هو مجال بحثي حديث. ولا يمكن استنتاج وعد من ذلك.</p><div class="studien"><div class="studie"><p class="studie-quelle">Buck Institute وآخرون · Aging Cell 2025 · الولايات المتحدة</p><p class="studie-art">دراسة عشوائية معمّاة مع مجموعة مقارنة، 42 مشاركًا</p>
+<p><b>النتيجة:</b> بعد تبادل البلازما أظهرت عدة قياسات جينية فوقية للعمر البيولوجي قيمًا أقل في المتوسط مما قبله.</p><p class="studie-grenze"><b>الحدود:</b> أسلوب مختلف (تبادل البلازما مقابل الألبومين). ولا يُعرف إن كان ذلك يحسّن الصحة.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40424097/" target="_blank" rel="noopener">إلى الدراسة</a></p></div><div class="studie"><p class="studie-quelle">دراسة 2025 · TU Dresden</p><p class="studie-art">دراسة قبل وبعد على 12 شخصًا بعد INUSpheresis®‎</p>
+<p><b>النتيجة:</b> تغيّرت بعد العلاج بروتينات معيّنة مرتبطة بالتقدم في العمر.</p><p class="studie-grenze"><b>الحدود:</b> مجموعة صغيرة جدًا، بدون مجموعة ضابطة.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40233791/" target="_blank" rel="noopener">إلى الدراسة</a></p></div></div>
+<h2 style="margin-top:48px">خلفية: كيف تدخل الجسيمات البلاستيكية الدقيقة إلى الجسم</h2>
+<ul class="studien-hg"><li><b>Qian N وآخرون · PNAS 2024:</b> وُجد في المياه المعبأة أكثر من 100.000 جسيم بلاستيكي لكل لتر، معظمها بلاستيك نانوي. <a href="https://doi.org/10.1073/pnas.2300582121" target="_blank" rel="noopener">إلى الدراسة</a></li><li><b>Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:</b> مراجعة لكيفية وصول الجسيمات البلاستيكية الدقيقة من المياه عبر الغذاء إلى الإنسان والأسئلة الصحية التي يثيرها ذلك. <a href="https://www.sciencedirect.com/science/article/pii/S0048969722008221" target="_blank" rel="noopener">إلى الدراسة</a></li></ul>
+<p class="small muted" style="margin-top:32px">حالة البحث: ديسمبر 2026. تؤدي الروابط إلى المنشورات الأصلية في المجلات العلمية أو في PubMed أو في سجل الدراسات. لا تغني هذه الصفحة عن الاستشارة الطبية.</p>
+</div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>أسئلة حول الدراسات؟</b> يسعدنا مناقشتها في استشارة التوعية حول INUSpheresis®‎.</p><a href="../inuspherese/" class="btn ghost small">إلى INUSpheresis®‎</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®‎</a></li><li><a href="../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">نظرة عامة</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../contact/">المواعيد والتواصل</a></li><li><a href="../your-visit/">زيارتكم</a></li>
+<li><a href="../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">البيانات القانونية</a> · <a href="../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../voucher-terms/">شروط القسائم</a> · <a href="../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

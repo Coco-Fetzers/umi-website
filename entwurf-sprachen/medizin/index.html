@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Umweltmedizin und ganzheitliche Medizin Stuttgart · UMI Medizin</title>
+<meta name="description" content="UMI Medizin in Stuttgart-Vaihingen: Ursachen finden bei anhaltenden Beschwerden. Schwerpunkte, Apherese, Diagnostik, Hyperthermie. Erstgespräch online buchen.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/medizin/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Umweltmedizin und ganzheitliche Medizin Stuttgart · UMI Medizin">
+<meta property="og:description" content="UMI Medizin in Stuttgart-Vaihingen: Ursachen finden bei anhaltenden Beschwerden. Schwerpunkte, Apherese, Diagnostik, Hyperthermie. Erstgespräch online buchen.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "UMI Medizin", "item": "https://umi-stuttgart.de/medizin/"}]}</script>
+</head>
+<body class="med" data-seite="medizin">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><nav class="sprachleiste" aria-label="Sprache"><div class="wrap"><b aria-current="true" lang="de"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></b><a href="../en/medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../fr/medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../it/medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../tr/medicine/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../ru/medicine/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../ar/medicine/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../zh/medicine/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü"><a href="./" aria-current="page">UMI Medizin</a><a href="../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostik</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../internistische-sprechstunde/#pakete">UMI Kompass</a><a href="../energie-check/">Energie-Kompass</a><a href="../longevity/check/">Longevity Kompass</a><a href="../longevity/supplement-analyse/">Nährstoff-Kompass</a></div><div class="dd-group"><span class="dd-h">Labor</span><a href="../labordiagnostik/">Alle Laboruntersuchungen</a><a href="../labordiagnostik/#laborprofile">UMI Laborprofile</a><a href="../labordiagnostik/#basisdiagnostik">Basisdiagnostik</a><a href="../labordiagnostik/#erweitertediagnostik">Erweiterte Diagnostik</a><a href="../labordiagnostik/#umwelt">Umweltdiagnostik</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Therapien</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apherese</span><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a><a href="help-apherese/">H.E.L.P.-Apherese</a></div><div class="dd-group"><span class="dd-h">Wärme, Sauerstoff, Licht</span><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a><a href="regenerationskuren/#oxyvenierung">Oxyvenierung</a><a href="regenerationskuren/#farblaser">Farblaser</a></div><div class="dd-group"><span class="dd-h">Infusionen</span><a href="../longevity/infusionen/">Infusionsmenü</a><a href="../longevity/nad-infusion/">NAD+-Infusion</a></div><div class="dd-group"><span class="dd-h">Naturheilkunde</span><a href="./#therapien">Akupunktur und Neuraltherapie</a><span class="dd-gap"></span><span class="dd-h">Beratung</span><a href="../longevity/pflanzenwissen/">Pflanzenwissen</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Behandlungspakete</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../darmgesundheit/#pakete">Darm-Balance</a><a href="../sub-health-syndrom/#pakete">Stress-Neustart</a><a href="regenerationskuren/#pakete">UMI Neustart</a><a href="../longevity/#pakete">Longevity</a></div></div></div><a href="../gutscheine/" class="hl">Gutscheine</a><a href="../ueber-uns/" class="mob-only">Über uns</a><a href="../terminvereinbarung/" class="mob-only">Termin und Kontakt</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">0711 40 79 50 02</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › UMI Medizin</nav><span class="eyebrow">UMI Medizin</span>
+<h1>Ursachen finden.</h1>
+<p class="lead">Für Menschen mit anhaltenden Beschwerden, die eine gründliche Abklärung suchen und eine Therapie, die es in Stuttgart sonst kaum gibt. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Erstgespräch buchen</a><a class="btn ghost" href="tel:+4971140795002">Anrufen: 0711 40 79 50 02</a></div></div>
+<div class="hero-img"><img src="../assets/img/fotos/arztgespraech.jpg" alt="Ärztliches Gespräch am Schreibtisch" width="1200" height="800" fetchpriority="high"></div>
+</div></section>
+<section class="bg-white" id="schwerpunkte"><div class="wrap">
+<span class="eyebrow">Schwerpunkte</span><h2>Wo fangen wir an?</h2>
+<p class="lead">In jedem Schwerpunkt beginnt die Behandlung mit einem ausführlichen Erstgespräch. Danach folgen Diagnostik und ein Plan. Zu den Kosten geben wir Ihnen jederzeit Auskunft, auf Wunsch als Kostenvoranschlag.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../ganzheitliche-sprechstunde/" class="card"><span class="tag">Schwerpunkt</span><h3>Ganzheitliche Medizin</h3><p>Für alle, die nicht wissen, wo sie hinsollen. Wir nehmen Ihre ganze Geschichte auf und suchen nach Zusammenhängen.</p><span class="more">Mehr erfahren →</span></a><a href="../internistische-sprechstunde/" class="card"><span class="tag">Schwerpunkt</span><h3>Innere Medizin</h3><p>Abklärung mit Labor, EKG und Ultraschall. Auch als Vorsorge-Untersuchung.</p><span class="more">Mehr erfahren →</span></a><a href="../sub-health-syndrom/" class="card"><span class="tag">Schwerpunkt</span><h3>Erschöpfung und Energie</h3><p>Immer müde, aber die Werte sind normal? Wir schauen genauer hin.</p><span class="more">Mehr erfahren →</span></a><a href="../long-covid-sprechstunde/" class="card"><span class="tag">Schwerpunkt</span><h3>Beschwerden nach Infektionen</h3><p>Wenn Beschwerden nach einer Infektion oder Impfung bleiben. Gründliche Abklärung und Begleitung.</p><span class="more">Mehr erfahren →</span></a><a href="../umweltmedizin/" class="card"><span class="tag">Schwerpunkt</span><h3>Umweltmedizin</h3><p>Schwermetalle, Lösungsmittel, PFAS: Wir fragen nach Ihrer Umgebung und messen gezielt.</p><span class="more">Mehr erfahren →</span></a><a href="../darmgesundheit/" class="card"><span class="tag">Schwerpunkt</span><h3>Darm und Verdauung</h3><p>Blähungen, Unverträglichkeiten, ein Bauch, der nicht zur Ruhe kommt? Mit Mikrobiom-Analyse und Plan.</p><span class="more">Mehr erfahren →</span></a></div></div></section><section class="bildband"><img src="../assets/img/fotos/band-sprechzimmer-1.jpg" alt="Sprechzimmer der Praxis UMI Stuttgart" width="2000" height="800" loading="lazy"></section>
+<section><div class="wrap"><span class="eyebrow">Pakete</span><h2>Klare Abläufe, voraussichtliche Kosten vorab</h2>
+<p class="lead">Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese-zentrum-stuttgart/#pakete" class="card"><span class="tag">Paket</span><h3>INUSpherese-Pakete</h3><p>Zwei Behandlungen innerhalb von 3 bis&nbsp;4 Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca.&nbsp;185&nbsp;€.</p><span class="price">ca.&nbsp;5.150&nbsp;€</span><span class="more">Zum Paket →</span></a><a href="../energie-check/" class="card"><span class="tag">Paket</span><h3>Energie-Kompass</h3><p>Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.</p><span class="price">ca.&nbsp;913&nbsp;€<span class="preis-davon">(darin enthalten Labor UMI Fokus Energie ca.&nbsp;688&nbsp;€)</span></span><span class="more">Zum Paket →</span></a><a href="regenerationskuren/" class="card"><span class="tag">Paket</span><h3>Regenerationskuren</h3><p>Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.</p><span class="price">ab ca.&nbsp;350&nbsp;€</span><span class="more">Zum Paket →</span></a></div>
+<p class="small muted" style="margin-top:16px">Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.</p></div></section>
+<section class="bg-white" id="therapien"><div class="wrap">
+<span class="eyebrow">Therapien</span><h2>Was wir in der Praxis anbieten</h2>
+<p class="lead">Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.</p>
+<div class="grid g3" style="margin-top:28px"><a href="../inuspherese-zentrum-stuttgart/" class="card"><span class="tag">Apherese</span><h3>INUSpherese®</h3><p>Blutplasma außerhalb des Körpers filtern, mit Eluat-Analyse. Einziger Anbieter im Raum Stuttgart.</p><span class="more">Mehr erfahren →</span></a><a href="help-apherese/" class="card"><span class="tag">Apherese</span><h3>H.E.L.P.-Apherese</h3><p>Off-Label-Anwendung, nur nach ärztlicher Prüfung.</p><span class="more">Mehr erfahren →</span></a><a href="../ganzkoerperhyperthermie/" class="card"><span class="tag">Hyperthermie</span><h3>Ganzkörperhyperthermie</h3><p>Kontrollierte Erwärmung des Körpers, ärztlich überwacht.</p><span class="more">Mehr erfahren →</span></a><div class="card"><span class="tag">Infusionen</span><h3>Infusionstherapie</h3><p>Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.</p></div><a href="regenerationskuren/" class="card"><span class="tag">Kur</span><h3>Oxyvenierung nach Regelsberger</h3><p>Kleine Mengen Sauerstoff über die Vene, als Kur.</p><span class="more">Mehr erfahren →</span></a><a href="regenerationskuren/" class="card"><span class="tag">Kur</span><h3>Intravasale Farblasertherapie</h3><p>Licht über eine feine Faser in der Vene, als Kur.</p><span class="more">Mehr erfahren →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Naturheilkunde</span><h3>Akupunktur</h3><p>Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. 90&nbsp;€ je Sitzung, bei unserer Heilpraktikerin.</p><span class="more">Mehr erfahren →</span></a><a href="./#heilpraktikerin" class="card"><span class="tag">Naturheilkunde</span><h3>Neuraltherapie</h3><p>Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.</p><span class="more">Mehr erfahren →</span></a><a href="../labordiagnostik/" class="card"><span class="tag">Diagnostik</span><h3>Labordiagnostik</h3><p>Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr.</p><span class="more">Mehr erfahren →</span></a></div>
+<div class="split" style="margin-top:48px">
+<div class="box" id="heilpraktikerin"><h3>Bei unserer Heilpraktikerin</h3><p>Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:</p><ul class="checklist"><li><details class="aufklapp"><summary>Akupunktur und Schmerzbegleitung</summary><p style="margin:8px 0 0">Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine <a href="../labordiagnostik/">Blutuntersuchung</a> zeigt. Ihre Medikamente verändern Sie bitte nur in Absprache mit Ihrer Ärztin oder Ihrem Arzt.</p><p style="margin:8px 0 0">Akupunktur: 90&nbsp;€ je Sitzung.</p></details></li><li><details class="aufklapp"><summary>Neuraltherapie</summary><p style="margin:8px 0 0">Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.</p><p style="margin:8px 0 0"><b>Segmenttherapie:</b> kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.<br><b>Störfeldtherapie:</b> kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.</p><p style="margin:8px 0 0">Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.</p></details></li><li>Stress und Entspannung</li><li>Frauengesundheit</li><li><a href="kinder/">Kindergesundheit</a></li><li>Naturheilkunde und ganzheitliche Begleitung</li><li>Begleitung bei anhaltender Erschöpfung</li></ul><p style="margin:12px 0 0"><b>Bei Interesse melden Sie sich bitte telefonisch.</b></p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Anrufen: 0711 40 79 50 02</a></div></div>
+<div class="stapel">
+<div class="box"><h3>Umweltmedizin</h3><p>Das „U“ in UMI: Wir fragen nach Wohnung, Beruf und Alltag und messen im Körper, wo es sinnvoll ist, Umweltstoffe wie Schwermetalle, Pestizide oder ausgewählte PFAS.</p><p style="margin:0"><a href="../umweltmedizin/">Mehr zur Umweltmedizin</a></p></div>
+<div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p><div class="box-cta"><a class="btn small ghost" href="tel:+4971140795002">Anrufen</a></div></div>
+</div>
+</div></div></section>
+<section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">Vorgespräch buchen</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Umweltmedizinisches Institut<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen</p>
+<p class="small">Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medizin</h4><ul>
+<li><a href="./">Übersicht</a></li><li><a href="./#schwerpunkte">Schwerpunkte</a></li>
+<li><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a></li><li><a href="help-apherese/">H.E.L.P.-Apherese</a></li><li><a href="../umweltmedizin/">Umweltmedizin</a></li><li><a href="../darmgesundheit/">Darm und Verdauung</a></li><li><a href="../energie-check/">Energie-Kompass</a></li>
+<li><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></li><li><a href="../labordiagnostik/">Diagnostik</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Übersicht</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li>
+<li><a href="../longevity/nad-infusion/">NAD+</a></li><li><a href="../longevity/infusionen/">Infusionsmenü</a></li>
+<li><a href="../longevity/preise/">Preise</a></li></ul></div>
+<div><h4>Praxis</h4><ul>
+<li><a href="../terminvereinbarung/">Termin und Kontakt</a></li><li><a href="../ihr-besuch/">Ihr Besuch bei uns</a></li>
+<li><a href="../kosten/">Kosten und Erstattung</a></li><li><a href="../gutscheine/">Gutscheine</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<h4 style="margin-top:22px">Über uns</h4><ul>
+<li><a href="../ueber-uns/">Über UMI Stuttgart</a></li><li><a href="../ueber-uns/#team">Team</a></li><li><a href="../praxis/">Unsere Räume</a></li>
+<li><a href="../karriere-stellenangebote-jobs/">Karriere</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../impressum/">Impressum</a> · <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="../widerruf/" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<aside class="gs-hinweis" id="gs-hinweis" data-bis="2026-12-24" aria-label="Gutscheine zu Weihnachten" hidden><button type="button" class="gs-zu" aria-label="Hinweis schließen">&times;</button><p class="gs-titel">Gutscheine zu Weihnachten</p><p class="gs-text">Bis 23.12., 12 Uhr bestellen, Gutschein als PDF innerhalb von 24 Stunden.</p><a class="btn small" href="../gutscheine/">Gutschein auswählen</a></aside>
+<script src="../assets/js/umi.js?v=88550355" defer></script>
+<script src="../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

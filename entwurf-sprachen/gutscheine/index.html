@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gesundheitsgutschein Stuttgart: Wertgutscheine · UMI</title>
+<meta name="description" content="Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 50 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/gutscheine/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/vouchers/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/vouchers/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/vouchers/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/vouchers/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/vouchers/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/vouchers/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/vouchers/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/gutscheine/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Gesundheitsgutschein Stuttgart: Wertgutscheine · UMI">
+<meta property="og:description" content="Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 50 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wofür kann man den Gutschein einlösen?", "acceptedAnswer": {"@type": "Answer", "text": "Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch."}}, {"@type": "Question", "name": "Wie lange gilt der Gutschein?", "acceptedAnswer": {"@type": "Answer", "text": "Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029."}}, {"@type": "Question", "name": "Wie bekomme ich den Gutschein?", "acceptedAnswer": {"@type": "Answer", "text": "Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten."}}, {"@type": "Question", "name": "Wie kann ich bezahlen?", "acceptedAnswer": {"@type": "Answer", "text": "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."}}, {"@type": "Question", "name": "Kann ich einen online gekauften Gutschein widerrufen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über Vertrag widerrufen, Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel."}}, {"@type": "Question", "name": "Was passiert, wenn eine Behandlung mehr oder weniger kostet?", "acceptedAnswer": {"@type": "Answer", "text": "Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt."}}, {"@type": "Question", "name": "Kann ich den Betrag selbst wählen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, beim Wunschbetrag, ab 50 €. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein."}}, {"@type": "Question", "name": "Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden."}}, {"@type": "Question", "name": "Kann ich den Gutschein weiterschenken?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer."}}, {"@type": "Question", "name": "Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?", "acceptedAnswer": {"@type": "Answer", "text": "Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Gutscheine", "item": "https://umi-stuttgart.de/gutscheine/"}]}</script>
+</head>
+<body class="dach" data-seite="gutscheine">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><nav class="sprachleiste" aria-label="Sprache"><div class="wrap"><b aria-current="true" lang="de"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></b><a href="../en/vouchers/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../fr/vouchers/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../it/vouchers/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../tr/vouchers/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../ru/vouchers/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../ar/vouchers/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../zh/vouchers/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü"><a href="../medizin/">UMI Medizin</a><a href="../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostik</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../internistische-sprechstunde/#pakete">UMI Kompass</a><a href="../energie-check/">Energie-Kompass</a><a href="../longevity/check/">Longevity Kompass</a><a href="../longevity/supplement-analyse/">Nährstoff-Kompass</a></div><div class="dd-group"><span class="dd-h">Labor</span><a href="../labordiagnostik/">Alle Laboruntersuchungen</a><a href="../labordiagnostik/#laborprofile">UMI Laborprofile</a><a href="../labordiagnostik/#basisdiagnostik">Basisdiagnostik</a><a href="../labordiagnostik/#erweitertediagnostik">Erweiterte Diagnostik</a><a href="../labordiagnostik/#umwelt">Umweltdiagnostik</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Therapien</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apherese</span><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a><a href="../medizin/help-apherese/">H.E.L.P.-Apherese</a></div><div class="dd-group"><span class="dd-h">Wärme, Sauerstoff, Licht</span><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a><a href="../medizin/regenerationskuren/#oxyvenierung">Oxyvenierung</a><a href="../medizin/regenerationskuren/#farblaser">Farblaser</a></div><div class="dd-group"><span class="dd-h">Infusionen</span><a href="../longevity/infusionen/">Infusionsmenü</a><a href="../longevity/nad-infusion/">NAD+-Infusion</a></div><div class="dd-group"><span class="dd-h">Naturheilkunde</span><a href="../medizin/#therapien">Akupunktur und Neuraltherapie</a><span class="dd-gap"></span><span class="dd-h">Beratung</span><a href="../longevity/pflanzenwissen/">Pflanzenwissen</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Behandlungspakete</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../darmgesundheit/#pakete">Darm-Balance</a><a href="../sub-health-syndrom/#pakete">Stress-Neustart</a><a href="../medizin/regenerationskuren/#pakete">UMI Neustart</a><a href="../longevity/#pakete">Longevity</a></div></div></div><a href="./" aria-current="page" class="hl">Gutscheine</a><a href="../ueber-uns/" class="mob-only">Über uns</a><a href="../terminvereinbarung/" class="mob-only">Termin und Kontakt</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">0711 40 79 50 02</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+</div></header>
+<main id="inhalt">
+
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../">Start</a> › Gutscheine</nav><span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
+<h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
+<p class="lead">Wertgutscheine zu 150, 300 und 450&nbsp;€ oder als Wunschbetrag ab&nbsp;50&nbsp;€, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
+<div class="btns"><a href="#werte" class="btn">Gutschein auswählen</a><a href="#kaufen" class="btn ghost">So kaufen Sie</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div></div></section>
+
+<section class="bg-white" id="werte"><div class="wrap">
+<span class="eyebrow">Wertgutscheine</span>
+<h2>Drei feste Werte und ein Wunschbetrag</h2>
+<p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
+<div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="g-150" data-titel="Kleine Gesundheitspause" aria-label="Gutschein Kleine Gesundheitspause 150 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Kleine Gesundheitspause</div><div class="vline">Eine Pause nur für dich und deine Gesundheit.</div></div>
+<div class="amount">150&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=gesundheit-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'gesundheit',t:Date.now()}))}catch(e){}">150&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="g-300" data-titel="Zeit für deine Gesundheit" aria-label="Gutschein Zeit für deine Gesundheit 300 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Zeit für deine Gesundheit</div><div class="vline">Zeit, in Ruhe auf deine Gesundheit zu schauen.</div></div>
+<div class="amount">300&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=gesundheit-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'gesundheit',t:Date.now()}))}catch(e){}">300&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="g-450" data-titel="Gesundheit im Blick" aria-label="Gutschein Gesundheit im Blick 450 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Gesundheit im Blick</div><div class="vline">Wissen, wo du stehst, und was du selbst tun kannst.</div></div>
+<div class="amount">450&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=gesundheit-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'gesundheit',t:Date.now()}))}catch(e){}">450&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="g-500" data-titel="Gesundheit nach Wunsch (Beispiel 200 €)" aria-label="Gutschein Gesundheit nach Wunsch Wunschbetrag ab 50 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Gesundheit nach Wunsch</div><div class="vline">Ein Wert ganz nach deinem Wunsch.</div></div>
+<div class="amount wunsch">Wunschbetrag<span class="ab">ab&nbsp;50&nbsp;€</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="wunschbetrag/?motiv=gesundheit">Betrag wählen</a></div></div>
+<div style="margin-top:24px"><div class="vouchers"><div class="voucher-item"><div class="voucher v1 zoombar" role="button" tabindex="0" data-gk="l-150" data-titel="Insight" aria-label="Gutschein Insight 150 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Insight</div><div class="vline">Ein Geschenk an dein zukünftiges Ich.</div></div>
+<div class="amount">150&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/9B67sK5OF3Uc4WwfXm6kg02?client_reference_id=longevity-150" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'150',m:'longevity',t:Date.now()}))}catch(e){}">150&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v2 zoombar" role="button" tabindex="0" data-gk="l-300" data-titel="Atempause" aria-label="Gutschein Atempause 300 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Atempause</div><div class="vline">Ein Geschenk an dein zukünftiges Ich.</div></div>
+<div class="amount">300&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/6oUdR86SJ9ewdt2fXm6kg03?client_reference_id=longevity-300" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'300',m:'longevity',t:Date.now()}))}catch(e){}">300&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v3 zoombar" role="button" tabindex="0" data-gk="l-450" data-titel="Fokus" aria-label="Gutschein Fokus 450 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Fokus</div><div class="vline">Ein Geschenk an dein zukünftiges Ich.</div></div>
+<div class="amount">450&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
+<a class="btn small" href="https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04?client_reference_id=longevity-450" rel="noopener" onclick="try{localStorage.setItem('umi_gutschein',JSON.stringify({w:'450',m:'longevity',t:Date.now()}))}catch(e){}">450&nbsp;€ kaufen</a></div><div class="voucher-item"><div class="voucher v4 zoombar" role="button" tabindex="0" data-gk="l-500" data-titel="Aufbruch (Beispiel 200 €)" aria-label="Gutschein Aufbruch Wunschbetrag ab 50 € groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
+<div><div class="vname">Aufbruch</div><div class="vline">Ein Geschenk an dein zukünftiges Ich.</div></div>
+<div class="amount wunsch">Wunschbetrag<span class="ab">ab&nbsp;50&nbsp;€</span></div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
+<a class="btn small" href="wunschbetrag/?motiv=longevity">Betrag wählen</a></div></div></div>
+<dialog class="gk-lightbox" id="gk-lightbox" aria-label="Gutschein ansehen">
+<div class="gkl-kopf"><h2 id="gkl-titel">Gutschein</h2><button type="button" class="gk-zu" aria-label="Schließen" onclick="this.closest('dialog').close()">×</button></div>
+<p class="small muted" style="margin:0 0 8px">Vorderseite</p><img id="gkl-vorne" alt="Vorderseite des Gutscheins" width="1191" height="561">
+<p class="small muted" style="margin:16px 0 8px">Rückseite, Name, Gruß und Gutscheinnummer tragen wir für Sie ein</p><img id="gkl-hinten" alt="Rückseite des Gutscheins" width="1191" height="561">
+</dialog>
+<script>(function(){var d=document.getElementById('gk-lightbox');var base="../assets/img/gutschein-vorschau/";
+function zeig(v){document.getElementById('gkl-titel').textContent=v.dataset.titel;document.getElementById('gkl-vorne').src=base+v.dataset.gk+'-vorne.jpg';document.getElementById('gkl-hinten').src=base+v.dataset.gk+'-hinten.jpg';d.showModal();}
+document.querySelectorAll('.voucher.zoombar').forEach(function(v){v.addEventListener('click',function(){zeig(v)});v.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zeig(v)}});});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();</script>
+<p class="voucher-meta muted">Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab&nbsp;50&nbsp;€. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
+
+</div></section>
+
+<section><div class="wrap"><div class="split">
+<div><h2>Was man damit buchen kann</h2>
+<p>Alles, was wir anbieten. Ein paar Beispiele, wofür die Werte reichen können:</p>
+<table class="price-table"><tr><th>Wert</th><th>zum Beispiel</th></tr>
+<tr><td>150&nbsp;€</td><td style="white-space:normal;font-weight:400">eine Infusion aus dem <a href="../longevity/infusionen/">Infusionsmenü</a> oder ein Vorgespräch</td></tr>
+<tr><td>300&nbsp;€</td><td style="white-space:normal;font-weight:400">mehrere <a href="../longevity/infusionen/">Infusionen</a> oder einen kleinen <a href="../internistische-sprechstunde/#pakete">Gesundheitscheck</a></td></tr>
+<tr><td>450&nbsp;€</td><td style="white-space:normal;font-weight:400">einen <a href="../internistische-sprechstunde/#pakete">Gesundheitscheck</a>, eine <a href="../longevity/nad-infusion/">NAD+-Infusion</a> oder eine Sitzung <a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></td></tr>
+<tr><td>Wunschbetrag</td><td style="white-space:normal;font-weight:400">jeder Betrag ab&nbsp;50&nbsp;€, zum Beispiel als kleiner Gruß, als Zuschuss oder für größere Programme wie die <a href="../longevity/nad-infusion/">NAD+-Kur</a> oder die <a href="../inuspherese-zentrum-stuttgart/">Apherese</a></td></tr></table>
+<p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
+<div id="kaufen"><h2>So kaufen Sie</h2>
+<ol class="steps"><li><b>Online</b> Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Wir erstellen den Gutschein mit Nummer und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag als PDF per E-Mail.</li><li><b>In der Praxis</b> Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.</li><li><b>Am Telefon</b> Rufen Sie uns an unter <a href="tel:+4971140795002">0711 40 79 50 02</a>. Wir schicken Ihnen den Gutschein als PDF per E-Mail.</li></ol>
+<p class="small muted" style="margin-top:14px">Jeder Gutschein hat eine Nummer, einen Wert und ein Ausstellungsdatum. Es gelten unsere <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a>.</p>
+</div></div></div></section>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3">
+<div class="box"><h3>Drei Jahre gültig</h3><p>Bis zum 31.12. des dritten Jahres nach dem Kauf. Genug Zeit, in Ruhe einen Termin zu finden.</p></div>
+<div class="box"><h3>Für alle Leistungen</h3><p>UMI Medizin und UMI Longevity. Restguthaben bleibt erhalten.</p></div>
+<div class="box"><h3>Ärztlich begleitet</h3><p>Jede Behandlung beginnt mit einem Gespräch. Was nicht passt, wird nicht gemacht.</p></div>
+</div></div></section>
+
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Sie haben einen Gutschein bekommen?</b> So lösen Sie ihn ein.</p><a href="../einloesen/" class="btn ghost small">Gutschein einlösen</a></div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Fragen und Antworten</h2><details><summary>Wofür kann man den Gutschein einlösen?</summary><div>Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.</div></details><details><summary>Wie lange gilt der Gutschein?</summary><div>Bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein Gutschein aus 2026 gilt also bis zum 31.12.2029.</div></details><details><summary>Wie bekomme ich den Gutschein?</summary><div>Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.</div></details><details><summary>Wie kann ich bezahlen?</summary><div>Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.</div></details><details><summary>Kann ich einen online gekauften Gutschein widerrufen?</summary><div>Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über <a href="../widerruf/">Vertrag widerrufen</a>, Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel.</div></details><details><summary>Was passiert, wenn eine Behandlung mehr oder weniger kostet?</summary><div>Der Gutschein wird auf die Rechnung angerechnet. Ein Restbetrag bleibt als Guthaben erhalten, ein Mehrbetrag wird ganz normal bezahlt.</div></details><details><summary>Kann ich den Betrag selbst wählen?</summary><div>Ja, beim Wunschbetrag, ab&nbsp;50&nbsp;€. Sie wählen den Betrag nach dem Klick auf „Betrag wählen“. Er steht dann automatisch auf Ihrem Gutschein.</div></details><details><summary>Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?</summary><div>Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.</div></details><details><summary>Kann ich den Gutschein weiterschenken?</summary><div>Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer.</div></details><details><summary>Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?</summary><div>Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.</div></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Umweltmedizinisches Institut<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen</p>
+<p class="small">Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medizin</h4><ul>
+<li><a href="../medizin/">Übersicht</a></li><li><a href="../medizin/#schwerpunkte">Schwerpunkte</a></li>
+<li><a href="../inuspherese-zentrum-stuttgart/">INUSpherese®</a></li><li><a href="../medizin/help-apherese/">H.E.L.P.-Apherese</a></li><li><a href="../umweltmedizin/">Umweltmedizin</a></li><li><a href="../darmgesundheit/">Darm und Verdauung</a></li><li><a href="../energie-check/">Energie-Kompass</a></li>
+<li><a href="../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></li><li><a href="../labordiagnostik/">Diagnostik</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Übersicht</a></li><li><a href="../longevity/check/">Longevity Kompass</a></li>
+<li><a href="../longevity/nad-infusion/">NAD+</a></li><li><a href="../longevity/infusionen/">Infusionsmenü</a></li>
+<li><a href="../longevity/preise/">Preise</a></li></ul></div>
+<div><h4>Praxis</h4><ul>
+<li><a href="../terminvereinbarung/">Termin und Kontakt</a></li><li><a href="../ihr-besuch/">Ihr Besuch bei uns</a></li>
+<li><a href="../kosten/">Kosten und Erstattung</a></li><li><a href="./">Gutscheine</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<h4 style="margin-top:22px">Über uns</h4><ul>
+<li><a href="../ueber-uns/">Über UMI Stuttgart</a></li><li><a href="../ueber-uns/#team">Team</a></li><li><a href="../praxis/">Unsere Räume</a></li>
+<li><a href="../karriere-stellenangebote-jobs/">Karriere</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../impressum/">Impressum</a> · <a href="../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="../widerruf/" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<script src="../assets/js/umi.js?v=88550355" defer></script>
+<script src="../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

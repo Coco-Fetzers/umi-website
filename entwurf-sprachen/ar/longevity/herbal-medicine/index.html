@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herbal Medicine: استشارة النباتات الطبية في شتوتغارت · UMI Longevity</title>
+<meta name="description" content="فهم النباتات الطبية، استخدامها بأمان، تحضيرها بأنفسكم: استشارة مع مستشارتنا في طب الأعشاب Evelyn Gentsch، أيضًا لسن انقطاع الطمث. UMI Stuttgart.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/longevity/herbal-medicine/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/longevity/pflanzenwissen/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Herbal Medicine: استشارة النباتات الطبية في شتوتغارت · UMI Longevity">
+<meta property="og:description" content="فهم النباتات الطبية، استخدامها بأمان، تحضيرها بأنفسكم: استشارة مع مستشارتنا في طب الأعشاب Evelyn Gentsch، أيضًا لسن انقطاع الطمث. UMI Stuttgart.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل هذا علاج؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. الاستشارة تثقيف صحي. لا تضع Evelyn Gentsch تشخيصات ولا تعالج أمراضًا. عند وجود شكاوى يُرجى التحدث أولًا مع طبيبتنا."}}, {"@type": "Question", "name": "ماذا أحضر معي؟", "acceptedAnswer": {"@type": "Answer", "text": "أنواع الشاي أو المستحضرات النباتية أو المكمّلات الغذائية التي تتناولونها بالفعل، ويمكن أيضًا صورة العبوة، وقائمة بأدويتكم."}}, {"@type": "Question", "name": "هل يدفع التأمين الصحي؟", "acceptedAnswer": {"@type": "Answer", "text": "عادةً لا. الاستشارة ليست خدمة طبية. يسعدنا إخباركم بالتكاليف مسبقًا."}}]}</script>
+</head>
+<body class="lon" data-seite="ar/longevity/herbal-medicine">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../../longevity/pflanzenwissen/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/longevity/herbal-medicine/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/longevity/herbal-medicine/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/longevity/herbal-medicine/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/longevity/herbal-medicine/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/longevity/herbal-medicine/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../../zh/longevity/herbal-medicine/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../../inuspherese/">INUSpheresis®‎</a><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a><a href="../">طول العمر</a><a href="../../internal-medicine/">الفحوصات الشاملة</a><a href="../../vouchers/" class="hl">قسائم الهدايا</a><a href="../../your-visit/" class="mob-only">زيارتكم</a><a href="../../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a> › <a href="../">UMI Longevity</a> › Herbal Medicine</nav><span class="eyebrow">التكميل · UMI Longevity</span>
+<h1>Herbal Medicine لحياتكم اليومية</h1>
+<p class="lead">فهم النباتات الطبية، استخدامها بأمان، تحضيرها بأنفسكم. ترافق النباتات البشر منذ قرون. لكن أي شاي يناسبكم، وما الذي يجب مراعاته في الجودة والتحضير، وما الذي يتوافق مع الأدوية أو المكمّلات الغذائية؟ تخصص مستشارتنا في طب الأعشاب Evelyn Gentsch الوقت لأسئلتكم وتمنحكم معرفة يمكنكم تطبيقها مباشرة في المنزل.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز استشارة</a><a class="btn ghost" href="tel:+4971140795002">اتصال</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#6F806E" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة لموقعنا باللغة الألمانية. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white" id="themen"><div class="wrap"><span class="eyebrow">المواضيع</span><h2>عمّ يمكننا التحدث</h2>
+<div class="grid g3" style="margin-top:24px"><div class="card"><h3>Herbal Medicine لسن انقطاع الطمث</h3><p>أي النباتات تُستخدم تقليديًا في هذه المرحلة من الحياة، وما يقوله البحث عنها، وكيف تدمجونها في حياتكم اليومية.</p></div><div class="card"><h3>عبور الخريف والشتاء بصحة جيدة</h3><p>أنواع الشاي وأعشاب المطبخ والعادات للموسم البارد.</p></div><div class="card"><h3>كورس ربيعي بالأعشاب</h3><p>المواد المُرّة والأعشاب البرية ومطبخ ربيعي خفيف.</p></div><div class="card"><h3>النوم بهدوء والبقاء مطمئنين</h3><p>نباتات وطقوس للمساء.</p></div><div class="card"><h3>العائلة والأطفال</h3><p>للآباء: ما الذي ينتمي إلى صيدلية الأعشاب المنزلية، وأي أنواع الشاي واللفائف والكمادات أثبتت فائدتها في الحياة العائلية، وكيف تعرفون متى يجب أن يذهب طفلكم إلى طبيب الأطفال.</p></div></div></div></section>
+<section id="wechseljahre"><div class="wrap"><div style="max-width:760px"><p><b>مرافقة سن اليأس مع Herbal Medicine.</b> هبّات ساخنة وليالٍ مضطربة ومزاج متقلّب: كثير من النساء يرغبن في معرفة ما يمكنهن فعله بأنفسهن في هذه المرحلة. درست Evelyn Gentsch خلال تأهيلها كـ Phytopraktikerin (مستشارة في طب الأعشاب) النباتات المستخدمة في سن اليأس بعمق. وتشرح أيّ النباتات تُستخدم تقليديًا، وما المعروف عنها، وما الذي ينبغي الانتباه إليه فيما يخص الجودة والتداخلات.</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>سير العلاج</h2><ol class="steps"><li><b>الاستبيان</b> تملؤون مسبقًا استبيانًا قصيرًا.</li><li><b>الاستشارة</b> 45 أو 60 دقيقة حول أسئلتكم وحياتكم اليومية وما يعجبكم مذاقه.</li><li><b>الملخص</b> تحصلون عليه كتابيًا، مع النباتات وطرق التحضير ومصادر الشراء.</li></ol></div>
+<div class="box"><h3>من المفيد معرفته</h3><p style="margin:0">الاستشارة تثقيف صحي ولا تغني عن الفحص أو العلاج الطبي. لا تضع Evelyn Gentsch تشخيصات ولا تعالج أمراضًا. إذا كانت لديكم شكاوى أو كنتِ حاملًا أو تتناولون أدوية بانتظام، يُرجى التحدث أولًا مع طبيبتنا أو طبيب الأسرة. وبالنسبة للأطفال لا تغني الاستشارة عن زيارة عيادة طبيب الأطفال.</p></div>
+</div></div></section>
+<section><div class="wrap"><div class="grid g2">
+<div class="box"><h3>التكاليف</h3><table class="price-table">
+<tr><td style="white-space:normal;font-weight:400">استشارة Herbal Medicine، ‏60 دقيقة، مع ملخص مكتوب</td><td>89 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400">استشارة Herbal Medicine، ‏45 دقيقة</td><td>69 €</td></tr>
+<tr><td style="white-space:normal;font-weight:400">استشارة متابعة، 30 دقيقة</td><td>49 €</td></tr></table>
+<p class="small muted" style="margin:12px 0 0">الأسعار شاملة 19 % ضريبة القيمة المضافة. الاستشارة ليست خدمة طبية ولا يعوّضها التأمين الصحي عادةً. يسعدنا إخباركم بالتكاليف مسبقًا.</p></div>
+<div class="box"><h3>يتناسب جيدًا مع ذلك</h3><p> <a href="../supplement-analysis/">Nutrient Compass</a> يُظهر المغذيات التي تنقصكم. <a href="../check/">Longevity Compass</a> يُظهر أين تقفون صحيًا.</p></div>
+</div></div></section>
+<section><div class="wrap"><h2>من يعتني بكم</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch، ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>ممرضة أطفال مُجازة، Phytopraktikerin (مستشارة في طب الأعشاب)</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">تعرّفوا على الفريق كاملًا</a></p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>أسئلة وأجوبة</h2><details><summary>هل هذا علاج؟</summary><div>لا. الاستشارة تثقيف صحي. لا تضع Evelyn Gentsch تشخيصات ولا تعالج أمراضًا. عند وجود شكاوى يُرجى التحدث أولًا مع طبيبتنا.</div></details><details><summary>ماذا أحضر معي؟</summary><div>أنواع الشاي أو المستحضرات النباتية أو المكمّلات الغذائية التي تتناولونها بالفعل، ويمكن أيضًا صورة العبوة، وقائمة بأدويتكم.</div></details><details><summary>هل يدفع التأمين الصحي؟</summary><div>عادةً لا. الاستشارة ليست خدمة طبية. يسعدنا إخباركم بالتكاليف مسبقًا.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>هل تودّون إهداء أحدهم وقتًا لصحته؟ تبدأ قسائم الهدايا لدينا من 50 € وهي صالحة لجميع الخدمات.</p><a href="../../vouchers/" class="btn ghost small">إلى قسائم الهدايا</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI الطب</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®‎</a></li><li><a href="../../help-apheresis/">فصادة H.E.L.P.‎</a></li>
+<li><a href="../../internal-medicine/">الطب الباطني والفحوصات الشاملة</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../">نظرة عامة</a></li><li><a href="../check/">Longevity Compass</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../../contact/">المواعيد والتواصل</a></li><li><a href="../../your-visit/">زيارتكم</a></li>
+<li><a href="../../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">البيانات القانونية</a> · <a href="../../privacy/">الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../voucher-terms/">شروط القسائم</a> · <a href="../../withdrawal/" class="widerruf-link">إلغاء عقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

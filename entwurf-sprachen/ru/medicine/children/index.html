@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Натуропатия для детей в Штутгарте · UMI Медицина</title>
+<meta name="description" content="Натуропатическое сопровождение детей у Heilpraktikerin Aurelia Bürgler в UMI Штутгарт-Файинген: время для беседы, гомеопатия, цветы Баха, восстановление кишечника, фантазийные путешествия.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ru/medicine/children/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/kinder/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/children/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/children/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/children/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/children/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/children/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/children/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/children/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/kinder/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Натуропатия для детей в Штутгарте · UMI Медицина">
+<meta property="og:description" content="Натуропатическое сопровождение детей у Heilpraktikerin Aurelia Bürgler в UMI Штутгарт-Файинген: время для беседы, гомеопатия, цветы Баха, восстановление кишечника, фантазийные путешествия.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Заменяет ли это посещение педиатра?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. При острых, сильных или неясных жалобах Ваш ребёнок прежде всего должен попасть к педиатру. Натуропатическое сопровождение — дополнительное предложение, по согласованию с врачебным лечением."}}, {"@type": "Question", "name": "С какого возраста можно приводить ребёнка?", "acceptedAnswer": {"@type": "Answer", "text": "Мы сопровождаем детей любого возраста. С маленькими детьми всегда присутствует один из родителей, с подростками мы вместе обсуждаем, как будет удобно всем."}}, {"@type": "Question", "name": "Как проходит первый приём?", "acceptedAnswer": {"@type": "Answer", "text": "Мы уделяем время беседе с Вами и Вашим ребёнком: что его занимает, как он спит и ест, что произошло в последнее время? Затем обсуждаем, какое сопровождение подходит."}}, {"@type": "Question", "name": "Кто это оплачивает?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги Heilpraktikerin рассчитываются по тарифу для Heilpraktiker (GebüH) и оплачиваются самостоятельно. Некоторые частные дополнительные страховки возмещают часть. Стоимость Вы узнаете заранее."}}]}</script>
+</head>
+<body class="med" data-seite="ru/medicine/children">
+<a class="skip" href="#inhalt">Перейти к содержанию</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie и статистика</h2>
+<p class="einw-text" id="einw-text">Мы хотим понимать, как используется наш сайт и какая реклама приводит к нам пациентов. Для этого мы, только с Вашего согласия, используем Google Analytics и Google Ads. Вы можете в любой момент изменить свой выбор внизу страницы в разделе «Настройки cookie». Подробнее в нашей <a href="../../privacy/#cookies">политике конфиденциальности</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Принять все</button>
+<button type="button" class="btn small" data-einw="notwendig">Только необходимые</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Настройки</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Необходимые:</b> сохраняет только Ваш выбор на этом устройстве. Всегда активно.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Статистика</b> (Google Analytics)<small>Показывает нам, какие страницы посещают и где сложно сориентироваться.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Маркетинг</b> (Google Ads, измерение рекламы, без персонализированной рекламы)<small>Показывает нам, приводят ли визиты через нашу рекламу в Google к звонкам, записям на приём или покупке сертификатов.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Сохранить выбор</button>
+</div>
+</div>
+<div class="preview-bar">Предпросмотр нового сайта · не опубликован</div><nav class="sprachleiste" aria-label="Язык"><div class="wrap"><a href="../../../medizin/kinder/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/medicine/children/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/medicine/children/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/medicine/children/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/medicine/children/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><b aria-current="true" lang="ru"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></b><a href="../../../ar/medicine/children/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/medicine/children/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, главная страница"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Меню</button>
+<nav class="nav" id="hauptmenue" aria-label="Главное меню"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">Аферез H.E.L.P.</a><a href="../../longevity/">Longevity</a><a href="../../internal-medicine/">Чек-апы</a><a href="../../vouchers/" class="hl">Сертификаты</a><a href="../../your-visit/" class="mob-only">Ваш визит</a><a href="../../contact/" class="mob-only">Запись и контакты</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Навигационная цепочка"><a href="../../">Главная</a> › <a href="../">UMI Медицина</a> › Дети</nav><span class="eyebrow">UMI Медицина · у нашей Heilpraktikerin</span>
+<h1>Дети — не маленькие взрослые.</h1>
+<p class="lead">Выше, быстрее, дальше: уже сегодня дети оказываются между экраном, давлением успеваемости и плотным расписанием. Детской душе часто не хватает времени расти в своём темпе. Наша Heilpraktikerin Aurelia Bürgler сопровождает детей и их родителей методами натуропатии, бережно и не спеша.</p>
+<div class="btns"><a class="btn" href="tel:+4971140795002">Позвонить: +49 711 40795002</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/kinder.jpg" alt="Двое детей расслабленно лежат на траве" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">Это перевод нашего немецкого сайта. Переписка с персоналом практики ведётся на немецком или английском языке. Онлайн-запись через Doctolib, формы и счета — на немецком языке. Пишите нам: <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="tight"><div class="wrap"><div class="note"><b>Если Вас это интересует, пожалуйста, позвоните нам.</b> Мы обсудим с Вами, как можем сопровождать Вашего ребёнка.</div></div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Когда родители приходят к нам</h2>
+<p>Электронные медиа, давление в школе, перемены в семье, недостаток движения или несбалансированное питание: многое из этого дети чувствуют, даже если не могут сказать. Родители приходят к нам, если их ребёнок, например,</p>
+<ul class="checklist"><li>плохо засыпает или часто просыпается</li><li>тревожен или беспокоен</li><li>с трудом концентрируется</li><li>часто жалуется на боли в животе или проблемы с пищеварением</li><li>склонен к кожным высыпаниям</li><li>часто подхватывает инфекции</li><li>жалуется на головные боли</li></ul>
+<p class="small">Пожалуйста, сначала покажите такие жалобы педиатру. Мы сопровождаем дополнительно.</p></div>
+<div><h2>Как мы сопровождаем</h2>
+<ol class="steps"><li><b>Консультация</b> с Вами и Вашим ребёнком, спокойно и на равных.</li><li><b>Общий план</b> с учётом возраста, повседневной жизни и того, что нравится Вашему ребёнку.</li><li><b>Сопровождение</b> мягкими методами натуропатии и упражнениями, которые Ваш ребёнок может делать и дома.</li></ol>
+</div></div></div></section>
+<section id="methoden"><div class="wrap">
+<span class="eyebrow">Натуропатия для детей</span><h2>С чем мы работаем</h2>
+<div class="grid g4" style="margin-top:24px">
+<div class="card"><span class="tag">Натуропатия</span><h3>Гомеопатия</h3><p>Подбирается после подробной беседы о Вашем ребёнке.</p></div>
+<div class="card"><span class="tag">Натуропатия</span><h3>Цветы Баха</h3><p>Как мягкое сопровождение в периоды, которые сейчас трудны для Вашего ребёнка.</p></div>
+<div class="card"><span class="tag">Кишечник</span><h3>Восстановление кишечной флоры</h3><p>Например, после антибиотикотерапии, с советами по питанию для семейной жизни.</p></div>
+<div class="card"><span class="tag">Участие</span><h3>Упражнения для пальцев и фантазийные путешествия</h3><p>Очень нравится детям: так они сами активно участвуют в своём сопровождении.</p></div>
+</div>
+<p class="small" style="margin-top:20px">Для гомеопатии и цветов Баха нет научного доказательства эффективности в смысле классической медицины. Мы применяем их дополнительно и открыто говорим Вам, что они могут и чего не могут.</p>
+</div></section>
+<section class="bg-white"><div class="wrap narrow"><div class="claim"><p>«Как терапевт и мать я вижу, как охотно дети участвуют в мягких методах. Дети — чувствительные существа. Им нужно всё время и вся любовь, особенно в этом быстром мире».</p><p class="small">Aurelia Bürgler, Heilpraktikerin (лицензированный государством специалист натуропатии, не врач)</p></div></div></section>
+<section><div class="wrap"><h2>Кто о Вас заботится</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-aurelia-buergler.jpg" alt="Aurelia Bürgler, Heilpraktikerin, терапевт по релаксации" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Aurelia Bürgler</h3><p>Heilpraktikerin, терапевт по релаксации</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">Познакомиться со всей командой</a></p></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Вопросы и ответы</h2><details><summary>Заменяет ли это посещение педиатра?</summary><div>Нет. При острых, сильных или неясных жалобах Ваш ребёнок прежде всего должен попасть к педиатру. Натуропатическое сопровождение — дополнительное предложение, по согласованию с врачебным лечением.</div></details><details><summary>С какого возраста можно приводить ребёнка?</summary><div>Мы сопровождаем детей любого возраста. С маленькими детьми всегда присутствует один из родителей, с подростками мы вместе обсуждаем, как будет удобно всем.</div></details><details><summary>Как проходит первый приём?</summary><div>Мы уделяем время беседе с Вами и Вашим ребёнком: что его занимает, как он спит и ест, что произошло в последнее время? Затем обсуждаем, какое сопровождение подходит.</div></details><details><summary>Кто это оплачивает?</summary><div>Услуги Heilpraktikerin рассчитываются по тарифу для Heilpraktiker (GebüH) и оплачиваются самостоятельно. Некоторые частные дополнительные страховки возмещают часть. Стоимость Вы узнаете заранее.</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>Хотите подарить кому-то время для здоровья? Наши подарочные сертификаты — от 50 €, действуют на все услуги.</p><a href="../../vouchers/" class="btn ghost small">К сертификатам</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Медицина</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Институт экологической медицины<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Германия</p>
+<p class="small">Телефон <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Медицина</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">Аферез H.E.L.P.</a></li>
+<li><a href="../../internal-medicine/">Терапия и чек-апы</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">Обзор</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Практика</h4><ul>
+<li><a href="../../contact/">Запись и контакты</a></li><li><a href="../../your-visit/">Ваш визит</a></li>
+<li><a href="../../vouchers/">Сертификаты</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Отзывы в Google</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Часы работы: Понедельник–пятница, 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Выходные данные</a> · <a href="../../privacy/">Конфиденциальность</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Настройки cookie</button></span> · <a href="../../voucher-terms/">Условия сертификатов</a> · <a href="../../withdrawal/" class="widerruf-link">Отказ от договора</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Позвонить</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Записаться</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

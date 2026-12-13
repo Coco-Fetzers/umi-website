@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What studies on apheresis show · UMI Stuttgart</title>
+<meta name="description" content="Studies on INUSpheresis® and related apheresis procedures, sorted by measured values: PFAS, microplastics, inflammation markers, blood lipids, Lp(a). With the limits of each study.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/en/studies/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/studien/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/studies/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/studies/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/studies/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/studies/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/studies/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/studies/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/studies/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/studien/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="What studies on apheresis show · UMI Stuttgart">
+<meta property="og:description" content="Studies on INUSpheresis® and related apheresis procedures, sorted by measured values: PFAS, microplastics, inflammation markers, blood lipids, Lp(a). With the limits of each study.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="med" data-seite="en/studies">
+<a class="skip" href="#inhalt">Skip to content</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies and statistics</h2>
+<p class="einw-text" id="einw-text">We would like to understand how our website is used and which ads bring patients to us. For this, and only with your consent, we use Google Analytics and Google Ads. You can change your choice at any time under “Cookie settings” at the bottom of the page. More in our <a href="../privacy/#cookies">privacy policy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accept all</button>
+<button type="button" class="btn small" data-einw="notwendig">Necessary only</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Settings</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessary:</b> only stores your choice on this device. Always active.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistics</b> (Google Analytics)<small>Shows us which pages are visited and where people find it hard to find their way.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, ad measurement, no personalised advertising)<small>Shows us whether visits via our Google ads lead to calls, appointment bookings or voucher purchases.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Save selection</button>
+</div>
+</div>
+<div class="preview-bar">Preview of the new website · not public</div><nav class="sprachleiste" aria-label="Language"><div class="wrap"><a href="../../studien/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><b aria-current="true" lang="en"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></b><a href="../../fr/studies/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/studies/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/studies/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/studies/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/studies/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/studies/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../" aria-label="UMI Stuttgart, home page"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Main menu"><a href="../inuspherese/">INUSpheresis®</a><a href="../help-apheresis/">H.E.L.P. Apheresis</a><a href="../longevity/">Longevity</a><a href="../internal-medicine/">Check-ups</a><a href="../vouchers/" class="hl">Vouchers</a><a href="../your-visit/" class="mob-only">Your visit</a><a href="../contact/" class="mob-only">Appointments and contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../">Home</a> › <a href="../inuspherese/">INUSpheresis</a> › Studies</nav><span class="eyebrow">Research · apheresis</span>
+<h1>What studies show</h1>
+<p class="lead">Most studies on INUSpheresis® and related apheresis procedures compare values before and after treatment. We have sorted them by measured values and noted the limits of each study. Whether a procedure is suitable for you is clarified by our doctor in a personal consultation.</p>
+<div class="btns"></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#BCC8CF" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#5F6770" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#6F8796"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#6F8796"/></svg></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">This is an English translation of our German website. Our practice team is happy to correspond with you in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap">
+<h2 style="margin-top:0px">Environmental substances: PFAS and microplastics</h2><p style="max-width:760px">Whether environmental substances bound to proteins and fats in the blood can be reduced with apheresis procedures has been studied for several years.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR et al. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Experimental study with 34 people, two double filtrations each (INUSpheresis®)</p>
+<p><b>Result:</b> PFAS in the blood up to 25 % lower after two sessions (subgroup of 14 people). Polyethylene particles measured lower in 4 people.</p><p class="studie-grenze"><b>Limits:</b> Small subgroups, no control group. The authors work closely with the procedure.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Liu WS et al. · Bioengineering 2023 · Taiwan</p><p class="studie-art">Before-and-after study on double filtration (DFPP)</p>
+<p><b>Result:</b> After double filtration, PFOS, a common PFAS substance, and inflammation markers in the blood were lower.</p><p class="studie-grenze"><b>Limits:</b> No control group. Independent of the manufacturer of INUSpheresis®.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Gasiorowski R et al. · JAMA Network Open 2022 · Melbourne</p><p class="studie-art">Randomised study with 285 firefighters over 12 months</p>
+<p><b>Result:</b> Regular plasma donation every six weeks lowered PFAS levels in the blood by around 30 %, considerably more than in the control group.</p><p class="studie-grenze"><b>Limits:</b> A different procedure (plasma donation), but it shows that PFAS can be reduced via the plasma.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994130/" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Journal of Clinical Apheresis 2025</p><p class="studie-art">Case series on double filtration</p>
+<p><b>Result:</b> Heavy metals, volatile organic compounds and other environmental substances were found in the filter (eluate). The amounts varied widely.</p><p class="studie-grenze"><b>Limits:</b> Small number of cases.</p><p class="studie-link"><a href="https://doi.org/10.1002/jca.70060" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Scholkmann F, Gatti AM · Compounds 2022</p><p class="studie-art">Case report, one person</p>
+<p><b>Result:</b> Micro- and nanoparticles were detected with an electron microscope in the eluate of a double filtration.</p><p class="studie-grenze"><b>Limits:</b> Single case, no statement about the amount in the body.</p><p class="studie-link"><a href="https://doi.org/10.3390/compounds2040030" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">ClinicalTrials.gov NCT07658443 · ongoing</p><p class="studie-art">Registered study on double filtration (DFPP)</p>
+<p><b>Result:</b> Investigates whether double filtration reduces microplastics and PFAS in the blood.</p><p class="studie-grenze"><b>Limits:</b> No results yet.</p><p class="studie-link"><a href="https://clinicaltrials.gov/study/NCT07658443" target="_blank" rel="noopener">To the study</a></p></div></div><h2 style="margin-top:48px">Inflammation markers and clotting proteins</h2><p style="max-width:760px">Inflammation markers such as CRP and clotting proteins such as fibrinogen are large molecules and are therefore retained in the filter.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR et al. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Experimental study with 34 people, two double filtrations each (INUSpheresis®)</p>
+<p><b>Result:</b> CRP and fibrinogen were lower after the treatments.</p><p class="studie-grenze"><b>Limits:</b> No control group, measured shortly after treatment.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Study 2025 · retrospective analysis</p><p class="studie-art">Double filtration (DFPP), analysis of existing treatment data</p>
+<p><b>Result:</b> Inflammation indices calculated from the blood count were lower after double filtration.</p><p class="studie-grenze"><b>Limits:</b> Retrospective analysis, no control group.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/41237811/" target="_blank" rel="noopener">To the study</a></p></div></div><h2 style="margin-top:48px">Blood lipids and lipoprotein(a)</h2><p style="max-width:760px">Lipoprotein apheresis for greatly elevated Lp(a) is the best-studied field of application of apheresis.</p><div class="studien"><div class="studie"><p class="studie-quelle">Bornstein SR et al. · Brain Health 2026 · TU Dresden</p><p class="studie-art">Experimental study with 34 people, two double filtrations each (INUSpheresis®)</p>
+<p><b>Result:</b> LDL cholesterol and Lp(a) were lower after each session.</p><p class="studie-grenze"><b>Limits:</b> No control group.</p><p class="studie-link"><a href="https://doi.org/10.61373/bh026a.0024" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Klingel R et al. (Pro(a)LiFe) · Clinical Research in Cardiology 2017</p><p class="studie-art">Long-term observation of 170 people over five years</p>
+<p><b>Result:</b> Lipoprotein apheresis lowered Lp(a) by around two thirds per session. Serious cardiovascular events fell from 0.41 to 0.06 per year.</p><p class="studie-grenze"><b>Limits:</b> Before-and-after comparison without a control group, lipoprotein apheresis instead of INUSpheresis®.</p><p class="studie-link"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5352778/" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Yin X et al. · Thieme 2022</p><p class="studie-art">Article on precision medicine in apheresis</p>
+<p><b>Result:</b> Describes which blood lipid and metabolic values can be measured and specifically lowered in therapeutic apheresis.</p><p class="studie-grenze"><b>Limits:</b> Review, not a treatment study of its own.</p><p class="studie-link"><a href="https://doi.org/10.1055/a-1776-7943" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Connelly-Smith L et al. · Journal of Clinical Apheresis 2023</p><p class="studie-art">Guideline of the American Society for Apheresis (ASFA)</p>
+<p><b>Result:</b> Rates the quality of evidence for each apheresis procedure and field of application.</p><p class="studie-grenze"><b>Limits:</b> Guideline, mainly rates apheresis procedures other than INUSpheresis®.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/37017433/" target="_blank" rel="noopener">To the study</a></p></div></div><h2 style="margin-top:48px">Biological ageing: current research</h2><p style="max-width:760px">Whether apheresis procedures influence values associated with ageing is a young field of research. No promise can be derived from it.</p><div class="studien"><div class="studie"><p class="studie-quelle">Buck Institute et al. · Aging Cell 2025 · USA</p><p class="studie-art">Randomised, blinded study with a comparison group, 42 participants</p>
+<p><b>Result:</b> After plasma exchange, several epigenetic measurements of biological age showed lower values on average than before.</p><p class="studie-grenze"><b>Limits:</b> A different procedure (plasma exchange against albumin). Whether this improves health remains open.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40424097/" target="_blank" rel="noopener">To the study</a></p></div><div class="studie"><p class="studie-quelle">Study 2025 · TU Dresden</p><p class="studie-art">Before-and-after study with 12 people after INUSpheresis®</p>
+<p><b>Result:</b> Certain proteins associated with ageing were changed after treatment.</p><p class="studie-grenze"><b>Limits:</b> Very small group, no control group.</p><p class="studie-link"><a href="https://pubmed.ncbi.nlm.nih.gov/40233791/" target="_blank" rel="noopener">To the study</a></p></div></div>
+<h2 style="margin-top:48px">Background: how microplastics enter the body</h2>
+<ul class="studien-hg"><li><b>Qian N et al. · PNAS 2024:</b> Bottled water contained more than 100,000 plastic particles per litre, most of them nanoplastics. <a href="https://doi.org/10.1073/pnas.2300582121" target="_blank" rel="noopener">To the study</a></li><li><b>Yuan Z, Nag R, Cummins E · Science of the Total Environment 2022:</b> Review of how microplastics travel from water bodies via food to humans, and the health questions this raises. <a href="https://www.sciencedirect.com/science/article/pii/S0048969722008221" target="_blank" rel="noopener">To the study</a></li></ul>
+<p class="small muted" style="margin-top:32px">Research status: December 2026. The links lead to the original publications in journals, on PubMed or in the trial registry. This page does not replace medical advice.</p>
+</div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Questions about the evidence?</b> We are happy to discuss them in the information consultation on INUSpheresis®.</p><a href="../inuspherese/" class="btn ghost small">To INUSpheresis®</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institute for Environmental Medicine<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, Germany</p>
+<p class="small">Phone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../inuspherese/">INUSpheresis®</a></li><li><a href="../help-apheresis/">H.E.L.P. Apheresis</a></li>
+<li><a href="../internal-medicine/">Internal medicine and check-ups</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../longevity/">Overview</a></li><li><a href="../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>Practice</h4><ul>
+<li><a href="../contact/">Appointments and contact</a></li><li><a href="../your-visit/">Your visit</a></li>
+<li><a href="../vouchers/">Vouchers</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></li>
+<li><a href="../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Opening hours: Monday to Friday, 8:30 am to 4:30 pm</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../legal-notice/">Legal notice</a> · <a href="../privacy/">Privacy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie settings</button></span> · <a href="../voucher-terms/">Voucher terms</a> · <a href="../withdrawal/" class="widerruf-link">Cancel a contract</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Call</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+<script src="../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

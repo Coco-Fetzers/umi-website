@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regeneration Programmes：热疗、静脉氧疗、彩色激光 · UMI</title>
+<meta name="description" content="斯图加特的 Regeneration Programmes：全身热疗、静脉氧疗和彩色激光，按固定流程和预计价格作为疗程进行。">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/zh/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/medicine/regeneration-programmes/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/medizin/regenerationskuren/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Regeneration Programmes：热疗、静脉氧疗、彩色激光 · UMI">
+<meta property="og:description" content="斯图加特的 Regeneration Programmes：全身热疗、静脉氧疗和彩色激光，按固定流程和预计价格作为疗程进行。">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=e0fb8504">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=5837dcc3">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "哪种疗程适合我？", "acceptedAnswer": {"@type": "Answer", "text": "我们会在首诊中讨论。重要的是您的不适、既往病史以及您有多少时间。"}}, {"@type": "Question", "name": "可以组合疗程吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以，例如与输液组合。我们会与您协调流程。"}}, {"@type": "Question", "name": "我需要多久来一次？", "acceptedAnswer": {"@type": "Answer", "text": "全身热疗按次预约，次数共同商定，通常间隔数天到数周。静脉氧疗和彩色激光各 12 次，通常在数周内每周数次。具体方案我们共同确定。"}}]}</script>
+</head>
+<body class="med" data-seite="zh/medicine/regeneration-programmes">
+<a class="skip" href="#inhalt">跳至内容</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookie 与统计</h2>
+<p class="einw-text" id="einw-text">我们希望了解网站的使用情况，以及哪些广告将患者带到我们这里。为此，仅在您同意的情况下，我们使用 Google Analytics 和 Google Ads。您可随时在页面底部的“Cookie 设置”中更改您的选择。详情请见我们的 <a href="../../privacy/#cookies">隐私政策</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">全部接受</button>
+<button type="button" class="btn small" data-einw="notwendig">仅必要</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">设置</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>必要：</b> 仅在此设备上保存您的选择。始终启用。</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>统计</b> (Google Analytics)<small>让我们了解哪些页面被访问，以及哪里不易找到方向。</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>营销</b> （Google Ads，广告效果衡量，不含个性化广告）<small>让我们了解通过 Google 广告进入的访问是否带来了电话、预约或礼券购买。</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">保存选择</button>
+</div>
+</div>
+<div class="preview-bar">新网站预览 · 未公开</div><nav class="sprachleiste" aria-label="语言"><div class="wrap"><a href="../../../medizin/regenerationskuren/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/medicine/regeneration-programmes/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/medicine/regeneration-programmes/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/medicine/regeneration-programmes/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/medicine/regeneration-programmes/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/medicine/regeneration-programmes/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/medicine/regeneration-programmes/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><b aria-current="true" lang="zh"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></b></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart，首页"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">菜单</button>
+<nav class="nav" id="hauptmenue" aria-label="主菜单"><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">H.E.L.P. 血液分离</a><a href="../../longevity/">长寿健康</a><a href="../../internal-medicine/">健康检查</a><a href="../../vouchers/" class="hl">礼券</a><a href="../../your-visit/" class="mob-only">您的来访</a><a href="../../contact/" class="mob-only">预约与联系</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="导航路径"><a href="../../">首页</a> › <a href="../">UMI 医学</a> › Regeneration Programmes</nav><span class="eyebrow">套餐 · UMI 医学</span>
+<h1>Regeneration Programmes</h1>
+<p class="lead">三种方法，均以固定流程和预计价格作为疗程进行：全身热疗、静脉氧疗和血管内彩色激光。每个疗程都从医生咨询开始，我们会评估它是否适合您。</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15295907&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=integrative-sprechstunde-unklare-komplexe-beschwerden&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约首诊</a><a class="btn ghost" href="tel:+4971140795002">致电</a></div></div>
+<div class="hero-img"><img src="../../../assets/img/fotos/praxis-hyperthermie-liege.jpg" alt="诊所内的热疗床" width="1200" height="800" fetchpriority="high"></div>
+</div></section><div class="sprach-hinweis"><div class="wrap">本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。请发送邮件至 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>。</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="grid g3"><div class="card" id="hyperthermie"><span class="tag">可单次预约</span><h3>全身热疗</h3><p>使用水过滤红外线 A（von Ardenne 设备）将全身受控加温至约 38.5 至 40.5 °C，在医生监护下进行。每次约 1.5 至 3 小时，含休息阶段。</p><span class="price">每次约 €350</span><p class="small muted" style="margin:6px 0 0">另加一次性知情告知约 €30。需要多少次，我们共同商定。</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=15415853&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=beratungsgespraech-ganzkoerperhyperthermie&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约初步咨询</a></p></div><div class="card" id="oxyvenierung"><span class="tag">Regelsberger 法，12 次</span><h3>静脉氧疗</h3><p>使用专门设计的设备，将医用氧气分小份缓慢经静脉输入。输氧约需 10 至 30 分钟。</p><span class="price">约 €810</span><p class="small muted" style="margin:6px 0 0">单次约 €65，另加一次性知情告知约 €30（已含在疗程价格中）</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997982&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=oxyvenierung&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约静脉氧疗</a></p></div><div class="card" id="farblaser"><span class="tag">血管内彩色激光疗法，12 次</span><h3>彩色激光</h3><p>通过无菌光纤将特定波长的激光直接导入静脉（Weber Medical 设备）。每次约 20 至 60 分钟。</p><span class="price">约 €1,290</span><p class="small muted" style="margin:6px 0 0">单次约 €105，另加一次性知情告知约 €30（已含在疗程价格中）</p><p style="margin:auto 0 0;padding-top:12px"><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D=8997983&source=profile&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=farblaser&utm_term=umi-stuttgart" rel="noopener" target="_blank">预约彩色激光</a></p></div></div>
+<p style="margin-top:20px"><a href="../../whole-body-hyperthermia/">全身热疗详解</a></p></div></section><section class="bildband"><img src="../../../assets/img/fotos/band-hyperthermie.jpg" alt="全身热疗床" width="2000" height="800" loading="lazy"></section>
+<section id="verfahren"><div class="wrap"><span class="eyebrow">方法详解</span><h2>静脉氧疗和彩色激光的原理</h2>
+<div class="grid g2" style="margin-top:24px"><div class="box" id="oxyvenierung-details"><h3>Dr. Regelsberger 静脉氧疗</h3><p>静脉氧疗又称静脉氧气疗法，由专用设备将医用氧气以极小份量经静脉通路缓慢输入静脉。细小的氧气泡在血液中分布并被吸收。按照 Dr. Regelsberger 的治疗理念，其目的是调节血管和最细小的血管（微循环）。治疗期间您舒适地躺着，全程有人照护。</p><p><b>时长：</b> 输氧约需 10 至 30 分钟。通常在数周内每周进行数次。</p>
+<p style="margin-bottom:6px"><b>以下情况我们不进行治疗：</b></p><ul class="checklist"><li>急性严重疾病，如新近心肌梗死或中风</li><li>伴高热的急性感染或肺炎</li><li>心脏间隔缺损，包括卵圆孔未闭（PFO）</li><li>遗传性出血性毛细血管扩张症（Osler 病）</li><li>妊娠</li><li>肺栓塞后以及其他心肺疾病，仅在医生仔细评估后进行</li></ul></div><div class="box" id="farblaser-details"><h3>血管内彩色激光疗法</h3><p>血管内激光疗法又称激光血液照射，通过静脉通路置入无菌的极细光纤。光纤将特定波长的激光直接照射到流经的血液，根据程序为蓝、绿、黄、红或近红外光。该方法属于光生物调节：特定波长的光旨在激发细胞内依赖光的过程。我们使用 Weber Medical 的设备。</p><p><b>时长：</b> 每次约 20 至 60 分钟。通常进行一系列治疗，间隔一天到数天。</p>
+<p style="margin-bottom:6px"><b>以下情况我们不进行治疗：</b></p><ul class="checklist"><li>穿刺部位有炎症、感染或损伤</li><li>出血倾向增加或凝血障碍</li><li>循环不稳定或严重的急性疾病</li><li>对通路材料不耐受</li><li>会提高光敏性的药物，我们会事先检查</li></ul></div></div>
+<p class="small muted" style="margin-top:16px">某种方法是否适合您、需要多少次以及有哪些禁忌，我们的医生会在首次治疗前逐一评估。</p></div></section>
+<section><div class="wrap"><div class="split"><div><h2>疗程如何进行</h2><ol class="steps"><li><b>首诊</b> 我们确认是否适合以及适合哪种疗程，并排除禁忌症。</li><li><b>费用</b> 我们告知预计价格，如您希望，以书面费用估算形式提供。</li><li><b>预约</b> 数周内的固定预约，可方便地在线或在前台安排。</li><li><b>总结</b> 关于治疗过程和后续步骤的谈话。</li></ol></div>
+<div class="box"><h3>费用</h3><p>医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。</p><p style="margin:0"><a href="../../costs/">更多费用与报销信息（德语）</a></p></div></div></div></section>
+<section><div class="wrap"><h2>为您服务的团队</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))"><div class="person"><div class="ph"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle，医疗主任，内科医生" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Namrata Kafle</h3><p>医疗主任，内科医生</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-michaela-gusic.jpg" alt="Michaela Gusic，INUSpheresis® 中心负责人，肾内科护士" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Michaela Gusic</h3><p>INUSpheresis® 中心负责人，肾内科护士</p></div></div><div class="person"><div class="ph"><img src="../../../assets/img/team-evelyn-gentsch.jpg" alt="Evelyn Gentsch，注册儿科护士，Phytopraktikerin（植物疗法顾问）" loading="lazy" width="480" height="720"></div>
+<div class="tx"><h3>Evelyn Gentsch</h3><p>注册儿科护士，Phytopraktikerin（植物疗法顾问）</p></div></div></div>
+<p style="margin-top:20px"><a href="../../about-us/">认识整个团队</a></p></div></section><section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">套餐</span><h2>三种疗程合为一个套餐</h2>
+<div class="grid g2" style="margin-top:24px"><div class="card"><span class="tag">UMI Vital Profile · 约 50 项指标</span><h3>UMI Restart</h3><p>含 UMI Vital Profile 的健康检查，加 Regeneration Programme。</p><ul class="checklist"><li>医生咨询</li><li>自主神经系统（ANS）测量</li><li>实验室诊断：UMI Vital Profile</li><li>血气分析（BGA）<sup class="stern">*</sup></li><li>结果解读</li><li>全身热疗，6 次</li><li>静脉氧疗，12 次</li><li>彩色激光，12 次</li></ul><details class="labor"><summary>诊断详情</summary><ul class="checklist"><li>UMI Core Profile 的全部指标</li><li>脂蛋白(a)</li><li>维生素 B1、B2、B6、B12 和叶酸</li><li>Omega-3 指数</li><li>硒、锌、铜、锰</li><li>丙二醛（MDA）和氧化 LDL</li><li>转铁蛋白饱和度</li></ul><p class="small muted" style="margin:10px 0 0">可提供约 500 项实验室指标。咨询时也乐意选择其他指标。</p></details><p class="price">约 €5,140<span class="preis-davon">（含 UMI Vital Profile 化验约 €631）</span></p></div></div>
+<p class="small muted" style="margin-top:8px"><sup>*</sup> 2027 年初起提供</p><div class="hint" style="margin-top:20px"><p><b>我们的套餐仅为建议。</b> 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。</p></div><p class="small muted" style="margin-top:16px">所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。</p></div></section><section class="faq bg-paper"><div class="wrap narrow"><h2>问与答</h2><details><summary>哪种疗程适合我？</summary><div>我们会在首诊中讨论。重要的是您的不适、既往病史以及您有多少时间。</div></details><details><summary>可以组合疗程吗？</summary><div>可以，例如与输液组合。我们会与您协调流程。</div></details><details><summary>我需要多久来一次？</summary><div>全身热疗按次预约，次数共同商定，通常间隔数天到数周。静脉氧疗和彩色激光各 12 次，通常在数周内每周数次。具体方案我们共同确定。</div></details></div></section><section class="tight"><div class="wrap"><div class="hint"><p>想送给别人一份关注健康的时间吗？我们的礼券 €50 起，适用于所有服务。</p><a href="../../vouchers/" class="btn ghost small">前往礼券</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">医学</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – 环境医学研究所<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart-Vaihingen, 德国</p>
+<p class="small">电话 <a href="tel:+4971140795002">+49 711 40795002</a><br>电子邮件 <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI 医学</h4><ul>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">H.E.L.P. 血液分离</a></li>
+<li><a href="../../internal-medicine/">内科与健康检查</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">概览</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li></ul></div>
+<div><h4>诊所</h4><ul>
+<li><a href="../../contact/">预约与联系</a></li><li><a href="../../your-visit/">您的来访</a></li>
+<li><a href="../../vouchers/">礼券</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Google 评价</a></li>
+<li><a href="../../../">Deutsche Website</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">营业时间: 周一至周五 8:30–16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">法律声明</a> · <a href="../../privacy/">隐私</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie 设置</button></span> · <a href="../../voucher-terms/">礼券条款</a> · <a href="../../withdrawal/" class="widerruf-link">撤销合同</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">致电</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">预约</a></div>
+<script src="../../../assets/js/umi.js?v=88550355" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>
