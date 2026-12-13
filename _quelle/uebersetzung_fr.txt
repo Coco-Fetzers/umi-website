@@ -747,8 +747,8 @@ FR: Toujours en PDF par e-mail, que vous l’achetiez en ligne, au cabinet ou pa
 DE: Wie kann ich bezahlen?
 FR: Comment puis-je payer ?
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-FR: En ligne via notre prestataire de paiement Stripe, par exemple par carte bancaire, PayPal, Apple Pay ou Google Pay. La confirmation de paiement arrive immédiatement par e-mail, le bon en PDF peu après.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+FR: En ligne via notre prestataire de paiement Stripe, par exemple par carte bancaire, Klarna, Apple Pay ou Google Pay. La confirmation de paiement arrive immédiatement par e-mail, le bon en PDF peu après.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 FR: Puis-je me rétracter d’un bon acheté en ligne ?

@@ -759,8 +759,8 @@ EN: Always as a PDF by e-mail, whether you buy online, at the practice or by pho
 DE: Wie kann ich bezahlen?
 EN: How can I pay?
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-EN: Online via our payment provider Stripe, for example by credit card, PayPal, Apple Pay or Google Pay. The payment confirmation arrives immediately by e-mail, the voucher as a PDF shortly afterwards.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+EN: Online via our payment provider Stripe, for example by credit card, Klarna, Apple Pay or Google Pay. The payment confirmation arrives immediately by e-mail, the voucher as a PDF shortly afterwards.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 EN: Can I withdraw from a voucher bought online?

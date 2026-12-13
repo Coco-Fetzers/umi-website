@@ -747,8 +747,8 @@ AR: دائمًا بصيغة PDF عبر البريد الإلكتروني، سو�
 DE: Wie kann ich bezahlen?
 AR: كيف يمكنني الدفع؟
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-AR: عبر الإنترنت من خلال مزوّد الدفع Stripe، مثلًا ببطاقة الائتمان أو PayPal أو Apple Pay أو Google Pay. يصل تأكيد الدفع فورًا عبر البريد الإلكتروني، والقسيمة بصيغة PDF بعد ذلك بقليل.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+AR: عبر الإنترنت من خلال مزوّد الدفع Stripe، مثلًا ببطاقة الائتمان أو Klarna أو Apple Pay أو Google Pay. يصل تأكيد الدفع فورًا عبر البريد الإلكتروني، والقسيمة بصيغة PDF بعد ذلك بقليل.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 AR: هل يمكنني العدول عن قسيمة اشتريتها عبر الإنترنت؟

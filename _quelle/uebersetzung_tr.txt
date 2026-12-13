@@ -747,8 +747,8 @@ TR: Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta il
 DE: Wie kann ich bezahlen?
 TR: Nasıl ödeyebilirim?
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-TR: Ödeme hizmeti sağlayıcımız Stripe üzerinden çevrimiçi, örneğin kredi kartı, PayPal, Apple Pay veya Google Pay ile. Ödeme onayı hemen e-posta ile gelir, PDF çek kısa süre sonra.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+TR: Ödeme hizmeti sağlayıcımız Stripe üzerinden çevrimiçi, örneğin kredi kartı, Klarna, Apple Pay veya Google Pay ile. Ödeme onayı hemen e-posta ile gelir, PDF çek kısa süre sonra.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 TR: Çevrimiçi aldığım bir hediye çekinden cayabilir miyim?

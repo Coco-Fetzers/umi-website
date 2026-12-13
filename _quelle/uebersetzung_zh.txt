@@ -747,8 +747,8 @@ ZH: 无论在线、在诊所还是电话购买，均以 PDF 形式通过电子�
 DE: Wie kann ich bezahlen?
 ZH: 如何付款？
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-ZH: 通过我们的支付服务商 Stripe 在线付款，例如信用卡、PayPal、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+ZH: 通过我们的支付服务商 Stripe 在线付款，例如信用卡、Klarna、Apple Pay 或 Google Pay。付款确认会立即通过电子邮件发送，PDF 礼券随后不久送达。
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 ZH: 在线购买的礼券可以撤销吗？

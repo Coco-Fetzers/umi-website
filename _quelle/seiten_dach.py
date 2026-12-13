@@ -350,7 +350,7 @@ def gutscheine():
         ("Wie bekomme ich den Gutschein?",
          f"Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn {C.GUTSCHEIN_LIEFERZEIT}. Sie können ihn ausdrucken oder direkt weiterleiten."),
         ("Wie kann ich bezahlen?",
-         "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."),
+         "Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach."),
         ("Kann ich einen online gekauften Gutschein widerrufen?",
          f"Ja, innerhalb von 14 Tagen nach dem Kauf ohne Angabe von Gründen. Am einfachsten über {a('widerruf/', 'Vertrag widerrufen')}, Sie bekommen eine Eingangsbestätigung. Den Betrag erstatten wir über dasselbe Zahlungsmittel."),
         ("Was passiert, wenn eine Behandlung mehr oder weniger kostet?",
