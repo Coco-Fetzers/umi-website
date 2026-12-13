@@ -747,8 +747,8 @@ RU: Всегда в формате PDF по электронной почте �
 DE: Wie kann ich bezahlen?
 RU: Как можно оплатить?
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-RU: Онлайн через нашего платёжного провайдера Stripe, например кредитной картой, Klarna, Apple Pay или Google Pay. Подтверждение оплаты приходит сразу по электронной почте, сертификат в формате PDF — вскоре после этого.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+RU: Онлайн через нашего платёжного провайдера Stripe, например кредитной картой, PayPal, Apple Pay или Google Pay. Подтверждение оплаты приходит сразу по электронной почте, сертификат в формате PDF — вскоре после этого.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 RU: Могу ли я отказаться от сертификата, купленного онлайн?

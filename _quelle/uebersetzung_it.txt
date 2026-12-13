@@ -747,8 +747,8 @@ IT: Sempre in PDF via e-mail, che lo acquisti online, in studio o per telefono. 
 DE: Wie kann ich bezahlen?
 IT: Come posso pagare?
 
-DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, Klarna, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
-IT: Online tramite il nostro fornitore di pagamenti Stripe, ad esempio con carta di credito, Klarna, Apple Pay o Google Pay. La conferma di pagamento arriva subito via e-mail, il buono in PDF poco dopo.
+DE: Online über unseren Zahlungsanbieter Stripe, zum Beispiel per Kreditkarte, PayPal, Apple Pay oder Google Pay. Die Zahlungsbestätigung kommt sofort per E-Mail, der Gutschein als PDF kurz danach.
+IT: Online tramite il nostro fornitore di pagamenti Stripe, ad esempio con carta di credito, PayPal, Apple Pay o Google Pay. La conferma di pagamento arriva subito via e-mail, il buono in PDF poco dopo.
 
 DE: Kann ich einen online gekauften Gutschein widerrufen?
 IT: Posso recedere da un buono acquistato online?
