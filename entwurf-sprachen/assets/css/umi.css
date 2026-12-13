@@ -426,7 +426,8 @@ h1 em,h2 em{color:var(--muted)}
 .hero-start h1{max-width:760px;color:#fff}
 .hero-start h1 em{color:#fff;text-shadow:0 1px 14px rgba(46,52,58,.55)}
 .hero-start .lead{max-width:620px;color:rgba(255,255,255,.92)}
-.hero-start .eyebrow{color:#fff}
+.hero-start .eyebrow{color:#fff;text-shadow:0 1px 10px rgba(46,52,58,.6)}
+.eyebrow .eb-teil{display:block}.eyebrow .eb-teil+.eb-teil{margin-top:4px}
 .hero-start .btn{background:var(--shell);color:var(--slate-deep);border-color:var(--shell)}
 .hero-start .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .hero-start .btn:hover{background:#fff;color:var(--slate-deep)}
