@@ -77,7 +77,7 @@ find . -maxdepth 1 -type f \( -name '*.md' -o -name '*.zip' \) -delete
 fehler=0
 n=$( (grep -rl 'buy.stripe.com/test_' --include='*.html' --include='*.js' . || true) | wc -l | tr -d ' ')
 (( n == 0 )) || { echo "FEHLER: Stripe-Testlinks in $n Dateien"; fehler=1; }
-erlaubt='^\./(leistungen|gutscheine/danke|gutscheine/wunschbetrag|medizin/apherese-programm|inuspherese-lp|longevity/apherese-reset|hyperthermie|alzheimer-demenz_lp)/index\.html$|^\./404\.html$'
+erlaubt='^\./(leistungen|gutscheine/danke|gutscheine/wunschbetrag|medizin/apherese-programm|inuspherese-lp|longevity/apherese-reset|hyperthermie|alzheimer-demenz_lp|[a-z][a-z]/vouchers/custom-amount)/index\.html$|^\./404\.html$'
 ni=$( (grep -rl 'name="robots" content="noindex' --include='*.html' . || true) | grep -vE "$erlaubt" || true)
 [[ -z $ni ]] || { echo "FEHLER: unerwartet auf noindex:"; echo "$ni"; fehler=1; }
 grep -q 'https://umi-stuttgart.de/' sitemap.xml || { echo "FEHLER: sitemap.xml ohne Live-Domain"; fehler=1; }
