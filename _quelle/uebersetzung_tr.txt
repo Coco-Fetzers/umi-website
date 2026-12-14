@@ -214,10 +214,10 @@ DE: Alle im Team kennenlernen
 TR: Tüm ekibi tanıyın
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-TR: Tıbbi hizmetler Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Belirtilen fiyat tahmini bir tutardır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.
+TR: Tıbbi hizmetler GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Belirtilen fiyat tahmini bir tutardır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-TR: Tıbbi hizmetler, ücreti kendiniz ödeseniz bile Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Bu nedenle belirtilen fiyat tahmini bir tutardır. Bize sorun, sizi önceden neyin beklediğini açıkça söyleriz. İsterseniz yazılı maliyet tahmini alırsınız. Özel sağlık sigortaları önleyici hizmetleri genellikle karşılamaz.
+TR: Tıbbi hizmetler, ücreti kendiniz ödeseniz bile GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Bu nedenle belirtilen fiyat tahmini bir tutardır. Bize sorun, sizi önceden neyin beklediğini açıkça söyleriz. İsterseniz yazılı maliyet tahmini alırsınız. Özel sağlık sigortaları önleyici hizmetleri genellikle karşılamaz.
 
 DE: Unsere Pakete sind Vorschläge.
 TR: Paketlerimiz birer öneridir.
@@ -229,10 +229,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 TR: Yaklaşık 500 laboratuvar değeri kullanımımızdadır. Tıbbi açıdan anlamlıysa veya siz isterseniz, danışmanlıkta başka değerleri de memnuniyetle seçeriz. Kapsamı sizinle önceden konuşuruz.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-TR: Tüm fiyatlar yaklaşıktır: Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
+TR: Tüm fiyatlar yaklaşıktır: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-TR: Tüm fiyatlar yaklaşıktır: Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
+TR: Tüm fiyatlar yaklaşıktır: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız, tutar gerçek kapsama göre belirlenir. İsterseniz önceden maliyet tahmini alırsınız.
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 TR: Yaklaşık 500 laboratuvar değeri mevcut. Danışmanlıkta başka değerleri de memnuniyetle seçeriz.
@@ -262,7 +262,7 @@ DE: Preis: ca. {€}
 TR: Fiyat: yakl. {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-TR: · GOÄ’ye göre, istek üzerine maliyet tahmini
+TR: · GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre, istek üzerine maliyet tahmini
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 TR: Tablodaki sayılar: pakete dahil adet.
@@ -988,7 +988,7 @@ DE: www.aerztekammer-bw.de
 TR: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-TR: Landesärztekammer Baden-Württemberg meslek kuralları, Baden-Württemberg Sağlık Meslekleri Odası Yasası (Heilberufe-Kammergesetz) ve Alman Hekim Ücret Tarifesi (GOÄ) geçerlidir. Düzenlemeler Landesärztekammer’in web sitesinde yer alır.
+TR: Landesärztekammer Baden-Württemberg meslek kuralları, Baden-Württemberg Sağlık Meslekleri Odası Yasası (Heilberufe-Kammergesetz) ve GOÄ (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) geçerlidir. Düzenlemeler Landesärztekammer’in web sitesinde yer alır.
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 TR: Heilpraktikerin: Aurelia Bürgler. Meslek unvanı Heilpraktikerin, Alman Heilpraktiker Yasası’na (Heilpraktikergesetz) göre izinli. Faturalandırma Heilpraktiker ücret tarifesine (GebüH) göre.
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 TR: Takip tedavileri, her biri
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-TR: GOÄ’ye göre tahmini maliyetler, istek üzerine maliyet tahmini
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre tahmini maliyetler, istek üzerine maliyet tahmini
 
 DE: Als festes Paket:
 TR: Sabit paket olarak:
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 TR: H.E.L.P. aferezi
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-TR: mevcut olacaktır. GOÄ’ye göre tahmini maliyetler:
+TR: mevcut olacaktır. GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre tahmini maliyetler:
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 TR: Birkaç gün içinde iki seans, bilgilendirme görüşmesi dahil
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 TR: H.E.L.P. aferezinin maliyeti nedir?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-TR: H.E.L.P. aferezini 2027 başından itibaren sunacağız. GOÄ’ye göre tahmini maliyetler: bilgilendirme görüşmesi yakl. {€}, bilgilendirme görüşmesi dahil birkaç gün içinde iki seans yakl. {€}, her ek seans yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
+TR: H.E.L.P. aferezini 2027 başından itibaren sunacağız. GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre tahmini maliyetler: bilgilendirme görüşmesi yakl. {€}, bilgilendirme görüşmesi dahil birkaç gün içinde iki seans yakl. {€}, her ek seans yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 TR: H.E.L.P. aferezinin size uygun olup olmadığına birlikte karar veririz,
@@ -2592,7 +2592,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 TR: Hangi hizmetin anlamlı olduğuna hekim görüşmesinde karar verilir. İstenen bir hizmet tıbbi nedenlerle uygulanamazsa, hediye çeki başka hizmetler için kullanılabilir. Bu mümkün değilse kalan değeri iade ederiz.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-TR: Hekim hizmetleri Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırılır. Hediye çeki faturaya mahsup edilir. Kalan değer bakiye olarak korunur, aşan tutar normal şekilde ödenir.
+TR: Hekim hizmetleri GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Hediye çeki faturaya mahsup edilir. Kalan değer bakiye olarak korunur, aşan tutar normal şekilde ödenir.
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 TR: Madde 3’te aksi düzenlenmedikçe nakit ödeme yapılmaz.
@@ -2682,7 +2682,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 TR: UMI Stuttgart’ta bir tedavi ne kadar tutar?
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-TR: Özel bir muayenehaneyiz ve Alman Hekim Ücret Tarifesi’ne (GOÄ) göre faturalandırırız. Maliyetleri önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız.
+TR: Özel bir muayenehaneyiz ve GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız. Maliyetleri önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız.
 
 DE: Vorgespräch buchen
 TR: Ön görüşme için randevu al
@@ -2694,7 +2694,7 @@ DE: UMI Laborprofile
 TR: UMI laboratuvar profilleri
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-TR: Yaklaşık 500 laboratuvar değeri mevcut, danışmanlıkta başka değerler de memnuniyetle. Laboratuvar maliyetleri GOÄ’ye göre, doğrudan laboratuvar veya UMI üzerinden faturalandırılır.
+TR: Yaklaşık 500 laboratuvar değeri mevcut, danışmanlıkta başka değerler de memnuniyetle. Laboratuvar maliyetleri GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre, doğrudan laboratuvar veya UMI üzerinden faturalandırılır.
 
 DE: Angebot
 TR: Hizmet
@@ -2988,7 +2988,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 TR: Altı hafta sonra ikinci bir tur ile.
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-TR: Tüm fiyatlar Alman Hekim Ücret Tarifesi’ne (GOÄ) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Herbal Medicine danışmanlığı KDV dahil, GOÄ hizmeti değildir. Koruyucu hizmetler özel sağlık sigortaları tarafından genellikle geri ödenmez.
+TR: Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Herbal Medicine danışmanlığı KDV dahil, GOÄ (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) hizmeti değildir. Koruyucu hizmetler özel sağlık sigortaları tarafından genellikle geri ödenmez.
 
 DE: Kostenvoranschlag auf Wunsch
 TR: İsteğe bağlı maliyet tahmini
@@ -3012,7 +3012,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 TR: Kan yıkama (aferez) ne kadar tutar?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-TR: GOÄ’ye göre INUSpheresis®: bilgilendirme görüşmesi yakl. {€}, iki-üç gün arayla iki tedavi yakl. {€}, takip tedavileri her biri yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre INUSpheresis®: bilgilendirme görüşmesi yakl. {€}, iki-üç gün arayla iki tedavi yakl. {€}, takip tedavileri her biri yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
 
 DE: Zahlt die private Krankenversicherung?
 TR: Özel sağlık sigortası öder mi?
@@ -3030,13 +3030,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 TR: Fiyatların önünde neden „muhtemelen“ yazıyor?
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-TR: Hekim hizmetleri GOÄ’ye göre faturalandırılmalıdır. Kesin tutar, fiilen verilen hizmetlerden ortaya çıkar. Fiyatlarımız, bir paketin genellikle ne kadar tuttuğunu gösterir.
+TR: Hekim hizmetleri GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılmalıdır. Kesin tutar, fiilen verilen hizmetlerden ortaya çıkar. Fiyatlarımız, bir paketin genellikle ne kadar tuttuğunu gösterir.
 
 DE: Gibt es Rabatte?
 TR: İndirim var mı?
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-TR: Hayır. Hekimler tedavilerde indirim yapamaz. Aynı infüzyonu 4 hafta içinde tekrar alırsanız biraz daha ucuzdur, çünkü hekim görüşmesi GOÄ’ye göre o zaman tekrar faturalandırılmaz.
+TR: Hayır. Hekimler tedavilerde indirim yapamaz. Aynı infüzyonu 4 hafta içinde tekrar alırsanız biraz daha ucuzdur, çünkü hekim görüşmesi GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre o zaman tekrar faturalandırılmaz.
 
 DE: › Über uns
 TR: › Hakkımızda
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 TR: Tüm vücut hipertermisi, oksivenasyon veya renkli lazer, sabit akışlı kür olarak.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-TR: Tüm fiyatlar GOÄ’ye göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Laboratuvar maliyetlerini ayrıca gösteririz.
+TR: Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Laboratuvar maliyetlerini ayrıca gösteririz.
 
 DE: Was wir in der Praxis anbieten
 TR: Muayenehanede sunduklarımız
@@ -4197,7 +4197,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 TR: infüzyon başına, hekim görüşmesi dahil.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-TR: * İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar, fiyata dahildir. İnfüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz ve infüzyon yakl. {€} daha ucuzdur. Faturalandırma GOÄ’ye göre, tedaviden sonra yapılır.
+TR: * İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar, fiyata dahildir. İnfüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz ve infüzyon yakl. {€} daha ucuzdur. Faturalandırma GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre, tedaviden sonra yapılır.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 TR: Hekim bakımına tamamlayıcı olarak fitopratisyenimiz Evelyn Gentsch, günlük yaşamda şifalı bitkiler hakkında, örneğin hazırlanışı veya etkileşimleri konusunda danışmanlık sunar. Bir tedavinin yerini tutmaz.
@@ -4629,7 +4629,7 @@ DE: Je Sitzung ca. {€}
 TR: Seans başına yakl. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-TR: , artı bir kerelik yakl. {€} bilgilendirme · GOÄ’ye göre
+TR: , artı bir kerelik yakl. {€} bilgilendirme · GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre
 
 DE: Zu den Regenerationskuren
 TR: Regeneration Programmes’a git
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 TR: Dizileme ile mikrobiyom analizi
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-TR: Laboratuvar maliyetlerini her zaman hekim hizmetlerinden ayrı gösteririz. Tüm fiyatlar GOÄ’ye göre yaklaşık fiyatlardır.
+TR: Laboratuvar maliyetlerini her zaman hekim hizmetlerinden ayrı gösteririz. Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre yaklaşık fiyatlardır.
 
 DE: Alle Laborbausteine
 TR: Tüm laboratuvar modülleri
@@ -5028,7 +5028,7 @@ DE: Was kostet das Labor?
 TR: Laboratuvar ne kadar tutar?
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-TR: Laboratuvar maliyetleri seçilen değerlere bağlıdır ve GOÄ’ye göre hesaplanır. Bunları her zaman hekim hizmetlerinden ayrı belirtiriz. Tüm fiyatlar yaklaşık fiyatlardır, çünkü kesin tutar fiilî kapsama göre belirlenir.
+TR: Laboratuvar maliyetleri seçilen değerlere bağlıdır ve GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre hesaplanır. Bunları her zaman hekim hizmetlerinden ayrı belirtiriz. Tüm fiyatlar yaklaşık fiyatlardır, çünkü kesin tutar fiilî kapsama göre belirlenir.
 
 DE: Wer rechnet das Labor ab?
 TR: Laboratuvarı kim faturalandırır?
@@ -5151,7 +5151,7 @@ DE: Infusionen ab ca. {€}
 TR: İnfüzyonlar yakl. {€} itibaren
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-TR: · hekim görüşmesi dahil · GOÄ’ye göre
+TR: · hekim görüşmesi dahil · GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre
 
 DE: Infusion buchen
 TR: İnfüzyon için randevu al
@@ -5193,7 +5193,7 @@ DE: in Ruhe, unter Aufsicht.
 TR: sakin bir şekilde, gözetim altında.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-TR: Her fiyat, infüzyondan önce kısa bir hekim görüşmesini içerir. Aynı infüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz. İnfüzyon o zaman yakl. {€} daha ucuzdur, NAD+’da yakl. {€} daha ucuz. Faturalandırma GOÄ’ye göre, tedaviden sonra yapılır.
+TR: Her fiyat, infüzyondan önce kısa bir hekim görüşmesini içerir. Aynı infüzyonu 4 hafta içinde tekrar alırsanız görüşme tekrar faturalandırılmaz. İnfüzyon o zaman yakl. {€} daha ucuzdur, NAD+’da yakl. {€} daha ucuz. Faturalandırma GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre, tedaviden sonra yapılır.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 TR: İlk infüzyondan önce hekimimiz ayrıntılı bir bilgilendirme görüşmesi yapar. Bu fiyata dahildir.
@@ -5235,7 +5235,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 TR: Aynı infüzyon 4 hafta içinde neden daha ucuz?
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-TR: Çünkü hekim görüşmesi GOÄ’ye göre 4 hafta içinde yalnızca bir kez faturalandırılabilir. Bu bir indirim değildir, sadece bir hizmet düşer.
+TR: Çünkü hekim görüşmesi GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre 4 hafta içinde yalnızca bir kez faturalandırılabilir. Bu bir indirim değildir, sadece bir hizmet düşer.
 
 DE: Was kostet eine Kur?
 TR: Bir kür ne kadar tutar?
@@ -5445,7 +5445,7 @@ DE: Preise auf einen Blick
 TR: Fiyatlara genel bakış
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-TR: Tüm fiyatlar Alman Hekim Ücret Tarifesi’ne (GOÄ) göre muhtemel maliyetlerdir. Önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız. Bizde indirim yoktur, bunun yerine net fiyatlar vardır.
+TR: Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre muhtemel maliyetlerdir. Önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız. Bizde indirim yoktur, bunun yerine net fiyatlar vardır.
 
 DE: <h1>Datenschutzerklärung
 TR: Gizlilik Politikası

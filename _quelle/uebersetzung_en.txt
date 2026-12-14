@@ -222,10 +222,10 @@ EN: Meet the whole team
 # ------------------------------------------------------------------ Kosten-Kasten, Paket-Hinweise
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-EN: We charge for medical services according to the German medical fee schedule (GOÄ). The price shown is an expected amount. On request we will tell you the costs transparently in advance, also as a written cost estimate if you wish. Whether and how much your private health insurance or Beihilfe reimburses depends on your plan. We are happy to help you with your application.
+EN: We charge for medical services according to the GOÄ (official German fee schedule for medical services). The price shown is an expected amount. On request we will tell you the costs transparently in advance, also as a written cost estimate if you wish. Whether and how much your private health insurance or Beihilfe reimburses depends on your plan. We are happy to help you with your application.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-EN: Medical services are charged according to the German medical fee schedule (GOÄ), even if you pay yourself. The price shown is therefore an expected amount. Just ask us, and we will tell you openly in advance what to expect. On request you will receive a written cost estimate. Private health insurers usually do not reimburse preventive services.
+EN: Medical services are charged according to the GOÄ (official German fee schedule for medical services), even if you pay yourself. The price shown is therefore an expected amount. Just ask us, and we will tell you openly in advance what to expect. On request you will receive a written cost estimate. Private health insurers usually do not reimburse preventive services.
 
 DE: Unsere Pakete sind Vorschläge.
 EN: Our packages are suggestions.
@@ -237,10 +237,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 EN: Around 500 lab values are available to us. During the consultation we are happy to choose other values if it makes medical sense or if you wish. We agree on the scope with you in advance.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-EN: All prices are approximate: we charge according to the German medical fee schedule (GOÄ), and the amount depends on the actual scope. On request you will receive a cost estimate in advance.
+EN: All prices are approximate: we charge according to the GOÄ (official German fee schedule for medical services), and the amount depends on the actual scope. On request you will receive a cost estimate in advance.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-EN: All prices are approximate: we charge according to the German medical fee schedule (GOÄ), and the amount depends on the actual scope. On request you will receive a cost estimate in advance.
+EN: All prices are approximate: we charge according to the GOÄ (official German fee schedule for medical services), and the amount depends on the actual scope. On request you will receive a cost estimate in advance.
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 EN: Around 500 lab values available. During the consultation we are happy to choose other values too.
@@ -270,7 +270,7 @@ DE: Preis: ca. {€}
 EN: Price: approx. {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-EN: · according to GOÄ, cost estimate on request
+EN: · according to GOÄ (official German fee schedule for medical services), cost estimate on request
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 EN: Numbers in the table: number included in the package.
@@ -1006,7 +1006,7 @@ DE: www.aerztekammer-bw.de
 EN: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-EN: The professional code of the Landesärztekammer Baden-Württemberg, the Baden-Württemberg Healthcare Professions Chamber Act (Heilberufe-Kammergesetz) and the German medical fee schedule (GOÄ) apply. The regulations are available on the website of the Landesärztekammer.
+EN: The professional code of the Landesärztekammer Baden-Württemberg, the Baden-Württemberg Healthcare Professions Chamber Act (Heilberufe-Kammergesetz) and the GOÄ (official German fee schedule for medical services) apply. The regulations are available on the website of the Landesärztekammer.
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 EN: Heilpraktikerin: Aurelia Bürgler. Professional title Heilpraktikerin, licensed under the German Heilpraktiker Act (Heilpraktikergesetz). Billing according to the fee schedule for Heilpraktiker (GebüH).
@@ -1654,7 +1654,7 @@ DE: Folgebehandlungen je
 EN: Follow-up treatments, each
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-EN: Expected costs according to GOÄ, cost estimate on request
+EN: Expected costs according to GOÄ (official German fee schedule for medical services), cost estimate on request
 
 DE: Als festes Paket:
 EN: As a fixed package:
@@ -2007,7 +2007,7 @@ DE: Die H.E.L.P.-Apherese ist
 EN: H.E.L.P. apheresis will be available
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-EN: . Expected costs according to GOÄ:
+EN: . Expected costs according to GOÄ (official German fee schedule for medical services):
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 EN: Two sessions within a few days, including informed-consent discussion
@@ -2061,7 +2061,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 EN: How much does H.E.L.P. apheresis cost?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-EN: We will offer H.E.L.P. apheresis from early 2027. Expected costs according to GOÄ: informed-consent discussion approx. {€}, two sessions within a few days including the informed-consent discussion approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
+EN: We will offer H.E.L.P. apheresis from early 2027. Expected costs according to GOÄ (official German fee schedule for medical services): informed-consent discussion approx. {€}, two sessions within a few days including the informed-consent discussion approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 EN: We decide together whether H.E.L.P. apheresis is right for you,
@@ -2622,7 +2622,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 EN: Which service makes sense is decided in the medical consultation. If a requested service cannot be provided for medical reasons, the voucher can be redeemed for other services. If that is not possible, we refund the remaining value.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-EN: Medical services are charged according to the German fee schedule for physicians (GOÄ). The voucher is credited against the invoice. Any remaining value is kept as credit; any additional amount is paid as usual.
+EN: Medical services are charged according to the GOÄ (official German fee schedule for medical services). The voucher is credited against the invoice. Any remaining value is kept as credit; any additional amount is paid as usual.
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 EN: Cash payment is excluded unless otherwise provided in point 3.
@@ -2712,7 +2712,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 EN: What does treatment at UMI Stuttgart cost?
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-EN: We are a private practice and charge according to the German fee schedule for physicians (GOÄ). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate.
+EN: We are a private practice and charge according to the GOÄ (official German fee schedule for medical services). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate.
 
 DE: Vorgespräch buchen
 EN: Book a preliminary consultation
@@ -2724,7 +2724,7 @@ DE: UMI Laborprofile
 EN: UMI Lab Profiles
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-EN: Around 500 lab values available, and other values on request in the consultation. Laboratory costs under the GOÄ, billed directly by the laboratory or via UMI.
+EN: Around 500 lab values available, and other values on request in the consultation. Laboratory costs under the GOÄ (official German fee schedule for medical services), billed directly by the laboratory or via UMI.
 
 DE: Angebot
 EN: Service
@@ -3018,7 +3018,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 EN: With a second round after six weeks.
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-EN: All prices are approximate prices under the German fee schedule for physicians (GOÄ); the amount depends on the actual scope. Herbal Medicine consultation incl. VAT, not a GOÄ service. Preventive services are generally not reimbursed by private health insurers.
+EN: All prices are approximate prices under the GOÄ (official German fee schedule for medical services); the amount depends on the actual scope. Herbal Medicine consultation incl. VAT, not a GOÄ (official German fee schedule for medical services) service. Preventive services are generally not reimbursed by private health insurers.
 
 DE: Kostenvoranschlag auf Wunsch
 EN: Cost estimate on request
@@ -3042,7 +3042,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 EN: What does blood purification (apheresis) cost?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-EN: INUSpheresis® under the GOÄ: informed-consent discussion approx. {€}, two treatments two to three days apart approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
+EN: INUSpheresis® under the GOÄ (official German fee schedule for medical services): informed-consent discussion approx. {€}, two treatments two to three days apart approx. {€}, follow-up treatments approx. {€} each. On request, you will receive a cost estimate in advance.
 
 DE: Zahlt die private Krankenversicherung?
 EN: Will private health insurance pay?
@@ -3060,13 +3060,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 EN: Why does “estimated” appear before the prices?
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-EN: Medical services must be billed according to the GOÄ. The exact amount depends on the services actually provided. Our prices describe what a package usually costs.
+EN: Medical services must be billed according to the GOÄ (official German fee schedule for medical services). The exact amount depends on the services actually provided. Our prices describe what a package usually costs.
 
 DE: Gibt es Rabatte?
 EN: Are there discounts?
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-EN: No. Doctors are not allowed to give discounts on treatments. If you receive the same infusion again within 4 weeks, it costs slightly less because the medical consultation is then not charged again under the GOÄ.
+EN: No. Doctors are not allowed to give discounts on treatments. If you receive the same infusion again within 4 weeks, it costs slightly less because the medical consultation is then not charged again under the GOÄ (official German fee schedule for medical services).
 
 DE: › Über uns
 EN: › About us
@@ -3633,7 +3633,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 EN: Whole-body hyperthermia, oxyvenation or colour laser as a course with a fixed schedule.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-EN: All prices are approximate prices under the GOÄ; the amount depends on the actual scope. Laboratory costs are shown separately.
+EN: All prices are approximate prices under the GOÄ (official German fee schedule for medical services); the amount depends on the actual scope. Laboratory costs are shown separately.
 
 DE: Was wir in der Praxis anbieten
 EN: What we offer in the practice
@@ -4227,7 +4227,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 EN: per infusion, including a medical consultation.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-EN: * Before the first infusion, our doctor holds a detailed informed-consent discussion, included in the price. If you receive the infusion again within 4 weeks, the consultation is not charged again and the infusion costs approx. {€} less. Billed under the GOÄ after treatment.
+EN: * Before the first infusion, our doctor holds a detailed informed-consent discussion, included in the price. If you receive the infusion again within 4 weeks, the consultation is not charged again and the infusion costs approx. {€} less. Billed under the GOÄ (official German fee schedule for medical services) after treatment.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 EN: In addition to medical care, our phytopractitioner Evelyn Gentsch offers advice on medicinal plants in everyday life, for example on preparation or interactions. It does not replace treatment.
@@ -4659,7 +4659,7 @@ DE: Je Sitzung ca. {€}
 EN: Per session approx. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-EN: , plus a one-off approx. {€} for the informed-consent discussion · under the GOÄ
+EN: , plus a one-off approx. {€} for the informed-consent discussion · under the GOÄ (official German fee schedule for medical services)
 
 DE: Zu den Regenerationskuren
 EN: To the Regeneration Programmes
@@ -4890,7 +4890,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 EN: Microbiome analysis with sequencing
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-EN: We always show laboratory costs separately from medical services. All prices are approximate prices under the GOÄ.
+EN: We always show laboratory costs separately from medical services. All prices are approximate prices under the GOÄ (official German fee schedule for medical services).
 
 DE: Alle Laborbausteine
 EN: All laboratory modules
@@ -5058,7 +5058,7 @@ DE: Was kostet das Labor?
 EN: What does the laboratory cost?
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-EN: Laboratory costs depend on the values chosen and are calculated under the GOÄ. We always state them separately from medical services. All prices are approximate, because the exact amount depends on the actual scope.
+EN: Laboratory costs depend on the values chosen and are calculated under the GOÄ (official German fee schedule for medical services). We always state them separately from medical services. All prices are approximate, because the exact amount depends on the actual scope.
 
 DE: Wer rechnet das Labor ab?
 EN: Who bills the laboratory?
@@ -5181,7 +5181,7 @@ DE: Infusionen ab ca. {€}
 EN: Infusions from approx. {€}
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-EN: · including a medical consultation · under the GOÄ
+EN: · including a medical consultation · under the GOÄ (official German fee schedule for medical services)
 
 DE: Infusion buchen
 EN: Book an infusion
@@ -5223,7 +5223,7 @@ DE: in Ruhe, unter Aufsicht.
 EN: calmly, under supervision.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-EN: Every price includes a short medical consultation before the infusion. If you receive the same infusion again within 4 weeks, the consultation is not charged again. The infusion then costs approx. {€} less, NAD+ approx. {€} less. Billed under the GOÄ after treatment.
+EN: Every price includes a short medical consultation before the infusion. If you receive the same infusion again within 4 weeks, the consultation is not charged again. The infusion then costs approx. {€} less, NAD+ approx. {€} less. Billed under the GOÄ (official German fee schedule for medical services) after treatment.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 EN: Before the first infusion, our doctor holds a detailed informed-consent discussion. It is included in the price.
@@ -5265,7 +5265,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 EN: Why does the same infusion cost less within 4 weeks?
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-EN: Because under the GOÄ the medical consultation may only be charged once within 4 weeks. This is not a discount; one service is simply dropped.
+EN: Because under the GOÄ (official German fee schedule for medical services) the medical consultation may only be charged once within 4 weeks. This is not a discount; one service is simply dropped.
 
 DE: Was kostet eine Kur?
 EN: What does a course cost?
@@ -5475,7 +5475,7 @@ DE: Preise auf einen Blick
 EN: Prices at a glance
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-EN: All prices are estimated costs under the German fee schedule for physicians (GOÄ). Feel free to ask us in advance; we will give you transparent information. On request you will receive a written cost estimate. We do not give discounts, but we do have clear prices.
+EN: All prices are estimated costs under the GOÄ (official German fee schedule for medical services). Feel free to ask us in advance; we will give you transparent information. On request you will receive a written cost estimate. We do not give discounts, but we do have clear prices.
 
 DE: <h1>Datenschutzerklärung
 EN: Privacy Policy

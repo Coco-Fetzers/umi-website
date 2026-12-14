@@ -214,10 +214,10 @@ DE: Alle im Team kennenlernen
 ZH: 认识整个团队
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-ZH: 医疗服务按照德国医生收费标准（GOÄ）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
+ZH: 医疗服务按照 GOÄ（德国官方医疗服务收费标准）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-ZH: 即使您自费，医疗服务也按照德国医生收费标准（GOÄ）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险通常不报销预防性服务。
+ZH: 即使您自费，医疗服务也按照 GOÄ（德国官方医疗服务收费标准）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险通常不报销预防性服务。
 
 DE: Unsere Pakete sind Vorschläge.
 ZH: 我们的套餐仅为建议。
@@ -229,10 +229,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 ZH: 我们可提供约 500 项实验室指标。在咨询中，如有医学意义或您有意愿，我们也乐意选择其他指标。检查范围会事先与您商定。
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-ZH: 所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
+ZH: 所有价格均为约价：我们按照 GOÄ（德国官方医疗服务收费标准）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-ZH: 所有价格均为约价：我们按照德国医生收费标准（GOÄ）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
+ZH: 所有价格均为约价：我们按照 GOÄ（德国官方医疗服务收费标准）计费，金额取决于实际范围。如您希望，可事先获得费用估算。
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 ZH: 可提供约 500 项实验室指标。咨询时也乐意选择其他指标。
@@ -262,7 +262,7 @@ DE: Preis: ca. {€}
 ZH: 价格：约 {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-ZH: · 按 GOÄ 计费，可应要求提供费用估算
+ZH: · 按 GOÄ（德国官方医疗服务收费标准） 计费，可应要求提供费用估算
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 ZH: 表中数字：套餐内包含的次数。
@@ -988,7 +988,7 @@ DE: www.aerztekammer-bw.de
 ZH: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-ZH: 适用 Landesärztekammer Baden-Württemberg 的职业规范、巴登-符腾堡州《卫生职业协会法》（Heilberufe-Kammergesetz）以及德国医生收费标准（GOÄ）。相关规定可在州医师协会网站查阅。
+ZH: 适用 Landesärztekammer Baden-Württemberg 的职业规范、巴登-符腾堡州《卫生职业协会法》（Heilberufe-Kammergesetz）以及 GOÄ（德国官方医疗服务收费标准）。相关规定可在州医师协会网站查阅。
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 ZH: Heilpraktikerin：Aurelia Bürgler。职业称谓 Heilpraktikerin，依据德国《Heilpraktiker 法》（Heilpraktikergesetz）获得许可。按 Heilpraktiker 收费标准（GebüH）计费。
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 ZH: 后续治疗，每次
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-ZH: 按 GOÄ 计算的预计费用，可应要求提供费用估算
+ZH: 按 GOÄ（德国官方医疗服务收费标准） 计算的预计费用，可应要求提供费用估算
 
 DE: Als festes Paket:
 ZH: 固定套餐：
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 ZH: H.E.L.P. 血液分离将于
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-ZH: 提供。按 GOÄ 计算的预计费用：
+ZH: 提供。按 GOÄ（德国官方医疗服务收费标准） 计算的预计费用：
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 ZH: 几天内两次治疗，含知情告知咨询
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 ZH: H.E.L.P. 血液分离费用多少？
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-ZH: 我们将从 2027 年初起提供 H.E.L.P. 血液分离。按 GOÄ 计算的预计费用：知情告知咨询约 {€}，几天内两次治疗（含知情告知咨询）约 {€}，每增加一次约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。
+ZH: 我们将从 2027 年初起提供 H.E.L.P. 血液分离。按 GOÄ（德国官方医疗服务收费标准） 计算的预计费用：知情告知咨询约 {€}，几天内两次治疗（含知情告知咨询）约 {€}，每增加一次约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 ZH: H.E.L.P. 血液分离是否适合您，由我们共同决定，
@@ -2592,7 +2592,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 ZH: 哪项服务合适，由医生咨询决定。如因医学原因无法提供所需服务，礼券可用于其他服务。如仍不可行，我们将退还余额。
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-ZH: 医疗服务按德国医师收费标准（GOÄ）计费。礼券金额从账单中抵扣。余额作为结余保留，超出部分正常支付。
+ZH: 医疗服务按 GOÄ（德国官方医疗服务收费标准）计费。礼券金额从账单中抵扣。余额作为结余保留，超出部分正常支付。
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 ZH: 除第 3 条另有规定外，不支付现金。
@@ -2682,7 +2682,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 ZH: 在 UMI Stuttgart 治疗需要多少费用？
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-ZH: 我们是私人诊所，按德国医师收费标准（GOÄ）计费。欢迎提前询问费用，我们会透明地告知。如您希望，可获得书面费用估算。
+ZH: 我们是私人诊所，按 GOÄ（德国官方医疗服务收费标准）计费。欢迎提前询问费用，我们会透明地告知。如您希望，可获得书面费用估算。
 
 DE: Vorgespräch buchen
 ZH: 预约初步咨询
@@ -2694,7 +2694,7 @@ DE: UMI Laborprofile
 ZH: UMI 实验室套餐
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-ZH: 可检测约 500 项实验室指标，咨询时也可选择其他指标。实验室费用按 GOÄ 计算，由实验室直接或经 UMI 收取。
+ZH: 可检测约 500 项实验室指标，咨询时也可选择其他指标。实验室费用按 GOÄ（德国官方医疗服务收费标准） 计算，由实验室直接或经 UMI 收取。
 
 DE: Angebot
 ZH: 项目
@@ -2988,7 +2988,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 ZH: 六周后进行第二轮。
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-ZH: 所有价格均为按德国医师收费标准（GOÄ）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ 服务。预防性服务通常不由私人医疗保险报销。
+ZH: 所有价格均为按 GOÄ（德国官方医疗服务收费标准）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ（德国官方医疗服务收费标准） 服务。预防性服务通常不由私人医疗保险报销。
 
 DE: Kostenvoranschlag auf Wunsch
 ZH: 按需提供费用估算
@@ -3012,7 +3012,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 ZH: 血液净化（血液分离）需要多少费用？
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-ZH: 按 GOÄ 计算的 INUSpheresis®：知情告知咨询约 {€}，两次治疗间隔两到三天约 {€}，后续治疗每次约 {€}。如您希望，可事先获得费用估算。
+ZH: 按 GOÄ（德国官方医疗服务收费标准） 计算的 INUSpheresis®：知情告知咨询约 {€}，两次治疗间隔两到三天约 {€}，后续治疗每次约 {€}。如您希望，可事先获得费用估算。
 
 DE: Zahlt die private Krankenversicherung?
 ZH: 私人医疗保险会支付吗？
@@ -3030,13 +3030,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 ZH: 为什么价格前写着“预计”？
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-ZH: 医疗服务必须按 GOÄ 计费。准确金额取决于实际提供的服务。我们的价格说明一个套餐通常的费用。
+ZH: 医疗服务必须按 GOÄ（德国官方医疗服务收费标准） 计费。准确金额取决于实际提供的服务。我们的价格说明一个套餐通常的费用。
 
 DE: Gibt es Rabatte?
 ZH: 有折扣吗？
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-ZH: 没有。医生不得对治疗打折。如您在 4 周内再次接受同一种输液，费用会略低，因为按 GOÄ 医生咨询不再重复计费。
+ZH: 没有。医生不得对治疗打折。如您在 4 周内再次接受同一种输液，费用会略低，因为按 GOÄ（德国官方医疗服务收费标准） 医生咨询不再重复计费。
 
 DE: › Über uns
 ZH: › 关于我们
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 ZH: 全身热疗、静脉氧疗或彩色激光，按固定流程作为疗程进行。
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-ZH: 所有价格均为按 GOÄ 的约数，金额以实际范围为准。实验室费用单独列出。
+ZH: 所有价格均为按 GOÄ（德国官方医疗服务收费标准） 的约数，金额以实际范围为准。实验室费用单独列出。
 
 DE: Was wir in der Praxis anbieten
 ZH: 我们在诊所提供的服务
@@ -4197,7 +4197,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 ZH: 每次输液，含医生咨询。
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-ZH: * 首次输液前，我们的医生会进行详细的知情告知咨询，已含在价格中。如您在 4 周内再次输液，咨询不再计费，输液约便宜 {€}。按 GOÄ 在治疗后计费。
+ZH: * 首次输液前，我们的医生会进行详细的知情告知咨询，已含在价格中。如您在 4 周内再次输液，咨询不再计费，输液约便宜 {€}。按 GOÄ（德国官方医疗服务收费标准） 在治疗后计费。
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 ZH: 作为医疗照护的补充，我们的植物疗法顾问 Evelyn Gentsch 提供日常药用植物咨询，例如制备方法或相互作用。这不能代替治疗。
@@ -4629,7 +4629,7 @@ DE: Je Sitzung ca. {€}
 ZH: 每次约 {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-ZH: ，另加一次性知情告知约 {€} · 按 GOÄ
+ZH: ，另加一次性知情告知约 {€} · 按 GOÄ（德国官方医疗服务收费标准）
 
 DE: Zu den Regenerationskuren
 ZH: 前往 Regeneration Programmes
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 ZH: 测序微生物组分析
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-ZH: 实验室费用始终与医疗服务分开列出。所有价格均为按 GOÄ 的约数。
+ZH: 实验室费用始终与医疗服务分开列出。所有价格均为按 GOÄ（德国官方医疗服务收费标准） 的约数。
 
 DE: Alle Laborbausteine
 ZH: 所有实验室项目
@@ -5028,7 +5028,7 @@ DE: Was kostet das Labor?
 ZH: 实验室检测需要多少费用？
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-ZH: 实验室费用取决于所选指标，按 GOÄ 计算。我们始终将其与医疗服务分开列出。所有价格均为约数，因为准确金额以实际范围为准。
+ZH: 实验室费用取决于所选指标，按 GOÄ（德国官方医疗服务收费标准） 计算。我们始终将其与医疗服务分开列出。所有价格均为约数，因为准确金额以实际范围为准。
 
 DE: Wer rechnet das Labor ab?
 ZH: 实验室费用由谁收取？
@@ -5151,7 +5151,7 @@ DE: Infusionen ab ca. {€}
 ZH: 输液约 {€} 起
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-ZH: · 含医生咨询 · 按 GOÄ
+ZH: · 含医生咨询 · 按 GOÄ（德国官方医疗服务收费标准）
 
 DE: Infusion buchen
 ZH: 预约输液
@@ -5193,7 +5193,7 @@ DE: in Ruhe, unter Aufsicht.
 ZH: 安静地、在监护下进行。
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-ZH: 每项价格均包含输液前的简短医生咨询。如您在 4 周内再次接受同一种输液，咨询不再计费，输液约便宜 {€}，NAD+ 约便宜 {€}。按 GOÄ 在治疗后计费。
+ZH: 每项价格均包含输液前的简短医生咨询。如您在 4 周内再次接受同一种输液，咨询不再计费，输液约便宜 {€}，NAD+ 约便宜 {€}。按 GOÄ（德国官方医疗服务收费标准） 在治疗后计费。
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 ZH: 首次输液前，我们的医生会进行详细的知情告知咨询。已含在价格中。
@@ -5235,7 +5235,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 ZH: 为什么 4 周内同一种输液更便宜？
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-ZH: 因为按 GOÄ，医生咨询在 4 周内只能计费一次。这不是折扣，只是少了一项服务。
+ZH: 因为按 GOÄ（德国官方医疗服务收费标准），医生咨询在 4 周内只能计费一次。这不是折扣，只是少了一项服务。
 
 DE: Was kostet eine Kur?
 ZH: 疗程需要多少费用？
@@ -5445,7 +5445,7 @@ DE: Preise auf einen Blick
 ZH: 价格一览
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-ZH: 所有价格均为按德国医师收费标准（GOÄ）的预计费用。欢迎提前询问，我们会透明告知。如您希望，可获得书面费用估算。我们不提供折扣，但价格清晰。
+ZH: 所有价格均为按 GOÄ（德国官方医疗服务收费标准）的预计费用。欢迎提前询问，我们会透明告知。如您希望，可获得书面费用估算。我们不提供折扣，但价格清晰。
 
 DE: <h1>Datenschutzerklärung
 ZH: 隐私政策

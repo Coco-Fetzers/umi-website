@@ -214,10 +214,10 @@ DE: Alle im Team kennenlernen
 AR: تعرّفوا على الفريق كاملًا
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-AR: تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-AR: تُحتسب الخدمات الطبية وفق جدول الأجور الطبية الألماني (GOÄ)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. لا تعوّض شركات التأمين الصحي الخاص عادةً خدمات الوقاية.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. لا تعوّض شركات التأمين الصحي الخاص عادةً خدمات الوقاية.
 
 DE: Unsere Pakete sind Vorschläge.
 AR: باقاتنا مجرد اقتراحات.
@@ -229,10 +229,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 AR: تتوفر لدينا نحو 500 قيمة مخبرية. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا إذا كان ذلك مفيدًا طبيًا أو إذا رغبتم في ذلك. نتفق معكم على النطاق مسبقًا.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-AR: جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
+AR: جميع الأسعار تقريبية: نحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-AR: جميع الأسعار تقريبية: نحتسب وفق جدول الأجور الطبية الألماني (GOÄ)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
+AR: جميع الأسعار تقريبية: نحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ بحسب النطاق الفعلي. عند الرغبة تحصلون مسبقًا على تقدير للتكاليف.
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 AR: نحو 500 قيمة مخبرية متاحة. في الاستشارة نختار بكل سرور قيمًا أخرى أيضًا.
@@ -262,7 +262,7 @@ DE: Preis: ca. {€}
 AR: السعر: نحو {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-AR: · وفق GOÄ، تقدير التكاليف عند الطلب
+AR: · وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، تقدير التكاليف عند الطلب
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 AR: الأرقام في الجدول: العدد المشمول في الباقة.
@@ -988,7 +988,7 @@ DE: www.aerztekammer-bw.de
 AR: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-AR: تسري مدوّنة السلوك المهني لنقابة Landesärztekammer Baden-Württemberg وقانون نقابات المهن الصحية في بادن-فورتمبيرغ (Heilberufe-Kammergesetz) وجدول الأجور الطبية الألماني (GOÄ). النصوص متاحة على موقع النقابة.
+AR: تسري مدوّنة السلوك المهني لنقابة Landesärztekammer Baden-Württemberg وقانون نقابات المهن الصحية في بادن-فورتمبيرغ (Heilberufe-Kammergesetz) وGOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). النصوص متاحة على موقع النقابة.
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 AR: Heilpraktikerin: Aurelia Bürgler. اللقب المهني Heilpraktikerin، بترخيص وفق قانون Heilpraktiker الألماني (Heilpraktikergesetz). المحاسبة وفق جدول أجور Heilpraktiker (GebüH).
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 AR: العلاجات اللاحقة، لكل منها
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-AR: التكاليف المتوقعة وفق GOÄ، وتقدير التكاليف عند الطلب
+AR: التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، وتقدير التكاليف عند الطلب
 
 DE: Als festes Paket:
 AR: كباقة ثابتة:
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 AR: ستكون فصادة H.E.L.P. متاحة
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-AR: . التكاليف المتوقعة وفق GOÄ:
+AR: . التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا):
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 AR: جلستان خلال أيام قليلة، تشمل جلسة الشرح الطبي والموافقة المستنيرة
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 AR: كم تكلّف فصادة H.E.L.P.؟
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 AR: نقرّر معًا ما إذا كانت فصادة H.E.L.P. مناسبة لكم،
@@ -2592,7 +2592,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 AR: تُحدَّد الخدمة المناسبة خلال الاستشارة الطبية. إذا تعذّر تقديم خدمة مطلوبة لأسباب طبية، يمكن استخدام القسيمة لخدمات أخرى. وإذا لم يكن ذلك ممكنًا، نعيد القيمة المتبقية.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-AR: تُحتسب الخدمات الطبية وفق جدول أتعاب الأطباء الألماني (GOÄ). تُخصم القسيمة من الفاتورة. تبقى القيمة المتبقية رصيدًا، ويُدفع المبلغ الزائد بشكل عادي.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). تُخصم القسيمة من الفاتورة. تبقى القيمة المتبقية رصيدًا، ويُدفع المبلغ الزائد بشكل عادي.
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 AR: لا يُصرف نقدًا ما لم ينص البند 3 على خلاف ذلك.
@@ -2682,7 +2682,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 AR: كم تكلّف المعالجة في UMI Stuttgart؟
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-AR: نحن عيادة خاصة ونحاسب وفق جدول أتعاب الأطباء الألماني (GOÄ). اسألونا عن التكاليف مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف.
+AR: نحن عيادة خاصة ونحاسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). اسألونا عن التكاليف مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف.
 
 DE: Vorgespräch buchen
 AR: حجز استشارة تمهيدية
@@ -2694,7 +2694,7 @@ DE: UMI Laborprofile
 AR: ملفات UMI المخبرية
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-AR: تتوفر حوالي 500 قيمة مخبرية، وفي الاستشارة يسعدنا اختيار قيم أخرى أيضًا. تكاليف المختبر وفق GOÄ، يحاسب عليها المختبر مباشرةً أو عبر UMI.
+AR: تتوفر حوالي 500 قيمة مخبرية، وفي الاستشارة يسعدنا اختيار قيم أخرى أيضًا. تكاليف المختبر وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، يحاسب عليها المختبر مباشرةً أو عبر UMI.
 
 DE: Angebot
 AR: الخدمة
@@ -2988,7 +2988,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 AR: مع جولة ثانية بعد ستة أسابيع.
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-AR: جميع الأسعار تقريبية وفق جدول أتعاب الأطباء الألماني (GOÄ)، ويتحدد المبلغ حسب النطاق الفعلي. استشارة Herbal Medicine شاملة ضريبة القيمة المضافة، وليست خدمة وفق GOÄ. لا يعوّض التأمين الصحي الخاص خدمات الوقاية في الغالب.
+AR: جميع الأسعار تقريبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ حسب النطاق الفعلي. استشارة Herbal Medicine شاملة ضريبة القيمة المضافة، وليست خدمة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). لا يعوّض التأمين الصحي الخاص خدمات الوقاية في الغالب.
 
 DE: Kostenvoranschlag auf Wunsch
 AR: تقدير التكاليف عند الطلب
@@ -3012,7 +3012,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 AR: كم تكلّف تنقية الدم (فصادة البلازما)؟
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-AR: INUSpheresis® وفق GOÄ: جلسة الشرح الطبي والموافقة المستنيرة حوالي {€}، جلستان بفاصل يومين إلى ثلاثة أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
+AR: INUSpheresis® وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة حوالي {€}، جلستان بفاصل يومين إلى ثلاثة أيام حوالي {€}، جلسات المتابعة حوالي {€} لكل منها. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
 
 DE: Zahlt die private Krankenversicherung?
 AR: هل يدفع التأمين الصحي الخاص؟
@@ -3030,13 +3030,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 AR: لماذا تسبق الأسعار كلمة «متوقَّع»؟
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-AR: يجب احتساب الخدمات الطبية وفق GOÄ. يتحدد المبلغ الدقيق من الخدمات المقدَّمة فعليًا. تصف أسعارنا ما تكلّفه الباقة عادةً.
+AR: يجب احتساب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). يتحدد المبلغ الدقيق من الخدمات المقدَّمة فعليًا. تصف أسعارنا ما تكلّفه الباقة عادةً.
 
 DE: Gibt es Rabatte?
 AR: هل توجد خصومات؟
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-AR: لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، فإنها أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ.
+AR: لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، فإنها أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
 
 DE: › Über uns
 AR: › من نحن
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 AR: العلاج بالحرارة لكامل الجسم أو الأكسجة الوريدية أو الليزر الملوّن كدورة علاجية بمسار ثابت.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-AR: جميع الأسعار تقريبية وفق GOÄ، ويتحدد المبلغ حسب النطاق الفعلي. نذكر تكاليف المختبر بشكل منفصل.
+AR: جميع الأسعار تقريبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ حسب النطاق الفعلي. نذكر تكاليف المختبر بشكل منفصل.
 
 DE: Was wir in der Praxis anbieten
 AR: ما نقدّمه في العيادة
@@ -4197,7 +4197,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 AR: لكل حقنة، شاملة الاستشارة الطبية.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-AR: * قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، وهي مشمولة في السعر. إذا حصلتم على الحقنة مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، وتكلّف الحقنة حوالي {€} أقل. تتم المحاسبة وفق GOÄ، بعد العلاج.
+AR: * قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، وهي مشمولة في السعر. إذا حصلتم على الحقنة مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، وتكلّف الحقنة حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 AR: مكمّلًا للرعاية الطبية تقدّم مستشارتنا في طب الأعشاب Evelyn Gentsch استشارة حول النباتات الطبية في الحياة اليومية، مثل التحضير أو التداخلات. وهي لا تغني عن العلاج.
@@ -4629,7 +4629,7 @@ DE: Je Sitzung ca. {€}
 AR: لكل جلسة حوالي {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-AR: ، بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة · وفق GOÄ
+AR: ، بالإضافة إلى حوالي {€} لمرة واحدة للشرح الطبي والموافقة المستنيرة · وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)
 
 DE: Zu den Regenerationskuren
 AR: إلى Regeneration Programmes
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 AR: تحليل الميكروبيوم بالتسلسل الجيني
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-AR: نذكر تكاليف المختبر دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية وفق GOÄ.
+AR: نذكر تكاليف المختبر دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
 
 DE: Alle Laborbausteine
 AR: جميع الوحدات المخبرية
@@ -5028,7 +5028,7 @@ DE: Was kostet das Labor?
 AR: كم يكلّف المختبر؟
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-AR: تعتمد تكاليف المختبر على القيم المختارة وتُحتسب وفق GOÄ. نذكرها دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية، لأن المبلغ الدقيق يتحدد حسب النطاق الفعلي.
+AR: تعتمد تكاليف المختبر على القيم المختارة وتُحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). نذكرها دائمًا منفصلة عن الخدمات الطبية. جميع الأسعار تقريبية، لأن المبلغ الدقيق يتحدد حسب النطاق الفعلي.
 
 DE: Wer rechnet das Labor ab?
 AR: من يحاسب على المختبر؟
@@ -5151,7 +5151,7 @@ DE: Infusionen ab ca. {€}
 AR: الحقن ابتداءً من حوالي {€}
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-AR: · شاملة الاستشارة الطبية · وفق GOÄ
+AR: · شاملة الاستشارة الطبية · وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)
 
 DE: Infusion buchen
 AR: حجز حقنة
@@ -5193,7 +5193,7 @@ DE: in Ruhe, unter Aufsicht.
 AR: بهدوء، تحت الإشراف.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. تكلّف الحقنة حينها حوالي {€} أقل، وNAD+ حوالي {€} أقل. تتم المحاسبة وفق GOÄ، بعد العلاج.
+AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. تكلّف الحقنة حينها حوالي {€} أقل، وNAD+ حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 AR: قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة. وهي مشمولة في السعر.
@@ -5235,7 +5235,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 AR: لماذا تكلّف الحقنة نفسها أقل خلال 4 أسابيع؟
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-AR: لأن الاستشارة الطبية وفق GOÄ لا يجوز احتسابها إلا مرة واحدة خلال 4 أسابيع. هذا ليس خصمًا، بل تسقط خدمة واحدة فقط.
+AR: لأن الاستشارة الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا) لا يجوز احتسابها إلا مرة واحدة خلال 4 أسابيع. هذا ليس خصمًا، بل تسقط خدمة واحدة فقط.
 
 DE: Was kostet eine Kur?
 AR: كم يكلّف الدورة العلاجية؟
@@ -5445,7 +5445,7 @@ DE: Preise auf einen Blick
 AR: الأسعار في لمحة
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-AR: جميع الأسعار تكاليف متوقعة وفق جدول أتعاب الأطباء الألماني (GOÄ). اسألونا مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف. لا توجد لدينا خصومات، بل أسعار واضحة.
+AR: جميع الأسعار تكاليف متوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). اسألونا مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف. لا توجد لدينا خصومات، بل أسعار واضحة.
 
 DE: <h1>Datenschutzerklärung
 AR: سياسة الخصوصية

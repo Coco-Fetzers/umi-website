@@ -214,10 +214,10 @@ DE: Alle im Team kennenlernen
 IT: Scopri tutto il team
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il prezzo indicato è un importo previsto. Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.
+IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Il prezzo indicato è un importo previsto. Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ), anche se paga di tasca propria. Il prezzo indicato è quindi un importo previsto. Ci chieda pure: Le diciamo apertamente in anticipo cosa aspettarsi. Su richiesta riceve un preventivo scritto. Di norma le assicurazioni sanitarie private non rimborsano le prestazioni di prevenzione.
+IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), anche se paga di tasca propria. Il prezzo indicato è quindi un importo previsto. Ci chieda pure: Le diciamo apertamente in anticipo cosa aspettarsi. Su richiesta riceve un preventivo scritto. Di norma le assicurazioni sanitarie private non rimborsano le prestazioni di prevenzione.
 
 DE: Unsere Pakete sind Vorschläge.
 IT: I nostri pacchetti sono proposte.
@@ -229,10 +229,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 IT: Abbiamo a disposizione circa 500 parametri di laboratorio. Durante la consulenza scegliamo volentieri anche altri parametri, se ha senso dal punto di vista medico o se lo desidera. Concordiamo con Lei l’entità in anticipo.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-IT: Tutti i prezzi sono indicativi: fatturiamo secondo il tariffario medico tedesco (GOÄ) e l’importo dipende dall’entità effettiva. Su richiesta riceve un preventivo in anticipo.
+IT: Tutti i prezzi sono indicativi: fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) e l’importo dipende dall’entità effettiva. Su richiesta riceve un preventivo in anticipo.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-IT: Tutti i prezzi sono indicativi: fatturiamo secondo il tariffario medico tedesco (GOÄ) e l’importo dipende dall’entità effettiva. Su richiesta riceve un preventivo in anticipo.
+IT: Tutti i prezzi sono indicativi: fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) e l’importo dipende dall’entità effettiva. Su richiesta riceve un preventivo in anticipo.
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 IT: Circa 500 parametri di laboratorio disponibili. Durante la consulenza scegliamo volentieri anche altri parametri.
@@ -262,7 +262,7 @@ DE: Preis: ca. {€}
 IT: Prezzo: ca. {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-IT: · secondo la GOÄ, preventivo su richiesta
+IT: · secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), preventivo su richiesta
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 IT: Numeri nella tabella: quantità inclusa nel pacchetto.
@@ -988,7 +988,7 @@ DE: www.aerztekammer-bw.de
 IT: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-IT: Si applicano il codice deontologico della Landesärztekammer Baden-Württemberg, la legge del Baden-Württemberg sugli ordini delle professioni sanitarie (Heilberufe-Kammergesetz) e il tariffario medico tedesco (GOÄ). Le norme sono disponibili sul sito della Landesärztekammer.
+IT: Si applicano il codice deontologico della Landesärztekammer Baden-Württemberg, la legge del Baden-Württemberg sugli ordini delle professioni sanitarie (Heilberufe-Kammergesetz) e la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Le norme sono disponibili sul sito della Landesärztekammer.
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 IT: Heilpraktikerin: Aurelia Bürgler. Titolo professionale Heilpraktikerin, autorizzazione ai sensi della legge tedesca sugli Heilpraktiker (Heilpraktikergesetz). Fatturazione secondo il tariffario degli Heilpraktiker (GebüH).
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 IT: Trattamenti successivi, ciascuno
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-IT: Costi previsti secondo la GOÄ, preventivo su richiesta
+IT: Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), preventivo su richiesta
 
 DE: Als festes Paket:
 IT: Come pacchetto fisso:
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 IT: L’aferesi H.E.L.P. sarà disponibile
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-IT: . Costi previsti secondo la GOÄ:
+IT: . Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche):
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 IT: Due sedute in pochi giorni, incluso il colloquio di consenso informato
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 IT: Quanto costa l’aferesi H.E.L.P.?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-IT: Offriremo l’aferesi H.E.L.P. da inizio 2027. Costi previsti secondo la GOÄ: colloquio di consenso informato ca. {€}, due sedute in pochi giorni incluso il colloquio di consenso informato ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.
+IT: Offriremo l’aferesi H.E.L.P. da inizio 2027. Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato ca. {€}, due sedute in pochi giorni incluso il colloquio di consenso informato ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 IT: Decidiamo insieme se l’aferesi H.E.L.P. fa per Lei,
@@ -2592,7 +2592,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 IT: La prestazione adatta viene decisa nel colloquio medico. Se una prestazione desiderata non può essere eseguita per motivi medici, il buono può essere utilizzato per altre prestazioni. Se ciò non è possibile, rimborsiamo il valore residuo.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-IT: Le prestazioni mediche sono fatturate secondo il tariffario medico tedesco (GOÄ). Il buono viene detratto dalla fattura. Un valore residuo resta come credito, un importo eccedente si paga normalmente.
+IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Il buono viene detratto dalla fattura. Un valore residuo resta come credito, un importo eccedente si paga normalmente.
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 IT: Il pagamento in contanti è escluso, salvo diversa disposizione al punto 3.
@@ -2682,7 +2682,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 IT: Quanto costa un trattamento presso UMI Stuttgart?
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-IT: Siamo uno studio privato e fatturiamo secondo il tariffario medico tedesco (GOÄ). Ci chieda pure in anticipo i costi, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto.
+IT: Siamo uno studio privato e fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Ci chieda pure in anticipo i costi, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto.
 
 DE: Vorgespräch buchen
 IT: Prenotare un colloquio preliminare
@@ -2694,7 +2694,7 @@ DE: UMI Laborprofile
 IT: UMI Lab Profiles
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-IT: Circa 500 parametri di laboratorio disponibili, altri volentieri su richiesta durante la consulenza. Costi di laboratorio secondo la GOÄ, fatturati direttamente dal laboratorio o tramite UMI.
+IT: Circa 500 parametri di laboratorio disponibili, altri volentieri su richiesta durante la consulenza. Costi di laboratorio secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), fatturati direttamente dal laboratorio o tramite UMI.
 
 DE: Angebot
 IT: Prestazione
@@ -2988,7 +2988,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 IT: Con un secondo ciclo dopo sei settimane.
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-IT: Tutti i prezzi sono indicativi secondo il tariffario medico tedesco (GOÄ); l’importo dipende dall’entità effettiva. Consulenza Herbal Medicine IVA inclusa, non è una prestazione GOÄ. Le prestazioni di prevenzione di norma non sono rimborsate dalle assicurazioni sanitarie private.
+IT: Tutti i prezzi sono indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche); l’importo dipende dall’entità effettiva. Consulenza Herbal Medicine IVA inclusa, non è una prestazione GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Le prestazioni di prevenzione di norma non sono rimborsate dalle assicurazioni sanitarie private.
 
 DE: Kostenvoranschlag auf Wunsch
 IT: Preventivo su richiesta
@@ -3012,7 +3012,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 IT: Quanto costa una depurazione del sangue (aferesi)?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-IT: INUSpheresis® secondo la GOÄ: colloquio di consenso informato ca. {€}, due trattamenti a distanza di due o tre giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
+IT: INUSpheresis® secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato ca. {€}, due trattamenti a distanza di due o tre giorni ca. {€}, trattamenti successivi ca. {€} ciascuno. Su richiesta riceve un preventivo in anticipo.
 
 DE: Zahlt die private Krankenversicherung?
 IT: L’assicurazione sanitaria privata paga?
@@ -3030,13 +3030,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 IT: Perché davanti ai prezzi c’è «indicativo»?
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-IT: Le prestazioni mediche devono essere fatturate secondo la GOÄ. L’importo esatto risulta dalle prestazioni effettivamente erogate. I nostri prezzi descrivono quanto costa di solito un pacchetto.
+IT: Le prestazioni mediche devono essere fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). L’importo esatto risulta dalle prestazioni effettivamente erogate. I nostri prezzi descrivono quanto costa di solito un pacchetto.
 
 DE: Gibt es Rabatte?
 IT: Ci sono sconti?
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-IT: No. I medici non possono concedere sconti sui trattamenti. Se riceve la stessa infusione entro 4 settimane, costa un po’ meno perché il colloquio medico secondo la GOÄ non viene addebitato di nuovo.
+IT: No. I medici non possono concedere sconti sui trattamenti. Se riceve la stessa infusione entro 4 settimane, costa un po’ meno perché il colloquio medico secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) non viene addebitato di nuovo.
 
 DE: › Über uns
 IT: › Chi siamo
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 IT: Ipertermia total body, ossivenazione o laser a colori come ciclo con programma fisso.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-IT: Tutti i prezzi sono indicativi secondo la GOÄ; l’importo dipende dall’entità effettiva. I costi di laboratorio sono indicati separatamente.
+IT: Tutti i prezzi sono indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche); l’importo dipende dall’entità effettiva. I costi di laboratorio sono indicati separatamente.
 
 DE: Was wir in der Praxis anbieten
 IT: Cosa offriamo nello studio
@@ -4197,7 +4197,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 IT: per infusione, colloquio medico compreso.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-IT: * Prima della prima infusione, la nostra dottoressa svolge un colloquio di consenso informato approfondito, compreso nel prezzo. Se riceve l’infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo e l’infusione costa ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
+IT: * Prima della prima infusione, la nostra dottoressa svolge un colloquio di consenso informato approfondito, compreso nel prezzo. Se riceve l’infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo e l’infusione costa ca. {€} in meno. Fatturazione secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), dopo il trattamento.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 IT: A integrazione dell’assistenza medica, la nostra fitopratica Evelyn Gentsch offre una consulenza sulle piante medicinali nella vita quotidiana, ad esempio sulla preparazione o sulle interazioni. Non sostituisce un trattamento.
@@ -4629,7 +4629,7 @@ DE: Je Sitzung ca. {€}
 IT: Per seduta ca. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-IT: , più una tantum ca. {€} per il colloquio di consenso informato · secondo la GOÄ
+IT: , più una tantum ca. {€} per il colloquio di consenso informato · secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche)
 
 DE: Zu den Regenerationskuren
 IT: Ai Regeneration Programmes
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 IT: Analisi del microbioma con sequenziamento
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-IT: Indichiamo sempre i costi di laboratorio separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi secondo la GOÄ.
+IT: Indichiamo sempre i costi di laboratorio separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche).
 
 DE: Alle Laborbausteine
 IT: Tutti i moduli di laboratorio
@@ -5028,7 +5028,7 @@ DE: Was kostet das Labor?
 IT: Quanto costa il laboratorio?
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-IT: I costi di laboratorio dipendono dai valori scelti e sono calcolati secondo la GOÄ. Li indichiamo sempre separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi, perché l’importo esatto dipende dall’entità effettiva.
+IT: I costi di laboratorio dipendono dai valori scelti e sono calcolati secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Li indichiamo sempre separatamente dalle prestazioni mediche. Tutti i prezzi sono indicativi, perché l’importo esatto dipende dall’entità effettiva.
 
 DE: Wer rechnet das Labor ab?
 IT: Chi fattura il laboratorio?
@@ -5151,7 +5151,7 @@ DE: Infusionen ab ca. {€}
 IT: Infusioni da ca. {€}
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-IT: · colloquio medico compreso · secondo la GOÄ
+IT: · colloquio medico compreso · secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche)
 
 DE: Infusion buchen
 IT: Prenotare un’infusione
@@ -5193,7 +5193,7 @@ DE: in Ruhe, unter Aufsicht.
 IT: con calma, sotto sorveglianza.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. Se riceve la stessa infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca. {€} in meno, il NAD+ ca. {€} in meno. Fatturazione secondo la GOÄ, dopo il trattamento.
+IT: Ogni prezzo comprende un breve colloquio medico prima dell’infusione. Se riceve la stessa infusione di nuovo entro 4 settimane, il colloquio non viene addebitato di nuovo. L’infusione costa allora ca. {€} in meno, il NAD+ ca. {€} in meno. Fatturazione secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), dopo il trattamento.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 IT: Prima della prima infusione la nostra dottoressa svolge un colloquio di consenso informato approfondito. È compreso nel prezzo.
@@ -5235,7 +5235,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 IT: Perché la stessa infusione entro 4 settimane costa meno?
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-IT: Perché secondo la GOÄ il colloquio medico può essere addebitato solo una volta entro 4 settimane. Non è uno sconto: semplicemente viene meno una prestazione.
+IT: Perché secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) il colloquio medico può essere addebitato solo una volta entro 4 settimane. Non è uno sconto: semplicemente viene meno una prestazione.
 
 DE: Was kostet eine Kur?
 IT: Quanto costa un ciclo?
@@ -5445,7 +5445,7 @@ DE: Preise auf einen Blick
 IT: Prezzi in sintesi
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-IT: Tutti i prezzi sono costi indicativi secondo il tariffario medico tedesco (GOÄ). Ci chieda pure in anticipo, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto. Da noi non ci sono sconti, ma prezzi chiari.
+IT: Tutti i prezzi sono costi indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Ci chieda pure in anticipo, La informiamo in modo trasparente. Su richiesta riceve un preventivo scritto. Da noi non ci sono sconti, ma prezzi chiari.
 
 DE: <h1>Datenschutzerklärung
 IT: Informativa sulla privacy

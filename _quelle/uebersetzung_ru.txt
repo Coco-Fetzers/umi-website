@@ -214,10 +214,10 @@ DE: Alle im Team kennenlernen
 RU: Познакомиться со всей командой
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
+RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ), даже если Вы платите сами. Поэтому указанная цена является ориентировочной суммой. Спросите нас, и мы заранее откровенно скажем, на что рассчитывать. По желанию Вы получите письменную смету. Частные страховые компании, как правило, не возмещают профилактические услуги.
+RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии), даже если Вы платите сами. Поэтому указанная цена является ориентировочной суммой. Спросите нас, и мы заранее откровенно скажем, на что рассчитывать. По желанию Вы получите письменную смету. Частные страховые компании, как правило, не возмещают профилактические услуги.
 
 DE: Unsere Pakete sind Vorschläge.
 RU: Наши пакеты — это предложения.
@@ -229,10 +229,10 @@ DE: Uns stehen rund 500 Laborwerte zur Verfügung. In der Beratung wählen wir g
 RU: В нашем распоряжении около 500 лабораторных показателей. На консультации мы охотно выберем и другие показатели, если это целесообразно с медицинской точки зрения или по Вашему желанию. Объём мы согласуем с Вами заранее.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-RU: Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
+RU: Все цены ориентировочные: мы выставляем счёт по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag.
-RU: Все цены ориентировочные: мы выставляем счёт по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
+RU: Все цены ориентировочные: мы выставляем счёт по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. По желанию Вы заранее получите смету.
 
 DE: Rund 500 Laborwerte verfügbar. In der Beratung wählen wir gern auch andere Werte.
 RU: Доступно около 500 лабораторных показателей. На консультации мы охотно выберем и другие.
@@ -262,7 +262,7 @@ DE: Preis: ca. {€}
 RU: Цена: ок. {€}
 
 DE: · nach GOÄ, Kostenvoranschlag auf Wunsch
-RU: · по GOÄ, смета по желанию
+RU: · по GOÄ (официальный тариф на медицинские услуги в Германии), смета по желанию
 
 DE: Zahlen in der Tabelle: Anzahl im Paket.
 RU: Числа в таблице: количество в пакете.
@@ -988,7 +988,7 @@ DE: www.aerztekammer-bw.de
 RU: =
 
 DE: Es gelten die Berufsordnung der Landesärztekammer Baden-Württemberg, das Heilberufe-Kammergesetz Baden-Württemberg und die Gebührenordnung für Ärzte (GOÄ). Die Regelungen sind über die Website der Landesärztekammer abrufbar.
-RU: Действуют профессиональный кодекс Landesärztekammer Baden-Württemberg, закон Баден-Вюртемберга о палатах медицинских профессий (Heilberufe-Kammergesetz) и немецкий тариф врачебных услуг (GOÄ). Тексты доступны на сайте Landesärztekammer.
+RU: Действуют профессиональный кодекс Landesärztekammer Baden-Württemberg, закон Баден-Вюртемберга о палатах медицинских профессий (Heilberufe-Kammergesetz) и GOÄ (официальный тариф на медицинские услуги в Германии). Тексты доступны на сайте Landesärztekammer.
 
 DE: Heilpraktikerin: Aurelia Bürgler. Berufsbezeichnung Heilpraktikerin, Erlaubnis nach dem Heilpraktikergesetz. Abrechnung nach dem Gebührenverzeichnis für Heilpraktiker (GebüH).
 RU: Heilpraktikerin: Aurelia Bürgler. Профессиональное звание Heilpraktikerin, допуск согласно немецкому закону о Heilpraktiker (Heilpraktikergesetz). Расчёт по тарифу Heilpraktiker (GebüH).
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 RU: Последующие процедуры, каждая
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-RU: Ориентировочная стоимость по GOÄ, смета по желанию
+RU: Ориентировочная стоимость по GOÄ (официальный тариф на медицинские услуги в Германии), смета по желанию
 
 DE: Als festes Paket:
 RU: Как фиксированный пакет:
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 RU: Аферез H.E.L.P. будет доступен
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-RU: . Ориентировочная стоимость по GOÄ:
+RU: . Ориентировочная стоимость по GOÄ (официальный тариф на медицинские услуги в Германии):
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 RU: Два сеанса в течение нескольких дней, включая разъяснительную консультацию
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 RU: Сколько стоит аферез H.E.L.P.?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-RU: Мы будем предлагать аферез H.E.L.P. с начала 2027 года. Ориентировочная стоимость по GOÄ: разъяснительная консультация ок. {€}, два сеанса в течение нескольких дней, включая разъяснительную консультацию, ок. {€}, каждый дополнительный сеанс ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
+RU: Мы будем предлагать аферез H.E.L.P. с начала 2027 года. Ориентировочная стоимость по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация ок. {€}, два сеанса в течение нескольких дней, включая разъяснительную консультацию, ок. {€}, каждый дополнительный сеанс ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 RU: Подходит ли Вам аферез H.E.L.P., мы решаем вместе,
@@ -2592,7 +2592,7 @@ DE: Welche Leistung sinnvoll ist, wird im ärztlichen Gespräch entschieden. Kan
 RU: Какая услуга имеет смысл, решается в беседе с врачом. Если желаемая услуга не может быть оказана по медицинским причинам, сертификат можно использовать для других услуг. Если это невозможно, мы возвращаем остаток.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet. Der Gutschein wird auf die Rechnung angerechnet. Ein Restwert bleibt als Guthaben erhalten, ein Mehrbetrag wird regulär bezahlt.
-RU: Врачебные услуги рассчитываются по немецкому тарифу врачебных услуг (GOÄ). Сертификат засчитывается в счёт. Остаток сохраняется как баланс, превышающая сумма оплачивается обычным образом.
+RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии). Сертификат засчитывается в счёт. Остаток сохраняется как баланс, превышающая сумма оплачивается обычным образом.
 
 DE: Eine Barauszahlung ist ausgeschlossen, soweit in Punkt 3 nichts anderes geregelt ist.
 RU: Выплата наличными исключена, если иное не предусмотрено пунктом 3.
@@ -2682,7 +2682,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 RU: Сколько стоит лечение в UMI Stuttgart?
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-RU: Мы частная практика и выставляем счета по немецкому тарифу врачебных услуг (GOÄ). Спрашивайте нас о стоимости заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету.
+RU: Мы частная практика и выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии). Спрашивайте нас о стоимости заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету.
 
 DE: Vorgespräch buchen
 RU: Записаться на предварительную консультацию
@@ -2694,7 +2694,7 @@ DE: UMI Laborprofile
 RU: Лабораторные профили UMI
 
 DE: Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.
-RU: Доступно около 500 лабораторных показателей, на консультации — охотно и другие. Стоимость анализов по GOÄ, счёт выставляет непосредственно лаборатория или UMI.
+RU: Доступно около 500 лабораторных показателей, на консультации — охотно и другие. Стоимость анализов по GOÄ (официальный тариф на медицинские услуги в Германии), счёт выставляет непосредственно лаборатория или UMI.
 
 DE: Angebot
 RU: Услуга
@@ -2988,7 +2988,7 @@ DE: Mit einer zweiten Runde nach sechs Wochen.
 RU: Со вторым циклом через шесть недель.
 
 DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-RU: Все цены — ориентировочные по немецкому тарифу врачебных услуг (GOÄ), сумма зависит от фактического объёма. Консультация Herbal Medicine включая НДС, не является услугой по GOÄ. Профилактические услуги частные медицинские страховки, как правило, не возмещают.
+RU: Все цены — ориентировочные по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. Консультация Herbal Medicine включая НДС, не является услугой по GOÄ (официальный тариф на медицинские услуги в Германии). Профилактические услуги частные медицинские страховки, как правило, не возмещают.
 
 DE: Kostenvoranschlag auf Wunsch
 RU: Смета по желанию
@@ -3012,7 +3012,7 @@ DE: Was kostet eine Blutwäsche (Apherese)?
 RU: Сколько стоит очищение крови (аферез)?
 
 DE: INUSpherese nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Behandlungen im Abstand von zwei bis drei Tagen ca. {€}, Folgebehandlungen je ca. {€}. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-RU: INUSpheresis® по GOÄ: разъяснительная консультация ок. {€}, две процедуры с интервалом в два-три дня ок. {€}, повторные процедуры ок. {€} каждая. По желанию Вы заранее получите смету.
+RU: INUSpheresis® по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация ок. {€}, две процедуры с интервалом в два-три дня ок. {€}, повторные процедуры ок. {€} каждая. По желанию Вы заранее получите смету.
 
 DE: Zahlt die private Krankenversicherung?
 RU: Платит ли частная медицинская страховка?
@@ -3030,13 +3030,13 @@ DE: Warum steht „voraussichtlich“ vor den Preisen?
 RU: Почему перед ценами стоит «предположительно»?
 
 DE: Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet.
-RU: Врачебные услуги должны рассчитываться по GOÄ. Точная сумма складывается из фактически оказанных услуг. Наши цены описывают, сколько обычно стоит пакет.
+RU: Врачебные услуги должны рассчитываться по GOÄ (официальный тариф на медицинские услуги в Германии). Точная сумма складывается из фактически оказанных услуг. Наши цены описывают, сколько обычно стоит пакет.
 
 DE: Gibt es Rabatte?
 RU: Есть ли скидки?
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-RU: Нет. Врачи не имеют права давать скидки на лечение. Если Вы получаете ту же инфузию повторно в течение 4 недель, она стоит немного меньше, потому что беседа с врачом по GOÄ тогда повторно не оплачивается.
+RU: Нет. Врачи не имеют права давать скидки на лечение. Если Вы получаете ту же инфузию повторно в течение 4 недель, она стоит немного меньше, потому что беседа с врачом по GOÄ (официальный тариф на медицинские услуги в Германии) тогда повторно не оплачивается.
 
 DE: › Über uns
 RU: › О нас
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 RU: Общая гипертермия, оксивенация или цветной лазер как курс с фиксированным порядком.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-RU: Все цены — ориентировочные по GOÄ, сумма зависит от фактического объёма. Стоимость анализов мы указываем отдельно.
+RU: Все цены — ориентировочные по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. Стоимость анализов мы указываем отдельно.
 
 DE: Was wir in der Praxis anbieten
 RU: Что мы предлагаем в практике
@@ -4197,7 +4197,7 @@ DE: je Infusion, inklusive ärztlichem Gespräch.
 RU: за инфузию, включая беседу с врачом.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-RU: * Перед первой инфузией наш врач проводит подробную разъяснительную консультацию, она включена в цену. Если Вы получаете инфузию повторно в течение 4 недель, беседа повторно не оплачивается, и инфузия стоит ок. на {€} меньше. Расчёт по GOÄ, после лечения.
+RU: * Перед первой инфузией наш врач проводит подробную разъяснительную консультацию, она включена в цену. Если Вы получаете инфузию повторно в течение 4 недель, беседа повторно не оплачивается, и инфузия стоит ок. на {€} меньше. Расчёт по GOÄ (официальный тариф на медицинские услуги в Германии), после лечения.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 RU: В дополнение к врачебному сопровождению наш консультант по фитотерапии Evelyn Gentsch предлагает консультацию о лекарственных растениях в повседневной жизни, например о приготовлении или взаимодействиях. Она не заменяет лечение.
@@ -4629,7 +4629,7 @@ DE: Je Sitzung ca. {€}
 RU: За сеанс ок. {€}
 
 DE: , zzgl. einmalig ca. {€} Aufklärung · nach GOÄ
-RU: , плюс однократно ок. {€} за разъяснительную консультацию · по GOÄ
+RU: , плюс однократно ок. {€} за разъяснительную консультацию · по GOÄ (официальный тариф на медицинские услуги в Германии)
 
 DE: Zu den Regenerationskuren
 RU: К Regeneration Programmes
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 RU: Анализ микробиома с секвенированием
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-RU: Стоимость анализов мы всегда указываем отдельно от врачебных услуг. Все цены — ориентировочные по GOÄ.
+RU: Стоимость анализов мы всегда указываем отдельно от врачебных услуг. Все цены — ориентировочные по GOÄ (официальный тариф на медицинские услуги в Германии).
 
 DE: Alle Laborbausteine
 RU: Все лабораторные модули
@@ -5028,7 +5028,7 @@ DE: Was kostet das Labor?
 RU: Сколько стоят анализы?
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-RU: Стоимость анализов зависит от выбранных показателей и рассчитывается по GOÄ. Мы всегда указываем её отдельно от врачебных услуг. Все цены ориентировочные, потому что точная сумма зависит от фактического объёма.
+RU: Стоимость анализов зависит от выбранных показателей и рассчитывается по GOÄ (официальный тариф на медицинские услуги в Германии). Мы всегда указываем её отдельно от врачебных услуг. Все цены ориентировочные, потому что точная сумма зависит от фактического объёма.
 
 DE: Wer rechnet das Labor ab?
 RU: Кто выставляет счёт за анализы?
@@ -5151,7 +5151,7 @@ DE: Infusionen ab ca. {€}
 RU: Инфузии от ок. {€}
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
-RU: · включая беседу с врачом · по GOÄ
+RU: · включая беседу с врачом · по GOÄ (официальный тариф на медицинские услуги в Германии)
 
 DE: Infusion buchen
 RU: Записаться на инфузию
@@ -5193,7 +5193,7 @@ DE: in Ruhe, unter Aufsicht.
 RU: спокойно, под наблюдением.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-RU: Каждая цена включает короткую беседу с врачом перед инфузией. Если Вы получаете ту же инфузию повторно в течение 4 недель, беседа повторно не оплачивается. Инфузия тогда стоит ок. на {€} меньше, NAD+ ок. на {€} меньше. Расчёт по GOÄ, после лечения.
+RU: Каждая цена включает короткую беседу с врачом перед инфузией. Если Вы получаете ту же инфузию повторно в течение 4 недель, беседа повторно не оплачивается. Инфузия тогда стоит ок. на {€} меньше, NAD+ ок. на {€} меньше. Расчёт по GOÄ (официальный тариф на медицинские услуги в Германии), после лечения.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
 RU: Перед первой инфузией наш врач проводит подробную разъяснительную консультацию. Она включена в цену.
@@ -5235,7 +5235,7 @@ DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
 RU: Почему та же инфузия в течение 4 недель стоит меньше?
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
-RU: Потому что беседу с врачом по GOÄ в течение 4 недель можно оплатить только один раз. Это не скидка, просто отпадает одна услуга.
+RU: Потому что беседу с врачом по GOÄ (официальный тариф на медицинские услуги в Германии) в течение 4 недель можно оплатить только один раз. Это не скидка, просто отпадает одна услуга.
 
 DE: Was kostet eine Kur?
 RU: Сколько стоит курс?
@@ -5445,7 +5445,7 @@ DE: Preise auf einen Blick
 RU: Цены в обзоре
 
 DE: Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.
-RU: Все цены — ориентировочная стоимость по немецкому тарифу врачебных услуг (GOÄ). Спрашивайте нас заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету. Скидок у нас нет, зато есть понятные цены.
+RU: Все цены — ориентировочная стоимость по GOÄ (официальный тариф на медицинские услуги в Германии). Спрашивайте нас заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету. Скидок у нас нет, зато есть понятные цены.
 
 DE: <h1>Datenschutzerklärung
 RU: Политика конфиденциальности
