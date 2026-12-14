@@ -446,9 +446,9 @@ h1 em,h2 em{color:var(--muted)}
 .hero-start::after{display:none}
 .hero-start .slot{position:relative;inset:auto;left:0;width:100%;height:auto;aspect-ratio:4/3;object-position:62% 50%;-webkit-mask:none;mask:none;margin-bottom:24px}
 .hero-start h1{color:var(--slate-deep)}
-.hero-start h1 em{color:var(--muted)}
+.hero-start h1 em{color:var(--muted);text-shadow:none}
 .hero-start .lead{color:var(--text)}
-.hero-start .eyebrow{color:var(--muted)}
+.hero-start .eyebrow{color:var(--muted);text-shadow:none}
 .hero-start .btn{background:var(--slate-deep);color:#fff;border-color:var(--slate-deep)}
 .hero-start .btn.ghost{background:transparent;color:var(--slate-deep);border-color:var(--slate-deep)}
 .door{min-height:360px}}
@@ -488,7 +488,9 @@ body.lon #pakete{background:#E4EAE2}
   .price-table tr:has(th + th){display:none}
   .price-table tr:has(th:only-child){background:var(--accent-soft)}
   .price-table tr:has(th:only-child) th{background:transparent}
-  h1,h2,h3,p,li,b,td{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+  p,li,b,td{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+  /* Überschriften ohne automatische Silbentrennung (CoCo 14.12.2026) */
+  h1,h2,h3{overflow-wrap:break-word;hyphens:manual;-webkit-hyphens:manual}
 }
 .dd-gap{display:block;height:14px}
 /* Vier-Spalten-Raster am Handy einspaltig (CoCo 08.12.2026: Text lief aus den Kästen) */
@@ -497,7 +499,8 @@ body.lon #pakete{background:#E4EAE2}
 .steps{grid-template-columns:minmax(0,1fr)}.steps li{min-width:0;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 /* Tablet: Dreispalter zweispaltig, lange Wörter trennen (Website-Test 09.12.2026) */
 @media (min-width:761px) and (max-width:1060px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.card h3,.card p,.box h3,.box p{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.card p,.box p{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.card h3,.box h3{overflow-wrap:break-word;hyphens:manual;-webkit-hyphens:manual}
 .grid>*{min-width:0}
 @media (max-width:760px){.hero-img img{aspect-ratio:3/2;object-position:50% 30%}}
 /* C3: Longevity-Kachel Startseite: Ueberschrift ueber dem Arm besser lesbar */
