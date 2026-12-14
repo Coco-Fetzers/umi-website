@@ -387,7 +387,8 @@ def gutscheine():
 <h2>Drei feste Werte und ein Wunschbetrag</h2>
 <p class="lead" style="margin-bottom:28px">Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 {voucher_cards('g')}
-<div style="margin-top:24px">{voucher_cards('l')}</div>
+<details class="weitere-motive"><summary>Weitere Motive</summary>
+<div style="margin-top:20px">{voucher_cards('l')}</div></details>
 {gk_lightbox()}
 <p class="voucher-meta muted">Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab 50 €. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 {'' if shop_aktiv() else '<p class="note" id="online-folgt" style="margin-top:16px"><b>Der Online-Kauf startet in Kürze.</b> Bis dahin bekommen Sie Ihren Gutschein in der Praxis oder am Telefon unter ' + tel() + '.</p>'}

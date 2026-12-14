@@ -504,6 +504,9 @@ FR: Bons cadeaux
 DE: Drei feste Werte und ein Wunschbetrag
 FR: Trois montants fixes et un montant au choix
 
+DE: Weitere Motive
+FR: Autres motifs
+
 DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
 FR: Le montant est fixe ; la personne bénéficiaire choisit la prestation plus tard, avec notre médecin. Choisissez simplement le motif qui vous plaît le plus.
 

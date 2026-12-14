@@ -504,6 +504,9 @@ IT: Buoni regalo
 DE: Drei feste Werte und ein Wunschbetrag
 IT: Tre importi fissi e un importo a scelta
 
+DE: Weitere Motive
+IT: Altri motivi
+
 DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
 IT: L’importo è fisso; la persona che lo riceve sceglie la prestazione in seguito, insieme alla nostra dottoressa. Scelga semplicemente il motivo che preferisce.
 

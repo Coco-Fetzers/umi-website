@@ -504,6 +504,9 @@ AR: قسائم الهدايا
 DE: Drei feste Werte und ein Wunschbetrag
 AR: ثلاثة مبالغ ثابتة ومبلغ من اختياركم
 
+DE: Weitere Motive
+AR: تصاميم أخرى
+
 DE: Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.
 AR: المبلغ ثابت؛ ويختار متلقّي القسيمة الخدمة لاحقًا مع طبيبتنا. اختاروا ببساطة التصميم الذي يعجبكم أكثر.
 

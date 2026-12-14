@@ -680,3 +680,11 @@ details.profil-auf ul.punkte li::before{content:none}
 .gs-zu:hover{background:var(--flax);color:var(--slate-deep)}
 @media (max-width:600px){.gs-hinweis{right:16px;left:16px;bottom:16px;width:auto;max-width:none;padding:14px 16px 16px}.gs-titel{font-size:18px}.gs-text{font-size:14px;margin-bottom:10px}}
 @media (prefers-reduced-motion:reduce){.gs-hinweis{transition:none}}
+
+/* Gutscheinseite: zweite Motivserie aufklappbar (CoCo 14.12.2026) */
+.weitere-motive{margin-top:24px;border-top:1px solid var(--flax);padding-top:16px}
+.weitere-motive>summary{cursor:pointer;font-weight:600;color:var(--slate-deep);list-style:none;display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border:1.5px solid var(--slate-deep);border-radius:999px;font-size:16px}
+.weitere-motive>summary::-webkit-details-marker{display:none}
+.weitere-motive>summary::after{content:"+";font-size:20px;line-height:1}
+.weitere-motive[open]>summary::after{content:"–"}
+.weitere-motive>summary:hover{background:var(--flax)}
