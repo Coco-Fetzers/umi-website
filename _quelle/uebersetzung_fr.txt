@@ -214,7 +214,7 @@ DE: Alle im Team kennenlernen
 FR: Découvrir toute l’équipe
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou par la Beihilfe dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
+FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou votre mutuelle dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
 FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ), même si vous payez vous-même. Le prix indiqué est donc un montant prévisionnel. N’hésitez pas à nous demander : nous vous disons franchement à l’avance à quoi vous attendre. Sur demande, vous recevez un devis écrit. Les assurances maladie privées ne remboursent généralement pas les prestations de prévention.
@@ -433,7 +433,7 @@ DE: Unser Team
 FR: Notre équipe
 
 DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
-FR: Une médecin, une Heilpraktikerin et des infirmières diplômées d’État expérimentées en aphérèse
+FR: Une médecin, une spécialiste de naturopathie et des infirmières diplômées d’État expérimentées en aphérèse
 
 DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
 FR: Plaque de l’Umweltmedizinisches Institut Stuttgart à l’accueil
@@ -475,7 +475,7 @@ DE: Wir sind eine Privatpraxis
 FR: Nous sommes un cabinet privé
 
 DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-FR: Nous traitons les patients assurés à titre privé, les bénéficiaires de la Beihilfe et les patients qui paient eux-mêmes. Nous vous informons volontiers à l’avance sur les coûts, également sous forme de devis écrit si vous le souhaitez.
+FR: Nous traitons les patients assurés et les patients qui paient eux-mêmes. Nous vous informons volontiers à l’avance sur les coûts, également sous forme de devis écrit si vous le souhaitez.
 
 DE: › Gutscheine
 FR: › Bons cadeaux
@@ -730,7 +730,7 @@ DE: Gutschein einlösen
 FR: Utiliser un bon
 
 DE: Wofür kann man den Gutschein einlösen?
-FR: Pour quoi le bon peut-il être utilisé ?
+FR: Pour quelles prestations le bon peut-il être utilisé ?
 
 DE: Für alle Leistungen von UMI Stuttgart, in beiden Bereichen UMI Medizin und UMI Longevity. Welche Leistung passt, besprechen wir mit der beschenkten Person in Ruhe im ärztlichen Gespräch.
 FR: Pour toutes les prestations d’UMI Stuttgart, aussi bien UMI Médecine qu’UMI Longevity. Nous discutons de la prestation adaptée avec la personne bénéficiaire lors d’une consultation médicale, en prenant le temps.
@@ -793,7 +793,7 @@ DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt 
 FR: L’assurance maladie rembourse-t-elle les prestations payées avec le bon ?
 
 DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-FR: Cela dépend des conditions de l’assureur ou de la Beihilfe. Les prestations de prévention ne sont généralement pas remboursées.
+FR: Cela dépend des conditions de votre assurance ou de votre mutuelle. Les prestations de prévention ne sont généralement pas remboursées.
 
 DE: › Termin und Kontakt
 FR: › Rendez-vous et contact
@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 FR: Pour qui
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-FR: Vous souhaitez faire évaluer vos troubles par une médecin spécialiste en médecine interne
+FR: Vous souhaitez faire évaluer vos troubles par un médecin spécialiste en médecine interne
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 FR: Vous souhaitez un bilan de prévention complet en tant que patient privé ou payant vous-même
@@ -1255,7 +1255,7 @@ DE: Befundbesprechung (ca. 30 Minuten)
 FR: Consultation de résultats (env. 30 minutes)
 
 DE: UMI Kernprofil: Blutbild, Nieren- und Leberwerte, Mineralstoffe, Vitamin D, Blutfette, HbA1c, hs-CRP, Ferritin
-FR: UMI Core Profile : numération sanguine, valeurs rénales et hépatiques, minéraux, vitamine D, lipides sanguins, HbA1c, CRP ultrasensible, ferritine
+FR: UMI Core Profile : numération sanguine, bilan rénal et bilan hépatique, minéraux, vitamine D, lipides sanguins, HbA1c, CRP ultrasensible, ferritine
 
 DE: UMI Vitalprofil zusätzlich: Lp(a), B-Vitamine und Folsäure, Omega-3-Index, Spurenelemente, oxidativer Stress, Transferrinsättigung
 FR: UMI Vital Profile en plus : Lp(a), vitamines B et acide folique, indice oméga-3, oligo-éléments, stress oxydatif, saturation de la transferrine
@@ -1267,7 +1267,7 @@ DE: Großes Blutbild
 FR: Hémogramme complet avec formule leucocytaire
 
 DE: Nieren- und Leberwerte
-FR: Valeurs rénales et hépatiques
+FR: Bilan rénal et bilan hépatique
 
 DE: Natrium, Kalium, Calcium, Magnesium
 FR: Sodium, potassium, calcium, magnésium
@@ -1318,7 +1318,7 @@ DE: Wird die Untersuchung erstattet?
 FR: L’examen est-il remboursé ?
 
 DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
-FR: En cas de motif médical, les assurances privées et la Beihilfe remboursent généralement selon leurs conditions. Les bilans purement préventifs ne sont souvent remboursés qu’en partie.
+FR: En cas de motif médical, les assurances et/ou mutuelles remboursent généralement selon leurs conditions. Les bilans purement préventifs ne sont souvent remboursés qu’en partie.
 
 DE: › Apherese
 FR: › Aphérèse
@@ -1354,7 +1354,7 @@ DE: Info-Abend am 13. Januar
 FR: Soirée d’information le 13 janvier (en allemand)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
-FR: Patiente se détendant pendant une aphérèse
+FR: Patiente détendue pendant une aphérèse
 
 DE: Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.
 FR: Partenaire INUS certifié depuis 2023. Seul centre INUSpheresis® de la région de Stuttgart, en étroite collaboration avec l’INUS Medical Center de Cham, où le procédé a été développé.
@@ -1375,7 +1375,7 @@ DE: Was sich im Blut ansammeln kann
 FR: Ce qui peut s’accumuler dans le sang
 
 DE: Unser Blut transportiert nicht nur Nährstoffe und Sauerstoff. Mit der Zeit können sich darin auch Stoffe anreichern, die wir über Nahrung, Wasser, Luft und Alltagsprodukte aufnehmen oder die der Körper selbst bildet. Ein Überblick:
-FR: Notre sang ne transporte pas seulement des nutriments et de l’oxygène. Au fil du temps, des substances peuvent aussi s’y accumuler, que nous absorbons par l’alimentation, l’eau, l’air et les produits du quotidien, ou que le corps produit lui-même. Un aperçu :
+FR: Notre sang ne transporte pas seulement des nutriments et de l’oxygène. Au fil du temps, il peut aussi accumuler des substances issues de notre alimentation, de l’eau, de l’air et des produits du quotidien, ou produites par le corps lui-même. Un aperçu :
 
 DE: Entzündungsbotenstoffe
 FR: Messagers de l’inflammation
@@ -1414,10 +1414,10 @@ DE: PFAS, Mikroplastik, Schwermetalle
 FR: PFAS, microplastiques, métaux lourds
 
 DE: Aus Verpackungen, beschichteten Pfannen, Kleidung, Wasser, Luft und Nahrung. Viele baut der Körper nur sehr langsam ab.
-FR: Issues des emballages, des poêles à revêtement, des vêtements, de l’eau, de l’air et de l’alimentation. Le corps n’en élimine beaucoup que très lentement.
+FR: Issues des emballages, des poêles à revêtement, des vêtements, de l’eau, de l’air et de l’alimentation. Beaucoup d’entre elles ne sont éliminées que très lentement par l’organisme.
 
 DE: Jeder Mensch trägt heute Spuren davon im Blut. Welche in welcher Menge eine Rolle für die Gesundheit spielen, wird intensiv erforscht.
-FR: Aujourd’hui, chacun en porte des traces dans le sang. Lesquelles comptent pour la santé, et à partir de quelle quantité, fait l’objet de recherches intensives.
+FR: Aujourd’hui, tout le monde en a des traces dans le sang. Quelles substances ont un réel impact sur la santé, et à partir de quel seuil, cela fait l’objet de recherches intensives.
 
 DE: Blutfette
 FR: Lipides sanguins
@@ -1531,7 +1531,7 @@ DE: Eluat-Analyse
 FR: Analyse de l’éluat
 
 DE: Ihre Werte vorher. Ihre Werte nachher. Und was dazwischen im Filter geblieben ist.
-FR: Vos valeurs avant. Vos valeurs après. Et ce qui est resté dans le filtre entre les deux.
+FR: Vos résultats avant. Vos résultats après. Et ce qui est resté dans le filtre entre les deux.
 
 DE: Was der Filter zurückhält, kann ein Labor untersuchen. So sehen Sie schwarz auf weiß, was aus Ihrem Plasma gefiltert wurde. Die Ergebnisse dokumentieren wir, damit wir den Verlauf vergleichen und weitere Behandlungen gezielt planen können.
 FR: Ce que le filtre retient peut être analysé par un laboratoire. Vous voyez ainsi noir sur blanc ce qui a été filtré de votre plasma. Nous documentons les résultats afin de comparer l’évolution et de planifier les traitements suivants de manière ciblée.
@@ -1558,7 +1558,7 @@ DE: Sie waren beruflich oder privat Umweltstoffen ausgesetzt, zum Beispiel Lösu
 FR: Vous avez été exposé(e) professionnellement ou dans votre vie privée à des substances environnementales, par exemple des solvants, des métaux ou des PFAS ?
 
 DE: Sie reagieren auf Duftstoffe, Chemikalien oder Ausdünstungen empfindlicher als andere?
-FR: Vous réagissez plus sensiblement que d’autres aux parfums, aux produits chimiques ou aux vapeurs ?
+FR: Vous réagissez plus sensiblement que d’autres aux parfums, aux produits chimiques ou aux effluves ?
 
 DE: Sie haben anhaltende Gelenk- oder Muskelbeschwerden, die mit Entzündungen zusammenhängen könnten?
 FR: Vous souffrez de troubles articulaires ou musculaires persistants qui pourraient être liés à une inflammation ?
@@ -1591,13 +1591,13 @@ DE: Labor vorher (optional)
 FR: Analyses préalables (facultatives)
 
 DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt.
-FR: Nous mesurons les valeurs pertinentes dans votre cas.
+FR: Nous mesurons les paramètres pertinents dans votre cas.
 
 DE: Zwei Behandlungen
 FR: Deux traitements
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Meist zwei Behandlungen im Abstand von zwei bis drei Tagen.
-FR: Vous êtes confortablement allongé(e), un accès est posé au pli de chaque coude. Environ 2 à 3 heures, notre équipe reste auprès de vous tout le temps. En général, deux traitements à deux ou trois jours d’intervalle.
+FR: Vous êtes confortablement allongé(e), un cathéter est posé au pli de chaque coude. Environ 2 à 3 heures, notre équipe reste auprès de vous tout le temps. En général, deux traitements à deux ou trois jours d’intervalle.
 
 DE: Werte vorher und nachher im Vergleich, auf Wunsch mit Eluat-Analyse.
 FR: Comparaison des valeurs avant et après, avec analyse de l’éluat si vous le souhaitez.
@@ -1630,7 +1630,7 @@ DE: Folgebehandlungen je
 FR: Traitements suivants, chacun
 
 DE: Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch
-FR: Coûts prévisionnels selon la GOÄ, devis sur demande
+FR: Coûts prévisionnels selon la GOÄ (barème des honoraires médicaux en Allemagne), devis sur demande
 
 DE: Als festes Paket:
 FR: En forfait fixe :
@@ -1846,7 +1846,7 @@ DE: Wie viele Behandlungen brauche ich?
 FR: De combien de traitements ai-je besoin ?
 
 DE: Das hängt von Ihren Werten und Zielen ab. Meist beginnen wir mit zwei Behandlungen im Abstand von zwei bis drei Tagen. Ob weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
-FR: Cela dépend de vos valeurs et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos valeurs et de l’évolution.
+FR: Cela dépend de vos résultats et de vos objectifs. Nous commençons généralement par deux traitements à deux ou trois jours d’intervalle. L’opportunité d’autres traitements est décidée en fonction de vos résultats et de l’évolution.
 
 DE: Was kostet die INUSpherese®?
 FR: Combien coûte l’INUSpheresis® ?
@@ -1858,7 +1858,7 @@ DE: Zahlt das meine Krankenkasse?
 FR: Mon assurance maladie prend-elle en charge les frais ?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-FR: En règle générale, non : dans notre cabinet, l’INUSpheresis® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances privées et la Beihilfe remboursent une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.
+FR: En règle générale, non : dans notre cabinet, l’INUSpheresis® est une prestation à la charge du patient. Selon le contrat et le motif, les assurances et/ou mutuelles peuvent éventuellement rembourser une partie des frais au cas par cas. Nous vous conseillons et préparons les documents pour votre demande.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 FR: Puis-je réserver une seule séance ?
@@ -1876,10 +1876,10 @@ DE: Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,
 FR: Nous décidons ensemble si l’INUSpheresis® vous convient,
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.
-FR: après une consultation médicale et au regard de vos valeurs.
+FR: après une consultation médicale et au regard de vos résultats.
 
 DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
-FR: après une consultation médicale et au regard de vos valeurs. Téléphone
+FR: après une consultation médicale et au regard de vos résultats. Téléphone
 
 DE: › H.E.L.P.-Apherese
 FR: › Aphérèse H.E.L.P.
@@ -1897,7 +1897,7 @@ DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verf
 FR: L’aphérèse H.E.L.P. est un procédé d’aphérèse établi depuis plus de 30 ans. Votre plasma sanguin est traité à l’extérieur du corps : les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots) sont précipités et filtrés. Vous recevez ensuite votre plasma en retour.
 
 DE: Nur nach ärztlicher Prüfung
-FR: Uniquement après évaluation médicale
+FR: Uniquement après avis médical
 
 DE: Aufklärungsgespräch vereinbaren
 FR: Prendre rendez-vous pour un entretien d’information
@@ -1981,7 +1981,7 @@ DE: Die H.E.L.P.-Apherese ist
 FR: L’aphérèse H.E.L.P. sera disponible
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
-FR: . Coûts prévisionnels selon la GOÄ :
+FR: . Coûts prévisionnels selon la GOÄ (barème des honoraires médicaux en Allemagne) :
 
 DE: Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch
 FR: Deux séances en quelques jours, entretien d’information compris
@@ -1993,7 +1993,7 @@ DE: Kostenvoranschlag auf Wunsch.
 FR: Devis sur demande.
 
 DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-FR: Le remboursement par votre assurance maladie privée ou la Beihilfe dépend de votre contrat et du motif. Les assureurs ne remboursent généralement pas un usage hors AMM.
+FR: Le remboursement par votre assurance maladie privée ou votre mutuelle dépend de votre contrat et du motif. Les assureurs ne remboursent généralement pas un usage hors AMM.
 
 DE: Paket zur H.E.L.P.-Apherese
 FR: Forfait aphérèse H.E.L.P.
@@ -2023,7 +2023,7 @@ DE: Wie lange dauert eine Behandlung?
 FR: Combien de temps dure un traitement ?
 
 DE: Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit.
-FR: Environ deux à trois heures. Vous êtes confortablement allongé(e) et notre équipe surveille en permanence votre circulation et vos valeurs.
+FR: Environ deux à trois heures. Vous êtes confortablement allongé(e) et notre équipe surveille en permanence votre tension et vos constantes.
 
 DE: Ist die Behandlung gut verträglich?
 FR: Le traitement est-il bien toléré ?
@@ -2035,7 +2035,7 @@ DE: Was kostet die H.E.L.P.-Apherese?
 FR: Combien coûte l’aphérèse H.E.L.P. ?
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-FR: Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ : entretien d’information env. {€}, deux séances en quelques jours entretien d’information compris env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
+FR: Nous proposerons l’aphérèse H.E.L.P. à partir de début 2027. Coûts prévisionnels selon la GOÄ (barème des honoraires médicaux en Allemagne) : entretien d’information env. {€}, deux séances en quelques jours entretien d’information compris env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
 FR: Nous décidons ensemble si l’aphérèse H.E.L.P. vous convient,
@@ -2071,7 +2071,7 @@ DE: Labor und Messungen, die über den Routine-Check hinausgehen.
 FR: Analyses et mesures qui vont au-delà d’un bilan de routine.
 
 DE: Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.
-FR: Nous expliquons les valeurs et établissons un plan adapté à votre quotidien.
+FR: Nous expliquons les résultats et établissons un plan adapté à votre quotidien.
 
 DE: Nach einigen Monaten wird nachgemessen.
 FR: Au bout de quelques mois, nous mesurons à nouveau.
@@ -2110,7 +2110,7 @@ DE: Longevity Kompass
 FR: Longevity Compass
 
 DE: Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.
-FR: Consultation longévité, analyses avec l’UMI Cell Profile (environ 45 valeurs : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.
+FR: Consultation longévité, analyses avec l’UMI Cell Profile (environ 45 paramètres : énergie cellulaire, protection cellulaire, inflammation silencieuse), mesure du SNA, échographie et évaluation avec un plan personnel.
 
 DE: (darin enthalten Labor UMI Zellprofil ca. {€})
 FR: (dont laboratoire UMI Cell Profile env. {€})
@@ -2194,7 +2194,7 @@ DE: UMI Zellprofil
 FR: UMI Cell Profile
 
 DE: alle Werte aus dem UMI Kernprofil
-FR: toutes les valeurs de l’UMI Core Profile
+FR: tous les paramètres de l’UMI Core Profile
 
 DE: HOMA-Index (Insulinresistenz)
 FR: Indice HOMA (résistance à l’insuline)
@@ -2326,13 +2326,13 @@ DE: Laborprofil
 FR: Profil de laboratoire
 
 DE: : rund 45 Werte, Kernprofil plus Zellenergie, Zellschutz, stille Entzündung und HOMA-Index
-FR: : environ 45 valeurs, profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse et indice HOMA
+FR: : environ 45 paramètres, profil de base plus énergie cellulaire, protection cellulaire, inflammation silencieuse et indice HOMA
 
 DE: Nierenwerte: Kreatinin, Harnstoff, Cystatin C, Harnsäure
-FR: Valeurs rénales : créatinine, urée, cystatine C, acide urique
+FR: Bilan rénal : créatinine, urée, cystatine C, acide urique
 
 DE: Leberwerte: GGT, GOT, GPT, Bilirubin, AP, CHE
-FR: Valeurs hépatiques : GGT, ASAT (GOT), ALAT (GPT), bilirubine, PAL, CHE
+FR: Bilan hépatique : GGT, ASAT (GOT), ALAT (GPT), bilirubine, PAL, CHE
 
 DE: Vitamin D (25-OH)
 FR: Vitamine D (25-OH)
@@ -2389,7 +2389,7 @@ DE: du akute Beschwerden hast, dann ist der Energie-Kompass oder ein Erstgesprä
 FR: vous avez des troubles aigus ; l’Energy Compass ou une première consultation chez UMI Médecine conviennent alors mieux
 
 DE: du nur einzelne Werte ohne Gespräch willst
-FR: vous voulez seulement des valeurs isolées sans consultation
+FR: vous voulez seulement des paramètres isolés sans consultation
 
 DE: Muss ich nüchtern kommen?
 FR: Dois-je venir à jeun ?
@@ -2607,7 +2607,7 @@ DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. N
 FR: Les bons achetés en ligne sont payés via le prestataire Stripe. Après réception du paiement, nous établissons le bon avec son numéro et l’envoyons en PDF à l’adresse e-mail indiquée, en règle générale sous 24 heures, le week-end le jour ouvrable suivant.
 
 DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-FR: Le remboursement par une assurance maladie privée ou par l’aide de l’employeur public (Beihilfe) dépend de leurs conditions. Les prestations de prévention ne sont généralement pas remboursées.
+FR: Le remboursement par une assurance maladie privée ou une mutuelle dépend de leurs conditions. Les prestations de prévention ne sont généralement pas remboursées.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 FR: Informations sur la rétractation pour les bons achetés en ligne
@@ -3000,7 +3000,7 @@ DE: Hilfe beim Erstattungsantrag
 FR: Aide pour la demande de remboursement
 
 DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
-FR: Pour votre assurance maladie privée ou la Beihilfe, nous rassemblons les documents nécessaires et vous expliquons ce qu’il faut envoyer.
+FR: Pour votre assurance maladie privée ou votre mutuelle, nous rassemblons les documents nécessaires et vous expliquons ce qu’il faut envoyer.
 
 DE: Gesetzlich versichert?
 FR: Assuré auprès d’une caisse légale ?
@@ -3018,7 +3018,7 @@ DE: Zahlt die private Krankenversicherung?
 FR: L’assurance maladie privée paie-t-elle ?
 
 DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
-FR: Cela dépend de votre contrat et de la justification médicale. Pour les traitements liés à une maladie, les assureurs et la Beihilfe remboursent souvent une partie. Les prestations de prévention et de longévité ne sont généralement pas remboursées. Renseignez-vous de préférence à l’avance auprès de votre assurance. Pour votre demande, nous établissons un devis sur demande.
+FR: Cela dépend de votre contrat et de la justification médicale. Pour les traitements liés à une maladie, les assurances et/ou mutuelles remboursent souvent une partie. Les prestations de prévention et de longévité ne sont généralement pas remboursées. Renseignez-vous de préférence à l’avance auprès de votre assurance. Pour votre demande, nous établissons un devis sur demande.
 
 DE: Behandeln Sie gesetzlich Versicherte?
 FR: Traitez-vous les assurés des caisses légales ?
@@ -3603,7 +3603,7 @@ DE: Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Abla
 FR: Hyperthermie du corps entier, oxyvénation ou laser couleur en cure avec déroulement fixe.
 
 DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem tatsächlichen Umfang. Laborkosten weisen wir getrennt aus.
-FR: Tous les prix sont des prix approximatifs selon la GOÄ ; le montant dépend de l’étendue réelle. Nous indiquons les frais de laboratoire séparément.
+FR: Tous les prix sont des prix approximatifs selon la GOÄ (barème des honoraires médicaux en Allemagne) ; le montant dépend de l’étendue réelle. Nous indiquons les frais de laboratoire séparément.
 
 DE: Was wir in der Praxis anbieten
 FR: Ce que nous proposons au cabinet
@@ -3960,7 +3960,7 @@ DE: Gezielte Messungen, zum Beispiel Schwermetalle, Pestizide und ausgewählte P
 FR: Mesures ciblées, par exemple métaux lourds, pesticides et certains PFAS dans le sang, l’urine ou l’éluat, ainsi que stress oxydatif et énergie cellulaire.
 
 DE: Wir ordnen die Werte ein und sagen Ihnen offen, was sie bedeuten und was nicht.
-FR: Nous interprétons les valeurs et vous disons ouvertement ce qu’elles signifient et ce qu’elles ne signifient pas.
+FR: Nous interprétons les résultats et vous disons ouvertement ce qu’elles signifient et ce qu’elles ne signifient pas.
 
 DE: Belastungen im Alltag erkennen und verringern, begleitende Nährstofftherapie und, wenn es passt, weitere Verfahren. Auf Wunsch mit Kostenvoranschlag.
 FR: Identifier et réduire les expositions au quotidien, thérapie nutritionnelle d’accompagnement et, si cela convient, d’autres procédés. Sur demande avec devis.
@@ -3972,7 +3972,7 @@ DE: Was wir im Gespräch erfragen
 FR: Ce que nous demandons lors de l’entretien
 
 DE: Im Erstgespräch fragen wir, mit welchen Stoffen Sie in Kontakt gekommen sein könnten. Das hilft uns zu entscheiden, welche Laborwerte sinnvoll sind.
-FR: Lors de la première consultation, nous vous demandons avec quelles substances vous pourriez avoir été en contact. Cela nous aide à décider quelles valeurs de laboratoire sont utiles.
+FR: Lors de la première consultation, nous vous demandons avec quelles substances vous pourriez avoir été en contact. Cela nous aide à décider quelles paramètres de laboratoire sont utiles.
 
 DE: Wohnung
 FR: Logement
@@ -3981,7 +3981,7 @@ DE: Zuhause
 FR: À la maison
 
 DE: Hinweise auf mögliche Quellen, etwa Renovierungen, Holzschutzmittel oder Feuchtigkeit. Diese Angaben fließen in die Auswahl der Laborwerte ein.
-FR: Indices de sources possibles, comme des rénovations, des produits de traitement du bois ou l’humidité. Ces informations orientent le choix des valeurs de laboratoire.
+FR: Indices de sources possibles, comme des rénovations, des produits de traitement du bois ou l’humidité. Ces informations orientent le choix des paramètres de laboratoire.
 
 DE: Beruf
 FR: Profession
@@ -4095,7 +4095,7 @@ DE: Umfang der Diagnostik und Preis richten sich nach Ihren Beschwerden
 FR: L’étendue du diagnostic et le prix dépendent de vos troubles
 
 DE: Die Umweltmedizin beschäftigt sich damit, wie Stoffe aus der Umwelt auf den Körper wirken können. Bei UMI ist sie Teil der ärztlichen Ursachensuche: Wir erfragen mögliche Belastungen, messen ausgewählte Stoffe im Körper und ordnen die Werte gemeinsam mit Ihren Beschwerden ein.
-FR: La médecine environnementale étudie la façon dont les substances de l’environnement peuvent agir sur le corps. Chez UMI, elle fait partie de la recherche médicale des causes : nous recherchons les expositions possibles, mesurons certaines substances dans le corps et interprétons les valeurs avec vos troubles.
+FR: La médecine environnementale étudie la façon dont les substances de l’environnement peuvent agir sur le corps. Chez UMI, elle fait partie de la recherche médicale des causes : nous recherchons les expositions possibles, mesurons certaines substances dans le corps et interprétons les résultats avec vos troubles.
 
 DE: Messen Sie auch Schadstoffe in meiner Wohnung?
 FR: Mesurez-vous aussi les polluants dans mon logement ?
@@ -4113,7 +4113,7 @@ DE: Wie lässt sich eine Schwermetallbelastung testen?
 FR: Comment tester une exposition aux métaux lourds ?
 
 DE: Über eine Laboruntersuchung von Vollblut oder Urin, je nach Metall und Fragestellung. Welche Metalle sinnvoll sind, legen wir im Erstgespräch fest. Unser Profil UMI Fokus Umwelt (unten auf dieser Seite) fasst die häufigsten Werte zusammen, ergänzt um Schimmel und Mikroplastik. Die Werte besprechen wir anschließend mit Ihnen.
-FR: Par une analyse de laboratoire du sang total ou de l’urine, selon le métal et la question. Nous déterminons lors de la première consultation quels métaux sont pertinents. Notre profil UMI Focus Environment (plus bas sur cette page) regroupe les valeurs les plus fréquentes, complétées par les moisissures et les microplastiques. Nous discutons ensuite des valeurs avec vous.
+FR: Par une analyse de laboratoire du sang total ou de l’urine, selon le métal et la question. Nous déterminons lors de la première consultation quels métaux sont pertinents. Notre profil UMI Focus Environment (plus bas sur cette page) regroupe les paramètres les plus fréquentes, complétées par les moisissures et les microplastiques. Nous discutons ensuite des résultats avec vous.
 
 DE: Was ist, wenn erhöhte Werte gefunden werden?
 FR: Et si des valeurs élevées sont trouvées ?
@@ -4446,7 +4446,7 @@ DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infus
 FR: Selon les résultats, nous recommandons par exemple des micronutriments ciblés, des perfusions, un entraînement à la gestion du stress ou un Regeneration Programme.
 
 DE: Gesund, aber neugierig auf Ihre Werte?
-FR: En bonne santé, mais curieux de vos valeurs ?
+FR: En bonne santé, mais curieux de vos résultats ?
 
 DE: Zum Longevity Kompass
 FR: Vers le Longevity Compass
@@ -4581,7 +4581,7 @@ DE: Alle drei Kuren in einem Paket
 FR: Les trois cures en un forfait
 
 DE: UMI Vitalprofil · rund 50 Werte
-FR: UMI Vital Profile · environ 50 valeurs
+FR: UMI Vital Profile · environ 50 paramètres
 
 DE: Labordiagnostik: UMI Vitalprofil
 FR: Diagnostic de laboratoire : UMI Vital Profile
@@ -4785,7 +4785,7 @@ DE: Ursachen finden statt nur Symptome sehen.
 FR: Trouver les causes au lieu de ne voir que les symptômes.
 
 DE: Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.
-FR: Cela n’est possible qu’avec un diagnostic approfondi, auquel nous accordons une importance particulière chez UMI. C’est pourquoi nous mesurons souvent plus de valeurs que d’habitude, toujours de manière ciblée et avec explication. Environ 500 paramètres sont à notre disposition.
+FR: Cela n’est possible qu’avec un diagnostic approfondi, auquel nous accordons une importance particulière chez UMI. C’est pourquoi nous mesurons souvent plus de paramètres que d’habitude, toujours de manière ciblée et avec explication. Environ 500 paramètres sont à notre disposition.
 
 DE: Unsere Laborprofile: bewährte Zusammenstellungen
 FR: Nos profils de laboratoire : des combinaisons éprouvées
@@ -4797,7 +4797,7 @@ DE: Rund 500 Laborwerte verfügbar.
 FR: Environ 500 paramètres de laboratoire disponibles.
 
 DE: Unsere Profile sind Vorschläge. In der Beratung wählen wir gern auch andere oder zusätzliche Werte, wenn es medizinisch sinnvoll ist oder Sie es wünschen.
-FR: Nos profils sont des propositions. Lors de la consultation, nous choisissons volontiers d’autres valeurs ou des valeurs supplémentaires si c’est médicalement utile ou si vous le souhaitez.
+FR: Nos profils sont des propositions. Lors de la consultation, nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires si c’est médicalement utile ou si vous le souhaitez.
 
 DE: Stufe 1 · Grundlage für beide Linien
 FR: Niveau 1 · base des deux lignes
@@ -4827,7 +4827,7 @@ DE: Ergänzt die Zellebene um die Belastung mit Schwermetallen.
 FR: Complète le niveau cellulaire par l’exposition aux métaux lourds.
 
 DE: alle Werte aus dem UMI Zellprofil
-FR: toutes les valeurs de l’UMI Cell Profile
+FR: tous les paramètres de l’UMI Cell Profile
 
 DE: Longevity Kompass Plus, Aufbruch und 365
 FR: Longevity Compass Plus, Kickstart et 365
@@ -4860,7 +4860,7 @@ DE: Mikrobiom-Analyse mit Sequenzierung
 FR: Analyse du microbiome par séquençage
 
 DE: Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.
-FR: Nous indiquons toujours les frais de laboratoire séparément des prestations médicales. Tous les prix sont des prix approximatifs selon la GOÄ.
+FR: Nous indiquons toujours les frais de laboratoire séparément des prestations médicales. Tous les prix sont des prix approximatifs selon la GOÄ (barème des honoraires médicaux en Allemagne).
 
 DE: Alle Laborbausteine
 FR: Tous les modules de laboratoire
@@ -5019,16 +5019,16 @@ DE: je nach Fragestellung
 FR: selon la question
 
 DE: Kann ich einzelne Laborwerte bestellen?
-FR: Puis-je commander des valeurs de laboratoire individuelles ?
+FR: Puis-je commander des paramètres de laboratoire individuelles ?
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft.
-FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres valeurs ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide.
+FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide.
 
 DE: Was kostet das Labor?
 FR: Combien coûte le laboratoire ?
 
 DE: Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet.
-FR: Les frais de laboratoire dépendent des valeurs choisies et sont calculés selon la GOÄ. Nous les indiquons toujours séparément des prestations médicales. Tous les prix sont approximatifs, car le montant exact dépend de l’étendue réelle.
+FR: Les frais de laboratoire dépendent des paramètres choisis et sont calculés selon la GOÄ. Nous les indiquons toujours séparément des prestations médicales. Tous les prix sont approximatifs, car le montant exact dépend de l’étendue réelle.
 
 DE: Wer rechnet das Labor ab?
 FR: Qui facture le laboratoire ?
