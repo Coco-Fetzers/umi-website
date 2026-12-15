@@ -164,6 +164,10 @@ PREISE = {
     "paket_gesundheitscheck": "280 €",
     "paket_gesundheitscheck_plus": "416 €",
     "paket_umweltcheck": "225 € zzgl. Labor je nach Fragestellung",
+    # PFAS-Test (Entwurf 15.12.2026, NICHT freigegeben): Labor Ayus 304,50 € (38 PFAS, 2 ml Serum) + GOÄ 1, 250, 3
+    "pfas_test": "340 €",
+    "pfas_labor": "305 €",
+    "pfas_umwelt_kompass": "530 €",
     "paket_gesundheits_reset": "5.140 €",
     "paket_darm_reset": "556 €",
     "paket_stress": "916 €",

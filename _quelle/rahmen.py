@@ -683,6 +683,10 @@ def main():
     for lang in sprachen.SPRACHEN:
         if lang not in sprachen.aktiv() and os.path.isdir(os.path.join(ROOT, lang)):
             shutil.rmtree(os.path.join(ROOT, lang))
+    if LIVE:
+        for pfad in getattr(seiten, "NUR_VORSCHAU", []):
+            if os.path.isdir(os.path.join(ROOT, pfad)):
+                shutil.rmtree(os.path.join(ROOT, pfad))
     for p in pages:
         render(p)
     for o, n in C.WEITERLEITUNGEN:
