@@ -349,7 +349,7 @@ DE: Apherese in Stuttgart
 AR: فصادة البلازما في شتوتغارت
 
 DE: INUSpherese und H.E.L.P.-Apherese
-AR: INUSpheresis® وفصادة H.E.L.P.
+AR: INUSpheresis® وH.E.L.P. Apheresis
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
 AR: في فصادة البلازما تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
@@ -1684,7 +1684,7 @@ DE: Doppelfiltration des Plasmas hält protein- und lipidgebundene Stoffe zurüc
 AR: الترشيح المزدوج للبلازما يحتجز المواد المرتبطة بالبروتينات والدهون، مثل PFAS والمعادن الثقيلة
 
 DE: H.E.L.P.-Apherese
-AR: فصادة H.E.L.P.
+AR: H.E.L.P. Apheresis
 
 DE: Filtert Blutfette und Gerinnungseiweiße aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können
 AR: ترشّح دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة)
@@ -1693,7 +1693,7 @@ DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung ·
 AR: استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي ·
 
 DE: Mehr zur H.E.L.P.-Apherese
-AR: المزيد عن فصادة H.E.L.P.
+AR: المزيد عن H.E.L.P. Apheresis
 
 DE: Lipidapherese
 AR: فصادة الدهون
@@ -1882,19 +1882,19 @@ DE: nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon
 AR: بعد استشارة طبية ومع مراعاة قيمكم. الهاتف
 
 DE: › H.E.L.P.-Apherese
-AR: › فصادة H.E.L.P.
+AR: › H.E.L.P. Apheresis
 
 DE: Apherese · UMI Medizin
 AR: فصادة البلازما · UMI Medicine
 
 DE: H.E.L.P.-Apherese in Stuttgart
-AR: فصادة H.E.L.P. في شتوتغارت
+AR: H.E.L.P. Apheresis في شتوتغارت
 
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 AR: استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي
 
 DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-AR: فصادة H.E.L.P. إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.
+AR: H.E.L.P. Apheresis إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.
 
 DE: Nur nach ärztlicher Prüfung
 AR: فقط بعد تقييم طبي
@@ -1921,7 +1921,7 @@ DE: Anschließend wird das Plasma wieder neutralisiert, mit Ihren Blutzellen zus
 AR: ثم تُعادَل البلازما من جديد، وتُجمع مع خلايا دمكم، وتُعاد عبر وريد الذراع الأخرى.
 
 DE: Kreislauf der H.E.L.P.-Apherese: Blut wird entnommen, Plasma und Blutzellen werden getrennt, das Plasma im Filter gereinigt und zusammen mit den Blutzellen zurückgegeben.
-AR: دورة فصادة H.E.L.P.: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم.
+AR: دورة H.E.L.P. Apheresis: يُسحب الدم، وتُفصل البلازما عن خلايا الدم، وتُنقّى البلازما في المرشّح ثم تُعاد مع خلايا الدم.
 
 DE: H.E.L.P.
 AR: =
@@ -1960,10 +1960,10 @@ DE: Nur als Off-Label-Anwendung:
 AR: فقط كاستخدام خارج دواعي الاستعمال المعتمدة:
 
 DE: Wir setzen die H.E.L.P.-Apherese ausschließlich im Einzelfall außerhalb der Zulassung ein. Ob das für Sie infrage kommt und welche Risiken es gibt, besprechen wir ausführlich im Arztgespräch.
-AR: نستخدم فصادة H.E.L.P. حصريًا في حالات فردية خارج دواعي استعمالها المعتمدة. ونناقش بالتفصيل في استشارة طبية ما إذا كانت خيارًا لكم وما هي مخاطرها.
+AR: نستخدم H.E.L.P. Apheresis حصريًا في حالات فردية خارج دواعي استعمالها المعتمدة. ونناقش بالتفصيل في استشارة طبية ما إذا كانت خيارًا لكم وما هي مخاطرها.
 
 DE: Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.
-AR: التاريخ المرضي ونتائج التحاليل وموانع الاستعمال. نتحقق مما إذا كانت فصادة H.E.L.P. خيارًا لكم ونُطلعكم بالتفصيل.
+AR: التاريخ المرضي ونتائج التحاليل وموانع الاستعمال. نتحقق مما إذا كانت H.E.L.P. Apheresis خيارًا لكم ونُطلعكم بالتفصيل.
 
 DE: Labor vorher
 AR: تحاليل مخبرية مسبقة
@@ -1978,7 +1978,7 @@ DE: Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlunge
 AR: مقارنة القيم قبل العلاج وبعده، والنظر فيما إذا كانت علاجات إضافية مفيدة.
 
 DE: Die H.E.L.P.-Apherese ist
-AR: ستكون فصادة H.E.L.P. متاحة
+AR: ستكون H.E.L.P. Apheresis متاحة
 
 DE: verfügbar. Voraussichtliche Kosten nach GOÄ:
 AR: . التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا):
@@ -1996,22 +1996,22 @@ DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihre
 AR: يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف على عقدكم وعلى السبب. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
 
 DE: Paket zur H.E.L.P.-Apherese
-AR: باقة فصادة H.E.L.P.
+AR: باقة H.E.L.P. Apheresis
 
 DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik, verfügbar ab Anfang 2027.
-AR: فصادة H.E.L.P. مع تشخيص مرافق، متاحة ابتداءً من مطلع 2027.
+AR: H.E.L.P. Apheresis مع تشخيص مرافق، متاحة ابتداءً من مطلع 2027.
 
 DE: Beratungsgespräch
 AR: استشارة
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
-AR: 3 جلسات فصادة H.E.L.P.
+AR: 3 جلسات H.E.L.P. Apheresis
 
 DE: Was ist der Unterschied zur INUSpherese®?
 AR: ما الفرق عن INUSpheresis®؟
 
 DE: Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können.
-AR: يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpheresis® بحسب حجم الجزيئات. أما في فصادة H.E.L.P. فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
+AR: يعالج الإجراءان بلازما الدم خارج الجسم. ترشّح INUSpheresis® بحسب حجم الجزيئات. أما في H.E.L.P. Apheresis فتُرسَّب مكوّنات معيّنة باستخدام الهيبارين ومحلول منظِّم حمضي ثم تُرشَّح. وترشّح أساسًا دهون الدم وبروتينات التخثّر مثل الفيبرينوجين، التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة).
 
 DE: Was bedeutet „außerhalb der Zulassung“?
 AR: ماذا يعني «خارج دواعي الاستعمال المعتمدة» (off-label)؟
@@ -2032,13 +2032,13 @@ DE: Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, 
 AR: كما في أي علاج يؤثر في الدورة الدموية، قد تحدث آثار جانبية، مثل الشعور بالدوار أو الكدمات. وبما أنه يُستخدم الهيبارين، نتحقق أيضًا من تخثّر دمكم مسبقًا. نُطلعكم بالتفصيل على جميع المخاطر مسبقًا.
 
 DE: Was kostet die H.E.L.P.-Apherese?
-AR: كم تكلّف فصادة H.E.L.P.؟
+AR: كم تكلّف H.E.L.P. Apheresis؟
 
 DE: Die H.E.L.P.-Apherese bieten wir ab Anfang 2027 an. Voraussichtliche Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-AR: سنقدّم فصادة H.E.L.P. ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+AR: سنقدّم H.E.L.P. Apheresis ابتداءً من مطلع 2027. التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
 
 DE: Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,
-AR: نقرّر معًا ما إذا كانت فصادة H.E.L.P. مناسبة لكم،
+AR: نقرّر معًا ما إذا كانت H.E.L.P. Apheresis مناسبة لكم،
 
 DE: › UMI Longevity
 AR: › UMI Longevity
@@ -2916,10 +2916,10 @@ DE: je Behandlung, mit Begleitinfusion
 AR: لكل جلسة، مع حقنة مرافقة
 
 DE: H.E.L.P.-Apherese, Aufklärungsgespräch
-AR: فصادة H.E.L.P.، جلسة الشرح الطبي والموافقة المستنيرة
+AR: H.E.L.P. Apheresis، جلسة الشرح الطبي والموافقة المستنيرة
 
 DE: H.E.L.P.-Apherese, Sitzung
-AR: فصادة H.E.L.P.، جلسة
+AR: H.E.L.P. Apheresis، جلسة
 
 DE: verfügbar ab Anfang 2027, je Sitzung
 AR: متاحة ابتداءً من مطلع 2027، لكل جلسة
@@ -3264,7 +3264,7 @@ DE: Dialyse- oder Apheresefachkraft (m/w/d)
 AR: أخصائي/ة غسيل الكلى أو فصادة البلازما (ذ/أ/م)
 
 DE: Sie betreuen Patientinnen und Patienten bei INUSpherese und H.E.L.P.-Apherese. Sie bringen eine Ausbildung in der Krankenpflege mit, idealerweise Erfahrung in der Dialyse. Wir bieten geregelte Arbeitszeiten ohne klassische Klinikdienste.
-AR: ترعون المرضى خلال INUSpheresis® وفصادة H.E.L.P.. لديكم تدريب في التمريض، ويُفضَّل خبرة في غسيل الكلى. نقدّم ساعات عمل منتظمة دون مناوبات المستشفيات التقليدية.
+AR: ترعون المرضى خلال INUSpheresis® وH.E.L.P. Apheresis. لديكم تدريب في التمريض، ويُفضَّل خبرة في غسيل الكلى. نقدّم ساعات عمل منتظمة دون مناوبات المستشفيات التقليدية.
 
 DE: Ärztin oder Arzt (m/w/d) mit Interesse an Umweltmedizin und ganzheitlicher Medizin
 AR: طبيب/ة (ذ/أ/م) مهتم/ة بالطب البيئي والطب الشمولي

@@ -7,11 +7,11 @@ import sprache_basis as B
 
 TITEL = {
     "": ("UMI Stuttgart · الطب البيئي ومركز INUSpheresis®",
-         "عيادة خاصة في شتوتغارت-فايهنغن: تشخيص شامل، طب بيئي، INUSpheresis® وفصادة H.E.L.P.، وطول العمر الصحي بإشراف طبي."),
+         "عيادة خاصة في شتوتغارت-فايهنغن: تشخيص شامل، طب بيئي، INUSpheresis® وH.E.L.P. Apheresis، وطول العمر الصحي بإشراف طبي."),
     "inuspherese-zentrum-stuttgart": ("مركز INUSpheresis® في شتوتغارت: ترشيح بلازما الدم (الفصادة) · UMI",
          "INUSpheresis® في شتوتغارت: تُرشَّح بلازما الدم خارج الجسم ثم تُعاد إليه. المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت. سير العلاج والفريق والأسعار."),
-    "medizin/help-apherese": ("فصادة H.E.L.P. في شتوتغارت · UMI الطب",
-         "فصادة H.E.L.P. في UMI Stuttgart: استخدام خارج دواعي الاستعمال المعتمدة فقط بعد تقييم طبي. طريقة العمل وسير العلاج والتكاليف المتوقعة."),
+    "medizin/help-apherese": ("H.E.L.P. Apheresis في شتوتغارت · UMI الطب",
+         "H.E.L.P. Apheresis في UMI Stuttgart: استخدام خارج دواعي الاستعمال المعتمدة فقط بعد تقييم طبي. طريقة العمل وسير العلاج والتكاليف المتوقعة."),
     "longevity": ("طول العمر الصحي في شتوتغارت بإشراف طبي · UMI Longevity",
          "UMI Longevity في شتوتغارت: القياس والفهم والتصرف. فحوصات طبية وملفات مخبرية وتسريبات وريدية وباقات، دون وعود."),
     "longevity/check": ("Longevity Compass: فحص طول العمر في شتوتغارت · UMI Longevity",
@@ -84,7 +84,7 @@ TITEL = {
 UI = dict(
     skip="الانتقال إلى المحتوى", sprache="اللغة", home="الرئيسية", preview="معاينة الموقع الجديد · غير منشور",
     brand_aria="UMI Stuttgart، الصفحة الرئيسية", medicine="الطب", medicine_lang="الطب", menu="القائمة",
-    menu_aria="القائمة الرئيسية", nav_inus="INUSpheresis®", nav_help="فصادة H.E.L.P.", nav_longevity="طول العمر",
+    menu_aria="القائمة الرئيسية", nav_inus="INUSpheresis®", nav_help="H.E.L.P. Apheresis", nav_longevity="طول العمر",
     nav_checkups="الفحوصات الشاملة", nav_vouchers="قسائم الهدايا", your_visit="زيارتكم",
     contact="المواعيد والتواصل", book="حجز موعد", call="اتصال", phone="الهاتف", email="البريد الإلكتروني",
     institut="UMI Stuttgart – معهد الطب البيئي", land="ألمانيا", internal="الطب الباطني والفحوصات الشاملة",
