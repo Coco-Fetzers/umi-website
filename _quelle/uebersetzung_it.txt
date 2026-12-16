@@ -519,7 +519,7 @@ IT: Vedi
 DE: Kleine Gesundheitspause
 IT: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 IT: Una pausa tutta per Lei e la Sua salute.
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ IT: Ingrandisci il buono «Time for Your Health» {€}
 DE: Zeit für deine Gesundheit
 IT: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 IT: Tempo per guardare con calma alla propria salute.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ IT: Ingrandisci il buono «Health in Focus» {€}
 DE: Gesundheit im Blick
 IT: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 IT: Sapere a che punto si è e cosa si può fare da sé.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ IT: Ingrandisci il buono «Health as You Wish», importo libero da {€}
 DE: Gesundheit nach Wunsch
 IT: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 IT: Un importo interamente a Sua scelta.
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ IT: Ingrandisci il buono «Insight» {€}
 DE: Insight
 IT: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 IT: Un regalo al proprio io futuro.
 
 DE: Gutschein Atempause {€} groß ansehen

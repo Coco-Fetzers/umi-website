@@ -519,7 +519,7 @@ TR: Görüntüle
 DE: Kleine Gesundheitspause
 TR: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 TR: Yalnızca sizin ve sağlığınız için bir mola.
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ TR: “Time for Your Health” {€} hediye çekini büyük görüntüle
 DE: Zeit für deine Gesundheit
 TR: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 TR: Sağlığınıza sakin bir şekilde bakmak için zaman.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ TR: “Health in Focus” {€} hediye çekini büyük görüntüle
 DE: Gesundheit im Blick
 TR: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 TR: Nerede durduğunuzu ve kendiniz neler yapabileceğinizi bilmek.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ TR: “Health as You Wish” hediye çekini ({€}’dan başlayan serbest tutar
 DE: Gesundheit nach Wunsch
 TR: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 TR: Tamamen sizin seçeceğiniz bir tutar.
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ TR: “Insight” {€} hediye çekini büyük görüntüle
 DE: Insight
 TR: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 TR: Geleceğinize bir hediye.
 
 DE: Gutschein Atempause {€} groß ansehen

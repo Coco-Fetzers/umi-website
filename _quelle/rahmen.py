@@ -541,6 +541,32 @@ def sprachleiste(page, lang):
     return f'<nav class="sprachleiste" aria-label="{label}"><div class="wrap">{"".join(teile)}</div></nav>\n'
 
 
+_GS_KAUFEN = {"de": "Gutschein kaufen", "en": "Buy a voucher", "fr": "Acheter un bon", "it": "Acquista un buono",
+               "tr": "Hediye çeki satın al", "ru": "Купить сертификат", "ar": "شراء قسيمة", "zh": "购买礼券"}
+
+
+def _gutschein_leiste(html, ziel, lang):
+    """Handy-Leiste unten auf den Gutscheinseiten: „Gutschein kaufen“ statt „Termin buchen“ (CoCo 16.12.2026)."""
+    teile = ziel.split("/")
+    if lang != "de" and teile and teile[0] == lang:
+        teile = teile[1:]
+    rest = "/".join(teile)
+    if rest in ("gutscheine", "vouchers"):
+        ziel_anker = "#werte"
+    elif rest in ("gutscheine/wunschbetrag", "vouchers/custom-amount"):
+        ziel_anker = "#wb-form"
+    else:
+        return html
+    i = html.find('<div class="mobile-bar">')
+    if i < 0:
+        return html
+    j = html.find("</div>", i)
+    k = html.rfind("<a ", i, j)  # zweiter Knopf (Termin buchen) wird ersetzt
+    if k < 0:
+        return html
+    return html[:k] + f'<a class="btn no-arrow" href="{ziel_anker}">{_GS_KAUFEN.get(lang, _GS_KAUFEN["de"])}</a>' + html[j:]
+
+
 def _dokument(page, body, lds, lang, ziel):
     """Fertiges HTML-Dokument schreiben (lang = "de" oder eine Sprache aus sprachen.py)."""
     import sprachen
@@ -606,6 +632,7 @@ def _dokument(page, body, lds, lang, ziel):
 </body>
 </html>
 """
+    html = _gutschein_leiste(html, ziel, lang)
     html = _geschuetzte_leerzeichen(html)
     if richtung:
         html = sprachen.bidi(html)

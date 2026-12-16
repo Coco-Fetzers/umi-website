@@ -519,7 +519,7 @@ AR: عرض
 DE: Kleine Gesundheitspause
 AR: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 AR: استراحة لكم ولصحتكم وحدكم.
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ AR: عرض قسيمة «Time for Your Health» {€} بحجم كبير
 DE: Zeit für deine Gesundheit
 AR: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 AR: وقت للنظر إلى صحتكم بهدوء.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ AR: عرض قسيمة «Health in Focus» {€} بحجم كبير
 DE: Gesundheit im Blick
 AR: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 AR: أن تعرفوا أين تقفون وما الذي يمكنكم فعله بأنفسكم.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ AR: عرض قسيمة «Health as You Wish» بمبلغ من اختياركم ا
 DE: Gesundheit nach Wunsch
 AR: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 AR: مبلغ من اختياركم بالكامل.
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ AR: عرض قسيمة «Insight» {€} بحجم كبير
 DE: Insight
 AR: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 AR: هدية لأنفسكم في المستقبل.
 
 DE: Gutschein Atempause {€} groß ansehen

@@ -531,7 +531,7 @@ EN: View
 DE: Kleine Gesundheitspause
 EN: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 EN: A break just for you and your health.
 
 DE: {€} kaufen
@@ -543,7 +543,7 @@ EN: View voucher “Time for Your Health” {€} in large
 DE: Zeit für deine Gesundheit
 EN: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 EN: Time to take a calm look at your health.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -552,7 +552,7 @@ EN: View voucher “Health in Focus” {€} in large
 DE: Gesundheit im Blick
 EN: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 EN: Know where you stand and what you can do yourself.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -561,7 +561,7 @@ EN: View voucher “Health as You Wish”, amount of your choice from {€}, in 
 DE: Gesundheit nach Wunsch
 EN: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 EN: An amount entirely of your choosing.
 
 DE: Wunschbetrag
@@ -579,7 +579,7 @@ EN: View voucher “Insight” {€} in large
 DE: Insight
 EN: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 EN: A gift to your future self.
 
 DE: Gutschein Atempause {€} groß ansehen

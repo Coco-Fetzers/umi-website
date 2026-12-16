@@ -519,7 +519,7 @@ FR: Voir
 DE: Kleine Gesundheitspause
 FR: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 FR: Une pause rien que pour vous et votre santé.
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ FR: Agrandir le bon « Time for Your Health » {€}
 DE: Zeit für deine Gesundheit
 FR: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 FR: Le temps de faire tranquillement le point sur sa santé.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ FR: Agrandir le bon « Health in Focus » {€}
 DE: Gesundheit im Blick
 FR: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 FR: Savoir où l’on en est et ce que l’on peut faire soi-même.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ FR: Agrandir le bon « Health as You Wish », montant libre à partir de {€}
 DE: Gesundheit nach Wunsch
 FR: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 FR: Un montant entièrement à votre choix.
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ FR: Agrandir le bon « Insight » {€}
 DE: Insight
 FR: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 FR: Un cadeau à son futur soi.
 
 DE: Gutschein Atempause {€} groß ansehen

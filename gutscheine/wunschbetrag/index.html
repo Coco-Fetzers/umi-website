@@ -81,7 +81,7 @@
 <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../assets/css/umi.css?v=1697fd49">
+<link rel="stylesheet" href="../../assets/css/umi.css?v=054aa5ba">
 <link rel="stylesheet" href="../../assets/css/einwilligung.css?v=5837dcc3">
 <meta name="theme-color" content="#F7F3ED">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "Gutscheine", "item": "https://umi-stuttgart.de/gutscheine/"}, {"@type": "ListItem", "position": 3, "name": "Wunschbetrag", "item": "https://umi-stuttgart.de/gutscheine/wunschbetrag/"}]}</script>
@@ -132,7 +132,7 @@
 <div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg></div>
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="wb">
-<div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 50 €"><div><div class="vname" id="wb-name">Gesundheit nach Wunsch</div><div class="vline" id="wb-zeile">Ein Wert ganz nach deinem Wunsch.</div></div>
+<div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 50 €"><div><div class="vname" id="wb-name">Gesundheit nach Wunsch</div><div class="vline" id="wb-zeile">Ein Wert ganz nach Ihrem Wunsch.</div></div>
 <div class="amount" id="wb-wert">100&nbsp;€</div><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg></div>
 <div><form id="wb-form" novalidate>
 <p class="wb-motiv" role="radiogroup" aria-label="Motiv"><label><input type="radio" name="motiv" value="gesundheit" checked> Motiv Gesundheit</label><label><input type="radio" name="motiv" value="longevity"> Motiv Longevity</label></p>
@@ -146,7 +146,7 @@
 </div></div></section>
 <script>
 (function(){
- var M={"gesundheit": ["Gesundheit nach Wunsch", "Ein Wert ganz nach deinem Wunsch."], "longevity": ["Aufbruch", "Ein Geschenk an dein zukünftiges Ich."]},URL="https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",f=document.getElementById('wb-form');if(!f)return;
+ var M={"gesundheit": ["Gesundheit nach Wunsch", "Ein Wert ganz nach Ihrem Wunsch."], "longevity": ["Aufbruch", "Ein Geschenk an Ihr zukünftiges Ich."]},URL="https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",f=document.getElementById('wb-form');if(!f)return;
  var inp=document.getElementById('wb-betrag'),err=document.getElementById('wb-fehler');
  var q=new URLSearchParams(location.search);var m=q.get('motiv');
  if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}
@@ -193,7 +193,7 @@
 <div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
 <span><a href="../../impressum/">Impressum</a> · <a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="../../widerruf/" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
-<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn no-arrow" href="#wb-form">Gutschein kaufen</a></div>
 <script src="../../assets/js/umi.js?v=88550355" defer></script>
 <script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
 </body>

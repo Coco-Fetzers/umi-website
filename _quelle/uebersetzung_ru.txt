@@ -519,7 +519,7 @@ RU: Посмотреть
 DE: Kleine Gesundheitspause
 RU: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 RU: Пауза только для Вас и Вашего здоровья.
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ RU: Увеличить сертификат «Time for Your Health» {€}
 DE: Zeit für deine Gesundheit
 RU: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 RU: Время спокойно взглянуть на своё здоровье.
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ RU: Увеличить сертификат «Health in Focus» {€}
 DE: Gesundheit im Blick
 RU: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 RU: Знать, где Вы находитесь и что можете сделать сами.
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ RU: Увеличить сертификат «Health as You Wish», сумма �
 DE: Gesundheit nach Wunsch
 RU: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 RU: Сумма полностью на Ваш выбор.
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ RU: Увеличить сертификат «Insight» {€}
 DE: Insight
 RU: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 RU: Подарок себе в будущем.
 
 DE: Gutschein Atempause {€} groß ansehen

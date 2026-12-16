@@ -519,7 +519,7 @@ ZH: 查看
 DE: Kleine Gesundheitspause
 ZH: A Little Health Break
 
-DE: Eine Pause nur für dich und deine Gesundheit.
+DE: Eine Pause nur für Sie und Ihre Gesundheit.
 ZH: 一段只属于您和您健康的休憩时光。
 
 DE: {€} kaufen
@@ -531,7 +531,7 @@ ZH: 放大查看礼券“Time for Your Health” {€}
 DE: Zeit für deine Gesundheit
 ZH: Time for Your Health
 
-DE: Zeit, in Ruhe auf deine Gesundheit zu schauen.
+DE: Zeit, in Ruhe auf Ihre Gesundheit zu schauen.
 ZH: 静下心来关注自己健康的时间。
 
 DE: Gutschein Gesundheit im Blick {€} groß ansehen
@@ -540,7 +540,7 @@ ZH: 放大查看礼券“Health in Focus” {€}
 DE: Gesundheit im Blick
 ZH: Health in Focus
 
-DE: Wissen, wo du stehst, und was du selbst tun kannst.
+DE: Wissen, wo Sie stehen, und was Sie selbst tun können.
 ZH: 了解自己的状况，以及自己能做些什么。
 
 DE: Gutschein Gesundheit nach Wunsch Wunschbetrag ab {€} groß ansehen
@@ -549,7 +549,7 @@ ZH: 放大查看礼券“Health as You Wish”，自选金额 {€} 起
 DE: Gesundheit nach Wunsch
 ZH: Health as You Wish
 
-DE: Ein Wert ganz nach deinem Wunsch.
+DE: Ein Wert ganz nach Ihrem Wunsch.
 ZH: 金额完全由您决定。
 
 DE: Wunschbetrag
@@ -567,7 +567,7 @@ ZH: 放大查看礼券“Insight” {€}
 DE: Insight
 ZH: =
 
-DE: Ein Geschenk an dein zukünftiges Ich.
+DE: Ein Geschenk an Ihr zukünftiges Ich.
 ZH: 送给未来自己的礼物。
 
 DE: Gutschein Atempause {€} groß ansehen

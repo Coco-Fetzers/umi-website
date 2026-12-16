@@ -691,3 +691,12 @@ details.profil-auf ul.punkte li::before{content:none}
 .weitere-motive>summary::after{content:"+";font-size:20px;line-height:1}
 .weitere-motive[open]>summary::after{content:"–"}
 .weitere-motive>summary:hover{background:var(--flax)}
+
+/* Gutscheinseite: Karten gleich unter der Überschrift (CoCo 16.12.2026) */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.hero.gs-hero{padding-bottom:28px}
+.gs-werte{padding-top:32px}
+.gs-info{max-width:780px;margin-top:28px}
+.gs-info .lead{margin-top:0}
+@media (max-width:900px){.hero.gs-hero{padding:24px 0 16px}.gs-hero h1{margin-bottom:6px}.gs-werte{padding-top:16px}}
+#werte,#wb-form{scroll-margin-top:110px}
