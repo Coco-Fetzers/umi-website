@@ -1333,7 +1333,7 @@ DE: Blutplasma filtern, Belastungsstoffe reduzieren
 ZH: 过滤血浆，减轻不良物质的负担
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-ZH: INUSpheresis® 俗称“洗血”，您的血浆在体外通过精细的特殊过滤器后再回输。过滤器会截留大分子蛋白、脂肪及与之结合的物质。留在过滤器中的物质可在实验室检测。我们是斯图加特地区唯一提供 INUSpheresis® 的机构。
+ZH: INUSpheresis® 是一种血液净化方法，俗称“洗血”，您的血浆在体外通过精细的特殊过滤器后再回输。过滤器会截留大分子蛋白、脂肪及与之结合的物质。留在过滤器中的物质可在实验室检测。我们是斯图加特地区唯一提供 INUSpheresis® 的机构。
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 ZH: 过滤您自己的血浆，无需置换液
@@ -1828,7 +1828,7 @@ DE: Ist die INUSpherese® eine Blutwäsche?
 ZH: INUSpheresis® 是“洗血”吗？
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
-ZH: 俗称如此。严格来说并不是清洗全血：您的血浆与血细胞分离，通过精细的特殊过滤器后与血细胞一起回输。该方法的专业名称是双重过滤血液分离。
+ZH: 俗称如此。严格来说并不是清洗全血：您的血浆与血细胞分离，通过精细的特殊过滤器后与血细胞一起回输。该方法的专业名称是双重滤过血浆净化（DFPP）。
 
 DE: Bekomme ich fremdes Plasma?
 ZH: 我会输入别人的血浆吗？

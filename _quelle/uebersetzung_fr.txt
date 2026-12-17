@@ -1828,7 +1828,7 @@ DE: Ist die INUSpherese® eine Blutwäsche?
 FR: L’INUSpheresis® est-elle un « lavage du sang » ?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
-FR: On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration.
+FR: On l’appelle souvent ainsi familièrement. À proprement parler, ce n’est pas le sang total qui est lavé : votre plasma est séparé des cellules sanguines, passe par un filtre spécial très fin et vous est restitué avec les cellules sanguines. Le terme technique est aphérèse par double filtration, une forme de plasmaphérèse.
 
 DE: Bekomme ich fremdes Plasma?
 FR: Est-ce que je reçois le plasma de quelqu’un d’autre ?

@@ -1852,7 +1852,7 @@ DE: Ist die INUSpherese® eine Blutwäsche?
 EN: Is INUSpheresis® “blood washing”?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
-EN: It is often colloquially called that. Strictly speaking, the whole blood is not washed: your plasma is separated from the blood cells, passed through a fine special filter and returned together with the blood cells. The technical term for the procedure is double filtration apheresis.
+EN: It is often colloquially called that. Strictly speaking, the whole blood is not washed: your plasma is separated from the blood cells, passed through a fine special filter and returned together with the blood cells. The technical term for the procedure is double filtration apheresis, a form of plasmapheresis.
 
 DE: Bekomme ich fremdes Plasma?
 EN: Will I receive someone else’s plasma?

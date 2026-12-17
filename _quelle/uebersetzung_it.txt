@@ -1333,7 +1333,7 @@ DE: Blutplasma filtern, Belastungsstoffe reduzieren
 IT: Filtrare il plasma sanguigno, ridurre il carico di sostanze indesiderate
 
 DE: Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.
-IT: Nell’INUSpheresis®, spesso chiamata colloquialmente «lavaggio del sangue», il Suo plasma sanguigno viene fatto passare all’esterno del corpo attraverso un sottile filtro speciale e poi restituito. Il filtro trattiene grandi proteine, grassi e le sostanze legate a essi. Ciò che resta nel filtro può essere analizzato in laboratorio. Siamo l’unico centro che offre l’INUSpheresis® nell’area di Stoccarda.
+IT: Nell’INUSpheresis®, spesso chiamata colloquialmente «lavaggio del sangue» o «pulizia del sangue», il Suo plasma sanguigno viene fatto passare all’esterno del corpo attraverso un sottile filtro speciale e poi restituito. Il filtro trattiene grandi proteine, grassi e le sostanze legate a essi. Ciò che resta nel filtro può essere analizzato in laboratorio. Siamo l’unico centro che offre l’INUSpheresis® nell’area di Stoccarda.
 
 DE: Filtration des eigenen Plasmas, ohne Ersatzlösung
 IT: Filtrazione del proprio plasma, senza liquido sostitutivo
@@ -1828,7 +1828,7 @@ DE: Ist die INUSpherese® eine Blutwäsche?
 IT: L’INUSpheresis® è un «lavaggio del sangue»?
 
 DE: Umgangssprachlich wird sie oft so genannt. Genau genommen wird nicht das ganze Blut gewaschen: Ihr Plasma wird von den Blutzellen getrennt, durch einen feinen Spezialfilter geleitet und zusammen mit den Blutzellen wieder zurückgeführt. Fachlich heißt das Verfahren Doppelfiltrationsapherese.
-IT: Colloquialmente viene spesso chiamata così. A rigore non viene lavato il sangue intero: il Suo plasma viene separato dalle cellule del sangue, fatto passare attraverso un sottile filtro speciale e restituito insieme alle cellule. Il termine tecnico è aferesi a doppia filtrazione.
+IT: Colloquialmente viene spesso chiamata così. A rigore non viene lavato il sangue intero: il Suo plasma viene separato dalle cellule del sangue, fatto passare attraverso un sottile filtro speciale e restituito insieme alle cellule. Il termine tecnico è aferesi a doppia filtrazione, una forma di plasmaferesi.
 
 DE: Bekomme ich fremdes Plasma?
 IT: Ricevo il plasma di un’altra persona?
