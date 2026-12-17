@@ -5483,17 +5483,17 @@ RU: INUSpheresis®, процедура
 DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
 RU: Начальный пакет: одна процедура с сопроводительной диагностикой до и после.
 
-DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
-RU: (плюс разъяснительная консультация ок. {€} перед первой процедурой)
+DE: (zzgl. Aufklärungsgespräch ca. {€} nur vor der ersten Behandlung)
+RU: (плюс разъяснительная консультация ок. {€} только перед первой процедурой)
 
 DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
 RU: Две процедуры, перед ними общая гипертермия.
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-RU: INUSpheresis® по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация перед первой процедурой ок. {€}, каждая процедура ок. {€} включая сопроводительную инфузию. По желанию Вы заранее получите смету расходов.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch nur vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+RU: INUSpheresis® по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация только перед первой процедурой ок. {€}, каждая процедура ок. {€} включая сопроводительную инфузию. По желанию Вы заранее получите смету расходов.
 
-DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
-RU: Начальный пакет: одна процедура с измерениями до и после и сопроводительной инфузией. Плюс перед первой процедурой разъяснительная консультация ок. {€}.
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu nur vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+RU: Начальный пакет: одна процедура с измерениями до и после и сопроводительной инфузией. Плюс только перед первой процедурой разъяснительная консультация ок. {€}.
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
 RU: Вы удобно лежите, в локтевой сгиб каждой руки устанавливается доступ. Около 2–3 часов, наша команда всё время рядом с Вами. Мы начинаем с одной процедуры, а затем обсуждаем, нужны ли дальнейшие.
@@ -5510,8 +5510,8 @@ RU: 1 процедура INUSpheresis®
 DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
 RU: 1 сопроводительная инфузия с витамином C, глутатионом и комплексом витаминов группы B (входит в цену)
 
-DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
-RU: Разъяснительная консультация перед первой процедурой, ок. {€} (не входит в цену пакета)
+DE: Aufklärungsgespräch nur vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+RU: Разъяснительная консультация только перед первой процедурой, ок. {€} (не входит в цену пакета)
 
 DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
 RU: 1 дополнительная процедура INUSpheresis® с сопроводительной инфузией (всего 2, с интервалом в два-три дня)
@@ -5525,5 +5525,5 @@ RU: Разъяснительная консультация входит в це
 DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
 RU: Это зависит от Ваших показателей и целей. Мы начинаем с одной процедуры. Нужны ли дальнейшие процедуры и когда, решается на основе Ваших показателей и динамики.
 
-DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-RU: Ориентировочная стоимость: разъяснительная консультация перед первой процедурой {€}, каждая процедура {€}. Каждая процедура включает обследования, контроль и сопроводительную инфузию. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету расходов.
+DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+RU: Ориентировочная стоимость: разъяснительная консультация только перед первой процедурой {€}, каждая процедура {€}. Каждая процедура включает обследования, контроль и сопроводительную инфузию. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету расходов.

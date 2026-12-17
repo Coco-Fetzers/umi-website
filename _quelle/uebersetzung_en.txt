@@ -5513,17 +5513,17 @@ EN: INUSpheresis®, treatment
 DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
 EN: The entry package: one treatment, with accompanying diagnostics before and after.
 
-DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
-EN: (plus informed-consent discussion approx. {€} before the first treatment)
+DE: (zzgl. Aufklärungsgespräch ca. {€} nur vor der ersten Behandlung)
+EN: (plus informed-consent discussion approx. {€} only before the first treatment)
 
 DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
 EN: Two treatments, with whole-body hyperthermia beforehand.
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-EN: INUSpheresis® under the GOÄ (official German fee schedule for medical services): informed-consent discussion before the first treatment approx. {€}, each treatment approx. {€} including accompanying infusion. On request, you will receive a cost estimate in advance.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch nur vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+EN: INUSpheresis® under the GOÄ (official German fee schedule for medical services): informed-consent discussion only before the first treatment approx. {€}, each treatment approx. {€} including accompanying infusion. On request, you will receive a cost estimate in advance.
 
-DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
-EN: The entry package: one treatment with measurements before and after and an accompanying infusion. Plus, before the first treatment, the informed-consent discussion for approx. {€}.
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu nur vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+EN: The entry package: one treatment with measurements before and after and an accompanying infusion. Plus, only before the first treatment, the informed-consent discussion for approx. {€}.
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
 EN: You lie comfortably, and an access line is placed in the crook of each arm. About 2 to 3 hours, and our team is with you the whole time. We start with one treatment and discuss afterwards whether further treatments make sense.
@@ -5540,8 +5540,8 @@ EN: 1 INUSpheresis® treatment
 DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
 EN: 1 accompanying infusion with vitamin C, glutathione and vitamin B complex (included in the price)
 
-DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
-EN: Informed-consent discussion before the first treatment, approx. {€} (not included in the package price)
+DE: Aufklärungsgespräch nur vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+EN: Informed-consent discussion only before the first treatment, approx. {€} (not included in the package price)
 
 DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
 EN: 1 additional INUSpheresis® treatment with accompanying infusion (2 in total, two to three days apart)
@@ -5555,5 +5555,5 @@ EN: Informed-consent discussion included in the package price
 DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
 EN: That depends on your values and goals. We start with one treatment. Whether and when further treatments make sense is decided based on your values and how things develop.
 
-DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-EN: Expected costs: informed-consent discussion before the first treatment {€}, each treatment {€}. Each treatment includes examinations, monitoring and an accompanying infusion. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
+DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+EN: Expected costs: informed-consent discussion only before the first treatment {€}, each treatment {€}. Each treatment includes examinations, monitoring and an accompanying infusion. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.

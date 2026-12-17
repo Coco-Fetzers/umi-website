@@ -34,7 +34,7 @@ PROFIL = {
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
-INUS_AUFKL = "Aufklärungsgespräch vor der ersten Behandlung, ca. 185&nbsp;€ (nicht im Paketpreis enthalten)"
+INUS_AUFKL = "Aufklärungsgespräch nur vor der ersten Behandlung, ca. 185&nbsp;€ (nicht im Paketpreis enthalten)"
 INUS_AUFKL_IN = "Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)"
 INUS_ELUAT = "Eluat-Analyse optional, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"
 

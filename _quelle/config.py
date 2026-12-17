@@ -132,7 +132,7 @@ PAKET_PREISE_NEU = {
 
 # Zusatz unter dem Paketpreis (CoCo 17.12.2026)
 PAKET_PREIS_ZUSATZ = {
-    "INUSpherese": "zzgl. Aufklärungsgespräch ca. 185 € vor der ersten Behandlung",
+    "INUSpherese": "zzgl. Aufklärungsgespräch ca. 185 € nur vor der ersten Behandlung",
 }
 
 PREISE = {

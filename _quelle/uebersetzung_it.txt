@@ -5483,17 +5483,17 @@ IT: INUSpheresis®, trattamento
 DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
 IT: Il pacchetto d’ingresso: un trattamento, con diagnostica di accompagnamento prima e dopo.
 
-DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
-IT: (più colloquio di consenso informato ca. {€} prima del primo trattamento)
+DE: (zzgl. Aufklärungsgespräch ca. {€} nur vor der ersten Behandlung)
+IT: (più colloquio di consenso informato ca. {€} solo prima del primo trattamento)
 
 DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
 IT: Due trattamenti, preceduti da un’ipertermia total body.
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-IT: INUSpheresis® secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato prima del primo trattamento ca. {€}, ogni trattamento ca. {€}, infusione di accompagnamento inclusa. Su richiesta riceve un preventivo in anticipo.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch nur vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+IT: INUSpheresis® secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato solo prima del primo trattamento ca. {€}, ogni trattamento ca. {€}, infusione di accompagnamento inclusa. Su richiesta riceve un preventivo in anticipo.
 
-DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
-IT: Il pacchetto d’ingresso: un trattamento con misurazioni prima e dopo e infusione di accompagnamento. In più, prima del primo trattamento, il colloquio di consenso informato per ca. {€}.
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu nur vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+IT: Il pacchetto d’ingresso: un trattamento con misurazioni prima e dopo e infusione di accompagnamento. In più, solo prima del primo trattamento, il colloquio di consenso informato per ca. {€}.
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
 IT: È comodamente sdraiato/a, in ciascuna piega del gomito viene posizionato un accesso. Circa 2-3 ore, il nostro team è con Lei per tutto il tempo. Iniziamo con un trattamento e poi valutiamo insieme se ne servono altri.
@@ -5510,8 +5510,8 @@ IT: 1 trattamento INUSpheresis®
 DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
 IT: 1 infusione di accompagnamento con vitamina C, glutatione e complesso di vitamine B (inclusa nel prezzo)
 
-DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
-IT: Colloquio di consenso informato prima del primo trattamento, ca. {€} (non incluso nel prezzo del pacchetto)
+DE: Aufklärungsgespräch nur vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+IT: Colloquio di consenso informato solo prima del primo trattamento, ca. {€} (non incluso nel prezzo del pacchetto)
 
 DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
 IT: 1 ulteriore trattamento INUSpheresis® con infusione di accompagnamento (2 in totale, a distanza di due-tre giorni)
@@ -5525,5 +5525,5 @@ IT: Colloquio di consenso informato incluso nel prezzo del pacchetto
 DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
 IT: Dipende dai Suoi valori e obiettivi. Iniziamo con un trattamento. Se e quando ulteriori trattamenti abbiano senso si decide in base ai Suoi valori e all’andamento.
 
-DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-IT: Costi previsti: colloquio di consenso informato prima del primo trattamento {€}, ogni trattamento {€}. Ogni trattamento comprende esami, monitoraggio e un’infusione di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
+DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+IT: Costi previsti: colloquio di consenso informato solo prima del primo trattamento {€}, ogni trattamento {€}. Ogni trattamento comprende esami, monitoraggio e un’infusione di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.

@@ -42,7 +42,7 @@ def medizin():
         ("labordiagnostik/", "Diagnostik", "Labordiagnostik", "Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, Umweltstoffe und mehr."),
     ])
     pk = "".join(a(t, f'<span class="tag">Paket</span><h3>{n}</h3><p>{d}</p><span class="price">{p}</span><span class="more">Zum Paket →</span>', "card") for t, n, d, p in [
-        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. 185 €.", price("apherese_programm", "ca.")),
+        ("inuspherese-zentrum-stuttgart/#pakete", "INUSpherese-Pakete", "Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu nur vor der ersten Behandlung das Aufklärungsgespräch für ca. 185 €.", price("apherese_programm", "ca.")),
         ("energie-check/", "Energie-Kompass", "Gründliche Abklärung bei anhaltender Erschöpfung, mit Befundgespräch und Therapieplan.", price_labor("energie_check")),
         ("medizin/regenerationskuren/", "Regenerationskuren", "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festem Ablauf.", "ab ca. " + price("hyperthermie_sitzung", "")),
     ])
@@ -301,7 +301,7 @@ def apherese():
         ("Bekomme ich fremdes Plasma?", "Nein. Ihr eigenes Plasma wird gefiltert und zurückgeführt, eine Ersatzlösung ist nicht nötig."),
         ("Tut das weh und ist es gut verträglich?", "Spürbar ist vor allem der Einstich in der Armbeuge, die Behandlung selbst ist schmerzarm. Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen wie Kreislaufschwäche oder Blutergüssen kommen. Darüber klären wir Sie vorher ausführlich auf."),
         ("Wie viele Behandlungen brauche ich?", "Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf."),
-        ("Was kostet die INUSpherese®?", f"Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {price('inus_aufklaerung', '')}, jede Behandlung {price('apherese_sitzung', '')}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
+        ("Was kostet die INUSpherese®?", f"Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {price('inus_aufklaerung', '')}, jede Behandlung {price('apherese_sitzung', '')}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag."),
         ("Zahlt das meine Krankenkasse?", "In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen."),
         ("Kann ich auch nur eine Sitzung buchen?", "Ja, einzelne Sitzungen sind möglich. Die Kosten nennen wir Ihnen vorab. Die Pakete sind für alle gedacht, die einen festen Rahmen mit Diagnostik möchten."),
         ("Muss ich in Stuttgart übernachten?", "Nicht unbedingt. Wer weit anreist, bekommt von uns Tipps für Unterkünfte in der Nähe."),

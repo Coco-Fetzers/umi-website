@@ -5483,17 +5483,17 @@ TR: INUSpheresis®, tedavi
 DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
 TR: Başlangıç paketi: öncesi ve sonrası eşlik eden tanılama ile bir tedavi.
 
-DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
-TR: (ilk tedaviden önce yakl. {€} tutarında bilgilendirme görüşmesi ayrıca)
+DE: (zzgl. Aufklärungsgespräch ca. {€} nur vor der ersten Behandlung)
+TR: (yalnızca ilk tedaviden önce yakl. {€} tutarında bilgilendirme görüşmesi ayrıca)
 
 DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
 TR: Öncesinde tüm vücut hipertermisi ile iki tedavi.
 
-DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
-TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre INUSpheresis®: ilk tedaviden önce bilgilendirme görüşmesi yakl. {€}, eşlik eden infüzyon dahil her tedavi yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch nur vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre INUSpheresis®: yalnızca ilk tedaviden önce bilgilendirme görüşmesi yakl. {€}, eşlik eden infüzyon dahil her tedavi yakl. {€}. İsterseniz önceden bir maliyet tahmini alırsınız.
 
-DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
-TR: Başlangıç paketi: öncesi ve sonrası ölçümler ve eşlik eden infüzyon ile bir tedavi. Buna ek olarak ilk tedaviden önce yakl. {€} tutarında bilgilendirme görüşmesi.
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu nur vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+TR: Başlangıç paketi: öncesi ve sonrası ölçümler ve eşlik eden infüzyon ile bir tedavi. Buna ek olarak yalnızca ilk tedaviden önce yakl. {€} tutarında bilgilendirme görüşmesi.
 
 DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
 TR: Rahatça uzanırsınız, her iki kol bükümüne birer damar yolu açılır. Yaklaşık 2 ila 3 saat sürer, ekibimiz tüm süre boyunca yanınızdadır. Bir tedaviyle başlarız, ek tedavilerin anlamlı olup olmadığını ardından konuşuruz.
@@ -5510,8 +5510,8 @@ TR: 1 INUSpheresis® tedavisi
 DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
 TR: C vitamini, glutatyon ve B vitamini kompleksi içeren 1 eşlik eden infüzyon (fiyata dahil)
 
-DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
-TR: İlk tedaviden önce bilgilendirme görüşmesi, yakl. {€} (paket fiyatına dahil değildir)
+DE: Aufklärungsgespräch nur vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+TR: Yalnızca yalnızca ilk tedaviden önce bilgilendirme görüşmesi, yakl. {€} (paket fiyatına dahil değildir)
 
 DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
 TR: Eşlik eden infüzyonla 1 ek INUSpheresis® tedavisi (toplam 2, iki-üç gün arayla)
@@ -5525,5 +5525,5 @@ TR: Bilgilendirme görüşmesi paket fiyatına dahil
 DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
 TR: Bu değerlerinize ve hedeflerinize bağlıdır. Bir tedaviyle başlarız. Ek tedavilerin anlamlı olup olmadığına ve ne zaman yapılacağına değerleriniz ve seyre göre karar verilir.
 
-DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
-TR: Tahmini maliyetler: ilk tedaviden önce bilgilendirme görüşmesi {€}, her tedavi {€}. Her tedaviye muayeneler, izleme ve eşlik eden bir infüzyon dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
+DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+TR: Tahmini maliyetler: yalnızca ilk tedaviden önce bilgilendirme görüşmesi {€}, her tedavi {€}. Her tedaviye muayeneler, izleme ve eşlik eden bir infüzyon dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
