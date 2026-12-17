@@ -116,7 +116,7 @@ PAKET_PREISE_NEU = {
     "UMI Kompass Plus": ("416 €", "136 €"),
     "UMI Kompass Vital": ("910 €", "631 €"),
     "UMI Neustart": ("5.140 €", "631 €"),
-    "INUSpherese": ("5.340 €", None),
+    "INUSpherese": ("2.575 €", None),  # Einstieg mit 1 Behandlung, Aufklärung 185 € kommt bei der Erstbehandlung dazu (CoCo 17.12.2026)
     "INUSpherese +": ("5.710 €", None),
     "INUSpherese ++": ("8.990 €", None),
     "Nährstoff-Kompass": ("560 €", "335 €"),
@@ -130,11 +130,17 @@ PAKET_PREISE_NEU = {
     "Longevity 365": ("23.330 €", "1.131 €"),
 }
 
+# Zusatz unter dem Paketpreis (CoCo 17.12.2026)
+PAKET_PREIS_ZUSATZ = {
+    "INUSpherese": "zzgl. Aufklärungsgespräch ca. 185 € vor der ersten Behandlung",
+}
+
 PREISE = {
     # UMI Medizin
     # INUSpherese (CoCo 07.12.2026): Aufklärungsgespräch 185 €, zwei Behandlungen innerhalb von 3–4 Tagen 5.150 €, Folgebehandlungen je 2.575 €
     "inus_aufklaerung": "185 €",
-    "apherese_programm": "5.150 €",
+    # Einstieg seit 17.12.2026 (CoCo): 1 Behandlung 2.575 €, Aufklärungsgespräch 185 € nur bei der Erstbehandlung; Zeile "zwei Behandlungen 5.150 €" entfällt
+    "apherese_programm": "2.575 €",
     "apherese_sitzung": "2.575 €",
     # H.E.L.P.-Apherese ab Anfang 2027 (CoCo 09.12.2026): Aufklärungsgespräch 185 €, je Sitzung 2.050 €, zwei Sitzungen inkl. Aufklärung 4.285 €
     "help_aufklaerung": "185 €",

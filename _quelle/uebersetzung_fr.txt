@@ -5473,3 +5473,57 @@ FR: Aphérèse
 
 DE: gutschein@umi-stuttgart.de
 FR: =
+
+
+# ------------------------------------------------------------------ INUSpherese-Einstieg mit einer Behandlung (17.12.2026, maschinell, nicht muttersprachlich gegengelesen)
+
+DE: INUSpherese, Behandlung
+FR: INUSpheresis®, traitement
+
+DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
+FR: Le forfait de départ : un traitement, avec diagnostic d’accompagnement avant et après.
+
+DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
+FR: (plus l’entretien d’information env. {€} avant le premier traitement)
+
+DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
+FR: Deux traitements, précédés d’une hyperthermie corps entier.
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+FR: INUSpheresis® selon la GOÄ : entretien d’information avant le premier traitement env. {€}, chaque traitement env. {€}, perfusion d’accompagnement comprise. Sur demande, vous recevez un devis à l’avance.
+
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+FR: Le forfait de départ : un traitement avec mesures avant et après et perfusion d’accompagnement. En plus, avant le premier traitement, l’entretien d’information pour env. {€}.
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
+FR: Vous êtes confortablement allongé, un accès est posé au pli de chaque bras. Environ 2 à 3 heures, notre équipe reste auprès de vous tout le temps. Nous commençons par un traitement et discutons ensuite de l’opportunité d’autres traitements.
+
+DE: Behandlung, je
+FR: Traitement, chacun
+
+DE: Zwei Behandlungen statt einer, vorab eine Ganzkörperhyperthermie.
+FR: Deux traitements au lieu d’un, précédés d’une hyperthermie corps entier.
+
+DE: 1 Behandlung INUSpherese
+FR: 1 traitement INUSpheresis®
+
+DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
+FR: 1 perfusion d’accompagnement avec vitamine C, glutathion et complexe de vitamines B (comprise dans le prix)
+
+DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+FR: Entretien d’information avant le premier traitement, env. {€} (non compris dans le prix du forfait)
+
+DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
+FR: 1 traitement INUSpheresis® supplémentaire avec perfusion d’accompagnement (2 au total, à deux ou trois jours d’intervalle)
+
+DE: 1 Sitzung Ganzkörperhyperthermie vor der ersten INUSpherese
+FR: 1 séance d’hyperthermie corps entier avant la première INUSpheresis®
+
+DE: Aufklärungsgespräch im Paketpreis enthalten
+FR: Entretien d’information compris dans le prix du forfait
+
+DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+FR: Cela dépend de vos résultats et de vos objectifs. Nous commençons par un traitement. L’opportunité et le moment d’autres traitements sont décidés en fonction de vos résultats et de l’évolution.
+
+DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+FR: Coûts prévisionnels : entretien d’information avant le premier traitement {€}, chaque traitement {€}. Chaque traitement comprend les examens, la surveillance et une perfusion d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.

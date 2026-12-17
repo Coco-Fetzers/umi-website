@@ -5473,3 +5473,57 @@ ZH: 血液分离
 
 DE: gutschein@umi-stuttgart.de
 ZH: =
+
+
+# ------------------------------------------------------------------ INUSpherese-Einstieg mit einer Behandlung (17.12.2026, maschinell, nicht muttersprachlich gegengelesen)
+
+DE: INUSpherese, Behandlung
+ZH: INUSpheresis®，治疗
+
+DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
+ZH: 入门套餐：一次治疗，前后配合诊断。
+
+DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
+ZH: （另加首次治疗前的知情告知咨询，约 {€}）
+
+DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
+ZH: 两次治疗，治疗前进行全身热疗。
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+ZH: 按 GOÄ（德国官方医疗服务收费标准） 计算的 INUSpheresis®：首次治疗前的知情告知咨询约 {€}，每次治疗约 {€}（含伴随输液）。如您希望，可事先获得费用估算。
+
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+ZH: 入门套餐：一次治疗，前后进行测量并配合辅助输液。另加首次治疗前的知情告知咨询，约 {€}。
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
+ZH: 您舒适地躺着，两侧肘窝各建立一个静脉通路。约 2 至 3 小时，我们的团队全程陪伴您。我们先进行一次治疗，之后再讨论是否需要进一步治疗。
+
+DE: Behandlung, je
+ZH: 治疗，每次
+
+DE: Zwei Behandlungen statt einer, vorab eine Ganzkörperhyperthermie.
+ZH: 两次治疗而非一次，治疗前进行全身热疗。
+
+DE: 1 Behandlung INUSpherese
+ZH: 1 次 INUSpheresis® 治疗
+
+DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
+ZH: 1 次含维生素 C、谷胱甘肽和 B 族维生素的伴随输液（已含在价格中）
+
+DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+ZH: 首次治疗前的知情告知咨询，约 {€}（不含在套餐价格中）
+
+DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
+ZH: 再加 1 次 INUSpheresis® 治疗并配合伴随输液（共 2 次，间隔两到三天）
+
+DE: 1 Sitzung Ganzkörperhyperthermie vor der ersten INUSpherese
+ZH: 首次 INUSpheresis® 前进行 1 次全身热疗
+
+DE: Aufklärungsgespräch im Paketpreis enthalten
+ZH: 知情告知咨询已含在套餐价格中
+
+DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+ZH: 这取决于您的数值和目标。我们先从一次治疗开始。是否以及何时需要进一步治疗，根据您的数值和变化决定。
+
+DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+ZH: 预计费用：首次治疗前的知情告知咨询 {€}，每次治疗 {€}。每次治疗包括检查、监测和一次伴随输液。您不需要的项目不收费。如您希望，可事先获得书面费用估算。

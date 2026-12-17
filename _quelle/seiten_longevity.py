@@ -260,7 +260,7 @@ def reset():
         passt_nicht=["du schwanger bist", "Gegenanzeigen dagegen sprechen, das prüfen wir im Vorgespräch"],
         team=["kafle", "gusic", "gentsch"],
         intro_extra=f"""<section class="tight"><div class="wrap"><div class="grid g2">
-<div class="box"><h3>INUSpherese einzeln</h3><p>Doppelmembran-Filtration des Plasmas, ca. 2 bis 3 Stunden, mit Vorgespräch. Einziger Anbieter im Raum Stuttgart. Voraussichtlich: Aufklärungsgespräch {price('inus_aufklaerung', '')}, zwei Behandlungen im Abstand von zwei bis drei Tagen {price('apherese_programm', '')}, Folgebehandlungen je {price('apherese_sitzung', '')}.</p></div>
+<div class="box"><h3>INUSpherese einzeln</h3><p>Doppelmembran-Filtration des Plasmas, ca. 2 bis 3 Stunden, mit Vorgespräch. Einziger Anbieter im Raum Stuttgart. Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {price('inus_aufklaerung', '')}, jede Behandlung {price('apherese_sitzung', '')}.</p></div>
 </div></div></section>""",
         faqs=[("Warum kostet der Reset nicht mehr als das Apherese-Programm?", "Es ist dieselbe Behandlung. Der Unterschied liegt in Begleitdiagnostik und Ziel, nicht in der Apherese selbst."),
               ("Zahlt die Versicherung?", "Bei Anwendung ohne medizinischen Anlass in der Regel nicht."),

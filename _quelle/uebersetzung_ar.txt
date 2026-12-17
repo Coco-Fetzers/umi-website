@@ -5473,3 +5473,57 @@ AR: فصادة البلازما
 
 DE: gutschein@umi-stuttgart.de
 AR: =
+
+
+# ------------------------------------------------------------------ INUSpherese-Einstieg mit einer Behandlung (17.12.2026, maschinell, nicht muttersprachlich gegengelesen)
+
+DE: INUSpherese, Behandlung
+AR: INUSpheresis®، علاج
+
+DE: Der Einstieg: eine Behandlung, mit Begleitdiagnostik vorher und nachher.
+AR: باقة البداية: علاج واحد مع تشخيص مرافق قبل العلاج وبعده.
+
+DE: (zzgl. Aufklärungsgespräch ca. {€} vor der ersten Behandlung)
+AR: (بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة بحوالي {€} قبل العلاج الأول)
+
+DE: Zwei Behandlungen, vorab eine Ganzkörperhyperthermie.
+AR: علاجان، يسبقهما علاج بالحرارة لكامل الجسم.
+
+DE: INUSpherese nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.
+AR: INUSpheresis® وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول حوالي {€}، كل علاج حوالي {€} شاملًا التسريب المرافق. عند الطلب تحصلون على تقدير للتكاليف مسبقًا.
+
+DE: Der Einstieg: eine Behandlung mit Messungen vorher und nachher und Begleitinfusion. Dazu vor der ersten Behandlung das Aufklärungsgespräch für ca. {€}.
+AR: باقة البداية: علاج واحد مع قياسات قبل وبعد وتسريب مرافق. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول بحوالي {€}.
+
+DE: Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.
+AR: تستلقون بشكل مريح، ويُوضع مدخل وريدي في ثنية كل ذراع. يستغرق ذلك نحو 2 إلى 3 ساعات، وفريقنا معكم طوال الوقت. نبدأ بعلاج واحد، ثم نناقش بعده ما إذا كانت علاجات إضافية مفيدة.
+
+DE: Behandlung, je
+AR: العلاج، لكل منها
+
+DE: Zwei Behandlungen statt einer, vorab eine Ganzkörperhyperthermie.
+AR: علاجان بدلًا من علاج واحد، يسبقهما علاج بالحرارة لكامل الجسم.
+
+DE: 1 Behandlung INUSpherese
+AR: علاج INUSpheresis® واحد
+
+DE: 1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)
+AR: تسريب وريدي مرافق واحد بفيتامين C والغلوتاثيون ومركّب فيتامين B (مشمول في السعر)
+
+DE: Aufklärungsgespräch vor der ersten Behandlung, ca. {€} (nicht im Paketpreis enthalten)
+AR: جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول، حوالي {€} (غير مشمولة في سعر الباقة)
+
+DE: 1 weitere Behandlung INUSpherese mit Begleitinfusion (insgesamt 2, im Abstand von zwei bis drei Tagen)
+AR: علاج INUSpheresis® إضافي واحد مع تسريب مرافق (2 إجمالًا، بفاصل يومين إلى ثلاثة أيام)
+
+DE: 1 Sitzung Ganzkörperhyperthermie vor der ersten INUSpherese
+AR: جلسة واحدة للعلاج بالحرارة لكامل الجسم قبل أول INUSpheresis®
+
+DE: Aufklärungsgespräch im Paketpreis enthalten
+AR: جلسة الشرح الطبي والموافقة المستنيرة مشمولة في سعر الباقة
+
+DE: Das hängt von Ihren Werten und Zielen ab. Wir beginnen mit einer Behandlung. Ob und wann weitere sinnvoll sind, entscheiden wir nach Ihren Werten und dem Verlauf.
+AR: يتوقف ذلك على قيمكم وأهدافكم. نبدأ بعلاج واحد. ويُقرَّر ما إذا كانت علاجات إضافية مفيدة ومتى، بناءً على قيمكم ومسار التطور.
+
+DE: Voraussichtlich: Aufklärungsgespräch vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
+AR: التكاليف المتوقعة: جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول {€}، وكل علاج {€}. يشمل كل علاج الفحوصات والمراقبة وتسريبًا وريديًا مرافقًا. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
