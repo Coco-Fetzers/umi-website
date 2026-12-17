@@ -330,6 +330,8 @@ a.card:hover{border-color:var(--accent)}
 .stufe-kopf h3{margin:0 0 2px}
 .stufe-preis{margin:0;white-space:nowrap;font-weight:700;font-size:18px;padding:6px 14px;border-radius:999px;background:var(--white);border:1px solid var(--flax)}
 .s1 .stufe-preis{background:var(--shell)}
+.stufe-preis .preis-davon{white-space:normal;max-width:240px;font-size:13px;line-height:1.35}
+.stufe-preis:has(.preis-davon){border-radius:16px}
 .stufe-reihe{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:18px;align-items:stretch}
 .stufe-dazu{background:rgba(255,255,255,.7);border:2px dashed var(--stone);border-radius:12px;padding:16px 16px 8px}
 .stufe.s3>.stufe-reihe>.stufe-dazu{border-color:var(--euca-deep)}
