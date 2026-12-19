@@ -280,7 +280,7 @@ GUTSCHEIN_HINWEIS = {
 # Schließzeit-Hinweis (CoCo 19.12.2026): schmale Leiste ganz oben auf jeder Seite, alle Sprachen.
 # Verschwindet am Tag "bis" von selbst (Prüfung beim Bau und im Browser). None = aus.
 SCHLIESSZEIT_HINWEIS = {
-    "live": False,  # erst nach CoCos Live-Freigabe auf True
+    "live": True,  # CoCo Live-Freigabe 19.12.2026
     "bis": "2027-01-02",
     "text": {
         "de": "Unsere Praxis ist vom 24. Dezember bis einschließlich 1. Januar geschlossen. Ab 2. Januar sind wir wieder für Sie da. In dringenden Fällen: ärztlicher Bereitschaftsdienst {tel}.",
