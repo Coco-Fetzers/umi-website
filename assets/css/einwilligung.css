@@ -28,3 +28,12 @@
   .einw-knoepfe .btn{padding:9px 10px}
   .einw-knoepfe .einw-mehr{grid-column:1 / -1}
 }
+/* Handy kompakter, damit der Seiteninhalt sichtbar bleibt (CoCo 19.12.2026). Text bleibt vollständig. */
+@media (max-width:599px){
+  .einw{padding:10px 14px calc(10px + env(safe-area-inset-bottom));font-size:12.5px;line-height:1.38}
+  .einw-titel{font-size:15px;margin-bottom:3px}
+  .einw-text{margin-bottom:8px}
+  .einw-knoepfe{grid-template-columns:1fr 1fr auto;gap:6px;align-items:center}
+  .einw-knoepfe .btn{padding:7px 8px;font-size:13px}
+  .einw-knoepfe .einw-mehr{grid-column:auto;border:0;background:none;padding:7px 2px;text-decoration:underline;text-underline-offset:3px;font-weight:500}
+}
