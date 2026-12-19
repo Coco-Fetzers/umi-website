@@ -59,7 +59,7 @@ done
 git -C "$REPO" fetch -q origin
 SHA=$(git -C "$REPO" rev-parse --short "$REF")
 W=$(mktemp -d "${TMPDIR:-/tmp}/umi-deploy-$SHA-XXXX")
-trap 'rm -rf "$W"' EXIT
+trap 'rm -rf "$W" "$W.live" "$W.antwort"' EXIT
 chmod 755 "$W"   # mktemp legt 700 an; der Webserver muss den Ordner lesen dürfen
 git -C "$REPO" archive "$REF" | tar -x -C "$W"
 echo "Stand: $SHA – $(git -C "$REPO" log -1 --format='%ci %s' "$REF")"
@@ -93,7 +93,11 @@ if [[ -n $INDEXNOW_KEY && $PRUEF_URL == https://umi-stuttgart.de ]]; then
   while IFS= read -r u; do
     p=${u#https://umi-stuttgart.de/}; f="./${p}index.html"
     [[ -f $f ]] || continue
-    curl -sk --max-time 15 "$u" | cmp -s - "$f" || INDEXNOW_URLS+=("$u")
+    curl -sk --max-time 15 -o "$W.live" "$u" || true
+    if ! cmp -s "$W.live" "$f"; then
+      INDEXNOW_URLS+=("$u")
+      (( ${#INDEXNOW_URLS[@]} == 1 )) && { echo "IndexNow-Vergleich, erste Abweichung $u:"; diff <(head -c 3000 "$W.live" | tr '>' '\n') <(head -c 3000 "$f" | tr '>' '\n') | head -8 || true; }
+    fi
   done < <(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's#<loc>##' -e 's#</loc>##')
   echo "IndexNow: ${#INDEXNOW_URLS[@]} neue oder geänderte Seiten."
 fi
@@ -123,7 +127,8 @@ fi
 # IndexNow-Meldung (Fehler hier brechen den Deploy nicht ab)
 if (( ${#INDEXNOW_URLS[@]} > 0 )); then
   body=$(printf '%s\n' "${INDEXNOW_URLS[@]}" | "$PY" -c 'import json,sys; print(json.dumps({"host":"umi-stuttgart.de","key":sys.argv[1],"keyLocation":"https://umi-stuttgart.de/"+sys.argv[1]+".txt","urlList":[l.strip() for l in sys.stdin if l.strip()][:10000]}))' "$INDEXNOW_KEY")
-  c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -H 'Content-Type: application/json; charset=utf-8' -d "$body" https://api.indexnow.org/indexnow || true)
+  c=$(curl -s -o "$W.antwort" -w '%{http_code}' --max-time 30 -H 'Content-Type: application/json; charset=utf-8' -d "$body" https://api.indexnow.org/indexnow || true)
+  [[ $c == 200 || $c == 202 ]] || head -c 500 "$W.antwort" 2>/dev/null || true
   echo "IndexNow gemeldet: ${#INDEXNOW_URLS[@]} Seiten, Antwort $c (200/202 = ok)."
   printf '  %s\n' "${INDEXNOW_URLS[@]}" | head -40
 fi
