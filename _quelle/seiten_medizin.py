@@ -157,7 +157,7 @@ def internistisch():
          ("Labor", " Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung."),
          ("Befundgespräch", " Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.")],
         [("Ersetzt das den Hausarzt?", "Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht."),
-         ("Wird die Untersuchung erstattet?", "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.")],
+         ("Wird die Untersuchung erstattet?", "Das hängt von Ihrem Tarif und vom Anlass ab. Mehr dazu finden Sie unter Kosten und Erstattung.")],
         a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Kompass</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
 
 

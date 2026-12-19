@@ -5591,3 +5591,13 @@ EN: All prices are approximate: we charge according to the GOÄ (official German
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
 EN: All prices are approximate: we charge according to the GOÄ (official German fee schedule for medical services), and the amount depends on the actual scope. On request you will receive a cost estimate in advance. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. We will be happy to advise you on this at your first appointment.
+
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Mehr dazu finden Sie unter Kosten und Erstattung.
+EN: That depends on your plan and the reason. You can find more under Costs and reimbursement.
+
+DE: Das hängt von deinem Tarif und vom Anlass ab. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+EN: That depends on your plan and the reason. We are also happy to tell you the costs in advance, as a written cost estimate if you wish.
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+EN: That depends on your plan and the reason. For treatment of an illness, too, insurers and state allowance schemes (Beihilfe) often cover part of the costs. We bill according to the GOÄ (official German fee schedule for medical services), so you can submit your invoice directly. We will be happy to advise you on this at your first appointment. For your enquiry to your insurer, we can prepare a cost estimate on request.

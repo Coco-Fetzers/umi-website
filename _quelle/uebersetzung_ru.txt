@@ -5561,3 +5561,13 @@ RU: Все цены ориентировочные: мы выставляем с
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
 RU: Все цены ориентировочные: мы выставляем счёт по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. По желанию Вы заранее получите смету. Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. Мы охотно проконсультируем Вас по этому вопросу на первой встрече.
+
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Mehr dazu finden Sie unter Kosten und Erstattung.
+RU: Это зависит от Вашего тарифа и повода. Подробнее в разделе «Стоимость и возмещение».
+
+DE: Das hängt von deinem Tarif und vom Anlass ab. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+RU: Это зависит от Вашего тарифа и повода. Мы охотно заранее сообщим Вам стоимость, по желанию также в виде сметы.
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+RU: Это зависит от Вашего тарифа и повода. При лечении заболевания страховщики и система Beihilfe (государственная помощь для служащих) также часто покрывают часть расходов. Мы выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии), поэтому Вы можете напрямую подать свой счёт. Мы охотно проконсультируем Вас по этому вопросу на первой встрече. Для запроса в Вашу страховую компанию мы по желанию подготовим смету расходов.

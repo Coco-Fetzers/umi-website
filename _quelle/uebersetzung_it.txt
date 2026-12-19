@@ -5561,3 +5561,13 @@ IT: Tutti i prezzi sono indicativi: fatturiamo secondo la GOÄ (tariffario uffic
 
 DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
 IT: Tutti i prezzi sono indicativi: fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) e l’importo dipende dall’entità effettiva. Su richiesta riceve un preventivo in anticipo. Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Saremo lieti di consigliarLa al primo colloquio.
+
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Mehr dazu finden Sie unter Kosten und Erstattung.
+IT: Dipende dalla Sua polizza e dal motivo. Maggiori informazioni alla pagina Costi e rimborso.
+
+DE: Das hängt von deinem Tarif und vom Anlass ab. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+IT: Dipende dalla Sua polizza e dal motivo. Le comunichiamo volentieri i costi in anticipo, anche con un preventivo se lo desidera.
+
+DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+IT: Dipende dalla Sua polizza e dal motivo. Anche per i trattamenti dovuti a una malattia, assicurazioni ed enti di assistenza (Beihilfe) coprono spesso una parte dei costi. Fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), quindi può presentare direttamente la fattura. Saremo lieti di consigliarLa al primo colloquio. Per la richiesta alla Sua assicurazione Le prepariamo su richiesta un preventivo.

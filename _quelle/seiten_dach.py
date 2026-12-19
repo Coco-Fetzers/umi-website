@@ -568,7 +568,7 @@ def kosten():
         ("Was kostet eine Blutwäsche (Apherese)?",
          f"INUSpherese nach GOÄ: Aufklärungsgespräch nur vor der ersten Behandlung {price('inus_aufklaerung')}, jede Behandlung {price('apherese_sitzung')} inklusive Begleitinfusion. Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag."),
         ("Übernimmt meine private Krankenversicherung die Kosten?",
-         "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag."),
+         "Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag."),
         ("Behandeln Sie gesetzlich Versicherte?",
          "Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab."),
         ("Warum steht „voraussichtlich“ vor den Preisen?",

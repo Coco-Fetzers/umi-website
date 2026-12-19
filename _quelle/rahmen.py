@@ -484,7 +484,6 @@ def render(page):
         blk = seiten_pakete.abschnitt(namen, titel, hier=page.path)
         if page.path.startswith("longevity"):  # Longevity-Ast duzt (CoCo 09.12.2026)
             for a_, b_ in [("oder Sie es wünschen. Den Umfang besprechen wir mit Ihnen vorab.", "oder du es wünschst. Den Umfang besprechen wir vorab mit dir."),
-                           ("Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.</p>", "Auf Wunsch bekommst du vorab einen Kostenvoranschlag. Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p>"),  # PKV-Satz CoCo 19.12.2026
                            ("Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.", "Auf Wunsch bekommst du vorab einen Kostenvoranschlag.")]:
                 blk = blk.replace(a_, b_)
         k = body.find('<!--PAKETE-->')
