@@ -216,8 +216,8 @@ IT: Scopri tutto il team
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Il prezzo indicato è un importo previsto. Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), anche se paga di tasca propria. Il prezzo indicato è quindi un importo previsto. Ci chieda pure: Le diciamo apertamente in anticipo cosa aspettarsi. Su richiesta riceve un preventivo scritto. Di norma le assicurazioni sanitarie private non rimborsano le prestazioni di prevenzione.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), anche se paga di tasca propria. Il prezzo indicato è quindi un importo previsto. Ci chieda pure: Le diciamo apertamente in anticipo cosa aspettarsi. Su richiesta riceve un preventivo scritto. Se la Sua assicurazione sanitaria privata rimborsa qualcosa dipende dalla polizza e dal motivo.
 
 DE: Unsere Pakete sind Vorschläge.
 IT: I nostri pacchetti sono proposte.
@@ -792,8 +792,8 @@ IT: Sì, il buono è trasferibile. In caso di smarrimento lo sostituiamo dietro 
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 IT: L’assicurazione sanitaria rimborsa le prestazioni pagate con il buono?
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-IT: Dipende dalle condizioni dell’assicurazione o della Beihilfe. Di norma le prestazioni di prevenzione non vengono rimborsate.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+IT: Dipende dalle condizioni dell’assicurazione o della Beihilfe.
 
 DE: › Termin und Kontakt
 IT: › Appuntamenti e contatti
@@ -2606,8 +2606,8 @@ IT: I buoni sono venduti solo al valore nominale. Non ci sono sconti, omaggi né
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 IT: I buoni acquistati online si pagano tramite il fornitore Stripe. Ricevuto il pagamento, creiamo il buono con numero e lo inviamo in PDF all’indirizzo e-mail indicato, di norma entro 24 ore, nel fine settimana il giorno lavorativo successivo.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-IT: Il rimborso da parte delle assicurazioni sanitarie private o dell’assistenza per i dipendenti pubblici (Beihilfe) dipende dalle loro condizioni. Le prestazioni di prevenzione di solito non vengono rimborsate.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+IT: Il rimborso da parte delle assicurazioni sanitarie private o dell’assistenza per i dipendenti pubblici (Beihilfe) dipende dalle loro condizioni.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 IT: Informativa sul recesso per i buoni acquistati online
@@ -2987,8 +2987,8 @@ IT: Il pacchetto INUSpheresis®, integrato da un’ipertermia total body.
 DE: Mit einer zweiten Runde nach sechs Wochen.
 IT: Con un secondo ciclo dopo sei settimane.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-IT: Tutti i prezzi sono indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche); l’importo dipende dall’entità effettiva. Consulenza Herbal Medicine IVA inclusa, non è una prestazione GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Le prestazioni di prevenzione di norma non sono rimborsate dalle assicurazioni sanitarie private.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+IT: Tutti i prezzi sono indicativi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche); l’importo dipende dall’entità effettiva. Consulenza Herbal Medicine IVA inclusa, non è una prestazione GOÄ (tariffario ufficiale tedesco per le prestazioni mediche).
 
 DE: Kostenvoranschlag auf Wunsch
 IT: Preventivo su richiesta

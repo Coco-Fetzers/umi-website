@@ -216,8 +216,8 @@ TR: Tüm ekibi tanıyın
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 TR: Tıbbi hizmetler GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Belirtilen fiyat tahmini bir tutardır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-TR: Tıbbi hizmetler, ücreti kendiniz ödeseniz bile GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Bu nedenle belirtilen fiyat tahmini bir tutardır. Bize sorun, sizi önceden neyin beklediğini açıkça söyleriz. İsterseniz yazılı maliyet tahmini alırsınız. Özel sağlık sigortaları önleyici hizmetleri genellikle karşılamaz.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+TR: Tıbbi hizmetler, ücreti kendiniz ödeseniz bile GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. Bu nedenle belirtilen fiyat tahmini bir tutardır. Bize sorun, sizi önceden neyin beklediğini açıkça söyleriz. İsterseniz yazılı maliyet tahmini alırsınız. Özel sağlık sigortanızın bir geri ödeme yapıp yapmayacağı poliçenize ve gerekçeye bağlıdır.
 
 DE: Unsere Pakete sind Vorschläge.
 TR: Paketlerimiz birer öneridir.
@@ -792,8 +792,8 @@ TR: Evet, hediye çeki devredilebilir. Kaybolursa, çek numarasıyla satın alma
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 TR: Sağlık sigortası hediye çekiyle ödenen hizmetleri karşılar mı?
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-TR: Bu, sigortanın veya Beihilfe’nin koşullarına bağlıdır. Önleyici hizmetler genellikle karşılanmaz.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+TR: Bu, sigortanın veya Beihilfe’nin koşullarına bağlıdır.
 
 DE: › Termin und Kontakt
 TR: › Randevu ve iletişim
@@ -2606,8 +2606,8 @@ TR: Hediye çekleri yalnızca nominal değerinden satılır. İndirim, ek hediye
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 TR: Online satın alınan hediye çeklerini ödeme hizmeti sağlayıcısı Stripe üzerinden ödersiniz. Ödeme alındıktan sonra hediye çekini numarasıyla hazırlar ve PDF olarak belirtilen e-posta adresine, genellikle 24 saat içinde, hafta sonu ise bir sonraki iş günü göndeririz.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-TR: Özel sağlık sigortaları veya Beihilfe (memur yardımı) tarafından geri ödeme, onların koşullarına bağlıdır. Koruyucu hizmetler çoğunlukla geri ödenmez.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+TR: Özel sağlık sigortaları veya Beihilfe (memur yardımı) tarafından geri ödeme, onların koşullarına bağlıdır.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 TR: Online satın alınan hediye çekleri için cayma bildirimi
@@ -2987,8 +2987,8 @@ TR: Tüm vücut hipertermisi ile tamamlanan INUSpheresis® paketi.
 DE: Mit einer zweiten Runde nach sechs Wochen.
 TR: Altı hafta sonra ikinci bir tur ile.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-TR: Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Herbal Medicine danışmanlığı KDV dahil, GOÄ (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) hizmeti değildir. Koruyucu hizmetler özel sağlık sigortaları tarafından genellikle geri ödenmez.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+TR: Tüm fiyatlar GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre yaklaşık fiyatlardır, tutar fiilî kapsama göre belirlenir. Herbal Medicine danışmanlığı KDV dahil, GOÄ (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) hizmeti değildir.
 
 DE: Kostenvoranschlag auf Wunsch
 TR: İsteğe bağlı maliyet tahmini

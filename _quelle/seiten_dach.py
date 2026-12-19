@@ -364,7 +364,7 @@ def gutscheine():
         ("Kann ich den Gutschein weiterschenken?",
          "Ja, der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs mit der Gutscheinnummer."),
         ("Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?",
-         "Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet."),
+         "Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe."),
     ])
     # Weihnachtszeile oben auf der Gutscheinseite (CoCo 13.12.2026), läuft mit GUTSCHEIN_HINWEIS["bis"] aus
     import datetime
@@ -459,7 +459,7 @@ def gutscheinbedingungen():
 <li>Der Gutschein ist übertragbar. Bei Verlust ersetzen wir ihn gegen Nachweis des Kaufs (Gutscheinnummer).</li>
 <li>Gutscheine werden nur zum Nennwert verkauft. Rabatte, Zugaben oder Gutscheine für eine bestimmte Behandlung gibt es nicht.</li>
 <li>Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.</li>
-<li>Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.</li>
+<li>Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.</li>
 </ol>
 <h2 id="widerruf">Widerrufsbelehrung für online gekaufte Gutscheine</h2>
 <h3>Widerrufsrecht</h3>

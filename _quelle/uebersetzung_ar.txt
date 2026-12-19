@@ -216,8 +216,8 @@ AR: تعرّفوا على الفريق كاملًا
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. لا تعوّض شركات التأمين الصحي الخاص عادةً خدمات الوقاية.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. يتوقف تعويض تأمينكم الصحي الخاص على وثيقة التأمين وسبب العلاج.
 
 DE: Unsere Pakete sind Vorschläge.
 AR: باقاتنا مجرد اقتراحات.
@@ -792,8 +792,8 @@ AR: نعم، القسيمة قابلة للنقل. وفي حال فقدانها 
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 AR: هل يعوّض التأمين الصحي الخدمات المدفوعة بالقسيمة؟
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-AR: يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe. عادةً لا تُعوَّض خدمات الوقاية.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+AR: يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe.
 
 DE: › Termin und Kontakt
 AR: › المواعيد والتواصل
@@ -2606,8 +2606,8 @@ AR: تُباع القسائم بقيمتها الاسمية فقط. لا توج�
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 AR: تدفعون ثمن القسائم المشتراة عبر الإنترنت من خلال مزوّد الدفع Stripe. بعد استلام الدفعة نُعدّ القسيمة برقمها ونرسلها بصيغة PDF إلى البريد الإلكتروني المُدخل، عادةً خلال 24 ساعة، وفي عطلة نهاية الأسبوع في يوم العمل التالي.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-AR: يخضع التعويض من شركات التأمين الصحي الخاص أو Beihilfe (إعانة موظفي الدولة) لشروطها. خدمات الوقاية لا تُعوَّض في الغالب.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+AR: يخضع التعويض من شركات التأمين الصحي الخاص أو Beihilfe (إعانة موظفي الدولة) لشروطها.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 AR: إشعار حق العدول للقسائم المشتراة عبر الإنترنت
@@ -2987,8 +2987,8 @@ AR: باقة INUSpheresis® مع العلاج بالحرارة لكامل الج
 DE: Mit einer zweiten Runde nach sechs Wochen.
 AR: مع جولة ثانية بعد ستة أسابيع.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-AR: جميع الأسعار تقريبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ حسب النطاق الفعلي. استشارة Herbal Medicine شاملة ضريبة القيمة المضافة، وليست خدمة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). لا يعوّض التأمين الصحي الخاص خدمات الوقاية في الغالب.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+AR: جميع الأسعار تقريبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، ويتحدد المبلغ حسب النطاق الفعلي. استشارة Herbal Medicine شاملة ضريبة القيمة المضافة، وليست خدمة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
 
 DE: Kostenvoranschlag auf Wunsch
 AR: تقدير التكاليف عند الطلب

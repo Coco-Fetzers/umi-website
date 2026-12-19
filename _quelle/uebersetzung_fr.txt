@@ -216,8 +216,8 @@ FR: Découvrir toute l’équipe
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Le prix indiqué est un montant prévisionnel. Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou votre mutuelle dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ), même si vous payez vous-même. Le prix indiqué est donc un montant prévisionnel. N’hésitez pas à nous demander : nous vous disons franchement à l’avance à quoi vous attendre. Sur demande, vous recevez un devis écrit. Les assurances maladie privées ne remboursent généralement pas les prestations de prévention.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ), même si vous payez vous-même. Le prix indiqué est donc un montant prévisionnel. N’hésitez pas à nous demander : nous vous disons franchement à l’avance à quoi vous attendre. Sur demande, vous recevez un devis écrit. Le remboursement par votre assurance maladie privée dépend de votre contrat et du motif.
 
 DE: Unsere Pakete sind Vorschläge.
 FR: Nos forfaits sont des propositions.
@@ -792,8 +792,8 @@ FR: Oui, le bon est cessible. En cas de perte, nous le remplaçons sur présenta
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 FR: L’assurance maladie rembourse-t-elle les prestations payées avec le bon ?
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-FR: Cela dépend des conditions de votre assurance ou de votre mutuelle. Les prestations de prévention ne sont généralement pas remboursées.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+FR: Cela dépend des conditions de votre assurance ou de votre mutuelle.
 
 DE: › Termin und Kontakt
 FR: › Rendez-vous et contact
@@ -2606,8 +2606,8 @@ FR: Les bons sont vendus uniquement à leur valeur nominale. Il n’y a ni remis
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 FR: Les bons achetés en ligne sont payés via le prestataire Stripe. Après réception du paiement, nous établissons le bon avec son numéro et l’envoyons en PDF à l’adresse e-mail indiquée, en règle générale sous 24 heures, le week-end le jour ouvrable suivant.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-FR: Le remboursement par une assurance maladie privée ou une mutuelle dépend de leurs conditions. Les prestations de prévention ne sont généralement pas remboursées.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+FR: Le remboursement par une assurance maladie privée ou une mutuelle dépend de leurs conditions.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 FR: Informations sur la rétractation pour les bons achetés en ligne
@@ -2987,8 +2987,8 @@ FR: Le forfait INUSpheresis®, complété par une hyperthermie du corps entier.
 DE: Mit einer zweiten Runde nach sechs Wochen.
 FR: Avec un second cycle après six semaines.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-FR: Tous les prix sont des prix approximatifs selon la nomenclature allemande des honoraires médicaux (GOÄ) ; le montant dépend de l’étendue réelle. Conseil Herbal Medicine TVA incluse, pas une prestation GOÄ. Les prestations de prévention ne sont généralement pas remboursées par les assurances maladie privées.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+FR: Tous les prix sont des prix approximatifs selon la nomenclature allemande des honoraires médicaux (GOÄ) ; le montant dépend de l’étendue réelle. Conseil Herbal Medicine TVA incluse, pas une prestation GOÄ.
 
 DE: Kostenvoranschlag auf Wunsch
 FR: Devis sur demande

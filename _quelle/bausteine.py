@@ -34,7 +34,7 @@ def kosten_box(du=False, extra=""):
     if du:
         txt = ("Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. "
                "Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. "
-               "Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.")
+               "Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.")
     else:
         txt = ("Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. "
                "Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung "

@@ -557,6 +557,5 @@ def preisuebersicht():
                   "Diagnostik und Behandlungen in einem Paket. Der Preis gilt für das ganze Paket.",
                   [(t, n, kurz.get(n, ""), preis_html(n, _key(n)) if n in C.PAKET_PREISE_NEU else price(_key(n), "ca.")) for t, n in pakete], ' class="bg-white"'),
         '<section class="tight"><div class="wrap narrow"><p class="small muted">Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), '
-        'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. '
-        'Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.</p></div></section>',
+        'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.</p></div></section>',
     ])

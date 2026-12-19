@@ -224,8 +224,8 @@ EN: Meet the whole team
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 EN: We charge for medical services according to the GOÄ (official German fee schedule for medical services). The price shown is an expected amount. On request we will tell you the costs transparently in advance, also as a written cost estimate if you wish. Whether and how much your private health insurance or Beihilfe reimburses depends on your plan. We are happy to help you with your application.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-EN: Medical services are charged according to the GOÄ (official German fee schedule for medical services), even if you pay yourself. The price shown is therefore an expected amount. Just ask us, and we will tell you openly in advance what to expect. On request you will receive a written cost estimate. Private health insurers usually do not reimburse preventive services.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+EN: Medical services are charged according to the GOÄ (official German fee schedule for medical services), even if you pay yourself. The price shown is therefore an expected amount. Just ask us, and we will tell you openly in advance what to expect. On request you will receive a written cost estimate. Whether your private health insurance reimburses anything depends on your plan and the reason for the treatment.
 
 DE: Unsere Pakete sind Vorschläge.
 EN: Our packages are suggestions.
@@ -804,8 +804,8 @@ EN: Yes, the voucher is transferable. If it is lost, we will replace it on proof
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 EN: Does health insurance reimburse services paid for with the voucher?
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-EN: That depends on the terms of the insurer or Beihilfe. Preventive services are usually not reimbursed.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+EN: That depends on the terms of the insurer or Beihilfe.
 
 # ------------------------------------------------------------------ Termin und Kontakt
 
@@ -2636,8 +2636,8 @@ EN: Vouchers are only sold at face value. There are no discounts, extras or vouc
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 EN: You pay for vouchers bought online via the payment provider Stripe. Once payment has been received, we create the voucher with a voucher number and send it as a PDF to the e-mail address provided, usually within 24 hours, at weekends on the next working day.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-EN: Reimbursement by private health insurers or government allowance schemes (Beihilfe) depends on their terms. Preventive services are usually not reimbursed.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+EN: Reimbursement by private health insurers or government allowance schemes (Beihilfe) depends on their terms.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 EN: Information on withdrawal for vouchers bought online
@@ -3017,8 +3017,8 @@ EN: The INUSpheresis® package, with an added whole-body hyperthermia session.
 DE: Mit einer zweiten Runde nach sechs Wochen.
 EN: With a second round after six weeks.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-EN: All prices are approximate prices under the GOÄ (official German fee schedule for medical services); the amount depends on the actual scope. Herbal Medicine consultation incl. VAT, not a GOÄ (official German fee schedule for medical services) service. Preventive services are generally not reimbursed by private health insurers.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+EN: All prices are approximate prices under the GOÄ (official German fee schedule for medical services); the amount depends on the actual scope. Herbal Medicine consultation incl. VAT, not a GOÄ (official German fee schedule for medical services) service.
 
 DE: Kostenvoranschlag auf Wunsch
 EN: Cost estimate on request

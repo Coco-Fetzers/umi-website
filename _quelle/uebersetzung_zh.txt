@@ -216,8 +216,8 @@ ZH: 认识整个团队
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 ZH: 医疗服务按照 GOÄ（德国官方医疗服务收费标准）计费。所列价格为预计金额。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-ZH: 即使您自费，医疗服务也按照 GOÄ（德国官方医疗服务收费标准）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险通常不报销预防性服务。
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+ZH: 即使您自费，医疗服务也按照 GOÄ（德国官方医疗服务收费标准）计费。因此所列价格为预计金额。欢迎询问，我们会事先坦诚告知大致费用。如您希望，可获得书面费用估算。私人医疗保险是否报销，取决于您的保险条款和就诊原因。
 
 DE: Unsere Pakete sind Vorschläge.
 ZH: 我们的套餐仅为建议。
@@ -792,8 +792,8 @@ ZH: 可以，礼券可转让。如遗失，凭带礼券编号的购买凭证可�
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 ZH: 医疗保险会报销用礼券支付的服务吗？
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-ZH: 这取决于保险公司或 Beihilfe 的条款。预防性服务通常不予报销。
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+ZH: 这取决于保险公司或 Beihilfe 的条款。
 
 DE: › Termin und Kontakt
 ZH: › 预约与联系
@@ -2606,8 +2606,8 @@ ZH: 礼券仅按面值出售。不提供折扣、赠品或指定治疗的礼券�
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 ZH: 在线购买的礼券通过支付服务商 Stripe 付款。收到付款后，我们会制作带编号的礼券，并以 PDF 发送至您填写的电子邮箱，通常在 24 小时内，周末则在下一个工作日。
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-ZH: 私人医疗保险或 Beihilfe（公务员医疗补助）的报销以其条款为准。预防性服务通常不予报销。
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+ZH: 私人医疗保险或 Beihilfe（公务员医疗补助）的报销以其条款为准。
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 ZH: 在线购买礼券的撤销须知
@@ -2987,8 +2987,8 @@ ZH: INUSpheresis® 套餐，另加一次全身热疗。
 DE: Mit einer zweiten Runde nach sechs Wochen.
 ZH: 六周后进行第二轮。
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-ZH: 所有价格均为按 GOÄ（德国官方医疗服务收费标准）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ（德国官方医疗服务收费标准） 服务。预防性服务通常不由私人医疗保险报销。
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+ZH: 所有价格均为按 GOÄ（德国官方医疗服务收费标准）的约数，金额以实际范围为准。Herbal Medicine 咨询含增值税，不属于 GOÄ（德国官方医疗服务收费标准） 服务。
 
 DE: Kostenvoranschlag auf Wunsch
 ZH: 按需提供费用估算

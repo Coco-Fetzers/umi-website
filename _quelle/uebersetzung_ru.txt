@@ -216,8 +216,8 @@ RU: Познакомиться со всей командой
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии). Указанная цена является ориентировочной суммой. По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
 
-DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Private Krankenversicherungen erstatten Vorsorgeleistungen in der Regel nicht.
-RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии), даже если Вы платите сами. Поэтому указанная цена является ориентировочной суммой. Спросите нас, и мы заранее откровенно скажем, на что рассчитывать. По желанию Вы получите письменную смету. Частные страховые компании, как правило, не возмещают профилактические услуги.
+DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
+RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии), даже если Вы платите сами. Поэтому указанная цена является ориентировочной суммой. Спросите нас, и мы заранее откровенно скажем, на что рассчитывать. По желанию Вы получите письменную смету. Возместит ли Ваша частная медицинская страховка часть расходов, зависит от тарифа и повода.
 
 DE: Unsere Pakete sind Vorschläge.
 RU: Наши пакеты — это предложения.
@@ -792,8 +792,8 @@ RU: Да, сертификат можно передать. При утере м
 DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt werden?
 RU: Возмещает ли страховка услуги, оплаченные сертификатом?
 
-DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe. Vorsorgeleistungen werden meist nicht erstattet.
-RU: Это зависит от условий страховой компании или Beihilfe. Профилактические услуги, как правило, не возмещаются.
+DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
+RU: Это зависит от условий страховой компании или Beihilfe.
 
 DE: › Termin und Kontakt
 RU: › Запись и контакты
@@ -2606,8 +2606,8 @@ RU: Сертификаты продаются только по номиналь
 DE: Online gekaufte Gutscheine bezahlen Sie über den Zahlungsanbieter Stripe. Nach Zahlungseingang erstellen wir den Gutschein mit Gutscheinnummer und senden ihn als PDF an die angegebene E-Mail-Adresse, in der Regel innerhalb von 24 Stunden, am Wochenende am nächsten Werktag.
 RU: Сертификаты, купленные онлайн, Вы оплачиваете через платёжного провайдера Stripe. После поступления оплаты мы оформляем сертификат с номером и отправляем его в формате PDF на указанный адрес электронной почты, как правило, в течение 24 часов, в выходные — в следующий рабочий день.
 
-DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen. Vorsorgeleistungen werden meist nicht erstattet.
-RU: Возмещение частными медицинскими страховками или Beihilfe (помощь госслужащим) зависит от их условий. Профилактические услуги, как правило, не возмещаются.
+DE: Die Erstattung durch private Krankenversicherungen oder Beihilfe richtet sich nach deren Bedingungen.
+RU: Возмещение частными медицинскими страховками или Beihilfe (помощь госслужащим) зависит от их условий.
 
 DE: Widerrufsbelehrung für online gekaufte Gutscheine
 RU: Информация о праве на отказ для сертификатов, купленных онлайн
@@ -2987,8 +2987,8 @@ RU: Пакет INUSpheresis®, дополненный общей гиперте�
 DE: Mit einer zweiten Runde nach sechs Wochen.
 RU: Со вторым циклом через шесть недель.
 
-DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung. Vorsorgeleistungen werden von privaten Krankenversicherungen in der Regel nicht erstattet.
-RU: Все цены — ориентировочные по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. Консультация Herbal Medicine включая НДС, не является услугой по GOÄ (официальный тариф на медицинские услуги в Германии). Профилактические услуги частные медицинские страховки, как правило, не возмещают.
+DE: Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.
+RU: Все цены — ориентировочные по GOÄ (официальный тариф на медицинские услуги в Германии), сумма зависит от фактического объёма. Консультация Herbal Medicine включая НДС, не является услугой по GOÄ (официальный тариф на медицинские услуги в Германии).
 
 DE: Kostenvoranschlag auf Wunsch
 RU: Смета по желанию
