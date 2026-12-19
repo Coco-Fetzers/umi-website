@@ -85,6 +85,18 @@ if grep -qE '^Disallow: /\s*$' robots.txt; then echo "FEHLER: robots.txt sperrt 
 for f in index.html .htaccess 404.shtml sitemap.xml; do [[ -f $f ]] || { echo "FEHLER: $f fehlt"; fehler=1; }; done
 (( fehler == 0 )) || { echo "Abbruch, nichts hochgeladen."; exit 1; }
 echo "Prüfungen ok: $(find . -name '*.html' | wc -l | tr -d ' ') HTML-Dateien, $(find assets -type f | wc -l | tr -d ' ') Assets."
+# IndexNow (Bing u. a.): Seiten finden, die neu sind oder sich gegenüber dem Live-Stand geändert haben.
+# Der Schlüssel ist öffentlich (liegt als <schlüssel>.txt im Root), also kein Geheimnis.
+INDEXNOW_KEY=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's#\.txt$##' || true)
+INDEXNOW_URLS=()
+if [[ -n $INDEXNOW_KEY && $PRUEF_URL == https://umi-stuttgart.de ]]; then
+  while IFS= read -r u; do
+    p=${u#https://umi-stuttgart.de/}; f="./${p}index.html"
+    [[ -f $f ]] || continue
+    curl -sk --max-time 15 "$u" | cmp -s - "$f" || INDEXNOW_URLS+=("$u")
+  done < <(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's#<loc>##' -e 's#</loc>##')
+  echo "IndexNow: ${#INDEXNOW_URLS[@]} neue oder geänderte Seiten."
+fi
 (( TROCKEN )) && { echo "Trockenlauf: nichts hochgeladen."; exit 0; }
 
 # 4. Upload in neuen Ordner, dann Tausch
@@ -107,5 +119,12 @@ if (( f > 0 )); then
   printf 'rename public_html public_html_verworfen_%s\nrename public_html_alt_%s public_html\n' "$TS" "$TS" | sftp_run >/dev/null
   echo "Zurückgeholt: public_html_alt_$TS ist wieder live, der fehlerhafte Stand liegt in public_html_verworfen_$TS."
   exit 1
+fi
+# IndexNow-Meldung (Fehler hier brechen den Deploy nicht ab)
+if (( ${#INDEXNOW_URLS[@]} > 0 )); then
+  body=$(printf '%s\n' "${INDEXNOW_URLS[@]}" | "$PY" -c 'import json,sys; print(json.dumps({"host":"umi-stuttgart.de","key":sys.argv[1],"keyLocation":"https://umi-stuttgart.de/"+sys.argv[1]+".txt","urlList":[l.strip() for l in sys.stdin if l.strip()][:10000]}))' "$INDEXNOW_KEY")
+  c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -H 'Content-Type: application/json; charset=utf-8' -d "$body" https://api.indexnow.org/indexnow || true)
+  echo "IndexNow gemeldet: ${#INDEXNOW_URLS[@]} Seiten, Antwort $c (200/202 = ok)."
+  printf '  %s\n' "${INDEXNOW_URLS[@]}" | head -40
 fi
 echo "Deploy $SHA fertig."
