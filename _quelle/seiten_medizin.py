@@ -157,7 +157,7 @@ def internistisch():
          ("Labor", " Organscreening von Leber, Niere und Schilddrüse, erweitert je nach Fragestellung."),
          ("Befundgespräch", " Ergebnisse, Empfehlungen und, wenn nötig, ein Therapieplan.")],
         [("Ersetzt das den Hausarzt?", "Nein. Wir arbeiten gern mit Ihrer Hausärztin oder Ihrem Hausarzt zusammen und schicken auf Wunsch einen Befundbericht."),
-         ("Wird die Untersuchung erstattet?", "Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.")],
+         ("Wird die Untersuchung erstattet?", "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.")],
         a("energie-check/", '<span class="tag">Passend dazu</span><h3>Energie-Kompass</h3><p>Bei anhaltender Erschöpfung ohne klaren Befund.</p><span class="more">Zum Energie-Kompass →</span>', "card"), team=("kafle",))
 
 
@@ -625,6 +625,7 @@ def diagnostik():
         ("Kann ich einzelne Laborwerte bestellen?", "Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft."),
         ("Was kostet das Labor?", "Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet."),
         ("Wer rechnet das Labor ab?", "Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus."),
+        ("Erstattet die private Krankenversicherung das Labor?", "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
     'Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.',

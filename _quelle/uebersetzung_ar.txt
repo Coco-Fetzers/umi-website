@@ -5527,3 +5527,29 @@ AR: يتوقف ذلك على قيمكم وأهدافكم. نبدأ بعلاج و
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 AR: التكاليف المتوقعة: جلسة الشرح الطبي والموافقة المستنيرة فقط قبل العلاج الأول {€}، وكل علاج {€}. يشمل كل علاج الفحوصات والمراقبة وتسريبًا وريديًا مرافقًا. وما لا تحتاجونه لا يُحتسب. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+AR: هل يغطي تأميني الصحي الخاص التكاليف؟
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+AR: إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين. وفي العلاج بسبب مرض أيضًا، كثيرًا ما تتحمل شركات التأمين ونظام Beihilfe (الإعانة الحكومية للموظفين) جزءًا من التكاليف. نُصدر فواتيرنا وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، لذا يمكنكم تقديم فاتورتكم مباشرة. يسعدنا تقديم المشورة لكم في هذا الشأن خلال الموعد الأول. ولطلبكم لدى شركة التأمين نُعدّ لكم عند الرغبة تقديرًا للتكاليف.
+
+DE: Private Krankenversicherung:
+AR: التأمين الصحي الخاص:
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+AR: إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين. يسعدنا تقديم المشورة لكم في هذا الشأن خلال الموعد الأول.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+AR: هل يعوِّض التأمين الصحي الخاص الفحوصات المخبرية؟
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+AR: إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين. لمزيد من المعلومات راجعوا صفحة «التكاليف والتعويض».
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+AR: إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين. يسعدنا تقديم المشورة لكم في هذا الشأن خلال الموعد الأول.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+AR: إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين. يسعدنا تقديم المشورة لكم في هذا الشأن خلال الموعد الأول. يسعدنا إطلاعكم على التكاليف مسبقًا، وإن رغبتم في صورة تقدير للتكاليف.

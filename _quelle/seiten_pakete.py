@@ -31,6 +31,9 @@ PROFIL = {
     "Nährstoff-Kompass": "UMI Fokus Mikronährstoffe", "Energie-Kompass": "UMI Fokus Energie", "Stress-Neustart": "UMI Fokus Stress",
     "Darm-Balance": "UMI Fokus Darm", "Umwelt-Kompass": "UMI Fokus Umwelt",
 }
+# Hinweis private Krankenversicherung (CoCo 19.12.2026), unter den Kompass-Paketen (Medizin Sie, Longevity du)
+PKV_SIE = '<div class="hint" style="margin-top:20px"><p style="margin:0"><b>Private Krankenversicherung:</b> Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p></div>'
+PKV_DU = '<div class="note" style="margin-top:20px;max-width:820px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
@@ -198,7 +201,7 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
         i = f'<p class="muted" style="max-width:720px">{intro or TREPPEN[namen[0]]["intro"]}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
+{FUSSNOTE if S in inhalt else ""}{PKV_SIE if namen[0] == "@kompass" else PKV_DU if namen[0] == "@lon_kompass" else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
     if namen and namen[0].startswith("@"):
         inhalt = stufen(namen[0][1:])
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'

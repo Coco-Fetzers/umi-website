@@ -5527,3 +5527,29 @@ RU: Это зависит от Ваших показателей и целей. 
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 RU: Ориентировочная стоимость: разъяснительная консультация только перед первой процедурой {€}, каждая процедура {€}. Каждая процедура включает обследования, контроль и сопроводительную инфузию. То, что Вам не нужно, не оплачивается. По желанию Вы заранее получите письменную смету расходов.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+RU: Покрывает ли моя частная медицинская страховка расходы?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+RU: Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. При лечении заболевания страховщики и система Beihilfe (государственная помощь для служащих) также часто покрывают часть расходов. Мы выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии), поэтому Вы можете напрямую подать свой счёт. Мы охотно проконсультируем Вас по этому вопросу на первой встрече. Для запроса в Вашу страховую компанию мы по желанию подготовим смету расходов.
+
+DE: Private Krankenversicherung:
+RU: Частная медицинская страховка:
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+RU: Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. Мы охотно проконсультируем Вас по этому вопросу на первой встрече.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+RU: Возмещает ли частная медицинская страховка лабораторные анализы?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+RU: Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. Подробнее в разделе «Стоимость и возмещение».
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+RU: Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. Мы охотно проконсультируем Вас по этому вопросу на первой встрече.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+RU: Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы. Мы охотно проконсультируем Вас по этому вопросу на первой встрече. Мы охотно заранее сообщим Вам стоимость, по желанию также в виде сметы.

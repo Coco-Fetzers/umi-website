@@ -5557,3 +5557,29 @@ EN: That depends on your values and goals. We start with one treatment. Whether 
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 EN: Expected costs: informed-consent discussion only before the first treatment {€}, each treatment {€}. Each treatment includes examinations, monitoring and an accompanying infusion. Anything you do not need is not charged. On request you will receive a written cost estimate in advance.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+EN: Will my private health insurance cover the costs?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+EN: If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. For treatment of an illness, too, insurers and state allowance schemes (Beihilfe) often cover part of the costs. We bill according to the GOÄ (official German fee schedule for medical services), so you can submit your invoice directly. We will be happy to advise you on this at your first appointment. For your enquiry to your insurer, we can prepare a cost estimate on request.
+
+DE: Private Krankenversicherung:
+EN: Private health insurance:
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+EN: If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. We will be happy to advise you on this at your first appointment.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+EN: Will private health insurance reimburse the lab tests?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+EN: If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. You can find more under Costs and reimbursement.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+EN: If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. We will be happy to advise you on this at your first appointment.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+EN: If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan. We will be happy to advise you on this at your first appointment. We are also happy to tell you the costs in advance, as a written cost estimate if you wish.

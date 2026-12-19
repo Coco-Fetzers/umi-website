@@ -5527,3 +5527,29 @@ IT: Dipende dai Suoi valori e obiettivi. Iniziamo con un trattamento. Se e quand
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 IT: Costi previsti: colloquio di consenso informato solo prima del primo trattamento {€}, ogni trattamento {€}. Ogni trattamento comprende esami, monitoraggio e un’infusione di accompagnamento. Ciò di cui non ha bisogno non viene fatturato. Su richiesta riceve in anticipo un preventivo scritto.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+IT: La mia assicurazione sanitaria privata copre i costi?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+IT: Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Anche per i trattamenti dovuti a una malattia, assicurazioni ed enti di assistenza (Beihilfe) coprono spesso una parte dei costi. Fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), quindi può presentare direttamente la fattura. Saremo lieti di consigliarLa al primo colloquio. Per la richiesta alla Sua assicurazione Le prepariamo su richiesta un preventivo.
+
+DE: Private Krankenversicherung:
+IT: Assicurazione sanitaria privata:
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+IT: Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Saremo lieti di consigliarLa al primo colloquio.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+IT: L’assicurazione sanitaria privata rimborsa gli esami di laboratorio?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+IT: Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Maggiori informazioni alla pagina Costi e rimborso.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+IT: Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Saremo lieti di consigliarLa al primo colloquio.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+IT: Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza. Saremo lieti di consigliarLa al primo colloquio. Le comunichiamo volentieri i costi in anticipo, anche con un preventivo se lo desidera.

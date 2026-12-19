@@ -5527,3 +5527,29 @@ FR: Cela dépend de vos résultats et de vos objectifs. Nous commençons par un 
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 FR: Coûts prévisionnels : entretien d’information uniquement avant le premier traitement {€}, chaque traitement {€}. Chaque traitement comprend les examens, la surveillance et une perfusion d’accompagnement. Ce dont vous n’avez pas besoin n’est pas facturé. Sur demande, vous recevez un devis écrit à l’avance.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+FR: Mon assurance maladie privée prend-elle en charge les frais ?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+FR: Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups. Pour les traitements liés à une maladie également, les assurances et/ou mutuelles prennent souvent en charge une partie des frais. Nous facturons selon la GOÄ (barème des honoraires médicaux en Allemagne), vous pouvez donc transmettre directement votre facture. Nous vous conseillons volontiers à ce sujet lors du premier entretien. Pour votre demande auprès de votre assurance, nous établissons sur demande un devis.
+
+DE: Private Krankenversicherung:
+FR: Assurance maladie privée :
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+FR: Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups. Nous vous conseillons volontiers à ce sujet lors du premier entretien.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+FR: L’assurance maladie privée rembourse-t-elle les analyses de laboratoire ?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+FR: Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups. Vous trouverez plus d’informations sous Coûts et remboursement.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+FR: Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups. Nous vous conseillons volontiers à ce sujet lors du premier entretien.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+FR: Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups. Nous vous conseillons volontiers à ce sujet lors du premier entretien. Nous vous indiquons volontiers les coûts à l’avance, également sous forme de devis si vous le souhaitez.

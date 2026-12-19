@@ -5527,3 +5527,29 @@ TR: Bu değerlerinize ve hedeflerinize bağlıdır. Bir tedaviyle başlarız. Ek
 
 DE: Voraussichtlich: Aufklärungsgespräch nur vor der ersten Behandlung {€}, jede Behandlung {€}. Jede Behandlung umfasst Untersuchungen, Überwachung und eine begleitende Infusion. Was Sie nicht benötigen, wird nicht berechnet. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag.
 TR: Tahmini maliyetler: yalnızca ilk tedaviden önce bilgilendirme görüşmesi {€}, her tedavi {€}. Her tedaviye muayeneler, izleme ve eşlik eden bir infüzyon dahildir. İhtiyaç duymadığınız şey faturalandırılmaz. İsterseniz önceden yazılı maliyet tahmini alırsınız.
+
+
+# Hinweis private Krankenversicherung (CoCo 19.12.2026)
+DE: Übernimmt meine private Krankenversicherung die Kosten?
+TR: Özel sağlık sigortam masrafları karşılar mı?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
+TR: Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar. Bir hastalık nedeniyle yapılan tedavilerde de sigortalar ve Beihilfe (devlet yardım sistemi) masrafların bir kısmını sıklıkla üstlenir. GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız, böylece faturanızı doğrudan sigortanıza sunabilirsiniz. Bu konuda ilk görüşmede size memnuniyetle danışmanlık yaparız. Sigortanıza başvurunuz için isteğiniz üzerine bir maliyet tahmini hazırlarız.
+
+DE: Private Krankenversicherung:
+TR: Özel sağlık sigortası:
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.
+TR: Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar. Bu konuda ilk görüşmede size memnuniyetle danışmanlık yaparız.
+
+DE: Erstattet die private Krankenversicherung das Labor?
+TR: Özel sağlık sigortası laboratuvar masraflarını karşılar mı?
+
+DE: Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung.
+TR: Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar. Daha fazla bilgiyi Maliyetler ve geri ödeme sayfasında bulabilirsiniz.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+TR: Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar. Bu konuda ilk görüşmede size memnuniyetle danışmanlık yaparız.
+
+DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
+TR: Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar. Bu konuda ilk görüşmede size memnuniyetle danışmanlık yaparız. Maliyetleri size önceden memnuniyetle söyleriz, isterseniz maliyet tahmini olarak da.
