@@ -5553,3 +5553,7 @@ ZH: 如果您有不适症状或存在医疗原因，私人医疗保险会根据�
 
 DE: Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch. Was es kostet, sagen wir dir vorher gern, auf Wunsch auch als Kostenvoranschlag.
 ZH: 如果您有不适症状或存在医疗原因，私人医疗保险会根据您的保险条款，全额或部分报销我们的许多诊断和体检服务。我们乐意在首次就诊时为您提供相关咨询。我们乐意事先告知费用，如您希望，也可提供费用估算。
+
+
+DE: Alle Preise sind Circa-Preise: Wir rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab, der Betrag richtet sich nach dem tatsächlichen Umfang. Auf Wunsch bekommst du vorab einen Kostenvoranschlag. Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.
+ZH: 所有价格均为约价：我们按照 GOÄ（德国官方医疗服务收费标准）计费，金额取决于实际范围。如您希望，可事先获得费用估算。如果您有不适症状或存在医疗原因，私人医疗保险会根据您的保险条款，全额或部分报销我们的许多诊断和体检服务。我们乐意在首次就诊时为您提供相关咨询。
