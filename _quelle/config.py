@@ -17,7 +17,7 @@ NAME_LANG = "UMI Stuttgart – Umweltmedizinisches Institut"
 GOOGLE_BEWERTUNGEN = "https://www.google.com/maps/search/?api=1&query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart"
 STRASSE = "Schulze-Delitzsch-Str. 38"
 PLZ = "70565"
-ORT_LANG = "Stuttgart-Vaihingen"
+ORT_LANG = "Stuttgart"  # Adresse ohne Stadtteil (CoCo 19.12.2026), „Vaihingen“ nur im Fließtext
 TEL = "0711 40 79 50 02"
 TEL_LINK = "+4971140795002"
 TEL_INTL = "+49 711 40795002"

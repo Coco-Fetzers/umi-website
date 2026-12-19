@@ -5571,3 +5571,14 @@ AR: يتوقف ذلك على وثيقة تأمينكم وسبب العلاج. ي
 
 DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
 AR: يتوقف ذلك على وثيقة تأمينكم وسبب العلاج. وفي العلاج بسبب مرض أيضًا، كثيرًا ما تتحمل شركات التأمين ونظام Beihilfe (الإعانة الحكومية للموظفين) جزءًا من التكاليف. نُصدر فواتيرنا وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، لذا يمكنكم تقديم فاتورتكم مباشرة. يسعدنا تقديم المشورة لكم في هذا الشأن خلال الموعد الأول. ولطلبكم لدى شركة التأمين نُعدّ لكم عند الرغبة تقديرًا للتكاليف.
+
+
+# GEO-Sätze (CoCo 19.12.2026)
+DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
+AR: UMI Longevity هي عيادة طول العمر بإشراف طبي في شتوتغارت-فايهينغن، في المنطقة التجارية فايهينغن/مورينغن. هنا تعرفون أين تقفون: من خلال ملف مخبري وقياس للجهاز العصبي وتصوير بالموجات فوق الصوتية وخطة شخصية. ويُضاف إلى ذلك التسريب الوريدي وNAD+ ودورات التجديد، كلٌّ منها مع استشارة طبية ويُحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
+
+DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+AR: تسريب فيتامين C أو تسريب مايرز أو NAD+ في شتوتغارت-فايهينغن: تقدم UMI Longevity سبعة عشر تسريبًا بمكونات واضحة. قبل كل حقنة تتحدثون باختصار مع طبيبتنا، وهذا مشمول في السعر. دون استمارة مسبقة.
+
+DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+AR: متعبون دائمًا رغم أن نتائج تحاليل الدم طبيعية؟ في عيادتنا الخاصة في شتوتغارت-فايهينغن نفحص ذلك طبيًا. نأخذ هذه الشكاوى بين النتائج على محمل الجد ونبحث بشكل موجّه عن الأسباب، مثلًا في طاقة الخلايا والمغذيات الدقيقة والهرمونات وتنظيم التوتر.

@@ -20,6 +20,7 @@ def longevity():
     return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
     'Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.',
     book('Longevity-Gespräch buchen', url=dtermin('checkups')) + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
+<section class="tight"><div class="wrap"><div class="note" style="max-width:860px"><p style="margin:0">UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.</p></div></div></section>
 <section class="bg-soft"><div class="wrap"><div style="max-width:760px">
 <div><h2>So arbeiten wir</h2>{schritte([
     ('Longevity-Gespräch', ' mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.'),
@@ -151,7 +152,7 @@ def infusionen():
         ("Was kostet eine Kur?", "Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht."),
     ])
     body = f"""{hero('Auftanken · UMI Longevity', 'Infusionsmenü in Stuttgart',
-    '17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.',
+    'Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.',
     book('Infusion buchen', url=url) + a('#menue', 'Zum Menü', 'btn ghost'), 'lon',
     f'<p class="price-line"><b>Infusionen ab ca. {price("infusion_ab", "")}<sup><a href="#sterne" style="text-decoration:none">*</a></sup></b> · inklusive ärztlichem Gespräch · nach GOÄ</p>')}
 <section class="bg-white" id="menue"><div class="wrap"><div class="split wide">

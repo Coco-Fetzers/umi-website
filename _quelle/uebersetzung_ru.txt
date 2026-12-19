@@ -5571,3 +5571,14 @@ RU: Это зависит от Вашего тарифа и повода. Мы �
 
 DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
 RU: Это зависит от Вашего тарифа и повода. При лечении заболевания страховщики и система Beihilfe (государственная помощь для служащих) также часто покрывают часть расходов. Мы выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии), поэтому Вы можете напрямую подать свой счёт. Мы охотно проконсультируем Вас по этому вопросу на первой встрече. Для запроса в Вашу страховую компанию мы по желанию подготовим смету расходов.
+
+
+# GEO-Sätze (CoCo 19.12.2026)
+DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
+RU: UMI Longevity — практика долголетия под руководством врача в Штутгарте-Файингене, в промышленной зоне Файинген/Мёринген. Здесь Вы узнаете, где находитесь: с лабораторным профилем, измерением нервной системы, УЗИ и личным планом. Кроме того, есть инфузии, NAD+ и курсы восстановления, каждый с беседой с врачом и с расчётом по GOÄ (официальный тариф на медицинские услуги в Германии).
+
+DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+RU: Инфузия витамина C, инфузия Майерса или NAD+ в Штутгарте-Файингене: в UMI Longevity 17 инфузий с чётко указанным составом. Перед каждой инфузией Вы коротко беседуете с нашим врачом, это включено в цену. Без анкеты заранее.
+
+DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+RU: Постоянная усталость, хотя анализы крови в норме? В нашей частной практике в Штутгарте-Файингене мы проводим врачебное обследование. Мы серьёзно относимся к таким жалобам между результатами и целенаправленно ищем причины, например в клеточной энергии, микронутриентах, гормонах и регуляции стресса.

@@ -5571,3 +5571,14 @@ ZH: 这取决于您的保险条款和就诊原因。我们乐意事先告知费�
 
 DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
 ZH: 这取决于您的保险条款和就诊原因。因疾病接受治疗时，保险公司和 Beihilfe（德国公务员医疗补助）通常也会承担部分费用。我们按照 GOÄ（德国官方医疗服务收费标准）开具账单，您可以直接提交发票。我们乐意在首次就诊时为您提供相关咨询。如需向保险公司申请，我们可应您的要求出具费用估算。
+
+
+# GEO-Sätze (CoCo 19.12.2026)
+DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
+ZH: UMI Longevity 是位于斯图加特-法伊欣根（法伊欣根/默林根商业区）、由医生主导的长寿诊所。在这里，您可以了解自己的状况：通过化验档案、神经系统测量、超声检查和个人计划。此外还有输液、NAD+ 和恢复疗程，每项均含医生问诊，并按 GOÄ（德国官方医疗服务收费标准）计费。
+
+DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+ZH: 斯图加特-法伊欣根的维生素 C 输液、Myers 输液或 NAD+：UMI Longevity 提供 17 种成分明确的输液。每次输液前，您都会与我们的医生简短交谈，费用已含在价格中。无需事先填表。
+
+DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+ZH: 明明血液检查结果正常，却总是疲惫？在我们位于斯图加特-法伊欣根的私人诊所，我们会从医学角度进行检查。我们认真对待这些检查结果之间的不适，并有针对性地寻找原因，例如细胞能量、微量营养素、激素和压力调节。

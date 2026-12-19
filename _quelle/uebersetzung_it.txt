@@ -5571,3 +5571,14 @@ IT: Dipende dalla Sua polizza e dal motivo. Le comunichiamo volentieri i costi i
 
 DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
 IT: Dipende dalla Sua polizza e dal motivo. Anche per i trattamenti dovuti a una malattia, assicurazioni ed enti di assistenza (Beihilfe) coprono spesso una parte dei costi. Fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), quindi può presentare direttamente la fattura. Saremo lieti di consigliarLa al primo colloquio. Per la richiesta alla Sua assicurazione Le prepariamo su richiesta un preventivo.
+
+
+# GEO-Sätze (CoCo 19.12.2026)
+DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
+IT: UMI Longevity è lo studio di longevità a direzione medica a Stoccarda-Vaihingen, nella zona industriale Vaihingen/Möhringen. Qui scopre a che punto è: con un profilo di laboratorio, una misurazione del sistema nervoso, un’ecografia e un piano personale. Si aggiungono infusioni, NAD+ e cure rigenerative, ciascuna con un colloquio medico e fatturata secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche).
+
+DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+IT: Infusione di vitamina C, infusione di Myers o NAD+ a Stoccarda-Vaihingen: UMI Longevity offre 17 infusioni con componenti chiaramente indicati. Prima di ogni infusione parla brevemente con la nostra dottoressa, è compreso nel prezzo. Senza modulo preliminare.
+
+DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+IT: Sempre stanco anche se gli esami del sangue sono normali? Nel nostro studio privato a Stoccarda-Vaihingen lo chiariamo dal punto di vista medico. Prendiamo sul serio questi disturbi tra un referto e l’altro e cerchiamo in modo mirato le cause, ad esempio nell’energia cellulare, nei micronutrienti, negli ormoni e nella regolazione dello stress.

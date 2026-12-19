@@ -5571,3 +5571,14 @@ TR: Bu, poliçenize ve gerekçeye bağlıdır. Maliyetleri size önceden memnuni
 
 DE: Das hängt von Ihrem Tarif und vom Anlass ab. Auch bei Behandlungen wegen einer Erkrankung übernehmen Versicherer und Beihilfe häufig einen Teil. Wir rechnen nach der GOÄ ab, Ihre Rechnung können Sie also direkt einreichen. Gern beraten wir Sie dazu im ersten Gespräch. Für die Anfrage bei Ihrer Versicherung erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
 TR: Bu, poliçenize ve gerekçeye bağlıdır. Bir hastalık nedeniyle yapılan tedavilerde de sigortalar ve Beihilfe (devlet yardım sistemi) masrafların bir kısmını sıklıkla üstlenir. GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız, böylece faturanızı doğrudan sigortanıza sunabilirsiniz. Bu konuda ilk görüşmede size memnuniyetle danışmanlık yaparız. Sigortanıza başvurunuz için isteğiniz üzerine bir maliyet tahmini hazırlarız.
+
+
+# GEO-Sätze (CoCo 19.12.2026)
+DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
+TR: UMI Longevity, Stuttgart-Vaihingen’de, Vaihingen/Möhringen sanayi bölgesinde hekim yönetimindeki longevity muayenehanesidir. Burada nerede durduğunuzu öğrenirsiniz: laboratuvar profili, sinir sistemi ölçümü, ultrason ve kişisel bir plan ile. Buna infüzyonlar, NAD+ ve rejenerasyon kürleri eklenir; her biri hekim görüşmesiyle birlikte ve GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır.
+
+DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
+TR: Stuttgart-Vaihingen’de C vitamini infüzyonu, Myers infüzyonu veya NAD+: UMI Longevity’de içeriği açıkça belirtilmiş 17 infüzyon bulunur. Her infüzyondan önce hekimimizle kısaca görüşürsünüz, bu fiyata dahildir. Önceden form yok.
+
+DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
+TR: Kan değerleriniz normal olduğu hâlde sürekli yorgun musunuz? Stuttgart-Vaihingen’deki özel muayenehanemizde bunu tıbbi olarak araştırıyoruz. Bulgular arasındaki bu şikâyetleri ciddiye alıyor ve nedenleri hedefli olarak arıyoruz; örneğin hücre enerjisi, mikro besinler, hormonlar ve stres düzenlemesinde.
