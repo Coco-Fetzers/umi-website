@@ -643,6 +643,15 @@ details.profil-auf ul.punkte li::before{content:none}
 [dir=rtl] ul,[dir=rtl] ol{padding-left:0;padding-right:1.2em}
 [dir=rtl] .nav{margin-left:0;margin-right:auto}
 [dir=rtl] .price-table th,[dir=rtl] .price-table td{text-align:right}
+/* Ausklappmenüs rechts nach links (CoCo 19.12.2026) */
+[dir=rtl] .dd-btn::after{margin:0 8px 3px 0}
+[dir=rtl] .dd-h{margin:0 10px 8px 0}
+@media (max-width:1060px){
+  [dir=rtl] .dd-btn{text-align:right}
+  [dir=rtl] .dd-btn::after{float:left;margin:8px 0 0 0}
+  [dir=rtl] .dd.open .dd-menu{padding:0 12px 8px 0}
+  [dir=rtl] .dd-h{margin:8px 12px 4px 0}
+}
 [dir=rtl] .steps li{padding:20px 76px 20px 24px}
 [dir=rtl] .steps li::before{left:auto;right:22px}
 [dir=rtl] .checklist li{padding-left:0;padding-right:30px}

@@ -634,7 +634,7 @@ def _dokument(page, body, lds, lang, ziel):
     banner = einwilligung_banner()
     if m:
         banner = sprachen.uebersetze(banner, lang, ziel, ziel, rel) if banner else ""
-        kopf, fuss = m.kopf(page, rel, PREVIEW, mark, tel, book), m.fuss(rel, mark, tel, book, einwilligung_fusslink)
+        kopf, fuss = m.kopf(page, rel, PREVIEW, mark, tel, book), m.fuss(rel, mark, tel, book, einwilligung_fusslink, page)
         skip, richtung = m.SKIP, f' dir="{m.RICHTUNG}"' if getattr(m, "RICHTUNG", "ltr") != "ltr" else ""
         locale = m.LOCALE
     else:

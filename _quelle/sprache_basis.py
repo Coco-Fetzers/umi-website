@@ -7,6 +7,8 @@ Die Inhalte selbst stehen in _quelle/uebersetzung_xx.txt.
 
 Adressen sind in allen Sprachen gleich aufgebaut: /xx/ + Kürzel aus PFADE.
 """
+import re
+
 import config as C
 import sprachen
 
@@ -52,6 +54,49 @@ PFADE = {
 }
 
 
+# Menü- und Fußzeilen-Texte, die nur im Kopf/Fuß vorkommen (nicht in uebersetzung_xx.txt), ab 19.12.2026
+MENUE = {
+    "en": {"Preise": "Prices", "Team": "Team", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "All laboratory tests",
+           "Umweltdiagnostik": "Environmental diagnostics", "Wärme, Sauerstoff, Licht": "Heat, oxygen, light",
+           "Akupunktur und Neuraltherapie": "Acupuncture and neural therapy"},
+    "fr": {"Preise": "Prix", "Team": "Équipe", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "Toutes les analyses de laboratoire",
+           "Umweltdiagnostik": "Diagnostic environnemental", "Wärme, Sauerstoff, Licht": "Chaleur, oxygène, lumière",
+           "Akupunktur und Neuraltherapie": "Acupuncture et thérapie neurale"},
+    "it": {"Preise": "Prezzi", "Team": "Team", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "Tutte le analisi di laboratorio",
+           "Umweltdiagnostik": "Diagnostica ambientale", "Wärme, Sauerstoff, Licht": "Calore, ossigeno, luce",
+           "Akupunktur und Neuraltherapie": "Agopuntura e terapia neurale"},
+    "tr": {"Preise": "Fiyatlar", "Team": "Ekip", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "Tüm laboratuvar testleri",
+           "Umweltdiagnostik": "Çevresel tanı", "Wärme, Sauerstoff, Licht": "Isı, oksijen, ışık",
+           "Akupunktur und Neuraltherapie": "Akupunktur ve nöralterapi"},
+    "ru": {"Preise": "Цены", "Team": "Команда", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "Все лабораторные анализы",
+           "Umweltdiagnostik": "Экологическая диагностика", "Wärme, Sauerstoff, Licht": "Тепло, кислород, свет",
+           "Akupunktur und Neuraltherapie": "Акупунктура и нейротерапия"},
+    "ar": {"Preise": "الأسعار", "Team": "الفريق", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "جميع الفحوصات المخبرية",
+           "Umweltdiagnostik": "التشخيص البيئي", "Wärme, Sauerstoff, Licht": "الحرارة والأكسجين والضوء",
+           "Akupunktur und Neuraltherapie": "الوخز بالإبر والعلاج العصبي"},
+    "zh": {"Preise": "价格", "Team": "团队", "UMI Kompass": "UMI Compass", "Alle Laboruntersuchungen": "全部实验室检查",
+           "Umweltdiagnostik": "环境诊断", "Wärme, Sauerstoff, Licht": "热疗、氧疗、光疗",
+           "Akupunktur und Neuraltherapie": "针灸和神经疗法"},
+}
+
+
+# Beschriftungen, die im Seitentext klein/gebeugt übersetzt sind, im Menü aber als eigenständige Überschrift stehen,
+# und kürzere Menüwörter, damit Kopfzeile und Knopf „Termin buchen“ nebeneinander passen
+KOPF = {
+    "en": {"Behandlungspakete": "Packages", "Apherese": "Apheresis", "Ganzkörperhyperthermie": "Whole-body hyperthermia", "Infusionen": "Infusions"},
+    "fr": {"Behandlungspakete": "Forfaits", "Apherese": "Aphérèse", "Ganzkörperhyperthermie": "Hyperthermie corps entier", "Infusionen": "Perfusions",
+           "NAD+-Infusion": "Perfusion de NAD+"},
+    "it": {"Behandlungspakete": "Pacchetti", "Apherese": "Aferesi", "Ganzkörperhyperthermie": "Ipertermia total body", "Infusionen": "Infusioni",
+           "NAD+-Infusion": "Infusione di NAD+"},
+    "tr": {"Apherese": "Aferez", "Ganzkörperhyperthermie": "Tüm vücut hipertermisi", "Infusionen": "İnfüzyonlar",
+           "UMI Longevity": "UMI Longevity", "Longevity Kompass": "Longevity Compass"},
+    "ru": {"Termin buchen": "Записаться", "Behandlungspakete": "Пакеты", "Gutscheine": "Сертификаты", "Apherese": "Аферез", "Ganzkörperhyperthermie": "Общая гипертермия", "Infusionen": "Инфузии",
+           "NAD+-Infusion": "Инфузия NAD+"},
+    "ar": {},
+    "zh": {},
+}
+
+
 def pfad(lang, de):
     rest = PFADE[de]
     return lang + ("/" + rest if rest else "")
@@ -88,55 +133,61 @@ def einrichten(g, *, lang, name, kurz, locale, ui, titel, geld, richtung="ltr", 
     )
     if ui["home"] not in GLEICH and ui["home"] not in T:
         GLEICH.add(ui["home"])
+    # Kopf und Fuß kommen aus dem deutschen Rahmen (rahmen.header/footer): fehlende Beschriftungen ergänzen
+    for de_, ue_ in list(MENUE[lang].items()) + [
+            ("UMI Stuttgart, zur Startseite", ui["brand_aria"]), ("Medizin", ui["medicine"]), ("Hauptmenü", ui["menu_aria"]),
+            ("Übersicht", ui["overview"]), ("Praxis", ui["practice"]), ("Check-ups", ui["nav_checkups"])]:
+        T.setdefault(de_, ue_)
+    for x in ["UMI", "Stuttgart", "Instagram", "Facebook", f"{C.PLZ} {C.ORT_LANG}", f"© {C.JAHR} UMI Stuttgart GmbH"]:
+        if x not in T:
+            GLEICH.add(x)
 
     def HINWEIS(rel):
         mail = f'<a href="mailto:{C.MAIL}">{C.MAIL}</a>'
         return f'<div class="sprach-hinweis"><div class="wrap">{hinweis.format(mail=mail)}</div></div>\n'
 
-    nav = [("inuspherese", ui["nav_inus"]), ("help-apheresis", ui["nav_help"]), ("longevity", ui["nav_longevity"]),
-           ("internal-medicine", ui["nav_checkups"]), ("vouchers", ui["nav_vouchers"])]
+    def deutsch_uebersetzt(page, erzeuge, ziel):
+        """Deutschen Kopf/Fuß (rahmen.header/footer) aus Sicht der deutschen Seite erzeugen und dann wie den
+        Seiteninhalt übersetzen: Menü, Ausklappmenüs und Fußspalten sind so in allen Sprachen gleich wie im
+        Deutschen (CoCo 19.12.2026, vorher eigenes, verkürztes Menü ohne Therapien/Diagnostik/Pakete)."""
+        import rahmen
+        de = "" if page.path == "404" else page.path
+        rahmen._current["path"] = de
+        try:
+            html = erzeuge()
+        finally:
+            rahmen._current["path"] = ziel
+        html = re.sub(r'<div class="preview-bar">.*?</div>', lambda m_: f'<div class="preview-bar">{ui["preview"]}</div>', html,
+                      count=1, flags=re.S)
+        html = html.replace(f'>{C.TEL}</a>', f'>{C.TEL_INTL}</a>')
+        html = html.replace('<em class="l">Longevity</em>', '<em class="l" lang="en">Longevity</em>')
+        html = html.replace(f'>{C.NAME_LANG}<br>', f'>{ui["institut"]}<br>', 1)
+        html = html.replace(f'{C.PLZ} {C.ORT_LANG}</p>', f'{C.PLZ} {C.ORT_LANG}, {ui["land"]}</p>', 1)
+        html = re.sub(r'(<p class="small" style="margin-top:28px">)[^<]*(</p>)',
+                      lambda m_: f'{m_.group(1)}{ui["hours_label"]}: {ui["hours"]}{m_.group(2)}', html, count=1)
+        html = html.replace("Cookie-Einstellungen", ui["cookie"])
+        for de_, ue_ in list(KOPF[lang].items()) + [("Gutscheinbedingungen", ui["voucher_terms"])]:
+            html = html.replace(f">{de_}<", f">{ue_}<")
+            GLEICH.add(ue_)
+        # nur die Platzhalter vor der Übersetzung schützen: fertige Fremdtexte gelten als „gleich“
+        for x in (ui["preview"], ui["institut"], f"{C.PLZ} {C.ORT_LANG}, {ui['land']}", f'{ui["hours_label"]}: {ui["hours"]}', ui["cookie"], ui["land"]):
+            if x not in T:
+                GLEICH.add(sprachen.schluessel(x)[0])
+        return sprachen.uebersetze(html, lang, de, ziel, rahmen.rel)
 
     def kopf(page, rel, preview, mark, tel, book):
-        hier = g["SEITEN"][page.path][0] + "/"
-        items = []
-        for t, label in nav:
-            ziel = f"{lang}/{t}/"
-            cur = ' aria-current="page"' if ziel == hier else ""
-            cls = ' class="hl"' if t == "vouchers" else ""
-            items.append(f'<a href="{rel(ziel)}"{cur}{cls}>{label}</a>')
-        bar = f'<div class="preview-bar">{ui["preview"]}</div>' if preview else ""
-        return f"""{bar}<header class="site-header"><div class="wrap">
-<a class="brand" href="{rel(lang + '/')}" aria-label="{ui['brand_aria']}">{mark('dach')}<div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">{ui['medicine']}</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
-<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">{ui['menu']}</button>
-<nav class="nav" id="hauptmenue" aria-label="{ui['menu_aria']}">{''.join(items)}<a href="{rel(lang + '/your-visit/')}" class="mob-only">{ui['your_visit']}</a><a href="{rel(lang + '/contact/')}" class="mob-only">{ui['contact']}</a></nav>
-<div class="head-actions">{tel('tel', C.TEL_INTL)}{book(ui['book'], 'btn small')}</div>
-</div></header>"""
+        import rahmen
+        ziel = rahmen._current["path"]
+        return deutsch_uebersetzt(page, lambda: rahmen.header(page), ziel)
 
-    def fuss(rel, mark, tel, book, cookie_link):
-        def a(t, x):
-            return f'<a href="{rel(t)}">{x}</a>'
-        cookie = cookie_link().replace("Cookie-Einstellungen", ui["cookie"])
-        L = lang + "/"
-        return f"""<footer class="site-footer"><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="{rel(L)}" style="color:var(--shell)">{mark('light')}<div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">{ui['medicine']}</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
-<p class="small" style="margin-top:16px">{ui['institut']}<br>{C.STRASSE}<br>{C.PLZ} {C.ORT_LANG}, {ui['land']}</p>
-<p class="small">{ui['phone']} {tel(text=C.TEL_INTL)}<br>{ui['email']} <a href="mailto:{C.MAIL}">{C.MAIL}</a></p></div>
-<div><h4>UMI {ui['medicine_lang']}</h4><ul>
-<li>{a(L + 'inuspherese/', ui['nav_inus'])}</li><li>{a(L + 'help-apheresis/', ui['nav_help'])}</li>
-<li>{a(L + 'internal-medicine/', ui['internal'])}</li></ul></div>
-<div><h4>UMI Longevity</h4><ul>
-<li>{a(L + 'longevity/', ui['overview'])}</li><li>{a(L + 'longevity/check/', ui.get('kompass', 'Longevity Kompass'))}</li></ul></div>
-<div><h4>{ui['practice']}</h4><ul>
-<li>{a(L + 'contact/', ui['contact'])}</li><li>{a(L + 'your-visit/', ui['your_visit'])}</li>
-<li>{a(L + 'vouchers/', ui['nav_vouchers'])}</li>
-<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">{ui['reviews']}</a></li>
-<li>{a('', 'Deutsche Website')}</li></ul></div>
-</div>
-<p class="small" style="margin-top:28px">{ui['hours_label']}: {ui['hours']}</p>
-<div class="legal"><span>© {C.JAHR} UMI Stuttgart GmbH</span>
-<span>{a(L + 'legal-notice/', ui['legal'])} · {a(L + 'privacy/', ui['privacy'])}{cookie} · {a(L + 'voucher-terms/', ui['voucher_terms'])} · <a href="{rel(L + 'withdrawal/')}" class="widerruf-link">{ui['cancel']}</a> · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
-</div></footer>
-<div class="mobile-bar">{tel('btn ghost', ui['call'])}{book(ui['book'])}</div>"""
+    def fuss(rel, mark, tel, book, cookie_link, page=None):
+        import rahmen
+        ziel = rahmen._current["path"]
+        html = deutsch_uebersetzt(page, rahmen.footer, ziel)
+        # Link zurück zur deutschen Website am Ende der Spalte „Praxis“
+        k = html.find("</ul>\n<h4")
+        if k >= 0:
+            html = html[:k] + f'<li><a href="{rel("")}" lang="de">Deutsche Website</a></li>' + html[k:]
+        return html
 
     g.update(HINWEIS=HINWEIS, kopf=kopf, fuss=fuss)
