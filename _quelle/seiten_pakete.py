@@ -201,7 +201,7 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
         i = f'<p class="muted" style="max-width:720px">{intro or TREPPEN[namen[0]]["intro"]}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}{PKV_SIE if namen[0] == "@kompass" else PKV_DU if namen[0] == "@lon_kompass" else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
+{FUSSNOTE if S in inhalt else ""}{PKV_SIE if namen[0] == "@kompass" else PKV_DU if namen[0] == "@lon_kompass" and hier != "longevity" else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
     if namen and namen[0].startswith("@"):
         inhalt = stufen(namen[0][1:])
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
