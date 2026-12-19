@@ -37,7 +37,7 @@ Das Skript holt den aktuellen Stand des Haupt-Branches `claude/project-thread-mn
 3. **Hochladen:** per SFTP (verschlüsselt, mit Schlüssel statt Passwort) in einen neuen Ordner.
 4. **Tauschen:** Der neue Ordner wird in einem Schritt zur Live-Website. Besucher sehen nie eine halb hochgeladene Seite. Der vorherige Stand bleibt als `public_html_alt_<Datum-Zeit>` liegen.
 5. **Abrufen:** Jede Seite wird einmal abgerufen. Bei Fehlern meldet das Skript, wie man zurückspringt.
-6. **IndexNow:** Seiten aus der Sitemap, die neu sind oder sich gegenüber dem bisherigen Live-Stand geändert haben, werden an IndexNow gemeldet (Bing, Yandex u. a.; Google nutzt IndexNow nicht). Der Schlüssel liegt als `<32 Zeichen>.txt` im Root und ist absichtlich öffentlich. Ein Fehler bei der Meldung bricht den Deploy nicht ab.
+6. **IndexNow:** Seiten aus der Sitemap, die neu sind oder sich gegenüber dem bisherigen Live-Stand geändert haben, werden an IndexNow gemeldet (Bing, Yandex u. a.; Google nutzt IndexNow nicht). Verglichen wird über die mit hochgeladene Prüfsummenliste `indexnow-stand.txt` (ein Abruf). Der Schlüssel liegt als `<32 Zeichen>.txt` im Root und ist absichtlich öffentlich. Ein Fehler bei der Meldung bricht den Deploy nicht ab.
 
 Ein Deploy dauert etwa 4 bis 5 Minuten, fast nur für den Upload.
 

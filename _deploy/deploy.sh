@@ -87,19 +87,23 @@ for f in index.html .htaccess 404.shtml sitemap.xml; do [[ -f $f ]] || { echo "F
 echo "Prüfungen ok: $(find . -name '*.html' | wc -l | tr -d ' ') HTML-Dateien, $(find assets -type f | wc -l | tr -d ' ') Assets."
 # IndexNow (Bing u. a.): Seiten finden, die neu sind oder sich gegenüber dem Live-Stand geändert haben.
 # Der Schlüssel ist öffentlich (liegt als <schlüssel>.txt im Root), also kein Geheimnis.
+# Vergleich über eine Prüfsummenliste (indexnow-stand.txt), die mit hochgeladen wird: nur ein Abruf statt einer je Seite.
 INDEXNOW_KEY=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's#\.txt$##' || true)
 INDEXNOW_URLS=()
+"$PY" - > indexnow-stand.txt <<'PYEOF'
+import hashlib, re, os
+for u in re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read()):
+    f = "./" + u.split("://", 1)[1].split("/", 1)[1] + "index.html"
+    if os.path.isfile(f):
+        print(hashlib.md5(open(f, "rb").read()).hexdigest(), u)
+PYEOF
 if [[ -n $INDEXNOW_KEY && $PRUEF_URL == https://umi-stuttgart.de ]]; then
-  while IFS= read -r u; do
-    p=${u#https://umi-stuttgart.de/}; f="./${p}index.html"
-    [[ -f $f ]] || continue
-    curl -sk --max-time 15 -o "$W.live" "$u" || true
-    if ! cmp -s "$W.live" "$f"; then
-      INDEXNOW_URLS+=("$u")
-      (( ${#INDEXNOW_URLS[@]} == 1 )) && { echo "IndexNow-Vergleich, erste Abweichung $u:"; diff <(head -c 3000 "$W.live" | tr '>' '\n') <(head -c 3000 "$f" | tr '>' '\n') | head -8 || true; }
-    fi
-  done < <(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's#<loc>##' -e 's#</loc>##')
-  echo "IndexNow: ${#INDEXNOW_URLS[@]} neue oder geänderte Seiten."
+  if curl -sfk --max-time 20 -o "$W.live" "$PRUEF_URL/indexnow-stand.txt"; then
+    while IFS= read -r u; do INDEXNOW_URLS+=("$u"); done < <(grep -vxFf "$W.live" indexnow-stand.txt | cut -d' ' -f2 || true)
+    echo "IndexNow: ${#INDEXNOW_URLS[@]} neue oder geänderte Seiten."
+  else
+    echo "IndexNow: noch keine Prüfsummenliste live, diesmal keine Meldung."
+  fi
 fi
 (( TROCKEN )) && { echo "Trockenlauf: nichts hochgeladen."; exit 0; }
 
