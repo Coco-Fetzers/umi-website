@@ -34,6 +34,7 @@ PROFIL = {
 # Hinweis private Krankenversicherung (CoCo 19.12.2026), unter den Kompass-Paketen (Medizin Sie, Longevity du)
 PKV_SIE = '<div class="hint" style="margin-top:20px"><p style="margin:0"><b>Private Krankenversicherung:</b> Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p></div>'
 PKV_DU = '<div class="note" style="margin-top:20px;max-width:860px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
+GOAE_PKV = GOAE.replace('Kostenvoranschlag.</p>', 'Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p>')  # CoCo 19.12.2026
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
@@ -201,20 +202,20 @@ def abschnitt(namen, titel="Passende Pakete", intro="", hier=""):
         i = f'<p class="muted" style="max-width:720px">{intro or TREPPEN[namen[0]]["intro"]}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}{PKV_SIE if namen[0] == "@kompass" else PKV_DU if namen[0] == "@lon_kompass" and hier != "longevity" else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + GOAE}</div></section>"""
+{FUSSNOTE if S in inhalt else ""}{PKV_SIE if namen[0] == "@kompass" else PKV_DU if namen[0] == "@lon_kompass" and hier != "longevity" else ""}{"" if namen[0] == "@lon_kompass" else INDIVIDUELL + (GOAE if namen[0] == "@kompass" or hier.startswith("longevity") else GOAE_PKV)}</div></section>"""
     if namen and namen[0].startswith("@"):
         inhalt = stufen(namen[0][1:])
         i = f'<p class="muted" style="max-width:720px">{intro or "Die Pakete bauen aufeinander auf. Der Preis gilt jeweils für das ganze Paket."}</p>'
         return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div style="margin-top:24px">{inhalt}</div>
-{FUSSNOTE if S in inhalt else ""}{INDIVIDUELL}{GOAE}</div></section>"""
+{FUSSNOTE if S in inhalt else ""}{INDIVIDUELL}{GOAE if hier.startswith("longevity") else GOAE_PKV}</div></section>"""
     alle = _alle()
     karten = "".join(_karte(*(alle[n][:4] + ((None, None) if (alle[n][4] or "").split("#")[0].strip("/") == hier else alle[n][4:6]) + (alle[n][6],))) for n in namen)
     g = "g3" if len(namen) >= 3 else "g2"
     i = f'<p class="muted" style="max-width:720px">{intro}</p>' if intro else ""
     return f"""<section class="bg-white" id="pakete"><div class="wrap"><span class="eyebrow">Pakete</span><h2>{titel}</h2>{i}
 <div class="grid {g}" style="margin-top:24px">{karten}</div>
-{FUSSNOTE if S in karten else ""}{INDIVIDUELL}{GOAE}</div></section>"""
+{FUSSNOTE if S in karten else ""}{INDIVIDUELL}{GOAE if hier.startswith("longevity") else GOAE_PKV}</div></section>"""
 
 
 # Seite -> (Paketnamen, Überschrift). Wird in rahmen.render vor den Fragen eingefügt.
