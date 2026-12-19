@@ -1893,8 +1893,8 @@ TR: Stuttgart’ta H.E.L.P. aferezi
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 TR: Endikasyon dışı kullanım, yalnızca hekim değerlendirmesinden sonra
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-TR: H.E.L.P. aferezi, 30 yılı aşkın süredir yerleşik bir aferez yöntemidir. Kan plazmanız vücut dışında işlenir: Küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağları ve pıhtılaşma proteinleri çöktürülür ve süzülür. Ardından plazmanızı geri alırsınız.
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+TR: H.E.L.P. aferezi (HELP aferezi olarak da yazılır), 30 yılı aşkın süredir yerleşik bir aferez yöntemidir. Kan plazmanız vücut dışında işlenir: Küçük kan pıhtılarının (mikropıhtılar) oluşumunda rol oynayabilen kan yağları ve pıhtılaşma proteinleri çöktürülür ve süzülür. Ardından plazmanızı geri alırsınız.
 
 DE: Nur nach ärztlicher Prüfung
 TR: Yalnızca hekim değerlendirmesinden sonra

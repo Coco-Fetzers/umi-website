@@ -13,7 +13,7 @@ TITEL = {
     "inuspherese-zentrum-stuttgart": ("INUSpheresis® Center Stuttgart, Germany: Apheresis and Blood Plasma Filtration · UMI",
          "INUSpheresis® (double filtration plasmapheresis) in Stuttgart, Germany: your blood plasma is filtered outside the body and returned. The only INUSpheresis® provider in the Stuttgart region. Process, team and prices."),
     "medizin/help-apherese": ("H.E.L.P. Apheresis in Stuttgart, Germany · UMI Medicine",
-         "H.E.L.P. apheresis (heparin-induced extracorporeal LDL precipitation, also called heparin-assisted apheresis) at UMI Stuttgart, Germany: off-label use only after medical assessment. How it works, process and expected costs."),
+         "H.E.L.P. apheresis (HELP apheresis; heparin-induced extracorporeal LDL precipitation, also called heparin-assisted apheresis) at UMI Stuttgart, Germany: off-label use only after medical assessment. How it works, process and expected costs."),
     "longevity": ("Longevity in Stuttgart with Medical Supervision · UMI Longevity",
          "UMI Longevity in Stuttgart: measure, understand, act. Medical check-ups, lab profiles, infusions and packages, without promises."),
     "longevity/check": ("Longevity Compass: Longevity Check-up in Stuttgart · UMI Longevity",

@@ -11,7 +11,7 @@ TITEL = {
     "inuspherese-zentrum-stuttgart": ("Centre INUSpheresis® Stuttgart : plasmaphérèse par double filtration en Allemagne · UMI",
          "INUSpheresis® (plasmaphérèse par double filtration) à Stuttgart, en Allemagne : votre plasma sanguin est filtré à l’extérieur du corps puis restitué. Seul prestataire INUSpheresis® de la région de Stuttgart. Déroulement, équipe et prix."),
     "medizin/help-apherese": ("Aphérèse H.E.L.P. à Stuttgart · UMI Médecine",
-         "Aphérèse H.E.L.P., une forme de plasmaphérèse, chez UMI Stuttgart : usage hors AMM après avis médical. Fonctionnement, déroulement et coûts prévisionnels."),
+         "Aphérèse H.E.L.P. (HELP aphérèse), une forme de plasmaphérèse, chez UMI Stuttgart : usage hors AMM après avis médical. Fonctionnement, déroulement et coûts prévisionnels."),
     "longevity": ("Longévité à Stuttgart avec suivi médical · UMI Longevity",
          "UMI Longevity à Stuttgart : mesurer, comprendre, agir. Bilans médicaux, profils de laboratoire, perfusions et forfaits, sans promesses."),
     "longevity/check": ("Longevity Compass : bilan longévité à Stuttgart · UMI Longevity",

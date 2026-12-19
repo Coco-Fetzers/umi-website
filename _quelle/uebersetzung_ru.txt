@@ -1893,8 +1893,8 @@ RU: Аферез H.E.L.P. в Штутгарте
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 RU: Применение вне зарегистрированных показаний, только после врачебной оценки
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-RU: Аферез H.E.L.P. — метод афереза, применяемый уже более 30 лет. Ваша плазма крови обрабатывается вне организма: липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (microclots), осаждаются и отфильтровываются. Затем Вы получаете свою плазму обратно.
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+RU: Аферез H.E.L.P. (также HELP-аферез) — метод афереза, применяемый уже более 30 лет. Ваша плазма крови обрабатывается вне организма: липиды крови и белки свёртывания, которые могут участвовать в образовании мельчайших сгустков крови (microclots), осаждаются и отфильтровываются. Затем Вы получаете свою плазму обратно.
 
 DE: Nur nach ärztlicher Prüfung
 RU: Только после врачебной оценки

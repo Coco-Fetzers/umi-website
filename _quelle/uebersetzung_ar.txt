@@ -1893,8 +1893,8 @@ AR: H.E.L.P. Apheresis في شتوتغارت
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 AR: استخدام خارج دواعي الاستعمال المعتمدة، فقط بعد تقييم طبي
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-AR: H.E.L.P. Apheresis إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+AR: H.E.L.P. Apheresis (وتُكتب أيضًا HELP Apheresis) إجراء فصادة راسخ منذ أكثر من 30 عامًا. تُعالَج بلازما دمكم خارج الجسم: تُرسَّب دهون الدم وبروتينات التخثّر التي قد تشارك في تكوّن جلطات دموية دقيقة جدًا (الجلطات الدقيقة) وتُرشَّح. ثم تُعاد إليكم البلازما.
 
 DE: Nur nach ärztlicher Prüfung
 AR: فقط بعد تقييم طبي

@@ -11,7 +11,7 @@ TITEL = {
     "inuspherese-zentrum-stuttgart": ("斯图加特 INUSpheresis® 中心：德国血液净化（血浆过滤）· UMI",
          "斯图加特的 INUSpheresis®（双重滤过血浆净化，DFPP）：在体外过滤您的血浆后再回输。斯图加特地区唯一的 INUSpheresis® 提供方。流程、团队与价格。"),
     "medizin/help-apherese": ("斯图加特 H.E.L.P. 血脂分离（血液净化）· UMI 医学",
-         "UMI Stuttgart 的 H.E.L.P. 血液分离：仅在医生评估后作超适应症使用。原理、流程与预计费用。"),
+         "UMI Stuttgart 的 H.E.L.P. 血液分离（HELP 血液分离）：仅在医生评估后作超适应症使用。原理、流程与预计费用。"),
     "longevity": ("斯图加特医生指导下的长寿健康 · UMI Longevity",
          "斯图加特 UMI Longevity：测量、了解、行动。医学检查、实验室套餐、输液与套餐，不作承诺。"),
     "longevity/check": ("Longevity Compass：斯图加特Longevity 检查 · UMI Longevity",

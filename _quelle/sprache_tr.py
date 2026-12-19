@@ -11,7 +11,7 @@ TITEL = {
     "inuspherese-zentrum-stuttgart": ("INUSpheresis® Merkezi Stuttgart: Kan Plazması Filtrasyonu (Aferez) · UMI",
          "Stuttgart’ta INUSpheresis®: kan plazmanız vücut dışında filtrelenir ve geri verilir. Stuttgart bölgesindeki tek INUSpheresis® sağlayıcısı. Süreç, ekip ve fiyatlar."),
     "medizin/help-apherese": ("Stuttgart’ta H.E.L.P. Aferezi · UMI Tıp",
-         "UMI Stuttgart’ta H.E.L.P. aferezi: endikasyon dışı kullanım yalnızca hekim değerlendirmesinden sonra. İşleyiş, süreç ve tahmini maliyetler."),
+         "UMI Stuttgart’ta H.E.L.P. aferezi (HELP aferezi): endikasyon dışı kullanım yalnızca hekim değerlendirmesinden sonra. İşleyiş, süreç ve tahmini maliyetler."),
     "longevity": ("Stuttgart’ta Hekim Gözetiminde Longevity · UMI Longevity",
          "Stuttgart’ta UMI Longevity: ölçmek, anlamak, harekete geçmek. Tıbbi check-up’lar, laboratuvar profilleri, infüzyonlar ve paketler, vaat olmadan."),
     "longevity/check": ("Longevity Compass: Stuttgart’ta Longevity Check-up · UMI Longevity",

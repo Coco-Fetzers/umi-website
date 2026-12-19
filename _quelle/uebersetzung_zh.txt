@@ -1893,8 +1893,8 @@ ZH: 斯图加特 H.E.L.P. 血液分离
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 ZH: 超适应症使用，仅在医生评估后
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-ZH: H.E.L.P. 血液分离是一种已应用 30 多年的血液分离方法。您的血浆在体外处理：可能参与形成微小血凝块（微血栓）的血脂和凝血蛋白被沉淀并滤除。之后血浆回输给您。
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+ZH: H.E.L.P. 血液分离（也写作 HELP 血液分离）是一种已应用 30 多年的血液分离方法。您的血浆在体外处理：可能参与形成微小血凝块（微血栓）的血脂和凝血蛋白被沉淀并滤除。之后血浆回输给您。
 
 DE: Nur nach ärztlicher Prüfung
 ZH: 仅在医生评估后

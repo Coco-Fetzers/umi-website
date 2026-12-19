@@ -1919,8 +1919,8 @@ EN: H.E.L.P. apheresis in Stuttgart
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 EN: Off-label use, only after medical assessment
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-EN: H.E.L.P. apheresis is an apheresis procedure that has been established for more than 30 years. Your blood plasma is treated outside the body: blood lipids and clotting proteins that may be involved in the formation of tiny blood clots (microclots) are precipitated and filtered out. You then receive your plasma back.
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+EN: H.E.L.P. apheresis (also HELP apheresis) is an apheresis procedure that has been established for more than 30 years. Your blood plasma is treated outside the body: blood lipids and clotting proteins that may be involved in the formation of tiny blood clots (microclots) are precipitated and filtered out. You then receive your plasma back.
 
 DE: Nur nach ärztlicher Prüfung
 EN: Only after medical assessment

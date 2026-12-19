@@ -1893,8 +1893,8 @@ FR: Aphérèse H.E.L.P. à Stuttgart
 DE: Off-Label-Anwendung, nur nach ärztlicher Prüfung
 FR: Usage hors AMM, uniquement après évaluation médicale
 
-DE: Die H.E.L.P.-Apherese ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
-FR: L’aphérèse H.E.L.P. est un procédé d’aphérèse établi depuis plus de 30 ans. Votre plasma sanguin est traité à l’extérieur du corps : les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots) sont précipités et filtrés. Vous recevez ensuite votre plasma en retour.
+DE: Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.
+FR: L’aphérèse H.E.L.P. (aussi HELP aphérèse) est un procédé d’aphérèse établi depuis plus de 30 ans. Votre plasma sanguin est traité à l’extérieur du corps : les lipides sanguins et les protéines de la coagulation qui peuvent participer à la formation de minuscules caillots sanguins (micro-caillots) sont précipités et filtrés. Vous recevez ensuite votre plasma en retour.
 
 DE: Nur nach ärztlicher Prüfung
 FR: Uniquement après avis médical

@@ -11,7 +11,7 @@ TITEL = {
     "inuspherese-zentrum-stuttgart": ("Centro INUSpheresis® Stoccarda: lavaggio del sangue (plasmaferesi a doppia filtrazione) · UMI",
          "INUSpheresis®, chiamata anche lavaggio o pulizia del sangue, a Stoccarda (Germania): il plasma sanguigno viene filtrato fuori dal corpo e restituito. Unico centro INUSpheresis® nell’area di Stoccarda. Svolgimento, team e prezzi."),
     "medizin/help-apherese": ("Aferesi H.E.L.P. a Stoccarda · UMI Medicina",
-         "Aferesi H.E.L.P., una forma di plasmaferesi, presso UMI Stuttgart: uso off-label solo dopo valutazione medica. Funzionamento, svolgimento e costi previsti."),
+         "Aferesi H.E.L.P. (HELP aferesi), una forma di plasmaferesi, presso UMI Stuttgart: uso off-label solo dopo valutazione medica. Funzionamento, svolgimento e costi previsti."),
     "longevity": ("Longevità a Stoccarda con supervisione medica · UMI Longevity",
          "UMI Longevity a Stoccarda: misurare, capire, agire. Check-up medici, profili di laboratorio, infusioni e pacchetti, senza promesse."),
     "longevity/check": ("Longevity Compass: check-up longevità a Stoccarda · UMI Longevity",
