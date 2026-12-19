@@ -2681,8 +2681,8 @@ RU: › Стоимость и возмещение
 DE: Was kostet eine Behandlung bei UMI Stuttgart?
 RU: Сколько стоит лечение в UMI Stuttgart?
 
-DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-RU: Мы частная практика и выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии). Спрашивайте нас о стоимости заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету.
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+RU: Мы частная практика и выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии). Спрашивайте нас о стоимости заранее, мы дадим прозрачную информацию. По желанию Вы получите письменную смету. Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы.
 
 DE: Vorgespräch buchen
 RU: Записаться на предварительную консультацию

@@ -2711,8 +2711,8 @@ EN: › Costs and reimbursement
 DE: Was kostet eine Behandlung bei UMI Stuttgart?
 EN: What does treatment at UMI Stuttgart cost?
 
-DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-EN: We are a private practice and charge according to the GOÄ (official German fee schedule for medical services). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate.
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+EN: We are a private practice and charge according to the GOÄ (official German fee schedule for medical services). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
 
 DE: Vorgespräch buchen
 EN: Book a preliminary consultation

@@ -2681,8 +2681,8 @@ ZH: › 费用与报销
 DE: Was kostet eine Behandlung bei UMI Stuttgart?
 ZH: 在 UMI Stuttgart 治疗需要多少费用？
 
-DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-ZH: 我们是私人诊所，按 GOÄ（德国官方医疗服务收费标准）计费。欢迎提前询问费用，我们会透明地告知。如您希望，可获得书面费用估算。
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+ZH: 我们是私人诊所，按 GOÄ（德国官方医疗服务收费标准）计费。欢迎提前询问费用，我们会透明地告知。如您希望，可获得书面费用估算。如果您有不适症状或存在医疗原因，私人医疗保险会根据您的保险条款，全额或部分报销我们的许多诊断和体检服务。
 
 DE: Vorgespräch buchen
 ZH: 预约初步咨询

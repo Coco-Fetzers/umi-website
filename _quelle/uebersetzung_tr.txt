@@ -2681,8 +2681,8 @@ TR: › Maliyetler ve geri ödeme
 DE: Was kostet eine Behandlung bei UMI Stuttgart?
 TR: UMI Stuttgart’ta bir tedavi ne kadar tutar?
 
-DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-TR: Özel bir muayenehaneyiz ve GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız. Maliyetleri önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız.
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+TR: Özel bir muayenehaneyiz ve GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırırız. Maliyetleri önceden bize sorabilirsiniz, şeffaf bilgi veririz. İsterseniz yazılı bir maliyet tahmini alırsınız. Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar.
 
 DE: Vorgespräch buchen
 TR: Ön görüşme için randevu al

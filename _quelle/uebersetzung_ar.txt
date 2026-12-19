@@ -2681,8 +2681,8 @@ AR: › التكاليف والتعويض
 DE: Was kostet eine Behandlung bei UMI Stuttgart?
 AR: كم تكلّف المعالجة في UMI Stuttgart؟
 
-DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag.
-AR: نحن عيادة خاصة ونحاسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). اسألونا عن التكاليف مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف.
+DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+AR: نحن عيادة خاصة ونحاسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). اسألونا عن التكاليف مسبقًا، ونعطيكم معلومات شفافة. عند الطلب تحصلون على تقدير مكتوب للتكاليف. إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين.
 
 DE: Vorgespräch buchen
 AR: حجز استشارة تمهيدية
