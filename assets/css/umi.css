@@ -730,3 +730,8 @@ details.profil-auf ul.punkte li::before{content:none}
 @media (max-width:900px){.gs-werte .voucher .vzoom{display:none}}
 @media (max-width:900px){.gs-werte .voucher{aspect-ratio:1.65/1}.gs-werte .voucher .amount.wunsch{white-space:normal;line-height:1.02;font-size:clamp(17px,11cqi,30px)}}
 .nav .dd-btn[aria-current]{background:var(--flax)}
+
+/* Schließzeit-Leiste oben (CoCo 19.12.2026) */
+.schliesszeit{background:var(--slate-deep);color:#fff;font-size:14px;line-height:1.45}
+.schliesszeit .wrap{padding-top:8px;padding-bottom:8px;text-align:center}
+.schliesszeit a{color:#fff;font-weight:600;white-space:nowrap}

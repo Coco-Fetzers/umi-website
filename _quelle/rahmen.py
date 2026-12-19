@@ -558,6 +558,19 @@ def gutschein_hinweis(page):
             f'<a class="btn small" href="{rel("gutscheine/")}">{g["knopf"]}</a></aside>\n')
 
 
+def schliesszeit_hinweis(lang):
+    """Schmale Leiste ganz oben: Praxis geschlossen (CoCo 19.12.2026). umi.js entfernt sie am "bis"-Tag."""
+    g = getattr(C, "SCHLIESSZEIT_HINWEIS", None)
+    if not g or (LIVE and not g.get("live")):
+        return ""
+    import datetime
+    if datetime.date.today().isoformat() >= g["bis"]:
+        return ""
+    tel = '<a href="tel:116117" dir="ltr">116&nbsp;117</a>'
+    text = g["text"].get(lang, g["text"]["de"]).replace("{tel}", tel)
+    return f'<div class="schliesszeit" id="schliesszeit" data-bis="{g["bis"]}" role="note"><div class="wrap">{text}</div></div>\n'
+
+
 def sprachleiste(page, lang):
     """Schmale Leiste ganz oben auf jeder Seite (CoCo 12.12.2026): Deutsch | English | … Läuft beim Scrollen mit weg.
     Auf schmalen Bildschirmen nur die Kürzel (DE EN FR …)."""
@@ -663,7 +676,7 @@ def _dokument(page, body, lds, lang, ziel):
 </head>
 <body class="{page.line}{' home' if page.path == '' else ''}"{einw_seite}>
 <a class="skip" href="#inhalt">{skip}</a>
-{banner}{kopf.replace('<header class="site-header">', sprachleiste(page, lang) + '<header class="site-header">', 1)}
+{banner}{kopf.replace('<header class="site-header">', schliesszeit_hinweis(lang) + sprachleiste(page, lang) + '<header class="site-header">', 1)}
 <main id="inhalt">
 {body}
 </main>

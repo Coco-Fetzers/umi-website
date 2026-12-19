@@ -41,6 +41,9 @@
   document.querySelectorAll('a[aria-disabled="true"]').forEach(function (a) {
     a.addEventListener('click', function (e) { e.preventDefault(); });
   });
+  // Schließzeit-Leiste oben: verschwindet am "bis"-Tag (Ortszeit), auch ohne neuen Bau
+  var sz = document.getElementById('schliesszeit');
+  if (sz && new Date() >= new Date(sz.getAttribute('data-bis') + 'T00:00:00')) sz.remove();
   // Gutschein-Hinweis unten rechts: nach 8 s oder beim Scrollen, einmal pro Besuch, läuft am "bis"-Tag aus
   var gs = document.getElementById('gs-hinweis');
   if (gs) {

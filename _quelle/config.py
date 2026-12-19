@@ -276,3 +276,20 @@ GUTSCHEIN_HINWEIS = {
              "longevity/apherese-reset", "gutscheine", "gutscheine/danke", "gutscheine/wunschbetrag", "gutscheinbedingungen",
              "widerruf", "einloesen", "impressum", "datenschutzerklaerung-umi-stuttgart-gmbh", "404"),
 }
+
+# Schließzeit-Hinweis (CoCo 19.12.2026): schmale Leiste ganz oben auf jeder Seite, alle Sprachen.
+# Verschwindet am Tag "bis" von selbst (Prüfung beim Bau und im Browser). None = aus.
+SCHLIESSZEIT_HINWEIS = {
+    "live": False,  # erst nach CoCos Live-Freigabe auf True
+    "bis": "2027-01-02",
+    "text": {
+        "de": "Unsere Praxis ist vom 24. Dezember bis einschließlich 1. Januar geschlossen. Ab 2. Januar sind wir wieder für Sie da. In dringenden Fällen: ärztlicher Bereitschaftsdienst {tel}.",
+        "en": "Our practice is closed from 24 December to 1 January inclusive. We are back for you from 2 January. Urgent cases: medical on-call service {tel}.",
+        "fr": "Le cabinet est fermé du 24 décembre au 1er janvier inclus. Nous sommes de nouveau là pour vous à partir du 2 janvier. En cas d’urgence : service médical de garde {tel}.",
+        "it": "Lo studio è chiuso dal 24 dicembre al 1° gennaio compreso. Dal 2 gennaio siamo di nuovo a vostra disposizione. Per i casi urgenti: guardia medica {tel}.",
+        "tr": "Muayenehanemiz 24 Aralık ile 1 Ocak (dahil) arasında kapalıdır. 2 Ocak’tan itibaren yeniden hizmetinizdeyiz. Acil durumlarda: nöbetçi doktor hizmeti {tel}.",
+        "ru": "Наша практика закрыта с 24 декабря по 1 января включительно. С 2 января мы снова к вашим услугам. В срочных случаях: дежурная врачебная служба {tel}.",
+        "ar": "العيادة مغلقة من 24 ديسمبر حتى 1 يناير ضمناً. نعود لخدمتكم اعتباراً من 2 يناير. في الحالات العاجلة: خدمة الطبيب المناوب {tel}.",
+        "zh": "本诊所12月24日至1月1日（含）休息，1月2日起恢复接诊。紧急情况请拨打医疗值班服务电话 {tel}。",
+    },
+}
