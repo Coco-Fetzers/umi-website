@@ -474,8 +474,8 @@ FR: Cabinet de consultation
 DE: Wir sind eine Privatpraxis
 FR: Nous sommes un cabinet privé
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-FR: Nous traitons les patients assurés et les patients qui paient eux-mêmes. Nous vous informons volontiers à l’avance sur les coûts, également sous forme de devis écrit si vous le souhaitez.
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+FR: Nous traitons les patients assurés et les patients qui paient eux-mêmes. Nous vous informons volontiers à l’avance sur les coûts, également sous forme de devis écrit si vous le souhaitez. Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups.
 
 DE: › Gutscheine
 FR: › Bons cadeaux

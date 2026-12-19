@@ -474,8 +474,8 @@ AR: غرفة الاستشارة في العيادة
 DE: Wir sind eine Privatpraxis
 AR: نحن عيادة خاصة
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-AR: نعالج المؤمَّن عليهم تأمينًا خاصًا والمستحقين للـ Beihilfe والمرضى الذين يدفعون بأنفسهم. يسعدنا إطلاعكم مسبقًا على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب.
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+AR: نعالج المؤمَّن عليهم تأمينًا خاصًا والمستحقين للـ Beihilfe والمرضى الذين يدفعون بأنفسهم. يسعدنا إطلاعكم مسبقًا على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب. إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين.
 
 DE: › Gutscheine
 AR: › قسائم الهدايا

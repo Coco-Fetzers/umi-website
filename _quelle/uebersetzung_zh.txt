@@ -474,8 +474,8 @@ ZH: 诊所诊室
 DE: Wir sind eine Privatpraxis
 ZH: 我们是一家私人诊所
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-ZH: 我们接诊私人保险患者、享有 Beihilfe 的患者和自费患者。我们乐意事先告知费用，如您希望，也可提供书面费用估算。
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+ZH: 我们接诊私人保险患者、享有 Beihilfe 的患者和自费患者。我们乐意事先告知费用，如您希望，也可提供书面费用估算。如果您有不适症状或存在医疗原因，私人医疗保险会根据您的保险条款，全额或部分报销我们的许多诊断和体检服务。
 
 DE: › Gutscheine
 ZH: › 礼券

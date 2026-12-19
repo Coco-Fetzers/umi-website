@@ -474,8 +474,8 @@ RU: Кабинет врача
 DE: Wir sind eine Privatpraxis
 RU: Мы — частная практика
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-RU: Мы лечим частно застрахованных пациентов, лиц с правом на Beihilfe и пациентов, оплачивающих лечение самостоятельно. Мы охотно заранее расскажем о стоимости, по желанию также в виде письменной сметы.
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+RU: Мы лечим частно застрахованных пациентов, лиц с правом на Beihilfe и пациентов, оплачивающих лечение самостоятельно. Мы охотно заранее расскажем о стоимости, по желанию также в виде письменной сметы. Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы.
 
 DE: › Gutscheine
 RU: › Сертификаты

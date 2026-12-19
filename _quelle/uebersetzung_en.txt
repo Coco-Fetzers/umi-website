@@ -484,8 +484,8 @@ EN: Consulting room of the practice
 DE: Wir sind eine Privatpraxis
 EN: We are a private practice
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-EN: We treat privately insured patients, patients entitled to Beihilfe and self-paying patients. We are happy to inform you about the costs in advance, also as a written cost estimate if you wish.
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+EN: We treat privately insured patients, patients entitled to Beihilfe and self-paying patients. We are happy to inform you about the costs in advance, also as a written cost estimate if you wish. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
 
 # ------------------------------------------------------------------ Gutscheine
 

@@ -474,8 +474,8 @@ IT: Studio medico
 DE: Wir sind eine Privatpraxis
 IT: Siamo uno studio privato
 
-DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag.
-IT: Trattiamo pazienti con assicurazione privata, aventi diritto alla Beihilfe e pazienti paganti in proprio. La informiamo volentieri in anticipo sui costi, anche con un preventivo scritto se lo desidera.
+DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+IT: Trattiamo pazienti con assicurazione privata, aventi diritto alla Beihilfe e pazienti paganti in proprio. La informiamo volentieri in anticipo sui costi, anche con un preventivo scritto se lo desidera. Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza.
 
 DE: › Gutscheine
 IT: › Buoni regalo
