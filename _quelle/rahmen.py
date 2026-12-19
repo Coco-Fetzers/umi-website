@@ -341,10 +341,24 @@ DROPDOWNS = {
 }
 
 
+def _dd_aktiv(path):
+    """Welches Ausklappmenü die Seite enthält (CoCo 19.12.2026: Hervorhebung im Kopf).
+    Links ohne Anker zählen überall, Anker-Links nur im Menü Diagnostik (z. B. UMI Kompass)."""
+    p = path.strip("/")
+    for ziel, gruppen in DROPDOWNS.items():
+        for _, links in gruppen:
+            for t, _x in links:
+                pfad, _, anker = t.partition("#")
+                if pfad.strip("/") == p and (not anker or ziel == "diagnostik"):
+                    return ziel
+    return None
+
+
 def header(page):
     items = []
+    dd_aktiv = _dd_aktiv(page.path)
     for target, label, key in NAV:
-        cur = ' aria-current="page"' if page.nav == key else ""
+        cur = ' aria-current="page"' if (target == dd_aktiv or (page.nav == key and not dd_aktiv)) else ""
         if target in DROPDOWNS:
             # Gruppen mit "+" am Namensanfang stehen in derselben Spalte wie die vorige Gruppe
             cols = []
@@ -355,7 +369,7 @@ def header(page):
                 else:
                     cols.append(part)
             groups = "".join(f'<div class="dd-group">{c}</div>' for c in cols)
-            items.append(f'<div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-{target}">{label}</button>'
+            items.append(f'<div class="dd"><button class="dd-btn"{cur} aria-expanded="false" aria-controls="dd-{target}">{label}</button>'
                          f'<div class="dd-menu" id="dd-{target}">{groups}</div></div>')
             continue
         cls = ' class="hl"' if key == "gut" else ""

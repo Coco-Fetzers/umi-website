@@ -720,3 +720,4 @@ details.profil-auf ul.punkte li::before{content:none}
 .gs-hero .hero-mark{width:min(220px,70%)}
 @media (max-width:900px){.gs-werte .voucher .vzoom{display:none}}
 @media (max-width:900px){.gs-werte .voucher{aspect-ratio:1.65/1}.gs-werte .voucher .amount.wunsch{white-space:normal;line-height:1.02;font-size:clamp(17px,11cqi,30px)}}
+.nav .dd-btn[aria-current]{background:var(--flax)}
