@@ -130,7 +130,7 @@ PAKET_PREISE_NEU = {
     "Darm-Balance": ("556 €", "222 €"),
     "Stress-Neustart": ("916 €", "527 €"),
     "Longevity Aufbruch": ("1.880 €", "566 €"),
-    "Longevity 365": ("23.330 €", "1.131 €"),
+    "Longevity 365": ("22.730 €", "1.131 €"),  # 3 × H.E.L.P. je 200 € günstiger (CoCo 19.12., vorher 23.330)
 }
 
 # Zusatz unter dem Paketpreis (CoCo 17.12.2026)
@@ -145,10 +145,10 @@ PREISE = {
     # Einstieg seit 17.12.2026 (CoCo): 1 Behandlung 2.575 €, Aufklärungsgespräch 185 € nur bei der Erstbehandlung; Zeile "zwei Behandlungen 5.150 €" entfällt
     "apherese_programm": "2.575 €",
     "apherese_sitzung": "2.575 €",
-    # H.E.L.P.-Apherese ab Anfang 2027 (CoCo 09.12.2026): Aufklärungsgespräch 185 €, je Sitzung 2.050 €, zwei Sitzungen inkl. Aufklärung 4.285 €
+    # H.E.L.P.-Apherese ab Anfang 2027 (CoCo 09.12.2026): Aufklärungsgespräch 185 €, je Sitzung 2.050 €, zwei Sitzungen inkl. Aufklärung 4.285 €; seit 19.12.2026 (CoCo) je Sitzung 1.850 €, zwei Sitzungen inkl. Aufklärung 3.885 €
     "help_aufklaerung": "185 €",
-    "help_programm": "4.285 €",
-    "help_sitzung": "2.050 €",
+    "help_programm": "3.885 €",
+    "help_sitzung": "1.850 €",
     "energie_check": "913 €",
     "kur_hyperthermie": "350 € je Sitzung",
     "kur_oxyvenierung": "810 €",
@@ -182,10 +182,10 @@ PREISE = {
     "paket_stress": "916 €",
     "paket_inus_plus": "5.710 €",
     "paket_inus_plus_plus": "8.990 €",
-    "paket_help": "6.335 €",  # 185 Aufklärung + 3 × 2.050 (CoCo 09.12.), ab 2027
+    "paket_help": "5.735 €",  # 185 Aufklärung + 3 × 1.850 (CoCo 19.12., vorher 6.335), ab 2027
     "paket_longevity_package": "1.880 €",
     "paket_gesundheitscheck_vital": "910 €",
-    "paket_longevity_jahr": "23.330 €",
+    "paket_longevity_jahr": "22.730 €",
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.
