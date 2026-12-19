@@ -2445,8 +2445,8 @@ EN: After the check-up: recharge in a targeted way.
 DE: Zur NAD+-Kur
 EN: To the NAD+ course
 
-DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
-EN: For Christmas: order by 23 December, 12 noon, and print the voucher straight after purchase.
+DE: Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.
+EN: Even last minute: print the voucher straight after purchase and give it as a gift.
 
 DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
 EN: From just {€}, for example for an infusion from our infusion menu (infusions from approx. {€}).

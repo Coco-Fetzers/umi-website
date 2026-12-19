@@ -267,7 +267,7 @@ GUTSCHEIN_HINWEIS = {
     "live": True,  # CoCo Live-Freigabe 12.12.2026
     "bis": "2026-12-24",
     "titel": "Gutscheine zu Weihnachten",
-    "text": "Bis 23.12., 12 Uhr bestellen, Gutschein als PDF innerhalb von 24 Stunden.",
+    "text": "Auch last minute: Gutschein direkt nach dem Kauf ausdrucken.",
     "knopf": "Gutschein auswählen",
     "ohne": ("inuspherese-zentrum-stuttgart", "inuspherese-lp", "medizin/help-apherese", "medizin/apherese-programm",
              "longevity/apherese-reset", "gutscheine", "gutscheine/danke", "gutscheine/wunschbetrag", "gutscheinbedingungen",

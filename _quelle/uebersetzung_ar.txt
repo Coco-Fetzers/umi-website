@@ -2415,8 +2415,8 @@ AR: بعد الفحص: استعادة الطاقة بشكل هادف.
 DE: Zur NAD+-Kur
 AR: إلى دورة علاجية NAD+
 
-DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
-AR: لعيد الميلاد: اطلبوا حتى 23 ديسمبر الساعة 12 ظهرًا واطبعوا القسيمة مباشرة بعد الشراء.
+DE: Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.
+AR: حتى في اللحظة الأخيرة: اطبعوا القسيمة مباشرة بعد الشراء وقدّموها هدية.
 
 DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
 AR: ابتداءً من {€} فقط، مثلًا لجلسة تسريب من قائمة التسريب لدينا (التسريب ابتداءً من {€} تقريبًا).

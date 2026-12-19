@@ -2415,8 +2415,8 @@ ZH: 检查之后：有针对性地补充能量。
 DE: Zur NAD+-Kur
 ZH: 前往 NAD+ 疗程
 
-DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
-ZH: 圣诞礼物：12 月 23 日 12 点前下单，购买后即可立即打印礼券。
+DE: Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.
+ZH: 最后一刻也来得及：购买后即可打印礼券送出。
 
 DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
 ZH: {€} 起即可购买，例如用于我们输液菜单中的一次输液（输液约 {€} 起）。

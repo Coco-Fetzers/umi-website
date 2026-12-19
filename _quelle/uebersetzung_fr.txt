@@ -2415,8 +2415,8 @@ FR: Après le bilan : recharger de manière ciblée.
 DE: Zur NAD+-Kur
 FR: Vers la cure de NAD+
 
-DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
-FR: Pour Noël : commandez jusqu’au 23 décembre, 12 h, et imprimez le bon dès l’achat.
+DE: Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.
+FR: Même à la dernière minute : imprimez le bon juste après l’achat et offrez-le.
 
 DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
 FR: Dès {€}, par exemple pour une perfusion de notre menu de perfusions (perfusions à partir d’env. {€}).

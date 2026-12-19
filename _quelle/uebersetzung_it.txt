@@ -2415,8 +2415,8 @@ IT: Dopo il check-up: ricaricarsi in modo mirato.
 DE: Zur NAD+-Kur
 IT: Al ciclo di NAD+
 
-DE: Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.
-IT: Per Natale: ordini entro il 23 dicembre alle 12 e stampi il buono subito dopo l’acquisto.
+DE: Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.
+IT: Anche all’ultimo minuto: stampi il buono subito dopo l’acquisto e lo regali.
 
 DE: Schon ab {€}, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {€}).
 IT: Già da {€}, ad esempio per un’infusione dal nostro menù infusioni (infusioni da ca. {€}).

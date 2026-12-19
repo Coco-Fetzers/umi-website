@@ -372,7 +372,7 @@ def gutscheine():
     weihnacht = ""
     if _g.get("bis") and datetime.date.today().isoformat() < _g["bis"]:
         weihnacht = (f'<p class="note gs-weihnacht" data-bis="{_g["bis"]}">'
-                     'Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.</p>'
+                     'Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.</p>'
                      '<script>(function(){var e=document.currentScript.previousElementSibling;'
                      'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
     body = f"""
