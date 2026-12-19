@@ -17,7 +17,9 @@ GUTSCHEINE_L = [
 
 def voucher_cards(series="g"):
     out = []
-    for i, item in enumerate(GUTSCHEINE_G if series == "g" else GUTSCHEINE_L, start=1):
+    liste = list(enumerate(GUTSCHEINE_G if series == "g" else GUTSCHEINE_L, start=1))
+    liste = liste[-1:] + liste[:-1]  # Wunschbetrag ganz links (CoCo 19.12.2026), Farben bleiben je Wert
+    for i, item in liste:
         amount, name = item[0], item[1]
         line = item[2] if series == "g" else "Ein Geschenk an Ihr zukünftiges Ich."
         ring = mark("light" if i == 4 else "dach")
@@ -369,7 +371,7 @@ def gutscheine():
     _g = getattr(C, "GUTSCHEIN_HINWEIS", None) or {}
     weihnacht = ""
     if _g.get("bis") and datetime.date.today().isoformat() < _g["bis"]:
-        weihnacht = (f'<p class="note gs-weihnacht" data-bis="{_g["bis"]}" style="margin:4px 0 20px;padding:14px 18px">'
+        weihnacht = (f'<p class="note gs-weihnacht" data-bis="{_g["bis"]}">'
                      'Für Weihnachten: Bis 23.12., 12 Uhr bestellen und den Gutschein direkt nach dem Kauf ausdrucken.</p>'
                      '<script>(function(){var e=document.currentScript.previousElementSibling;'
                      'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
@@ -377,7 +379,7 @@ def gutscheine():
 <section class="hero gs-hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
-<p class="gs-ab" style="font-size:19px;font-weight:600;margin:6px 0 0">Schon ab 50 €, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {price('infusion_ab', '')}).</p></div>
+{weihnacht}</div>
 <div class="hero-mark">{mark('lon')}</div></div></section>
 
 <section class="bg-white gs-werte" id="werte"><div class="wrap">
@@ -387,7 +389,8 @@ def gutscheine():
 <div style="margin-top:20px">{voucher_cards('l')}</div></details>
 {gk_lightbox()}
 <div class="gs-info">
-{weihnacht}<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
+<p class="gs-ab" style="font-size:19px;font-weight:600">Schon ab 50 €, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {price('infusion_ab', '')}).</p>
+<p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
 <p>Der Wert ist fest, die Leistung wählt die beschenkte Person später selbst, gemeinsam mit unserer Ärztin. Suchen Sie sich einfach das Motiv aus, das Ihnen am besten gefällt.</p>
 <p class="voucher-meta muted">Beim Wunschbetrag bestimmen Sie den Betrag im nächsten Schritt selbst, ab 50 €. Er steht dann automatisch auf Ihrem Gutschein zum Ausdrucken. Die Beispiele auf der Karte sind eine Orientierung, kein Anspruch auf eine bestimmte Leistung.</p>
 <div class="btns">{a('#kaufen', 'So kaufen Sie', 'btn ghost')}</div>
