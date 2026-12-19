@@ -3584,8 +3584,8 @@ RU: Вздутие, непереносимости, живот, который �
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 RU: Чёткие процессы, ориентировочная стоимость заранее
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-RU: Для лучшего обзора мы предлагаем нашу диагностику и терапии также в пакетах. Разумеется, по согласованию с нашим врачом Вы в любое время можете получить все обследования и терапии и по отдельности.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+RU: Для лучшего обзора мы предлагаем нашу диагностику и терапии также в пакетах. Разумеется, по согласованию с нашим врачом Вы в любое время можете получить все обследования и терапии и по отдельности. Если у Вас есть жалобы или имеется медицинский повод, частные медицинские страховки в зависимости от тарифа полностью или частично возмещают многие наши диагностические услуги и чек-апы.
 
 DE: Paket
 RU: Пакет

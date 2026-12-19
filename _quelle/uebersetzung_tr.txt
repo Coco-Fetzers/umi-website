@@ -3584,8 +3584,8 @@ TR: Şişkinlik, intoleranslar, bir türlü sakinleşmeyen bir karın mı? Mikro
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 TR: Net süreçler, muhtemel maliyetler önceden
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-TR: Daha iyi bir genel bakış için teşhis ve tedavilerimizi paketler halinde de sunuyoruz. Elbette hekimimizle görüşerek tüm muayeneleri ve tedavileri istediğiniz zaman tek tek de alabilirsiniz.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+TR: Daha iyi bir genel bakış için teşhis ve tedavilerimizi paketler halinde de sunuyoruz. Elbette hekimimizle görüşerek tüm muayeneleri ve tedavileri istediğiniz zaman tek tek de alabilirsiniz. Şikâyetleriniz varsa veya tıbbi bir gerekçe bulunuyorsa, özel sağlık sigortaları poliçenize bağlı olarak teşhis ve check-up hizmetlerimizin çoğunu tamamen veya kısmen karşılar.
 
 DE: Paket
 TR: Paket

@@ -3584,8 +3584,8 @@ AR: انتفاخ، عدم تحمّل، بطن لا يهدأ؟ مع تحليل ا
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 AR: مسارات واضحة، تكاليف متوقعة مسبقًا
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-AR: لوضوح أفضل نقدّم تشخيصنا وعلاجاتنا أيضًا في باقات. وبالطبع يمكنكم بالتنسيق مع طبيبتنا الحصول على جميع الفحوص والعلاجات بشكل منفرد في أي وقت.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+AR: لوضوح أفضل نقدّم تشخيصنا وعلاجاتنا أيضًا في باقات. وبالطبع يمكنكم بالتنسيق مع طبيبتنا الحصول على جميع الفحوص والعلاجات بشكل منفرد في أي وقت. إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين.
 
 DE: Paket
 AR: الباقة

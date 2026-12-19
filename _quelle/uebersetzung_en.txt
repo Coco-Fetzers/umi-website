@@ -3614,8 +3614,8 @@ EN: Bloating, intolerances, a stomach that never settles? With microbiome analys
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 EN: Clear procedures, estimated costs in advance
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-EN: For a better overview, we also offer our diagnostics and therapies as packages. Of course, in consultation with our doctor, you can also receive all examinations and therapies individually at any time.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+EN: For a better overview, we also offer our diagnostics and therapies as packages. Of course, in consultation with our doctor, you can also receive all examinations and therapies individually at any time. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
 
 DE: Paket
 EN: Package

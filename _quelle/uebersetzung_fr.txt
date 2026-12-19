@@ -3584,8 +3584,8 @@ FR: Ballonnements, intolérances, un ventre qui ne se calme pas ? Avec analyse d
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 FR: Des parcours clairs, des coûts prévisionnels à l’avance
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-FR: Pour plus de clarté, nous proposons aussi notre diagnostic et nos thérapies sous forme de forfaits. Bien entendu, en accord avec notre médecin, vous pouvez recevoir à tout moment chaque examen et chaque thérapie séparément.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+FR: Pour plus de clarté, nous proposons aussi notre diagnostic et nos thérapies sous forme de forfaits. Bien entendu, en accord avec notre médecin, vous pouvez recevoir à tout moment chaque examen et chaque thérapie séparément. Si vous avez des troubles ou s’il existe une raison médicale, les assurances maladie privées remboursent, en totalité ou en partie et selon votre contrat, bon nombre de nos examens diagnostiques et check-ups.
 
 DE: Paket
 FR: Forfait

@@ -3584,8 +3584,8 @@ ZH: 腹胀、不耐受、肚子总不安宁？通过微生物组分析制定方�
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 ZH: 流程清晰，预计费用提前告知
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-ZH: 为了便于了解，我们也以套餐形式提供诊断和疗法。当然，在与我们的医生协商后，您随时也可以单独接受所有检查和治疗。
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+ZH: 为了便于了解，我们也以套餐形式提供诊断和疗法。当然，在与我们的医生协商后，您随时也可以单独接受所有检查和治疗。如果您有不适症状或存在医疗原因，私人医疗保险会根据您的保险条款，全额或部分报销我们的许多诊断和体检服务。
 
 DE: Paket
 ZH: 套餐

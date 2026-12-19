@@ -3584,8 +3584,8 @@ IT: Gonfiore, intolleranze, una pancia che non si calma? Con analisi del microbi
 DE: Klare Abläufe, voraussichtliche Kosten vorab
 IT: Percorsi chiari, costi indicativi in anticipo
 
-DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen.
-IT: Per una migliore panoramica offriamo la nostra diagnostica e le nostre terapie anche in pacchetti. Naturalmente, d’accordo con la nostra dottoressa, può ricevere in qualsiasi momento ogni esame e ogni terapia anche singolarmente.
+DE: Zur besseren Übersicht bieten wir unsere Diagnostik und unsere Therapien auch in Paketen an. Selbstverständlich können Sie in Abstimmung mit unserer Ärztin alle Untersuchungen und Therapien jederzeit auch einzeln bekommen. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
+IT: Per una migliore panoramica offriamo la nostra diagnostica e le nostre terapie anche in pacchetti. Naturalmente, d’accordo con la nostra dottoressa, può ricevere in qualsiasi momento ogni esame e ogni terapia anche singolarmente. Se ha disturbi o se esiste un motivo medico, le assicurazioni sanitarie private rimborsano molte delle nostre prestazioni diagnostiche e di check-up, in tutto o in parte, a seconda della polizza.
 
 DE: Paket
 IT: Pacchetto
