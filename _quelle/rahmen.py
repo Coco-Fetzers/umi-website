@@ -92,6 +92,32 @@ def a(target, text, cls=None, extra=""):
     return f'<a href="{href}"{c}{ext}{extra}>{text}</a>'
 
 
+# Trennstellen für lange Wörter in Überschriften (CoCo 19.12.2026), nur Deutsch
+_TRENNEN = {
+    "Nahrungsmittelunverträglichkeiten": "Nahrungs&shy;mittel&shy;unverträglich&shy;keiten",
+    "Unverträglichkeiten": "Unverträglich&shy;keiten",
+    "Ganzkörperhyperthermie": "Ganzkörper&shy;hyperthermie",
+    "Gutscheinbedingungen": "Gutschein&shy;bedingungen",
+    "Entzündungsbotenstoffe": "Entzündungs&shy;botenstoffe",
+    "Belastungsscreening": "Belastungs&shy;screening",
+    "Dunkelfeldmikroskopie": "Dunkelfeld&shy;mikroskopie",
+    "Berufshaftpflichtversicherung": "Berufshaftpflicht&shy;versicherung",
+    "Verbraucherstreitbeilegung": "Verbraucher&shy;streit&shy;beilegung",
+    "Datenschutzerklärung": "Datenschutz&shy;erklärung",
+    "Widerrufsformular": "Widerrufs&shy;formular",
+}
+
+
+def _trennen(html):
+    """Setzt weiche Trennstriche in langen Wörtern innerhalb von h1–h4."""
+    def h(m):
+        inner = m.group(2)
+        for w, t in _TRENNEN.items():
+            inner = re.sub(r"(?<![A-Za-zÄÖÜäöüß&;])" + w, t, inner)
+        return m.group(1) + inner + m.group(3)
+    return re.sub(r"(<h[1-4][^>]*>)(.*?)(</h[1-4]>)", h, html, flags=re.S)
+
+
 def _geschuetzte_leerzeichen(html):
     """Betrag und Euro bzw. "ca."/"ab"/"bis" und Zahl nie trennen (CoCo 09.12.2026). Nur im Text, nicht in Tags, Skripten oder Styles."""
     teile = re.split(r'(<script.*?</script>|<style.*?</style>|<[^>]+>)', html, flags=re.S)
@@ -648,6 +674,8 @@ def _dokument(page, body, lds, lang, ziel):
 """
     html = _gutschein_leiste(html, ziel, lang)
     html = _geschuetzte_leerzeichen(html)
+    if lang == "de":
+        html = _trennen(html)
     if richtung:
         html = sprachen.bidi(html)
     if lang == "tr":
