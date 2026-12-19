@@ -33,7 +33,7 @@ PROFIL = {
 }
 # Hinweis private Krankenversicherung (CoCo 19.12.2026), unter den Kompass-Paketen (Medizin Sie, Longevity du)
 PKV_SIE = '<div class="hint" style="margin-top:20px"><p style="margin:0"><b>Private Krankenversicherung:</b> Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p></div>'
-PKV_DU = '<div class="note" style="margin-top:20px;max-width:820px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
+PKV_DU = '<div class="note" style="margin-top:20px;max-width:860px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
