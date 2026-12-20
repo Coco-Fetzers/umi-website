@@ -284,7 +284,7 @@ SCHLIESSZEIT_HINWEIS = {
     "bis": "2027-01-02",
     "text": {
         "de": "Unsere Praxis ist vom 24. Dezember bis einschließlich 1. Januar geschlossen. Ab 2. Januar sind wir wieder für Sie da. In dringenden Fällen: ärztlicher Bereitschaftsdienst {tel}.",
-        "en": "Our practice is closed from 24 December to 1 January inclusive. We are back for you from 2 January. Urgent cases: medical on-call service {tel}.",
+        "en": "Our clinic is closed from 24 December to 1 January inclusive. We are back for you from 2 January. Urgent cases: medical on-call service {tel}.",
         "fr": "Le cabinet est fermé du 24 décembre au 1er janvier inclus. Nous sommes de nouveau là pour vous à partir du 2 janvier. En cas d’urgence : service médical de garde {tel}.",
         "it": "Lo studio è chiuso dal 24 dicembre al 1° gennaio compreso. Dal 2 gennaio siamo di nuovo a vostra disposizione. Per i casi urgenti: guardia medica {tel}.",
         "tr": "Muayenehanemiz 24 Aralık ile 1 Ocak (dahil) arasında kapalıdır. 2 Ocak’tan itibaren yeniden hizmetinizdeyiz. Acil durumlarda: nöbetçi doktor hizmeti {tel}.",

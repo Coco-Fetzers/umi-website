@@ -9,7 +9,7 @@ import sprache_basis as B
 
 TITEL = {
     "": ("UMI Stuttgart · Environmental Medicine and INUSpheresis® Center",
-         "Private practice in Stuttgart-Vaihingen: thorough diagnostics, environmental medicine, INUSpheresis® and H.E.L.P. apheresis, longevity with medical supervision."),
+         "Private clinic in Stuttgart-Vaihingen: thorough diagnostics, environmental medicine, INUSpheresis® and H.E.L.P. apheresis, longevity with medical supervision."),
     "inuspherese-zentrum-stuttgart": ("INUSpheresis® Center Stuttgart, Germany: Apheresis and Blood Plasma Filtration · UMI",
          "INUSpheresis® (double filtration plasmapheresis) in Stuttgart, Germany: your blood plasma is filtered outside the body and returned. The only INUSpheresis® provider in the Stuttgart region. Process, team and prices."),
     "medizin/help-apherese": ("H.E.L.P. Apheresis in Stuttgart, Germany · UMI Medicine",
@@ -70,7 +70,7 @@ TITEL = {
     "longevity/regenerationskuren": ("Regeneration Programmes · UMI Longevity Stuttgart",
         "Whole-body hyperthermia, oxyvenation or colour laser as a course with fixed appointments at UMI Longevity in Stuttgart. After a preliminary medical consultation."),
     "ganzheitliche-sprechstunde": ("Holistic medicine in Stuttgart · UMI Medicine",
-        "Holistic medicine in Stuttgart-Vaihingen: detailed first consultation, conventional medicine and naturopathy combined. Private practice UMI Stuttgart."),
+        "Holistic medicine in Stuttgart-Vaihingen: detailed first consultation, conventional medicine and naturopathy combined. Private clinic UMI Stuttgart."),
     "karriere-stellenangebote-jobs": ("Careers and vacancies · UMI Stuttgart",
         "Jobs at UMI Stuttgart: apheresis specialist, doctor, locum. Small team, regular working hours, Stuttgart-Vaihingen."),
     "widerruf": ("Withdraw from a contract · UMI Stuttgart",
@@ -80,7 +80,7 @@ TITEL = {
     "gutscheine/wunschbetrag": ("Voucher for an amount of your choice · UMI Stuttgart",
         "UMI Stuttgart value voucher for an amount of your choice from €50."),
     "praxis": ("Our rooms · UMI Stuttgart",
-        "Impressions of the UMI Stuttgart practice in Stuttgart-Vaihingen: reception, consulting rooms, treatment rooms, infusion room, INUSpheresis® room."),
+        "Impressions of the UMI Stuttgart clinic in Stuttgart-Vaihingen: reception, consulting rooms, treatment rooms, infusion room, INUSpheresis® room."),
 }
 
 UI = dict(
@@ -89,7 +89,7 @@ UI = dict(
     nav_inus="INUSpheresis®", nav_help="H.E.L.P. Apheresis", nav_longevity="Longevity", nav_checkups="Check-ups",
     nav_vouchers="Vouchers", your_visit="Your visit", contact="Appointments and contact", book="Book appointment",
     call="Call", phone="Phone", email="E-mail", institut="UMI Stuttgart – Institute for Environmental Medicine",
-    land="Germany", internal="Internal medicine and check-ups", overview="Overview", practice="Practice",
+    land="Germany", internal="Internal medicine and check-ups", overview="Overview", practice="Clinic",
     reviews="Reviews on Google", hours_label="Opening hours", hours="Monday to Friday, 8:30 am to 4:30 pm",
     legal="Legal notice", privacy="Privacy", cookie="Cookie settings", voucher_terms="Voucher terms",
     cancel="Withdraw from contract", kompass="Longevity Compass",
@@ -97,6 +97,6 @@ UI = dict(
 
 B.einrichten(
     globals(), lang="en", name="English", kurz="EN", locale="en_GB", ui=UI, titel=TITEL, geld=B.geld_komma,
-    hinweis="This is an English translation of our German website. Our practice team is happy to correspond with you "
+    hinweis="This is an English translation of our German website. Our clinic team is happy to correspond with you "
             "in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at {mail}.",
 )

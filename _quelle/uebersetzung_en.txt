@@ -290,7 +290,7 @@ EN: The next step
 # ------------------------------------------------------------------ Startseite
 
 DE: Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen
-EN: Institute for Environmental Medicine Stuttgart · Private practice and INUSpheresis® centre in Vaihingen
+EN: Institute for Environmental Medicine Stuttgart · Private clinic and INUSpheresis® centre in Vaihingen
 
 DE: Medizin, die nach Ursachen sucht.
 EN: Medicine that looks for causes.
@@ -479,10 +479,10 @@ DE: Anfahrt und Ablauf
 EN: Directions and what to expect
 
 DE: Sprechzimmer der Praxis
-EN: Consulting room of the practice
+EN: Consulting room of the clinic
 
 DE: Wir sind eine Privatpraxis
-EN: We are a private practice
+EN: We are a private clinic
 
 DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
 EN: We treat privately insured patients, patients entitled to Beihilfe and self-paying patients. We are happy to inform you about the costs in advance, also as a written cost estimate if you wish. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
@@ -694,7 +694,7 @@ DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlun
 EN: Choose a design and amount, click “Buy” and pay on Stripe’s secure payment page. There you can also enter the recipient’s name and a personal message. Right after payment you can print the voucher or save it as a PDF. We send you the voucher number by e-mail within 24 hours, at weekends on the next working day, together with the finished voucher as a PDF.
 
 DE: In der Praxis
-EN: At the practice
+EN: At the clinic
 
 DE: Betrag und Motiv am Empfang wählen und bezahlen, Montag bis Freitag, 8:30 bis 16:30 Uhr. Das PDF schicken wir Ihnen per E-Mail.
 EN: Choose the amount and design at reception and pay there, Monday to Friday, 8:30 am to 4:30 pm. We will send you the PDF by e-mail.
@@ -757,7 +757,7 @@ DE: Wie bekomme ich den Gutschein?
 EN: How do I receive the voucher?
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn innerhalb von 24 Stunden, am Wochenende am nächsten Werktag. Sie können ihn ausdrucken oder direkt weiterleiten.
-EN: Always as a PDF by e-mail, whether you buy online, at the practice or by phone. After an online purchase we create your voucher with a voucher number, with the recipient’s name and your message if you wish, and send it within 24 hours, at weekends on the next working day. You can print it or forward it directly.
+EN: Always as a PDF by e-mail, whether you buy online, at the clinic or by phone. After an online purchase we create your voucher with a voucher number, with the recipient’s name and your message if you wish, and send it within 24 hours, at weekends on the next working day. You can print it or forward it directly.
 
 DE: Wie kann ich bezahlen?
 EN: How can I pay?
@@ -793,7 +793,7 @@ DE: Gibt es Rabatte oder Gutscheine für eine bestimmte Behandlung?
 EN: Are there discounts or vouchers for a specific treatment?
 
 DE: Nein. Als ärztliche Praxis bieten wir nur Wertgutscheine zum vollen Preis an. Welche Behandlung sinnvoll ist, lässt sich erst im ärztlichen Gespräch entscheiden.
-EN: No. As a medical practice we only offer gift vouchers at full value. Which treatment makes sense can only be decided in a medical consultation.
+EN: No. As a medical clinic we only offer gift vouchers at full value. Which treatment makes sense can only be decided in a medical consultation.
 
 DE: Kann ich den Gutschein weiterschenken?
 EN: Can I pass the voucher on?
@@ -878,7 +878,7 @@ DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patientinn
 EN: You will find us in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38. Patients come to us from all over the Stuttgart region and from further afield.
 
 DE: Heller Flur mit Bildern in der Praxis
-EN: Bright corridor with pictures in the practice
+EN: Bright corridor with pictures in the clinic
 
 DE: In Google Maps öffnen
 EN: Open in Google Maps
@@ -944,7 +944,7 @@ DE: Vorbefunde, Arztbriefe, Laborwerte, eine Liste Ihrer Medikamente und Nahrung
 EN: Previous findings, doctors’ letters, lab results, a list of your medications and supplements and, if you have one, your voucher.
 
 DE: Ist die Praxis barrierefrei?
-EN: Is the practice accessible?
+EN: Is the clinic accessible?
 
 DE: Bitte rufen Sie uns kurz an, dann besprechen wir, wie wir Ihren Besuch am besten vorbereiten.
 EN: Please give us a quick call and we will discuss how best to prepare your visit.
@@ -1780,7 +1780,7 @@ DE: Programm
 EN: Programme
 
 DE: Vorstellung Praxis und Team
-EN: Introduction to the practice and team
+EN: Introduction to the clinic and team
 
 DE: Was ist Umweltmedizin?
 EN: What is environmental medicine?
@@ -1882,7 +1882,7 @@ DE: Zahlt das meine Krankenkasse?
 EN: Will my health insurance pay for it?
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-EN: As a rule, no: at our practice INUSpheresis® is a self-pay service. Depending on the plan and the reason, private insurers and Beihilfe reimburse part of the cost in individual cases. We advise you on this and put together the documents for your application.
+EN: As a rule, no: at our clinic INUSpheresis® is a self-pay service. Depending on the plan and the reason, private insurers and Beihilfe reimburse part of the cost in individual cases. We advise you on this and put together the documents for your application.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 EN: Can I book just one session?
@@ -2392,7 +2392,7 @@ DE: am selben Termin, nüchtern.
 EN: at the same appointment, fasting.
 
 DE: nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
-EN: after about two to three weeks at the practice. If you live outside Baden-Württemberg, it is also possible by phone or video.
+EN: after about two to three weeks at the clinic. If you live outside Baden-Württemberg, it is also possible by phone or video.
 
 DE: nach 3 oder 6 Monaten, wenn du magst.
 EN: after 3 or 6 months, if you like.
@@ -2613,7 +2613,7 @@ DE: › Bedingungen
 EN: › Terms
 
 DE: Der Gutschein ist ein Wertgutschein über den angegebenen Betrag. Er kann für alle Leistungen der Praxis UMI Stuttgart eingelöst werden.
-EN: The voucher is a value voucher for the stated amount. It can be redeemed for all services of the UMI Stuttgart practice.
+EN: The voucher is a value voucher for the stated amount. It can be redeemed for all services of the UMI Stuttgart clinic.
 
 DE: Er ist gültig bis zum 31. Dezember des dritten Jahres nach dem Kauf. Ein 2026 gekaufter Gutschein gilt bis zum 31.12.2029.
 EN: It is valid until 31 December of the third year after purchase. A voucher bought in 2026 is valid until 31.12.2029.
@@ -2712,7 +2712,7 @@ DE: Was kostet eine Behandlung bei UMI Stuttgart?
 EN: What does treatment at UMI Stuttgart cost?
 
 DE: Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
-EN: We are a private practice and charge according to the GOÄ (official German fee schedule for medical services). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
+EN: We are a private clinic and charge according to the GOÄ (official German fee schedule for medical services). Feel free to ask us about the costs in advance; we will give you transparent information. On request, you will receive a written cost estimate. If you have symptoms or there is a medical reason, private health insurers reimburse many of our diagnostic and check-up services in full or in part, depending on your plan.
 
 DE: Vorgespräch buchen
 EN: Book a preliminary consultation
@@ -2844,7 +2844,7 @@ DE: Recharge Plus
 EN: =
 
 DE: erweiterte Mikronährstoff-Rezeptur nach Protokoll der Praxis
-EN: extended micronutrient formula according to the practice protocol
+EN: extended micronutrient formula according to the clinic protocol
 
 DE: Recharge Premium
 EN: =
@@ -3054,7 +3054,7 @@ DE: Behandeln Sie gesetzlich Versicherte?
 EN: Do you treat patients with statutory health insurance?
 
 DE: Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab.
-EN: Yes, as self-paying patients. We are a private practice and do not bill statutory health insurers.
+EN: Yes, as self-paying patients. We are a private clinic and do not bill statutory health insurers.
 
 DE: Warum steht „voraussichtlich“ vor den Preisen?
 EN: Why does “estimated” appear before the prices?
@@ -3075,7 +3075,7 @@ DE: Über UMI Stuttgart
 EN: About UMI Stuttgart
 
 DE: Das Umweltmedizinische Institut Stuttgart, kurz UMI, ist seit 2023 eine Privatpraxis in Stuttgart-Vaihingen. Unser Ansatz: Wir fragen nicht nur, welche Beschwerden Sie haben, sondern auch, woher sie kommen können, etwa aus Umwelt, Ernährung, Stoffwechsel oder Lebensstil.
-EN: The Umweltmedizinisches Institut Stuttgart (Institute for Environmental Medicine), UMI for short, has been a private practice in Stuttgart-Vaihingen since 2023. Our approach: we ask not only which complaints you have, but also where they may come from, for example the environment, diet, metabolism or lifestyle.
+EN: The Umweltmedizinisches Institut Stuttgart (Institute for Environmental Medicine), UMI for short, has been a private clinic in Stuttgart-Vaihingen since 2023. Our approach: we ask not only which complaints you have, but also where they may come from, for example the environment, diet, metabolism or lifestyle.
 
 DE: Unter dem Dach von UMI Stuttgart arbeiten zwei Bereiche zusammen.
 EN: Under the UMI Stuttgart umbrella, two areas work together.
@@ -3087,13 +3087,13 @@ DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Check
 EN: is for people who are healthy and want to stay that way, with check-ups, infusions and advice.
 
 DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
-EN: Our small team of doctor, registered nurses and practice management takes time for you. We work with detailed consultations, modern laboratory diagnostics and procedures that we explain to you openly and clearly.
+EN: Our small team of doctor, registered nurses and clinic management takes time for you. We work with detailed consultations, modern laboratory diagnostics and procedures that we explain to you openly and clearly.
 
 DE: Unsere Räume
 EN: Our rooms
 
 DE: Patientenwartezimmer in der Praxis
-EN: Patient waiting room in the practice
+EN: Patient waiting room in the clinic
 
 DE: Das Team von UMI Stuttgart
 EN: The UMI Stuttgart team
@@ -3189,13 +3189,13 @@ DE: Verwaltung
 EN: Administration
 
 DE: Bini Göller, Praxismanagement, Dipl.-Betriebswirtin (FH)
-EN: Bini Göller, practice management, graduate in business administration (Dipl.-Betriebswirtin FH)
+EN: Bini Göller, clinic management, graduate in business administration (Dipl.-Betriebswirtin FH)
 
 DE: Bini Göller
 EN: =
 
 DE: Praxismanagement, Dipl.-Betriebswirtin (FH)
-EN: Practice management, graduate in business administration (Dipl.-Betriebswirtin FH)
+EN: Clinic management, graduate in business administration (Dipl.-Betriebswirtin FH)
 
 DE: 2003 Dipl.-Betriebswirtin (FH), Reutlingen
 EN: 2003 Graduate in business administration (Dipl.-Betriebswirtin FH), Reutlingen
@@ -3234,7 +3234,7 @@ DE: Ruhige Räume für Gespräch und Behandlung
 EN: Quiet rooms for consultation and treatment
 
 DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
-EN: Our practice in Stuttgart-Vaihingen has its own rooms for consultations, infusions, heat therapy and apheresis. Here is a first impression.
+EN: Our clinic in Stuttgart-Vaihingen has its own rooms for consultations, infusions, heat therapy and apheresis. Here is a first impression.
 
 DE: Empfang
 EN: Reception
@@ -3309,7 +3309,7 @@ DE: Assistenz- oder Fachärztin, -arzt als regelmäßige Vertretung (m/w/d)
 EN: Junior or specialist doctor as a regular locum (m/f/d)
 
 DE: Vertretung bei Urlaub, Fortbildung und Krankheit in unserer Praxis in Stuttgart-Vaihingen. Eine Einarbeitung in die INUSpherese ist inklusive.
-EN: Cover for holidays, training and sickness in our practice in Stuttgart-Vaihingen. Training in INUSpheresis® is included.
+EN: Cover for holidays, training and sickness in our clinic in Stuttgart-Vaihingen. Training in INUSpheresis® is included.
 
 DE: auf Honorarbasis
 EN: freelance
@@ -3636,7 +3636,7 @@ DE: Alle Preise sind Circa-Preise nach GOÄ, der Betrag richtet sich nach dem ta
 EN: All prices are approximate prices under the GOÄ (official German fee schedule for medical services); the amount depends on the actual scope. Laboratory costs are shown separately.
 
 DE: Was wir in der Praxis anbieten
-EN: What we offer in the practice
+EN: What we offer in the clinic
 
 DE: Welche Therapie für Sie infrage kommt, entscheiden wir gemeinsam nach dem Erstgespräch und der Diagnostik.
 EN: Which therapy is suitable for you is decided together after the first consultation and the diagnostics.
@@ -4356,13 +4356,13 @@ DE: Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung
 EN: You have already had many examinations without an explanation
 
 DE: Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt
-EN: You are looking for a practice experienced with persistent exhaustion
+EN: You are looking for a clinic experienced with persistent exhaustion
 
 DE: Sie möchten wissen, ob eine Apherese für Sie in Frage kommt
 EN: You would like to know whether apheresis could be an option for you
 
 DE: In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video.
-EN: In the practice, or by phone or video if you live outside Baden-Württemberg.
+EN: In the clinic, or by phone or video if you live outside Baden-Württemberg.
 
 DE: Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde.
 EN: Detailed medical history, examination, review of your previous results.
@@ -4488,7 +4488,7 @@ DE: Drei Verfahren, jeweils als Kur mit festem Ablauf und voraussichtlichem Prei
 EN: Three procedures, each as a course with a fixed schedule and an estimated price: whole-body hyperthermia, oxyvenation and intravascular colour laser. Every course begins with a medical consultation in which we check whether it suits you.
 
 DE: Hyperthermie-Liege in der Praxis
-EN: Hyperthermia couch in the practice
+EN: Hyperthermia couch in the clinic
 
 DE: einzeln buchbar
 EN: bookable individually
@@ -5013,7 +5013,7 @@ DE: zum Schwerpunkt
 EN: to the focus area
 
 DE: Untersuchungen in der Praxis
-EN: Examinations in the practice
+EN: Examinations in the clinic
 
 DE: Körperliche Untersuchung
 EN: Physical examination
@@ -5241,7 +5241,7 @@ DE: Gibt es vor jeder Infusion ein Arztgespräch?
 EN: Is there a medical consultation before every infusion?
 
 DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
-EN: Yes. We are a medical practice, so there is a short medical consultation before every infusion. It cannot be skipped. It is included in the price.
+EN: Yes. We are a medical clinic, so there is a short medical consultation before every infusion. It cannot be skipped. It is included in the price.
 
 DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
 EN: For which infusions is the consultation more detailed?
@@ -5605,10 +5605,10 @@ EN: That depends on your plan and the reason. For treatment of an illness, too, 
 
 # GEO-Sätze (CoCo 19.12.2026)
 DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
-EN: UMI Longevity is the doctor-led longevity practice in Stuttgart-Vaihingen, in the Vaihingen/Möhringen business park. Here you find out where you stand: with a lab profile, a measurement of your nervous system, ultrasound and a personal plan. In addition there are infusions, NAD+ and regeneration programmes, each with a medical consultation and billed under the GOÄ (official German fee schedule for medical services).
+EN: UMI Longevity is the doctor-led longevity clinic in Stuttgart-Vaihingen, in the Vaihingen/Möhringen business park. Here you find out where you stand: with a lab profile, a measurement of your nervous system, ultrasound and a personal plan. In addition there are infusions, NAD+ and regeneration programmes, each with a medical consultation and billed under the GOÄ (official German fee schedule for medical services).
 
 DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
 EN: Vitamin C infusion, Myers infusion or NAD+ in Stuttgart-Vaihingen: UMI Longevity offers 17 infusions with clearly listed ingredients. Before each infusion you talk briefly with our doctor; this is included in the price. No form in advance.
 
 DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
-EN: Always tired even though your blood results are normal? At our private practice in Stuttgart-Vaihingen we look into this medically. We take these symptoms between the findings seriously and look specifically for causes, for example in cellular energy, micronutrients, hormones and stress regulation.
+EN: Always tired even though your blood results are normal? At our private clinic in Stuttgart-Vaihingen we look into this medically. We take these symptoms between the findings seriously and look specifically for causes, for example in cellular energy, micronutrients, hormones and stress regulation.
