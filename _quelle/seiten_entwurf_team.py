@@ -1,0 +1,207 @@
+"""ENTWURF (20.12.2026, Thread „Teamseiten und Wikidata für KI-Suche vorschlagen“): eigene Profilseiten für
+Ärztin und Team (Namrata Kafle, Michaela Gusic, Evelyn Gentsch, Bini Göller), für KI-Suchen und Google (E-E-A-T).
+
+NUR VORSCHAU, auch bei Deploys aus anderen Threads (CoCo 20.12.): Die Seiten stehen in seiten.NUR_VORSCHAU,
+der Live-Bau erzeugt sie nicht und löscht ihre Ordner (rahmen.main). Die Links von „Über uns“ und den
+Team-Kacheln sind nur in der Vorschau aktiv (rahmen.LIVE) und in rahmen.nur_de() eingepackt, die
+Sprachfassungen bleiben unverändert. Gelb markiert = Angabe fehlt noch, vor Freigabe vom Team ergänzen.
+Freigabe: CoCo; danach Wächter entfernen (seiten.py, seiten_dach.team, bausteine.team_mini).
+"""
+import config as C
+from rahmen import Page, a, book, tel
+from bausteine import liste, a_img
+
+UEBER = [("ueber-uns/", "Über uns")]
+
+STIL = ('<style>.luecke{background:#fff3b0;color:#5a4300;border-radius:4px;padding:1px 6px;font-style:normal}'
+        '.tm-profil{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:48px;align-items:start}'
+        '.tm-profil .foto img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--flax)}'
+        '.tm-profil h2{margin-top:0}.tm-profil .box{margin-top:24px}'
+        '@media(max-width:760px){.tm-profil{grid-template-columns:1fr;gap:24px}.tm-profil .foto{max-width:280px}}</style>')
+
+HINWEIS = ('<section class="tight"><div class="wrap"><div class="hint"><p><b>Entwurf in der Vorschau.</b> '
+           'Diese Seite ist noch nicht freigegeben und erscheint nicht auf umi-stuttgart.de. '
+           '<span class="luecke">Gelb markiert</span> sind Angaben, die noch fehlen oder bestätigt werden müssen.</p></div></div></section>')
+
+
+def luecke(text):
+    return f'<em class="luecke">{text}</em>'
+
+
+# Je Person: Pfad, Name, Rolle, Foto, Einleitung, Schwerpunkte, Werdegang, Qualifikationen, Sprachen,
+# Persönliches, Seiten, auf denen man sie trifft, Schema-Daten (nur bestätigte Angaben!)
+PERSONEN = {
+    "kafle": dict(
+        pfad="ueber-uns/namrata-kafle", name="Namrata Kafle", rolle="Ärztliche Leitung, Ärztin für Innere Medizin",
+        foto="team-namrata-kafle.jpg",
+        titel="Namrata Kafle – Ärztin für Innere Medizin, Ärztliche Leitung | UMI Stuttgart",
+        desc="Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart in Vaihingen: Innere Medizin, Check-ups, Umweltmedizin und ärztliche Begleitung der Apherese. Werdegang und Schwerpunkte.",
+        intro=("Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, "
+               "entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin "
+               "mit Stationen in Notfallmedizin und Klinik, in Nepal und in Deutschland."),
+        schwerpunkte=["Innere Medizin und internistische Check-ups (UMI Kompass)",
+                      "Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat",
+                      "Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese",
+                      "Infusionstherapie und ärztliches Gespräch vor jeder Infusion",
+                      "Longevity-Sprechstunde und Befundgespräche",
+                      "Beschwerden, die nach einer Infektion bleiben"],
+        werdegang=["2011 Bachelor Medizin, Bangladesch " + luecke("Universität ergänzen"),
+                   "2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal",
+                   "2017 Assistenzärztin, AMEOS Gruppe Halberstadt",
+                   "2019 Approbation in Deutschland",
+                   "2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen",
+                   "2023 Assistenzärztin, Filderklinik Stuttgart",
+                   luecke("Jahr") + " Fachärztin für Innere Medizin " + luecke("bestätigen: Facharztanerkennung ja/nein, Jahr"),
+                   "seit " + luecke("Jahr") + " Ärztliche Leitung bei UMI Stuttgart"],
+        quali=[luecke("Zusatzbezeichnungen, z. B. Naturheilverfahren, Umweltmedizin, Notfallmedizin?"),
+               luecke("Fortbildungen oder Herstellerschulungen Apherese (INUSpherese®, H.E.L.P.)?"),
+               "Mitglied der Landesärztekammer Baden-Württemberg " + luecke("bestätigen")],
+        sprachen=luecke("z. B. Deutsch, Englisch, Nepali – bitte bestätigen"),
+        persoenlich=luecke("Ein Satz in eigenen Worten: Was ist Ihnen in der Arbeit mit Patientinnen und Patienten wichtig?"),
+        seiten=[("internistische-sprechstunde/", "Internistische Sprechstunde"), ("umweltmedizin/", "Umweltmedizin"),
+                ("inuspherese-zentrum-stuttgart/", "INUSpherese®-Zentrum"), ("longevity/", "UMI Longevity")],
+        knows=["Innere Medizin", "Umweltmedizin", "Apherese", "INUSpherese", "H.E.L.P.-Apherese", "Infusionstherapie", "Präventivmedizin"],
+        credential=[("Approbation als Ärztin", "2019")],
+        arzt=True),
+    "gusic": dict(
+        pfad="ueber-uns/michaela-gusic", name="Michaela Gusic",
+        rolle="Leitung INUSpherese-Zentrum, examinierte Krankenschwester, Fachrichtung Nephrologie",
+        foto="team-michaela-gusic.jpg",
+        titel="Michaela Gusic – Leitung INUSpherese®-Zentrum | UMI Stuttgart",
+        desc="Michaela Gusic leitet das INUSpherese®-Zentrum von UMI Stuttgart: examinierte Krankenschwester mit über 25 Jahren Erfahrung in Dialyse und Nephrologie.",
+        intro=("Michaela Gusic leitet unser INUSpherese®-Zentrum. Sie ist seit 1998 examinierte Krankenschwester und hat den größten Teil "
+               "ihres Berufslebens in der Dialyse verbracht, zuletzt als Leitung einer Dialysestation am Klinikum Stuttgart. "
+               "Bei der Apherese bereitet sie die Behandlung vor, legt den Zugang, überwacht Gerät und Kreislauf und ist die ganze Zeit bei Ihnen."),
+        schwerpunkte=["Durchführung und Überwachung von INUSpherese® und H.E.L.P.-Apherese",
+                      "Gefäßzugänge und Infusionen",
+                      "Betreuung am Behandlungstag, von der Vorbereitung bis zur Heimfahrt",
+                      "Abläufe, Medizinprodukte und Notfallplan der Praxis",
+                      "Qualitätsmanagement"],
+        werdegang=["1998 examinierte Krankenschwester",
+                   "1998 Dialyse, Klinikum Stuttgart",
+                   "2017 Leitung Dialysestation, Klinikum Stuttgart",
+                   "seit 2021 zertifizierte Qualitätsmanagement-Beauftragte",
+                   "seit " + luecke("Jahr") + " Leitung INUSpherese®-Zentrum bei UMI Stuttgart"],
+        quali=["Zertifizierte Qualitätsmanagement-Beauftragte (seit 2021)",
+               luecke("Fachweiterbildung Nephrologie? bitte bestätigen (bisher: Fachrichtung Nephrologie)"),
+               luecke("Herstellerschulungen INUSpherese® / H.E.L.P., Jahr?")],
+        sprachen=luecke("z. B. Deutsch, Kroatisch, Englisch – bitte bestätigen"),
+        persoenlich=luecke("Ein Satz in eigenen Worten, z. B. was Patientinnen und Patienten am Behandlungstag wissen sollten"),
+        seiten=[("inuspherese-zentrum-stuttgart/", "INUSpherese®-Zentrum"), ("medizin/help-apherese/", "H.E.L.P.-Apherese"),
+                ("longevity/infusionen/", "Infusionsmenü")],
+        knows=["Apherese", "INUSpherese", "Dialyse", "Nephrologie", "Qualitätsmanagement"],
+        credential=[("Examinierte Krankenschwester", "1998"), ("Qualitätsmanagement-Beauftragte", "2021")],
+        arzt=False),
+    "gentsch": dict(
+        pfad="ueber-uns/evelyn-gentsch", name="Evelyn Gentsch",
+        rolle="Examinierte Kinderkrankenschwester, Phytopraktikerin",
+        foto="team-evelyn-gentsch.jpg",
+        titel="Evelyn Gentsch – Examinierte Kinderkrankenschwester, Phytopraktikerin | UMI Stuttgart",
+        desc="Evelyn Gentsch betreut bei UMI Stuttgart Infusionen und Apherese und berät als Phytopraktikerin zu Heilpflanzen. Werdegang mit Kinderdialyse am Universitätsklinikum Tübingen.",
+        intro=("Evelyn Gentsch ist seit 1999 examinierte Kinderkrankenschwester, mit Stationen in der Kinderchirurgie und der Kinderdialyse "
+               "am Universitätsklinikum Tübingen. Bei UMI Stuttgart betreut sie Patientinnen und Patienten bei Infusionen und Apherese "
+               "und ist für die Hygiene der Praxis zuständig. Als Phytopraktikerin berät sie außerdem zu Heilpflanzen im Alltag."),
+        schwerpunkte=["Betreuung bei Infusionen und Apherese",
+                      "Hygiene der Praxis",
+                      "Beratung zu Heilpflanzen und Phytotherapie im Alltag (Pflanzenwissen)",
+                      "Blutentnahmen und Vorbereitung der Diagnostik"],
+        werdegang=["1999 examinierte Kinderkrankenschwester",
+                   "2001 Kinderchirurgie, Schwäbisch Hall",
+                   "2004 Kinderdialyse, Universitätsklinikum Tübingen",
+                   "2019 Hausarztpraxis Herrenberg",
+                   "2025 Ausbildung Heilpflanzenkunde und Phytotherapie " + luecke("Schule/Anbieter ergänzen"),
+                   "seit " + luecke("Jahr") + " bei UMI Stuttgart"],
+        quali=["Examinierte Kinderkrankenschwester (1999)",
+               "Phytopraktikerin (Ausbildung Heilpflanzenkunde und Phytotherapie, 2025)",
+               luecke("Weitere Fortbildungen, z. B. Hygiene, Dialyse?")],
+        sprachen=luecke("z. B. Deutsch, Englisch – bitte bestätigen"),
+        persoenlich=luecke("Ein Satz in eigenen Worten, z. B. welche Heilpflanze sie am liebsten empfiehlt und warum"),
+        seiten=[("longevity/pflanzenwissen/", "Pflanzenwissen"), ("longevity/infusionen/", "Infusionsmenü"),
+                ("inuspherese-zentrum-stuttgart/", "INUSpherese®-Zentrum")],
+        knows=["Pflege", "Kinderkrankenpflege", "Dialyse", "Phytotherapie", "Heilpflanzenkunde", "Hygiene"],
+        credential=[("Examinierte Kinderkrankenschwester", "1999")],
+        arzt=False),
+    "goeller": dict(
+        pfad="ueber-uns/bini-goeller", name="Bini Göller", rolle="Praxismanagement, Dipl.-Betriebswirtin (FH)",
+        foto="team-bini-goeller.jpg",
+        titel="Bini Göller – Praxismanagement | UMI Stuttgart",
+        desc="Bini Göller ist bei UMI Stuttgart Ihre Ansprechpartnerin für Termine, Kosten, Rechnungen und Gutscheine.",
+        intro=("Bini Göller organisiert die Praxis. Wenn Sie anrufen, einen Termin verschieben, eine Frage zu Kosten oder Erstattung haben "
+               "oder einen Gutschein einlösen möchten, landen Sie meist bei ihr. Sie ist Diplom-Betriebswirtin und hat vor UMI im Vertrieb "
+               "und Controlling großer Unternehmen gearbeitet."),
+        schwerpunkte=["Termine und Organisation", "Auskunft zu Kosten, Kostenvoranschlag und Erstattung",
+                      "Rechnungen", "Gutscheine"],
+        werdegang=["2003 Dipl.-Betriebswirtin (FH), Reutlingen",
+                   "Vertrieb und Controlling bei Bosch und der Daimler AG",
+                   "2018 Sekretariatsleitung, Institut für Psychoanalyse der DPG Stuttgart",
+                   "seit " + luecke("Jahr") + " Praxismanagement bei UMI Stuttgart"],
+        quali=["Diplom-Betriebswirtin (FH)"],
+        sprachen=luecke("z. B. Deutsch, Englisch – bitte bestätigen"),
+        persoenlich=luecke("Vollständiger Vorname für die Seite? (Bini oder ausgeschrieben) und ein Satz in eigenen Worten"),
+        seiten=[("terminvereinbarung/", "Termin und Kontakt"), ("kosten/", "Kosten und Erstattung"), ("gutscheine/", "Gutscheine")],
+        knows=["Praxismanagement", "Abrechnung", "Organisation"],
+        credential=[("Diplom-Betriebswirtin (FH)", "2003")],
+        arzt=False),
+}
+
+
+def praxis_ld():
+    return {"@type": "MedicalClinic", "@id": C.DOMAIN + "/#praxis", "name": "UMI Stuttgart", "alternateName": C.NAME_LANG,
+            "url": C.DOMAIN + "/", "telephone": C.TEL_INTL,
+            "address": {"@type": "PostalAddress", "streetAddress": C.STRASSE, "postalCode": C.PLZ,
+                        "addressLocality": "Stuttgart", "addressRegion": "Baden-Württemberg", "addressCountry": "DE"}}
+
+
+def person_ld(p):
+    url = f"{C.DOMAIN}/{p['pfad']}/"
+    person = {"@type": "Person", "@id": url + "#person", "name": p["name"], "url": url, "jobTitle": p["rolle"],
+              "image": f"{C.DOMAIN}/assets/img/{p['foto']}", "worksFor": praxis_ld(), "knowsAbout": p["knows"],
+              "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n, "dateCreated": j} for n, j in p["credential"]]}
+    lds = [{"@context": "https://schema.org", "@type": "ProfilePage", "url": url, "inLanguage": "de",
+            "mainEntity": person}]
+    if p["arzt"]:
+        lds.append({"@context": "https://schema.org", "@type": "IndividualPhysician", "name": p["name"], "url": url,
+                    "image": person["image"], "telephone": C.TEL_INTL, "address": praxis_ld()["address"],
+                    "practicesAt": {"@id": C.DOMAIN + "/#praxis"}})
+    return lds
+
+
+def profil(key):
+    p = PERSONEN[key]
+
+    def body():
+        seiten = " · ".join(a(z, t) for z, t in p["seiten"])
+        html = f"""{STIL}{HINWEIS}
+<section class="hero"><div class="wrap"><div>
+{{{{CRUMBS}}}}<span class="eyebrow">Team · UMI Stuttgart</span>
+<h1>{p['name']}</h1>
+<p class="lead">{p['rolle']}</p></div></div></section>
+<section class="bg-white"><div class="wrap"><div class="tm-profil">
+<div class="foto"><img src="{a_img(p['foto'])}" alt="{p['name']}, {p['rolle']}" width="480" height="720"></div>
+<div><h2>Über {p['name'].split()[0]}</h2><p>{p['intro']}</p>
+<p><i>„{p['persoenlich']}“</i></p>
+<div class="box"><h3>Schwerpunkte bei UMI</h3>{liste(p['schwerpunkte'])}</div>
+<div class="box"><h3>Werdegang</h3>{liste(p['werdegang'], '')}</div>
+<div class="box"><h3>Qualifikationen</h3>{liste(p['quali'], '')}</div>
+<div class="box"><h3>Sprachen</h3><p style="margin:0">{p['sprachen']}</p></div>
+<p style="margin-top:24px">Hier treffen Sie {p['name'].split()[0]}: {seiten}</p>
+<div class="btns" style="margin-top:20px">{book('Termin buchen')}{tel('btn ghost', 'Anrufen: ' + C.TEL)}</div>
+<p style="margin-top:24px">{a('ueber-uns/#team', '← Zum ganzen Team')}</p>
+</div></div></div></section>"""
+        return html, person_ld(p)
+    return body
+
+
+PAGES = [Page(p["pfad"], p["titel"], p["desc"], profil(k), nav="ueber", crumbs=UEBER + [(None, p["name"])])
+         for k, p in PERSONEN.items()]
+
+# Name -> Profil-Pfad, für die Vorschau-Links auf „Über uns“ und in den Team-Kacheln
+PROFIL = {p["name"]: p["pfad"] + "/" for p in PERSONEN.values()}
+
+
+def profil_link(name):
+    """Vorschau-Link „Zum Profil“ (nur deutsche Vorschau; live und in Sprachfassungen leer)."""
+    import rahmen as _r
+    if _r.LIVE or name not in PROFIL:
+        return ""
+    return _r.nur_de(f'<p style="margin-top:8px">{a(PROFIL[name], "Zum Profil →")}</p>')

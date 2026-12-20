@@ -675,6 +675,12 @@ TEAM = [
 ]
 
 
+def _profil_link(name):
+    # ENTWURF 20.12.2026, NUR VORSCHAU: Link auf die Profilseite (live und in Sprachfassungen leer)
+    import seiten_entwurf_team
+    return seiten_entwurf_team.profil_link(name)
+
+
 def team():
     groups = []
     lds = []
@@ -684,7 +690,7 @@ def team():
             ini = "".join(w[0] for w in name.replace("Dr. med. ", "").split()[:2])
             ph = f'<img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720">' if img else ini
             det = ("<details><summary>Werdegang</summary>" + liste(cv, "") + "</details>") if cv else ""
-            cards.append(f'<div class="person"><div class="ph">{ph}</div><div class="tx"><h3>{name}</h3><p>{role}</p>{det}</div></div>')
+            cards.append(f'<div class="person"><div class="ph">{ph}</div><div class="tx"><h3>{name}</h3><p>{role}</p>{det}{_profil_link(name)}</div></div>')
             if "Ärzt" in role or "Fachärztin" in role:
                 lds.append({"@context": "https://schema.org", "@type": "Physician", "name": name,
                             "description": role, "worksFor": {"@type": "MedicalClinic", "name": "UMI Stuttgart"}})

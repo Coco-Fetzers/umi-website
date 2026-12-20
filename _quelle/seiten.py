@@ -31,3 +31,10 @@ import seiten_entwurf_mecfs
 NUR_VORSCHAU += [p.path for p in seiten_entwurf_mecfs.PAGES]
 if not _r.LIVE:
     PAGES += seiten_entwurf_mecfs.PAGES
+
+# ENTWURF 20.12.2026 (Thread „Teamseiten und Wikidata für KI-Suche vorschlagen“): Profilseiten für Ärztin und Team.
+# NUR VORSCHAU, eigene Liste. CoCo: darf auch bei anderen Deploys NIE mit live gehen, nur nach ihrer ausdrücklichen Freigabe.
+import seiten_entwurf_team
+NUR_VORSCHAU += [p.path for p in seiten_entwurf_team.PAGES]
+if not _r.LIVE:
+    PAGES += seiten_entwurf_team.PAGES
