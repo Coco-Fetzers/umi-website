@@ -898,8 +898,8 @@ def studien():
 
 
 PAGES = [
-    Page("", "UMI Stuttgart · Umweltmedizinisches Institut und INUSpherese-Zentrum",
-         "Umweltmedizinisches Institut Stuttgart, Privatpraxis in Stuttgart-Vaihingen: UMI Medizin für Menschen mit Beschwerden, UMI Longevity für alle, die gesund bleiben wollen. INUSpherese, H.E.L.P., Diagnostik.",
+    Page("", "UMI Stuttgart – Privatpraxis für Umweltmedizin in Vaihingen",
+         "UMI Stuttgart, Privatpraxis in Stuttgart-Vaihingen: Umweltmedizin, INUSpherese® (Blutwäsche), H.E.L.P., Labordiagnostik und Longevity. Preise vorab, Termin online.",
          start),
     Page("gutscheine", "Gesundheitsgutschein Stuttgart: Wertgutscheine · UMI",
          "Schenken Sie Zeit für Gesundheit: Wertgutscheine von UMI Stuttgart ab 50 €, für alle Leistungen, 3 Jahre gültig. Als PDF per E-Mail.",
@@ -919,8 +919,8 @@ PAGES = [
     Page("gutscheinbedingungen", "Gutscheinbedingungen · UMI Stuttgart",
          "Bedingungen für Wertgutscheine von UMI Stuttgart: Gültigkeit, Einlösung, Restwert, Übertragbarkeit.",
          gutscheinbedingungen, crumbs=[("gutscheine/", "Gutscheine"), (None, "Bedingungen")]),
-    Page("kosten", "Blutwäsche Kosten, GOÄ und Erstattung · UMI Stuttgart",
-         "Was kosten Apherese, Hyperthermie und Longevity Kompass? Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch, Hilfe beim Erstattungsantrag.",
+    Page("kosten", "Was kostet eine Blutwäsche? Preise in Stuttgart · UMI",
+         "Blutwäsche (INUSpherese®) ca. 2.575 € je Behandlung, Aufklärungsgespräch ca. 185 €. Alle Preise nach GOÄ vorab, Kostenvoranschlag und Hilfe bei der Erstattung.",
          kosten, crumbs=[(None, "Kosten und Erstattung")]),
     Page("terminvereinbarung", "Termin vereinbaren · UMI Stuttgart",
          f"Termin bei UMI Stuttgart online über Doctolib buchen, telefonisch unter {C.TEL} oder per E-Mail. Vorgespräch bei Wohnort außerhalb Baden-Württembergs auch per Telefon oder Video.",
@@ -928,8 +928,8 @@ PAGES = [
     Page("ihr-besuch", "Ihr Besuch bei uns: Anfahrt und Ablauf · UMI Stuttgart",
          "Anfahrt, Parken und Ablauf Ihres Termins bei UMI Stuttgart in Stuttgart-Vaihingen. Was Sie mitbringen sollten und wie lange Behandlungen dauern.",
          besuch, crumbs=[(None, "Ihr Besuch bei uns")]),
-    Page("ueber-uns", "Team · UMI Stuttgart",
-         "Lernen Sie das Team von UMI Stuttgart kennen: Ärztin, Heilpraktikerin und examinierten Krankenschwestern mit Dialyse- und Apherese-Erfahrung.",
+    Page("ueber-uns", "Ärztin und Team · UMI Stuttgart-Vaihingen",
+         "Das Team von UMI Stuttgart: Ärztin Namrata Kafle, Heilpraktikerin Aurelia Bürgler und examinierte Krankenschwestern mit Dialyse- und Apherese-Erfahrung.",
          team, nav="ueber", crumbs=[(None, "Über uns")]),
     Page("praxis", "Unsere Räume · UMI Stuttgart",
          "Eindrücke aus der Praxis von UMI Stuttgart in Stuttgart-Vaihingen: Empfang, Sprechzimmer, Behandlungszimmer, Infusionsraum, INUSpherese-Raum.",
