@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel, nur_de, nur_fremd
 from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
@@ -266,7 +266,7 @@ def gutschein_wunschbetrag():
  var M=__M__,URL=__U__,f=document.getElementById('wb-form');if(!f)return;
  var inp=document.getElementById('wb-betrag'),err=document.getElementById('wb-fehler');
  var q=new URLSearchParams(location.search);var m=q.get('motiv');
- if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}
+ if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}__BETRAG__
  function motiv(){return f.querySelector('input[name=motiv]:checked').value;}
  function fmt(v){return String(v).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');}
  function zeigen(){var v=parseInt(inp.value,10),k=document.getElementById('wb-karte'),mm=M[motiv()];
@@ -283,7 +283,7 @@ def gutschein_wunschbetrag():
   location.href=URL+'?client_reference_id='+encodeURIComponent(motiv()+'-'+v)+'&__prefilled_amount='+(v*100);});
  zeigen();
 })();
-</script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or ""))
+</script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or "")).replace("__BETRAG__", "" if LIVE else "var bq=parseInt(q.get('betrag'),10);if(bq>=50)inp.value=bq;")
     return f"""{css}{hero('Gutschein · Wunschbetrag', 'Ihr Wunschbetrag', 'Wählen Sie Motiv und Betrag ab 50 €. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.')}
 <section class="bg-white"><div class="wrap"><div class="wb">
 <div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 50 €"><div><div class="vname" id="wb-name">{g[1]}</div><div class="vline" id="wb-zeile">{g[2]}</div></div>
@@ -384,10 +384,37 @@ def gutscheine():
                      'Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.</p>'
                      '<script>(function(){var e=document.currentScript.previousElementSibling;'
                      'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
+    # ENTWURF 20.12.2026, NUR VORSCHAU (CoCo: zuerst nur Vorschau, live erst mit ihrem OK): neue Überschrift,
+    # Frist-Zeile, „Beliebt zum Verschenken“, „Was die beschenkte Person erwartet“, Sicherheitssatz. Nur deutsch.
+    h1_alt = '<h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>'
+    h1_gs, gs_neu = h1_alt, ""
+    if not LIVE:
+        h1_gs = (nur_de('<h1>Zeit für Gesundheit.<br><em>Für alle, die Ihnen wichtig sind.</em></h1>') + nur_fremd(h1_alt))
+        if weihnacht:
+            weihnacht = nur_de(
+                f'<p class="note gs-weihnacht gs-frist" data-bis="{_g["bis"]}"><b>Noch kein Geschenk?</b> Bis 23.12. bestellen und sofort ausdrucken.</p>'
+                '<script>(function(){var e=document.currentScript.previousElementSibling;'
+                'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>') + nur_fremd(weihnacht)
+        wb = "gutscheine/wunschbetrag/?motiv=gesundheit&betrag="
+        bsp = [("Eine NAD+-Infusion", price('nad_infusion')),
+               ("Den Longevity Kompass", "ca. " + C.PAKET_PREISE_NEU["Longevity Kompass"][0]),
+               ("Eine Infusion aus dem Menü", "ab " + price('infusion_ab'))]
+        betr = [int("".join(ch for ch in pr if ch.isdigit())) for _, pr in bsp]
+        kacheln = "".join(f'<a class="gs-bsp-k" href="{rel(wb + str(b))}"><b>{t}</b><span>{pr}</span><span class="gs-bsp-l">Als Wunschbetrag schenken →</span></a>'
+                          for (t, pr), b in zip(bsp, betr))
+        gs_neu = nur_de(f"""<div class="gs-beliebt"><h2>Beliebt zum Verschenken</h2>
+<div class="gs-bsp">{kacheln}</div>
+<p class="small muted">Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.</p></div>
+<div class="gs-erwartet"><h2>Was die beschenkte Person erwartet</h2>
+<ul><li>Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.</li>
+<li>Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.</li>
+<li>Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.</li>
+<li>Drei Jahre Zeit, in Ruhe einen Termin zu finden.</li></ul>
+<p class="gs-sicher"><b>Kann man nicht falsch schenken:</b> Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.</p></div>""")
     body = f"""
 <section class="hero gs-hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
-<h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
+{h1_gs}
 {weihnacht}
 <div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
 <ul class="gs-vorteile"><li>Mit Gutscheinnummer meist in wenigen Stunden per E-Mail</li><li>3 Jahre gültig, für alle Leistungen</li><li>Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna</li></ul></div>
@@ -395,7 +422,7 @@ def gutscheine():
 
 <section class="bg-white gs-werte" id="werte"><div class="wrap">
 <h2 class="sr-only">Drei feste Werte und ein Wunschbetrag</h2>
-{voucher_cards('g')}
+{voucher_cards('g')}{gs_neu}
 <details class="weitere-motive"><summary>Weitere Motive</summary>
 <div style="margin-top:20px">{voucher_cards('l')}</div></details>
 {gk_lightbox()}

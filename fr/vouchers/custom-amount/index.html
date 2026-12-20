@@ -81,7 +81,7 @@
 <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../../assets/css/umi.css?v=fb3c8fe7">
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=81182fb8">
 <link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=baac6db9">
 <meta name="theme-color" content="#F7F3ED">
 
@@ -150,7 +150,7 @@
  var M={"gesundheit": ["Gesundheit nach Wunsch", "Ein Wert ganz nach Ihrem Wunsch."], "longevity": ["Aufbruch", "Ein Geschenk an Ihr zukünftiges Ich."]},URL="https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",f=document.getElementById('wb-form');if(!f)return;
  var inp=document.getElementById('wb-betrag'),err=document.getElementById('wb-fehler');
  var q=new URLSearchParams(location.search);var m=q.get('motiv');
- if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}
+ if(m&&M[m]){var r=f.querySelector('input[value="'+m+'"]');if(r)r.checked=true;}var bq=parseInt(q.get('betrag'),10);if(bq>=50)inp.value=bq;
  function motiv(){return f.querySelector('input[name=motiv]:checked').value;}
  function fmt(v){return String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
  function zeigen(){var v=parseInt(inp.value,10),k=document.getElementById('wb-karte'),mm=M[motiv()];
