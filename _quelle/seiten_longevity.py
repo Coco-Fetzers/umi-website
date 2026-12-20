@@ -3,6 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin 
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box
 from seiten_medizin import kuren_html
 import config as C
+import rahmen as _r
 from seiten_pakete import LAB_LONGEVITY, profil_aufklapp
 
 LON = [("longevity/", "UMI Longevity")]
@@ -13,7 +14,7 @@ def card(t, tag, n, d, p, more="Mehr erfahren →"):
     return a(t, f'<span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p>{pr}<span class="more">{more}</span>', "card")
 
 
-def longevity():
+def _longevity_alt():
     PF_KARTE = f"""{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}"""
     AP_BLOCK = f"""<div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
 {card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>"""
@@ -51,7 +52,7 @@ def longevity():
 {gutschein_hinweis(True)}"""
 
 
-def check():
+def _check_alt():
     return paket(
         termin_url=dtermin("checkups"),
         eyebrow="Paket · UMI Longevity", line="lon", du=True,
@@ -277,6 +278,165 @@ def preise():
     book('Termin buchen') + a('kosten/', 'Kosten und Erstattung', 'btn ghost'), 'lon')}
 {SP.preisuebersicht()}
 {gutschein_hinweis(True)}"""
+
+
+# ---------------------------------------------------------------------------------------------------------
+# ENTWURF 20.12.2026, NUR VORSCHAU (Thread „Longevity-Seite nach Lanserhof-Vorbild schärfen“, CoCo 20.12.):
+# Longevity-Übersicht und Longevity Kompass im Lanserhof-Muster (Zitat, biologisches Alter, belegte Zahlen,
+# „Was dich erwartet“, ein klarer Einstieg, Schlusstext). Der Live-Bau (rahmen.LIVE) liefert unverändert die
+# alte Fassung (_longevity_alt, _check_alt). In der Vorschau steht der Entwurf nur auf der deutschen Seite
+# (rahmen.nur_de); die Fremdsprachen zeigen weiter die alte, übersetzte Fassung (rahmen.nur_fremd).
+# Zitate sind Entwürfe, Freigabe durch Namrata Kafle offen. Live erst nach ausdrücklicher Freigabe durch CoCo.
+# ---------------------------------------------------------------------------------------------------------
+
+_ENTWURF_CSS = """<style>
+.lz-zitat{text-align:center;max-width:820px;margin:0 auto}
+.lz-zitat blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.3;color:var(--ink,#1f2d33)}
+.lz-zitat blockquote span{display:block}
+.lz-zitat figcaption{margin-top:18px;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;opacity:.75}
+.lz-entwurf{display:inline-block;background:#fff3b0;color:#5a4a00;font-size:.8rem;padding:2px 8px;border-radius:4px;margin-top:10px}
+.lz-zahlen{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.lz-zahlen div{border-top:1px solid rgba(0,0,0,.15);padding-top:16px}
+.lz-zahlen b{display:block;font-family:var(--serif);font-size:2.2rem;font-weight:400;line-height:1.1;margin-bottom:8px}
+.lz-quellen{font-size:.8rem;opacity:.75;margin-top:20px;max-width:none}
+.lz-quellen p{margin:0 0 4px}
+.lz-erwartet{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:20px 40px}
+.lz-erwartet li b{display:block;font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.25;margin-bottom:6px}
+.lz-start{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start;margin-top:24px}
+.lz-start .card{min-height:0}
+.lz-mini>a{display:block;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.12)}
+@media (max-width:760px){.lz-zahlen,.lz-erwartet,.lz-start{grid-template-columns:1fr}}
+</style>"""
+
+
+def _zitat(z1, z2, wer, rolle, bg="bg-white"):
+    return f"""<section class="{bg}"><div class="wrap"><figure class="lz-zitat">
+<blockquote><span>„{z1}</span><span>{z2}“</span></blockquote>
+<figcaption>{wer} · {rolle}</figcaption>
+<span class="lz-entwurf">Zitat-Entwurf, Freigabe durch {wer} offen</span>
+</figure></div></section>"""
+
+
+def _vorschau_mix(neu, alt):
+    """Deutscher Entwurf + alte Fassung für die Fremdsprachen, mit Markern für Bildband und Pakete (rahmen.render)."""
+    def marker(s):
+        if "<!--PAKETE-->" not in s:
+            k = s.find('<section class="faq')
+            if k >= 0:
+                s = s[:k] + "<!--PAKETE-->" + s[k:]
+        if "<!--BILDBAND-->" not in s:
+            k1 = s.find("</section>")
+            k2 = s.find("</section>", k1 + 10) if k1 >= 0 else -1
+            if k2 >= 0:
+                s = s[:k2 + 10] + "<!--BILDBAND-->" + s[k2 + 10:]
+        return s
+    neu = neu.replace(_r.NUR_DE[0], "").replace(_r.NUR_DE[1], "")  # keine verschachtelten nur-de-Marker (Team-Links)
+    return _r.nur_de(_ENTWURF_CSS + marker(neu)) + _r.nur_fremd(marker(alt))
+
+
+BIO_PROZESSE = [
+    ("Zellenergie", "Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.", "Mitochondrienfunktion, Coenzym Q10"),
+    ("Oxidativer Stress", "Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.", "Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL"),
+    ("Stille Entzündung", "Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.", "Interleukin-6, hs-CRP"),
+    ("Stoffwechsel", "Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.", "HbA1c, HOMA-Index, Blutfette"),
+    ("Nervensystem", "Wie gut du zwischen Anspannung und Erholung wechselst.", "Messung des vegetativen Nervensystems (VNS)"),
+    ("Organe", "Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.", "Ultraschall des Oberbauchs, Leber- und Nierenwerte"),
+]
+
+
+def _longevity_entwurf():
+    prozesse = "".join(f'<div class="card"><span class="tag">{t}</span><p>{d}</p><p class="small muted" style="margin:0">Im Kompass: {w}</p></div>'
+                       for t, d, w in BIO_PROZESSE)
+    erwartet = "".join(f"<li><b>{t}</b>{x}</li>" for t, x in [
+        ("Am Anfang steht das Gespräch.", "Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit."),
+        ("Du weißt, was gemessen wird.", "Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist."),
+        ("Befunde werden erklärt, nicht verschickt.", "In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt."),
+        ("Dein Plan passt in deinen Alltag.", "Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe."),
+        ("Wir sagen auch, was du nicht brauchst.", "Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir."),
+        ("Du siehst deine Entwicklung in Zahlen.", "Nach drei oder sechs Monaten messen wir nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel."),
+    ])
+    start = f"""<div class="lz-start">
+{card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.', price_labor('longevity_check'), 'Zum Longevity Kompass →')}
+<div class="lz-mini"><h3 style="margin-top:0">Oder gezielter</h3>
+{a('longevity/check/#pakete', '<b>Longevity Kompass Plus</b><br><span class="small muted">zusätzlich Schwermetalle</span>')}
+{a('longevity/supplement-analyse/', '<b>Nährstoff-Kompass</b><br><span class="small muted">nur Mikronährstoffe, mit Prüfung deiner Präparate</span>')}
+<p class="small muted" style="margin:16px 0 0">Du bist oft erschöpft oder hast Beschwerden? Dann ist {a('energie-check/', 'der Energie-Kompass in UMI Medizin')} der bessere Start.</p></div>
+</div>"""
+    return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
+    'Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.',
+    book('Longevity-Gespräch buchen', url=dtermin('checkups')) + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
+{_zitat('Biologisches Alter ist keine einzelne Zahl auf dem Befund.', 'Es zeigt sich in Entzündung, Zellenergie und Stoffwechsel. Genau dort schauen wir hin.', 'Namrata Kafle', 'Ärztliche Leitung UMI Stuttgart')}
+<!--BILDBAND-->
+<section class="bg-soft" id="biologisches-alter"><div class="wrap"><span class="eyebrow">Biologisches Alter</span><h2>Wie alt ist dein Körper wirklich?</h2>
+<div style="max-width:760px"><p>Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.</p>
+<p>Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.</p></div>
+<div class="grid g3" style="margin-top:24px">{prozesse}</div>
+<p style="margin-top:20px">Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.</p></div></section>
+<section class="bg-white"><div class="wrap"><span class="eyebrow">Warum Longevity</span><h2>Longevity, ärztlich erklärt.</h2>
+<p style="max-width:760px">Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.</p>
+<div class="lz-zahlen">
+<div><b>bis zu 14 Jahre</b>mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹</div>
+<div><b>mind. 80 %</b>der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²</div>
+<div><b>etwa ¼</b>der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³</div>
+</div>
+<div class="lz-quellen"><p>¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.</p>
+<p>² WHO (2005): Preventing Chronic Diseases – A Vital Investment.</p>
+<p>³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.</p></div></div></section>
+<section><div class="wrap"><span class="eyebrow">Ablauf</span><h2>Was dich bei uns erwartet.</h2><ul class="lz-erwartet">{erwartet}</ul></div></section>
+<section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Messen. Verstehen.</h2>{start}
+<p class="small muted" style="margin:20px 0 0;max-width:none">Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div></section>
+<!--PAKETE-->
+<section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Auftanken. Mit ärztlichem Blick.</h2>
+<div class="grid g3" style="margin-top:24px">
+{card('longevity/infusionen/', 'Menü', 'Infusionsmenü', '17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.', 'ab ca. ' + price('infusion_ab', ''))}
+{card('longevity/nad-infusion/', 'Infusion', 'NAD+-Infusion und NAD+-Kur', 'NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.', price('nad_infusion') + ' je Infusion')}
+{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', 'ab ca. ' + price('hyperthermie_sitzung', ''))}
+</div></div></section>
+<section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2 gleich">
+<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>
+{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}</div>
+</div></div></section>
+<section><div class="wrap"><div style="max-width:760px"><h2>Longevity in Stuttgart, ärztlich begleitet</h2>
+<p>Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.</p>
+<p>Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.</p>
+<p>Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.</p></div></div></section>
+{gutschein_hinweis(True)}"""
+
+
+def longevity():
+    alt = _longevity_alt()
+    if _r.LIVE:
+        return alt
+    return _vorschau_mix(_longevity_entwurf(), alt)
+
+
+def _check_entwurf():
+    body, ld = _check_alt()
+    zitat = _zitat('Ein Laborwert ist eine Momentaufnahme.', 'Entscheidend ist, was wir gemeinsam daraus machen.', 'Namrata Kafle', 'Ärztliche Leitung UMI Stuttgart', bg="bg-soft")
+    bio = """<section class="tight"><div class="wrap"><div class="box hervor"><h3>Und das biologische Alter?</h3>
+<p style="margin:0">Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.</p></div></div></section>"""
+    alt_lead = ("Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, "
+                "Mikronährstoffe und dein Nervensystem. Danach bekommst du einen persönlichen Plan.")
+    neu_lead = ("Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: "
+                "Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.")
+    body = body.replace(alt_lead, neu_lead, 1)
+    for a_, b_ in [("<b>Longevity-Gespräch</b> Ziele, Vorgeschichte, Lebensstil.", "<b>Mit deiner Geschichte beginnen.</b> Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil."),
+                   ("<b>Blutabnahme und VNS-Messung</b> am selben Termin, nüchtern.", "<b>Genauer hinsehen.</b> Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern."),
+                   ("<b>Auswertung</b> nach etwa zwei bis drei Wochen", "<b>Befunde gemeinsam besprechen.</b> Nach etwa zwei bis drei Wochen"),
+                   ("<b>Check-in</b> nach 3 oder 6 Monaten, wenn du magst.", "<b>Nachmessen.</b> Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.")]:
+        body = body.replace(a_, b_, 1)
+    k = body.find("</section>") + len("</section>")  # nach dem Hero
+    body = body[:k] + zitat + "<!--BILDBAND-->" + bio + body[k:]
+    return body, ld
+
+
+def check():
+    alt, ld = _check_alt()
+    if _r.LIVE:
+        return alt, ld
+    neu, ld_neu = _check_entwurf()
+    return _vorschau_mix(neu, alt), ld_neu
+
 
 
 PAGES = [

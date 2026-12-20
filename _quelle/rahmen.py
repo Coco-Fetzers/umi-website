@@ -352,6 +352,14 @@ NUR_DE = ("<!--nur-de-->", "<!--/nur-de-->")
 def nur_de(html):
     return NUR_DE[0] + html + NUR_DE[1]
 
+# ENTWURF 20.12.2026, NUR VORSCHAU: Gegenstück zu NUR_DE. Inhalt nur in den Fremdsprachen (alte Fassung einer Seite,
+# solange der deutsche Entwurf noch nicht übersetzt ist). Die deutsche Seite entfernt diese Teile in render().
+NUR_FREMD = ("<!--nur-fremd-->", "<!--/nur-fremd-->")
+
+
+def nur_fremd(html):
+    return NUR_FREMD[0] + html + NUR_FREMD[1]
+
 # Ausklappmenüs: (Gruppe oder None, [(Ziel, Text)])
 DROPDOWNS = {
     "therapien": [
@@ -527,14 +535,17 @@ def render(page):
     if page.path in getattr(C, "FOTOS", {}):
         f, alt = C.FOTOS[page.path]
         img = f'<div class="hero-img"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="1200" height="800" fetchpriority="high"></div>'
-        body = re.sub(r'<div class="hero-mark">.*?</div>', lambda m: img, body, count=1, flags=re.S)
+        body = re.sub(r'<div class="hero-mark">.*?</div>', lambda m: img, body, count=0 if NUR_FREMD[0] in body else 1, flags=re.S)
     if page.path in getattr(C, "BILDBAND", {}):
         f, alt = C.BILDBAND[page.path]
         band = f'<section class="bildband"><img src="{rel("assets/img/fotos/" + f)}" alt="{alt}" width="2000" height="800" loading="lazy"></section>'
-        k1 = body.find('</section>')
-        k2 = body.find('</section>', k1 + 10) if k1 >= 0 else -1
-        if k2 >= 0:
-            body = body[:k2 + 10] + band + body[k2 + 10:]
+        if '<!--BILDBAND-->' in body:  # Vorschau-Entwürfe mit deutscher und fremdsprachiger Fassung (20.12.2026)
+            body = body.replace('<!--BILDBAND-->', band)
+        else:
+            k1 = body.find('</section>')
+            k2 = body.find('</section>', k1 + 10) if k1 >= 0 else -1
+            if k2 >= 0:
+                body = body[:k2 + 10] + band + body[k2 + 10:]
     import seiten_pakete
     if page.path in seiten_pakete.AUF_SEITEN:
         namen, titel = seiten_pakete.AUF_SEITEN[page.path]
@@ -544,11 +555,15 @@ def render(page):
                            ("Auf Wunsch erhalten Sie vorab einen Kostenvoranschlag.", "Auf Wunsch bekommst du vorab einen Kostenvoranschlag.")]:
                 blk = blk.replace(a_, b_)
         k = body.find('<!--PAKETE-->')
-        if k < 0:
+        if body.count('<!--PAKETE-->') > 1:  # Vorschau-Entwurf: Pakete in deutscher und fremdsprachiger Fassung
+            body = body.replace('<!--PAKETE-->', blk + '<!--PAKETE-->')
+            k = -2
+        elif k < 0:
             k = body.find('<section class="faq')
-        if k < 0:
+        if k == -1:
             k = body.rfind('<section')
-        body = body[:k] + blk + body[k:]
+        if k != -2:
+            body = body[:k] + blk + body[k:]
     if page.path in _ALT:  # Sprachfassungen dieser Seite (sprachen.py)
         import sprachen
         for lang, ziel in _ALT[page.path].items():
@@ -560,6 +575,8 @@ def render(page):
                 ld.append(f)
             _dokument(page, b, ld, lang, ziel)
         _current["path"] = "" if page.path == "404" else page.path
+    if NUR_FREMD[0] in body:
+        body = re.sub(r'<!--nur-fremd-->.*?<!--/nur-fremd-->', '', body, flags=re.S)
     return _dokument(page, body, lds, "de", page.path)
 
 

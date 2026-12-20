@@ -42,6 +42,12 @@ def kosten_box(du=False, extra=""):
     return f"""<div class="box"><h3>Kosten</h3><p>{txt}</p>{extra}<p style="margin:0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p></div>"""
 
 
+def _profil_link(name):
+    # ENTWURF 20.12.2026, NUR VORSCHAU: Link auf die Profilseite (live und in Sprachfassungen leer)
+    import seiten_entwurf_team
+    return seiten_entwurf_team.profil_link(name)
+
+
 def team_mini(names, du=False):
     data = {
         "kafle": ("Namrata Kafle", "Ärztliche Leitung, Ärztin für Innere Medizin", "team-namrata-kafle.jpg"),
@@ -53,7 +59,7 @@ def team_mini(names, du=False):
     for n in names:
         name, role, img = data[n]
         cards.append(f"""<div class="person"><div class="ph"><img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720"></div>
-<div class="tx"><h3>{name}</h3><p>{role}</p></div></div>""")
+<div class="tx"><h3>{name}</h3><p>{role}</p>{_profil_link(name)}</div></div>""")
     head = "Wer dich betreut" if du else "Wer Sie betreut"
     return f"""<section><div class="wrap"><h2>{head}</h2><div class="team" style="grid-template-columns:repeat(auto-fill,minmax(200px,240px))">{''.join(cards)}</div>
 <p style="margin-top:20px">{a('ueber-uns/', 'Das ganze Team kennenlernen')}</p></div></section>"""
