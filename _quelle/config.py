@@ -81,7 +81,8 @@ GUTSCHEIN_LINKS = {
     "450": "https://buy.stripe.com/4gM4gy90R2Q89cMaD26kg04",  # LIVE 10.12.2026
     "500": "https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",  # LIVE seit 10.12.2026 (plink_1UlBZJ…), Wunschbetrag 50–10.000 €, Vorschlag 100 €
 }
-GUTSCHEIN_LIEFERZEIT = "innerhalb von 24 Stunden, am Wochenende am nächsten Werktag"
+# CoCo 20.12.2026: Mails bleiben Entwürfe, Team verschickt mehrmals täglich (Vorschlag, Freigabe offen)
+GUTSCHEIN_LIEFERZEIT = "meist innerhalb weniger Stunden, spätestens nach 24 Stunden"
 
 # ------------------------------------------------------------ Cookie-Banner und Statistik (Google Consent Mode v2)
 # Container-ID des Google Tag Managers, z. B. "GTM-ABC1234". None = kein Banner, kein Consent-Skript, kein Fußlink

@@ -735,3 +735,27 @@ details.profil-auf ul.punkte li::before{content:none}
 .schliesszeit{background:var(--slate-deep);color:#fff;font-size:14px;line-height:1.45}
 .schliesszeit .wrap{padding-top:8px;padding-bottom:8px;text-align:center}
 .schliesszeit a{color:#fff;font-weight:600;white-space:nowrap}
+
+/* Gutscheinseite: Vorschlag 20.12.2026 (Analyse „Warum keine Käufe“): echte Karte, Beispiel je Wert, Vertrauen, In-App-Hinweis */
+.gs-hero .wrap{align-items:center}
+.gs-karte{margin:0;justify-self:center;width:min(460px,100%)}
+.gs-karte img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(46,58,66,.22);transform:rotate(-3deg)}
+.gs-vorteile{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px;font-size:16px}
+.gs-vorteile li::before{content:"✓ ";color:var(--slate-deep);font-weight:700}
+.voucher-item .vbsp{margin:0;font-size:14px;line-height:1.35;color:var(--muted)}
+.gs-vertrauen{display:grid;grid-template-columns:240px 1fr 120px;gap:20px;align-items:center;margin-top:28px;padding:18px;background:var(--shell);border:1px solid var(--flax);border-radius:var(--radius)}
+.gs-vertrauen img{width:100%;height:auto;border-radius:12px;object-fit:cover}
+.gs-v-aerztin{border-radius:50%!important;aspect-ratio:1;object-position:top}
+.gs-v-text p{margin:0 0 8px}
+.gs-v-zeile{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted);margin:0!important}
+.gs-inapp{margin-top:10px;padding:12px 16px;border-radius:12px;background:#FFF6E0;border:1px solid #E8D29A;font-size:15px}
+.gs-inapp p{margin:0}
+@media (max-width:900px){
+  .gs-karte{display:none}
+  .gs-vorteile{display:none}
+  .voucher-item .vbsp{font-size:12.5px}
+  .gs-vertrauen{grid-template-columns:72px 1fr;gap:12px;padding:12px}
+  .gs-v-foto{display:none}
+  .gs-v-aerztin{grid-column:1;grid-row:1}
+  .gs-v-text{grid-column:2;grid-row:1;font-size:14px}
+}

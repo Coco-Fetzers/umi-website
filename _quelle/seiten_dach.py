@@ -10,6 +10,14 @@ GUTSCHEINE_G = [
     ("450 €", "Gesundheit im Blick", "Wissen, wo Sie stehen, und was Sie selbst tun können."),
     ("Wunschbetrag", "Gesundheit nach Wunsch", "Ein Wert ganz nach Ihrem Wunsch."),
 ]
+# Konkretes Beispiel je Wert direkt an der Karte (Vorschlag 20.12.2026, Analyse „Warum keine Käufe“).
+# Orientierung, kein Anspruch auf eine bestimmte Leistung (steht im Text darunter).
+GUTSCHEIN_BEISPIEL = {
+    "150": "z. B. eine Infusion oder ein ärztliches Vorgespräch",
+    "300": "z. B. mehrere Infusionen oder ein kleiner Gesundheitscheck",
+    "450": "z. B. ein Gesundheitscheck oder eine NAD+-Infusion",
+    "500": "jeder Betrag ab 50 €, z. B. für eine Infusion",
+}
 GUTSCHEINE_L = [
     ("150 €", "Insight"), ("300 €", "Atempause"), ("450 €", "Fokus"), ("Wunschbetrag", "Aufbruch"),
 ]
@@ -30,6 +38,7 @@ def voucher_cards(series="g"):
         out.append(f"""<div class="voucher-item"><div class="voucher v{i} zoombar" role="button" tabindex="0" data-gk="{k}" data-titel="{name}{' (Beispiel 200 €)' if wunsch else ''}" aria-label="Gutschein {name} {'Wunschbetrag ab 50 €' if wunsch else amount} groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
 <div class="amount{' wunsch' if wunsch else ''}">{amount}{'<span class="ab">ab 50 €</span>' if wunsch else ''}</div>{ring}</div>
+<p class="vbsp">{GUTSCHEIN_BEISPIEL[wert]}</p>
 {shop("Betrag wählen" if wunsch else f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
 
@@ -379,8 +388,10 @@ def gutscheine():
 <section class="hero gs-hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 <h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>
-{weihnacht}</div>
-<div class="hero-mark">{mark('lon')}</div></div></section>
+{weihnacht}
+<div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
+<ul class="gs-vorteile"><li>Mit Gutscheinnummer meist in wenigen Stunden per E-Mail</li><li>3 Jahre gültig, für alle Leistungen</li><li>Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna</li></ul></div>
+<figure class="gs-karte"><img src="{a_img('gutschein-vorschau/g-150-vorne.jpg')}" alt="Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite" width="1191" height="561"></figure></div></section>
 
 <section class="bg-white gs-werte" id="werte"><div class="wrap">
 <h2 class="sr-only">Drei feste Werte und ein Wunschbetrag</h2>
@@ -388,6 +399,13 @@ def gutscheine():
 <details class="weitere-motive"><summary>Weitere Motive</summary>
 <div style="margin-top:20px">{voucher_cards('l')}</div></details>
 {gk_lightbox()}
+<div class="gs-vertrauen">
+<img class="gs-v-foto" src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Empfang der Praxis UMI Stuttgart" width="240" height="160" loading="lazy">
+<div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart-Vaihingen. Ärztliche Leitung: Namrata Kafle.</p>
+<p class="gs-v-zeile"><span>✓ Sicher bezahlen über Stripe</span><span>✓ PayPal · Apple Pay · Google Pay · Karte · Klarna</span><span>✓ 14 Tage Widerrufsrecht</span><span>✓ Restguthaben bleibt erhalten</span></p></div>
+<img class="gs-v-aerztin" src="{a_img('team-namrata-kafle.jpg')}" alt="Namrata Kafle, ärztliche Leitung" width="120" height="120" loading="lazy">
+</div>
+
 <div class="gs-info">
 <p class="gs-ab" style="font-size:19px;font-weight:600">Schon ab 50 €, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {price('infusion_ab', '')}).</p>
 <p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
@@ -409,7 +427,7 @@ def gutscheine():
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
-    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Die Gutscheinnummer schicken wir Ihnen {C.GUTSCHEIN_LIEFERZEIT} per E-Mail, zusammen mit dem fertigen Gutschein als PDF.'),
+    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie {C.GUTSCHEIN_LIEFERZEIT} per E-Mail.'),
     ('In der Praxis', f' Betrag und Motiv am Empfang wählen und bezahlen, {C.OEFFNUNGSZEITEN}. Das PDF schicken wir Ihnen per E-Mail.'),
     ('Am Telefon', f' Rufen Sie uns an unter {tel()}. Wir schicken Ihnen den Gutschein als PDF per E-Mail.'),
 ])}
