@@ -46,8 +46,7 @@ def mecfs():
 <tr><td>Befundgespräch mit schriftlichem Befundbericht</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
 <tr><td>Kontrolle nach etwa drei Monaten (auch per Video)</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr></table></div>
 <p class="small muted" style="margin-top:12px">Circa-Preise nach GOÄ. Weitere Leistungen nur nach Absprache mit Ihnen.</p>
-<div class="grid g3" style="margin-top:28px">
-{karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS', 'Was man heute weiß: Begriffe, Belastungsintoleranz, Leitlinien, Anlaufstellen.', 'Zur Wissensseite →')}
+<div class="grid g2" style="margin-top:28px">
 {karte('long-covid-sprechstunde/', 'Schwerpunkt', 'Beschwerden nach Infektionen', 'Wenn Beschwerden nach einer Infektion bleiben.')}
 {karte('energie-check/', 'Check-up', 'Energie-Kompass', 'Zellenergie, Neurostress und Mikronährstoffe im Detail.')}
 </div></div></section>"""
