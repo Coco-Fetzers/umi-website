@@ -5612,3 +5612,71 @@ EN: Vitamin C infusion, Myers infusion or NAD+ in Stuttgart-Vaihingen: UMI Longe
 
 DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
 EN: Always tired even though your blood results are normal? At our private clinic in Stuttgart-Vaihingen we look into this medically. We take these symptoms between the findings seriously and look specifically for causes, for example in cellular energy, micronutrients, hormones and stress regulation.
+
+# Gutscheinseite Umbau 20.12.2026 (Analyse „Warum keine Käufe“)
+
+DE: Tipp:
+EN: Tip:
+
+DE: Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf
+EN: You are in the Instagram or Facebook browser. Apple Pay and Google Pay are not available there, and PayPal does not always work. Tap
+
+DE: und dann auf
+EN: at the top right and then
+
+DE: „Im externen Browser öffnen“
+EN: “Open in external browser”
+
+DE: Mit Gutscheinnummer meist in wenigen Stunden per E-Mail
+EN: With voucher number by e-mail, usually within a few hours
+
+DE: 3 Jahre gültig, für alle Leistungen
+EN: Valid for 3 years, for all services
+
+DE: Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna
+EN: Pay securely with PayPal, Apple Pay, card or Klarna
+
+DE: Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite
+EN: Voucher card “A Little Health Break” from UMI Stuttgart, front
+
+DE: jeder Betrag ab {€}, z. B. für eine Infusion
+EN: any amount from {€}, e.g. for an infusion
+
+DE: z. B. eine Infusion oder ein ärztliches Vorgespräch
+EN: e.g. an infusion or an initial consultation with our doctor
+
+DE: z. B. mehrere Infusionen oder ein kleiner Gesundheitscheck
+EN: e.g. several infusions or a small health check
+
+DE: z. B. ein Gesundheitscheck oder eine NAD+-Infusion
+EN: e.g. a health check or an NAD+ infusion
+
+DE: Empfang der Praxis UMI Stuttgart
+EN: Reception of the UMI Stuttgart clinic
+
+DE: Privatpraxis UMI Stuttgart
+EN: UMI Stuttgart private clinic
+
+DE: , Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Ärztliche Leitung: Namrata Kafle.
+EN: , Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Medical director: Namrata Kafle.
+
+DE: ✓ Sicher bezahlen über Stripe
+EN: ✓ Secure payment via Stripe
+
+DE: ✓ PayPal · Apple Pay · Google Pay · Karte · Klarna
+EN: ✓ PayPal · Apple Pay · Google Pay · card · Klarna
+
+DE: ✓ 14 Tage Widerrufsrecht
+EN: ✓ 14-day right of withdrawal
+
+DE: ✓ Restguthaben bleibt erhalten
+EN: ✓ Any remaining balance is kept
+
+DE: Namrata Kafle, ärztliche Leitung
+EN: Namrata Kafle, medical director
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie meist innerhalb weniger Stunden, spätestens nach 24 Stunden per E-Mail.
+EN: Choose a design and amount, click “Buy” and pay on Stripe’s secure payment page. There you can also enter the recipient’s name and a personal message. Right after payment you can print the voucher or save it as a PDF. You receive the finished voucher with its voucher number by e-mail, usually within a few hours, at the latest after 24 hours.
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
+EN: Always as a PDF by e-mail, whether you buy online, at the clinic or by phone. After an online purchase we create your voucher with a voucher number, with the recipient’s name and your message if you wish, and send it usually within a few hours, at the latest after 24 hours. You can print it or forward it directly.

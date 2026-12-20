@@ -5582,3 +5582,71 @@ ZH: 斯图加特-法伊欣根的维生素 C 输液、Myers 输液或 NAD+：UMI 
 
 DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
 ZH: 明明血液检查结果正常，却总是疲惫？在我们位于斯图加特-法伊欣根的私人诊所，我们会从医学角度进行检查。我们认真对待这些检查结果之间的不适，并有针对性地寻找原因，例如细胞能量、微量营养素、激素和压力调节。
+
+# Gutscheinseite Umbau 20.12.2026 (Analyse „Warum keine Käufe“)
+
+DE: Tipp:
+ZH: 提示：
+
+DE: Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf
+ZH: 您正在使用 Instagram 或 Facebook 内置浏览器。该浏览器不支持 Apple Pay 和 Google Pay，PayPal 也不一定可用。请点击右上角的
+
+DE: und dann auf
+ZH: ，然后选择
+
+DE: „Im externen Browser öffnen“
+ZH: “在外部浏览器中打开”
+
+DE: Mit Gutscheinnummer meist in wenigen Stunden per E-Mail
+ZH: 附礼券编号的电子邮件，通常在几小时内送达
+
+DE: 3 Jahre gültig, für alle Leistungen
+ZH: 有效期 3 年，适用于所有服务
+
+DE: Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna
+ZH: 可通过 PayPal、Apple Pay、银行卡或 Klarna 安全支付
+
+DE: Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite
+ZH: UMI Stuttgart 礼券卡“A Little Health Break”正面
+
+DE: jeder Betrag ab {€}, z. B. für eine Infusion
+ZH: {€}起任意金额，例如用于一次输液
+
+DE: z. B. eine Infusion oder ein ärztliches Vorgespräch
+ZH: 例如一次输液或一次初步医生咨询
+
+DE: z. B. mehrere Infusionen oder ein kleiner Gesundheitscheck
+ZH: 例如数次输液或一次小型健康检查
+
+DE: z. B. ein Gesundheitscheck oder eine NAD+-Infusion
+ZH: 例如一次健康检查或一次 NAD+ 输液
+
+DE: Empfang der Praxis UMI Stuttgart
+ZH: UMI Stuttgart 诊所前台
+
+DE: Privatpraxis UMI Stuttgart
+ZH: UMI Stuttgart 私人诊所
+
+DE: , Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Ärztliche Leitung: Namrata Kafle.
+ZH: ，Schulze-Delitzsch-Str. 38, 70565 Stuttgart。医疗负责人：Namrata Kafle。
+
+DE: ✓ Sicher bezahlen über Stripe
+ZH: ✓ 通过 Stripe 安全支付
+
+DE: ✓ PayPal · Apple Pay · Google Pay · Karte · Klarna
+ZH: ✓ PayPal · Apple Pay · Google Pay · 银行卡 · Klarna
+
+DE: ✓ 14 Tage Widerrufsrecht
+ZH: ✓ 14 天撤销权
+
+DE: ✓ Restguthaben bleibt erhalten
+ZH: ✓ 余额保留
+
+DE: Namrata Kafle, ärztliche Leitung
+ZH: Namrata Kafle，医疗负责人
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie meist innerhalb weniger Stunden, spätestens nach 24 Stunden per E-Mail.
+ZH: 选择图案和金额，点击“购买”，在 Stripe 的安全支付页面付款。您也可在该页面填写收礼人姓名和个人留言。付款后即可立即打印礼券或另存为 PDF。附礼券编号的完整礼券将通过电子邮件发送给您，通常在几小时内，最迟 24 小时内送达。
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
+ZH: 无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，通常在几小时内、最迟 24 小时内发送。您可直接打印或转发。

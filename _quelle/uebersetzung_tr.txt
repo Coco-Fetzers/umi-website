@@ -5582,3 +5582,71 @@ TR: Stuttgart-Vaihingen’de C vitamini infüzyonu, Myers infüzyonu veya NAD+: 
 
 DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
 TR: Kan değerleriniz normal olduğu hâlde sürekli yorgun musunuz? Stuttgart-Vaihingen’deki özel muayenehanemizde bunu tıbbi olarak araştırıyoruz. Bulgular arasındaki bu şikâyetleri ciddiye alıyor ve nedenleri hedefli olarak arıyoruz; örneğin hücre enerjisi, mikro besinler, hormonlar ve stres düzenlemesinde.
+
+# Gutscheinseite Umbau 20.12.2026 (Analyse „Warum keine Käufe“)
+
+DE: Tipp:
+TR: İpucu:
+
+DE: Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf
+TR: Instagram veya Facebook tarayıcısındasınız. Orada Apple Pay ve Google Pay yok, PayPal da her zaman çalışmıyor. Sağ üstteki
+
+DE: und dann auf
+TR: simgesine ve ardından
+
+DE: „Im externen Browser öffnen“
+TR: “Harici tarayıcıda aç” seçeneğine dokunun
+
+DE: Mit Gutscheinnummer meist in wenigen Stunden per E-Mail
+TR: Çek numarasıyla e-posta ile, genellikle birkaç saat içinde
+
+DE: 3 Jahre gültig, für alle Leistungen
+TR: 3 yıl geçerli, tüm hizmetler için
+
+DE: Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna
+TR: PayPal, Apple Pay, kart veya Klarna ile güvenli ödeme
+
+DE: Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite
+TR: UMI Stuttgart’ın “A Little Health Break” hediye çeki kartı, ön yüz
+
+DE: jeder Betrag ab {€}, z. B. für eine Infusion
+TR: {€} üzerindeki her tutar, örn. bir infüzyon için
+
+DE: z. B. eine Infusion oder ein ärztliches Vorgespräch
+TR: örn. bir infüzyon veya ön doktor görüşmesi
+
+DE: z. B. mehrere Infusionen oder ein kleiner Gesundheitscheck
+TR: örn. birkaç infüzyon veya küçük bir sağlık kontrolü
+
+DE: z. B. ein Gesundheitscheck oder eine NAD+-Infusion
+TR: örn. bir sağlık kontrolü veya bir NAD+ infüzyonu
+
+DE: Empfang der Praxis UMI Stuttgart
+TR: UMI Stuttgart muayenehanesinin resepsiyonu
+
+DE: Privatpraxis UMI Stuttgart
+TR: Özel muayenehane UMI Stuttgart
+
+DE: , Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Ärztliche Leitung: Namrata Kafle.
+TR: , Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Tıbbi yönetim: Namrata Kafle.
+
+DE: ✓ Sicher bezahlen über Stripe
+TR: ✓ Stripe üzerinden güvenli ödeme
+
+DE: ✓ PayPal · Apple Pay · Google Pay · Karte · Klarna
+TR: ✓ PayPal · Apple Pay · Google Pay · kart · Klarna
+
+DE: ✓ 14 Tage Widerrufsrecht
+TR: ✓ 14 gün cayma hakkı
+
+DE: ✓ Restguthaben bleibt erhalten
+TR: ✓ Kalan bakiye korunur
+
+DE: Namrata Kafle, ärztliche Leitung
+TR: Namrata Kafle, tıbbi yönetim
+
+DE: Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie meist innerhalb weniger Stunden, spätestens nach 24 Stunden per E-Mail.
+TR: Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güvenli ödeme sayfasında ödeyin. Orada hediye alan kişinin adını ve kişisel bir mesaj da girebilirsiniz. Ödemeden hemen sonra çeki yazdırabilir veya PDF olarak kaydedebilirsiniz. Çek numaralı hazır çek genellikle birkaç saat içinde, en geç 24 saat sonra e-posta ile size ulaşır.
+
+DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
+TR: Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta ile PDF olarak. Çevrimiçi alımdan sonra çekinizi bir çek numarasıyla, isterseniz hediye alan kişinin adı ve mesajınızla hazırlar ve genellikle birkaç saat içinde, en geç 24 saat sonra göndeririz. Doğrudan yazdırabilir veya iletebilirsiniz.

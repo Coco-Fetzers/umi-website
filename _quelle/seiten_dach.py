@@ -401,7 +401,7 @@ def gutscheine():
 {gk_lightbox()}
 <div class="gs-vertrauen">
 <img class="gs-v-foto" src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Empfang der Praxis UMI Stuttgart" width="240" height="160" loading="lazy">
-<div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart-Vaihingen. Ärztliche Leitung: Namrata Kafle.</p>
+<div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart. Ärztliche Leitung: Namrata Kafle.</p>
 <p class="gs-v-zeile"><span>✓ Sicher bezahlen über Stripe</span><span>✓ PayPal · Apple Pay · Google Pay · Karte · Klarna</span><span>✓ 14 Tage Widerrufsrecht</span><span>✓ Restguthaben bleibt erhalten</span></p></div>
 <img class="gs-v-aerztin" src="{a_img('team-namrata-kafle.jpg')}" alt="Namrata Kafle, ärztliche Leitung" width="120" height="120" loading="lazy">
 </div>
