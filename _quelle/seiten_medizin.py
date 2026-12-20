@@ -26,7 +26,9 @@ HP_NEURAL = '<p style="margin:8px 0 0">Bei der Neuraltherapie nach Huneke wird e
 
 
 def medizin():
-    sp = "".join(a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") for t, n, d in SCHWERPUNKTE)
+    import rahmen as _r
+    sp_entwurf = "" if _r.LIVE else _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt · Entwurf</span><h3>ME/CFS und anhaltende Erschöpfung</h3><p>Gründliche Abklärung nach anerkannten Kriterien, auch per Video, mit Befundbericht für Ihre Hausarztpraxis.</p><span class="more">Mehr erfahren →</span>', "card"))
+    sp = sp_entwurf + "".join(a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") for t, n, d in SCHWERPUNKTE)
     hp = liste([f'<details class="aufklapp"><summary>Akupunktur und Schmerzbegleitung</summary>{HP_SCHMERZ.replace('@LAB@', a('labordiagnostik/', 'Blutuntersuchung'))}</details>', f'<details class="aufklapp"><summary>Neuraltherapie</summary>{HP_NEURAL}</details>', "Stress und Entspannung", "Frauengesundheit", f"{a('medizin/kinder/', 'Kindergesundheit')}", "Naturheilkunde und ganzheitliche Begleitung",
                 "Begleitung bei anhaltender Erschöpfung"])
     th = "".join((a(t, f'<span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") if t else
@@ -183,7 +185,20 @@ def infektionen():
         [("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
          ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich."),
          ("Was ist mit der Apherese?", "Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.")],
-        a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"), team=("kafle",))
+        a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"), team=("kafle",),
+        extra=_infektionen_entwurf())
+
+
+def _infektionen_entwurf():
+    # ENTWURF 20.12.2026, NUR VORSCHAU: Verweise auf ME/CFS-Sprechstunde und Wissensseite
+    import rahmen as _r
+    if _r.LIVE:
+        return ""
+    k = lambda z, t, h, p, m: a(z, f'<span class="tag">{t}</span><h3>{h}</h3><p>{p}</p><span class="more">{m}</span>', "card")
+    return _r.nur_de(f"""<section style="padding-top:0"><div class="wrap"><div class="grid g2">
+{k("me-cfs-sprechstunde/", "Schwerpunkt", "ME/CFS-Sprechstunde", "Abklärung bei ME/CFS und anhaltender Erschöpfung, auch per Video.", "Zur Sprechstunde →")}
+{k("wissen/long-covid-me-cfs/", "Wissen", "Long COVID und ME/CFS: was man heute weiß", "Begriffe, Belastungsintoleranz, Leitlinien, Rechte und Anlaufstellen.", "Zur Wissensseite →")}
+</div></div></section>""")
 
 
 def darm():

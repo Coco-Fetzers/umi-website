@@ -23,3 +23,11 @@ NUR_VORSCHAU = [p.path for p in seiten_wissen.PAGES]
 import rahmen as _r
 if not _r.LIVE:
     PAGES += seiten_wissen.PAGES
+
+# ENTWURF 20.12.2026 (Thread „Long COVID und ME/CFS auf der Website zeigen“): ME/CFS-Sprechstunde, Wissensseite
+# Long COVID und ME/CFS, Wissen-Übersicht, Aktuelles. NUR VORSCHAU wie oben, eigene Liste, damit eine spätere
+# Freigabe der PFAS-/Brain-Fog-Seiten diese Entwürfe nicht mitnimmt.
+import seiten_entwurf_mecfs
+NUR_VORSCHAU += [p.path for p in seiten_entwurf_mecfs.PAGES]
+if not _r.LIVE:
+    PAGES += seiten_entwurf_mecfs.PAGES

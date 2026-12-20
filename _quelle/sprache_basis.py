@@ -157,6 +157,7 @@ def einrichten(g, *, lang, name, kurz, locale, ui, titel, geld, richtung="ltr", 
             html = erzeuge()
         finally:
             rahmen._current["path"] = ziel
+        html = re.sub(r'<!--nur-de-->.*?<!--/nur-de-->', '', html, flags=re.S)  # Entwurfsteile nur deutsch
         html = re.sub(r'<div class="preview-bar">.*?</div>', lambda m_: f'<div class="preview-bar">{ui["preview"]}</div>', html,
                       count=1, flags=re.S)
         html = html.replace(f'>{C.TEL}</a>', f'>{C.TEL_INTL}</a>')

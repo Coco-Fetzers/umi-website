@@ -342,6 +342,15 @@ NAV = [
     ("pakete", "Behandlungspakete", "pak"),
     ("gutscheine/", "Gutscheine", "gut"),
 ]
+# ENTWURF 20.12.2026, NUR VORSCHAU: Menüpunkt „Wissen“ vor „Gutscheine“ (nur deutsche Seiten, siehe NUR_DE)
+if PREVIEW:
+    NAV.insert(5, ("wissen", "Wissen", "wis"))
+# Teile von Kopf/Fuß/Seiten, die nur in der deutschen Vorschau stehen; Sprachfassungen schneiden sie heraus
+NUR_DE = ("<!--nur-de-->", "<!--/nur-de-->")
+
+
+def nur_de(html):
+    return NUR_DE[0] + html + NUR_DE[1]
 
 # Ausklappmenüs: (Gruppe oder None, [(Ziel, Text)])
 DROPDOWNS = {
@@ -365,6 +374,17 @@ DROPDOWNS = {
                    ("labordiagnostik/#erweitertediagnostik", "Erweiterte Diagnostik"), ("labordiagnostik/#umwelt", "Umweltdiagnostik")]),
     ],
 }
+
+
+# ENTWURF 20.12.2026, NUR VORSCHAU (sonst würde _dd_aktiv im Live-Bau z. B. auf /studien/ greifen)
+if PREVIEW:
+    DROPDOWNS.update({
+        "wissen": [
+        ("Ratgeber", [("wissen/long-covid-me-cfs/", "Long COVID und ME/CFS"), ("umweltmedizin/pfas-im-blut/", "PFAS im Blut"),
+                      ("brain-fog-erschoepfung/", "Brain Fog und Erschöpfung"), ("apherese-weltweit/", "Apherese weltweit")]),
+        ("Praxis", [("aktuelles/", "Aktuelles"), ("aktuelles/#newsletter", "Newsletter"), ("studien/", "Studien"), ("wissen/", "Alle Themen")]),
+    ],
+    })
 
 
 def _dd_aktiv(path):
@@ -395,8 +415,9 @@ def header(page):
                 else:
                     cols.append(part)
             groups = "".join(f'<div class="dd-group">{c}</div>' for c in cols)
-            items.append(f'<div class="dd"><button class="dd-btn"{cur} aria-expanded="false" aria-controls="dd-{target}">{label}</button>'
-                         f'<div class="dd-menu" id="dd-{target}">{groups}</div></div>')
+            dd = (f'<div class="dd"><button class="dd-btn"{cur} aria-expanded="false" aria-controls="dd-{target}">{label}</button>'
+                  f'<div class="dd-menu" id="dd-{target}">{groups}</div></div>')
+            items.append(nur_de(dd) if key == "wis" else dd)
             continue
         cls = ' class="hl"' if key == "gut" else ""
         items.append(f'<a href="{rel(target)}"{cur}{cls}>{label}</a>')
@@ -410,6 +431,16 @@ def header(page):
 </div></header>"""
 
 
+def _fuss_entwurf_med():
+    # ENTWURF 20.12.2026, NUR VORSCHAU
+    return "" if LIVE else nur_de(f"<li>{a('me-cfs-sprechstunde/', 'ME/CFS-Sprechstunde')}</li>")
+
+
+def _fuss_entwurf_praxis():
+    # ENTWURF 20.12.2026, NUR VORSCHAU
+    return "" if LIVE else nur_de(f"<li>{a('aktuelles/', 'Aktuelles')}</li><li>{a('wissen/', 'Wissen')}</li>")
+
+
 def footer():
     y = C.JAHR
     return f"""<footer class="site-footer"><div class="wrap">
@@ -420,7 +451,7 @@ def footer():
 <div><h4>UMI Medizin</h4><ul>
 <li>{a('medizin/', 'Übersicht')}</li><li>{a('medizin/#schwerpunkte', 'Schwerpunkte')}</li>
 <li>{a('inuspherese-zentrum-stuttgart/', 'INUSpherese®')}</li><li>{a('medizin/help-apherese/', 'H.E.L.P.-Apherese')}</li><li>{a('umweltmedizin/', 'Umweltmedizin')}</li><li>{a('darmgesundheit/', 'Darm und Verdauung')}</li><li>{a('energie-check/', 'Energie-Kompass')}</li>
-<li>{a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</li><li>{a('labordiagnostik/', 'Diagnostik')}</li></ul></div>
+<li>{a('ganzkoerperhyperthermie/', 'Ganzkörperhyperthermie')}</li><li>{a('labordiagnostik/', 'Diagnostik')}</li>{_fuss_entwurf_med()}</ul></div>
 <div><h4>UMI Longevity</h4><ul>
 <li>{a('longevity/', 'Übersicht')}</li><li>{a('longevity/check/', 'Longevity Kompass')}</li>
 <li>{a('longevity/nad-infusion/', 'NAD+')}</li><li>{a('longevity/infusionen/', 'Infusionsmenü')}</li>
@@ -428,7 +459,7 @@ def footer():
 <div><h4>Praxis</h4><ul>
 <li>{a('terminvereinbarung/', 'Termin und Kontakt')}</li><li>{a('ihr-besuch/', 'Ihr Besuch bei uns')}</li>
 <li>{a('kosten/', 'Kosten und Erstattung')}</li><li>{a('gutscheine/', 'Gutscheine')}</li>
-<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li></ul>
+<li><a href="{C.GOOGLE_BEWERTUNGEN.replace('&', '&amp;')}" rel="noopener" target="_blank">Bewertungen auf Google</a></li>{_fuss_entwurf_praxis()}</ul>
 <h4 style="margin-top:22px">Über uns</h4><ul>
 <li>{a('ueber-uns/', 'Über UMI Stuttgart')}</li><li>{a('ueber-uns/#team', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
 <li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li></ul></div>

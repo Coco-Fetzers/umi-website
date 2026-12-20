@@ -154,6 +154,7 @@ def _ziel(de_seite, href, lang, ziel_seite, zuo, rel):
 
 def uebersetze(html, lang, de_seite, ziel_seite, rel):
     """Fertigen deutschen Seiteninhalt (HTML-Teil) in die Sprache übertragen."""
+    html = re.sub(r'<!--nur-de-->.*?<!--/nur-de-->', '', html, flags=re.S)  # Entwurfsteile nur deutsch (20.12.2026)
     m = modul(lang)
     zuo = zuordnung()
     for de, ue in getattr(m, "BLOECKE", {}).items():  # ganze HTML-Stücke (Sätze mit Links o. Ä.)

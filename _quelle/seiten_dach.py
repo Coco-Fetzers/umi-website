@@ -517,7 +517,7 @@ def start():
 <div class="btns">{a('inuspherese-zentrum-stuttgart/', 'Mehr zur Apherese', 'btn')}{a('kosten/', 'Was kostet das?', 'btn ghost')}</div></div>
 <div class="svg-schema">{schema_svg()}</div></div></div></section>
 
-<section><div class="wrap"><span class="eyebrow">So arbeiten wir</span><h2>Zuhören, genau hinschauen, gemeinsam planen</h2>
+{_start_aktuelles()}<section><div class="wrap"><span class="eyebrow">So arbeiten wir</span><h2>Zuhören, genau hinschauen, gemeinsam planen</h2>
 <div class="grid g4" style="margin-top:28px">
 <div class="card"><span class="tag">01</span>{icon('gespraech')}<h3>Gespräch</h3><p>Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.</p>{foto('praxis-sprechzimmer-1.jpg')}</div>
 <div class="card"><span class="tag">02</span>{icon('diagnostik')}<h3>Diagnostik</h3><p>Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.</p>{foto('labor-mikroskop.jpg')}</div>
@@ -542,6 +542,15 @@ def start():
 <div class="btns">{a('ihr-besuch/', 'Anfahrt und Ablauf', 'btn ghost')}{book()}</div></div>
 <div>{foto('praxis-sprechzimmer-2.jpg', 'Sprechzimmer der Praxis')}<div class="box"><h3>Wir sind eine Privatpraxis</h3><p>Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.</p><p style="margin:0">{a('kosten/', 'Kosten und Erstattung')}</p></div></div>
 </div></div></section>"""
+
+
+def _start_aktuelles():
+    # ENTWURF 20.12.2026, NUR VORSCHAU: neueste Meldungen aus „Aktuelles“
+    import rahmen as _r
+    if _r.LIVE:
+        return ""
+    import seiten_entwurf_mecfs
+    return _r.nur_de(seiten_entwurf_mecfs.startseite_aktuelles())
 
 
 def a_rel(t):
