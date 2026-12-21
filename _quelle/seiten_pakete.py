@@ -1,6 +1,6 @@
 """Paketübersicht nach CoCos Tabelle „Pakete Uebersicht“ (Stand 29.11.2026). Ansprache: Sie.
 Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
-from rahmen import Page, a, book, tel, price
+from rahmen import Page, a, book, tel, price, PREVIEW
 import config as C
 from bausteine import hero, liste, gutschein_hinweis
 
@@ -39,8 +39,14 @@ GOAE_PKV = GOAE.replace('Kostenvoranschlag.</p>', 'Kostenvoranschlag. Haben Sie 
 # Nur Neupatienten (noch nie bei UMI), ohne Betrag und ohne GOÄ, nicht für VNS/EKG/Ultraschall, nur vor Ort.
 NEUPATIENT_TEXT = ("Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. "
                    "In unseren Check-ups und Paketen ist es bereits enthalten.")
-NEUPATIENT = f'<p class="small muted" style="margin-top:12px"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p>'
-NEUPATIENT_BOX = f'<div class="hint" style="margin-top:16px"><p style="margin:0"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p></div>'
+# Laufzeit Speziallabore (Vorschlag CoCo 21.12.2026, NUR VORSCHAU bis zur Freigabe)
+LABORDAUER_TEXT = ("Um Ihnen rund 500 Laborwerte anbieten zu können, arbeiten wir mit Speziallaboren zusammen. "
+                   "Bis alle Ergebnisse vorliegen, dauert es deshalb meist zwei bis drei Wochen.") if PREVIEW else ""
+LABORDAUER_KURZ = ("Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.") if PREVIEW else ""
+_DAUER_KURZ = f'<br><b>Ergebnisse:</b> {LABORDAUER_KURZ}' if LABORDAUER_KURZ else ""
+NEUPATIENT = f'<p class="small muted" style="margin-top:12px"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}{_DAUER_KURZ}</p>'
+NEUPATIENT_BOX = (f'<div class="hint" style="margin-top:16px"><p style="margin:0"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p>'
+                  + (f'<p style="margin:8px 0 0"><b>Ergebnisse in zwei bis drei Wochen:</b> {LABORDAUER_TEXT}</p>' if LABORDAUER_TEXT else "") + '</div>')
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"

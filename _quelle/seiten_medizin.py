@@ -3,7 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin 
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 from grafiken import filterprinzip
-from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp, NEUPATIENT
+from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp, NEUPATIENT, LABORDAUER_TEXT
 import config as C
 
 MED = [("medizin/", "UMI Medizin")]
@@ -638,7 +638,8 @@ def diagnostik():
         html += f'<section class="{"bg-white" if i % 2 == 1 else ""}" id="{anchor}"><div class="wrap"><h2>{h}</h2><div class="grid g3" style="margin-top:20px">{cards}</div></div></section>'
     fh, fld = faq([
         ("Kann ich einzelne Laborwerte bestellen?", "Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft."
-         + (" Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig." if NEUPATIENT else "")),
+         + (" Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig." if NEUPATIENT else "")
+         + (" " + LABORDAUER_TEXT if LABORDAUER_TEXT else "")),
         ("Was kostet das Labor?", "Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet."),
         ("Wer rechnet das Labor ab?", "Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus."),
         ("Erstattet die private Krankenversicherung das Labor?", "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung."),
