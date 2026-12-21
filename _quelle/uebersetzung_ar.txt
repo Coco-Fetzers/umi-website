@@ -214,7 +214,7 @@ DE: Alle im Team kennenlernen
 AR: تعرّفوا على الفريق كاملًا
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
-AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). السعر المذكور مبلغ تقديري. عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe (الإعانة الحكومية لموظفي الدولة) يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.
 
 DE: Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Ob deine private Krankenversicherung etwas erstattet, hängt von deinem Tarif und vom Anlass ab.
 AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، حتى إن دفعتم بأنفسكم. لذلك فالسعر المذكور مبلغ تقديري. اسألونا، وسنخبركم بصراحة مسبقًا بما يمكنكم توقعه. عند الرغبة تحصلون على تقدير مكتوب للتكاليف. يتوقف تعويض تأمينكم الصحي الخاص على وثيقة التأمين وسبب العلاج.
@@ -352,7 +352,7 @@ DE: INUSpherese und H.E.L.P.-Apherese
 AR: INUSpheresis® وH.E.L.P. Apheresis
 
 DE: Bei der Apherese wird das Blutplasma außerhalb des Körpers gefiltert, umgangssprachlich oft „Blutwäsche“ genannt. UMI Stuttgart bietet beide Verfahren an. Als zertifizierter INUS-Partner sind wir der einzige Anbieter der INUSpherese® im Raum Stuttgart.
-AR: في فصادة البلازما تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart كلا الإجراءين. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
+AR: في فصادة البلازما تُرشَّح بلازما الدم خارج الجسم، وتُسمّى في اللغة الدارجة غالبًا «غسيل الدم». يقدّم UMI Stuttgart الإجراءين كليهما: INUSpheresis® وH.E.L.P. Apheresis. وبصفتنا شريكًا معتمدًا لـ INUS، نحن المزوّد الوحيد لـ INUSpheresis® في منطقة شتوتغارت.
 
 DE: Betreut werden Sie von einem Team mit langjähriger Dialyse-Erfahrung. Was sich aus Ihrem Plasma filtern ließ, zeigt auf Wunsch die Eluat-Analyse.
 AR: يعتني بكم فريق ذو خبرة طويلة في غسيل الكلى. وإن رغبتم، يُظهر تحليل الإيلوات ما أمكن ترشيحه من البلازما لديكم.
@@ -433,7 +433,7 @@ DE: Unser Team
 AR: فريقنا
 
 DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung
-AR: طبيبة وHeilpraktikerin وممرضات مُجازات ذوات خبرة في فصادة البلازما
+AR: طبيبة ومعالِجة بالطب الطبيعي (Heilpraktikerin) وممرضات مُجازات ذوات خبرة في فصادة البلازما
 
 DE: Schild Umweltmedizinisches Institut Stuttgart am Empfang
 AR: لافتة Umweltmedizinisches Institut Stuttgart عند الاستقبال
@@ -475,7 +475,7 @@ DE: Wir sind eine Privatpraxis
 AR: نحن عيادة خاصة
 
 DE: Wir behandeln Privatversicherte, Beihilfeberechtigte und Selbstzahler. Zu den Kosten geben wir Ihnen vorab gern Auskunft, auf Wunsch auch als schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.
-AR: نعالج المؤمَّن عليهم تأمينًا خاصًا والمستحقين للـ Beihilfe والمرضى الذين يدفعون بأنفسهم. يسعدنا إطلاعكم مسبقًا على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب. إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين.
+AR: نعالج المؤمَّن عليهم تأمينًا خاصًا والمستحقين للـ Beihilfe (الإعانة الحكومية لموظفي الدولة) والمرضى الذين يدفعون بأنفسهم. يسعدنا إطلاعكم مسبقًا على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب. إذا كانت لديكم شكاوى أو وُجد سبب طبي، تعوِّض شركات التأمين الصحي الخاص كثيرًا من خدماتنا التشخيصية والفحوصات الشاملة كليًا أو جزئيًا، بحسب وثيقة التأمين.
 
 DE: › Gutscheine
 AR: › قسائم الهدايا
@@ -793,7 +793,7 @@ DE: Erstattet die Krankenversicherung Leistungen, die mit dem Gutschein bezahlt 
 AR: هل يعوّض التأمين الصحي الخدمات المدفوعة بالقسيمة؟
 
 DE: Das richtet sich nach den Bedingungen der Versicherung oder Beihilfe.
-AR: يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe.
+AR: يتوقف ذلك على شروط شركة التأمين أو الـ Beihilfe (الإعانة الحكومية لموظفي الدولة).
 
 DE: › Termin und Kontakt
 AR: › المواعيد والتواصل
@@ -1318,7 +1318,7 @@ DE: Wird die Untersuchung erstattet?
 AR: هل يُعوَّض الفحص؟
 
 DE: Bei medizinischem Anlass erstatten private Versicherungen und Beihilfe in der Regel nach ihren Bedingungen. Reine Vorsorge oft nur teilweise.
-AR: إذا وُجد سبب طبي، تعوّض شركات التأمين الخاص والـ Beihilfe عادةً وفق شروطها. أما الفحوصات الوقائية البحتة فغالبًا ما تُعوَّض جزئيًا فقط.
+AR: إذا وُجد سبب طبي، تعوّض شركات التأمين الخاص والـ Beihilfe (الإعانة الحكومية لموظفي الدولة) عادةً وفق شروطها. أما الفحوصات الوقائية البحتة فغالبًا ما تُعوَّض جزئيًا فقط.
 
 DE: › Apherese
 AR: › فصادة البلازما
@@ -1858,7 +1858,7 @@ DE: Zahlt das meine Krankenkasse?
 AR: هل يدفع تأميني الصحي التكاليف؟
 
 DE: In der Regel nicht, die INUSpherese® ist bei uns eine Selbstzahlerleistung. Private Versicherungen und Beihilfe erstatten je nach Tarif und Anlass in Einzelfällen einen Teil. Wir beraten Sie dazu und stellen die Unterlagen für Ihren Antrag zusammen.
-AR: كقاعدة عامة لا: في عيادتنا تُعدّ INUSpheresis® خدمة يدفعها المريض بنفسه. وبحسب العقد والسبب، تعوّض شركات التأمين الخاص والـ Beihilfe جزءًا من التكاليف في حالات فردية. نقدّم لكم المشورة ونجهّز الوثائق لطلبكم.
+AR: كقاعدة عامة لا: في عيادتنا تُعدّ INUSpheresis® خدمة يدفعها المريض بنفسه. وبحسب العقد والسبب، تعوّض شركات التأمين الخاص والـ Beihilfe (الإعانة الحكومية لموظفي الدولة) جزءًا من التكاليف في حالات فردية. نقدّم لكم المشورة ونجهّز الوثائق لطلبكم.
 
 DE: Kann ich auch nur eine Sitzung buchen?
 AR: هل يمكنني حجز جلسة واحدة فقط؟
@@ -1993,7 +1993,7 @@ DE: Kostenvoranschlag auf Wunsch.
 AR: تقدير التكاليف عند الطلب.
 
 DE: Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
-AR: يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe يعوّض التكاليف على عقدكم وعلى السبب. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+AR: يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe (الإعانة الحكومية لموظفي الدولة) يعوّض التكاليف على عقدكم وعلى السبب. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
 
 DE: Paket zur H.E.L.P.-Apherese
 AR: باقة H.E.L.P. Apheresis
@@ -2781,10 +2781,10 @@ DE: (Labor UMI Fokus Umwelt ab {€}, je nach Fragestellung)
 AR: (مختبر UMI Focus Environment ابتداءً من {€}، حسب السؤال)
 
 DE: 3 · Infusionen
-AR: 3 · الحقن الوريدية
+AR: 3 · التسريبات الوريدية
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Dieselbe Infusion innerhalb von 4 Wochen erneut kostet ca. {€} weniger, NAD+ ca. {€} weniger, weil das Gespräch dann nicht noch einmal berechnet wird. Vor der ersten NAD+-Infusion gibt es ein ausführliches Aufklärungsgespräch, im Preis enthalten. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. تكرار الحقنة نفسها خلال 4 أسابيع أرخص بحوالي {€}، وNAD+ أرخص بحوالي {€}، لأن الاستشارة لا تُحتسب مرة أخرى. قبل أول حقنة NAD+ تُجرى جلسة شرح طبي مفصّلة للموافقة المستنيرة، مشمولة في السعر. يكلّف الدورة العلاجية مجموع الحقن الفردية.
+AR: يشمل كل سعر استشارة طبية قصيرة قبل التسريب. تكرار التسريب نفسه خلال 4 أسابيع أرخص بحوالي {€}، وNAD+ أرخص بحوالي {€}، لأن الاستشارة لا تُحتسب مرة أخرى. قبل أول تسريب NAD+ تُجرى جلسة شرح طبي مفصّلة للموافقة المستنيرة، مشمولة في السعر. تكلفة الدورة العلاجية هي مجموع التسريبات الفردية.
 
 DE: Winter
 AR: Winter
@@ -2799,7 +2799,7 @@ DE: Eumetabol Immun: Fertigpräparat mit Vitaminen, Spurenelementen und Aminosä
 AR: Eumetabol Immun: مستحضر جاهز بالفيتامينات والعناصر النزرة والأحماض الأمينية
 
 DE: Myers-Infusion
-AR: حقنة مايرز
+AR: تسريب مايرز
 
 DE: Vitamin C, B-Vitamine, Folsäure
 AR: فيتامين C، فيتامينات B، حمض الفوليك
@@ -2895,7 +2895,7 @@ DE: Therapien
 AR: العلاجات
 
 DE: Einzelne Behandlungen und Kuren. Begleitinfusionen sind bei der INUSpherese im Preis enthalten.
-AR: علاجات فردية ودورات علاجية. الحقن المرافقة مشمولة في سعر INUSpheresis®.
+AR: علاجات فردية ودورات علاجية. التسريبات الوريدية المرافقة مشمولة في سعر INUSpheresis®.
 
 DE: INUSpherese, Aufklärungsgespräch
 AR: INUSpheresis®، جلسة الشرح الطبي والموافقة المستنيرة
@@ -2907,13 +2907,13 @@ DE: INUSpherese, zwei Behandlungen
 AR: INUSpheresis®، جلستان
 
 DE: im Abstand von zwei bis drei Tagen, mit Begleitinfusionen
-AR: بفاصل يومين إلى ثلاثة أيام، مع حقن مرافقة
+AR: بفاصل يومين إلى ثلاثة أيام، مع تسريبات وريدية مرافقة
 
 DE: INUSpherese, Folgebehandlung
 AR: INUSpheresis®، جلسة متابعة
 
 DE: je Behandlung, mit Begleitinfusion
-AR: لكل جلسة، مع حقنة مرافقة
+AR: لكل جلسة، مع تسريب وريدي مرافق
 
 DE: H.E.L.P.-Apherese, Aufklärungsgespräch
 AR: H.E.L.P. Apheresis، جلسة الشرح الطبي والموافقة المستنيرة
@@ -2940,7 +2940,7 @@ DE: Akupunktur
 AR: الوخز بالإبر
 
 DE: bei unserer Heilpraktikerin, je Sitzung
-AR: لدى Heilpraktikerin لدينا، لكل جلسة
+AR: لدى معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا، لكل جلسة
 
 DE: Beratung bei unserer Phytopraktikerin, 30, 45 oder 60 Minuten
 AR: استشارة لدى مستشارتنا في طب الأعشاب، 30 أو 45 أو 60 دقيقة
@@ -3000,7 +3000,7 @@ DE: Hilfe beim Erstattungsantrag
 AR: المساعدة في طلب التعويض
 
 DE: Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.
-AR: نجمع لكم الوثائق اللازمة لتأمينكم الصحي الخاص أو Beihilfe ونشرح ما تقدّمونه.
+AR: نجمع لكم الوثائق اللازمة لتأمينكم الصحي الخاص أو Beihilfe (الإعانة الحكومية لموظفي الدولة) ونشرح ما تقدّمونه.
 
 DE: Gesetzlich versichert?
 AR: مؤمَّنون في التأمين الحكومي؟
@@ -3018,7 +3018,7 @@ DE: Zahlt die private Krankenversicherung?
 AR: هل يدفع التأمين الصحي الخاص؟
 
 DE: Das hängt von Ihrem Tarif und der medizinischen Begründung ab. Bei Behandlungen wegen einer Erkrankung erstatten Versicherer und Beihilfe häufig einen Teil. Vorsorge- und Longevity-Leistungen werden in der Regel nicht erstattet. Fragen Sie am besten vorab bei Ihrer Versicherung nach. Für die Anfrage erstellen wir Ihnen auf Wunsch einen Kostenvoranschlag.
-AR: يعتمد ذلك على تعرفتكم والمبرر الطبي. في العلاجات بسبب مرض تعوّض شركات التأمين وBeihilfe جزءًا في كثير من الأحيان. خدمات الوقاية وLongevity لا تُعوَّض في الغالب. الأفضل أن تسألوا شركة التأمين مسبقًا. للاستفسار نُعدّ لكم تقديرًا للتكاليف عند الطلب.
+AR: يعتمد ذلك على تعرفتكم والمبرر الطبي. في العلاجات بسبب مرض تعوّض شركات التأمين وBeihilfe (الإعانة الحكومية لموظفي الدولة) جزءًا في كثير من الأحيان. خدمات الوقاية وLongevity لا تُعوَّض في الغالب. الأفضل أن تسألوا شركة التأمين مسبقًا. للاستفسار نُعدّ لكم تقديرًا للتكاليف عند الطلب.
 
 DE: Behandeln Sie gesetzlich Versicherte?
 AR: هل تعالجون المؤمَّنين في التأمين الحكومي؟
@@ -3036,7 +3036,7 @@ DE: Gibt es Rabatte?
 AR: هل توجد خصومات؟
 
 DE: Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird.
-AR: لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، فإنها أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
+AR: لا. لا يجوز للأطباء منح خصومات على العلاجات. إذا حصلتم على التسريب نفسه مرة أخرى خلال 4 أسابيع، فإنه أرخص قليلًا، لأن الاستشارة الطبية لا تُحتسب مرة أخرى وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
 
 DE: › Über uns
 AR: › من نحن
@@ -3054,7 +3054,7 @@ DE: steht für ärztliche Diagnostik und Therapie, mit Schwerpunkten wie Innere 
 AR: يمثّل التشخيص والعلاج الطبي، مع تخصصات مثل الطب الباطني والطب البيئي وأساليب التجديد. ومن ذلك مركز INUSpheresis® لدينا، أحد المراكز القليلة في المنطقة.
 
 DE: richtet sich an Menschen, die gesund sind und es bleiben möchten, mit Checks, Infusionen und Beratung.
-AR: موجّه للأشخاص الأصحاء الذين يريدون البقاء كذلك، مع فحوص وحقن واستشارات.
+AR: موجّه للأشخاص الأصحاء الذين يريدون البقاء كذلك، مع فحوص وتسريبات وريدية واستشارات.
 
 DE: Unser kleines Team aus Ärztin, examinierten Krankenschwestern und Praxismanagement nimmt sich Zeit für Sie. Wir arbeiten mit ausführlichen Gesprächen, moderner Labordiagnostik und Verfahren, die wir Ihnen offen und verständlich erklären.
 AR: يخصص لكم فريقنا الصغير من الطبيبة والممرضات المُجازات وإدارة العيادة الوقت الكافي. نعمل باستشارات مفصّلة وتشخيص مخبري حديث وأساليب نشرحها لكم بصراحة ووضوح.
@@ -3069,7 +3069,7 @@ DE: Das Team von UMI Stuttgart
 AR: فريق UMI Stuttgart
 
 DE: Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese. Wir nehmen uns Zeit, hören zu und erklären, was wir tun.
-AR: طبيبة وHeilpraktikerin وممرضات مُجازات بخبرة طويلة في غسيل الكلى وفصادة البلازما. نخصص الوقت ونستمع ونشرح ما نفعله.
+AR: طبيبة ومعالِجة بالطب الطبيعي (Heilpraktikerin) وممرضات مُجازات بخبرة طويلة في غسيل الكلى وفصادة البلازما. نخصص الوقت ونستمع ونشرح ما نفعله.
 
 DE: Namrata Kafle, Ärztin für Innere Medizin
 AR: Namrata Kafle، طبيبة باطنية
@@ -3204,7 +3204,7 @@ DE: Ruhige Räume für Gespräch und Behandlung
 AR: غرف هادئة للاستشارة والعلاج
 
 DE: Unsere Praxis in Stuttgart-Vaihingen hat eigene Räume für Gespräche, Infusionen, Wärmetherapie und Apherese. Hier ein erster Eindruck.
-AR: تضم عيادتنا في شتوتغارت-فايهنغن غرفًا خاصة للاستشارات والحقن والعلاج الحراري وفصادة البلازما. إليكم انطباعًا أوليًا.
+AR: تضم عيادتنا في شتوتغارت-فايهنغن غرفًا خاصة للاستشارات والتسريبات الوريدية والعلاج الحراري وفصادة البلازما. إليكم انطباعًا أوليًا.
 
 DE: Empfang
 AR: الاستقبال
@@ -3591,7 +3591,7 @@ DE: Paket
 AR: الباقة
 
 DE: Zwei Behandlungen im Abstand von zwei bis drei Tagen mit Messungen vorher und nachher und Begleitinfusionen. Dazu einmalig das Aufklärungsgespräch für ca. {€}.
-AR: جلستان بفاصل يومين إلى ثلاثة أيام مع قياسات قبل وبعد وحقن مرافقة. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة لمرة واحدة بحوالي {€}.
+AR: جلستان بفاصل يومين إلى ثلاثة أيام مع قياسات قبل وبعد وتسريبات وريدية مرافقة. بالإضافة إلى جلسة الشرح الطبي والموافقة المستنيرة لمرة واحدة بحوالي {€}.
 
 DE: Zum Paket →
 AR: إلى الباقة ←
@@ -3621,7 +3621,7 @@ DE: Kontrollierte Erwärmung des Körpers, ärztlich überwacht.
 AR: تسخين الجسم بشكل مضبوط، تحت إشراف طبي.
 
 DE: Infusionstherapie
-AR: العلاج بالحقن الوريدية
+AR: العلاج بالتسريب الوريدي
 
 DE: Nach ärztlicher Verordnung, abgestimmt auf Ihre Befunde.
 AR: بوصفة طبية، وفق نتائجكم.
@@ -3639,13 +3639,13 @@ DE: Licht über eine feine Faser in der Vene, als Kur.
 AR: ضوء عبر ليف رفيع في الوريد، كدورة علاجية.
 
 DE: Ohrakupunktur mit sehr feinen Nadeln, zum Beispiel begleitend bei Schmerzen. Meist kaum zu spüren, auch für Menschen mit Angst vor Nadeln. {€} je Sitzung, bei unserer Heilpraktikerin.
-AR: وخز الأذن بإبر رفيعة جدًا، مثلًا كمرافقة عند الآلام. غالبًا لا يكاد يُحَس، حتى لمن يخافون الإبر. {€} لكل جلسة، لدى Heilpraktikerin لدينا.
+AR: الوخز بالإبر في الأذن باستخدام إبر رفيعة جدًا، مثلًا كمرافقة عند الآلام. غالبًا لا يكاد يُحَس، حتى لمن يخافون الإبر. {€} لكل جلسة، لدى معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا.
 
 DE: Neuraltherapie
 AR: العلاج العصبي
 
 DE: Gezielte Injektionen mit einem örtlichen Betäubungsmittel, bei unserer Heilpraktikerin.
-AR: حقن موجّهة بمخدّر موضعي، لدى Heilpraktikerin لدينا.
+AR: حقن موجّهة بمخدّر موضعي، لدى معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا.
 
 DE: Labordiagnostik
 AR: التشخيص المخبري
@@ -3654,7 +3654,7 @@ DE: Rund 500 Laborwerte: Immunstatus, Entzündung, Mikrobiom, Mikronährstoffe, 
 AR: حوالي 500 قيمة مخبرية: الحالة المناعية، الالتهاب، الميكروبيوم، المغذيات الدقيقة، المواد البيئية وغيرها.
 
 DE: Bei unserer Heilpraktikerin
-AR: لدى Heilpraktikerin لدينا
+AR: لدى معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا
 
 DE: Aurelia Bürgler begleitet Sie naturheilkundlich, auch ergänzend zur ärztlichen Behandlung. Themen:
 AR: ترافقكم Aurelia Bürgler بأساليب الطب الطبيعي، وأيضًا كمكمّل للعلاج الطبي. المواضيع:
@@ -3663,7 +3663,7 @@ DE: Akupunktur und Schmerzbegleitung
 AR: الوخز بالإبر ومرافقة الألم
 
 DE: Wer lange mit Schmerzen lebt, nimmt oft über Jahre Schmerzmittel. Aurelia Bürgler setzt begleitend Ohrakupunktur mit sehr feinen Nadeln ein, je nach Beschwerden kombiniert mit einer Pulsationsmassage. Gleichzeitig lohnt sich der Blick auf die Ursache, denn Schmerz ist ein Signal. Bei Nervenschmerzen oder Migräne kann zum Beispiel ein Mangel an Mikronährstoffen eine Rolle spielen, den eine
-AR: من يعيش مع الألم طويلًا يتناول غالبًا المسكّنات لسنوات. تستخدم Aurelia Bürgler كمرافقة وخز الأذن بإبر رفيعة جدًا، ويُجمع حسب الشكاوى مع تدليك نبضي. وفي الوقت نفسه من المفيد النظر إلى السبب، لأن الألم إشارة. في آلام الأعصاب أو الصداع النصفي مثلًا قد يلعب نقص في المغذيات الدقيقة دورًا، يُظهره
+AR: من يعيش مع الألم طويلًا يتناول غالبًا المسكّنات لسنوات. تستخدم Aurelia Bürgler الوخزَ بالإبر في الأذن باستخدام إبر رفيعة جدًا كعلاج مرافق، ويُجمع حسب الشكاوى مع تدليك نبضي. وفي الوقت نفسه من المفيد النظر إلى السبب، لأن الألم إشارة. في آلام الأعصاب أو الصداع النصفي مثلًا قد يلعب نقص في المغذيات الدقيقة دورًا، يُظهره
 
 DE: Blutuntersuchung
 AR: فحص الدم
@@ -3732,13 +3732,13 @@ DE: › Kinder
 AR: › الأطفال
 
 DE: UMI Medizin · bei unserer Heilpraktikerin
-AR: UMI Medicine · لدى Heilpraktikerin لدينا
+AR: UMI Medicine · لدى معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا
 
 DE: Kinder sind keine kleinen Erwachsenen.
 AR: الأطفال ليسوا بالغين صغارًا.
 
 DE: Höher, schneller, weiter: Schon Kinder stecken heute zwischen Bildschirm, Leistungsdruck und vollem Terminkalender. Für die Kinderseele bleibt oft zu wenig Zeit, in ihrem eigenen Tempo zu wachsen. Unsere Heilpraktikerin Aurelia Bürgler begleitet Kinder und ihre Eltern naturheilkundlich, sanft und mit viel Zeit.
-AR: أعلى، أسرع، أبعد: حتى الأطفال اليوم عالقون بين الشاشة وضغط الأداء وجدول مزدحم. وغالبًا لا يبقى لروح الطفل وقت كافٍ لتنمو بإيقاعها الخاص. ترافق Heilpraktikerin لدينا Aurelia Bürgler الأطفال وآباءهم بأساليب الطب الطبيعي، بلطف ومع الكثير من الوقت.
+AR: أعلى، أسرع، أبعد: حتى الأطفال اليوم عالقون بين الشاشة وضغط الأداء وجدول مزدحم. وغالبًا لا يبقى لروح الطفل وقت كافٍ لتنمو بإيقاعها الخاص. ترافق Aurelia Bürgler، معالِجة بالطب الطبيعي (Heilpraktikerin) لدينا، الأطفال وآباءهم بأساليب الطب الطبيعي، بلطف ومع الكثير من الوقت.
 
 DE: Zwei Kinder liegen entspannt im Gras
 AR: طفلان مستلقيان باسترخاء على العشب
@@ -3855,7 +3855,7 @@ DE: Wer bezahlt das?
 AR: من يدفع ذلك؟
 
 DE: Leistungen der Heilpraktikerin werden nach dem Gebührenverzeichnis für Heilpraktiker (GebüH) abgerechnet und sind Selbstzahlerleistungen. Manche private Zusatzversicherungen erstatten einen Teil. Sie erfahren die Kosten vorab.
-AR: تُحتسب خدمات Heilpraktikerin وفق جدول أتعاب Heilpraktiker ‏(GebüH) وهي خدمات على نفقة المريض. بعض التأمينات الخاصة التكميلية تعوّض جزءًا. تعرفون التكاليف مسبقًا.
+AR: تُحتسب خدمات المعالِجة بالطب الطبيعي (Heilpraktikerin) وفق جدول أتعاب Heilpraktiker الألماني ‏(GebüH) وهي خدمات على نفقة المريض. بعض التأمينات الخاصة التكميلية تعوّض جزءًا. تعرفون التكاليف مسبقًا.
 
 DE: › Ganzheitliche Medizin
 AR: › الطب الشمولي
@@ -4188,16 +4188,16 @@ DE: Mikrobiom-Management, Ernährung und funktionelle Nährstofftherapie, abgest
 AR: إدارة الميكروبيوم والتغذية والعلاج الغذائي الوظيفي، وفق نتائجكم.
 
 DE: Infusion Darmgesundheit:
-AR: حقنة صحة الأمعاء:
+AR: تسريب صحة الأمعاء:
 
 DE: eine Nährstoff-Infusion als Teil des Darmaufbaus, nach Diagnostik und ärztlicher Empfehlung. Ca. {€}
-AR: حقنة مغذيات كجزء من إعادة بناء الأمعاء، بعد التشخيص وبتوصية طبية. حوالي {€}
+AR: تسريب مغذيات كجزء من إعادة بناء الأمعاء، بعد التشخيص وبتوصية طبية. حوالي {€}
 
 DE: je Infusion, inklusive ärztlichem Gespräch.
-AR: لكل حقنة، شاملة الاستشارة الطبية.
+AR: لكل تسريب، شاملًا الاستشارة الطبية.
 
 DE: * Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, es ist im Preis enthalten. Erhalten Sie die Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet und die Infusion kostet ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-AR: * قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، وهي مشمولة في السعر. إذا حصلتم على الحقنة مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، وتكلّف الحقنة حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
+AR: * قبل التسريب الأول تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، وهي مشمولة في السعر. إذا حصلتم على التسريب مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى، ويكلّف التسريب حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
 
 DE: Ergänzend zur ärztlichen Betreuung bietet unsere Phytopraktikerin Evelyn Gentsch eine Beratung zu Heilpflanzen im Alltag an, zum Beispiel zur Zubereitung oder zu Wechselwirkungen. Sie ersetzt keine Behandlung.
 AR: مكمّلًا للرعاية الطبية تقدّم مستشارتنا في طب الأعشاب Evelyn Gentsch استشارة حول النباتات الطبية في الحياة اليومية، مثل التحضير أو التداخلات. وهي لا تغني عن العلاج.
@@ -4221,7 +4221,7 @@ DE: Empfehlung zu Nahrungsergänzung je nach Befund
 AR: توصية بالمكمّلات حسب النتيجة
 
 DE: 1 Darmgesundheit-Infusion nach ärztlicher Empfehlung
-AR: حقنة واحدة لصحة الأمعاء بتوصية طبية
+AR: تسريب واحد لصحة الأمعاء بتوصية طبية
 
 DE: Diagnostik im Detail
 AR: التشخيص بالتفصيل
@@ -4281,7 +4281,7 @@ DE: Sie möchten verstehen, woran es liegt, bevor Sie etwas einnehmen
 AR: تريدون فهم السبب قبل تناول أي شيء
 
 DE: Stress und Erschöpfung verstehen: Gespräch, Neurostress-Profil, Mikronährstoffe, HRV-Messung, Befundbesprechung und eine Infusion.
-AR: فهم الإجهاد والإرهاق: استشارة، ملف الإجهاد العصبي، المغذيات الدقيقة، قياس HRV، مناقشة النتائج وحقنة واحدة.
+AR: فهم الإجهاد والإرهاق: استشارة، ملف الإجهاد العصبي، المغذيات الدقيقة، قياس HRV، مناقشة النتائج وتسريب وريدي واحد.
 
 DE: Paket bei Stress und Erschöpfung
 AR: باقة الإجهاد والإرهاق
@@ -4293,7 +4293,7 @@ DE: Diagnostik der Mikronährstoffe
 AR: تشخيص المغذيات الدقيقة
 
 DE: 1 Infusion mit Mitochondrien-Rezeptur
-AR: حقنة واحدة بتركيبة الميتوكوندريا
+AR: تسريب واحد بتركيبة الميتوكوندريا
 
 DE: Neurostress-Profil (Speichel und Urin)
 AR: ملف الإجهاد العصبي (اللعاب والبول)
@@ -4434,7 +4434,7 @@ DE: Sie haben akute Beschwerden, die rasch abgeklärt werden müssen
 AR: لديكم شكاوى حادة تحتاج إلى فحص سريع
 
 DE: Sie suchen nur eine einzelne Infusion
-AR: تبحثون فقط عن حقنة واحدة
+AR: تبحثون فقط عن تسريب واحد
 
 DE: Ist der Energie-Kompass auch für gesunde Menschen?
 AR: هل Energy Compass مناسب للأصحاء أيضًا؟
@@ -4443,7 +4443,7 @@ DE: Er ist für Menschen mit Beschwerden gedacht. Wer ohne Beschwerden vorsorgen
 AR: إنه مخصص للأشخاص الذين لديهم شكاوى. من يريد الوقاية دون شكاوى فـLongevity Compass هو الخيار المناسب.
 
 DE: Je nach Ergebnis empfehlen wir zum Beispiel gezielte Mikronährstoffe, Infusionen, Stresstraining oder eine Regenerationskur.
-AR: حسب النتيجة نوصي مثلًا بمغذيات دقيقة موجّهة أو حقن أو تدريب على إدارة الإجهاد أو Regeneration Programme.
+AR: حسب النتيجة نوصي مثلًا بمغذيات دقيقة موجّهة أو تسريبات وريدية أو تدريب على إدارة الإجهاد أو Regeneration Programme.
 
 DE: Gesund, aber neugierig auf Ihre Werte?
 AR: أصحاء لكن فضوليون بشأن قيمكم؟
@@ -4605,7 +4605,7 @@ DE: Kann ich Kuren kombinieren?
 AR: هل يمكنني الجمع بين الدورات العلاجية؟
 
 DE: Ja, zum Beispiel mit Infusionen. Wir stimmen den Ablauf mit Ihnen ab.
-AR: نعم، مثلًا مع الحقن. ننسّق المسار معكم.
+AR: نعم، مثلًا مع التسريبات الوريدية. ننسّق المسار معكم.
 
 DE: Wie oft komme ich?
 AR: كم مرة آتي؟
@@ -5040,16 +5040,16 @@ DE: › NAD+
 AR: › NAD+
 
 DE: Infusion · UMI Longevity
-AR: حقنة · UMI Longevity
+AR: تسريب وريدي · UMI Longevity
 
 DE: NAD+-Infusion und NAD+-Kur in Stuttgart
-AR: حقنة NAD+ ودورة علاجية NAD+ في شتوتغارت
+AR: تسريب NAD+ ودورة NAD+ العلاجية في شتوتغارت
 
 DE: NAD+ ist ein Coenzym, das in jeder Zelle am Energiestoffwechsel beteiligt ist. Bei UMI bekommst du NAD+ in 250 mg als Infusion, langsam über etwa 3 Stunden. Vor der ersten Infusion führt die Ärztin ein ausführliches Aufklärungsgespräch mit dir. Einzeln oder als Kur mit 5 oder 10 Infusionen.
-AR: NAD+ إنزيم مساعد يشارك في أيض الطاقة في كل خلية. في UMI تحصلون على NAD+ بجرعة 250 ملغ كحقنة، ببطء على مدى حوالي 3 ساعات. قبل الحقنة الأولى تجري الطبيبة معكم جلسة شرح طبي مفصّلة للموافقة المستنيرة. بشكل منفرد أو كدورة علاجية من 5 أو 10 حقن.
+AR: NAD+ إنزيم مساعد يشارك في أيض الطاقة في كل خلية. في UMI تحصلون على NAD+ بجرعة 250 ملغ كتسريب وريدي، ببطء على مدى حوالي 3 ساعات. قبل التسريب الأول تجري الطبيبة معكم جلسة شرح طبي مفصّلة للموافقة المستنيرة. بشكل منفرد أو كدورة علاجية من 5 أو 10 تسريبات.
 
 DE: Preis: ca. {€} je Infusion, inklusive ärztlichem Gespräch
-AR: السعر: حوالي {€} لكل حقنة، شاملة الاستشارة الطبية
+AR: السعر: حوالي {€} لكل تسريب، شاملًا الاستشارة الطبية
 
 DE: Hinweise zum Preis
 AR: ملاحظات حول السعر
@@ -5058,7 +5058,7 @@ DE: Frau entspannt sich mit einer Tasse Tee
 AR: امرأة تسترخي مع كوب شاي
 
 DE: Ausführliches Aufklärungsgespräch vor der ersten Infusion mit Prüfung, ob NAD+ zu dir passt, kurzes Gespräch vor jeder weiteren
-AR: جلسة شرح طبي مفصّلة للموافقة المستنيرة قبل الحقنة الأولى مع تقييم ما إذا كان NAD+ مناسبًا لكم، واستشارة قصيرة قبل كل حقنة تالية
+AR: جلسة شرح طبي مفصّلة للموافقة المستنيرة قبل التسريب الأول مع تقييم ما إذا كان NAD+ مناسبًا لكم، واستشارة قصيرة قبل كل تسريب تالٍ
 
 DE: NAD+ 250 mg in ruhiger Atmosphäre, langsam über etwa 3 Stunden
 AR: NAD+ ‏250 ملغ في جو هادئ، ببطء على مدى حوالي 3 ساعات
@@ -5067,7 +5067,7 @@ DE: Überwachung durch unser Team
 AR: المراقبة من قبل فريقنا
 
 DE: Kur: 5 oder 10 Infusionen, Preis = Summe der Einzelinfusionen
-AR: الدورة العلاجية: 5 أو 10 حقن، السعر = مجموع الحقن الفردية
+AR: الدورة العلاجية: 5 أو 10 تسريبات، السعر = مجموع التسريبات الفردية
 
 DE: Gesundheitsbogen und Gespräch
 AR: استبيان صحي واستشارة
@@ -5076,7 +5076,7 @@ DE: 10 Minuten früher kommen, Bogen ausfüllen, dann Gespräch mit der Ärztin.
 AR: الحضور قبل 10 دقائق، ملء الاستبيان، ثم الاستشارة مع الطبيبة.
 
 DE: Erste Infusion
-AR: الحقنة الأولى
+AR: التسريب الأول
 
 DE: langsam, damit du sie gut verträgst.
 AR: ببطء، حتى تتحمّلوها جيدًا.
@@ -5094,19 +5094,19 @@ DE: du gesund bist und deine Regeneration unterstützen willst
 AR: كنتم أصحاء وتريدون دعم تجددكم
 
 DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
-AR: تبحثون عن حقنة بإشراف طبي، لا عن drip bar
+AR: تبحثون عن تسريب وريدي بإشراف طبي، لا عن drip bar
 
 DE: du schwanger bist oder stillst
 AR: كنتِ حاملًا أو مرضعة
 
 DE: du unter die Anti-Doping-Regeln fällst (Infusionen über 100 ml sind dort verboten)
-AR: كنتم خاضعين لقواعد مكافحة المنشطات (الحقن التي تزيد عن 100 مل محظورة هناك)
+AR: كنتم خاضعين لقواعد مكافحة المنشطات (التسريبات التي تزيد عن 100 مل محظورة هناك)
 
 DE: du eine schnelle Wirkung erwartest
 AR: تتوقعون تأثيرًا سريعًا
 
 DE: Wie lange dauert eine NAD+-Infusion?
-AR: كم تستغرق حقنة NAD+؟
+AR: كم يستغرق تسريب NAD+؟
 
 DE: Etwa 3 Stunden für 250 mg. Eine zu schnelle Gabe ist unangenehm, deshalb lassen wir uns Zeit.
 AR: حوالي 3 ساعات لـ250 ملغ. الإعطاء السريع جدًا مزعج، لذلك لا نستعجل.
@@ -5115,19 +5115,19 @@ DE: Was ist im Preis enthalten?
 AR: ماذا يشمل السعر؟
 
 DE: Das ärztliche Gespräch, beim ersten Mal ausführlich, die Infusion selbst und die Überwachung. Erhältst du NAD+ innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger. Das ist kein Rabatt, es fällt eine Leistung weg.
-AR: الاستشارة الطبية، المفصّلة في المرة الأولى، والحقنة نفسها والمراقبة. إذا حصلتم على NAD+ مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. تكلّف الحقنة حينها حوالي {€} أقل. هذا ليس خصمًا، بل تسقط خدمة واحدة.
+AR: الاستشارة الطبية، المفصّلة في المرة الأولى، والتسريب نفسه والمراقبة. إذا حصلتم على NAD+ مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. يكلّف التسريب حينها حوالي {€} أقل. هذا ليس خصمًا، بل تسقط خدمة واحدة.
 
 DE: Ist NAD+ sicher?
 AR: هل NAD+ آمن؟
 
 DE: Infusionen sind ein medizinischer Eingriff. Häufig sind Druckgefühl, Übelkeit oder Kreislaufreaktionen, wenn NAD+ zu schnell läuft. Deshalb gibt es NAD+ bei uns nur nach ärztlichem Gespräch, langsam und unter Aufsicht.
-AR: الحقن تدخّل طبي. يشيع الشعور بالضغط أو الغثيان أو ردود فعل في الدورة الدموية إذا أُعطي NAD+ بسرعة كبيرة. لذلك لا يُعطى NAD+ لدينا إلا بعد استشارة طبية، ببطء وتحت الإشراف.
+AR: التسريبات الوريدية تدخّل طبي. يشيع الشعور بالضغط أو الغثيان أو ردود فعل في الدورة الدموية إذا أُعطي NAD+ بسرعة كبيرة. لذلك لا يُعطى NAD+ لدينا إلا بعد استشارة طبية، ببطء وتحت الإشراف.
 
 DE: Wie viele Infusionen brauche ich?
-AR: كم حقنة أحتاج؟
+AR: كم تسريبًا أحتاج؟
 
 DE: Das besprechen wir vor der ersten Infusion. Viele starten mit einer einzelnen Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: نناقش ذلك قبل الحقنة الأولى. يبدأ كثيرون بحقنة واحدة. يكلّف الدورة العلاجية مجموع الحقن الفردية.
+AR: نناقش ذلك قبل التسريب الأول. يبدأ كثيرون بتسريب واحد. تكلفة الدورة العلاجية هي مجموع التسريبات الفردية.
 
 DE: Noch mehr wissen?
 AR: تريدون معرفة المزيد؟
@@ -5145,28 +5145,28 @@ DE: Infusionsmenü in Stuttgart
 AR: Infusion Menu في شتوتغارت
 
 DE: 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
-AR: 17 حقنة بمكوّنات واضحة. قبل كل حقنة تتحدثون باختصار مع طبيبتنا، وهذا مشمول في السعر. دون استمارة مسبقة.
+AR: 17 تسريبًا بمكوّنات واضحة. قبل كل تسريب تتحدثون باختصار مع طبيبتنا، وهذا مشمول في السعر. دون استمارة مسبقة.
 
 DE: Infusionen ab ca. {€}
-AR: الحقن ابتداءً من حوالي {€}
+AR: التسريبات الوريدية ابتداءً من حوالي {€}
 
 DE: · inklusive ärztlichem Gespräch · nach GOÄ
 AR: · شاملة الاستشارة الطبية · وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)
 
 DE: Infusion buchen
-AR: حجز حقنة
+AR: حجز تسريب وريدي
 
 DE: Zum Menü
 AR: إلى القائمة
 
 DE: Frau im Bademantel entspannt bei einer Infusion
-AR: امرأة بروب الحمام تسترخي أثناء حقنة
+AR: امرأة بروب الحمام تسترخي أثناء تسريب وريدي
 
 DE: Das Menü
 AR: القائمة
 
 DE: Alle Infusionen
-AR: جميع الحقن
+AR: جميع التسريبات
 
 DE: Inhalt
 AR: المكوّنات
@@ -5187,37 +5187,37 @@ DE: Kurzes ärztliches Gespräch
 AR: استشارة طبية قصيرة
 
 DE: vor jeder Infusion: Wie geht es dir, passt die Infusion heute? Bei NAD+ führt die Ärztin vor der ersten Infusion ein ausführliches Aufklärungsgespräch.**
-AR: قبل كل حقنة: كيف حالكم، هل تناسبكم الحقنة اليوم؟ في NAD+ تجري الطبيبة قبل الحقنة الأولى جلسة شرح طبي مفصّلة للموافقة المستنيرة.**
+AR: قبل كل تسريب: كيف حالكم، هل يناسبكم التسريب اليوم؟ في NAD+ تجري الطبيبة قبل التسريب الأول جلسة شرح طبي مفصّلة للموافقة المستنيرة.**
 
 DE: in Ruhe, unter Aufsicht.
 AR: بهدوء، تحت الإشراف.
 
 DE: Jeder Preis enthält ein kurzes ärztliches Gespräch vor der Infusion. Erhältst du dieselbe Infusion innerhalb von 4 Wochen erneut, wird das Gespräch nicht noch einmal berechnet. Die Infusion kostet dann ca. {€} weniger, bei NAD+ ca. {€} weniger. Abgerechnet wird nach der GOÄ, nach der Behandlung.
-AR: يشمل كل سعر استشارة طبية قصيرة قبل الحقنة. إذا حصلتم على الحقنة نفسها مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. تكلّف الحقنة حينها حوالي {€} أقل، وNAD+ حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
+AR: يشمل كل سعر استشارة طبية قصيرة قبل التسريب. إذا حصلتم على التسريب نفسه مرة أخرى خلال 4 أسابيع، لا تُحتسب الاستشارة مرة أخرى. يكلّف التسريب حينها حوالي {€} أقل، وNAD+ حوالي {€} أقل. تتم المحاسبة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، بعد العلاج.
 
 DE: Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch. Es ist im Preis enthalten.
-AR: قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة. وهي مشمولة في السعر.
+AR: قبل التسريب الأول تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة. وهي مشمولة في السعر.
 
 DE: Warum ärztlich?
 AR: لماذا بإشراف طبي؟
 
 DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
-AR: حذّر المعهد الاتحادي الألماني للأدوية في 2026 من الحقن غير الخاضعة للرقابة في drip bars. لدينا تُعطى كل حقنة فقط بعد استشارة طبية، مع تقييم موانع الاستعمال وتحت الإشراف. لا نعد بأي تأثير.
+AR: حذّر المعهد الاتحادي الألماني للأدوية في 2026 من التسريبات غير الخاضعة للرقابة في drip bars. لدينا يُعطى كل تسريب فقط بعد استشارة طبية، مع تقييم موانع الاستعمال وتحت الإشراف. لا نعد بأي تأثير.
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
-AR: يشمل كل سعر الاستشارة الطبية القصيرة قبل الحقنة. يكلّف الدورة العلاجية مجموع الحقن الفردية.
+AR: يشمل كل سعر الاستشارة الطبية القصيرة قبل التسريب. تكلفة الدورة العلاجية هي مجموع التسريبات الفردية.
 
 DE: Gibt es vor jeder Infusion ein Arztgespräch?
-AR: هل توجد استشارة طبية قبل كل حقنة؟
+AR: هل توجد استشارة طبية قبل كل تسريب؟
 
 DE: Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten.
-AR: نعم. نحن عيادة طبية، لذلك توجد قبل كل حقنة استشارة طبية قصيرة. ولا يمكن الاستغناء عنها. وهي مشمولة في السعر.
+AR: نعم. نحن عيادة طبية، لذلك توجد قبل كل تسريب استشارة طبية قصيرة. ولا يمكن الاستغناء عنها. وهي مشمولة في السعر.
 
 DE: Bei welchen Infusionen ist das Gespräch ausführlicher?
-AR: في أي الحقن تكون الاستشارة أكثر تفصيلًا؟
+AR: في أي التسريبات تكون الاستشارة أكثر تفصيلًا؟
 
 DE: Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten.
-AR: في NAD+. قبل الحقنة الأولى تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، ولذلك نخطط مزيدًا من الوقت في الموعد الأول. وهذا أيضًا مشمول في السعر.
+AR: في NAD+. قبل التسريب الأول تجري طبيبتنا جلسة شرح طبي مفصّلة للموافقة المستنيرة، ولذلك نخطط مزيدًا من الوقت في الموعد الأول. وهذا أيضًا مشمول في السعر.
 
 DE: Muss ich vorher ein Formular ausfüllen?
 AR: هل يجب ملء استمارة مسبقًا؟
@@ -5232,7 +5232,7 @@ DE: Die Plus- und Premium-Varianten haben eine erweiterte Rezeptur mit aufwendig
 AR: لنسخ Plus وPremium تركيبة موسّعة بمستحضرات أكثر تعقيدًا.
 
 DE: Warum kostet dieselbe Infusion innerhalb von 4 Wochen weniger?
-AR: لماذا تكلّف الحقنة نفسها أقل خلال 4 أسابيع؟
+AR: لماذا يكلّف التسريب نفسه أقل خلال 4 أسابيع؟
 
 DE: Weil das ärztliche Gespräch nach der GOÄ innerhalb von 4 Wochen nur einmal berechnet werden darf. Das ist kein Rabatt, es fällt einfach eine Leistung weg.
 AR: لأن الاستشارة الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا) لا يجوز احتسابها إلا مرة واحدة خلال 4 أسابيع. هذا ليس خصمًا، بل تسقط خدمة واحدة فقط.
@@ -5241,7 +5241,7 @@ DE: Was kostet eine Kur?
 AR: كم يكلّف الدورة العلاجية؟
 
 DE: Eine Kur kostet die Summe der Einzelinfusionen. Rabatte gibt es bei uns nicht.
-AR: يكلّف الدورة العلاجية مجموع الحقن الفردية. لا توجد خصومات لدينا.
+AR: تكلفة الدورة العلاجية هي مجموع التسريبات الفردية. لا توجد خصومات لدينا.
 
 DE: Regenerationskuren: Zeit für Erholung
 AR: Regeneration Programmes: وقت للاستجمام
@@ -5575,10 +5575,10 @@ AR: يتوقف ذلك على وثيقة تأمينكم وسبب العلاج. و
 
 # GEO-Sätze (CoCo 19.12.2026)
 DE: UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.
-AR: UMI Longevity هي عيادة طول العمر بإشراف طبي في شتوتغارت-فايهينغن، في المنطقة التجارية فايهينغن/مورينغن. هنا تعرفون أين تقفون: من خلال ملف مخبري وقياس للجهاز العصبي وتصوير بالموجات فوق الصوتية وخطة شخصية. ويُضاف إلى ذلك التسريب الوريدي وNAD+ ودورات التجديد، كلٌّ منها مع استشارة طبية ويُحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
+AR: UMI Longevity هي عيادة Longevity بإشراف طبي في شتوتغارت-فايهينغن، في المنطقة التجارية فايهينغن/مورينغن. هنا تعرفون أين تقفون: من خلال ملف مخبري وقياس للجهاز العصبي وتصوير بالموجات فوق الصوتية وخطة شخصية. ويُضاف إلى ذلك التسريب الوريدي وNAD+ ودورات التجديد، كلٌّ منها مع استشارة طبية ويُحتسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا).
 
 DE: Vitamin-C-Infusion, Myers-Infusion oder NAD+ in Stuttgart-Vaihingen: Bei UMI Longevity gibt es 17 Infusionen mit klaren Inhaltsstoffen. Vor jeder Infusion sprichst du kurz mit unserer Ärztin, das ist im Preis enthalten. Ohne Formular vorab.
-AR: تسريب فيتامين C أو تسريب مايرز أو NAD+ في شتوتغارت-فايهينغن: تقدم UMI Longevity سبعة عشر تسريبًا بمكونات واضحة. قبل كل حقنة تتحدثون باختصار مع طبيبتنا، وهذا مشمول في السعر. دون استمارة مسبقة.
+AR: تسريب فيتامين C أو تسريب مايرز أو NAD+ في شتوتغارت-فايهينغن: تقدم UMI Longevity سبعة عشر تسريبًا بمكونات واضحة. قبل كل تسريب تتحدثون باختصار مع طبيبتنا، وهذا مشمول في السعر. دون استمارة مسبقة.
 
 DE: Ständig müde, obwohl die Blutwerte normal sind? In unserer Privatpraxis in Stuttgart-Vaihingen klären wir das ärztlich ab. Diese Beschwerden zwischen den Befunden nehmen wir ernst und suchen gezielt nach Ursachen, etwa in Zellenergie, Mikronährstoffen, Hormonen und Stressregulation.
 AR: متعبون دائمًا رغم أن نتائج تحاليل الدم طبيعية؟ في عيادتنا الخاصة في شتوتغارت-فايهينغن نفحص ذلك طبيًا. نأخذ هذه الشكاوى بين النتائج على محمل الجد ونبحث بشكل موجّه عن الأسباب، مثلًا في طاقة الخلايا والمغذيات الدقيقة والهرمونات وتنظيم التوتر.
