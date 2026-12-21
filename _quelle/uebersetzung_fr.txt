@@ -5662,3 +5662,12 @@ FR: , avec laboratoire en UMI Compass Plus et Vital. Pour les nouvelles patiente
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
 FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide. Si vous venez pour la première fois, un bref entretien médical sur place est nécessaire avant le premier examen de laboratoire.
+
+DE: Ergebnisse:
+FR: Résultats :
+
+DE: Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+FR: Pour proposer un tel éventail, nous travaillons avec des laboratoires spécialisés. Les résultats sont donc généralement disponibles après deux à trois semaines.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide. Si vous venez pour la première fois, un bref entretien médical sur place est nécessaire avant le premier examen de laboratoire. Pour proposer un tel éventail, nous travaillons avec des laboratoires spécialisés. Les résultats sont donc généralement disponibles après deux à trois semaines.

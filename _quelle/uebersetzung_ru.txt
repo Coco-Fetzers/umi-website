@@ -5662,3 +5662,12 @@ RU: , с анализами — как UMI Compass Plus и Vital. Новым п�
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
 RU: У нас есть около 500 лабораторных показателей. Наши лабораторные профили UMI — проверенные наборы, но на консультации мы охотно выбираем и другие или дополнительные показатели. В медицине мы составляем диагностику после беседы, чтобы делалось только то, что помогает. Если вы обращаетесь к нам впервые, перед первым лабораторным исследованием необходима короткая беседа с врачом очно в практике.
+
+DE: Ergebnisse:
+RU: Результаты:
+
+DE: Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+RU: Для такого широкого спектра мы работаем со специализированными лабораториями. Поэтому результаты обычно готовы через две–три недели.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+RU: У нас есть около 500 лабораторных показателей. Наши лабораторные профили UMI — проверенные наборы, но на консультации мы охотно выбираем и другие или дополнительные показатели. В медицине мы составляем диагностику после беседы, чтобы делалось только то, что помогает. Если вы обращаетесь к нам впервые, перед первым лабораторным исследованием необходима короткая беседа с врачом очно в практике. Для такого широкого спектра мы работаем со специализированными лабораториями. Поэтому результаты обычно готовы через две–три недели.

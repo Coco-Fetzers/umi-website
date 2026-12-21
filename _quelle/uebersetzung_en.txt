@@ -5692,3 +5692,12 @@ EN: , with laboratory as UMI Compass Plus and Vital. New patients need a short c
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
 EN: Around 500 lab values are available to us. Our UMI Lab Profiles are proven combinations, but in the consultation we are happy to choose other or additional values. In medicine, we put the diagnostics together after the consultation so that only what helps is done. If you are new to us, a short consultation with our doctor in person at the practice is required before the first laboratory test.
+
+DE: Ergebnisse:
+EN: Results:
+
+DE: Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+EN: For this breadth we work with specialist laboratories. Results are therefore usually available after two to three weeks.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
+EN: Around 500 lab values are available to us. Our UMI Lab Profiles are proven combinations, but in the consultation we are happy to choose other or additional values. In medicine, we put the diagnostics together after the consultation so that only what helps is done. If you are new to us, a short consultation with our doctor in person at the practice is required before the first laboratory test. For this breadth we work with specialist laboratories. Results are therefore usually available after two to three weeks.
