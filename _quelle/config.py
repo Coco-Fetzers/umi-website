@@ -49,6 +49,12 @@ DOCTOLIB_INFUSION_LINK_BEREIT = ("https://www.doctolib.de/privatpraxis/stuttgart
 DOCTOLIB_INFUSION_LINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false"
                           "&placeId=practice-461093&visit_motive_category_ids%5B%5D=615812"
                           "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=infusion&utm_term=umi-stuttgart")
+# Labor: Knopf führt in die Kategorie "Diagnostik und Labor" (477035), nicht direkt auf "Laboruntersuchungen" (17491181).
+# Grund (CoCo 21.12.2026): 17491181 ist per Abfrage nur für Bestandspatient:innen; Neupatient:innen wählen dort
+# "Laboruntersuchung – Neupatienten" (17534907, 15 Min. bei der Ärztin). Ein Direktlink endete für sie in einer Sackgasse.
+DOCTOLIB_LABOR_LINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false"
+                       "&placeId=practice-461093&visit_motive_category_ids%5B%5D=477035"
+                       "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart")
 DOCTOLIB_NAD_MOTIV = None  # Terminart "NAD+-Infusion mit Aufklärungsgespräch"
 DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
                      "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"
