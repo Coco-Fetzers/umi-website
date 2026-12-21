@@ -55,6 +55,11 @@ DOCTOLIB_INFUSION_LINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-st
 DOCTOLIB_LABOR_LINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false"
                        "&placeId=practice-461093&visit_motive_category_ids%5B%5D=477035"
                        "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart")
+# H.E.L.P.-Apherese: Knopf führt in die eigene Kategorie "H.E.L.P.-Apherese" (621026, angelegt 21.12.2026 wie INUSpherese).
+# Dort wählen Patient:innen Beratungsgespräch (17539126, telefonisch), Sprechstunde (17539128) oder Aufklärung (17539129).
+DOCTOLIB_HELP_LINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false"
+                      "&placeId=practice-461093&visit_motive_category_ids%5B%5D=621026"
+                      "&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=help-apherese&utm_term=umi-stuttgart")
 DOCTOLIB_NAD_MOTIV = None  # Terminart "NAD+-Infusion mit Aufklärungsgespräch"
 DOCTOLIB_DEEPLINK = ("https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/availabilities?specialityId=1286"
                      "&telehealth=false&placeId=practice-461093&pid=practice-461093&motiveIds%5B%5D={motiv}&source=profile"

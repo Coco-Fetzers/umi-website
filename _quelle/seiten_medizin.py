@@ -441,7 +441,7 @@ def help_apherese():
     wk = "".join(f'<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{d}</p></div>' for i, (n, d) in enumerate(werte, 1))
     body = f"""{hero('Apherese · UMI Medizin', 'H.E.L.P.-Apherese in Stuttgart<span class="h1-sub">Off-Label-Anwendung, nur nach ärztlicher Prüfung</span>',
     'Die H.E.L.P.-Apherese (auch HELP-Apherese) ist ein seit über 30 Jahren etabliertes Apherese-Verfahren. Ihr Blutplasma wird außerhalb des Körpers behandelt: Blutfette und Gerinnungseiweiße, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können, werden ausgefällt und abgefiltert. Danach bekommen Sie Ihr Plasma zurück.',
-    book('Aufklärungsgespräch vereinbaren', url=dtermin('inus_sprechstunde')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
+    book('Aufklärungsgespräch vereinbaren', url=dtermin('help')) + a('inuspherese-zentrum-stuttgart/#verfahren', 'Vergleich der Verfahren', 'btn ghost'), 'med',
     '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Nur nach ärztlicher Prüfung</li></ul>')}
 
 <section class="bg-white" id="verfahren"><div class="wrap"><div class="split">
@@ -471,7 +471,7 @@ def help_apherese():
 </div></div></section>
 {team_mini(['kafle', 'gusic', 'gentsch'])}
 {fh}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Aufklärungsgespräch vereinbaren', 'btn', url=dtermin('inus_sprechstunde'))}</div></div></section>"""
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die H.E.L.P.-Apherese zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte. Telefon {tel()}</p>{book('Aufklärungsgespräch vereinbaren', 'btn', url=dtermin('help'))}</div></div></section>"""
     return body, [fld, proc]
 
 

@@ -158,6 +158,8 @@ def doctolib_termin(key):
     """Doctolib-Direktlink zu einer Terminart aus config.DOCTOLIB_TERMINE."""
     if key == "labor" and getattr(C, "DOCTOLIB_LABOR_LINK", None):
         return C.DOCTOLIB_LABOR_LINK
+    if key == "help" and getattr(C, "DOCTOLIB_HELP_LINK", None):
+        return C.DOCTOLIB_HELP_LINK
     motiv, kennung = C.DOCTOLIB_TERMINE[key]
     return C.DOCTOLIB_DEEPLINK.format(motiv=motiv, kennung=kennung)
 
