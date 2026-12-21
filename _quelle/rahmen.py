@@ -614,7 +614,7 @@ def schliesszeit_hinweis(lang, page=""):
     import datetime
     if datetime.date.today().isoformat() >= g["bis"]:
         return ""
-    if not LIVE and page.strip("/") in ("gutscheine", "gutscheine/wunschbetrag", "gutscheine/danke"):  # nur Vorschau bis Freigabe
+    if page.strip("/") in ("gutscheine", "gutscheine/wunschbetrag", "gutscheine/danke"):  # CoCo 21.12.2026 freigegeben
         return ""  # Vorschlag 20.12.2026: Gutscheinseiten ohne „geschlossen“-Leiste
     tel = '<a href="tel:116117" dir="ltr">116&nbsp;117</a>'
     text = g["text"].get(lang, g["text"]["de"]).replace("{tel}", tel)

@@ -5701,3 +5701,51 @@ EN: For this breadth we work with specialist laboratories. Results are therefore
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 EN: Around 500 lab values are available to us. Our UMI Lab Profiles are proven combinations, but in the consultation we are happy to choose other or additional values. In medicine, we put the diagnostics together after the consultation so that only what helps is done. If you are new to us, a short consultation with our doctor in person at the practice is required before the first laboratory test. For this breadth we work with specialist laboratories. Results are therefore usually available after two to three weeks.
+
+DE: Für alle, die Ihnen wichtig sind.
+EN: For everyone who matters to you.
+
+DE: Noch kein Geschenk?
+EN: No gift yet?
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+EN: Order by 24 December or over the holidays and print it straight away.
+
+DE: Beliebt zum Verschenken
+EN: Popular gifts
+
+DE: Eine NAD+-Infusion
+EN: An NAD+ infusion
+
+DE: Als Wunschbetrag schenken →
+EN: Give as a custom amount →
+
+DE: Den Longevity Kompass
+EN: The Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+EN: An infusion from the menu
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+EN: It remains a value voucher for that amount. The recipient can also redeem it for something else.
+
+DE: Was die beschenkte Person erwartet
+EN: What the recipient can expect
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+EN: It starts with a conversation. Our doctor takes time for questions and wishes.
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+EN: They choose what suits them from everything we offer.
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+EN: Nothing is compulsory. What does not suit them is not done.
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+EN: Three years to find an appointment at their own pace.
+
+DE: Kann man nicht falsch schenken:
+EN: You can't go wrong with it:
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+EN: The recipient chooses, together with our doctor.

@@ -5671,3 +5671,51 @@ ZH: 为提供如此广泛的检测项目，我们与专业实验室合作。因�
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 ZH: 我们可检测约 500 项实验室指标。UMI 实验室套餐是经过验证的组合，但咨询时我们也乐意选择其他或额外的指标。在医学方面，我们会在咨询后制定诊断方案，只做有帮助的检查。如果您是第一次来我们这里，首次实验室检测前需要在诊所与医生进行一次简短的面谈。为提供如此广泛的检测项目，我们与专业实验室合作。因此结果通常在两到三周后出具。
+
+DE: Für alle, die Ihnen wichtig sind.
+ZH: 送给所有对您重要的人。
+
+DE: Noch kein Geschenk?
+ZH: 还没准备礼物？
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+ZH: 12月24日前或节日期间下单，立即打印。
+
+DE: Beliebt zum Verschenken
+ZH: 热门礼物
+
+DE: Eine NAD+-Infusion
+ZH: 一次 NAD+ 输液
+
+DE: Als Wunschbetrag schenken →
+ZH: 以自定金额赠送 →
+
+DE: Den Longevity Kompass
+ZH: Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+ZH: 菜单中的一种输液
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+ZH: 这仍是一张该金额的储值礼券，受赠人也可以用它兑换其他服务。
+
+DE: Was die beschenkte Person erwartet
+ZH: 受赠人将获得什么
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+ZH: 一切从一次面谈开始。我们的医生会花时间倾听问题和愿望。
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+ZH: 受赠人可从我们提供的所有服务中自行选择适合自己的。
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+ZH: 没有任何强制。不合适的就不做。
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+ZH: 三年时间，从容预约。
+
+DE: Kann man nicht falsch schenken:
+ZH: 绝不会送错：
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+ZH: 受赠人与我们的医生一起自行选择。

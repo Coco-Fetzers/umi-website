@@ -5671,3 +5671,51 @@ AR: لتوفير هذا التنوع نتعاون مع مختبرات متخصص
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 AR: تتوفر لدينا حوالي 500 قيمة مخبرية. ملفات UMI المخبرية تركيبات مجرّبة، لكن يسعدنا في الاستشارة اختيار قيم أخرى أو إضافية أيضًا. في الطب نُعدّ التشخيص بعد الاستشارة، حتى لا يُجرى إلا ما يفيد. إذا كنت تزورنا لأول مرة، يلزم حديث قصير مع الطبيبة حضوريًا في العيادة قبل أول فحص مخبري. لتوفير هذا التنوع نتعاون مع مختبرات متخصصة. لذلك تتوفر النتائج عادةً بعد أسبوعين إلى ثلاثة أسابيع.
+
+DE: Für alle, die Ihnen wichtig sind.
+AR: لكل من يهمّك أمرهم.
+
+DE: Noch kein Geschenk?
+AR: لم تجد هدية بعد؟
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+AR: اطلبها حتى 24 ديسمبر أو خلال العطلات واطبعها فورًا.
+
+DE: Beliebt zum Verschenken
+AR: هدايا مفضّلة
+
+DE: Eine NAD+-Infusion
+AR: تسريب NAD+
+
+DE: Als Wunschbetrag schenken →
+AR: أهدِها كمبلغ من اختيارك ←
+
+DE: Den Longevity Kompass
+AR: Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+AR: تسريب من قائمتنا
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+AR: تبقى قسيمة بقيمة هذا المبلغ. ويمكن للشخص المُهدى إليه استخدامها لشيء آخر أيضًا.
+
+DE: Was die beschenkte Person erwartet
+AR: ما الذي ينتظر الشخص المُهدى إليه
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+AR: يبدأ كل شيء بحديث. تخصص طبيبتنا وقتًا للأسئلة والرغبات.
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+AR: يختار بنفسه ما يناسبه من كل ما نقدمه.
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+AR: لا شيء إلزامي. ما لا يناسب لا يُجرى.
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+AR: ثلاث سنوات لإيجاد موعد بهدوء.
+
+DE: Kann man nicht falsch schenken:
+AR: لا يمكن أن تخطئ في هذه الهدية:
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+AR: يختار الشخص المُهدى إليه بنفسه، بالتعاون مع طبيبتنا.

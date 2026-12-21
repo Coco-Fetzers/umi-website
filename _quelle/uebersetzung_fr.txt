@@ -5671,3 +5671,51 @@ FR: Pour proposer un tel éventail, nous travaillons avec des laboratoires spéc
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide. Si vous venez pour la première fois, un bref entretien médical sur place est nécessaire avant le premier examen de laboratoire. Pour proposer un tel éventail, nous travaillons avec des laboratoires spécialisés. Les résultats sont donc généralement disponibles après deux à trois semaines.
+
+DE: Für alle, die Ihnen wichtig sind.
+FR: Pour toutes les personnes qui comptent pour vous.
+
+DE: Noch kein Geschenk?
+FR: Pas encore de cadeau ?
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+FR: Commandez jusqu’au 24 décembre ou pendant les fêtes et imprimez-le immédiatement.
+
+DE: Beliebt zum Verschenken
+FR: Idées cadeaux appréciées
+
+DE: Eine NAD+-Infusion
+FR: Une perfusion de NAD+
+
+DE: Als Wunschbetrag schenken →
+FR: Offrir comme montant libre →
+
+DE: Den Longevity Kompass
+FR: Le Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+FR: Une perfusion de notre carte
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+FR: Cela reste un bon d’achat de ce montant. La personne qui le reçoit peut aussi l’utiliser pour autre chose.
+
+DE: Was die beschenkte Person erwartet
+FR: Ce qui attend la personne qui reçoit le bon
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+FR: Tout commence par un entretien. Notre médecin prend le temps d’écouter les questions et les souhaits.
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+FR: Elle choisit elle-même ce qui lui convient, parmi tout ce que nous proposons.
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+FR: Rien n’est obligatoire. Ce qui ne convient pas n’est pas fait.
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+FR: Trois ans pour trouver un rendez-vous en toute tranquillité.
+
+DE: Kann man nicht falsch schenken:
+FR: Impossible de se tromper :
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+FR: La personne qui reçoit le bon choisit elle-même, avec notre médecin.

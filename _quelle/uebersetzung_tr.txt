@@ -5671,3 +5671,51 @@ TR: Bu genişlik için uzman laboratuvarlarla çalışıyoruz. Bu nedenle sonuç
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 TR: Yaklaşık 500 laboratuvar değeri elimizdedir. UMI laboratuvar profillerimiz kanıtlanmış kombinasyonlardır, ancak danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz. Tıpta teşhisi görüşmeden sonra oluştururuz, böylece yalnızca işe yarayan yapılır. Bize ilk kez geliyorsanız, ilk laboratuvar tetkikinden önce muayenehanede kısa bir doktor görüşmesi gereklidir. Bu genişlik için uzman laboratuvarlarla çalışıyoruz. Bu nedenle sonuçlar genellikle iki ila üç hafta sonra hazır olur.
+
+DE: Für alle, die Ihnen wichtig sind.
+TR: Sizin için önemli olan herkes için.
+
+DE: Noch kein Geschenk?
+TR: Henüz hediye yok mu?
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+TR: 24 Aralık’a kadar veya bayram günlerinde sipariş verin ve hemen yazdırın.
+
+DE: Beliebt zum Verschenken
+TR: En çok hediye edilenler
+
+DE: Eine NAD+-Infusion
+TR: Bir NAD+ infüzyonu
+
+DE: Als Wunschbetrag schenken →
+TR: İstediğiniz tutar olarak hediye edin →
+
+DE: Den Longevity Kompass
+TR: Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+TR: Menüden bir infüzyon
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+TR: Bu tutarda bir değer çeki olarak kalır. Hediye edilen kişi onu başka bir şey için de kullanabilir.
+
+DE: Was die beschenkte Person erwartet
+TR: Hediye edilen kişiyi neler bekliyor
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+TR: Her şey bir görüşmeyle başlar. Doktorumuz sorular ve istekler için zaman ayırır.
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+TR: Sunduğumuz her şey arasından kendisine uygun olanı kendisi seçer.
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+TR: Hiçbir şey zorunlu değildir. Uygun olmayan yapılmaz.
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+TR: Acele etmeden randevu bulmak için üç yıl.
+
+DE: Kann man nicht falsch schenken:
+TR: Yanlış hediye olmaz:
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+TR: Hediye edilen kişi, doktorumuzla birlikte kendisi seçer.

@@ -38,7 +38,7 @@ def voucher_cards(series="g"):
         out.append(f"""<div class="voucher-item"><div class="voucher v{i} zoombar" role="button" tabindex="0" data-gk="{k}" data-titel="{name}{' (Beispiel 200 €)' if wunsch else ''}" aria-label="Gutschein {name} {'Wunschbetrag ab 50 €' if wunsch else amount} groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
 <div class="amount{' wunsch' if wunsch else ''}">{amount}{'<span class="ab">ab 50 €</span>' if wunsch else ''}</div>{ring}</div>
-{'' if LIVE else f'<p class="vbsp">{GUTSCHEIN_BEISPIEL[wert]}</p>'}
+<p class="vbsp">{GUTSCHEIN_BEISPIEL[wert]}</p>
 {shop("Betrag wählen" if wunsch else f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
 
@@ -283,7 +283,7 @@ def gutschein_wunschbetrag():
   location.href=URL+'?client_reference_id='+encodeURIComponent(motiv()+'-'+v)+'&__prefilled_amount='+(v*100);});
  zeigen();
 })();
-</script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or "")).replace("__BETRAG__", "" if LIVE else "var bq=parseInt(q.get('betrag'),10);if(bq>=50)inp.value=bq;")
+</script>""".replace("__M__", json.dumps(motive, ensure_ascii=False)).replace("__U__", json.dumps(url or "")).replace("__BETRAG__", "var bq=parseInt(q.get('betrag'),10);if(bq>=50)inp.value=bq;")
     return f"""{css}{hero('Gutschein · Wunschbetrag', 'Ihr Wunschbetrag', 'Wählen Sie Motiv und Betrag ab 50 €. Ihr Betrag steht nach dem Kauf automatisch auf dem Gutschein zum Ausdrucken.')}
 <section class="bg-white"><div class="wrap"><div class="wb">
 <div class="voucher v4" id="wb-karte" role="img" aria-label="Wertgutschein ab 50 €"><div><div class="vname" id="wb-name">{g[1]}</div><div class="vline" id="wb-zeile">{g[2]}</div></div>
@@ -384,17 +384,16 @@ def gutscheine():
                      'Auch last minute: Den Gutschein direkt nach dem Kauf ausdrucken und verschenken.</p>'
                      '<script>(function(){var e=document.currentScript.previousElementSibling;'
                      'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
-    # ENTWURF 20.12.2026, NUR VORSCHAU (CoCo: zuerst nur Vorschau, live erst mit ihrem OK): neue Überschrift,
-    # Frist-Zeile, „Beliebt zum Verschenken“, „Was die beschenkte Person erwartet“, Sicherheitssatz. Nur deutsch.
-    h1_alt = '<h1>Schenken Sie <em>Zeit für Gesundheit.</em></h1>'
-    h1_gs, gs_neu = h1_alt, ""
-    if not LIVE:
-        h1_gs = (nur_de('<h1>Zeit für Gesundheit.<br><em>Für alle, die Ihnen wichtig sind.</em></h1>') + nur_fremd(h1_alt))
-        if weihnacht:
-            weihnacht = nur_de(
-                f'<p class="note gs-weihnacht gs-frist" data-bis="{_g["bis"]}"><b>Noch kein Geschenk?</b> Bis 23.12. bestellen und sofort ausdrucken.</p>'
-                '<script>(function(){var e=document.currentScript.previousElementSibling;'
-                'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>') + nur_fremd(weihnacht)
+    # Gutschein-Umbau 20.12.2026, LIVE mit CoCos Freigabe 21.12.2026: neue Überschrift, Frist-Zeile,
+    # „Beliebt zum Verschenken“, „Was die beschenkte Person erwartet“, Sicherheitssatz.
+    h1_gs = '<h1>Zeit für Gesundheit.<br><em>Für alle, die Ihnen wichtig sind.</em></h1>'
+    FRIST_BIS = "2027-01-02"  # CoCo 21.12.: „Bis 24.12. oder über die Feiertage“, Zeile verschwindet am 2.1.2027
+    weihnacht = ""
+    if datetime.date.today().isoformat() < FRIST_BIS:
+        weihnacht = (f'<p class="note gs-weihnacht gs-frist" data-bis="{FRIST_BIS}"><b>Noch kein Geschenk?</b> Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.</p>'
+                     '<script>(function(){var e=document.currentScript.previousElementSibling;'
+                     'if(new Date()>=new Date(e.getAttribute("data-bis")+"T00:00:00"))e.remove();})();</script>')
+    if True:
         wb = "gutscheine/wunschbetrag/?motiv=gesundheit&betrag="
         bsp = [("Eine NAD+-Infusion", price('nad_infusion')),
                ("Den Longevity Kompass", "ca. " + C.PAKET_PREISE_NEU["Longevity Kompass"][0]),
@@ -402,7 +401,7 @@ def gutscheine():
         betr = [int("".join(ch for ch in pr if ch.isdigit())) for _, pr in bsp]
         kacheln = "".join(f'<a class="gs-bsp-k" href="{rel(wb + str(b))}"><b>{t}</b><span>{pr}</span><span class="gs-bsp-l">Als Wunschbetrag schenken →</span></a>'
                           for (t, pr), b in zip(bsp, betr))
-        gs_neu = nur_de(f"""<div class="gs-beliebt"><h2>Beliebt zum Verschenken</h2>
+        gs_neu = (f"""<div class="gs-beliebt"><h2>Beliebt zum Verschenken</h2>
 <div class="gs-bsp">{kacheln}</div>
 <p class="small muted">Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.</p></div>
 <div class="gs-erwartet"><h2>Was die beschenkte Person erwartet</h2>
@@ -411,12 +410,12 @@ def gutscheine():
 <li>Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.</li>
 <li>Drei Jahre Zeit, in Ruhe einen Termin zu finden.</li></ul>
 <p class="gs-sicher"><b>Kann man nicht falsch schenken:</b> Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.</p></div>""")
-    # Gutschein-Umbau 20.12.2026 (Kartenbild, Vorteile, In-App-Hinweis, Vertrauensblock): NUR VORSCHAU bis CoCos Freigabe (21.12.)
-    gs_kl = '' if LIVE else ' gs-neu'
-    gs_hero_rest = ("</div>\n<div class=\"hero-mark\">" + mark('lon') + "</div></div></section>") if LIVE else f"""<div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
+    # Gutschein-Umbau 20.12.2026 (Kartenbild, Vorteile, In-App-Hinweis, Vertrauensblock): live seit CoCos Freigabe 21.12.2026
+    gs_kl = ' gs-neu'
+    gs_hero_rest = f"""<div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
 <ul class="gs-vorteile"><li>Mit Gutscheinnummer meist in wenigen Stunden per E-Mail</li><li>3 Jahre gültig, für alle Leistungen</li><li>Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna</li></ul></div>
 <figure class="gs-karte"><img src="{a_img('gutschein-vorschau/g-150-vorne.jpg')}" alt="Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite" width="1191" height="561"></figure></div></section>"""
-    gs_vertrauen = '' if LIVE else f"""<div class="gs-vertrauen">
+    gs_vertrauen = f"""<div class="gs-vertrauen">
 <img class="gs-v-foto" src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Empfang der Praxis UMI Stuttgart" width="240" height="160" loading="lazy">
 <div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart. Ärztliche Leitung: Namrata Kafle.</p>
 <p class="gs-v-zeile"><span>✓ Sicher bezahlen über Stripe</span><span>✓ PayPal · Apple Pay · Google Pay · Karte · Klarna</span><span>✓ 14 Tage Widerrufsrecht</span><span>✓ Restguthaben bleibt erhalten</span></p></div>
@@ -458,7 +457,7 @@ def gutscheine():
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
-    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. ' + ('Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail, zusammen mit dem fertigen Gutschein als PDF.' if LIVE else 'Den fertigen Gutschein mit Gutscheinnummer bekommen Sie ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.')),
+    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie {C.GUTSCHEIN_LIEFERZEIT} per E-Mail.'),
     ('In der Praxis', f' Betrag und Motiv am Empfang wählen und bezahlen, {C.OEFFNUNGSZEITEN}. Das PDF schicken wir Ihnen per E-Mail.'),
     ('Am Telefon', f' Rufen Sie uns an unter {tel()}. Wir schicken Ihnen den Gutschein als PDF per E-Mail.'),
 ])}

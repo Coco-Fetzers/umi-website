@@ -5671,3 +5671,51 @@ IT: Per questa ampiezza collaboriamo con laboratori specializzati. I risultati s
 
 DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig. Für diese Bandbreite arbeiten wir mit Speziallaboren zusammen. Die Ergebnisse liegen deshalb meist nach zwei bis drei Wochen vor.
 IT: Abbiamo a disposizione circa 500 parametri. I nostri UMI Lab Profiles sono combinazioni collaudate, ma durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi. In medicina componiamo la diagnostica dopo il colloquio, così si fa solo ciò che aiuta. Se viene da noi per la prima volta, prima del primo esame di laboratorio è necessario un breve colloquio medico in sede. Per questa ampiezza collaboriamo con laboratori specializzati. I risultati sono quindi disponibili di solito dopo due-tre settimane.
+
+DE: Für alle, die Ihnen wichtig sind.
+IT: Per tutte le persone che contano per Lei.
+
+DE: Noch kein Geschenk?
+IT: Ancora nessun regalo?
+
+DE: Bis 24.12. oder über die Feiertage bestellen und sofort ausdrucken.
+IT: Ordini entro il 24 dicembre o durante le feste e lo stampi subito.
+
+DE: Beliebt zum Verschenken
+IT: I regali più scelti
+
+DE: Eine NAD+-Infusion
+IT: Un’infusione di NAD+
+
+DE: Als Wunschbetrag schenken →
+IT: Regalare come importo libero →
+
+DE: Den Longevity Kompass
+IT: Il Longevity Compass
+
+DE: Eine Infusion aus dem Menü
+IT: Un’infusione dal menù
+
+DE: Es bleibt ein Wertgutschein über den Betrag. Die beschenkte Person kann ihn auch für etwas anderes einlösen.
+IT: Resta un buono valore per l’importo. Chi lo riceve può usarlo anche per altro.
+
+DE: Was die beschenkte Person erwartet
+IT: Cosa aspetta chi riceve il buono
+
+DE: Am Anfang steht ein Gespräch. Unsere Ärztin nimmt sich Zeit für Fragen und Wünsche.
+IT: Si comincia con un colloquio. La nostra dottoressa si prende tempo per domande e desideri.
+
+DE: Sie wählt selbst, was zu ihr passt, aus allem, was wir anbieten.
+IT: Sceglie da sé ciò che fa per lei, tra tutto ciò che offriamo.
+
+DE: Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.
+IT: Niente è obbligatorio. Ciò che non è adatto non si fa.
+
+DE: Drei Jahre Zeit, in Ruhe einen Termin zu finden.
+IT: Tre anni per trovare un appuntamento con calma.
+
+DE: Kann man nicht falsch schenken:
+IT: Impossibile sbagliare:
+
+DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
+IT: Chi riceve il buono sceglie da sé, insieme alla nostra dottoressa.
