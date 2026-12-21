@@ -3,7 +3,7 @@ from rahmen import Page, a, book, tel, faq, price, price_labor, doctolib_termin 
 from bausteine import hero, liste, schritte, paket, team_mini, gutschein_hinweis, kosten_box, a_img
 from seiten_dach import schema_svg
 from grafiken import filterprinzip
-from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp
+from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp, NEUPATIENT
 import config as C
 
 MED = [("medizin/", "UMI Medizin")]
@@ -637,18 +637,19 @@ def diagnostik():
         cards = "".join(f'<div class="card"><h3>{n}</h3><p class="small">{d}</p></div>' for n, d in items)
         html += f'<section class="{"bg-white" if i % 2 == 1 else ""}" id="{anchor}"><div class="wrap"><h2>{h}</h2><div class="grid g3" style="margin-top:20px">{cards}</div></div></section>'
     fh, fld = faq([
-        ("Kann ich einzelne Laborwerte bestellen?", "Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft."),
+        ("Kann ich einzelne Laborwerte bestellen?", "Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft."
+         + (" Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig." if NEUPATIENT else "")),
         ("Was kostet das Labor?", "Die Laborkosten hängen von den gewählten Werten ab und werden nach GOÄ berechnet. Wir nennen sie immer getrennt von den ärztlichen Leistungen. Alle Preise sind Circa-Preise, weil sich der genaue Betrag nach dem tatsächlichen Umfang richtet."),
         ("Wer rechnet das Labor ab?", "Das ist auf zwei Wegen möglich: Entweder rechnet das Fachlabor direkt mit Ihnen ab, oder Sie erhalten die Laborkosten über UMI. Welcher Weg in Ihrem Fall gilt, sagen wir Ihnen vorab. Die Laborkosten weisen wir immer getrennt von unseren ärztlichen Leistungen aus."),
         ("Erstattet die private Krankenversicherung das Labor?", "Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Mehr dazu finden Sie unter Kosten und Erstattung."),
     ])
     body = f"""{hero('Diagnostik · UMI Medizin', 'Labordiagnostik in Stuttgart: genau hinschauen',
-    'Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.',
+    'Aus Blut, Urin, Speichel und Stuhl, bis hin zur Genetik. Nach dem Erstgespräch wählt unsere Ärztin die Bausteine aus, die in Ihrem Fall weiterhelfen. Zum Kennenlernen gibt es den ' + a('internistische-sprechstunde/#pakete', 'UMI Kompass Start') + ', mit Labor als UMI Kompass Plus und Vital.' + (' Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.' if NEUPATIENT else ''),
     book('Termin buchen', url=dtermin('labor')) + a('energie-check/', 'Energie-Kompass', 'btn ghost'), 'med')}
 <section class="tight"><div class="wrap"><div class="note" style="max-width:820px"><h2 style="margin:0 0 8px">Ursachen finden statt nur Symptome sehen.</h2><p style="margin:0">Das gelingt nur mit einer gründlichen Diagnostik, und darauf legen wir bei UMI besonderen Wert. Darum messen wir oft mehr Werte als üblich, immer gezielt und mit Erklärung. Rund 500 Laborwerte stehen uns dafür zur Verfügung.</p></div></div></section>
 {laborprofile_html()}
 <section class="tight"><div class="wrap"><h2 style="margin:0">Alle Laborbausteine</h2><p class="muted" style="max-width:760px;margin-bottom:0">Neben den Profilen setzen wir einzelne Bausteine gezielt ein. Rund 500 Laborwerte stehen uns zur Verfügung, aus Blut, Urin, Speichel und Stuhl.</p></div></section>
-{html}{fh}"""
+{html}{('<section class="tight"><div class="wrap">' + NEUPATIENT + '</div></section>') if NEUPATIENT else ''}{fh}"""
     return body, [fld]
 
 

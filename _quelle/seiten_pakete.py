@@ -1,6 +1,6 @@
 """Paketübersicht nach CoCos Tabelle „Pakete Uebersicht“ (Stand 29.11.2026). Ansprache: Sie.
 Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
-from rahmen import Page, a, book, tel, price
+from rahmen import Page, a, book, tel, price, PREVIEW
 import config as C
 from bausteine import hero, liste, gutschein_hinweis
 
@@ -35,6 +35,12 @@ PROFIL = {
 PKV_SIE = '<div class="hint" style="margin-top:20px"><p style="margin:0"><b>Private Krankenversicherung:</b> Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p></div>'
 PKV_DU = '<div class="note" style="margin-top:20px;max-width:860px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
 GOAE_PKV = GOAE.replace('Kostenvoranschlag.</p>', 'Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p>')  # CoCo 19.12.2026
+# Hinweis Arztgespräch für Neupatienten bei reinen Laborleistungen (CoCo 21.12.2026, NUR VORSCHAU bis zur Freigabe).
+# Nur Neupatienten (noch nie bei UMI), ohne Betrag und ohne GOÄ, nicht für VNS/EKG/Ultraschall, nur vor Ort.
+NEUPATIENT_TEXT = ("Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. "
+                   "In unseren Check-ups und Paketen ist es bereits enthalten.")
+NEUPATIENT = f'<p class="small muted" style="margin-top:12px"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p>' if PREVIEW else ""
+NEUPATIENT_BOX = f'<div class="hint" style="margin-top:16px"><p style="margin:0"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p></div>' if PREVIEW else ""
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
@@ -424,7 +430,7 @@ def fokus_karte(name):
     """Einzelnes Fokusprofil als Karte, z. B. auf der Themenseite (CoCo 08.12.2026)."""
     for n, nu, w, pk, l in FOKUS:
         if n == name:
-            return _profil("UMI Fokusprofil", n, "", nu, w, a(l, pk), "pf").replace('<details class="labor">', '<details class="labor" open>', 1).replace('</details>', '</details><p class="small muted" style="margin:10px 0 0">Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.</p>', 1)
+            return _profil("UMI Fokusprofil", n, "", nu, w, a(l, pk), "pf").replace('<details class="labor">', '<details class="labor" open>', 1).replace('</details>', '</details><p class="small muted" style="margin:10px 0 0">Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte.</p>' + NEUPATIENT.replace("margin-top:12px", "margin:6px 0 0"), 1)
     raise KeyError(name)
 
 
@@ -452,6 +458,7 @@ def laborprofile_html():
 <h3 style="margin-top:40px">Fokusprofile</h3>
 <div class="grid g3" style="margin-top:16px">{fokus}</div>
 <p class="small muted" style="margin-top:16px">Laborkosten weisen wir immer getrennt von den ärztlichen Leistungen aus. Alle Preise sind Circa-Preise nach GOÄ.</p>
+{NEUPATIENT_BOX}
 </div></section>"""
 
 
@@ -535,14 +542,14 @@ def preisuebersicht():
         tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
         return f'<table class="price-table" style="margin-top:16px"><tr><th>Angebot</th><th>Preis</th></tr>{tr}</table>'
 
-    def abschnitt(anker, eyebrow, h2, intro, rows, bg=""):
+    def abschnitt(anker, eyebrow, h2, intro, rows, bg="", nach=""):
         return (f'<section{bg} id="{anker}"><div class="wrap narrow"><span class="eyebrow">{eyebrow}</span><h2>{h2}</h2>'
-                f'<p class="muted">{intro}</p>{tab(rows)}</div></section>')
+                f'<p class="muted">{intro}</p>{tab(rows)}{nach}</div></section>')
 
     return "\n".join([
         abschnitt("laborprofile", "1 · Labor", "UMI Laborprofile",
                   "Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.",
-                  labor, ' class="bg-white"'),
+                  labor, ' class="bg-white"', NEUPATIENT_BOX),
         abschnitt("checkups", "2 · Check-ups", "UMI Check-ups",
                   "Unsere Kompass-Pakete: Gespräch, Messungen und Labor in einem Ablauf. Der Laboranteil steht jeweils darunter.",
                   [(t, n, d, preis_html(n, _key(n))) for t, n, d in checks]),
