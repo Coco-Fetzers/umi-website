@@ -5650,3 +5650,15 @@ TR: Motifi ve tutarı seçin, “Satın al”a tıklayın ve Stripe’ın güven
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 TR: Çevrimiçi, muayenehanede veya telefonla satın alın, her zaman e-posta ile PDF olarak. Çevrimiçi alımdan sonra çekinizi bir çek numarasıyla, isterseniz hediye alan kişinin adı ve mesajınızla hazırlar ve genellikle birkaç saat içinde, en geç 24 saat sonra göndeririz. Doğrudan yazdırabilir veya iletebilirsiniz.
+
+DE: Neupatientinnen und Neupatienten:
+TR: Yeni hastalar:
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+TR: İlk laboratuvar tetkikinden önce muayenehanede kısa bir doktor görüşmesi gereklidir. Check-up’larımızda ve paketlerimizde bu görüşme zaten dahildir.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+TR: vardır, laboratuvarlı olarak UMI Compass Plus ve Vital. Yeni hastalar için ilk laboratuvar tetkikinden önce muayenehanede kısa bir doktor görüşmesi gereklidir.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+TR: Yaklaşık 500 laboratuvar değeri elimizdedir. UMI laboratuvar profillerimiz kanıtlanmış kombinasyonlardır, ancak danışmanlıkta başka veya ek değerleri de memnuniyetle seçeriz. Tıpta teşhisi görüşmeden sonra oluştururuz, böylece yalnızca işe yarayan yapılır. Bize ilk kez geliyorsanız, ilk laboratuvar tetkikinden önce muayenehanede kısa bir doktor görüşmesi gereklidir.

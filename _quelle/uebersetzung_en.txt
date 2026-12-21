@@ -5680,3 +5680,15 @@ EN: Choose a design and amount, click “Buy” and pay on Stripe’s secure pay
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 EN: Always as a PDF by e-mail, whether you buy online, at the clinic or by phone. After an online purchase we create your voucher with a voucher number, with the recipient’s name and your message if you wish, and send it usually within a few hours, at the latest after 24 hours. You can print it or forward it directly.
+
+DE: Neupatientinnen und Neupatienten:
+EN: New patients:
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+EN: Before the first laboratory test, a short consultation with our doctor in person at the practice is required. It is already included in our check-ups and packages.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+EN: , with laboratory as UMI Compass Plus and Vital. New patients need a short consultation with our doctor in person before the first laboratory test.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+EN: Around 500 lab values are available to us. Our UMI Lab Profiles are proven combinations, but in the consultation we are happy to choose other or additional values. In medicine, we put the diagnostics together after the consultation so that only what helps is done. If you are new to us, a short consultation with our doctor in person at the practice is required before the first laboratory test.

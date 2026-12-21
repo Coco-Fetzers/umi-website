@@ -1,6 +1,6 @@
 """Paketübersicht nach CoCos Tabelle „Pakete Uebersicht“ (Stand 29.11.2026). Ansprache: Sie.
 Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
-from rahmen import Page, a, book, tel, price, PREVIEW
+from rahmen import Page, a, book, tel, price
 import config as C
 from bausteine import hero, liste, gutschein_hinweis
 
@@ -35,12 +35,12 @@ PROFIL = {
 PKV_SIE = '<div class="hint" style="margin-top:20px"><p style="margin:0"><b>Private Krankenversicherung:</b> Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p></div>'
 PKV_DU = '<div class="note" style="margin-top:20px;max-width:860px"><p style="margin:0"><b>Private Krankenversicherung:</b> Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div>'
 GOAE_PKV = GOAE.replace('Kostenvoranschlag.</p>', 'Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir Sie dazu im ersten Gespräch.</p>')  # CoCo 19.12.2026
-# Hinweis Arztgespräch für Neupatienten bei reinen Laborleistungen (CoCo 21.12.2026, NUR VORSCHAU bis zur Freigabe).
+# Hinweis Arztgespräch für Neupatienten bei reinen Laborleistungen (CoCo 21.12.2026, freigegeben).
 # Nur Neupatienten (noch nie bei UMI), ohne Betrag und ohne GOÄ, nicht für VNS/EKG/Ultraschall, nur vor Ort.
 NEUPATIENT_TEXT = ("Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. "
                    "In unseren Check-ups und Paketen ist es bereits enthalten.")
-NEUPATIENT = f'<p class="small muted" style="margin-top:12px"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p>' if PREVIEW else ""
-NEUPATIENT_BOX = f'<div class="hint" style="margin-top:16px"><p style="margin:0"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p></div>' if PREVIEW else ""
+NEUPATIENT = f'<p class="small muted" style="margin-top:12px"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p>'
+NEUPATIENT_BOX = f'<div class="hint" style="margin-top:16px"><p style="margin:0"><b>Neupatientinnen und Neupatienten:</b> {NEUPATIENT_TEXT}</p></div>'
 FUSSNOTE = '<p class="small muted" style="margin-top:8px"><sup>*</sup> verfügbar ab Anfang 2027</p>'
 INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex, eine je Behandlung (im Preis enthalten)"
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"

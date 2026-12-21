@@ -5650,3 +5650,15 @@ RU: Выберите дизайн и сумму, нажмите «Купить»
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 RU: Всегда в формате PDF по электронной почте — при покупке онлайн, в практике или по телефону. После покупки онлайн мы оформим Ваш сертификат с номером, по желанию с именем получателя и Вашим пожеланием, и отправим его обычно в течение нескольких часов, не позднее чем через 24 часа. Вы можете сразу его распечатать или переслать.
+
+DE: Neupatientinnen und Neupatienten:
+RU: Новые пациенты:
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+RU: Перед первым лабораторным исследованием необходима короткая беседа с врачом очно в нашей практике. В наши чек-апы и пакеты она уже включена.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+RU: , с анализами — как UMI Compass Plus и Vital. Новым пациентам перед первым лабораторным исследованием необходима короткая беседа с врачом очно в практике.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+RU: У нас есть около 500 лабораторных показателей. Наши лабораторные профили UMI — проверенные наборы, но на консультации мы охотно выбираем и другие или дополнительные показатели. В медицине мы составляем диагностику после беседы, чтобы делалось только то, что помогает. Если вы обращаетесь к нам впервые, перед первым лабораторным исследованием необходима короткая беседа с врачом очно в практике.

@@ -5650,3 +5650,15 @@ FR: Choisissez le motif et le montant, cliquez sur « Acheter » et payez sur la
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 FR: Toujours en PDF par e-mail, que vous l’achetiez en ligne, au cabinet ou par téléphone. Après un achat en ligne, nous établissons votre bon avec un numéro, avec le nom de la personne bénéficiaire et votre message si vous le souhaitez, et l’envoyons en général en quelques heures, au plus tard sous 24 heures. Vous pouvez l’imprimer ou le transférer directement.
+
+DE: Neupatientinnen und Neupatienten:
+FR: Nouvelles patientes et nouveaux patients :
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+FR: Avant le premier examen de laboratoire, un bref entretien médical sur place est nécessaire. Il est déjà inclus dans nos bilans de santé et nos forfaits.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+FR: , avec laboratoire en UMI Compass Plus et Vital. Pour les nouvelles patientes et nouveaux patients, un bref entretien médical sur place est nécessaire avant le premier examen de laboratoire.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+FR: Environ 500 paramètres sont à notre disposition. Nos UMI Lab Profiles sont des combinaisons éprouvées, mais lors de la consultation nous choisissons volontiers d’autres paramètres ou des valeurs supplémentaires. En médecine, nous composons le diagnostic après l’entretien, afin de ne faire que ce qui aide. Si vous venez pour la première fois, un bref entretien médical sur place est nécessaire avant le premier examen de laboratoire.

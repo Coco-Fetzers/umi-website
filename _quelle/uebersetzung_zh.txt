@@ -5650,3 +5650,15 @@ ZH: 选择图案和金额，点击“购买”，在 Stripe 的安全支付页�
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 ZH: 无论在线、在诊所还是电话购买，均以 PDF 形式通过电子邮件发送。在线购买后，我们会制作带礼券编号的礼券，如您希望可附收礼人姓名和您的留言，通常在几小时内、最迟 24 小时内发送。您可直接打印或转发。
+
+DE: Neupatientinnen und Neupatienten:
+ZH: 新患者：
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+ZH: 首次实验室检测前，需要在诊所与医生进行一次简短的面谈。我们的体检和套餐中已包含该面谈。
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+ZH: ，含实验室检测的为 UMI Compass Plus 和 Vital。新患者在首次实验室检测前，需要在诊所与医生进行一次简短的面谈。
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+ZH: 我们可检测约 500 项实验室指标。UMI 实验室套餐是经过验证的组合，但咨询时我们也乐意选择其他或额外的指标。在医学方面，我们会在咨询后制定诊断方案，只做有帮助的检查。如果您是第一次来我们这里，首次实验室检测前需要在诊所与医生进行一次简短的面谈。

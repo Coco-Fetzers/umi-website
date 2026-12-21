@@ -5650,3 +5650,15 @@ IT: Scelga motivo e importo, clicchi su «Acquista» e paghi sulla pagina di pag
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 IT: Sempre in PDF via e-mail, che lo acquisti online, in studio o per telefono. Dopo un acquisto online prepariamo il Suo buono con un numero, se lo desidera con il nome della persona che lo riceve e il Suo messaggio, e lo inviamo di solito entro poche ore, al più tardi entro 24 ore. Può stamparlo o inoltrarlo direttamente.
+
+DE: Neupatientinnen und Neupatienten:
+IT: Nuove pazienti e nuovi pazienti:
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+IT: Prima del primo esame di laboratorio è necessario un breve colloquio medico in sede. Nei nostri check-up e pacchetti è già incluso.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+IT: , con laboratorio come UMI Compass Plus e Vital. Per le nuove pazienti e i nuovi pazienti è necessario un breve colloquio medico in sede prima del primo esame di laboratorio.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+IT: Abbiamo a disposizione circa 500 parametri. I nostri UMI Lab Profiles sono combinazioni collaudate, ma durante la consulenza scegliamo volentieri altri valori o valori aggiuntivi. In medicina componiamo la diagnostica dopo il colloquio, così si fa solo ciò che aiuta. Se viene da noi per la prima volta, prima del primo esame di laboratorio è necessario un breve colloquio medico in sede.

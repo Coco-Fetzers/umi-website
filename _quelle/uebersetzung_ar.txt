@@ -5650,3 +5650,15 @@ AR: اختاروا التصميم والمبلغ، وانقروا على «شر�
 
 DE: Immer als PDF per E-Mail, egal ob Sie online, in der Praxis oder am Telefon kaufen. Nach dem Online-Kauf erstellen wir Ihren Gutschein mit Gutscheinnummer, auf Wunsch mit dem Namen der beschenkten Person und Ihrem Grußtext, und schicken ihn meist innerhalb weniger Stunden, spätestens nach 24 Stunden. Sie können ihn ausdrucken oder direkt weiterleiten.
 AR: دائمًا بصيغة PDF عبر البريد الإلكتروني، سواء اشتريتم عبر الإنترنت أو في العيادة أو بالهاتف. بعد الشراء عبر الإنترنت نُعدّ قسيمتكم برقم، وإن رغبتم مع اسم المتلقّي ورسالتكم، ونرسلها عادةً خلال ساعات قليلة، وفي موعد أقصاه 24 ساعة. يمكنكم طباعتها أو إرسالها مباشرة.
+
+DE: Neupatientinnen und Neupatienten:
+AR: المرضى الجدد:
+
+DE: Vor der ersten Laboruntersuchung ist ein kurzes ärztliches Gespräch vor Ort notwendig. In unseren Check-ups und Paketen ist es bereits enthalten.
+AR: قبل أول فحص مخبري يلزم حديث قصير مع الطبيبة حضوريًا في العيادة. وهو مشمول أصلًا في فحوصنا الشاملة وباقاتنا.
+
+DE: , mit Labor als UMI Kompass Plus und Vital. Für Neupatientinnen und Neupatienten ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+AR: ، ومع المختبر كـUMI Compass Plus وVital. يلزم المرضى الجدد حديث قصير مع الطبيبة حضوريًا في العيادة قبل أول فحص مخبري.
+
+DE: Uns stehen rund 500 Laborwerte zur Verfügung. Unsere UMI Laborprofile sind bewährte Zusammenstellungen, in der Beratung wählen wir aber gern auch andere oder zusätzliche Werte. In der Medizin stellen wir die Diagnostik nach dem Gespräch zusammen, damit nur gemacht wird, was weiterhilft. Sind Sie neu bei uns, ist vor der ersten Laboruntersuchung ein kurzes ärztliches Gespräch vor Ort notwendig.
+AR: تتوفر لدينا حوالي 500 قيمة مخبرية. ملفات UMI المخبرية تركيبات مجرّبة، لكن يسعدنا في الاستشارة اختيار قيم أخرى أو إضافية أيضًا. في الطب نُعدّ التشخيص بعد الاستشارة، حتى لا يُجرى إلا ما يفيد. إذا كنت تزورنا لأول مرة، يلزم حديث قصير مع الطبيبة حضوريًا في العيادة قبل أول فحص مخبري.
