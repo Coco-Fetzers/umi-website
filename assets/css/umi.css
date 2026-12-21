@@ -737,11 +737,11 @@ details.profil-auf ul.punkte li::before{content:none}
 .schliesszeit a{color:#fff;font-weight:600;white-space:nowrap}
 
 /* Gutscheinseite: Vorschlag 20.12.2026 (Analyse „Warum keine Käufe“): echte Karte, Beispiel je Wert, Vertrauen, In-App-Hinweis */
-.gs-hero .wrap{align-items:center}
+.gs-neu .wrap{align-items:center}
 .gs-karte{margin:0;justify-self:center;width:min(380px,100%)}
 .gs-karte img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(46,58,66,.22);transform:rotate(-3deg)}
 .gs-vorteile{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
-@media (min-width:901px){.hero.gs-hero{padding-top:28px;padding-bottom:20px}.gs-hero h1{margin-bottom:10px}.gs-werte{padding-top:22px}.gs-hero .crumbs{margin-bottom:6px}}
+@media (min-width:901px){.hero.gs-neu{padding-top:28px;padding-bottom:20px}.gs-neu h1{margin-bottom:10px}.gs-neu~.gs-werte{padding-top:22px}.gs-neu .crumbs{margin-bottom:6px}}
 .gs-vorteile li::before{content:"✓ ";color:var(--slate-deep);font-weight:700}
 .voucher-item .vbsp{margin:0;font-size:14px;line-height:1.35;color:var(--muted)}
 .gs-vertrauen{display:grid;grid-template-columns:240px 1fr 120px;gap:20px;align-items:center;margin-top:28px;padding:18px;background:var(--shell);border:1px solid var(--flax);border-radius:var(--radius)}

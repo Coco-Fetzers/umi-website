@@ -38,7 +38,7 @@ def voucher_cards(series="g"):
         out.append(f"""<div class="voucher-item"><div class="voucher v{i} zoombar" role="button" tabindex="0" data-gk="{k}" data-titel="{name}{' (Beispiel 200 €)' if wunsch else ''}" aria-label="Gutschein {name} {'Wunschbetrag ab 50 €' if wunsch else amount} groß ansehen"><span class="vzoom"><span class="t">Ansehen </span>⤢</span>
 <div><div class="vname">{name}</div><div class="vline">{line}</div></div>
 <div class="amount{' wunsch' if wunsch else ''}">{amount}{'<span class="ab">ab 50 €</span>' if wunsch else ''}</div>{ring}</div>
-<p class="vbsp">{GUTSCHEIN_BEISPIEL[wert]}</p>
+{'' if LIVE else f'<p class="vbsp">{GUTSCHEIN_BEISPIEL[wert]}</p>'}
 {shop("Betrag wählen" if wunsch else f"{amount} kaufen", "btn small", wert, motiv)}</div>""")
     return '<div class="vouchers">' + "".join(out) + "</div>"
 
@@ -411,14 +411,24 @@ def gutscheine():
 <li>Nichts ist Pflicht. Was nicht passt, wird nicht gemacht.</li>
 <li>Drei Jahre Zeit, in Ruhe einen Termin zu finden.</li></ul>
 <p class="gs-sicher"><b>Kann man nicht falsch schenken:</b> Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.</p></div>""")
+    # Gutschein-Umbau 20.12.2026 (Kartenbild, Vorteile, In-App-Hinweis, Vertrauensblock): NUR VORSCHAU bis CoCos Freigabe (21.12.)
+    gs_kl = '' if LIVE else ' gs-neu'
+    gs_hero_rest = ("</div>\n<div class=\"hero-mark\">" + mark('lon') + "</div></div></section>") if LIVE else f"""<div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
+<ul class="gs-vorteile"><li>Mit Gutscheinnummer meist in wenigen Stunden per E-Mail</li><li>3 Jahre gültig, für alle Leistungen</li><li>Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna</li></ul></div>
+<figure class="gs-karte"><img src="{a_img('gutschein-vorschau/g-150-vorne.jpg')}" alt="Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite" width="1191" height="561"></figure></div></section>"""
+    gs_vertrauen = '' if LIVE else f"""<div class="gs-vertrauen">
+<img class="gs-v-foto" src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Empfang der Praxis UMI Stuttgart" width="240" height="160" loading="lazy">
+<div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart. Ärztliche Leitung: Namrata Kafle.</p>
+<p class="gs-v-zeile"><span>✓ Sicher bezahlen über Stripe</span><span>✓ PayPal · Apple Pay · Google Pay · Karte · Klarna</span><span>✓ 14 Tage Widerrufsrecht</span><span>✓ Restguthaben bleibt erhalten</span></p></div>
+<img class="gs-v-aerztin" src="{a_img('team-namrata-kafle.jpg')}" alt="Namrata Kafle, ärztliche Leitung" width="120" height="120" loading="lazy">
+</div>
+"""
     body = f"""
-<section class="hero gs-hero"><div class="wrap"><div>
+<section class="hero gs-hero{gs_kl}"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Wertgutscheine von UMI Stuttgart</span>
 {h1_gs}
 {weihnacht}
-<div class="gs-inapp" id="gs-inapp" hidden><p><b>Tipp:</b> Sie sind im Browser von Instagram oder Facebook. Dort fehlen Apple Pay und Google Pay, und PayPal klappt nicht immer. Tippen Sie oben rechts auf <b>⋯</b> und dann auf <b>„Im externen Browser öffnen“</b>.</p></div><script>(function(){{var u=navigator.userAgent||"";if(/FBAN|FBAV|FB_IAB|Instagram/i.test(u)||/[?&]inapp=1/.test(location.search)){{var e=document.getElementById("gs-inapp");if(e)e.hidden=false;}}}})();</script>
-<ul class="gs-vorteile"><li>Mit Gutscheinnummer meist in wenigen Stunden per E-Mail</li><li>3 Jahre gültig, für alle Leistungen</li><li>Sicher bezahlen mit PayPal, Apple Pay, Karte oder Klarna</li></ul></div>
-<figure class="gs-karte"><img src="{a_img('gutschein-vorschau/g-150-vorne.jpg')}" alt="Gutscheinkarte „Kleine Gesundheitspause“ von UMI Stuttgart, Vorderseite" width="1191" height="561"></figure></div></section>
+{gs_hero_rest}
 
 <section class="bg-white gs-werte" id="werte"><div class="wrap">
 <h2 class="sr-only">Drei feste Werte und ein Wunschbetrag</h2>
@@ -426,13 +436,7 @@ def gutscheine():
 <details class="weitere-motive"><summary>Weitere Motive</summary>
 <div style="margin-top:20px">{voucher_cards('l')}</div></details>
 {gk_lightbox()}
-<div class="gs-vertrauen">
-<img class="gs-v-foto" src="{a_img('fotos/praxis-empfang-schild.jpg')}" alt="Empfang der Praxis UMI Stuttgart" width="240" height="160" loading="lazy">
-<div class="gs-v-text"><p><b>Privatpraxis UMI Stuttgart</b>, {C.STRASSE}, {C.PLZ} Stuttgart. Ärztliche Leitung: Namrata Kafle.</p>
-<p class="gs-v-zeile"><span>✓ Sicher bezahlen über Stripe</span><span>✓ PayPal · Apple Pay · Google Pay · Karte · Klarna</span><span>✓ 14 Tage Widerrufsrecht</span><span>✓ Restguthaben bleibt erhalten</span></p></div>
-<img class="gs-v-aerztin" src="{a_img('team-namrata-kafle.jpg')}" alt="Namrata Kafle, ärztliche Leitung" width="120" height="120" loading="lazy">
-</div>
-
+{gs_vertrauen}
 <div class="gs-info">
 <p class="gs-ab" style="font-size:19px;font-weight:600">Schon ab 50 €, zum Beispiel für eine Infusion aus unserem Infusionsmenü (Infusionen ab ca. {price('infusion_ab', '')}).</p>
 <p class="lead">Wertgutscheine zu 150, 300 und 450 € oder als Wunschbetrag ab 50 €, einlösbar für alle Leistungen von UMI Stuttgart und drei Jahre gültig. Online kaufen, sicher bezahlen, als PDF per E-Mail erhalten, zum Ausdrucken oder Weiterleiten.</p>
@@ -454,7 +458,7 @@ def gutscheine():
 <p class="small muted" style="margin-top:12px">Welche Leistung passt, besprechen wir in Ruhe im ärztlichen Gespräch.</p></div>
 <div id="kaufen"><h2>So kaufen Sie</h2>
 {schritte([
-    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. Den fertigen Gutschein mit Gutscheinnummer bekommen Sie {C.GUTSCHEIN_LIEFERZEIT} per E-Mail.'),
+    ('Online', f' Motiv und Wert wählen, auf „kaufen“ klicken und auf der sicheren Zahlungsseite von Stripe bezahlen. Dort können Sie auch den Namen der beschenkten Person und einen Grußtext angeben. Direkt nach der Zahlung können Sie den Gutschein ausdrucken oder als PDF speichern. ' + ('Die Gutscheinnummer schicken wir Ihnen ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail, zusammen mit dem fertigen Gutschein als PDF.' if LIVE else 'Den fertigen Gutschein mit Gutscheinnummer bekommen Sie ' + C.GUTSCHEIN_LIEFERZEIT + ' per E-Mail.')),
     ('In der Praxis', f' Betrag und Motiv am Empfang wählen und bezahlen, {C.OEFFNUNGSZEITEN}. Das PDF schicken wir Ihnen per E-Mail.'),
     ('Am Telefon', f' Rufen Sie uns an unter {tel()}. Wir schicken Ihnen den Gutschein als PDF per E-Mail.'),
 ])}

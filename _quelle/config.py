@@ -82,7 +82,9 @@ GUTSCHEIN_LINKS = {
     "500": "https://buy.stripe.com/aFa14m2Ct3Uc88I3aA6kg01",  # LIVE seit 10.12.2026 (plink_1UlBZJ…), Wunschbetrag 50–10.000 €, Vorschlag 100 €
 }
 # CoCo 20.12.2026: Mails bleiben Entwürfe, Team verschickt mehrmals täglich (Vorschlag, Freigabe offen)
-GUTSCHEIN_LIEFERZEIT = "meist innerhalb weniger Stunden, spätestens nach 24 Stunden"
+import sys as _sys  # Gutschein-Umbau 20.12. nur Vorschau bis CoCos Freigabe (21.12.)
+GUTSCHEIN_LIEFERZEIT = ("innerhalb von 24 Stunden, am Wochenende am nächsten Werktag" if "--live" in _sys.argv
+                        else "meist innerhalb weniger Stunden, spätestens nach 24 Stunden")
 
 # ------------------------------------------------------------ Cookie-Banner und Statistik (Google Consent Mode v2)
 # Container-ID des Google Tag Managers, z. B. "GTM-ABC1234". None = kein Banner, kein Consent-Skript, kein Fußlink
