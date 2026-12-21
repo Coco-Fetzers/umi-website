@@ -5722,3 +5722,12 @@ FR: La personne qui reçoit le bon choisit elle-même, avec notre médecin.
 
 DE: <h1>Zeit für Gesundheit.
 FR: Du temps pour la santé.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+FR: Aphérèse H.E.L.P. avec diagnostic d’accompagnement.
+
+DE: Kosten nach GOÄ:
+FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) :
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) : entretien d’information env. {€}, deux séances en quelques jours entretien d’information compris env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.

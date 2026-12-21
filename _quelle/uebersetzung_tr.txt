@@ -5722,3 +5722,12 @@ TR: Hediye edilen kişi, doktorumuzla birlikte kendisi seçer.
 
 DE: <h1>Zeit für Gesundheit.
 TR: Sağlık için zaman.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+TR: Eşlik eden tanıyla H.E.L.P. aferezi.
+
+DE: Kosten nach GOÄ:
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre maliyetler:
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre maliyetler: bilgilendirme görüşmesi yakl. {€}, bilgilendirme görüşmesi dahil birkaç gün içinde iki seans yakl. {€}, her ek seans yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.

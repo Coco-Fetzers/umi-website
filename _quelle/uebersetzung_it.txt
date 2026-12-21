@@ -5722,3 +5722,12 @@ IT: Chi riceve il buono sceglie da sé, insieme alla nostra dottoressa.
 
 DE: <h1>Zeit für Gesundheit.
 IT: Tempo per la salute.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+IT: Aferesi H.E.L.P. con diagnostica di accompagnamento.
+
+DE: Kosten nach GOÄ:
+IT: Costi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche):
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+IT: Costi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato ca. {€}, due sedute in pochi giorni incluso il colloquio di consenso informato ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.

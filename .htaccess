@@ -19,8 +19,6 @@ RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://umi-stuttgart.de%{REQUEST_URI} [L,R=301]
 
-# Vorschau: nicht indexieren
-Header set X-Robots-Tag "noindex, nofollow"
 <IfModule mod_expires.c>
 ExpiresActive On
 ExpiresByType text/css "access plus 1 month"

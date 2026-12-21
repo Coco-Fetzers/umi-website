@@ -5752,3 +5752,12 @@ EN: The recipient chooses, together with our doctor.
 
 DE: <h1>Zeit für Gesundheit.
 EN: Time for health.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+EN: H.E.L.P. apheresis with accompanying diagnostics.
+
+DE: Kosten nach GOÄ:
+EN: Costs according to GOÄ (official German fee schedule for medical services):
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+EN: Costs according to GOÄ (official German fee schedule for medical services): informed-consent discussion approx. {€}, two sessions within a few days including the informed-consent discussion approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.

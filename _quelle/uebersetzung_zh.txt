@@ -5722,3 +5722,12 @@ ZH: 受赠人与我们的医生一起自行选择。
 
 DE: <h1>Zeit für Gesundheit.
 ZH: 关注健康的时间。
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+ZH: H.E.L.P. 血液分离配合伴随诊断。
+
+DE: Kosten nach GOÄ:
+ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：知情告知咨询约 {€}，几天内两次治疗（含知情告知咨询）约 {€}，每增加一次约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。

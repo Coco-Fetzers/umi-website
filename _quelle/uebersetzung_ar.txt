@@ -5722,3 +5722,12 @@ AR: يختار الشخص المُهدى إليه بنفسه، بالتعاون 
 
 DE: <h1>Zeit für Gesundheit.
 AR: وقتٌ للصحة.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+AR: H.E.L.P. Apheresis مع تشخيص مرافق.
+
+DE: Kosten nach GOÄ:
+AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا):
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.

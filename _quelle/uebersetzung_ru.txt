@@ -5722,3 +5722,12 @@ RU: Получатель выбирает сам вместе с нашим вр
 
 DE: <h1>Zeit für Gesundheit.
 RU: Время для здоровья.
+
+DE: Die H.E.L.P.-Apherese mit Begleitdiagnostik.
+RU: Аферез H.E.L.P. с сопутствующей диагностикой.
+
+DE: Kosten nach GOÄ:
+RU: Стоимость по GOÄ (официальный тариф на медицинские услуги в Германии):
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+RU: Стоимость по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация ок. {€}, два сеанса в течение нескольких дней, включая разъяснительную консультацию, ок. {€}, каждый дополнительный сеанс ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
