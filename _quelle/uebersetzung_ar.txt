@@ -5719,3 +5719,6 @@ AR: لا يمكن أن تخطئ في هذه الهدية:
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 AR: يختار الشخص المُهدى إليه بنفسه، بالتعاون مع طبيبتنا.
+
+DE: <h1>Zeit für Gesundheit.
+AR: وقتٌ للصحة.

@@ -5719,3 +5719,6 @@ IT: Impossibile sbagliare:
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 IT: Chi riceve il buono sceglie da sé, insieme alla nostra dottoressa.
+
+DE: <h1>Zeit für Gesundheit.
+IT: Tempo per la salute.

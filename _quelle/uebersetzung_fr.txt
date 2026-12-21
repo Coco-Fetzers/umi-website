@@ -5719,3 +5719,6 @@ FR: Impossible de se tromper :
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 FR: La personne qui reçoit le bon choisit elle-même, avec notre médecin.
+
+DE: <h1>Zeit für Gesundheit.
+FR: Du temps pour la santé.

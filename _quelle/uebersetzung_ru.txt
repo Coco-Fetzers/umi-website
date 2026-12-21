@@ -5719,3 +5719,6 @@ RU: Ошибиться невозможно:
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 RU: Получатель выбирает сам вместе с нашим врачом.
+
+DE: <h1>Zeit für Gesundheit.
+RU: Время для здоровья.

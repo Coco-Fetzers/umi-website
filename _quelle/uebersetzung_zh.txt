@@ -5719,3 +5719,6 @@ ZH: 绝不会送错：
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 ZH: 受赠人与我们的医生一起自行选择。
+
+DE: <h1>Zeit für Gesundheit.
+ZH: 关注健康的时间。

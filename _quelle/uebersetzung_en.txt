@@ -5749,3 +5749,6 @@ EN: You can't go wrong with it:
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 EN: The recipient chooses, together with our doctor.
+
+DE: <h1>Zeit für Gesundheit.
+EN: Time for health.

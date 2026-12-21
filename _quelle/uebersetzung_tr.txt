@@ -5719,3 +5719,6 @@ TR: Yanlış hediye olmaz:
 
 DE: Die beschenkte Person wählt selbst, gemeinsam mit unserer Ärztin.
 TR: Hediye edilen kişi, doktorumuzla birlikte kendisi seçer.
+
+DE: <h1>Zeit für Gesundheit.
+TR: Sağlık için zaman.
