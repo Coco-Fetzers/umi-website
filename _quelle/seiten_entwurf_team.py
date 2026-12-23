@@ -25,7 +25,8 @@ HINWEIS = ('<section class="tight"><div class="wrap"><div class="hint"><p><b>Ent
 
 
 def luecke(text):
-    return f'<em class="luecke">{text}</em>'
+    # Stil auch inline, damit die Markierung außerhalb der Profilseiten (Über uns, Vorschau) gelb bleibt
+    return f'<em class="luecke" style="background:#fff3b0;color:#5a4300;border-radius:4px;padding:1px 6px;font-style:normal">{text}</em>'
 
 
 # Je Person: Pfad, Name, Rolle, Foto, Einleitung, Schwerpunkte, Werdegang, Qualifikationen, Sprachen,
@@ -220,3 +221,12 @@ def profil_link(name):
     if _r.LIVE or name not in PROFIL:
         return ""
     return _r.nur_de(f'<p style="margin-top:8px">{a(PROFIL[name], "Zum Profil →")}</p>')
+
+
+def umi_eintrag(name):
+    """Vorschau: „seit … bei UMI“ als neuester Werdegang-Eintrag für Über uns (CoCo 23.12.), aus dem Profil übernommen."""
+    for p in PERSONEN.values():
+        if p["name"] == name:
+            neu = [z for z in p["werdegang"] if z.startswith("seit ") and "UMI" in z]
+            return neu[-1:] if neu else []
+    return []

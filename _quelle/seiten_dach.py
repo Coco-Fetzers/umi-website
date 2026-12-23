@@ -747,7 +747,13 @@ def team():
             ini = "".join(w[0] for w in name.replace("Dr. med. ", "").split()[:2])
             ph = f'<img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720">' if img else ini
             # ENTWURF 23.12.2026 (CoCo): Werdegang neueste Station zuerst, NUR VORSCHAU bis CoCos OK
-            cv_s = cv if __import__("rahmen").LIVE else list(reversed(cv))
+            if __import__("rahmen").LIVE:
+                cv_s = cv
+            else:
+                import seiten_entwurf_team
+                # Nam: ganzer Werdegang neu (inkl. UMI-Stationen); übrige: „seit … bei UMI“ oben ergänzen
+                extra = [] if name == "Namrata Kafle" else seiten_entwurf_team.umi_eintrag(name)
+                cv_s = extra + list(reversed(cv))
             det = ("<details><summary>Werdegang</summary>" + liste(cv_s, "") + "</details>") if cv else ""
             cards.append(f'<div class="person"><div class="ph">{ph}</div><div class="tx"><h3>{name}</h3><p>{role}</p>{det}{_profil_link(name)}</div></div>')
             if "Ärzt" in role or "Fachärztin" in role:
