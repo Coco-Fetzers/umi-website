@@ -5748,3 +5748,15 @@ FR: Comparaison des résultats avant et après.
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) : entretien d’information avant la première séance env. {€}, chaque séance env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+FR: Lipides sanguins, fibrinogène, marqueurs d’inflammation et coagulation. En plus, microscopie à fond noir et gazométrie sanguine (BGA) avant le traitement
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+FR: Comparaison des résultats avant et après, avec microscopie à fond noir et gazométrie sanguine (BGA) après le traitement
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+FR: Une perfusion d’accompagnement avec vitamine C et glutathion à chaque traitement
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+FR: Microscopie à fond noir et gazométrie sanguine (BGA) avant et après le traitement

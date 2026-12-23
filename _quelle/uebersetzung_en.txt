@@ -5778,3 +5778,15 @@ EN: Values before and after, compared.
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 EN: Costs according to GOÄ (official German fee schedule for medical services): informed-consent discussion before the first treatment approx. {€}, each treatment approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+EN: Blood lipids, fibrinogen, inflammation markers and coagulation. In addition, dark-field microscopy and blood gas analysis (BGA) before the treatment
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+EN: Values before and after, compared, plus dark-field microscopy and blood gas analysis (BGA) after the treatment
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+EN: An accompanying infusion with vitamin C and glutathione at every treatment
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+EN: Dark-field microscopy and blood gas analysis (BGA) before and after the treatment

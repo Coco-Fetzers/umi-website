@@ -5748,3 +5748,15 @@ AR: مقارنة القيم قبل العلاج وبعده.
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول نحو {€}، وكل جلسة علاج نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+AR: دهون الدم والفيبرينوجين ومؤشرات الالتهاب والتخثّر. وإضافةً إلى ذلك الفحص المجهري بالحقل المظلم وتحليل غازات الدم (BGA) قبل العلاج
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+AR: مقارنة القيم قبل العلاج وبعده، مع الفحص المجهري بالحقل المظلم وتحليل غازات الدم (BGA) بعد العلاج
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+AR: تسريب وريدي مرافق بفيتامين C والغلوتاثيون في كل علاج
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+AR: الفحص المجهري بالحقل المظلم وتحليل غازات الدم (BGA) قبل العلاج وبعده

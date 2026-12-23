@@ -5748,3 +5748,15 @@ RU: Сравнение показателей до и после.
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 RU: Стоимость по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация перед первой процедурой ок. {€}, каждая процедура ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховые компании, как правило, не возмещают.
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+RU: Липиды крови, фибриноген, маркеры воспаления и свёртываемость. Кроме того, темнопольная микроскопия и анализ газов крови (BGA) перед процедурой
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+RU: Сравнение показателей до и после, а также темнопольная микроскопия и анализ газов крови (BGA) после процедуры
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+RU: Сопроводительная инфузия с витамином C и глутатионом при каждой процедуре
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+RU: Темнопольная микроскопия и анализ газов крови (BGA) до и после процедуры

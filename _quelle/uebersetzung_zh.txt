@@ -5748,3 +5748,15 @@ ZH: 比较治疗前后的数值。
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：首次治疗前的知情告知咨询约 {€}，每次治疗约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+ZH: 血脂、纤维蛋白原、炎症指标和凝血。此外，治疗前进行暗视野显微镜检查和血气分析（BGA）
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+ZH: 比较治疗前后的数值，并在治疗后进行暗视野显微镜检查和血气分析（BGA）
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+ZH: 每次治疗配合一次含维生素 C 和谷胱甘肽的伴随输液
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+ZH: 治疗前后暗视野显微镜检查和血气分析（BGA）

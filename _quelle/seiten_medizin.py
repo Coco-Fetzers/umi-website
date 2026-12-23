@@ -460,18 +460,22 @@ def help_apherese():
 <section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
 <div><h2>So läuft es ab</h2>{schritte([
     ('Aufklärungsgespräch', ' Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.'),
-    ('Labor vorher', ' Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.'),
+    ('Labor vorher', ' Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung<sup>*</sup>.'),
     ('Behandlung', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.'),
-    ('Auswertung', ' Werte vorher und nachher im Vergleich.'),
-])}</div>
+    ('Auswertung', ' Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung<sup>*</sup>.'),
+])}
+<p class="small muted" style="margin:8px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p></div>
 <div class="box" style="align-self:start"><h3>Was dazugehört</h3>{liste([
     'Ausführliche Anamnese vor dem ersten Termin',
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
+    'Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion<sup>*</sup>',
+    'Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung<sup>*</sup>',
     'Nachgespräch',
 ])}
 <table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr><tr><td>Behandlung, je</td><td>{price('help_sitzung', 'ca.')}</td></tr></table>
 <p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
+<p class="small muted" style="margin:4px 0 0"><sup>*</sup> verfügbar ab Anfang 2027</p>
 <p style="margin:16px 0 0">Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
 <p class="small" style="margin:12px 0 0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p><p class="small" style="margin:8px 0 0">Als festes Paket: {a('#pakete', 'H.E.L.P.-Paket')}</p></div>
 </div></div></section>

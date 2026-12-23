@@ -5748,3 +5748,15 @@ TR: Önceki ve sonraki değerlerin karşılaştırılması.
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre maliyetler: ilk tedaviden önce bilgilendirme görüşmesi yakl. {€}, her tedavi yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
+
+DE: Blutfette, Fibrinogen, Entzündungswerte und Gerinnung. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+TR: Kan yağları, fibrinojen, iltihap değerleri ve pıhtılaşma. Ayrıca tedaviden önce karanlık alan mikroskopisi ve kan gazı analizi (BGA)
+
+DE: Werte vorher und nachher im Vergleich, dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) nach der Behandlung
+TR: Önceki ve sonraki değerlerin karşılaştırılması, ayrıca tedaviden sonra karanlık alan mikroskopisi ve kan gazı analizi (BGA)
+
+DE: Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion
+TR: Her tedavide C vitamini ve glutatyon içeren bir eşlik eden infüzyon
+
+DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
+TR: Tedaviden önce ve sonra karanlık alan mikroskopisi ve kan gazı analizi (BGA)
