@@ -5760,3 +5760,6 @@ AR: تسريب وريدي مرافق بفيتامين C والغلوتاثيون
 
 DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
 AR: الفحص المجهري بالحقل المظلم وتحليل غازات الدم (BGA) قبل العلاج وبعده
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+AR: نقيس القيم المهمة في حالتكم حسب التاريخ المرضي والحاجة، مثل دهون الدم والفيبرينوجين ومؤشرات الالتهاب. ولأننا نستخدم الهيبارين نفحص التخثّر دائمًا. وإضافةً إلى ذلك الفحص المجهري بالحقل المظلم وتحليل غازات الدم (BGA) قبل العلاج

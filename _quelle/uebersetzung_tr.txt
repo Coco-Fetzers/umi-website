@@ -5760,3 +5760,6 @@ TR: Her tedavide C vitamini ve glutatyon içeren bir eşlik eden infüzyon
 
 DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
 TR: Tedaviden önce ve sonra karanlık alan mikroskopisi ve kan gazı analizi (BGA)
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+TR: Sizin durumunuzda önemli olan değerleri, öykünüze ve ihtiyacınıza göre ölçeriz, örneğin kan yağları, fibrinojen ve iltihap değerleri. Heparin kullanıldığı için pıhtılaşmayı her zaman kontrol ederiz. Ayrıca tedaviden önce karanlık alan mikroskopisi ve kan gazı analizi (BGA)

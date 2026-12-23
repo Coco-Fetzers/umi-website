@@ -5790,3 +5790,6 @@ EN: An accompanying infusion with vitamin C and glutathione at every treatment
 
 DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
 EN: Dark-field microscopy and blood gas analysis (BGA) before and after the treatment
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+EN: We measure the values that matter in your case, depending on your medical history and needs, for example blood lipids, fibrinogen and inflammation markers. Because heparin is used, we always check coagulation. In addition, dark-field microscopy and blood gas analysis (BGA) before the treatment

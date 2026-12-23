@@ -5760,3 +5760,6 @@ ZH: 每次治疗配合一次含维生素 C 和谷胱甘肽的伴随输液
 
 DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
 ZH: 治疗前后暗视野显微镜检查和血气分析（BGA）
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+ZH: 我们根据您的病史和需要测量对您重要的指标，例如血脂、纤维蛋白原和炎症指标。由于使用肝素，我们始终检查凝血功能。此外，治疗前进行暗视野显微镜检查和血气分析（BGA）

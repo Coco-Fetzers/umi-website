@@ -5760,3 +5760,6 @@ FR: Une perfusion d’accompagnement avec vitamine C et glutathion à chaque tra
 
 DE: Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung
 FR: Microscopie à fond noir et gazométrie sanguine (BGA) avant et après le traitement
+
+DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
+FR: Nous mesurons les paramètres importants dans votre cas, selon vos antécédents et vos besoins, par exemple les lipides sanguins, le fibrinogène et les marqueurs d’inflammation. Comme nous utilisons de l’héparine, nous contrôlons toujours la coagulation. En plus, microscopie à fond noir et gazométrie sanguine (BGA) avant le traitement
