@@ -469,7 +469,7 @@ def help_apherese():
     'Ausführliche Anamnese vor dem ersten Termin',
     'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
     'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
-    'Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion<sup>*</sup>',
+    'Bei jeder Behandlung eine Begleitinfusion mit Vitamin C und Glutathion',
     'Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor und nach der Behandlung<sup>*</sup>',
     'Nachgespräch',
 ])}
