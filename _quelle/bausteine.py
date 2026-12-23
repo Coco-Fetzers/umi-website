@@ -50,7 +50,7 @@ def _profil_link(name):
 
 def team_mini(names, du=False):
     data = {
-        "kafle": ("Namrata Kafle", "Ärztliche Leitung, Ärztin für Innere Medizin" if __import__("rahmen").LIVE else "Ärztliche Leitung, Ärztin, Innere Medizin", "team-namrata-kafle.jpg"),  # ENTWURF 23.12.: neu nur Vorschau
+        "kafle": ("Namrata Kafle", "Ärztliche Leitung, Ärztin, Innere Medizin", "team-namrata-kafle.jpg"),
         "buergler": ("Aurelia Bürgler", "Heilpraktikerin, Entspannungstherapeutin", "team-aurelia-buergler.jpg"),
         "gusic": ("Michaela Gusic", "Leitung INUSpherese-Zentrum, Krankenschwester Nephrologie", "team-michaela-gusic.jpg"),
         "gentsch": ("Evelyn Gentsch", "Examinierte Kinderkrankenschwester, Phytopraktikerin", "team-evelyn-gentsch.jpg"),

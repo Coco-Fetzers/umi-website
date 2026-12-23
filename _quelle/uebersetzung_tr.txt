@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 TR: Kimler için
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-TR: Şikâyetlerinizi bir iç hastalıkları uzmanına değerlendirtmek istiyorsunuz
+TR: Şikâyetlerinizi iç hastalıkları açısından değerlendirtmek istiyorsunuz
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 TR: Özel hasta veya ücreti kendisi ödeyen hasta olarak kapsamlı bir önleyici check-up istiyorsunuz
@@ -5782,3 +5782,29 @@ TR: Namrata Kafle, hekim, iç hastalıkları
 
 DE: Ärztin, Innere Medizin
 TR: Hekim, iç hastalıkları
+
+# Werdegang Namrata Kafle (Nams Angaben 23.12.2026)
+DE: 2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch
+TR: 2011 MBBS (tıp eğitimi), Shahjalal University, Bangladeş
+
+DE: 2017 Berufserlaubnis Sachsen-Anhalt
+TR: 2017 Geçici hekimlik izni, Saksonya-Anhalt
+
+DE: 2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum
+TR: 2017–2022 Asistan hekim, iç hastalıkları, AMEOS Klinikum
+
+DE: 2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen
+TR: 2022–2023 Asistan hekim, iç hastalıkları ve endokrinoloji, RKH Bietigheim-Bissingen
+
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim
+TR: 2023 Merkezi acil serviste hekim, Klinikum Heidenheim
+
+DE: 2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik
+TR: 2023–2024 Yoğun bakımda asistan hekim, Filderklinik
+
+DE: seit Oktober 2024 bei UMI Stuttgart
+TR: Ekim 2024’ten beri UMI Stuttgart’ta
+
+DE: seit Februar 2026 Ärztliche Leitung
+TR: Şubat 2026’dan beri Tıbbi Direktör
+

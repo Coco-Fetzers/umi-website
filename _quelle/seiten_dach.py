@@ -697,19 +697,14 @@ def besuch():
 
 TEAM = [
     ("Ärztliche Leitung", [
-        # ENTWURF 23.12.2026: neue Bezeichnung (ohne Facharzttitel) und Werdegang nach Nams Angaben NUR VORSCHAU bis CoCos OK
-        (("Namrata Kafle", "Ärztin, Innere Medizin", "team-namrata-kafle.jpg",
-         ["2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch", "2017 Berufserlaubnis Sachsen-Anhalt",
-          "2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum", "2019 Approbation in Deutschland",
-          "2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen",
-          "2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim",
+        # 23.12.2026 nach Nams Angaben (CoCo OK): ohne Facharzttitel, Werdegang neueste Station zuerst
+        ("Namrata Kafle", "Ärztin, Innere Medizin", "team-namrata-kafle.jpg",
+         ["seit Februar 2026 Ärztliche Leitung", "seit Oktober 2024 bei UMI Stuttgart",
           "2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik",
-          "seit Oktober 2024 bei UMI Stuttgart", "seit Februar 2026 Ärztliche Leitung"]) if not __import__('rahmen').LIVE else
-         ("Namrata Kafle", "Ärztin für Innere Medizin", "team-namrata-kafle.jpg",
-         ["2011 Bachelor Medizin, Bangladesch", "2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal",
-          "2017 Assistenzärztin, AMEOS Gruppe Halberstadt", "2019 Approbation in Deutschland",
-          "2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen", "2023 Assistenzärztin, Filderklinik Stuttgart"])),
-
+          "2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim",
+          "2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen",
+          "2019 Approbation in Deutschland", "2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum",
+          "2017 Berufserlaubnis Sachsen-Anhalt", "2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch"]),
     ]),
     ("Naturheilkunde", [
         ("Aurelia Bürgler", "Heilpraktikerin, Entspannungstherapeutin", "team-aurelia-buergler.jpg",
@@ -747,13 +742,9 @@ def team():
             ini = "".join(w[0] for w in name.replace("Dr. med. ", "").split()[:2])
             ph = f'<img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720">' if img else ini
             # ENTWURF 23.12.2026 (CoCo): Werdegang neueste Station zuerst, NUR VORSCHAU bis CoCos OK
-            if __import__("rahmen").LIVE:
-                cv_s = cv
-            else:
-                import seiten_entwurf_team
-                # Nam: ganzer Werdegang neu (inkl. UMI-Stationen); übrige: „seit … bei UMI“ oben ergänzen
-                extra = [] if name == "Namrata Kafle" else seiten_entwurf_team.umi_eintrag(name)
-                cv_s = extra + list(reversed(cv))
+            # Werdegang wie gepflegt; Nam steht schon neueste Station zuerst (CoCo 23.12.). Übrige erst umstellen, wenn
+            # CoCo die Jahre „seit … bei UMI“ kennt: dann seiten_entwurf_team.umi_eintrag(name) + reversed(cv)
+            cv_s = cv
             det = ("<details><summary>Werdegang</summary>" + liste(cv_s, "") + "</details>") if cv else ""
             cards.append(f'<div class="person"><div class="ph">{ph}</div><div class="tx"><h3>{name}</h3><p>{role}</p>{det}{_profil_link(name)}</div></div>')
             if "Ärzt" in role or "Fachärztin" in role:

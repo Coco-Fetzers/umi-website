@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 RU: Для кого
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-RU: Вы хотите, чтобы Ваши жалобы оценил врач-терапевт
+RU: Вы хотите, чтобы Ваши жалобы оценили с точки зрения внутренней медицины
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 RU: Вы хотите пройти комплексный профилактический чек-ап как частный пациент или за свой счёт
@@ -5782,3 +5782,29 @@ RU: Namrata Kafle, врач, внутренняя медицина
 
 DE: Ärztin, Innere Medizin
 RU: Врач, внутренняя медицина
+
+# Werdegang Namrata Kafle (Nams Angaben 23.12.2026)
+DE: 2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch
+RU: 2011 MBBS (медицинское образование), Shahjalal University, Бангладеш
+
+DE: 2017 Berufserlaubnis Sachsen-Anhalt
+RU: 2017 Временное разрешение на врачебную деятельность, Саксония-Анхальт
+
+DE: 2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum
+RU: 2017–2022 Врач-ассистент, внутренняя медицина, AMEOS Klinikum
+
+DE: 2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen
+RU: 2022–2023 Врач-ассистент, внутренняя медицина и эндокринология, RKH Bietigheim-Bissingen
+
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim
+RU: 2023 Врач центрального отделения неотложной помощи, Klinikum Heidenheim
+
+DE: 2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik
+RU: 2023–2024 Врач-ассистент в отделении интенсивной терапии, Filderklinik
+
+DE: seit Oktober 2024 bei UMI Stuttgart
+RU: С октября 2024 года в UMI Stuttgart
+
+DE: seit Februar 2026 Ärztliche Leitung
+RU: С февраля 2026 года медицинский руководитель
+

@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 AR: لمن هذا مناسب
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-AR: تودّون أن تُقيِّم طبيبة باطنية شكاواكم
+AR: تودّون تقييم شكاواكم من منظور الطب الباطني
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 AR: تودّون فحصًا وقائيًا شاملًا بصفتكم مريضًا خاصًا أو تدفعون بأنفسكم
@@ -5782,3 +5782,29 @@ AR: Namrata Kafle، طبيبة، الطب الباطني
 
 DE: Ärztin, Innere Medizin
 AR: طبيبة، الطب الباطني
+
+# Werdegang Namrata Kafle (Nams Angaben 23.12.2026)
+DE: 2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch
+AR: 2011 بكالوريوس الطب والجراحة (MBBS)، Shahjalal University، بنغلاديش
+
+DE: 2017 Berufserlaubnis Sachsen-Anhalt
+AR: 2017 إذن مؤقت بمزاولة الطب، ولاية ساكسونيا-أنهالت
+
+DE: 2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum
+AR: 2017 إلى 2022 طبيبة مساعدة في الطب الباطني، AMEOS Klinikum
+
+DE: 2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen
+AR: 2022 إلى 2023 طبيبة مساعدة في الطب الباطني والغدد الصماء، RKH Bietigheim-Bissingen
+
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim
+AR: 2023 طبيبة في قسم الطوارئ المركزي، Klinikum Heidenheim
+
+DE: 2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik
+AR: 2023 إلى 2024 طبيبة مساعدة في وحدة العناية المركزة، Filderklinik
+
+DE: seit Oktober 2024 bei UMI Stuttgart
+AR: منذ أكتوبر 2024 في UMI Stuttgart
+
+DE: seit Februar 2026 Ärztliche Leitung
+AR: منذ فبراير 2026 المديرة الطبية
+

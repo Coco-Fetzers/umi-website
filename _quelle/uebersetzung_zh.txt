@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 ZH: 适合人群
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-ZH: 您希望由内科医生评估您的不适
+ZH: 您希望从内科角度评估您的不适
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 ZH: 您作为私人保险或自费患者希望进行全面的预防性检查
@@ -5782,3 +5782,29 @@ ZH: Namrata Kafle，医生，内科
 
 DE: Ärztin, Innere Medizin
 ZH: 医生，内科
+
+# Werdegang Namrata Kafle (Nams Angaben 23.12.2026)
+DE: 2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch
+ZH: 2011 年 MBBS（医学学士），Shahjalal University，孟加拉国
+
+DE: 2017 Berufserlaubnis Sachsen-Anhalt
+ZH: 2017 年 获得萨克森-安哈尔特州临时行医许可
+
+DE: 2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum
+ZH: 2017–2022 年 内科住院医生，AMEOS Klinikum
+
+DE: 2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen
+ZH: 2022–2023 年 内科及内分泌科住院医生，RKH Bietigheim-Bissingen
+
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim
+ZH: 2023 年 急诊中心医生，Klinikum Heidenheim
+
+DE: 2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik
+ZH: 2023–2024 年 重症监护室住院医生，Filderklinik
+
+DE: seit Oktober 2024 bei UMI Stuttgart
+ZH: 2024 年 10 月起 就职于 UMI Stuttgart
+
+DE: seit Februar 2026 Ärztliche Leitung
+ZH: 2026 年 2 月起 担任医疗主任
+

@@ -1144,7 +1144,7 @@ DE: Für wen dieser Schwerpunkt da ist
 FR: Pour qui
 
 DE: Sie möchten Beschwerden internistisch abklären lassen
-FR: Vous souhaitez faire évaluer vos troubles par un médecin spécialiste en médecine interne
+FR: Vous souhaitez faire évaluer vos troubles sous l’angle de la médecine interne
 
 DE: Sie wünschen eine ausführliche Vorsorge-Untersuchung als Privatpatient oder Selbstzahler
 FR: Vous souhaitez un bilan de prévention complet en tant que patient privé ou payant vous-même
@@ -5782,3 +5782,29 @@ FR: Namrata Kafle, médecin, médecine interne
 
 DE: Ärztin, Innere Medizin
 FR: Médecin, médecine interne
+
+# Werdegang Namrata Kafle (Nams Angaben 23.12.2026)
+DE: 2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch
+FR: 2011 MBBS (études de médecine), Shahjalal University, Bangladesh
+
+DE: 2017 Berufserlaubnis Sachsen-Anhalt
+FR: 2017 Autorisation temporaire d’exercer, Saxe-Anhalt
+
+DE: 2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum
+FR: 2017 à 2022 Médecin assistante en médecine interne, AMEOS Klinikum
+
+DE: 2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen
+FR: 2022 à 2023 Médecin assistante en médecine interne et endocrinologie, RKH Bietigheim-Bissingen
+
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim
+FR: 2023 Médecin aux urgences centrales, Klinikum Heidenheim
+
+DE: 2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik
+FR: 2023 à 2024 Médecin assistante en soins intensifs, Filderklinik
+
+DE: seit Oktober 2024 bei UMI Stuttgart
+FR: Depuis octobre 2024 chez UMI Stuttgart
+
+DE: seit Februar 2026 Ärztliche Leitung
+FR: Depuis février 2026 Direction médicale
+
