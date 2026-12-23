@@ -102,7 +102,7 @@ GRUPPEN = [
           f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"],
          "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
-         ["Aufklärungsgespräch", "2 Sitzungen H.E.L.P.-Apherese", HELP_INF2, "Dunkelfeldmikroskopie vorher und nachher" + S,
+         ["Aufklärungsgespräch", "2 Sitzungen H.E.L.P.-Apherese", HELP_INF2 + S, "Dunkelfeldmikroskopie vorher und nachher" + S,
           "Blutgasanalyse (BGA) vorher und nachher" + S], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",
