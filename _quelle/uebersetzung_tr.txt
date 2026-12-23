@@ -5763,3 +5763,6 @@ TR: Tedaviden önce ve sonra karanlık alan mikroskopisi ve kan gazı analizi (B
 
 DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
 TR: Sizin durumunuzda önemli olan değerleri, öykünüze ve ihtiyacınıza göre ölçeriz, örneğin kan yağları, fibrinojen ve iltihap değerleri. Heparin kullanıldığı için pıhtılaşmayı her zaman kontrol ederiz. Ayrıca tedaviden önce karanlık alan mikroskopisi ve kan gazı analizi (BGA)
+
+DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre tahmini maliyetler, değerlere göre laboratuvar ücreti ayrıca, istek üzerine maliyet tahmini

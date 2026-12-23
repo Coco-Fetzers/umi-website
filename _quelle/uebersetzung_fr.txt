@@ -5763,3 +5763,6 @@ FR: Microscopie à fond noir et gazométrie sanguine (BGA) avant et après le tr
 
 DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
 FR: Nous mesurons les paramètres importants dans votre cas, selon vos antécédents et vos besoins, par exemple les lipides sanguins, le fibrinogène et les marqueurs d’inflammation. Comme nous utilisons de l’héparine, nous contrôlons toujours la coagulation. En plus, microscopie à fond noir et gazométrie sanguine (BGA) avant le traitement
+
+DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
+FR: Coûts prévisionnels selon la GOÄ (barème des honoraires médicaux en Allemagne), plus analyses de laboratoire selon les paramètres, devis sur demande

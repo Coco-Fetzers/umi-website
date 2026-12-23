@@ -5763,3 +5763,6 @@ RU: Темнопольная микроскопия и анализ газов �
 
 DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
 RU: Мы измеряем показатели, важные в Вашем случае, в зависимости от анамнеза и потребностей, например липиды крови, фибриноген и маркеры воспаления. Поскольку используется гепарин, мы всегда проверяем свёртываемость. Кроме того, темнопольная микроскопия и анализ газов крови (BGA) перед процедурой
+
+DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
+RU: Ориентировочная стоимость по GOÄ (официальный тариф на медицинские услуги в Германии), плюс лабораторные анализы в зависимости от показателей, смета по запросу

@@ -5763,3 +5763,6 @@ IT: Microscopia in campo oscuro ed emogasanalisi (BGA) prima e dopo il trattamen
 
 DE: Wir messen die Werte, auf die es in Ihrem Fall ankommt, je nach Vorgeschichte und Bedarf zum Beispiel Blutfette, Fibrinogen und Entzündungswerte. Die Gerinnung prüfen wir wegen des Heparins immer. Dazu Dunkelfeldmikroskopie und Blutgasanalyse (BGA) vor der Behandlung
 IT: Misuriamo i valori importanti nel Suo caso, a seconda dell’anamnesi e delle esigenze, ad esempio lipidi nel sangue, fibrinogeno e marcatori infiammatori. Poiché usiamo eparina, controlliamo sempre la coagulazione. Inoltre microscopia in campo oscuro ed emogasanalisi (BGA) prima del trattamento
+
+DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
+IT: Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), più esami di laboratorio a seconda dei valori, preventivo su richiesta
