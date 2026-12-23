@@ -194,7 +194,7 @@ PREISE = {
     "paket_stress": "916 €",
     "paket_inus_plus": "5.710 €",
     "paket_inus_plus_plus": "8.990 €",
-    "paket_help": "5.735 €",  # 185 Aufklärung + 3 × 1.850 (CoCo 19.12., vorher 6.335), ab 2027
+    "paket_help": "3.885 €",  # 185 Aufklärung + 2 × 1.850 (CoCo 23.12., vorher 3 Sitzungen 5.735 €)
     "paket_longevity_package": "1.880 €",
     "paket_gesundheitscheck_vital": "910 €",
     "paket_longevity_jahr": "22.730 €",

@@ -1635,6 +1635,9 @@ FR: Coûts prévisionnels selon la GOÄ (barème des honoraires médicaux en All
 DE: Als festes Paket:
 FR: En forfait fixe :
 
+DE: H.E.L.P.-Paket
+FR: Forfait H.E.L.P.
+
 DE: INUSpherese-Pakete
 FR: Forfaits INUSpheresis®
 
@@ -2006,6 +2009,9 @@ FR: Consultation de conseil
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 FR: 3 séances d’aphérèse H.E.L.P.
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+FR: 2 séances d’aphérèse H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
 FR: Quelle est la différence avec l’INUSpheresis® ?

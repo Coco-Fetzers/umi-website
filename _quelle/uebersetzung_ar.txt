@@ -1635,6 +1635,9 @@ AR: التكاليف المتوقعة وفق GOÄ (جدول الرسوم الر�
 DE: Als festes Paket:
 AR: كباقة ثابتة:
 
+DE: H.E.L.P.-Paket
+AR: باقة H.E.L.P. Apheresis
+
 DE: INUSpherese-Pakete
 AR: باقات INUSpheresis®
 
@@ -2006,6 +2009,9 @@ AR: استشارة
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 AR: 3 جلسات H.E.L.P. Apheresis
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+AR: جلستان H.E.L.P. Apheresis
 
 DE: Was ist der Unterschied zur INUSpherese®?
 AR: ما الفرق عن INUSpheresis®؟

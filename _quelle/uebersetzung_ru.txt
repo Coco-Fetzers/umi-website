@@ -1635,6 +1635,9 @@ RU: Ориентировочная стоимость по GOÄ (официал�
 DE: Als festes Paket:
 RU: Как фиксированный пакет:
 
+DE: H.E.L.P.-Paket
+RU: Пакет H.E.L.P.
+
 DE: INUSpherese-Pakete
 RU: Пакеты INUSpheresis®
 
@@ -2006,6 +2009,9 @@ RU: Консультация
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 RU: 3 сеанса афереза H.E.L.P.
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+RU: 2 сеанса афереза H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
 RU: Чем он отличается от INUSpheresis®?

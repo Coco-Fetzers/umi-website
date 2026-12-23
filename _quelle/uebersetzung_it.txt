@@ -1635,6 +1635,9 @@ IT: Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazi
 DE: Als festes Paket:
 IT: Come pacchetto fisso:
 
+DE: H.E.L.P.-Paket
+IT: Pacchetto H.E.L.P.
+
 DE: INUSpherese-Pakete
 IT: Pacchetti INUSpheresis®
 
@@ -2006,6 +2009,9 @@ IT: Colloquio di consulenza
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 IT: 3 sedute di aferesi H.E.L.P.
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+IT: 2 sedute di aferesi H.E.L.P.
 
 DE: Was ist der Unterschied zur INUSpherese®?
 IT: Qual è la differenza rispetto all’INUSpheresis®?

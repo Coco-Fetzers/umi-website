@@ -473,7 +473,7 @@ def help_apherese():
 <table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr><tr><td>Behandlung, je</td><td>{price('help_sitzung', 'ca.')}</td></tr></table>
 <p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
 <p style="margin:16px 0 0">Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
-<p class="small" style="margin:12px 0 0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p>{_r.nur_de('<p class="small" style="margin:8px 0 0">Als festes Paket mit zwei Behandlungen: ' + a('longevity/apherese-reset/', 'Apherese Reset') + '</p>') if C.APHERESE_RESET_AKTIV else ''}</div>
+<p class="small" style="margin:12px 0 0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p><p class="small" style="margin:8px 0 0">Als festes Paket: {a('#pakete', 'H.E.L.P.-Paket')}</p></div>
 </div></div></section>
 {team_mini(['kafle', 'gusic', 'gentsch'])}
 {fh}

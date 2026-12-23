@@ -1635,6 +1635,9 @@ ZH: 按 GOÄ（德国官方医疗服务收费标准） 计算的预计费用，�
 DE: Als festes Paket:
 ZH: 固定套餐：
 
+DE: H.E.L.P.-Paket
+ZH: H.E.L.P. 套餐
+
 DE: INUSpherese-Pakete
 ZH: INUSpheresis® 套餐
 
@@ -2006,6 +2009,9 @@ ZH: 咨询
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 ZH: 3 次 H.E.L.P. 血液分离
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+ZH: 2 次 H.E.L.P. 血液分离
 
 DE: Was ist der Unterschied zur INUSpherese®?
 ZH: 与 INUSpheresis® 有何区别？

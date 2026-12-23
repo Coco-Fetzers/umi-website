@@ -1635,6 +1635,9 @@ TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre
 DE: Als festes Paket:
 TR: Sabit paket olarak:
 
+DE: H.E.L.P.-Paket
+TR: H.E.L.P. paketi
+
 DE: INUSpherese-Pakete
 TR: INUSpheresis® paketleri
 
@@ -2006,6 +2009,9 @@ TR: Danışma görüşmesi
 
 DE: 3 Sitzungen H.E.L.P.-Apherese
 TR: 3 H.E.L.P. aferezi seansı
+
+DE: 2 Sitzungen H.E.L.P.-Apherese
+TR: 2 H.E.L.P. aferezi seansı
 
 DE: Was ist der Unterschied zur INUSpherese®?
 TR: INUSpheresis®’den farkı nedir?
