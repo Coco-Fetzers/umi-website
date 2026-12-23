@@ -697,10 +697,19 @@ def besuch():
 
 TEAM = [
     ("Ärztliche Leitung", [
-        ("Namrata Kafle", "Ärztin für Innere Medizin", "team-namrata-kafle.jpg",
+        # ENTWURF 23.12.2026: neue Bezeichnung (ohne Facharzttitel) und Werdegang nach Nams Angaben NUR VORSCHAU bis CoCos OK
+        (("Namrata Kafle", "Ärztin, Innere Medizin", "team-namrata-kafle.jpg",
+         ["2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch", "2017 Berufserlaubnis Sachsen-Anhalt",
+          "2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum", "2019 Approbation in Deutschland",
+          "2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen",
+          "2023 Ärztin in der Zentralen Notaufnahme, Klinikum Heidenheim",
+          "2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik",
+          "seit Oktober 2024 bei UMI Stuttgart", "seit Februar 2026 Ärztliche Leitung"]) if not __import__('rahmen').LIVE else
+         ("Namrata Kafle", "Ärztin für Innere Medizin", "team-namrata-kafle.jpg",
          ["2011 Bachelor Medizin, Bangladesch", "2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal",
           "2017 Assistenzärztin, AMEOS Gruppe Halberstadt", "2019 Approbation in Deutschland",
-          "2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen", "2023 Assistenzärztin, Filderklinik Stuttgart"]),
+          "2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen", "2023 Assistenzärztin, Filderklinik Stuttgart"])),
+
     ]),
     ("Naturheilkunde", [
         ("Aurelia Bürgler", "Heilpraktikerin, Entspannungstherapeutin", "team-aurelia-buergler.jpg",

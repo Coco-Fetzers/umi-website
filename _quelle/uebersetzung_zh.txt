@@ -5766,3 +5766,19 @@ ZH: 我们根据您的病史和需要测量对您重要的指标，例如血脂�
 
 DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
 ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的预计费用，另加视指标而定的化验费用，可应要求提供费用估算
+
+# ENTWURF 23.12.2026 (nur Vorschau bis CoCos OK): Bezeichnung Namrata Kafle ohne Facharzttitel
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin, Innere Medizin
+ZH: Namrata Kafle，医疗主任，医生，内科
+
+DE: Ärztliche Leitung, Ärztin, Innere Medizin
+ZH: 医疗主任，医生，内科
+
+DE: , Ärztin im Bereich Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+ZH: （内科领域医生）与两名注册护士共同负责。
+
+DE: Namrata Kafle, Ärztin, Innere Medizin
+ZH: Namrata Kafle，医生，内科
+
+DE: Ärztin, Innere Medizin
+ZH: 医生，内科

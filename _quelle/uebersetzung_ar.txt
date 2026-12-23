@@ -5766,3 +5766,19 @@ AR: نقيس القيم المهمة في حالتكم حسب التاريخ ا�
 
 DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
 AR: التكاليف المتوقعة وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا)، تُضاف إليها تكاليف المختبر حسب القيم، وتقدير للتكاليف عند الطلب
+
+# ENTWURF 23.12.2026 (nur Vorschau bis CoCos OK): Bezeichnung Namrata Kafle ohne Facharzttitel
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin, Innere Medizin
+AR: Namrata Kafle، المديرة الطبية، طبيبة، الطب الباطني
+
+DE: Ärztliche Leitung, Ärztin, Innere Medizin
+AR: المديرة الطبية، طبيبة، الطب الباطني
+
+DE: , Ärztin im Bereich Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+AR: ، طبيبة في مجال الطب الباطني، مع ممرضتين مُجازتين.
+
+DE: Namrata Kafle, Ärztin, Innere Medizin
+AR: Namrata Kafle، طبيبة، الطب الباطني
+
+DE: Ärztin, Innere Medizin
+AR: طبيبة، الطب الباطني

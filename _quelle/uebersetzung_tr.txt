@@ -5766,3 +5766,19 @@ TR: Sizin durumunuzda önemli olan değerleri, öykünüze ve ihtiyacınıza gö
 
 DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
 TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre tahmini maliyetler, değerlere göre laboratuvar ücreti ayrıca, istek üzerine maliyet tahmini
+
+# ENTWURF 23.12.2026 (nur Vorschau bis CoCos OK): Bezeichnung Namrata Kafle ohne Facharzttitel
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin, Innere Medizin
+TR: Namrata Kafle, Tıbbi Direktör, hekim, iç hastalıkları
+
+DE: Ärztliche Leitung, Ärztin, Innere Medizin
+TR: Tıbbi Direktör, hekim, iç hastalıkları
+
+DE: , Ärztin im Bereich Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+TR: , iç hastalıkları alanında hekim, iki diplomalı hemşireyle birlikte yürütür.
+
+DE: Namrata Kafle, Ärztin, Innere Medizin
+TR: Namrata Kafle, hekim, iç hastalıkları
+
+DE: Ärztin, Innere Medizin
+TR: Hekim, iç hastalıkları

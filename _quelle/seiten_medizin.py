@@ -109,6 +109,12 @@ def kinder():
 
 # ------------------------------------------------------------ Schwerpunkte
 
+def _LIVE():
+    # ENTWURF 23.12.2026: Bezeichnung Namrata Kafle ohne Facharzttitel nur in der Vorschau bis CoCos OK
+    import rahmen
+    return rahmen.LIVE
+
+
 def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None, team=("kafle", "buergler")):
     fh, fld = faq(faqs)
     hw = f'<section style="padding-top:0"><div class="wrap"><div class="hint"><p>{hinweis}</p></div></div></section>' if hinweis else ""
@@ -409,7 +415,7 @@ def apherese():
 
 <section id="team"><div class="wrap"><div class="split wide">
 <div><h2>Unser Team und Ihre Sicherheit</h2>
-<p>Ihre INUSpherese® betreut unsere Ärztin <b>Namrata Kafle</b>, Ärztin für Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern. <b>Michaela Gusic</b> leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart. <b>Evelyn Gentsch</b> ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.</p>
+<p>Ihre INUSpherese® betreut unsere Ärztin <b>Namrata Kafle</b>, {'Ärztin für Innere Medizin' if _LIVE() else 'Ärztin im Bereich Innere Medizin'}, gemeinsam mit zwei examinierten Krankenschwestern. <b>Michaela Gusic</b> leitet unser INUSpherese-Zentrum und bringt über 25 Jahre Erfahrung aus der Dialyse mit, zuletzt als Leitung der Dialysestation am Klinikum Stuttgart. <b>Evelyn Gentsch</b> ist examinierte Kinderkrankenschwester mit langjähriger Erfahrung in der Kinderdialyse am Universitätsklinikum Tübingen.</p>
 <p>Gemeinsam begleiten sie Sie vom Vorgespräch bis zur Auswertung.</p></div>
 <div class="team-row">{''.join(f'<img src="{a_img(f)}" alt="{n}" width="480" height="720">' for f, n in [('team-namrata-kafle.jpg', 'Namrata Kafle'), ('team-michaela-gusic.jpg', 'Michaela Gusic'), ('team-evelyn-gentsch.jpg', 'Evelyn Gentsch')])}</div>
 </div></div></section>

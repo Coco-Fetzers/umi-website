@@ -5766,3 +5766,19 @@ IT: Misuriamo i valori importanti nel Suo caso, a seconda dell’anamnesi e dell
 
 DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
 IT: Costi previsti secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche), più esami di laboratorio a seconda dei valori, preventivo su richiesta
+
+# ENTWURF 23.12.2026 (nur Vorschau bis CoCos OK): Bezeichnung Namrata Kafle ohne Facharzttitel
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin, Innere Medizin
+IT: Namrata Kafle, Direzione medica, medico, medicina interna
+
+DE: Ärztliche Leitung, Ärztin, Innere Medizin
+IT: Direzione medica, medico, medicina interna
+
+DE: , Ärztin im Bereich Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+IT: , medico in medicina interna, insieme a due infermiere diplomate.
+
+DE: Namrata Kafle, Ärztin, Innere Medizin
+IT: Namrata Kafle, medico, medicina interna
+
+DE: Ärztin, Innere Medizin
+IT: Medico, medicina interna

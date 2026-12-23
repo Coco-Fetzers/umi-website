@@ -58,7 +58,8 @@ PERSONEN = {
                    "seit Februar 2026 Ärztliche Leitung"],
         quali=["Erfahrung in Notfall- und Intensivmedizin",
                "Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese",
-               "Sub-Health-Coach " + luecke("Anbieter/Bezeichnung der Ausbildung bestätigen"),
+               "Sub-Health-Coach",
+               "Botox- und Hyaluron-Unterspritzung: 2025",
                "Mitglied der Landesärztekammer Baden-Württemberg"],
         sprachen="Deutsch, Englisch, Nepali",
         persoenlich=("Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. "

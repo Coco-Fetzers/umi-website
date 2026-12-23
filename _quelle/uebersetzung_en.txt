@@ -5796,3 +5796,19 @@ EN: We measure the values that matter in your case, depending on your medical hi
 
 DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten, Kostenvoranschlag auf Wunsch
 EN: Expected costs according to GOÄ (official German fee schedule for medical services), plus lab tests depending on the values, cost estimate on request
+
+# ENTWURF 23.12.2026 (nur Vorschau bis CoCos OK): Bezeichnung Namrata Kafle ohne Facharzttitel
+DE: Namrata Kafle, Ärztliche Leitung, Ärztin, Innere Medizin
+EN: Namrata Kafle, Medical Director, physician, internal medicine
+
+DE: Ärztliche Leitung, Ärztin, Innere Medizin
+EN: Medical Director, physician, internal medicine
+
+DE: , Ärztin im Bereich Innere Medizin, gemeinsam mit zwei examinierten Krankenschwestern.
+EN: , a physician in internal medicine, together with two registered nurses.
+
+DE: Namrata Kafle, Ärztin, Innere Medizin
+EN: Namrata Kafle, physician, internal medicine
+
+DE: Ärztin, Innere Medizin
+EN: Physician, internal medicine
