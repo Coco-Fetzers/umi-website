@@ -5731,3 +5731,11 @@ ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：知情告知咨询约 {€}，几天内两次治疗（含知情告知咨询）约 {€}，每增加一次约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+ZH: 比较治疗前后的数值。
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+ZH: 按 GOÄ（德国官方医疗服务收费标准）计算的费用：首次治疗前的知情告知咨询约 {€}，每次治疗约 {€}。如您希望，可事先获得书面费用估算。保险公司通常不报销超适应症使用。

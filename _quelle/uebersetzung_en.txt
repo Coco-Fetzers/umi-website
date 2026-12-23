@@ -5761,3 +5761,11 @@ EN: Costs according to GOÄ (official German fee schedule for medical services):
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 EN: Costs according to GOÄ (official German fee schedule for medical services): informed-consent discussion approx. {€}, two sessions within a few days including the informed-consent discussion approx. {€}, each further session approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+EN: Values before and after, compared.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+EN: Costs according to GOÄ (official German fee schedule for medical services): informed-consent discussion before the first treatment approx. {€}, each treatment approx. {€}. On request you will receive a written cost estimate in advance. Insurers do not usually reimburse off-label use.

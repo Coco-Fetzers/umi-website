@@ -5731,3 +5731,11 @@ AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدم�
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وجلستان خلال أيام قليلة تشمل جلسة الشرح الطبي والموافقة المستنيرة نحو {€}، وكل جلسة إضافية نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+AR: مقارنة القيم قبل العلاج وبعده.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+AR: التكاليف وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا): جلسة الشرح الطبي والموافقة المستنيرة قبل العلاج الأول نحو {€}، وكل جلسة علاج نحو {€}. عند الطلب تحصلون مسبقًا على تقدير مكتوب للتكاليف. ولا تعوّض شركات التأمين عادةً الاستخدام خارج دواعي الاستعمال المعتمدة.

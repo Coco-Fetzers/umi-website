@@ -5731,3 +5731,11 @@ RU: Стоимость по GOÄ (официальный тариф на мед�
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 RU: Стоимость по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация ок. {€}, два сеанса в течение нескольких дней, включая разъяснительную консультацию, ок. {€}, каждый дополнительный сеанс ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховщики, как правило, не возмещают.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+RU: Сравнение показателей до и после.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+RU: Стоимость по GOÄ (официальный тариф на медицинские услуги в Германии): разъяснительная консультация перед первой процедурой ок. {€}, каждая процедура ок. {€}. По желанию Вы заранее получите письменную смету. Применение вне зарегистрированных показаний страховые компании, как правило, не возмещают.

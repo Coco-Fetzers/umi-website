@@ -426,12 +426,13 @@ def apherese():
 
 
 def help_apherese():
+    import rahmen as _r
     fh, fld = faq([
         ("Was ist der Unterschied zur INUSpherese®?", "Beide Verfahren behandeln das Blutplasma außerhalb des Körpers. Die INUSpherese® filtert nach Molekülgröße. Bei der H.E.L.P.-Apherese werden bestimmte Bestandteile mit Heparin und einem sauren Puffer ausgefällt und dann abgefiltert. Sie filtert vor allem Blutfette und Gerinnungseiweiße wie Fibrinogen aus, die an der Bildung kleinster Blutgerinnsel (Microclots) beteiligt sein können."),
         ("Was bedeutet „außerhalb der Zulassung“?", "Ein Verfahren wird für einen Zweck eingesetzt, für den es nicht ausdrücklich zugelassen ist. Das ist in der Medizin erlaubt, setzt aber eine sorgfältige ärztliche Prüfung im Einzelfall und eine ausführliche Aufklärung voraus. Darüber sprechen wir offen mit Ihnen."),
         ("Wie lange dauert eine Behandlung?", "Etwa zwei bis drei Stunden. Sie liegen bequem, unser Team überwacht Kreislauf und Werte die ganze Zeit."),
         ("Ist die Behandlung gut verträglich?", "Wie bei jeder Behandlung am Blutkreislauf kann es zu Nebenwirkungen kommen, zum Beispiel Kreislaufschwäche oder Blutergüsse. Weil Heparin eingesetzt wird, prüfen wir vorher auch die Blutgerinnung. Über alle Risiken klären wir Sie vorher ausführlich auf."),
-        ("Was kostet die H.E.L.P.-Apherese?", f"Kosten nach GOÄ: Aufklärungsgespräch {price('help_aufklaerung', 'ca.')}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch {price('help_programm', 'ca.')}, jede weitere Sitzung {price('help_sitzung', 'ca.')}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
+        ("Was kostet die H.E.L.P.-Apherese?", f"Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung {price('help_aufklaerung', 'ca.')}, jede Behandlung {price('help_sitzung', 'ca.')}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht."),
     ])
     proc = {"@context": "https://schema.org", "@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese", "alternateName": ["HELP-Apherese", "HELP apheresis"],
             "description": "Apherese-Verfahren, bei UMI Stuttgart als Off-Label-Anwendung nach ärztlicher Prüfung."}
@@ -458,16 +459,21 @@ def help_apherese():
 
 <section class="bg-white" id="ablauf"><div class="wrap"><div class="split">
 <div><h2>So läuft es ab</h2>{schritte([
-    ('Aufklärungsgespräch', ' Vorgeschichte, Laborwerte, Gegenanzeigen. Wir prüfen, ob die H.E.L.P.-Apherese für Sie infrage kommt, und klären Sie ausführlich auf.'),
+    ('Aufklärungsgespräch', ' Vorgeschichte, Beschwerden, Ziele und mögliche Gegenanzeigen. Die ärztliche Aufklärung findet mindestens 24 Stunden vor der ersten Behandlung statt, bei weiter Anreise auch telefonisch.'),
     ('Labor vorher', ' Blutfette, Fibrinogen, Entzündungswerte und Gerinnung.'),
-    ('Behandlung', ' Im Liegen, etwa 2 bis 3 Stunden, mit ständiger Überwachung durch unser Team.'),
-    ('Auswertung', ' Werte vorher und nachher im Vergleich, und die Frage, ob weitere Behandlungen sinnvoll sind.'),
+    ('Behandlung', ' Sie liegen bequem, über beide Armbeugen wird je ein Zugang gelegt. Etwa 2 bis 3 Stunden, unser Team ist die ganze Zeit bei Ihnen. Wir beginnen mit einer Behandlung, ob weitere sinnvoll sind, besprechen wir danach.'),
+    ('Auswertung', ' Werte vorher und nachher im Vergleich.'),
 ])}</div>
-<div class="box"><h3>Kosten</h3><p>Kosten nach GOÄ:</p>
-<table class="price-table" style="margin:0 0 8px"><tr><td>Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr><tr><td>Zwei Sitzungen innerhalb weniger Tage, einschließlich Aufklärungsgespräch</td><td>{price('help_programm', 'ca.')}</td></tr><tr><td>Jede weitere Sitzung</td><td>{price('help_sitzung', 'ca.')}</td></tr></table>
-<p class="small muted">Kostenvoranschlag auf Wunsch.</p>
-<p>Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
-<p style="margin:0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p></div>
+<div class="box" style="align-self:start"><h3>Was dazugehört</h3>{liste([
+    'Ausführliche Anamnese vor dem ersten Termin',
+    'Körperliche Untersuchung und Arztgespräch vor jeder Behandlung',
+    'Überwachung von Kreislauf und Vitalwerten während der Behandlung',
+    'Nachgespräch',
+])}
+<table class="price-table" style="margin:16px 0 0"><tr><td>Aufklärungsgespräch</td><td>{price('help_aufklaerung', 'ca.')}</td></tr><tr><td>Behandlung, je</td><td>{price('help_sitzung', 'ca.')}</td></tr></table>
+<p class="small muted" style="margin:8px 0 0">Voraussichtliche Kosten nach GOÄ, Kostenvoranschlag auf Wunsch</p>
+<p style="margin:16px 0 0">Ob Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif und vom Anlass ab. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.</p>
+<p class="small" style="margin:12px 0 0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p>{_r.nur_de('<p class="small" style="margin:8px 0 0">Als festes Paket mit zwei Behandlungen: ' + a('longevity/apherese-reset/', 'Apherese Reset') + '</p>') if C.APHERESE_RESET_AKTIV else ''}</div>
 </div></div></section>
 {team_mini(['kafle', 'gusic', 'gentsch'])}
 {fh}

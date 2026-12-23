@@ -5731,3 +5731,11 @@ FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) :
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) : entretien d’information env. {€}, deux séances en quelques jours entretien d’information compris env. {€}, chaque séance supplémentaire env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+FR: Comparaison des résultats avant et après.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+FR: Coûts selon la GOÄ (barème des honoraires médicaux en Allemagne) : entretien d’information avant la première séance env. {€}, chaque séance env. {€}. Sur demande, vous recevez un devis écrit à l’avance. Les assureurs ne remboursent généralement pas un usage hors AMM.

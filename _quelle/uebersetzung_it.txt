@@ -5731,3 +5731,11 @@ IT: Costi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni medic
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 IT: Costi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato ca. {€}, due sedute in pochi giorni incluso il colloquio di consenso informato ca. {€}, ogni seduta aggiuntiva ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+IT: Confronto dei valori prima e dopo.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+IT: Costi secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche): colloquio di consenso informato prima del primo trattamento ca. {€}, ogni trattamento ca. {€}. Su richiesta riceve in anticipo un preventivo scritto. Di norma le assicurazioni non rimborsano l’uso off-label.

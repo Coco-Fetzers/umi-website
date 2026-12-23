@@ -5731,3 +5731,11 @@ TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre
 
 DE: Kosten nach GOÄ: Aufklärungsgespräch ca. {€}, zwei Sitzungen innerhalb weniger Tage einschließlich Aufklärungsgespräch ca. {€}, jede weitere Sitzung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
 TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre maliyetler: bilgilendirme görüşmesi yakl. {€}, bilgilendirme görüşmesi dahil birkaç gün içinde iki seans yakl. {€}, her ek seans yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
+
+# H.E.L.P.-Seite wie INUSpherese (2026-12-23)
+
+DE: Werte vorher und nachher im Vergleich.
+TR: Önceki ve sonraki değerlerin karşılaştırılması.
+
+DE: Kosten nach GOÄ: Aufklärungsgespräch vor der ersten Behandlung ca. {€}, jede Behandlung ca. {€}. Auf Wunsch erhalten Sie vorab einen schriftlichen Kostenvoranschlag. Die Off-Label-Anwendung erstatten Versicherungen in der Regel nicht.
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre maliyetler: ilk tedaviden önce bilgilendirme görüşmesi yakl. {€}, her tedavi yakl. {€}. İsterseniz önceden yazılı maliyet tahmini alırsınız. Sigortalar endikasyon dışı kullanımı genellikle karşılamaz.
