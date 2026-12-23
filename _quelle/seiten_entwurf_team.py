@@ -196,7 +196,7 @@ def profil(key):
 <div><h2>Über {p['name'].split()[0]}</h2><p>{p['intro']}</p>
 {'' if p.get('zitat_unter_foto') else zitat}
 <div class="box"><h3>Schwerpunkte bei UMI</h3>{liste(p['schwerpunkte'])}</div>
-<div class="box"><h3>Werdegang</h3>{liste(p['werdegang'], '')}</div>
+<div class="box"><h3>Werdegang</h3>{liste(list(reversed(p['werdegang'])), '')}</div>
 <div class="box"><h3>Qualifikationen</h3>{liste(p['quali'], '')}</div>
 <div class="box"><h3>Sprachen</h3><p style="margin:0">{p['sprachen']}</p></div>
 <p style="margin-top:24px">Hier treffen Sie {p['name'].split()[0]}: {seiten}</p>

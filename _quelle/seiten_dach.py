@@ -746,7 +746,9 @@ def team():
         for name, role, img, cv in people:
             ini = "".join(w[0] for w in name.replace("Dr. med. ", "").split()[:2])
             ph = f'<img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720">' if img else ini
-            det = ("<details><summary>Werdegang</summary>" + liste(cv, "") + "</details>") if cv else ""
+            # ENTWURF 23.12.2026 (CoCo): Werdegang neueste Station zuerst, NUR VORSCHAU bis CoCos OK
+            cv_s = cv if __import__("rahmen").LIVE else list(reversed(cv))
+            det = ("<details><summary>Werdegang</summary>" + liste(cv_s, "") + "</details>") if cv else ""
             cards.append(f'<div class="person"><div class="ph">{ph}</div><div class="tx"><h3>{name}</h3><p>{role}</p>{det}{_profil_link(name)}</div></div>')
             if "Ärzt" in role or "Fachärztin" in role:
                 lds.append({"@context": "https://schema.org", "@type": "Physician", "name": name,
