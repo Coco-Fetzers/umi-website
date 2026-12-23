@@ -2039,6 +2039,9 @@ EN: 3 H.E.L.P. apheresis sessions
 DE: 2 Sitzungen H.E.L.P.-Apherese
 EN: 2 H.E.L.P. apheresis sessions
 
+DE: 2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)
+EN: 2 accompanying infusions with vitamin C and glutathione, one per session (included in the price)
+
 DE: Was ist der Unterschied zur INUSpherese®?
 EN: What is the difference from INUSpheresis®?
 

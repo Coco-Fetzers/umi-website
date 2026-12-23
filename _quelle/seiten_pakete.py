@@ -51,6 +51,7 @@ INUS_INF = "2 Begleitinfusionen mit Vitamin C, Glutathion und Vitamin-B-Komplex,
 INUS_INF1 = "1 Begleitinfusion mit Vitamin C, Glutathion und Vitamin-B-Komplex (im Preis enthalten)"
 INUS_AUFKL = "Aufklärungsgespräch nur vor der ersten Behandlung, ca. 185&nbsp;€ (nicht im Paketpreis enthalten)"
 INUS_AUFKL_IN = "Aufklärungsgespräch vorab (185&nbsp;€, im Paketpreis enthalten)"
+HELP_INF2 = "2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)"
 INUS_ELUAT = "Eluat-Analyse optional, ca. 81&nbsp;€ bis 925&nbsp;€ je nach Umfang (nicht im Paketpreis enthalten)"
 
 # (Anker, Überschrift, Einleitung, [(Name, Preis-Schlüssel, Kurzbeschreibung, [Inhalte], Link oder None, Linktext, [Laborwerte])])
@@ -101,7 +102,7 @@ GRUPPEN = [
           f"Nach 6 Wochen: 1 weitere Sitzung INUSpherese, 1 Begleitinfusion und 1 {GKHT}"],
          "inuspherese-zentrum-stuttgart/", "Mehr zur INUSpherese", []),
         ("H.E.L.P.-Apherese", "paket_help", "Die H.E.L.P.-Apherese mit Begleitdiagnostik.",
-         ["Aufklärungsgespräch", "2 Sitzungen H.E.L.P.-Apherese", "Dunkelfeldmikroskopie vorher und nachher" + S,
+         ["Aufklärungsgespräch", "2 Sitzungen H.E.L.P.-Apherese", HELP_INF2, "Dunkelfeldmikroskopie vorher und nachher" + S,
           "Blutgasanalyse (BGA) vorher und nachher" + S], "medizin/help-apherese/", "Mehr zur H.E.L.P.-Apherese", []),
     ]),
     ("longevity", "UMI Longevity",

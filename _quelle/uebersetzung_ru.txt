@@ -2013,6 +2013,9 @@ RU: 3 сеанса афереза H.E.L.P.
 DE: 2 Sitzungen H.E.L.P.-Apherese
 RU: 2 сеанса афереза H.E.L.P.
 
+DE: 2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)
+RU: 2 сопроводительные инфузии с витамином C и глутатионом, по одной за сеанс (входят в цену)
+
 DE: Was ist der Unterschied zur INUSpherese®?
 RU: Чем он отличается от INUSpheresis®?
 

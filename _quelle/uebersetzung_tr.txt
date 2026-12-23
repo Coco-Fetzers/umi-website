@@ -2013,6 +2013,9 @@ TR: 3 H.E.L.P. aferezi seansı
 DE: 2 Sitzungen H.E.L.P.-Apherese
 TR: 2 H.E.L.P. aferezi seansı
 
+DE: 2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)
+TR: C vitamini ve glutatyon içeren 2 eşlik eden infüzyon, her seansta bir (fiyata dahil)
+
 DE: Was ist der Unterschied zur INUSpherese®?
 TR: INUSpheresis®’den farkı nedir?
 

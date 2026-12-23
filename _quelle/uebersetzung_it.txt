@@ -2013,6 +2013,9 @@ IT: 3 sedute di aferesi H.E.L.P.
 DE: 2 Sitzungen H.E.L.P.-Apherese
 IT: 2 sedute di aferesi H.E.L.P.
 
+DE: 2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)
+IT: 2 infusioni di accompagnamento con vitamina C e glutatione, una per seduta (incluse nel prezzo)
+
 DE: Was ist der Unterschied zur INUSpherese®?
 IT: Qual è la differenza rispetto all’INUSpheresis®?
 

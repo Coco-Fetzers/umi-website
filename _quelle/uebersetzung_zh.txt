@@ -2013,6 +2013,9 @@ ZH: 3 次 H.E.L.P. 血液分离
 DE: 2 Sitzungen H.E.L.P.-Apherese
 ZH: 2 次 H.E.L.P. 血液分离
 
+DE: 2 Begleitinfusionen mit Vitamin C und Glutathion, eine je Sitzung (im Preis enthalten)
+ZH: 2 次含维生素 C 和谷胱甘肽的伴随输液，每次治疗 1 次（已含在价格中）
+
 DE: Was ist der Unterschied zur INUSpherese®?
 ZH: 与 INUSpheresis® 有何区别？
 
