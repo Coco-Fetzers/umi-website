@@ -1,4 +1,3 @@
+# Vorschau: nicht indexieren
 User-agent: *
-Allow: /
-
-Sitemap: https://umi-stuttgart.de/sitemap.xml
+Disallow: /

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PFAS im Blut messen lassen: PFAS-Test in Stuttgart · UMI</title>
+<meta name="description" content="PFAS im Blut messen: was PFAS sind, woher sie kommen und wie die Werte der Kommission Human-Biomonitoring einzuordnen sind. 38 PFAS, ärztlich ausgewertet bei UMI.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/umweltmedizin/pfas-im-blut/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="PFAS im Blut messen lassen: PFAS-Test in Stuttgart · UMI">
+<meta property="og:description" content="PFAS im Blut messen: was PFAS sind, woher sie kommen und wie die Werte der Kommission Human-Biomonitoring einzuordnen sind. 38 PFAS, ärztlich ausgewertet bei UMI.">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/umi.css?v=57e1eac5">
+<link rel="stylesheet" href="../../assets/css/einwilligung.css?v=baac6db9">
+<meta name="theme-color" content="#F7F3ED">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Kann man PFAS auch im Urin messen?", "acceptedAnswer": {"@type": "Answer", "text": "Die langlebigen PFAS findet man vor allem im Blut, weil sie dort an Eiweiße gebunden sind. Die Blutmessung ist deshalb der übliche Weg und die Grundlage der Bewertungswerte des Umweltbundesamts."}}, {"@type": "Question", "name": "Wie oft sollte man messen?", "acceptedAnswer": {"@type": "Answer", "text": "PFAS bleiben lange im Körper, die Werte ändern sich deshalb nur langsam. Eine zweite Messung frühestens nach einem Jahr kann zeigen, ob das Meiden von Quellen etwas bewirkt hat."}}, {"@type": "Question", "name": "Zahlt die Krankenkasse den Test?", "acceptedAnswer": {"@type": "Answer", "text": "Ohne konkreten Anlass in der Regel nicht. Bei UMI ist der PFAS-Test eine Privatleistung. In Gebieten mit bekannter Belastung bieten Gesundheitsämter manchmal eigene Untersuchungen an."}}, {"@type": "Question", "name": "Sind meine Werte gefährlich?", "acceptedAnswer": {"@type": "Answer", "text": "Das hängt vom Stoff, von der Höhe und von Ihrer Lebenssituation ab. Im Befundgespräch ordnen wir Ihre Werte ein und besprechen, welche Quellen bei Ihnen infrage kommen."}}, {"@type": "Question", "name": "Wer rechnet das Labor ab?", "acceptedAnswer": {"@type": "Answer", "text": "Das Labor rechnet entweder direkt mit Ihnen oder über UMI ab. Die ärztlichen Leistungen berechnen wir nach der GOÄ."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://umi-stuttgart.de/"}, {"@type": "ListItem", "position": 2, "name": "UMI Medizin", "item": "https://umi-stuttgart.de/medizin/"}, {"@type": "ListItem", "position": 3, "name": "Umweltmedizin", "item": "https://umi-stuttgart.de/umweltmedizin/"}, {"@type": "ListItem", "position": 4, "name": "PFAS im Blut", "item": "https://umi-stuttgart.de/umweltmedizin/pfas-im-blut/"}]}</script>
+</head>
+<body class="med" data-seite="umweltmedizin/pfas-im-blut">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies und Statistik</h2>
+<p class="einw-text" id="einw-text">Wir möchten verstehen, wie unsere Seite genutzt wird und welche Anzeigen Patientinnen und Patienten zu uns führen. Dafür nutzen wir mit Ihrer Einwilligung Google Analytics und Google Ads. Ihre Wahl können Sie jederzeit im Seitenfuß unter „Cookie-Einstellungen“ ändern. Mehr in der <a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/#cookies">Datenschutzerklärung</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Alle akzeptieren</button>
+<button type="button" class="btn small" data-einw="notwendig">Nur notwendige</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Einstellungen</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Notwendig:</b> speichert nur Ihre Auswahl auf diesem Gerät. Immer aktiv.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistik</b> (Google Analytics)<small>Zeigt uns, welche Seiten besucht werden und wo man sich schwer zurechtfindet.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, Messung von Anzeigen, ohne personalisierte Werbung)<small>Zeigt uns, ob Besuche über unsere Google-Anzeigen zu Anrufen, Terminbuchungen oder Gutscheinkäufen führen.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Auswahl speichern</button>
+</div>
+</div>
+<div class="preview-bar">Vorschau der neuen Website · nicht öffentlich · einzelne Preise folgen</div><div class="schliesszeit" id="schliesszeit" data-bis="2027-01-04" role="note"><div class="wrap">Unsere Praxis ist vom 24. Dezember bis einschließlich 3. Januar geschlossen. Ab 4. Januar sind wir wieder für Sie da. In dringenden Fällen: ärztlicher Bereitschaftsdienst <a href="tel:116117" dir="ltr">116&nbsp;117</a>.</div></div>
+<nav class="sprachleiste" aria-label="Sprache"><div class="wrap"><b aria-current="true" lang="de"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></b><a href="../../en/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../fr/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../it/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../tr/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../ru/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../ar/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../zh/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, zur Startseite"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menü</button>
+<nav class="nav" id="hauptmenue" aria-label="Hauptmenü"><a href="../../medizin/">UMI Medizin</a><a href="../../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostik</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../../internistische-sprechstunde/#pakete">UMI Kompass</a><a href="../../energie-check/">Energie-Kompass</a><a href="../../longevity/check/">Longevity Kompass</a><a href="../../longevity/supplement-analyse/">Nährstoff-Kompass</a></div><div class="dd-group"><span class="dd-h">Labor</span><a href="../../labordiagnostik/">Alle Laboruntersuchungen</a><a href="../../labordiagnostik/#laborprofile">UMI Laborprofile</a><a href="../../labordiagnostik/#basisdiagnostik">Basisdiagnostik</a><a href="../../labordiagnostik/#erweitertediagnostik">Erweiterte Diagnostik</a><a href="../../labordiagnostik/#umwelt">Umweltdiagnostik</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Therapien</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apherese</span><a href="../../inuspherese-zentrum-stuttgart/">INUSpherese®</a><a href="../../medizin/help-apherese/">H.E.L.P.-Apherese</a></div><div class="dd-group"><span class="dd-h">Wärme, Sauerstoff, Licht</span><a href="../../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a><a href="../../medizin/regenerationskuren/#oxyvenierung">Oxyvenierung</a><a href="../../medizin/regenerationskuren/#farblaser">Farblaser</a></div><div class="dd-group"><span class="dd-h">Infusionen</span><a href="../../longevity/infusionen/">Infusionsmenü</a><a href="../../longevity/nad-infusion/">NAD+-Infusion</a></div><div class="dd-group"><span class="dd-h">Naturheilkunde</span><a href="../../medizin/#therapien">Akupunktur und Neuraltherapie</a><span class="dd-gap"></span><span class="dd-h">Beratung</span><a href="../../longevity/pflanzenwissen/">Pflanzenwissen</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Behandlungspakete</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../../darmgesundheit/#pakete">Darm-Balance</a><a href="../../sub-health-syndrom/#pakete">Stress-Neustart</a><a href="../../medizin/regenerationskuren/#pakete">UMI Neustart</a><a href="../../longevity/#pakete">Longevity</a></div></div></div><!--nur-de--><div class="dd"><button class="dd-btn" aria-current="page" aria-expanded="false" aria-controls="dd-wissen">Wissen</button><div class="dd-menu" id="dd-wissen"><div class="dd-group"><span class="dd-h">Ratgeber</span><a href="../../wissen/long-covid-me-cfs/">Long COVID und ME/CFS</a><a href="./">PFAS im Blut</a><a href="../../brain-fog-erschoepfung/">Brain Fog und Erschöpfung</a><a href="../../apherese-weltweit/">Apherese weltweit</a></div><div class="dd-group"><span class="dd-h">Praxis</span><a href="../../aktuelles/">Aktuelles</a><a href="../../aktuelles/#newsletter">Newsletter</a><a href="../../studien/">Studien</a><a href="../../wissen/">Alle Themen</a></div></div></div><!--/nur-de--><a href="../../gutscheine/" class="hl">Gutscheine</a><a href="../../ueber-uns/" class="mob-only">Über uns</a><a href="../../terminvereinbarung/" class="mob-only">Termin und Kontakt</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">0711 40 79 50 02</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+</div></header>
+<main id="inhalt">
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Brotkrumen"><a href="../../">Start</a> › <a href="../../medizin/">UMI Medizin</a> › <a href="../">Umweltmedizin</a> › PFAS im Blut</nav><span class="eyebrow">Umweltmedizin · Labor</span>
+<h1>PFAS im Blut: was man messen kann</h1>
+<p class="lead">PFAS stecken in Pfannen, Regenjacken und Verpackungen, und sie bleiben lange im Körper. Mit einer Blutprobe lässt sich messen, wie viel davon in Ihrem Blut ist. Hier erfahren Sie, was PFAS sind, woher sie kommen, wie man die Werte einordnet und wie der PFAS-Test bei UMI abläuft.</p>
+<div class="btns"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false&placeId=practice-461093&visit_motive_category_ids%5B%5D=477035&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">Termin vereinbaren</a><a href="./#test" class="btn ghost">Zum PFAS-Test</a></div></div>
+<div class="hero-mark"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#BCC8CF" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#5F6770" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#6F8796"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#6F8796"/></svg></div>
+</div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Was sind PFAS?</h2>
+<p>PFAS steht für per- und polyfluorierte Alkylsubstanzen, eine Gruppe von mehreren tausend Industriechemikalien. Sie weisen Wasser, Fett und Schmutz ab und halten große Hitze aus. Deshalb werden sie seit den 1950er Jahren in vielen Produkten eingesetzt.</p>
+<p>In der Umwelt werden PFAS kaum abgebaut, man nennt sie auch „Ewigkeitschemikalien“. Auch im Körper bleiben einige lange: Bei den bekanntesten Stoffen, PFOA und PFOS, dauert es mehrere Jahre, bis die Menge im Blut auf die Hälfte gesunken ist.</p></div>
+<div><h2>Woher kommen PFAS?</h2>
+<p>Die meisten Menschen nehmen PFAS über Lebensmittel und Trinkwasser auf. Typische Quellen:</p>
+<ul class="checklist"><li>Fisch, Meeresfrüchte, Eier und Fleisch aus belasteten Gebieten</li><li>Trinkwasser aus belastetem Grundwasser</li><li>beschichtete Verpackungen, zum Beispiel für Fast Food</li><li>imprägnierte Outdoor-Kleidung, Teppiche und Polster</li><li>zerkratzte antihaftbeschichtete Pfannen</li><li>bestimmte Kosmetik, Skiwachs und Feuerlöschschaum</li><li>Arbeitsplätze in Chemie-, Textil- oder Galvanikbetrieben, bei der Feuerwehr oder am Flughafen</li></ul>
+<p class="small">In Baden-Württemberg ist die Region Rastatt und Baden-Baden bekannt, wo Böden und Grundwasser großflächig mit PFAS belastet sind.</p></div>
+</div></div></section>
+<section id="werte"><div class="wrap">
+<span class="eyebrow">Einordnung</span><h2>Welche Werte gelten als unbedenklich?</h2>
+<p style="max-width:760px">In Deutschland bewertet die Kommission Human-Biomonitoring des Umweltbundesamts, ab welcher Menge im Blut man handeln sollte. Für die beiden bekanntesten PFAS gibt es zwei Schwellen:</p>
+<div class="table-wrap"><table class="price-table" style="margin-top:16px"><tr><th>Stoff</th><th>HBM-I-Wert</th><th>HBM-II-Wert, Frauen im gebärfähigen Alter</th><th>HBM-II-Wert, alle anderen</th></tr>
+<tr><td>PFOA</td><td>2 ng/ml</td><td>5 ng/ml</td><td>10 ng/ml</td></tr>
+<tr><td>PFOS</td><td>5 ng/ml</td><td>10 ng/ml</td><td>20 ng/ml</td></tr></table></div>
+<p class="small muted">Nanogramm pro Milliliter Blutplasma.</p>
+<div class="grid g3" style="margin-top:24px">
+<div class="card"><span class="tag">unter HBM-I</span><h3>Kein Handlungsbedarf</h3><p>Nach heutigem Wissen ist keine gesundheitliche Beeinträchtigung zu erwarten.</p></div>
+<div class="card"><span class="tag">zwischen HBM-I und HBM-II</span><h3>Kontrollieren</h3><p>Den Wert überprüfen und nach Quellen suchen, die sich vermeiden lassen.</p></div>
+<div class="card"><span class="tag">über HBM-II</span><h3>Handeln</h3><p>Eine gesundheitliche Beeinträchtigung ist möglich. Die Quelle finden und meiden, ärztlich begleitet.</p></div>
+</div>
+<p style="max-width:760px;margin-top:24px">Wie verbreitet ist das? In der Deutschen Umweltstudie GerES V mit Kindern und Jugendlichen lagen 21&nbsp;% über dem HBM-I-Wert für PFOA und 7&nbsp;% über dem für PFOS. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) betrachtet vier PFAS gemeinsam: PFOA, PFOS, PFNA und PFHxS. Daraus hat das europäische Projekt HBM4EU einen Richtwert von 6,9&nbsp;ng/ml für die Summe dieser vier Stoffe im Blut abgeleitet. Rund 14&nbsp;% der untersuchten Jugendlichen in Europa lagen darüber.</p>
+</div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Wann eine Messung sinnvoll sein kann</h2>
+<ul class="checklist"><li>Sie wohnen oder wohnten in einem Gebiet mit bekannter PFAS-Belastung</li><li>Sie arbeiten oder arbeiteten mit PFAS, zum Beispiel in der Chemie-, Textil- oder Galvanikbranche, bei der Feuerwehr oder an einem Flughafen</li><li>Sie planen eine Schwangerschaft und möchten Ihre Werte kennen</li><li>Sie möchten einfach wissen, wo Sie stehen</li></ul></div>
+<div><h2>Was die Messung zeigt</h2>
+<p>Eine Messung ist eine Momentaufnahme: Sie zeigt, wie viel von den gemessenen Stoffen gerade in Ihrem Blut ist. Sie sagt nicht, ob einzelne Beschwerden davon kommen. Das besprechen wir im ärztlichen Gespräch.</p></div>
+</div></div></section>
+<section id="test"><div class="wrap">
+<span class="eyebrow">Labor · UMI Medizin</span><h2>Der PFAS-Test bei UMI</h2>
+<p style="max-width:760px">Wir messen PFAS im Blut mit einem spezialisierten Partnerlabor. Der Test umfasst 38 Stoffe, darunter die vier, die die EFSA gemeinsam bewertet, und neuere Ersatzstoffe wie GenX und ADONA.</p>
+<div class="split" style="margin-top:24px">
+<div><h3>So läuft es ab</h3><ol class="steps"><li><b>Gespräch</b> Kurzes ärztliches Gespräch zu Wohnort, Beruf und Alltag.</li><li><b>Blutentnahme</b> 2 ml Blut (Serum), in unserer Praxis in Stuttgart-Vaihingen.</li><li><b>Befund</b> In der Regel innerhalb von zwei bis drei Wochen. PFOA und PFOS vergleichen wir mit den HBM-Werten, die Summe der vier EFSA-Stoffe mit dem europäischen Richtwert. Für die übrigen Stoffe gibt es noch keine Bewertungswerte; wir zeigen, welche nachweisbar sind.</li><li><b>Befundgespräch</b> Wir ordnen Ihre Werte ein und besprechen mögliche Quellen.</li></ol></div>
+<div class="box"><h3>Kosten</h3><table class="price-table">
+<tr><td>PFAS-Test mit Gespräch, Blutentnahme und Befundgespräch</td><td>ca.&nbsp;340&nbsp;€<br><span class="small muted">(darin enthalten Labor ca.&nbsp;305&nbsp;€)</span></td></tr>
+<tr><td>Umwelt-Kompass mit PFAS-Test</td><td>ca.&nbsp;530&nbsp;€</td></tr></table>
+<p class="small muted" style="margin-top:12px">Circa-Preise nach GOÄ. Das Labor rechnet entweder direkt mit Ihnen oder über UMI ab.</p>
+<p style="margin-top:16px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart/booking/motives?specialityId=1286&telehealth=false&placeId=practice-461093&visit_motive_category_ids%5B%5D=477035&utm_campaign=website-button&utm_source=umi-stuttgart-website-button&utm_medium=referral&utm_content=laboruntersuchungen&utm_term=umi-stuttgart" rel="noopener" target="_blank">Termin vereinbaren</a></p></div>
+</div>
+<details style="margin-top:24px"><summary><b>Die 38 gemessenen PFAS</b></summary><ul class="small"><li><b>Perfluorcarbonsäuren:</b> PFBA, PFPeA, PFHxA, PFHpA, PFOA, PFNA, PFDA, PFUnA, PFDoA, PFTrDA, PFTeDA</li><li><b>Perfluorsulfonsäuren:</b> PFBS, PFPeS, PFHxS, PFOS, PFNS, PFDS, PFDoS</li><li><b>Fluortelomer-Säuren:</b> 4:2 FTS, 6:2 FTS, 8:2 FTS, 3:3 FTCA, 5:3 FTCA, 7:3 FTCA</li><li><b>Perfluoroctansulfonamide und Abkömmlinge:</b> PFOSA, NMeFOSA, NEtFOSA, NMeFOSAA, NEtFOSAA, NMeFOSE</li><li><b>Ether-PFAS:</b> HFPO-DA (GenX), ADONA, PFMPA, PFMBA, NFDHA, 9Cl-PF3ONS, 11Cl-PF3OUdS, PFEESA</li></ul></details>
+<div class="hint" style="margin-top:24px"><p>Den PFAS-Test können Sie einzeln buchen oder mit dem <b>Umwelt-Kompass</b> verbinden. Dort messen wir je nach Fragestellung auch Schwermetalle, Pestizide und andere Umweltstoffe. Rund 500 Laborwerte sind verfügbar, in der Beratung wählen wir gern auch andere Werte.</p><a href="../" class="btn ghost small">Mehr zur Umweltmedizin</a></div>
+</div></section>
+<section class="bg-white"><div class="wrap"><div class="split">
+<div><h2>Was Sie selbst tun können</h2>
+<ul class="checklist"><li>Fragen Sie Ihren Wasserversorger nach den PFAS-Werten im Trinkwasser</li><li>Zerkratzte beschichtete Pfannen nicht weiter nutzen; Edelstahl, Gusseisen und Keramik sind Alternativen</li><li>Bei Outdoor-Kleidung, Imprägniersprays und Kosmetik auf „PFAS-frei“ oder „PFC-frei“ achten</li><li>Verpacktes Fast Food und Mikrowellen-Popcorn seltener essen</li><li>Bei Fisch und Wild aus belasteten Gebieten die Verzehrempfehlungen der Behörden beachten</li></ul></div>
+<div><h2>Forschung: Lassen sich PFAS-Werte senken?</h2>
+<p>Ob sich PFAS im Blut mit Verfahren wie Plasmaspende oder Apherese verringern lassen, wird seit einigen Jahren untersucht. Erste kleine Studien haben nach der Behandlung niedrigere Blutwerte gemessen. Ob die Belastung im Körper dadurch dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist bisher nicht untersucht.</p>
+<p><a href="../../studien/">Die Studien mit ihren Grenzen</a></p></div>
+</div></div></section>
+<section class="faq bg-paper"><div class="wrap narrow"><h2>Fragen und Antworten</h2><details><summary>Kann man PFAS auch im Urin messen?</summary><div>Die langlebigen PFAS findet man vor allem im Blut, weil sie dort an Eiweiße gebunden sind. Die Blutmessung ist deshalb der übliche Weg und die Grundlage der Bewertungswerte des Umweltbundesamts.</div></details><details><summary>Wie oft sollte man messen?</summary><div>PFAS bleiben lange im Körper, die Werte ändern sich deshalb nur langsam. Eine zweite Messung frühestens nach einem Jahr kann zeigen, ob das Meiden von Quellen etwas bewirkt hat.</div></details><details><summary>Zahlt die Krankenkasse den Test?</summary><div>Ohne konkreten Anlass in der Regel nicht. Bei UMI ist der PFAS-Test eine Privatleistung. In Gebieten mit bekannter Belastung bieten Gesundheitsämter manchmal eigene Untersuchungen an.</div></details><details><summary>Sind meine Werte gefährlich?</summary><div>Das hängt vom Stoff, von der Höhe und von Ihrer Lebenssituation ab. Im Befundgespräch ordnen wir Ihre Werte ein und besprechen, welche Quellen bei Ihnen infrage kommen.</div></details><details><summary>Wer rechnet das Labor ab?</summary><div>Das Labor rechnet entweder direkt mit Ihnen oder über UMI ab. Die ärztlichen Leistungen berechnen wir nach der GOÄ.</div></details></div></section>
+<section class="bg-white" id="quellen"><div class="wrap narrow"><h2>Quellen</h2><ol class="small"><li>Umweltbundesamt: PFAS im Menschen (HBM-Werte, Referenzwerte, GerES V), Stand 13.05.2025. <a href="https://www.umweltbundesamt.de/pfas-im-menschen" target="_blank" rel="noopener">Zur Quelle</a></li><li>Kommission Human-Biomonitoring: HBM-II-Werte für PFOA und PFOS. Bundesgesundheitsblatt 63 (2020). <a href="https://www.umweltbundesamt.de/sites/default/files/medien/4031/dokumente/hbm_ii-werte_-_bundesgesundheitsbl_63-2020.pdf" target="_blank" rel="noopener">Zur Quelle</a></li><li>EFSA: Risk to human health related to the presence of perfluoroalkyl substances in food (2020). <a href="https://efsa.europa.eu/en/efsajournal/pub/6223" target="_blank" rel="noopener">Zur Quelle</a></li><li>HBM4EU: Policy Brief PFAS (2022). <a href="https://www.hbm4eu.eu/wp-content/uploads/2022/05/Policy-Brief-PFAS.pdf" target="_blank" rel="noopener">Zur Quelle</a></li><li>Sozialministerium Baden-Württemberg: Fragen und Antworten zu PFC-Untersuchungen (Region Rastatt/Baden-Baden). <a href="https://sozialministerium.baden-wuerttemberg.de/fileadmin/redaktion/m-sm/intern/downloads/Downloads_Gesundheitsschutz/FAQ_PFC_Untersuchungen.pdf" target="_blank" rel="noopener">Zur Quelle</a></li></ol>
+<p class="small muted">Stand der Recherche: Dezember 2026. Diese Seite ersetzt keine ärztliche Beratung.</p></div></section>
+<section class="tight"><div class="wrap"><div class="hint"><p>Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab&nbsp;50&nbsp;€, einlösbar für alle Leistungen.</p><a href="../../gutscheine/" class="btn ghost small">Zu den Gutscheinen</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medizin</em><i></i><em class="l">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Umweltmedizinisches Institut<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart</p>
+<p class="small">Telefon <a href="tel:+4971140795002">0711 40 79 50 02</a><br>E-Mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medizin</h4><ul>
+<li><a href="../../medizin/">Übersicht</a></li><li><a href="../../medizin/#schwerpunkte">Schwerpunkte</a></li>
+<li><a href="../../inuspherese-zentrum-stuttgart/">INUSpherese®</a></li><li><a href="../../medizin/help-apherese/">H.E.L.P.-Apherese</a></li><li><a href="../">Umweltmedizin</a></li><li><a href="../../darmgesundheit/">Darm und Verdauung</a></li><li><a href="../../energie-check/">Energie-Kompass</a></li>
+<li><a href="../../ganzkoerperhyperthermie/">Ganzkörperhyperthermie</a></li><li><a href="../../labordiagnostik/">Diagnostik</a></li><!--nur-de--><li><a href="../../me-cfs-sprechstunde/">ME/CFS-Sprechstunde</a></li><!--/nur-de--></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">Übersicht</a></li><li><a href="../../longevity/check/">Longevity Kompass</a></li>
+<li><a href="../../longevity/nad-infusion/">NAD+</a></li><li><a href="../../longevity/infusionen/">Infusionsmenü</a></li>
+<li><a href="../../longevity/preise/">Preise</a></li></ul></div>
+<div><h4>Praxis</h4><ul>
+<li><a href="../../terminvereinbarung/">Termin und Kontakt</a></li><li><a href="../../ihr-besuch/">Ihr Besuch bei uns</a></li>
+<li><a href="../../kosten/">Kosten und Erstattung</a></li><li><a href="../../gutscheine/">Gutscheine</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Bewertungen auf Google</a></li><!--nur-de--><li><a href="../../aktuelles/">Aktuelles</a></li><li><a href="../../wissen/">Wissen</a></li><!--/nur-de--></ul>
+<h4 style="margin-top:22px">Über uns</h4><ul>
+<li><a href="../../ueber-uns/">Über UMI Stuttgart</a></li><li><a href="../../ueber-uns/#team">Team</a></li><li><a href="../../praxis/">Unsere Räume</a></li>
+<li><a href="../../karriere-stellenangebote-jobs/">Karriere</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Öffnungszeiten: Montag bis Freitag, 8:30 bis&nbsp;16:30 Uhr</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../impressum/">Impressum</a> · <a href="../../datenschutzerklaerung-umi-stuttgart-gmbh/">Datenschutz</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie-Einstellungen</button></span> · <a href="../../gutscheinbedingungen/">Gutscheinbedingungen</a> · <a href="../../widerruf/" class="widerruf-link">Vertrag widerrufen</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Anrufen</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Termin buchen</a></div>
+<aside class="gs-hinweis" id="gs-hinweis" data-bis="2026-12-24" aria-label="Gutscheine zu Weihnachten" hidden><button type="button" class="gs-zu" aria-label="Hinweis schließen">&times;</button><p class="gs-titel">Gutscheine zu Weihnachten</p><p class="gs-text">Auch last minute: Gutschein direkt nach dem Kauf ausdrucken.</p><a class="btn small" href="../../gutscheine/">Gutschein auswählen</a></aside>
+<script src="../../assets/js/umi.js?v=29dee862" defer></script>
+<script src="../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

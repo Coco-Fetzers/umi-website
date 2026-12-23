@@ -15,9 +15,9 @@ UEBER = [("ueber-uns/", "Über uns")]
 
 STIL = ('<style>.luecke{background:#fff3b0;color:#5a4300;border-radius:4px;padding:1px 6px;font-style:normal}'
         '.tm-profil{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:48px;align-items:start}'
-        '.tm-profil .foto img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--flax)}'
-        '.tm-profil h2{margin-top:0}.tm-profil .box{margin-top:24px}'
-        '@media(max-width:760px){.tm-profil{grid-template-columns:1fr;gap:24px}.tm-profil .foto{max-width:280px}}</style>')
+        '.tm-profil .tm-foto img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--flax)}'
+        '.tm-profil .tm-foto .zitat{margin:16px 0 0;font-size:15px;line-height:1.55;color:var(--slate-deep)}.tm-profil h2{margin-top:0}.tm-profil .box{margin-top:24px}'
+        '@media(max-width:760px){.tm-profil{grid-template-columns:1fr;gap:24px}.tm-profil .tm-foto{max-width:280px}}</style>')
 
 HINWEIS = ('<section class="tight"><div class="wrap"><div class="hint"><p><b>Entwurf in der Vorschau.</b> '
            'Diese Seite ist noch nicht freigegeben und erscheint nicht auf umi-stuttgart.de. '
@@ -32,36 +32,47 @@ def luecke(text):
 # Persönliches, Seiten, auf denen man sie trifft, Schema-Daten (nur bestätigte Angaben!)
 PERSONEN = {
     "kafle": dict(
-        pfad="ueber-uns/namrata-kafle", name="Namrata Kafle", rolle="Ärztliche Leitung, Ärztin für Innere Medizin",
+        pfad="ueber-uns/namrata-kafle", name="Namrata Kafle", rolle="Ärztliche Leitung, Ärztin, Innere Medizin",
         foto="team-namrata-kafle.jpg",
-        titel="Namrata Kafle – Ärztin für Innere Medizin, Ärztliche Leitung | UMI Stuttgart",
+        titel="Namrata Kafle – Ärztin, Ärztliche Leitung | UMI Stuttgart",
         desc="Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart in Vaihingen: Innere Medizin, Check-ups, Umweltmedizin und ärztliche Begleitung der Apherese. Werdegang und Schwerpunkte.",
+        # Rückmeldung Nam 23.12.2026 (über CoCo). Facharztweiterbildung abgeschlossen, Prüfung steht aus:
+        # deshalb nirgends „Fachärztin“ oder „Ärztin für Innere Medizin“ (Facharztbezeichnung).
         intro=("Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, "
-               "entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin "
-               "mit Stationen in Notfallmedizin und Klinik, in Nepal und in Deutschland."),
+               "entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin, "
+               "mit Erfahrung in der Notaufnahme und auf der Intensivstation. Bei UMI ist sie seit Oktober 2024, seit Februar 2026 als Ärztliche Leitung."),
         schwerpunkte=["Innere Medizin und internistische Check-ups (UMI Kompass)",
                       "Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat",
                       "Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese",
+                      "Ganzkörperhyperthermie",
                       "Infusionstherapie und ärztliches Gespräch vor jeder Infusion",
-                      "Longevity-Sprechstunde und Befundgespräche",
-                      "Beschwerden, die nach einer Infektion bleiben"],
-        werdegang=["2011 Bachelor Medizin, Bangladesch " + luecke("Universität ergänzen"),
-                   "2013 Assistenzärztin Notfall und Innere Medizin, Kathmandu, Nepal",
-                   "2017 Assistenzärztin, AMEOS Gruppe Halberstadt",
+                      "Longevity-Sprechstunde und Befundgespräche"],
+        werdegang=["2011 MBBS (Medizinstudium), Shahjalal University, Bangladesch",
+                   "2017 Berufserlaubnis Sachsen-Anhalt",
+                   "2017 bis 2022 Assistenzärztin Innere Medizin, AMEOS Klinikum",
                    "2019 Approbation in Deutschland",
-                   "2022 Assistenzärztin Innere Medizin, RKH Bietigheim-Bissingen",
-                   "2023 Assistenzärztin, Filderklinik Stuttgart",
-                   luecke("Jahr") + " Fachärztin für Innere Medizin " + luecke("bestätigen: Facharztanerkennung ja/nein, Jahr"),
-                   "seit " + luecke("Jahr") + " Ärztliche Leitung bei UMI Stuttgart"],
-        quali=[luecke("Zusatzbezeichnungen, z. B. Naturheilverfahren, Umweltmedizin, Notfallmedizin?"),
-               luecke("Fortbildungen oder Herstellerschulungen Apherese (INUSpherese®, H.E.L.P.)?"),
-               "Mitglied der Landesärztekammer Baden-Württemberg " + luecke("bestätigen")],
-        sprachen=luecke("z. B. Deutsch, Englisch, Nepali – bitte bestätigen"),
-        persoenlich=luecke("Ein Satz in eigenen Worten: Was ist Ihnen in der Arbeit mit Patientinnen und Patienten wichtig?"),
+                   "2022 bis 2023 Assistenzärztin Innere Medizin und Endokrinologie, RKH Bietigheim-Bissingen",
+                   "2023 Ärztin in der Zentralen Notaufnahme, Innere Medizin, Klinikum Heidenheim",
+                   "2023 bis 2024 Assistenzärztin auf der Intensivstation, Filderklinik",
+                   "seit Oktober 2024 bei UMI Stuttgart",
+                   "seit Februar 2026 Ärztliche Leitung"],
+        quali=["Erfahrung in Notfall- und Intensivmedizin",
+               "Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese",
+               "Sub-Health-Coach " + luecke("Anbieter/Bezeichnung der Ausbildung bestätigen"),
+               "Mitglied der Landesärztekammer Baden-Württemberg"],
+        sprachen="Deutsch, Englisch, Nepali",
+        persoenlich=("Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. "
+                     "Ich möchte, dass sie sich ernst genommen, verstanden und gut aufgehoben fühlen. Dabei lege ich großen Wert auf eine "
+                     "vertrauensvolle Kommunikation, eine individuelle Betreuung und darauf, die bestmögliche Behandlung für jeden einzelnen "
+                     "Patienten zu ermöglichen."),
+        zitat_unter_foto=True,
         seiten=[("internistische-sprechstunde/", "Internistische Sprechstunde"), ("umweltmedizin/", "Umweltmedizin"),
                 ("inuspherese-zentrum-stuttgart/", "INUSpherese®-Zentrum"), ("longevity/", "UMI Longevity")],
-        knows=["Innere Medizin", "Umweltmedizin", "Apherese", "INUSpherese", "H.E.L.P.-Apherese", "Infusionstherapie", "Präventivmedizin"],
-        credential=[("Approbation als Ärztin", "2019")],
+        knows=["Innere Medizin", "Notfallmedizin", "Intensivmedizin", "Umweltmedizin", "Apherese", "INUSpherese",
+               "H.E.L.P.-Apherese", "Ganzkörperhyperthermie", "Infusionstherapie", "Präventivmedizin"],
+        credential=[("MBBS (Bachelor of Medicine, Bachelor of Surgery), Shahjalal University", "2011"),
+                    ("Approbation als Ärztin", "2019")],
+        sprachen_ld=["de", "en", "ne"],
         arzt=True),
     "gusic": dict(
         pfad="ueber-uns/michaela-gusic", name="Michaela Gusic",
@@ -157,6 +168,8 @@ def person_ld(p):
     person = {"@type": "Person", "@id": url + "#person", "name": p["name"], "url": url, "jobTitle": p["rolle"],
               "image": f"{C.DOMAIN}/assets/img/{p['foto']}", "worksFor": praxis_ld(), "knowsAbout": p["knows"],
               "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": n, "dateCreated": j} for n, j in p["credential"]]}
+    if p.get("sprachen_ld"):
+        person["knowsLanguage"] = p["sprachen_ld"]
     lds = [{"@context": "https://schema.org", "@type": "ProfilePage", "url": url, "inLanguage": "de",
             "mainEntity": person}]
     if p["arzt"]:
@@ -171,15 +184,16 @@ def profil(key):
 
     def body():
         seiten = " · ".join(a(z, t) for z, t in p["seiten"])
+        zitat = f'<p class="zitat"><i>„{p["persoenlich"]}“</i></p>'
         html = f"""{STIL}{HINWEIS}
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Team · UMI Stuttgart</span>
 <h1>{p['name']}</h1>
 <p class="lead">{p['rolle']}</p></div></div></section>
 <section class="bg-white"><div class="wrap"><div class="tm-profil">
-<div class="foto"><img src="{a_img(p['foto'])}" alt="{p['name']}, {p['rolle']}" width="480" height="720"></div>
+<div class="tm-foto"><img src="{a_img(p['foto'])}" alt="{p['name']}, {p['rolle']}" width="480" height="720">{zitat if p.get('zitat_unter_foto') else ''}</div>
 <div><h2>Über {p['name'].split()[0]}</h2><p>{p['intro']}</p>
-<p><i>„{p['persoenlich']}“</i></p>
+{'' if p.get('zitat_unter_foto') else zitat}
 <div class="box"><h3>Schwerpunkte bei UMI</h3>{liste(p['schwerpunkte'])}</div>
 <div class="box"><h3>Werdegang</h3>{liste(p['werdegang'], '')}</div>
 <div class="box"><h3>Qualifikationen</h3>{liste(p['quali'], '')}</div>
