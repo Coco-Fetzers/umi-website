@@ -364,6 +364,18 @@ NUR_FREMD = ("<!--nur-fremd-->", "<!--/nur-fremd-->")
 def nur_fremd(html):
     return NUR_FREMD[0] + html + NUR_FREMD[1]
 
+
+def nur_de_fassung(html):
+    """Deutsche Fassung eines Blocks ohne Marker (für Einfügen in einen nur-de-Bereich, keine Verschachtelung)."""
+    html = re.sub(r'<!--nur-fremd-->.*?<!--/nur-fremd-->', '', html, flags=re.S)
+    return html.replace(NUR_DE[0], "").replace(NUR_DE[1], "")
+
+
+def nur_fremd_fassung(html):
+    """Fremdsprachige Fassung eines Blocks ohne Marker (für Einfügen in einen nur-fremd-Bereich)."""
+    html = re.sub(r'<!--nur-de-->.*?<!--/nur-de-->', '', html, flags=re.S)
+    return html.replace(NUR_FREMD[0], "").replace(NUR_FREMD[1], "")
+
 # Ausklappmenüs: (Gruppe oder None, [(Ziel, Text)])
 DROPDOWNS = {
     "therapien": [
@@ -560,7 +572,11 @@ def render(page):
                 blk = blk.replace(a_, b_)
         k = body.find('<!--PAKETE-->')
         if body.count('<!--PAKETE-->') > 1:  # Vorschau-Entwurf: Pakete in deutscher und fremdsprachiger Fassung
-            body = body.replace('<!--PAKETE-->', blk + '<!--PAKETE-->')
+            teile = body.split('<!--PAKETE-->')
+            body = teile[0]
+            for t in teile[1:]:
+                im_de = body.count(NUR_DE[0]) > body.count(NUR_DE[1])
+                body += (nur_de_fassung(blk) if im_de else nur_fremd_fassung(blk)) + '<!--PAKETE-->' + t
             k = -2
         elif k < 0:
             k = body.find('<section class="faq')

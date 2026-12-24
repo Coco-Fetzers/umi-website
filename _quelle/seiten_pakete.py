@@ -3,6 +3,7 @@ Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
 from rahmen import Page, a, book, tel, price
 import config as C
 from bausteine import hero, liste, gutschein_hinweis
+import rahmen as _r
 
 GKHT = "Ganzkörperhyperthermie"
 HRV = "Messung des vegetativen Nervensystems (VNS)"
@@ -373,6 +374,32 @@ TREPPEN["@lon_pakete"] = {
 }
 
 
+# ------------------------------------------------------------ Longevity 365 genauer (CoCo 24.12.2026): NUR VORSCHAU bis CoCos OK
+# Live und Fremdsprachen behalten den alten Satz (nur_de/nur_fremd). Zum Livegang: TEXT_365_ALT in GRUPPEN/TREPPEN durch TEXT_365_NEU
+# ersetzen, ABLAUF_365 fest in treppe() einbauen, Übersetzungen ergänzen, _vorschau_365() entfernen.
+TEXT_365_ALT = "Ein Jahr Begleitung, ärztlich mit ausführlicher Diagnostik und diversen Therapien."
+TEXT_365_NEU = ("Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, "
+                "3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.")
+ABLAUF_365 = (
+    '<div class="hint" style="margin-top:20px"><p style="margin:0 0 8px"><b>So verläuft dein Jahr mit Longevity 365</b></p>'
+    '<ol style="margin:0;padding-left:20px">'
+    '<li><b>Zum Start:</b> ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.</li>'
+    '<li><b>Danach:</b> 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.</li>'
+    '<li><b>Nach 6 Monaten:</b> zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.</li>'
+    '<li><b>Rund um die Apheresen:</b> Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, '
+    'damit dein Körper gut auf die Behandlung vorbereitet ist.</li>'
+    '<li><b>Übers Jahr verteilt:</b> 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.</li>'
+    '</ol></div>')
+
+
+def _vorschau_365(html):
+    """Vorschau: neuer Satz (und Jahresablauf) nur deutsch; live unverändert."""
+    if _r.LIVE or TEXT_365_ALT not in html:
+        return html
+    html = html.replace(TEXT_365_ALT, _r.nur_de(TEXT_365_NEU) + _r.nur_fremd(TEXT_365_ALT))
+    return html
+
+
 def treppe(schluessel):
     t = TREPPEN[schluessel]
     st = t["stufen"]
@@ -396,7 +423,9 @@ def treppe(schluessel):
     fuss = f'<p class="small muted" style="margin:8px 0 0">{t["fuss"]}</p>' if t.get("fuss") else ""
     tabelle = (f'<div class="treppe-tabelle n{len(st)}"><table><thead><tr><th>Im Paket enthalten</th>{kopf}</tr></thead><tbody>{zeilen}</tbody></table></div>{fuss}'
                + (f'<details class="labor" style="margin-top:12px"><summary>Alle Laborwerte im Detail</summary>{det}{LABOR_500}</details>' if det else ''))
-    return f'<div class="treppe n{len(st)}">{karten}</div>{tabelle}'
+    if schluessel == "@lon_pakete" and not _r.LIVE:
+        tabelle += _r.nur_de(ABLAUF_365)
+    return _vorschau_365(f'<div class="treppe n{len(st)}">{karten}</div>{tabelle}')
 
 
 def kompass_treppe():
@@ -552,7 +581,7 @@ def preisuebersicht():
         return (f'<section{bg} id="{anker}"><div class="wrap narrow"><span class="eyebrow">{eyebrow}</span><h2>{h2}</h2>'
                 f'<p class="muted">{intro}</p>{tab(rows)}{nach}</div></section>')
 
-    return "\n".join([
+    return _vorschau_365("\n".join([
         abschnitt("laborprofile", "1 · Labor", "UMI Laborprofile",
                   "Rund 500 Laborwerte verfügbar, in der Beratung gern auch andere Werte. Laborkosten nach GOÄ, abgerechnet direkt durch das Labor oder über UMI.",
                   labor, ' class="bg-white"', NEUPATIENT_BOX),
@@ -572,4 +601,4 @@ def preisuebersicht():
                   [(t, n, kurz.get(n, ""), preis_html(n, _key(n)) if n in C.PAKET_PREISE_NEU else price(_key(n), "ca.")) for t, n in pakete], ' class="bg-white"'),
         '<section class="tight"><div class="wrap narrow"><p class="small muted">Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), '
         'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.</p></div></section>',
-    ])
+    ]))
