@@ -5808,3 +5808,41 @@ ZH: 2024 年 10 月起 就职于 UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 ZH: 2026 年 2 月起 担任医疗主任
 
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+ZH: 为期一年的医疗陪伴：每隔 6 个月进行一次全面诊断，共两次；5 次 INUSpheresis®；3 次 H.E.L.P. 血液分离；4 次全身热疗，安排在血液分离治疗之前或之间；以及 4 次 Mito Plus 输液。
+
+DE: So verläuft dein Jahr mit Longevity 365
+ZH: 您的 Longevity 365 一年如何安排
+
+DE: Zum Start:
+ZH: 开始：
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+ZH: 医生问诊、ANS 分析、超声、UMI Cell Profile Plus 实验室检查及结果解读。
+
+DE: Danach:
+ZH: 随后：
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+ZH: 2 次 INUSpheresis®，间隔两到三天，几周后进行第三次。
+
+DE: Nach 6 Monaten:
+ZH: 6 个月后：
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+ZH: 第二次实验室检查及结果解读，并再进行 2 次 INUSpheresis®。
+
+DE: Rund um die Apheresen:
+ZH: 血液分离治疗前后：
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+ZH: 我们将 4 次全身热疗安排在血液分离治疗之前或之间，让您的身体为治疗做好充分准备。
+
+DE: Übers Jahr verteilt:
+ZH: 全年分布：
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+ZH: 4 次 Mito Plus 输液和 3 次 H.E.L.P. 血液分离。具体日期由我们的医生与您共同确定。

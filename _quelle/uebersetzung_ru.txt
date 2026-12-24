@@ -5808,3 +5808,41 @@ RU: С октября 2024 года в UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 RU: С февраля 2026 года медицинский руководитель
 
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+RU: Год врачебного сопровождения: дважды подробная диагностика с интервалом 6 месяцев, 5 сеансов INUSpheresis®, 3 сеанса афереза H.E.L.P., 4 сеанса общей гипертермии непосредственно перед аферезами или между ними и 4 инфузии Mito Plus.
+
+DE: So verläuft dein Jahr mit Longevity 365
+RU: Как проходит ваш год с Longevity 365
+
+DE: Zum Start:
+RU: В начале:
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+RU: консультация врача, анализ ВНС, УЗИ, лабораторные анализы с UMI Cell Profile Plus и обсуждение результатов.
+
+DE: Danach:
+RU: Затем:
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+RU: 2 сеанса INUSpheresis® с интервалом в два-три дня, третий — через несколько недель.
+
+DE: Nach 6 Monaten:
+RU: Через 6 месяцев:
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+RU: второе лабораторное обследование с обсуждением результатов и ещё 2 сеанса INUSpheresis®.
+
+DE: Rund um die Apheresen:
+RU: Вокруг аферезов:
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+RU: 4 сеанса общей гипертермии мы планируем непосредственно перед аферезами или между ними, чтобы ваш организм был хорошо подготовлен к процедуре.
+
+DE: Übers Jahr verteilt:
+RU: В течение года:
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+RU: 4 инфузии Mito Plus и 3 сеанса афереза H.E.L.P. Даты наш врач определяет вместе с вами.

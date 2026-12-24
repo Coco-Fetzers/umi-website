@@ -5838,3 +5838,41 @@ EN: Since October 2024 at UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 EN: Since February 2026 Medical Director
 
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+EN: A year of medical support: comprehensive diagnostics twice, 6 months apart, 5 INUSpheresis® sessions, 3 H.E.L.P. apheresis sessions, 4 whole-body hyperthermia sessions directly before or between the apheresis sessions, and 4 Mito Plus infusions.
+
+DE: So verläuft dein Jahr mit Longevity 365
+EN: How your year with Longevity 365 works
+
+DE: Zum Start:
+EN: To start:
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+EN: medical consultation, ANS analysis, ultrasound, lab tests with UMI Cell Profile Plus and results consultation.
+
+DE: Danach:
+EN: Then:
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+EN: 2 INUSpheresis® sessions two to three days apart, the third a few weeks later.
+
+DE: Nach 6 Monaten:
+EN: After 6 months:
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+EN: second lab test with results consultation and 2 more INUSpheresis® sessions.
+
+DE: Rund um die Apheresen:
+EN: Around the apheresis sessions:
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+EN: We schedule the 4 whole-body hyperthermia sessions directly before or between the apheresis sessions, so that your body is well prepared for the treatment.
+
+DE: Übers Jahr verteilt:
+EN: Spread over the year:
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+EN: 4 Mito Plus infusions and 3 H.E.L.P. apheresis sessions. Our doctor will set the dates together with you.

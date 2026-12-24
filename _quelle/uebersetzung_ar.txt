@@ -5808,3 +5808,41 @@ AR: منذ أكتوبر 2024 في UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 AR: منذ فبراير 2026 المديرة الطبية
 
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+AR: عام من المتابعة الطبية: تشخيص شامل مرتين بفاصل 6 أشهر، و5 جلسات INUSpheresis®، و3 جلسات H.E.L.P. Apheresis، و4 جلسات علاج بالحرارة لكامل الجسم قبل جلسات فصادة البلازما مباشرة أو بينها، و4 تسريبات Mito Plus.
+
+DE: So verläuft dein Jahr mit Longevity 365
+AR: كيف يسير عامكم مع Longevity 365
+
+DE: Zum Start:
+AR: في البداية:
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+AR: استشارة طبية، وتحليل الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، وتحاليل مخبرية مع UMI Cell Profile Plus، ومناقشة النتائج.
+
+DE: Danach:
+AR: بعد ذلك:
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+AR: جلستا INUSpheresis® بفاصل يومين إلى ثلاثة أيام، والثالثة بعد بضعة أسابيع.
+
+DE: Nach 6 Monaten:
+AR: بعد 6 أشهر:
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+AR: تحاليل مخبرية ثانية مع مناقشة النتائج، ثم جلستا INUSpheresis® مرة أخرى.
+
+DE: Rund um die Apheresen:
+AR: حول جلسات فصادة البلازما:
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+AR: نحدد مواعيد جلسات العلاج بالحرارة لكامل الجسم الأربع قبل جلسات فصادة البلازما مباشرة أو بينها، ليكون جسمكم مستعدًا جيدًا للعلاج.
+
+DE: Übers Jahr verteilt:
+AR: موزعة على مدار العام:
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+AR: 4 تسريبات Mito Plus و3 جلسات H.E.L.P. Apheresis. تحدد طبيبتنا المواعيد بالتنسيق معكم.
