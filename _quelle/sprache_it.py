@@ -59,6 +59,8 @@ TITEL = {
         "Esaurimento ed energia: trovare le cause quando è sempre stanco e i valori sono normali. Prima visita o Stress Reset presso UMI Stoccarda."),
     "energie-check": ("Energy Compass: sempre stanco? · UMI Stoccarda",
         "Energy Compass presso UMI Stoccarda: valutare l’esaurimento con neurostress, energia cellulare, micronutrienti, analisi del SNA e piano terapeutico. Prenotazione online."),
+    "ueber-uns/namrata-kafle": ('Namrata Kafle – medico, direzione medica | UMI Stuttgart',
+        'Namrata Kafle dirige l’attività medica di UMI Stuttgart a Vaihingen: medicina interna, check-up, medicina ambientale e supervisione medica dell’aferesi. Percorso professionale e ambiti di attività.'),
     "ueber-uns": ("Team · UMI Stoccarda",
         "Scopri il team di UMI Stoccarda: dottoressa, naturopata e infermiere diplomate con esperienza in dialisi e aferesi."),
     "long-covid-sprechstunde": ("Disturbi dopo infezioni · UMI Medicina Stoccarda",

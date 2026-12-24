@@ -5808,3 +5808,54 @@ AR: منذ أكتوبر 2024 في UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 AR: منذ فبراير 2026 المديرة الطبية
 
+# Profilseite Namrata Kafle (CoCo-Freigabe 24.12.2026). Eigennamen (Kliniken, Universität, MBBS, Sub-Health-Coach) bleiben.
+DE: Zum Profil →
+AR: إلى الملف الشخصي ←
+DE: › Namrata Kafle
+AR: › نامراتا كافلي
+DE: Team · UMI Stuttgart
+AR: الفريق · UMI Stuttgart
+DE: „Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. Ich möchte, dass sie sich ernst genommen, verstanden und gut aufgehoben fühlen. Dabei lege ich großen Wert auf eine vertrauensvolle Kommunikation, eine individuelle Betreuung und darauf, die bestmögliche Behandlung für jeden einzelnen Patienten zu ermöglichen.“
+AR: «من المهم جداً بالنسبة لي أن أتعامل مع مريضاتي ومرضاي بتعاطف واحترام وتقدير. أريدهم أن يشعروا بأنهم مأخوذون على محمل الجد ومفهومون وفي أيدٍ أمينة. وأولي أهمية كبيرة للتواصل القائم على الثقة وللرعاية الفردية ولإتاحة أفضل علاج ممكن لكل مريض.»
+DE: Über Namrata
+AR: عن نامراتا
+DE: Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin, mit Erfahrung in der Notaufnahme und auf der Intensivstation. Bei UMI ist sie seit Oktober 2024, seit Februar 2026 als Ärztliche Leitung.
+AR: تقود نامراتا كافلي العمل الطبي في UMI Stuttgart. تجري الاستشارات الأولى والفحوصات الشاملة ومناقشة النتائج، وتقرر التشخيص والعلاج، وتكون موجودة في العيادة أثناء كل جلسة فصادة. خلفيتها المهنية هي الطب الباطني، مع خبرة في قسم الطوارئ والعناية المركزة. تعمل في UMI منذ أكتوبر 2024، وتتولى الإدارة الطبية منذ فبراير 2026.
+DE: Schwerpunkte bei UMI
+AR: مجالات العمل في UMI
+DE: Innere Medizin und internistische Check-ups (UMI Kompass)
+AR: الطب الباطني والفحوصات الباطنية الشاملة (UMI Kompass)
+DE: Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat
+AR: تقييم طب البيئة: الأعباء في الدم أو البول أو الإيلوات
+DE: Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese
+AR: المسؤولية الطبية عن INUSpherese® وفصادة H.E.L.P.
+DE: Infusionstherapie und ärztliches Gespräch vor jeder Infusion
+AR: العلاج بالتسريب الوريدي وحديث طبي قبل كل تسريب
+DE: Longevity-Sprechstunde und Befundgespräche
+AR: استشارات Longevity ومناقشة النتائج
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Innere Medizin, Klinikum Heidenheim
+AR: 2023 طبيبة في قسم الطوارئ المركزي، الطب الباطني، Klinikum Heidenheim
+DE: Qualifikationen
+AR: المؤهلات
+DE: Erfahrung in Notfall- und Intensivmedizin
+AR: خبرة في طب الطوارئ والعناية المركزة
+DE: Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese
+AR: دورات تدريبية في INUSpherese® والعلاج بالحرارة لكامل الجسم، وتدريب على جهاز فصادة H.E.L.P.
+DE: Sub-Health-Coach
+AR: =
+DE: Botox- und Hyaluron-Unterspritzung: 2025
+AR: حقن البوتوكس وحمض الهيالورونيك: 2025
+DE: Mitglied der Landesärztekammer Baden-Württemberg
+AR: عضوة في الغرفة الطبية لولاية بادن-فورتمبيرغ
+DE: Sprachen
+AR: اللغات
+DE: Deutsch, Englisch, Nepali
+AR: الألمانية، الإنجليزية، النيبالية
+DE: Hier treffen Sie Namrata:
+AR: أين تلتقون بنامراتا:
+DE: Internistische Sprechstunde
+AR: العيادة الباطنية
+DE: INUSpherese®-Zentrum
+AR: مركز INUSpherese®
+DE: ← Zum ganzen Team
+AR: → إلى الفريق كاملاً

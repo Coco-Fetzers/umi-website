@@ -5808,3 +5808,54 @@ IT: Da ottobre 2024 presso UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 IT: Da febbraio 2026 Direzione medica
 
+# Profilseite Namrata Kafle (CoCo-Freigabe 24.12.2026). Eigennamen (Kliniken, Universität, MBBS, Sub-Health-Coach) bleiben.
+DE: Zum Profil →
+IT: Vai al profilo →
+DE: › Namrata Kafle
+IT: =
+DE: Team · UMI Stuttgart
+IT: Team · UMI Stuttgart
+DE: „Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. Ich möchte, dass sie sich ernst genommen, verstanden und gut aufgehoben fühlen. Dabei lege ich großen Wert auf eine vertrauensvolle Kommunikation, eine individuelle Betreuung und darauf, die bestmögliche Behandlung für jeden einzelnen Patienten zu ermöglichen.“
+IT: «Per me è particolarmente importante accogliere le mie pazienti e i miei pazienti con empatia, rispetto e stima. Desidero che si sentano presi sul serio, compresi e in buone mani. Do grande valore a una comunicazione basata sulla fiducia, a un’assistenza individuale e a rendere possibile il miglior trattamento per ogni singolo paziente.»
+DE: Über Namrata
+IT: Chi è Namrata
+DE: Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin, mit Erfahrung in der Notaufnahme und auf der Intensivstation. Bei UMI ist sie seit Oktober 2024, seit Februar 2026 als Ärztliche Leitung.
+IT: Namrata Kafle dirige l’attività medica di UMI Stuttgart. Conduce i primi colloqui, i check-up e i colloqui sui risultati, decide su diagnostica e trattamento ed è presente durante ogni aferesi. La sua formazione è la medicina interna, con esperienza in pronto soccorso e in terapia intensiva. È in UMI da ottobre 2024 e dal febbraio 2026 ne ha la direzione medica.
+DE: Schwerpunkte bei UMI
+IT: Ambiti di attività in UMI
+DE: Innere Medizin und internistische Check-ups (UMI Kompass)
+IT: Medicina interna e check-up internistici (UMI Kompass)
+DE: Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat
+IT: Valutazione di medicina ambientale: carichi nel sangue, nelle urine o nell’eluato
+DE: Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese
+IT: Responsabilità medica per INUSpherese® e aferesi H.E.L.P.
+DE: Infusionstherapie und ärztliches Gespräch vor jeder Infusion
+IT: Terapia infusionale e colloquio medico prima di ogni infusione
+DE: Longevity-Sprechstunde und Befundgespräche
+IT: Consulenza longevity e colloqui sui risultati
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Innere Medizin, Klinikum Heidenheim
+IT: 2023 Medico nel pronto soccorso centrale, medicina interna, Klinikum Heidenheim
+DE: Qualifikationen
+IT: Qualifiche
+DE: Erfahrung in Notfall- und Intensivmedizin
+IT: Esperienza in medicina d’urgenza e terapia intensiva
+DE: Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese
+IT: Formazione INUSpherese® e ipertermia total body, addestramento all’apparecchio per l’aferesi H.E.L.P.
+DE: Sub-Health-Coach
+IT: =
+DE: Botox- und Hyaluron-Unterspritzung: 2025
+IT: Iniezioni di botox e acido ialuronico: 2025
+DE: Mitglied der Landesärztekammer Baden-Württemberg
+IT: Iscritta all’Ordine dei medici del Baden-Württemberg (Landesärztekammer)
+DE: Sprachen
+IT: Lingue
+DE: Deutsch, Englisch, Nepali
+IT: tedesco, inglese, nepalese
+DE: Hier treffen Sie Namrata:
+IT: Dove incontrare Namrata:
+DE: Internistische Sprechstunde
+IT: Visita internistica
+DE: INUSpherese®-Zentrum
+IT: Centro INUSpherese®
+DE: ← Zum ganzen Team
+IT: ← Torna a tutto il team

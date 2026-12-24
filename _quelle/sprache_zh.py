@@ -59,6 +59,8 @@ TITEL = {
         "疲惫与精力：总是疲倦而指标正常时寻找原因。在 UMI Stuttgart 进行首诊或 Stress Reset。"),
     "energie-check": ("Energy Compass：总是疲倦？ · UMI Stuttgart",
         "UMI Stuttgart 的 Energy Compass：通过神经压力、细胞能量、微量营养素、自主神经系统分析和治疗方案检查疲惫原因。可在线预约。"),
+    "ueber-uns/namrata-kafle": ('Namrata Kafle – 医生，医疗主管 | UMI Stuttgart',
+        'Namrata Kafle 负责 UMI Stuttgart（瓦伊因根）的医疗工作：内科、健康检查、环境医学以及血液净化的医疗监护。职业经历与工作重点。'),
     "ueber-uns": ("团队 · UMI Stuttgart",
         "认识 UMI Stuttgart 团队：医生、Heilpraktikerin 以及拥有透析和血液分离经验的注册护士。"),
     "long-covid-sprechstunde": ("感染后的不适 · UMI 医学 斯图加特",

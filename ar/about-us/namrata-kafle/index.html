@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نامراتا كافلي – طبيبة، الإدارة الطبية | UMI Stuttgart</title>
+<meta name="description" content="تقود نامراتا كافلي العمل الطبي في UMI Stuttgart في فايهينغن: الطب الباطني والفحوصات الشاملة وطب البيئة والإشراف الطبي على فصادة الدم. المسيرة المهنية ومجالات العمل.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/ar/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ueber-uns/namrata-kafle/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ueber-uns/namrata-kafle/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="نامراتا كافلي – طبيبة، الإدارة الطبية | UMI Stuttgart">
+<meta property="og:description" content="تقود نامراتا كافلي العمل الطبي في UMI Stuttgart في فايهينغن: الطب الباطني والفحوصات الشاملة وطب البيئة والإشراف الطبي على فصادة الدم. المسيرة المهنية ومجالات العمل.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=57e1eac5">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=baac6db9">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="ar/about-us/namrata-kafle">
+<a class="skip" href="#inhalt">الانتقال إلى المحتوى</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">ملفات تعريف الارتباط والإحصاءات</h2>
+<p class="einw-text" id="einw-text">نودّ أن نفهم كيف يُستخدم موقعنا وأيّ الإعلانات تقود المرضى إلينا. لهذا الغرض، وبموافقتكم فقط، نستخدم Google Analytics وGoogle Ads. يمكنكم تغيير اختياركم في أي وقت أسفل الصفحة تحت «إعدادات ملفات تعريف الارتباط». المزيد في <a href="../../privacy/#cookies">سياسة الخصوصية</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">قبول الكل</button>
+<button type="button" class="btn small" data-einw="notwendig">الضرورية فقط</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">الإعدادات</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>ضرورية:</b> تحفظ اختياركم فقط على هذا الجهاز. مفعّلة دائمًا.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>الإحصاءات</b> (Google Analytics)<small>تُظهر لنا الصفحات التي تُزار والمواضع التي يصعب فيها التنقل.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>التسويق</b> (Google Ads، قياس الإعلانات، دون إعلانات مخصّصة)<small>تُظهر لنا ما إذا كانت الزيارات عبر إعلاناتنا على Google تؤدي إلى اتصالات أو حجوزات مواعيد أو شراء قسائم.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">حفظ الاختيار</button>
+</div>
+</div>
+<div class="preview-bar">معاينة الموقع الجديد · غير منشور</div><div class="schliesszeit" id="schliesszeit" data-bis="2027-01-04" role="note"><div class="wrap">العيادة مغلقة من 24 ديسمبر حتى 3 يناير ضمناً. نعود لخدمتكم اعتباراً من 4 يناير. في الحالات العاجلة: خدمة الطبيب المناوب <a href="tel:116117" dir="ltr">116&nbsp;117</a>.</div></div>
+<nav class="sprachleiste" aria-label="اللغة"><div class="wrap"><a href="../../../ueber-uns/namrata-kafle/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><a href="../../../en/about-us/namrata-kafle/" hreflang="en" lang="en" title="English"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></a><a href="../../../fr/about-us/namrata-kafle/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/about-us/namrata-kafle/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/about-us/namrata-kafle/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/about-us/namrata-kafle/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><b aria-current="true" lang="ar"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></b><a href="../../../zh/about-us/namrata-kafle/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart، الصفحة الرئيسية"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">القائمة</button>
+<nav class="nav" id="hauptmenue" aria-label="القائمة الرئيسية"><a href="../../medicine/">UMI Medicine</a><a href="../../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">التشخيص</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">الفحوصات الشاملة</span><a href="../../internal-medicine/#pakete">UMI Compass</a><a href="../../energy-check/">Energy Compass</a><a href="../../longevity/check/">Longevity Compass</a><a href="../../longevity/supplement-analysis/">Nutrient Compass</a></div><div class="dd-group"><span class="dd-h">التحاليل المخبرية</span><a href="../../laboratory-diagnostics/">جميع الفحوصات المخبرية</a><a href="../../laboratory-diagnostics/#laborprofile">ملفات UMI المخبرية</a><a href="../../laboratory-diagnostics/#basisdiagnostik">التشخيص الأساسي</a><a href="../../laboratory-diagnostics/#erweitertediagnostik">التشخيص الموسّع</a><a href="../../laboratory-diagnostics/#umwelt">التشخيص البيئي</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">العلاجات</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">فصادة البلازما</span><a href="../../inuspherese/">INUSpheresis®‎</a><a href="../../help-apheresis/">H.E.L.P.‎ Apheresis</a></div><div class="dd-group"><span class="dd-h">الحرارة والأكسجين والضوء</span><a href="../../whole-body-hyperthermia/">العلاج بالحرارة لكامل الجسم</a><a href="../../medicine/regeneration-programmes/#oxyvenierung">الأكسجة الوريدية</a><a href="../../medicine/regeneration-programmes/#farblaser">الليزر الملوّن</a></div><div class="dd-group"><span class="dd-h">تسريبات وريدية</span><a href="../../longevity/infusions/">Infusion Menu</a><a href="../../longevity/nad-infusion/">تسريب NAD+‎</a></div><div class="dd-group"><span class="dd-h">الطب الطبيعي</span><a href="../../medicine/#therapien">الوخز بالإبر والعلاج العصبي</a><span class="dd-gap"></span><span class="dd-h">استشارة</span><a href="../../longevity/herbal-medicine/">Herbal Medicine</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">باقات العلاج</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../../gut-health/#pakete">Gut Balance</a><a href="../../sub-health-syndrome/#pakete">Stress Reset</a><a href="../../medicine/regeneration-programmes/#pakete">UMI Restart</a><a href="../../longevity/#pakete">Longevity</a></div></div></div><a href="../../vouchers/" class="hl">قسائم الهدايا</a><a href="../" class="mob-only">من نحن</a><a href="../../contact/" class="mob-only">المواعيد والتواصل</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+</div></header>
+<main id="inhalt">
+<style>.luecke{background:#fff3b0;color:#5a4300;border-radius:4px;padding:1px 6px;font-style:normal}.tm-profil{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:48px;align-items:start}.tm-profil .tm-foto img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--flax)}.tm-profil .tm-foto .zitat{margin:16px 0 0;font-size:15px;line-height:1.55;color:var(--slate-deep)}.tm-profil h2{margin-top:0}.tm-profil .box{margin-top:24px}@media(max-width:760px){.tm-profil{grid-template-columns:1fr;gap:24px}.tm-profil .tm-foto{max-width:280px}}</style>
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../../">الرئيسية</a> › <a href="../">من نحن</a> › نامراتا كافلي</nav><span class="eyebrow">الفريق · UMI Stuttgart</span>
+<h1>Namrata Kafle</h1>
+<p class="lead">المديرة الطبية، طبيبة، الطب الباطني</p></div></div></section><div class="sprach-hinweis"><div class="wrap">هذه ترجمة عربية لموقعنا الألماني. تتم المراسلة مع طاقم العيادة باللغة الألمانية أو الإنجليزية. الحجز عبر الإنترنت من خلال Doctolib والاستمارات والفواتير باللغة الألمانية. راسلونا على <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="tm-profil">
+<div class="tm-foto"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle، المديرة الطبية، طبيبة، الطب الباطني" width="480" height="720"><p class="zitat"><i>«من المهم جداً بالنسبة لي أن أتعامل مع مريضاتي ومرضاي بتعاطف واحترام وتقدير. أريدهم أن يشعروا بأنهم مأخوذون على محمل الجد ومفهومون وفي أيدٍ أمينة. وأولي أهمية كبيرة للتواصل القائم على الثقة وللرعاية الفردية ولإتاحة أفضل علاج ممكن لكل مريض.»</i></p></div>
+<div><h2>عن نامراتا</h2><p>تقود نامراتا كافلي العمل الطبي في UMI Stuttgart. تجري الاستشارات الأولى والفحوصات الشاملة ومناقشة النتائج، وتقرر التشخيص والعلاج، وتكون موجودة في العيادة أثناء كل جلسة فصادة. خلفيتها المهنية هي الطب الباطني، مع خبرة في قسم الطوارئ والعناية المركزة. تعمل في UMI منذ أكتوبر 2024، وتتولى الإدارة الطبية منذ فبراير 2026.</p>
+
+<div class="box"><h3>مجالات العمل في UMI</h3><ul class="checklist"><li>الطب الباطني والفحوصات الباطنية الشاملة (UMI Kompass)</li><li>تقييم طب البيئة: الأعباء في الدم أو البول أو الإيلوات</li><li>المسؤولية الطبية عن INUSpherese®‎ وفصادة H.E.L.P.‎</li><li>العلاج بالحرارة لكامل الجسم</li><li>العلاج بالتسريب الوريدي وحديث طبي قبل كل تسريب</li><li>استشارات Longevity ومناقشة النتائج</li></ul></div>
+<div class="box"><h3>المسيرة المهنية</h3><ul class=""><li>منذ فبراير 2026 المديرة الطبية</li><li>منذ أكتوبر 2024 في UMI Stuttgart</li><li>2023 إلى 2024 طبيبة مساعدة في وحدة العناية المركزة، Filderklinik</li><li>2023 طبيبة في قسم الطوارئ المركزي، الطب الباطني، Klinikum Heidenheim</li><li>2022 إلى 2023 طبيبة مساعدة في الطب الباطني والغدد الصماء، RKH Bietigheim-Bissingen</li><li>2019 ترخيص مزاولة الطب في ألمانيا</li><li>2017 إلى 2022 طبيبة مساعدة في الطب الباطني، AMEOS Klinikum</li><li>2017 إذن مؤقت بمزاولة الطب، ولاية ساكسونيا-أنهالت</li><li>2011 بكالوريوس الطب والجراحة (MBBS)، Shahjalal University، بنغلاديش</li></ul></div>
+<div class="box"><h3>المؤهلات</h3><ul class=""><li>خبرة في طب الطوارئ والعناية المركزة</li><li>دورات تدريبية في INUSpherese®‎ والعلاج بالحرارة لكامل الجسم، وتدريب على جهاز فصادة H.E.L.P.‎</li><li>Sub-Health-Coach</li><li>حقن البوتوكس وحمض الهيالورونيك: 2025</li><li>عضوة في الغرفة الطبية لولاية بادن-فورتمبيرغ</li></ul></div>
+<div class="box"><h3>اللغات</h3><p style="margin:0">الألمانية، الإنجليزية، النيبالية</p></div>
+<p style="margin-top:24px">أين تلتقون بنامراتا: <a href="../../internal-medicine/">العيادة الباطنية</a> · <a href="../../environmental-medicine/">الطب البيئي</a> · <a href="../../inuspherese/">مركز INUSpherese®‎</a> · <a href="../../longevity/">UMI Longevity</a></p>
+<div class="btns" style="margin-top:20px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a><a class="btn ghost" href="tel:+4971140795002">اتصال: ‎+49 711 40795002</a></div>
+<p style="margin-top:24px"><a href="../#team">→ إلى الفريق كاملاً</a></p>
+</div></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">الطب</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – معهد الطب البيئي<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart, ألمانيا</p>
+<p class="small">الهاتف <a href="tel:+4971140795002">+49 711 40795002</a><br>البريد الإلكتروني <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../../medicine/">نظرة عامة</a></li><li><a href="../../medicine/#schwerpunkte">التخصصات</a></li>
+<li><a href="../../inuspherese/">INUSpheresis®‎</a></li><li><a href="../../help-apheresis/">H.E.L.P.‎ Apheresis</a></li><li><a href="../../environmental-medicine/">الطب البيئي</a></li><li><a href="../../gut-health/">الأمعاء والهضم</a></li><li><a href="../../energy-check/">Energy Compass</a></li>
+<li><a href="../../whole-body-hyperthermia/">العلاج بالحرارة لكامل الجسم</a></li><li><a href="../../laboratory-diagnostics/">التشخيص</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">نظرة عامة</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li>
+<li><a href="../../longevity/nad-infusion/">NAD+‎</a></li><li><a href="../../longevity/infusions/">Infusion Menu</a></li>
+<li><a href="../../longevity/prices/">الأسعار</a></li></ul></div>
+<div><h4>العيادة</h4><ul>
+<li><a href="../../contact/">المواعيد والتواصل</a></li><li><a href="../../your-visit/">زيارتكم</a></li>
+<li><a href="../../costs/">التكاليف والتعويض</a></li><li><a href="../../vouchers/">قسائم الهدايا</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">التقييمات على Google</a></li><li><a href="../../../" lang="de">Deutsche Website</a></li></ul>
+<h4 style="margin-top:22px">من نحن</h4><ul>
+<li><a href="../">عن UMI Stuttgart</a></li><li><a href="../#team">الفريق</a></li><li><a href="../../practice/">مرافقنا</a></li>
+<li><a href="../../careers/">الوظائف</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">ساعات العمل: من الاثنين إلى الجمعة، 8:30 – 16:30</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">البيانات القانونية (Impressum)</a> · <a href="../../privacy/">سياسة الخصوصية</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">إعدادات ملفات تعريف الارتباط</button></span> · <a href="../../voucher-terms/">شروط القسائم</a> · <a href="../../withdrawal/" class="widerruf-link">العدول عن العقد</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">اتصال</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">حجز موعد</a></div>
+<script src="../../../assets/js/umi.js?v=29dee862" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

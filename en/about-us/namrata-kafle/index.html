@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+(function (w, d) {
+  var K = {"id": "GTM-PZ7WZT5S", "v": 1, "modus": "basic", "werte": {"/9B67sK5OF3Uc4WwfXm6kg02": 150, "/6oUdR86SJ9ewdt2fXm6kg03": 300, "/4gM4gy90R2Q89cMaD26kg04": 450}};
+  var SCHLUESSEL = 'umi_consent', JAHR = 365 * 864e5, geladen = false, aktuell = null;
+  w.dataLayer = w.dataLayer || [];
+  function gtag() { w.dataLayer.push(arguments); }
+  w.gtag = gtag;
+  gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+  function lesen() {
+    try {
+      var s = JSON.parse(w.localStorage.getItem(SCHLUESSEL)), jetzt = new Date().getTime();
+      if (s && s.v === K.v && typeof s.t === 'number' && s.t > jetzt - JAHR && s.t < jetzt + 864e5 &&
+          typeof s.statistik === 'boolean' && typeof s.marketing === 'boolean') {
+        return {statistik: s.statistik, marketing: s.marketing};
+      }
+    } catch (e) {}
+    return null;
+  }
+  function laden() {
+    if (geladen) return;
+    geladen = true;
+    w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+    var s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(K.id);
+    (d.head || d.documentElement).appendChild(s);
+  }
+  function anwenden(wahl) {
+    aktuell = {statistik: !!wahl.statistik, marketing: !!wahl.marketing};
+    gtag('consent', 'update', {
+      analytics_storage: aktuell.statistik ? 'granted' : 'denied',
+      ad_storage: aktuell.marketing ? 'granted' : 'denied',
+      ad_user_data: aktuell.marketing ? 'granted' : 'denied',
+      ad_personalization: 'denied'
+    });
+    if (K.modus === 'advanced' || aktuell.statistik || aktuell.marketing) laden();
+    return aktuell;
+  }
+  function speichern(wahl) {
+    var neu = anwenden(wahl);
+    try {
+      w.localStorage.setItem(SCHLUESSEL, JSON.stringify({v: K.v, t: new Date().getTime(), statistik: neu.statistik, marketing: neu.marketing}));
+    } catch (e) {
+      try { w.localStorage.removeItem(SCHLUESSEL); } catch (x) {}
+    }
+    return neu;
+  }
+  w.umiConsent = {
+    lesen: lesen, anwenden: anwenden, speichern: speichern, werte: K.werte,
+    aktuell: function () { return aktuell; },
+    erlaubt: function () { return !!(aktuell && (aktuell.statistik || aktuell.marketing)); }
+  };
+  var gespeichert = lesen();
+  if (gespeichert) anwenden(gespeichert);
+  else if (K.modus === 'advanced') laden();
+})(window, document);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Namrata Kafle – Physician, Medical Director | UMI Stuttgart</title>
+<meta name="description" content="Namrata Kafle heads the medical work at UMI Stuttgart in Vaihingen: internal medicine, check-ups, environmental medicine and medical supervision of apheresis. Career and areas of focus.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://umi-stuttgart.de/en/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="de" href="https://umi-stuttgart.de/ueber-uns/namrata-kafle/">
+<link rel="alternate" hreflang="en" href="https://umi-stuttgart.de/en/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="fr" href="https://umi-stuttgart.de/fr/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="it" href="https://umi-stuttgart.de/it/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="tr" href="https://umi-stuttgart.de/tr/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="ru" href="https://umi-stuttgart.de/ru/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="ar" href="https://umi-stuttgart.de/ar/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="zh" href="https://umi-stuttgart.de/zh/about-us/namrata-kafle/">
+<link rel="alternate" hreflang="x-default" href="https://umi-stuttgart.de/ueber-uns/namrata-kafle/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="UMI Stuttgart">
+<meta property="og:title" content="Namrata Kafle – Physician, Medical Director | UMI Stuttgart">
+<meta property="og:description" content="Namrata Kafle heads the medical work at UMI Stuttgart in Vaihingen: internal medicine, check-ups, environmental medicine and medical supervision of apheresis. Career and areas of focus.">
+<link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../../assets/fonts/noto-sans-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/umi.css?v=57e1eac5">
+<link rel="stylesheet" href="../../../assets/css/einwilligung.css?v=baac6db9">
+<meta name="theme-color" content="#F7F3ED">
+
+</head>
+<body class="dach" data-seite="en/about-us/namrata-kafle">
+<a class="skip" href="#inhalt">Skip to content</a>
+<div class="einw" id="einwilligung" role="dialog" aria-labelledby="einw-titel" aria-describedby="einw-text" tabindex="-1" hidden>
+<h2 class="einw-titel" id="einw-titel">Cookies and statistics</h2>
+<p class="einw-text" id="einw-text">We would like to understand how our website is used and which ads bring patients to us. For this, and only with your consent, we use Google Analytics and Google Ads. You can change your choice at any time under “Cookie settings” at the bottom of the page. More in our <a href="../../privacy/#cookies">privacy policy</a>.</p>
+<div class="einw-knoepfe">
+<button type="button" class="btn small" data-einw="alle">Accept all</button>
+<button type="button" class="btn small" data-einw="notwendig">Necessary only</button>
+<button type="button" class="btn ghost small einw-mehr" data-einw="einstellungen" aria-expanded="false" aria-controls="einw-wahl">Settings</button>
+</div>
+<div class="einw-wahl" id="einw-wahl" hidden>
+<p class="einw-zeile"><b>Necessary:</b> only stores your choice on this device. Always active.</p>
+<label class="einw-opt"><input type="checkbox" id="einw-statistik"><span><b>Statistics</b> (Google Analytics)<small>Shows us which pages are visited and where people find it hard to find their way.</small></span></label>
+<label class="einw-opt"><input type="checkbox" id="einw-marketing"><span><b>Marketing</b> (Google Ads, ad measurement, no personalised advertising)<small>Shows us whether visits via our Google ads lead to calls, appointment bookings or voucher purchases.</small></span></label>
+<button type="button" class="btn ghost small" data-einw="auswahl">Save selection</button>
+</div>
+</div>
+<div class="preview-bar">Preview of the new website · not public</div><div class="schliesszeit" id="schliesszeit" data-bis="2027-01-04" role="note"><div class="wrap">Our clinic is closed from 24 December to 3 January inclusive. We are back for you from 4 January. Urgent cases: medical on-call service <a href="tel:116117" dir="ltr">116&nbsp;117</a>.</div></div>
+<nav class="sprachleiste" aria-label="Language"><div class="wrap"><a href="../../../ueber-uns/namrata-kafle/" hreflang="de" lang="de" title="Deutsch"><span class="sl-lang">Deutsch</span><span class="sl-kurz" aria-hidden="true">DE</span></a><b aria-current="true" lang="en"><span class="sl-lang">English</span><span class="sl-kurz" aria-hidden="true">EN</span></b><a href="../../../fr/about-us/namrata-kafle/" hreflang="fr" lang="fr" title="Français"><span class="sl-lang">Français</span><span class="sl-kurz" aria-hidden="true">FR</span></a><a href="../../../it/about-us/namrata-kafle/" hreflang="it" lang="it" title="Italiano"><span class="sl-lang">Italiano</span><span class="sl-kurz" aria-hidden="true">IT</span></a><a href="../../../tr/about-us/namrata-kafle/" hreflang="tr" lang="tr" title="Türkçe"><span class="sl-lang">Türkçe</span><span class="sl-kurz" aria-hidden="true">TR</span></a><a href="../../../ru/about-us/namrata-kafle/" hreflang="ru" lang="ru" title="Русский"><span class="sl-lang">Русский</span><span class="sl-kurz" aria-hidden="true">RU</span></a><a href="../../../ar/about-us/namrata-kafle/" hreflang="ar" lang="ar" title="العربية"><span class="sl-lang">العربية</span><span class="sl-kurz" aria-hidden="true">AR</span></a><a href="../../../zh/about-us/namrata-kafle/" hreflang="zh" lang="zh" title="中文"><span class="sl-lang">中文</span><span class="sl-kurz" aria-hidden="true">ZH</span></a></div></nav>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../../" aria-label="UMI Stuttgart, home page"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#A8B5A5" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#9B8C82" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#5F6770"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#5F6770"/></svg><div><b>UMI</b><span>Stuttgart</span><span class="brand-sub"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="hauptmenue">Menu</button>
+<nav class="nav" id="hauptmenue" aria-label="Main menu"><a href="../../medicine/">UMI Medicine</a><a href="../../longevity/">UMI Longevity</a><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-diagnostik">Diagnostics</button><div class="dd-menu" id="dd-diagnostik"><div class="dd-group"><span class="dd-h">Check-ups</span><a href="../../internal-medicine/#pakete">UMI Compass</a><a href="../../energy-check/">Energy Compass</a><a href="../../longevity/check/">Longevity Compass</a><a href="../../longevity/supplement-analysis/">Nutrient Compass</a></div><div class="dd-group"><span class="dd-h">Lab tests</span><a href="../../laboratory-diagnostics/">All laboratory tests</a><a href="../../laboratory-diagnostics/#laborprofile">UMI Lab Profiles</a><a href="../../laboratory-diagnostics/#basisdiagnostik">Basic diagnostics</a><a href="../../laboratory-diagnostics/#erweitertediagnostik">Extended diagnostics</a><a href="../../laboratory-diagnostics/#umwelt">Environmental diagnostics</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-therapien">Treatments</button><div class="dd-menu" id="dd-therapien"><div class="dd-group"><span class="dd-h">Apheresis</span><a href="../../inuspherese/">INUSpheresis®</a><a href="../../help-apheresis/">H.E.L.P. apheresis</a></div><div class="dd-group"><span class="dd-h">Heat, oxygen, light</span><a href="../../whole-body-hyperthermia/">Whole-body hyperthermia</a><a href="../../medicine/regeneration-programmes/#oxyvenierung">Oxyvenation</a><a href="../../medicine/regeneration-programmes/#farblaser">Colour laser</a></div><div class="dd-group"><span class="dd-h">Infusions</span><a href="../../longevity/infusions/">Infusion Menu</a><a href="../../longevity/nad-infusion/">NAD+ infusion</a></div><div class="dd-group"><span class="dd-h">Naturopathy</span><a href="../../medicine/#therapien">Acupuncture and neural therapy</a><span class="dd-gap"></span><span class="dd-h">Advice</span><a href="../../longevity/herbal-medicine/">Herbal Medicine</a></div></div></div><div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pakete">Packages</button><div class="dd-menu" id="dd-pakete"><div class="dd-group"><a href="../../gut-health/#pakete">Gut Balance</a><a href="../../sub-health-syndrome/#pakete">Stress Reset</a><a href="../../medicine/regeneration-programmes/#pakete">UMI Restart</a><a href="../../longevity/#pakete">Longevity</a></div></div></div><a href="../../vouchers/" class="hl">Vouchers</a><a href="../" class="mob-only">About us</a><a href="../../contact/" class="mob-only">Appointments and contact</a></nav>
+<div class="head-actions"><a class="tel" href="tel:+4971140795002">+49 711 40795002</a><a class="btn small" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+</div></header>
+<main id="inhalt">
+<style>.luecke{background:#fff3b0;color:#5a4300;border-radius:4px;padding:1px 6px;font-style:normal}.tm-profil{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:48px;align-items:start}.tm-profil .tm-foto img{width:100%;height:auto;border-radius:var(--radius);border:1px solid var(--flax)}.tm-profil .tm-foto .zitat{margin:16px 0 0;font-size:15px;line-height:1.55;color:var(--slate-deep)}.tm-profil h2{margin-top:0}.tm-profil .box{margin-top:24px}@media(max-width:760px){.tm-profil{grid-template-columns:1fr;gap:24px}.tm-profil .tm-foto{max-width:280px}}</style>
+<section class="hero"><div class="wrap"><div>
+<nav class="crumbs" aria-label="Breadcrumbs"><a href="../../">Home</a> › <a href="../">About us</a> › Namrata Kafle</nav><span class="eyebrow">Team · UMI Stuttgart</span>
+<h1>Namrata Kafle</h1>
+<p class="lead">Medical Director, physician, internal medicine</p></div></div></section><div class="sprach-hinweis"><div class="wrap">This is an English translation of our German website. Our clinic team is happy to correspond with you in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a>.</div></div>
+
+<section class="bg-white"><div class="wrap"><div class="tm-profil">
+<div class="tm-foto"><img src="../../../assets/img/team-namrata-kafle.jpg" alt="Namrata Kafle, Medical Director, physician, internal medicine" width="480" height="720"><p class="zitat"><i>“It is particularly important to me to treat my patients with empathy, respect and appreciation. I want them to feel taken seriously, understood and in good hands. I place great value on trusting communication, individual care and making the best possible treatment available to every single patient.”</i></p></div>
+<div><h2>About Namrata</h2><p>Namrata Kafle heads the medical work at UMI Stuttgart. She conducts the initial consultations, check-ups and results consultations, decides on diagnostics and treatment, and is on site during every apheresis. Her background is in internal medicine, with experience in the emergency department and the intensive care unit. She has been at UMI since October 2024 and Medical Director since February 2026.</p>
+
+<div class="box"><h3>Areas of focus at UMI</h3><ul class="checklist"><li>Internal medicine and internal medicine check-ups (UMI Compass)</li><li>Environmental medicine assessment: exposures in blood, urine or eluate</li><li>Medical responsibility for INUSpheresis® and H.E.L.P. apheresis</li><li>whole-body hyperthermia</li><li>Infusion therapy and a medical consultation before every infusion</li><li>Longevity consultations and results consultations</li></ul></div>
+<div class="box"><h3>Career</h3><ul class=""><li>Since February 2026 Medical Director</li><li>Since October 2024 at UMI Stuttgart</li><li>2023 to 2024 Junior doctor in the intensive care unit, Filderklinik</li><li>2023 Physician in the central emergency department, internal medicine, Klinikum Heidenheim</li><li>2022 to 2023 Junior doctor, internal medicine and endocrinology, RKH Bietigheim-Bissingen</li><li>2019 Licence to practise medicine in Germany</li><li>2017 to 2022 Junior doctor, internal medicine, AMEOS Klinikum</li><li>2017 Temporary licence to practise medicine, Saxony-Anhalt</li><li>2011 MBBS (medical degree), Shahjalal University, Bangladesh</li></ul></div>
+<div class="box"><h3>Qualifications</h3><ul class=""><li>Experience in emergency and intensive care medicine</li><li>Training in INUSpheresis® and whole-body hyperthermia, device instruction for H.E.L.P. apheresis</li><li>Sub-Health-Coach</li><li>Botox and hyaluronic acid injections: 2025</li><li>Member of the Baden-Württemberg State Chamber of Physicians</li></ul></div>
+<div class="box"><h3>Languages</h3><p style="margin:0">German, English, Nepali</p></div>
+<p style="margin-top:24px">Where you will meet Namrata: <a href="../../internal-medicine/">Internal medicine consultation</a> · <a href="../../environmental-medicine/">Environmental medicine</a> · <a href="../../inuspherese/">INUSpheresis® Center</a> · <a href="../../longevity/">UMI Longevity</a></p>
+<div class="btns" style="margin-top:20px"><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a><a class="btn ghost" href="tel:+4971140795002">Call: +49 711 40795002</a></div>
+<p style="margin-top:24px"><a href="../#team">← Back to the whole team</a></p>
+</div></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="../../" style="color:var(--shell)"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M38 13 A39 39 0 0 0 44 89" fill="none" stroke="#F7F3ED" stroke-width="6" stroke-linecap="round"/><path d="M63 15 A39 39 0 0 1 72 82" fill="none" stroke="#F7F3ED" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="27" r="10" fill="#F7F3ED"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#F7F3ED"/></svg><div><b>UMI</b><span style="color:var(--mist)">Stuttgart</span><span class="brand-sub dunkel"><em class="m">Medicine</em><i></i><em class="l" lang="en">Longevity</em></span></div></a>
+<p class="small" style="margin-top:16px">UMI Stuttgart – Institute for Environmental Medicine<br>Schulze-Delitzsch-Str. 38<br>70565 Stuttgart, Germany</p>
+<p class="small">Phone <a href="tel:+4971140795002">+49 711 40795002</a><br>E-mail <a href="mailto:info@umi-stuttgart.de">info@umi-stuttgart.de</a></p></div>
+<div><h4>UMI Medicine</h4><ul>
+<li><a href="../../medicine/">Overview</a></li><li><a href="../../medicine/#schwerpunkte">Focus areas</a></li>
+<li><a href="../../inuspherese/">INUSpheresis®</a></li><li><a href="../../help-apheresis/">H.E.L.P. apheresis</a></li><li><a href="../../environmental-medicine/">Environmental medicine</a></li><li><a href="../../gut-health/">Gut and digestion</a></li><li><a href="../../energy-check/">Energy Compass</a></li>
+<li><a href="../../whole-body-hyperthermia/">Whole-body hyperthermia</a></li><li><a href="../../laboratory-diagnostics/">Diagnostics</a></li></ul></div>
+<div><h4>UMI Longevity</h4><ul>
+<li><a href="../../longevity/">Overview</a></li><li><a href="../../longevity/check/">Longevity Compass</a></li>
+<li><a href="../../longevity/nad-infusion/">NAD+</a></li><li><a href="../../longevity/infusions/">Infusion Menu</a></li>
+<li><a href="../../longevity/prices/">Prices</a></li></ul></div>
+<div><h4>Clinic</h4><ul>
+<li><a href="../../contact/">Appointments and contact</a></li><li><a href="../../your-visit/">Your visit</a></li>
+<li><a href="../../costs/">Costs and reimbursement</a></li><li><a href="../../vouchers/">Vouchers</a></li>
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">Reviews on Google</a></li><li><a href="../../../" lang="de">Deutsche Website</a></li></ul>
+<h4 style="margin-top:22px">About us</h4><ul>
+<li><a href="../">About UMI Stuttgart</a></li><li><a href="../#team">Team</a></li><li><a href="../../practice/">Our rooms</a></li>
+<li><a href="../../careers/">Careers</a></li></ul></div>
+</div>
+<p class="small" style="margin-top:28px">Opening hours: Monday to Friday, 8:30 am to 4:30 pm</p>
+<div class="legal"><span>© 2026 UMI Stuttgart GmbH</span>
+<span><a href="../../legal-notice/">Legal notice (Impressum)</a> · <a href="../../privacy/">Privacy policy</a><span class="einw-fuss" id="einw-fuss" hidden> · <button type="button" class="einw-fusslink" id="einw-fusslink">Cookie settings</button></span> · <a href="../../voucher-terms/">Voucher terms</a> · <a href="../../withdrawal/" class="widerruf-link">Withdraw from contract</a> · <a href="https://www.instagram.com/umistuttgart/" rel="noopener" target="_blank">Instagram</a> · <a href="https://www.facebook.com/umistuttgart/" rel="noopener" target="_blank">Facebook</a></span></div>
+</div></footer>
+<div class="mobile-bar"><a class="btn ghost" href="tel:+4971140795002">Call</a><a class="btn" href="https://www.doctolib.de/privatpraxis/stuttgart/umi-stuttgart" rel="noopener" target="_blank">Book appointment</a></div>
+<script src="../../../assets/js/umi.js?v=29dee862" defer></script>
+<script src="../../../assets/js/einwilligung.js?v=b20e31ec" defer></script>
+</body>
+</html>

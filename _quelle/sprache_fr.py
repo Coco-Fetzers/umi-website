@@ -59,6 +59,8 @@ TITEL = {
         "Épuisement et énergie : trouver les causes quand vous êtes toujours fatigué et que vos résultats sont normaux. Première consultation ou Stress Reset chez UMI Stuttgart."),
     "energie-check": ("Energy Compass : toujours fatigué ? · UMI Stuttgart",
         "Energy Compass chez UMI Stuttgart : bilan de l’épuisement avec neurostress, énergie cellulaire, micronutriments, analyse du SNA et plan de traitement. Rendez-vous en ligne."),
+    "ueber-uns/namrata-kafle": ('Namrata Kafle – médecin, direction médicale | UMI Stuttgart',
+        'Namrata Kafle dirige le travail médical d’UMI Stuttgart à Vaihingen : médecine interne, bilans de santé, médecine environnementale et encadrement médical de l’aphérèse. Parcours et domaines d’intervention.'),
     "ueber-uns": ("Équipe · UMI Stuttgart",
         "Découvrez l’équipe d’UMI Stuttgart : médecin, naturopathe et infirmières diplômées expérimentées en dialyse et aphérèse."),
     "long-covid-sprechstunde": ("Troubles après une infection · UMI Médecine Stuttgart",

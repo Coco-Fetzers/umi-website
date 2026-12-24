@@ -225,8 +225,11 @@ def profil_link(name):
     import rahmen as _r
     if name not in PROFIL:
         return ""
-    if _r.LIVE and not any(PERSONEN[k]["name"] == name for k in FREI):
+    frei = any(PERSONEN[k]["name"] == name for k in FREI)
+    if _r.LIVE and not frei:
         return ""
+    if frei:  # freigegeben: Link auch in den Sprachfassungen (CoCo 24.12.2026)
+        return f'<p style="margin-top:8px">{a(PROFIL[name], "Zum Profil →")}</p>'
     return _r.nur_de(f'<p style="margin-top:8px">{a(PROFIL[name], "Zum Profil →")}</p>')
 
 

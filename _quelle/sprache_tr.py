@@ -59,6 +59,8 @@ TITEL = {
         "Bitkinlik ve enerji: hep yorgunsanız ve değerler normalse nedenleri bulmak. UMI Stuttgart’ta ilk görüşme veya Stress Reset."),
     "energie-check": ("Energy Compass: hep yorgun musunuz? · UMI Stuttgart",
         "UMI Stuttgart’ta Energy Compass: nörostres, hücre enerjisi, mikro besinler, VNS analizi ve tedavi planı ile bitkinliği değerlendirmek. Online randevu."),
+    "ueber-uns/namrata-kafle": ('Namrata Kafle – Hekim, Tıbbi Direktör | UMI Stuttgart',
+        'Namrata Kafle, Vaihingen’deki UMI Stuttgart’ta tıbbi çalışmaları yönetiyor: iç hastalıkları, check-up’lar, çevre hekimliği ve aferezin tıbbi gözetimi. Kariyeri ve çalışma alanları.'),
     "ueber-uns": ("Ekip · UMI Stuttgart",
         "UMI Stuttgart ekibini tanıyın: diyaliz ve aferez deneyimli hekim, Heilpraktikerin ve diplomalı hemşireler."),
     "long-covid-sprechstunde": ("Enfeksiyon sonrası şikâyetler · UMI Tıp Stuttgart",

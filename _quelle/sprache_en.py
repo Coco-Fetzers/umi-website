@@ -61,6 +61,8 @@ TITEL = {
         "Exhaustion and energy: finding causes when you are always tired and your results are normal. First consultation or Stress Reset at UMI Stuttgart."),
     "energie-check": ("Energy Compass: always tired? · UMI Stuttgart",
         "Energy Compass at UMI Stuttgart: getting exhaustion checked with neurostress, cellular energy, micronutrients, ANS analysis and a treatment plan. Book online."),
+    "ueber-uns/namrata-kafle": ('Namrata Kafle – Physician, Medical Director | UMI Stuttgart',
+        'Namrata Kafle heads the medical work at UMI Stuttgart in Vaihingen: internal medicine, check-ups, environmental medicine and medical supervision of apheresis. Career and areas of focus.'),
     "ueber-uns": ("Team · UMI Stuttgart",
         "Meet the UMI Stuttgart team: doctor, naturopath and registered nurses with dialysis and apheresis experience."),
     "long-covid-sprechstunde": ("Complaints after infections · UMI Medicine Stuttgart",

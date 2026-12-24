@@ -5808,3 +5808,54 @@ ZH: 2024 年 10 月起 就职于 UMI Stuttgart
 DE: seit Februar 2026 Ärztliche Leitung
 ZH: 2026 年 2 月起 担任医疗主任
 
+# Profilseite Namrata Kafle (CoCo-Freigabe 24.12.2026). Eigennamen (Kliniken, Universität, MBBS, Sub-Health-Coach) bleiben.
+DE: Zum Profil →
+ZH: 查看简介 →
+DE: › Namrata Kafle
+ZH: =
+DE: Team · UMI Stuttgart
+ZH: 团队 · UMI Stuttgart
+DE: „Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. Ich möchte, dass sie sich ernst genommen, verstanden und gut aufgehoben fühlen. Dabei lege ich großen Wert auf eine vertrauensvolle Kommunikation, eine individuelle Betreuung und darauf, die bestmögliche Behandlung für jeden einzelnen Patienten zu ermöglichen.“
+ZH: “对我来说，以同理心、尊重和珍视的态度对待每一位患者尤为重要。我希望他们感到被认真对待、被理解，并且得到妥善照顾。我非常重视建立信任的沟通、个性化的照护，并努力让每一位患者都获得尽可能好的治疗。”
+DE: Über Namrata
+ZH: 关于 Namrata
+DE: Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin, mit Erfahrung in der Notaufnahme und auf der Intensivstation. Bei UMI ist sie seit Oktober 2024, seit Februar 2026 als Ärztliche Leitung.
+ZH: Namrata Kafle 负责 UMI Stuttgart 的医疗工作。她主持初诊、健康检查和结果解读，决定诊断与治疗方案，并在每次血液净化期间都在诊所。她的专业背景是内科，具有急诊科和重症监护室的工作经验。她自 2024 年 10 月起在 UMI 工作，自 2026 年 2 月起担任医疗主管。
+DE: Schwerpunkte bei UMI
+ZH: 在 UMI 的工作重点
+DE: Innere Medizin und internistische Check-ups (UMI Kompass)
+ZH: 内科及内科健康检查（UMI Kompass）
+DE: Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat
+ZH: 环境医学评估：血液、尿液或洗脱液中的负荷
+DE: Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese
+ZH: 负责 INUSpherese® 和 H.E.L.P. 血液净化的医疗工作
+DE: Infusionstherapie und ärztliches Gespräch vor jeder Infusion
+ZH: 输液治疗及每次输液前的医生谈话
+DE: Longevity-Sprechstunde und Befundgespräche
+ZH: Longevity 咨询及结果解读
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Innere Medizin, Klinikum Heidenheim
+ZH: 2023 年 急诊中心医生，内科，Klinikum Heidenheim
+DE: Qualifikationen
+ZH: 资质
+DE: Erfahrung in Notfall- und Intensivmedizin
+ZH: 急诊医学和重症医学经验
+DE: Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese
+ZH: INUSpherese® 和全身热疗培训，H.E.L.P. 血液净化设备操作培训
+DE: Sub-Health-Coach
+ZH: =
+DE: Botox- und Hyaluron-Unterspritzung: 2025
+ZH: 肉毒素和玻尿酸注射：2025 年
+DE: Mitglied der Landesärztekammer Baden-Württemberg
+ZH: 巴登-符腾堡州医师公会会员
+DE: Sprachen
+ZH: 语言
+DE: Deutsch, Englisch, Nepali
+ZH: 德语、英语、尼泊尔语
+DE: Hier treffen Sie Namrata:
+ZH: 在这些地方可以见到 Namrata：
+DE: Internistische Sprechstunde
+ZH: 内科门诊
+DE: INUSpherese®-Zentrum
+ZH: INUSpherese® 中心
+DE: ← Zum ganzen Team
+ZH: ← 返回整个团队

@@ -5808,3 +5808,54 @@ TR: Ekim 2024’ten beri UMI Stuttgart’ta
 DE: seit Februar 2026 Ärztliche Leitung
 TR: Şubat 2026’dan beri Tıbbi Direktör
 
+# Profilseite Namrata Kafle (CoCo-Freigabe 24.12.2026). Eigennamen (Kliniken, Universität, MBBS, Sub-Health-Coach) bleiben.
+DE: Zum Profil →
+TR: Profili görüntüle →
+DE: › Namrata Kafle
+TR: =
+DE: Team · UMI Stuttgart
+TR: Ekip · UMI Stuttgart
+DE: „Mir ist es besonders wichtig, meinen Patientinnen und Patienten mit Empathie, Respekt und Wertschätzung zu begegnen. Ich möchte, dass sie sich ernst genommen, verstanden und gut aufgehoben fühlen. Dabei lege ich großen Wert auf eine vertrauensvolle Kommunikation, eine individuelle Betreuung und darauf, die bestmögliche Behandlung für jeden einzelnen Patienten zu ermöglichen.“
+TR: “Hastalarıma empati, saygı ve takdirle yaklaşmak benim için özellikle önemli. Ciddiye alındıklarını, anlaşıldıklarını ve emin ellerde olduklarını hissetmelerini istiyorum. Güvene dayalı iletişime, bireysel bakıma ve her hasta için mümkün olan en iyi tedaviyi sağlamaya büyük önem veriyorum.”
+DE: Über Namrata
+TR: Namrata hakkında
+DE: Namrata Kafle leitet die ärztliche Arbeit bei UMI Stuttgart. Sie führt die Erstgespräche, Check-ups und Befundgespräche, entscheidet über Diagnostik und Behandlung und ist bei jeder Apherese im Haus. Ihr Hintergrund ist die Innere Medizin, mit Erfahrung in der Notaufnahme und auf der Intensivstation. Bei UMI ist sie seit Oktober 2024, seit Februar 2026 als Ärztliche Leitung.
+TR: Namrata Kafle, UMI Stuttgart’ta tıbbi çalışmaları yönetiyor. İlk görüşmeleri, check-up’ları ve sonuç görüşmelerini yürütüyor, tanı ve tedaviye karar veriyor ve her aferez sırasında merkezde bulunuyor. Uzmanlık geçmişi iç hastalıklarıdır; acil serviste ve yoğun bakımda deneyim sahibidir. Ekim 2024’ten beri UMI’de, Şubat 2026’dan beri tıbbi direktör olarak çalışıyor.
+DE: Schwerpunkte bei UMI
+TR: UMI’deki çalışma alanları
+DE: Innere Medizin und internistische Check-ups (UMI Kompass)
+TR: İç hastalıkları ve dahiliye check-up’ları (UMI Kompass)
+DE: Umweltmedizinische Abklärung: Belastungen in Blut, Urin oder Eluat
+TR: Çevre hekimliği değerlendirmesi: kan, idrar veya eluattaki yükler
+DE: Ärztliche Verantwortung für INUSpherese® und H.E.L.P.-Apherese
+TR: INUSpherese® ve H.E.L.P. aferezinin tıbbi sorumluluğu
+DE: Infusionstherapie und ärztliches Gespräch vor jeder Infusion
+TR: İnfüzyon tedavisi ve her infüzyondan önce hekim görüşmesi
+DE: Longevity-Sprechstunde und Befundgespräche
+TR: Longevity danışmanlığı ve sonuç görüşmeleri
+DE: 2023 Ärztin in der Zentralen Notaufnahme, Innere Medizin, Klinikum Heidenheim
+TR: 2023 Merkezi acil serviste hekim, iç hastalıkları, Klinikum Heidenheim
+DE: Qualifikationen
+TR: Nitelikler
+DE: Erfahrung in Notfall- und Intensivmedizin
+TR: Acil tıp ve yoğun bakım deneyimi
+DE: Schulungen INUSpherese® und Ganzkörperhyperthermie, Geräteeinweisung H.E.L.P.-Apherese
+TR: INUSpherese® ve tüm vücut hipertermisi eğitimleri, H.E.L.P. aferez cihazı eğitimi
+DE: Sub-Health-Coach
+TR: =
+DE: Botox- und Hyaluron-Unterspritzung: 2025
+TR: Botoks ve hiyalüronik asit uygulamaları: 2025
+DE: Mitglied der Landesärztekammer Baden-Württemberg
+TR: Baden-Württemberg Eyalet Tabipler Odası üyesi
+DE: Sprachen
+TR: Diller
+DE: Deutsch, Englisch, Nepali
+TR: Almanca, İngilizce, Nepalce
+DE: Hier treffen Sie Namrata:
+TR: Namrata’yla karşılaşacağınız yerler:
+DE: Internistische Sprechstunde
+TR: Dahiliye muayenesi
+DE: INUSpherese®-Zentrum
+TR: INUSpherese® Merkezi
+DE: ← Zum ganzen Team
+TR: ← Tüm ekibe dön

@@ -42,6 +42,7 @@ PFADE = {
     "sub-health-syndrom": "sub-health-syndrome",
     "energie-check": "energy-check",
     "ueber-uns": "about-us",
+    "ueber-uns/namrata-kafle": "about-us/namrata-kafle",  # Profilseite, CoCo 24.12.2026
     "long-covid-sprechstunde": "after-infections",
     "longevity/supplement-analyse": "longevity/supplement-analysis",
     "longevity/regenerationskuren": "longevity/regeneration-programmes",
