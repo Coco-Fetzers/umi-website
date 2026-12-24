@@ -5859,3 +5859,41 @@ DE: INUSpherese®-Zentrum
 IT: Centro INUSpherese®
 DE: ← Zum ganzen Team
 IT: ← Torna a tutto il team
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+IT: Un anno di accompagnamento medico: due volte diagnostica approfondita a 6 mesi di distanza, 5 sedute di INUSpheresis®, 3 sedute di aferesi H.E.L.P., 4 sedute di ipertermia total body subito prima o tra le aferesi e 4 infusioni Mito Plus.
+
+DE: So verläuft dein Jahr mit Longevity 365
+IT: Come si svolge il Suo anno con Longevity 365
+
+DE: Zum Start:
+IT: All’inizio:
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+IT: colloquio medico, analisi del SNA, ecografia, esami di laboratorio con UMI Cell Profile Plus e discussione dei risultati.
+
+DE: Danach:
+IT: In seguito:
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+IT: 2 sedute di INUSpheresis® a due o tre giorni di distanza, la terza qualche settimana dopo.
+
+DE: Nach 6 Monaten:
+IT: Dopo 6 mesi:
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+IT: secondo esame di laboratorio con discussione dei risultati e altre 2 sedute di INUSpheresis®.
+
+DE: Rund um die Apheresen:
+IT: Intorno alle aferesi:
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+IT: Programmiamo le 4 sedute di ipertermia total body subito prima o tra le aferesi, perché il Suo corpo sia ben preparato al trattamento.
+
+DE: Übers Jahr verteilt:
+IT: Distribuite nell’anno:
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+IT: 4 infusioni Mito Plus e 3 sedute di aferesi H.E.L.P. Le date le stabilisce la nostra dottoressa insieme a Lei.

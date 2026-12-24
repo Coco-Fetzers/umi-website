@@ -5859,3 +5859,41 @@ DE: INUSpherese®-Zentrum
 FR: Centre INUSpherese®
 DE: ← Zum ganzen Team
 FR: ← Voir toute l’équipe
+
+# Longevity 365 genauer (CoCo 24.12.2026)
+
+DE: Ein Jahr ärztliche Begleitung: zweimal ausführliche Diagnostik im Abstand von 6 Monaten, 5 INUSpheresen, 3 H.E.L.P.-Apheresen, 4 Ganzkörperhyperthermien unmittelbar vor oder zwischen den Apheresen und 4 Infusionen Mito Plus.
+FR: Une année d’accompagnement médical : deux bilans approfondis à 6 mois d’intervalle, 5 séances d’INUSpheresis®, 3 séances d’aphérèse H.E.L.P., 4 séances d’hyperthermie corps entier juste avant ou entre les aphérèses et 4 perfusions Mito Plus.
+
+DE: So verläuft dein Jahr mit Longevity 365
+FR: Le déroulement de votre année Longevity 365
+
+DE: Zum Start:
+FR: Pour commencer :
+
+DE: ärztliches Gespräch, VNS-Analyse, Ultraschall, Labor mit UMI Zellprofil Plus und Befundbesprechung.
+FR: consultation médicale, analyse du SNA, échographie, analyses de laboratoire avec UMI Cell Profile Plus et discussion des résultats.
+
+DE: Danach:
+FR: Ensuite :
+
+DE: 2 INUSpheresen im Abstand von zwei bis drei Tagen, einige Wochen später die dritte.
+FR: 2 séances d’INUSpheresis® à deux ou trois jours d’intervalle, la troisième quelques semaines plus tard.
+
+DE: Nach 6 Monaten:
+FR: Après 6 mois :
+
+DE: zweites Labor mit Befundgespräch und noch einmal 2 INUSpheresen.
+FR: deuxième bilan de laboratoire avec discussion des résultats et à nouveau 2 séances d’INUSpheresis®.
+
+DE: Rund um die Apheresen:
+FR: Autour des aphérèses :
+
+DE: Die 4 Ganzkörperhyperthermien legen wir unmittelbar vor oder zwischen die Apheresen, damit dein Körper gut auf die Behandlung vorbereitet ist.
+FR: Nous plaçons les 4 séances d’hyperthermie corps entier juste avant ou entre les aphérèses, afin que votre corps soit bien préparé au traitement.
+
+DE: Übers Jahr verteilt:
+FR: Réparties sur l’année :
+
+DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
+FR: 4 perfusions Mito Plus et 3 séances d’aphérèse H.E.L.P. Notre médecin fixe les dates avec vous.
