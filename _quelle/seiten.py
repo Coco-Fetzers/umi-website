@@ -38,3 +38,5 @@ import seiten_entwurf_team
 NUR_VORSCHAU += [p.path for p in seiten_entwurf_team.PAGES]
 if not _r.LIVE:
     PAGES += seiten_entwurf_team.PAGES
+# CoCo 24.12.2026: Profilseite Namrata Kafle freigegeben (nur Deutsch), die anderen bleiben oben in NUR_VORSCHAU.
+PAGES += seiten_entwurf_team.LIVE_PAGES

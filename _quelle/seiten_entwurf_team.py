@@ -187,7 +187,7 @@ def profil(key):
     def body():
         seiten = " · ".join(a(z, t) for z, t in p["seiten"])
         zitat = f'<p class="zitat"><i>„{p["persoenlich"]}“</i></p>'
-        html = f"""{STIL}{HINWEIS}
+        html = f"""{STIL}{'' if key in FREI else HINWEIS}
 <section class="hero"><div class="wrap"><div>
 {{{{CRUMBS}}}}<span class="eyebrow">Team · UMI Stuttgart</span>
 <h1>{p['name']}</h1>
@@ -208,8 +208,13 @@ def profil(key):
     return body
 
 
-PAGES = [Page(p["pfad"], p["titel"], p["desc"], profil(k), nav="ueber", crumbs=UEBER + [(None, p["name"])])
-         for k, p in PERSONEN.items()]
+# Freigegeben für live (nur Deutsch): CoCo 24.12.2026 für Namrata Kafle. Die übrigen bleiben NUR VORSCHAU.
+FREI = {"kafle"}
+
+_ALLE = {k: Page(p["pfad"], p["titel"], p["desc"], profil(k), nav="ueber", crumbs=UEBER + [(None, p["name"])])
+         for k, p in PERSONEN.items()}
+LIVE_PAGES = [pg for k, pg in _ALLE.items() if k in FREI]
+PAGES = [pg for k, pg in _ALLE.items() if k not in FREI]  # Entwürfe, NUR VORSCHAU
 
 # Name -> Profil-Pfad, für die Vorschau-Links auf „Über uns“ und in den Team-Kacheln
 PROFIL = {p["name"]: p["pfad"] + "/" for p in PERSONEN.values()}
@@ -218,7 +223,9 @@ PROFIL = {p["name"]: p["pfad"] + "/" for p in PERSONEN.values()}
 def profil_link(name):
     """Vorschau-Link „Zum Profil“ (nur deutsche Vorschau; live und in Sprachfassungen leer)."""
     import rahmen as _r
-    if _r.LIVE or name not in PROFIL:
+    if name not in PROFIL:
+        return ""
+    if _r.LIVE and not any(PERSONEN[k]["name"] == name for k in FREI):
         return ""
     return _r.nur_de(f'<p style="margin-top:8px">{a(PROFIL[name], "Zum Profil →")}</p>')
 
