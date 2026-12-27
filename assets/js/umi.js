@@ -72,5 +72,72 @@
       });
     }
   }
+  // Info-Abend-Popup auf der Startseite (27.12.2026): zwischen data-ab und data-bis, einmal pro Besuch, nach dem Cookie-Banner
+  var ia = document.getElementById('ia-hinweis');
+  if (ia) {
+    var jetzt = new Date(), iaAb = ia.getAttribute('data-ab'), iaBis = new Date(ia.getAttribute('data-bis'));
+    var iaGesehen = false;
+    try { iaGesehen = sessionStorage.getItem('umi_ia_hinweis') === '1'; } catch (e) {}
+    if ((!iaAb || jetzt >= new Date(iaAb + 'T00:00:00')) && jetzt < iaBis && !iaGesehen) {
+      var iaZeigen = function () {
+        var einw = document.getElementById('einwilligung');
+        if (einw && !einw.hidden) { setTimeout(iaZeigen, 2000); return; }
+        if (!ia.hidden) return;
+        var mb = document.querySelector('.mobile-bar');
+        ia.style.bottom = (mb && mb.offsetHeight) ? (mb.offsetHeight + 12) + 'px' : '';
+        ia.hidden = false;
+        requestAnimationFrame(function () { ia.classList.add('zu-sehen'); });
+        try { sessionStorage.setItem('umi_ia_hinweis', '1'); } catch (e) {}
+        window.removeEventListener('scroll', iaScroll);
+      };
+      var iaScroll = function () { if (window.scrollY > 400) iaZeigen(); };
+      setTimeout(iaZeigen, 5000);
+      window.addEventListener('scroll', iaScroll, { passive: true });
+      ia.querySelector('.gs-zu').addEventListener('click', function () {
+        ia.classList.remove('zu-sehen');
+        setTimeout(function () { ia.hidden = true; }, 300);
+      });
+    }
+  }
+  // Formulare mit PHP (Info-Abend, Newsletter): Prüfen, senden ohne Seitenwechsel, Antwort an Ort und Stelle
+  document.querySelectorAll('form.umi-form').forEach(function (f) {
+    var antwort = f.nextElementSibling && f.nextElementSibling.classList.contains('uf-antwort') ? f.nextElementSibling : null;
+    var t = f.querySelector('input[name=t]');
+    if (t) t.value = String(Date.now());
+    var zeige = function (titel, html, ok) {
+      if (!antwort) return;
+      antwort.innerHTML = '<h4></h4>' + html;
+      antwort.querySelector('h4').textContent = titel;
+      antwort.classList.toggle('fehler', !ok);
+      antwort.hidden = false;
+      if (ok) f.hidden = true;
+      antwort.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    var bis = f.getAttribute('data-bis');
+    if (bis && new Date() >= new Date(bis)) {
+      zeige('Anmeldung geschlossen', '<p>Dieser Termin hat bereits stattgefunden. Für den nächsten Termin rufen Sie uns gern an.</p>', true);
+      return;
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var leer = null;
+      f.querySelectorAll('input,select').forEach(function (el) {
+        var falsch = el.willValidate && !el.checkValidity();
+        el.classList.toggle('uf-fehlt', falsch && el.type !== 'checkbox');
+        if (falsch && !leer) leer = el;
+      });
+      if (leer) { f.reportValidity(); leer.focus(); return; }
+      if (f.getAttribute('data-vorschau') === '1') {
+        zeige('Vorschau', '<p>Auf der Vorschau wird nichts verschickt. Auf umi-stuttgart.de geht die Anmeldung per E-Mail an die Praxis, und Sie bekommen eine Bestätigung.</p>', false);
+        return;
+      }
+      var knopf = f.querySelector('button[type=submit]');
+      if (knopf) knopf.disabled = true;
+      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'X-UMI-Form': '1' } })
+        .then(function (r) { return r.json(); })
+        .then(function (d) { zeige(d.titel, d.html, d.ok); if (knopf) knopf.disabled = false; })
+        .catch(function () { f.submit(); });
+    });
+  });
 })();
 

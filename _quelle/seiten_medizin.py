@@ -331,6 +331,16 @@ def apherese():
     fr = "".join(f'<li>{q}</li>' for q in FRAGEN)
     vt = "".join(f'<tr><td><b>{n}</b></td><td style="white-space:normal;font-weight:400">{k}</td><td style="white-space:normal">{u.replace('{HELP_LINK}', a('medizin/help-apherese/', 'Mehr zur H.E.L.P.-Apherese'))}</td></tr>' for n, k, u in VERFAHREN)
     anmeldung = f"mailto:{C.MAIL}?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027"
+    # Anmeldeformular (CoCo 27.12.2026): deutsche Seite mit Formular, Sprachfassungen behalten Mail/Telefon
+    import formulare
+    from rahmen import nur_de, nur_fremd
+    if formulare.infoabend_formular_aktiv():
+        ia_knoepfe = (nur_de(f'<div class="btns"><a class="btn" href="#anmeldung">Zum Info-Abend anmelden</a>{tel("btn ghost", "Anmelden per Telefon")}</div>')
+                      + nur_fremd(f'<div class="btns"><a class="btn" href="{anmeldung}">Zum Info-Abend anmelden</a>{tel("btn ghost", "Anmelden per Telefon")}</div>'))
+        ia_formular = nur_de(formulare.infoabend_formular())
+    else:
+        ia_knoepfe = f'<div class="btns"><a class="btn" href="{anmeldung}">Zum Info-Abend anmelden</a>{tel("btn ghost", "Anmelden per Telefon")}</div>'
+        ia_formular = ""
 
     body = f"""{hero('Apherese in Stuttgart · INUSpherese-Zentrum', 'INUSpherese®-Zentrum Stuttgart<span class="h1-sub">Blutplasma filtern, Belastungsstoffe reduzieren</span>',
     'Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
@@ -417,9 +427,9 @@ def apherese():
 <section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
 <div><span class="eyebrow">Kostenloser Info-Abend</span><h2>Mittwoch, 13. Januar 2027, 17:00 Uhr</h2>
 <p>Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
-<div class="btns"><a class="btn" href="{anmeldung}">Zum Info-Abend anmelden</a>{tel('btn ghost', 'Anmelden per Telefon')}</div></div>
+{ia_knoepfe}</div>
 <div class="box"><h3>Programm</h3>{liste(['Vorstellung Praxis und Team', 'Was ist Umweltmedizin?', 'Was sich im Blut ansammeln kann', 'So funktioniert die INUSpherese®', 'Was ergänzend möglich ist'])}</div>
-</div></div></section>
+</div>{ia_formular}</div></section>
 {fh}
 <section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.</p>{book('Erstgespräch vereinbaren', 'btn', url=dtermin('inus_beratung'))}</div></div></section>"""
     return body, [fld, proc]

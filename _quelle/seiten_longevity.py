@@ -49,7 +49,7 @@ def _longevity_alt():
 {PF_KARTE}</div>
 {AP_BLOCK if C.APHERESE_RESET_AKTIV else ''}
 </div></div></section>
-{gutschein_hinweis(True)}"""
+{gutschein_hinweis(True, nl=True)}"""
 
 
 def _check_alt():
@@ -171,7 +171,7 @@ def infusionen():
 <div class="box"><h3>Warum ärztlich?</h3><p>Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.</p></div>
 {kosten_box(True, '<p>Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.</p>')}
 </div></div></section>
-{team_mini(['kafle', 'buergler'], True)}{fh}{gutschein_hinweis(True)}"""
+{team_mini(['kafle', 'buergler'], True)}{fh}{gutschein_hinweis(True, nl=True)}"""
     return body, [fld]
 
 
@@ -183,7 +183,7 @@ def regeneration_lon():
 <section><div class="wrap"><div class="split"><div><h2>So läuft eine Kur ab</h2>{schritte([
     ('Vorgespräch', ' Passt die Kur zu dir? Gibt es Gegenanzeigen?'), ('Termine', ' über einige Wochen, ein- bis zweimal pro Woche.'),
     ('Check-in', ' Wie ging es dir, was machst du weiter?')])}</div>{kosten_box(True)}</div></div></section>
-{team_mini(['kafle', 'gusic', 'gentsch'], True)}{gutschein_hinweis(True)}"""
+{team_mini(['kafle', 'gusic', 'gentsch'], True)}{gutschein_hinweis(True, nl=True)}"""
     return body
 
 
@@ -244,7 +244,7 @@ def pflanzen():
 <p class="small muted" style="margin:12px 0 0">Preise inkl. 19 % MwSt. Die Beratung ist keine ärztliche Leistung und wird in der Regel nicht von Krankenkassen erstattet. Kosten nennen wir dir gern vorab.</p></div>
 <div class="box"><h3>Passt gut dazu</h3><p>Der {a('longevity/supplement-analyse/', 'Nährstoff-Kompass')} zeigt, welche Nährstoffe dir fehlen. Der {a('longevity/check/', 'Longevity Kompass')} zeigt, wo du gesundheitlich stehst.</p></div>
 </div></div></section>
-{team_mini(['gentsch'], True)}{fh}{gutschein_hinweis(True)}"""
+{team_mini(['gentsch'], True)}{fh}{gutschein_hinweis(True, nl=True)}"""
     return body, [fld]
 
 
@@ -277,7 +277,7 @@ def preise():
     'Alle Preise sind voraussichtliche Kosten nach der Gebührenordnung für Ärzte (GOÄ). Frag uns gern vorab, wir geben dir transparent Auskunft. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. Rabatte gibt es bei uns nicht, dafür klare Preise.',
     book('Termin buchen') + a('kosten/', 'Kosten und Erstattung', 'btn ghost'), 'lon')}
 {SP.preisuebersicht()}
-{gutschein_hinweis(True)}"""
+{gutschein_hinweis(True, nl=True)}"""
 
 
 # ---------------------------------------------------------------------------------------------------------
@@ -400,7 +400,7 @@ def _longevity_entwurf():
 <p>Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.</p>
 <p>Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.</p>
 <p>Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.</p></div></div></section>
-{gutschein_hinweis(True)}"""
+{gutschein_hinweis(True, nl=True)}"""
 
 
 def longevity():

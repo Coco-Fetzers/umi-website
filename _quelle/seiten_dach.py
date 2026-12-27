@@ -58,6 +58,11 @@ d.addEventListener('click',function(e){{if(e.target===d)d.close();}});}})();</sc
 
 # ------------------------------------------------------------ Gutscheine
 
+def _nl_danke():
+    import formulare  # Newsletter-Hinweis nach dem Gutscheinkauf (CoCo 27.12.2026)
+    return formulare.newsletter_hinweis(quelle="Gutscheinkauf")
+
+
 def gutschein_danke():
     """Danke-Seite nach dem Stripe-Kauf (CoCo, 04.12.2026):
     1) 4 Sekunden Zahlungsbestätigung im Stil einer Checkout-Bestätigung (UMI-Name, kein Stripe-Branding),
@@ -201,7 +206,7 @@ document.addEventListener('DOMContentLoaded',function(){
     ('Einlösen', ' Die beschenkte Person bucht einen Termin und bringt den Gutschein mit Nummer mit.')])}
 <p class="small muted" style="margin-top:14px">Gültig ist der Gutschein nur zusammen mit der Gutscheinnummer aus unserer E-Mail. Fragen zu Ihrer Bestellung? {tel()}</p></div>
 </div></div></section>
-<dialog class="gk-dialog" id="gk-dialog" aria-label="Ihr Gutschein">
+{_nl_danke()}<dialog class="gk-dialog" id="gk-dialog" aria-label="Ihr Gutschein">
 <div class="gk-dialog-kopf"><h2>Ihr Gutschein</h2><form method="dialog"><button class="gk-zu" aria-label="Schließen">×</button></form></div>
 <div class="gk-grid">
 <form class="gk-form" id="gk-form" onsubmit="return false">
@@ -851,6 +856,22 @@ def datenschutz_cookies():
 <p>Für Google Analytics verarbeitet Google die Daten in unserem Auftrag (Art. 28 DSGVO). Für die Anzeigenmessung mit Google Ads ist Google zum Teil selbst verantwortlich; dafür gelten die Datenschutzbedingungen von Google Ads. Google kann Daten an die Google LLC in den USA übermitteln. Die Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert. Für diese Übermittlungen besteht ein Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO). Mehr dazu: <a href="https://policies.google.com/privacy?hl=de" rel="noopener" target="_blank">Datenschutzerklärung von Google</a>.</p>"""
 
 
+def datenschutz_formulare():
+    """Abschnitte zu Info-Abend-Anmeldung und Newsletter (27.12.2026). Erscheinen nur, wenn das jeweilige Formular aktiv ist."""
+    import formulare
+    t = ""
+    if formulare.infoabend_formular_aktiv():
+        t += """<h3 id="formulare">4.1 Anmeldung zu Veranstaltungen (Info-Abend)</h3>
+<p>Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.</p>
+"""
+    if formulare.newsletter_aktiv():
+        t += f"""<h3 id="newsletter">4.2 Newsletter</h3>
+<p>Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.</p>
+<p>Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite {a('newsletter/#abmelden', 'Newsletter abbestellen')} oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).</p>
+"""
+    return t
+
+
 def datenschutz():
     return f"""<section><div class="wrap narrow legal-text">{{{{CRUMBS}}}}
 <h1>Datenschutzerklärung</h1>
@@ -862,7 +883,7 @@ def datenschutz():
 {datenschutz_cookies()}
 <h2>4. Kontakt per Telefon und E-Mail</h2>
 <p>Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO, bei Gesundheitsdaten Art. 9 Abs. 2 lit. h DSGVO). Bitte senden Sie uns keine Befunde unverschlüsselt per E-Mail.</p>
-<h2>5. Terminbuchung über Doctolib</h2>
+{datenschutz_formulare()}<h2>5. Terminbuchung über Doctolib</h2>
 <p>Für die Online-Terminbuchung verlinken wir auf Doctolib. Erst wenn Sie den Link anklicken, verlassen Sie unsere Website. Für die Verarbeitung dort gilt die Datenschutzerklärung von Doctolib.</p>
 <h2>6. Gutscheinkauf</h2>
 <p>Für den Online-Kauf von Gutscheinen leiten wir Sie auf eine Zahlungsseite von Stripe weiter (Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland). Dort geben Sie Ihre E-Mail-Adresse, Zahlungsdaten und freiwillig den Namen der beschenkten Person und einen Grußtext an. Stripe verarbeitet die Zahlung, wir erhalten Name, E-Mail-Adresse, Betrag und Ihre Angaben zum Gutschein, um ihn zu erstellen und zu versenden (Art. 6 Abs. 1 lit. b DSGVO). Rechnungsdaten bewahren wir nach den gesetzlichen Fristen auf (Art. 6 Abs. 1 lit. c DSGVO). Für die Verarbeitung bei Stripe gilt auch die Datenschutzerklärung von Stripe. Beim Gutscheinkauf fragen wir nicht nach Gesundheitsdaten.</p>

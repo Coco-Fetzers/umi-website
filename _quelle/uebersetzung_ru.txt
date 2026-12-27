@@ -5897,3 +5897,24 @@ RU: В течение года:
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 RU: 4 инфузии Mito Plus и 3 сеанса афереза H.E.L.P. Даты наш врач определяет вместе с вами.
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+RU: 4.1 Регистрация на мероприятия (информационный вечер)
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+RU: Для регистрации на наш информационный вечер мы запрашиваем имя, фамилию, номер телефона, адрес электронной почты и количество участников. Эти данные нужны нам, чтобы планировать места и связаться с Вами в случае изменений (ст. 6 п. 1 лит. b GDPR). Форма отправляет Ваши данные по электронной почте в нашу клинику, а Вам — подтверждение; на веб-сервере ничего не сохраняется. Мы удаляем регистрацию не позднее чем через три месяца после мероприятия, если с Вами нет иных отношений.
+
+DE: 4.2 Newsletter
+RU: 4.2 Рассылка новостей
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+RU: Если Вы подписываетесь на нашу рассылку, мы обрабатываем Ваш адрес электронной почты и, по желанию, Ваше имя на основании Вашего согласия (ст. 6 п. 1 лит. a GDPR). Мы используем процедуру двойного подтверждения (double opt-in): Вы получаете письмо со ссылкой для подтверждения и считаетесь подписанным только после перехода по ней. В качестве доказательства согласия мы сохраняем время регистрации и подтверждения, IP-адрес при подтверждении и версию текста согласия. Неподтверждённые регистрации мы не сохраняем.
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+RU: Мы отправляем рассылку сами через наш почтовый ящик у Host Europe, без внешнего сервиса рассылок, и не отслеживаем открытия и клики. Вы можете в любой момент отозвать согласие: по ссылке в каждом письме рассылки, на странице
+
+DE: Newsletter abbestellen
+RU: Отписаться от рассылки
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+RU: или коротким ответом «Отписаться». После отписки мы храним только Ваш адрес электронной почты и дату отписки, чтобы случайно не написать Вам снова (ст. 6 п. 1 лит. c и f GDPR).

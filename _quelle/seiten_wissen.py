@@ -104,7 +104,7 @@ def pfas():
     ("HBM4EU: Policy Brief PFAS (2022).", "https://www.hbm4eu.eu/wp-content/uploads/2022/05/Policy-Brief-PFAS.pdf"),
     ("Sozialministerium Baden-Württemberg: Fragen und Antworten zu PFC-Untersuchungen (Region Rastatt/Baden-Baden).", "https://sozialministerium.baden-wuerttemberg.de/fileadmin/redaktion/m-sm/intern/downloads/Downloads_Gesundheitsschutz/FAQ_PFC_Untersuchungen.pdf"),
 ])}
-{gutschein_hinweis()}""", [fld]
+{gutschein_hinweis(nl=True)}""", [fld]
 
 
 # ------------------------------------------------------------ Apherese weltweit (ohne Buchung, ohne Preise)
@@ -208,7 +208,7 @@ def brain_fog():
 <p style="margin-top:24px">{book('Termin vereinbaren', 'btn', url=dtermin('checkups'))}</p>
 </div></section>
 {fh}
-{gutschein_hinweis()}""", [fld]
+{gutschein_hinweis(nl=True)}""", [fld]
 
 
 PAGES = [

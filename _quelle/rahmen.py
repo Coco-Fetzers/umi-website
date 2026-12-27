@@ -465,6 +465,16 @@ def _fuss_entwurf_praxis():
     return "" if LIVE else nur_de(f"<li>{a('aktuelles/', 'Aktuelles')}</li><li>{a('wissen/', 'Wissen')}</li>")
 
 
+def _fuss_nl():
+    import formulare  # Newsletter-Zeile im Fußbereich (CoCo 27.12.2026), nur deutsche Seiten
+    return formulare.fuss_newsletter()
+
+
+def _ia_hinweis(page, lang):
+    import formulare  # Info-Abend-Popup auf der Startseite (CoCo 27.12.2026)
+    return formulare.infoabend_hinweis(page, lang)
+
+
 def footer():
     y = C.JAHR
     return f"""<footer class="site-footer"><div class="wrap">
@@ -488,7 +498,7 @@ def footer():
 <li>{a('ueber-uns/', 'Über UMI Stuttgart')}</li><li>{a('ueber-uns/#team', 'Team')}</li><li>{a('praxis/', 'Unsere Räume')}</li>
 <li>{a('karriere-stellenangebote-jobs/', 'Karriere')}</li></ul></div>
 </div>
-<p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
+{_fuss_nl()}<p class="small" style="margin-top:28px">Öffnungszeiten: {C.OEFFNUNGSZEITEN}</p>
 <div class="legal"><span>© {y} UMI Stuttgart GmbH</span>
 <span>{a('impressum/', 'Impressum')} · {a('datenschutzerklaerung-umi-stuttgart-gmbh/', 'Datenschutz')}{einwilligung_fusslink()} · {a('gutscheinbedingungen/', 'Gutscheinbedingungen')} · {a('widerruf/', 'Vertrag widerrufen', 'widerruf-link')} · <a href="{C.INSTAGRAM}" rel="noopener" target="_blank">Instagram</a> · <a href="{C.FACEBOOK}" rel="noopener" target="_blank">Facebook</a></span></div>
 </div></footer>
@@ -751,7 +761,7 @@ def _dokument(page, body, lds, lang, ziel):
 {body}
 </main>
 {fuss}
-{"" if m else gutschein_hinweis(page)}<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
+{"" if m else gutschein_hinweis(page)}{"" if m else _ia_hinweis(page, lang)}<script src="{rel('assets/js/umi.js')}?v={_stand('assets/js/umi.js')}" defer></script>{einw_js}
 </body>
 </html>
 """

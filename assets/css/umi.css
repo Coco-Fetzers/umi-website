@@ -776,3 +776,28 @@ details.profil-auf ul.punkte li::before{content:none}
 @media (max-width:900px){.gs-bsp{grid-template-columns:1fr;gap:10px}.gs-erwartet{padding:18px}}
 @media (max-width:900px){.gs-bsp-k{display:grid;grid-template-columns:1fr auto;column-gap:12px;row-gap:2px;padding:12px 16px}.gs-bsp-k b{font-size:16px}.gs-bsp-k span{font-size:15px;white-space:nowrap}.gs-bsp-k .gs-bsp-l{grid-column:1/-1;margin-top:2px}.gs-beliebt{margin-top:26px}}
 .gs-erwartet li,.gs-erwartet p{hyphens:manual;-webkit-hyphens:manual}
+/* Formulare Info-Abend und Newsletter (27.12.2026) */
+.uf-karte{background:var(--white);border:1px solid var(--flax);border-radius:var(--radius);padding:28px 32px;margin-top:32px}
+.uf-karte h3{margin:0 0 4px}
+.uf-grid{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px}
+.uf-grid .uf-breit{grid-column:1/-1}
+.umi-form label{display:block;font-weight:600;font-size:16px;margin:14px 0 6px}
+.umi-form label small{font-weight:400;color:var(--muted)}
+.umi-form input:not([type=checkbox]),.umi-form select{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:1px solid #cfc6ba;border-radius:10px;background:#fff;color:var(--slate-deep);box-sizing:border-box;min-height:46px}
+.umi-form input:focus,.umi-form select:focus{outline:2px solid var(--ring);outline-offset:1px}
+.umi-form .uf-fehlt{border-color:#c98a00;background:#fff6d6}
+.umi-form label.uf-check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;line-height:1.5;margin:18px 0 4px}
+.umi-form label.uf-check input{width:20px;height:20px;flex:none;margin:2px 0 0;accent-color:var(--slate-deep)}
+.umi-form .uf-ds{margin:14px 0 0}
+.umi-form .btn{margin:16px 0 8px}
+.uf-falle{position:absolute!important;left:-10000px;width:1px;height:1px;overflow:hidden}
+.uf-antwort{border:1px solid var(--flax);border-left:4px solid var(--euca-deep);background:var(--paper);border-radius:var(--radius);padding:18px 22px;margin-top:16px}
+.uf-antwort.fehler{border-left-color:#c98a00}
+.uf-antwort h4{margin:0 0 6px;font-size:20px}
+.uf-antwort p{margin:6px 0}
+.uf-antwort[hidden]{display:none}
+.fuss-nl{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:32px;padding:18px 0 0;border-top:1px solid rgba(247,243,237,.2)}
+.fuss-nl p{margin:0}
+.site-footer .fuss-nl .btn.ghost{color:var(--shell);border-color:rgba(247,243,237,.55);background:transparent}
+.site-footer .fuss-nl .btn.ghost:hover{background:rgba(247,243,237,.1)}
+@media (max-width:600px){.uf-grid{grid-template-columns:1fr}.uf-karte{padding:22px 18px}}

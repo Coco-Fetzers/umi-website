@@ -40,3 +40,15 @@ if not _r.LIVE:
     PAGES += seiten_entwurf_team.PAGES
 # CoCo 24.12.2026: Profilseite Namrata Kafle freigegeben (nur Deutsch), die anderen bleiben oben in NUR_VORSCHAU.
 PAGES += seiten_entwurf_team.LIVE_PAGES
+
+# Newsletter-Seite (CoCo 27.12.2026, Thread „Anmeldeformular für den Infoabend bauen“): nur Deutsch.
+# Im Live-Bau erst, wenn config.NEWSLETTER["live"] steht; sonst NUR VORSCHAU wie oben.
+import formulare as _f
+from rahmen import Page as _Page
+_NL = [_Page("newsletter", "Newsletter · UMI Stuttgart",
+             "Neues aus der Praxis UMI Stuttgart per E-Mail: Termine, Info-Abende und Gesundheitswissen, höchstens einmal im Monat. Mit Bestätigungsklick, jederzeit abbestellbar.",
+             _f.newsletter_seite, crumbs=[(None, "Newsletter")])]
+if _f.newsletter_aktiv():
+    PAGES += _NL
+else:
+    NUR_VORSCHAU += [p.path for p in _NL]

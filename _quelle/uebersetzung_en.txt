@@ -5927,3 +5927,24 @@ EN: Spread over the year:
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 EN: 4 Mito Plus infusions and 3 H.E.L.P. apheresis sessions. Our doctor will set the dates together with you.
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+EN: 4.1 Registration for events (information evening)
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+EN: To register for our information evening, we ask for your first name, last name, telephone number, email address and the number of participants. We need this information to plan the seats and to reach you in case of changes (Art. 6(1)(b) GDPR). The form sends your details by email to our clinic and a confirmation to you; nothing is stored on the web server. We delete the registration no later than three months after the event, unless there is a further relationship with you.
+
+DE: 4.2 Newsletter
+EN: 4.2 Newsletter
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+EN: If you subscribe to our newsletter, we process your email address and, optionally, your name on the basis of your consent (Art. 6(1)(a) GDPR). We use the double opt-in procedure: you receive an email with a confirmation link, and you are only subscribed after clicking it. As proof of your consent, we store the time of registration and confirmation, the IP address at confirmation and the version of the consent text. We do not store unconfirmed registrations.
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+EN: We send the newsletter ourselves via our email account at Host Europe, without an external mailing service, and we do not track opens or clicks. You can withdraw your consent at any time: via the link in every newsletter, on the page
+
+DE: Newsletter abbestellen
+EN: Unsubscribe from the newsletter
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+EN: or with a short reply saying “Unsubscribe”. After you unsubscribe, we keep only your email address and the date of unsubscription so that we do not write to you again by mistake (Art. 6(1)(c) and (f) GDPR).

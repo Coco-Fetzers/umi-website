@@ -22,12 +22,17 @@ def schritte(items):
     return '<ol class="steps">' + "".join(f"<li><b>{t}</b>{x}</li>" for t, x in items) + "</ol>"
 
 
-def gutschein_hinweis(du=False):
+def gutschein_hinweis(du=False, nl=False):
+    """nl=True: darunter der Newsletter-Kasten (CoCo 27.12.2026, Wissens- und Longevity-Seiten; nur deutsch, nur wenn freigeschaltet)."""
+    extra = ""
+    if nl:
+        import formulare
+        extra = formulare.newsletter_hinweis(du)
     if du:
         t = "Du möchtest jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 50 €, einlösbar für alle Leistungen."
     else:
         t = "Sie möchten jemandem Zeit für Gesundheit schenken? Unsere Wertgutscheine gibt es ab 50 €, einlösbar für alle Leistungen."
-    return f"""<section class="tight"><div class="wrap"><div class="hint"><p>{t}</p>{a('gutscheine/', 'Zu den Gutscheinen', 'btn ghost small')}</div></div></section>"""
+    return f"""<section class="tight"><div class="wrap"><div class="hint"><p>{t}</p>{a('gutscheine/', 'Zu den Gutscheinen', 'btn ghost small')}</div></div></section>""" + extra
 
 
 def kosten_box(du=False, extra=""):

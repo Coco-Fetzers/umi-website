@@ -5897,3 +5897,24 @@ IT: Distribuite nell’anno:
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 IT: 4 infusioni Mito Plus e 3 sedute di aferesi H.E.L.P. Le date le stabilisce la nostra dottoressa insieme a Lei.
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+IT: 4.1 Iscrizione agli eventi (serata informativa)
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+IT: Per l’iscrizione alla nostra serata informativa chiediamo nome, cognome, numero di telefono, indirizzo e-mail e numero di partecipanti. Ci servono per pianificare i posti e per contattarvi in caso di modifiche (art. 6, par. 1, lett. b GDPR). Il modulo invia i vostri dati per e-mail al nostro centro e a voi una conferma; sul server web non viene salvato nulla. Cancelliamo l’iscrizione al più tardi tre mesi dopo l’evento, salvo che esista un ulteriore rapporto con voi.
+
+DE: 4.2 Newsletter
+IT: 4.2 Newsletter
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+IT: Se vi iscrivete alla nostra newsletter, trattiamo il vostro indirizzo e-mail e, facoltativamente, il vostro nome sulla base del vostro consenso (art. 6, par. 1, lett. a GDPR). Utilizziamo la procedura di double opt-in: ricevete un’e-mail con un link di conferma e siete iscritti solo dopo averlo cliccato. Come prova del consenso salviamo data e ora dell’iscrizione e della conferma, l’indirizzo IP al momento della conferma e la versione del testo di consenso. Le iscrizioni non confermate non vengono salvate.
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+IT: Inviamo la newsletter direttamente dalla nostra casella e-mail presso Host Europe, senza servizi di invio esterni, e non analizziamo aperture né clic. Potete revocare il consenso in qualsiasi momento: tramite il link presente in ogni newsletter, alla pagina
+
+DE: Newsletter abbestellen
+IT: Disiscriversi dalla newsletter
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+IT: oppure con una breve risposta «Disiscrivimi». Dopo la disiscrizione conserviamo solo il vostro indirizzo e-mail e la data della disiscrizione, per non scrivervi di nuovo per errore (art. 6, par. 1, lett. c e f GDPR).

@@ -5897,3 +5897,24 @@ ZH: 全年分布：
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 ZH: 4 次 Mito Plus 输液和 3 次 H.E.L.P. 血液分离。具体日期由我们的医生与您共同确定。
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+ZH: 4.1 活动报名（信息说明会）
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+ZH: 报名参加我们的信息说明会时，我们会询问您的名字、姓氏、电话号码、电子邮箱地址以及参加人数。我们需要这些信息来安排座位，并在有变动时联系您（GDPR 第 6 条第 1 款 b 项）。表单会将您的信息通过电子邮件发送至本诊所，并向您发送一封确认邮件；网站服务器上不保存任何数据。如无其他往来关系，我们最迟在活动结束三个月后删除报名信息。
+
+DE: 4.2 Newsletter
+ZH: 4.2 新闻通讯
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+ZH: 如果您订阅我们的新闻通讯，我们将基于您的同意处理您的电子邮箱地址以及您自愿提供的姓名（GDPR 第 6 条第 1 款 a 项）。我们采用双重确认（Double-Opt-in）程序：您会收到一封带有确认链接的邮件，点击后订阅才会生效。作为您同意的证明，我们保存报名和确认的时间、确认时的 IP 地址以及同意文本的版本。未确认的报名不予保存。
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+ZH: 我们通过在 Host Europe 的自有邮箱自行发送新闻通讯，不使用外部群发服务，也不统计打开或点击情况。您可以随时撤回同意：通过每期通讯中的链接、在以下页面
+
+DE: Newsletter abbestellen
+ZH: 退订新闻通讯
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+ZH: 或简短回复“退订”。退订后，我们只保留您的电子邮箱地址和退订日期，以免误再给您发邮件（GDPR 第 6 条第 1 款 c 项和 f 项）。

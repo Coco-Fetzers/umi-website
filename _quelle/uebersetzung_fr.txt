@@ -5897,3 +5897,24 @@ FR: Réparties sur l’année :
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 FR: 4 perfusions Mito Plus et 3 séances d’aphérèse H.E.L.P. Notre médecin fixe les dates avec vous.
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+FR: 4.1 Inscription aux événements (soirée d’information)
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+FR: Pour l’inscription à notre soirée d’information, nous demandons votre prénom, votre nom, votre numéro de téléphone, votre adresse e-mail et le nombre de participants. Ces informations nous servent à planifier les places et à vous joindre en cas de changement (art. 6, par. 1, point b du RGPD). Le formulaire envoie vos données par e-mail à notre cabinet et une confirmation à vous ; rien n’est enregistré sur le serveur web. Nous supprimons l’inscription au plus tard trois mois après l’événement, sauf s’il existe une autre relation avec vous.
+
+DE: 4.2 Newsletter
+FR: 4.2 Newsletter
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+FR: Si vous vous abonnez à notre newsletter, nous traitons votre adresse e-mail et, si vous le souhaitez, votre nom sur la base de votre consentement (art. 6, par. 1, point a du RGPD). Nous utilisons la procédure de double opt-in : vous recevez un e-mail avec un lien de confirmation, et vous n’êtes inscrit qu’après avoir cliqué dessus. Pour prouver votre consentement, nous enregistrons la date et l’heure de l’inscription et de la confirmation, l’adresse IP lors de la confirmation et la version du texte de consentement. Les inscriptions non confirmées ne sont pas enregistrées.
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+FR: Nous envoyons la newsletter nous-mêmes depuis notre boîte e-mail chez Host Europe, sans service d’envoi externe, et nous n’analysons ni les ouvertures ni les clics. Vous pouvez retirer votre consentement à tout moment : via le lien présent dans chaque newsletter, sur la page
+
+DE: Newsletter abbestellen
+FR: Se désabonner de la newsletter
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+FR: ou par une courte réponse « Désabonner ». Après votre désabonnement, nous conservons uniquement votre adresse e-mail et la date du désabonnement, afin de ne pas vous écrire à nouveau par erreur (art. 6, par. 1, points c et f du RGPD).

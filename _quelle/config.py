@@ -305,3 +305,32 @@ SCHLIESSZEIT_HINWEIS = {
         "zh": "本诊所12月24日至1月3日（含）休息，1月4日起恢复接诊。紧急情况请拨打医疗值班服务电话 {tel}。",
     },
 }
+
+# Info-Abend INUSpherese (CoCo 27.12.2026): Anmeldeformular statt E-Mail-Link, kleines Popup auf der Startseite.
+# Formular schickt über /formular/infoabend.php an info@ (Termin dort auch ändern!). Vorschau zeigt alles,
+# der Live-Bau nur, was hier auf live steht. Popup: ab "ab" (3 Wochen vorher), endet zum Beginn ("schluss").
+INFOABEND = {
+    "termin": "Dienstag, 26. Januar 2027, 17:00 Uhr",
+    "kurz": "26. Januar",
+    "schluss": "2027-01-26T17:00",
+    "endpoint": "formular/infoabend.php",
+    "max_personen": 6,
+    "formular_live": False,  # erst nach CoCos OK
+    "popup": {
+        "live": False,  # erst nach CoCos OK
+        "ab": "2027-01-05",
+        "titel": "Kostenloser Info-Abend",
+        "text": "INUSpherese® verstehen: Dienstag, 26. Januar, 17 Uhr in unserer Praxis. Vortrag und Zeit für Ihre Fragen.",
+        "knopf": "Jetzt anmelden",
+    },
+}
+
+# Newsletter ohne externes Tool (CoCo 10.12./27.12.2026): Anmeldung mit Bestätigungsklick (Double-Opt-in),
+# Nachweis als Mail an newsletter@. Text identisch mit NL_EINWILLIGUNG in formular/_gemeinsam.php halten.
+NEWSLETTER = {
+    "live": False,  # erst nach CoCos OK
+    "endpoint": "formular/newsletter.php",
+    "abmelden": "formular/newsletter-abmelden.php",
+}
+NEWSLETTER_EINWILLIGUNG = ("Ja, ich möchte den Newsletter von UMI Stuttgart per E-Mail erhalten (Neuigkeiten aus der Praxis, "
+                           "Veranstaltungen und Gesundheitswissen, höchstens einmal im Monat). Die Einwilligung kann ich jederzeit widerrufen.")

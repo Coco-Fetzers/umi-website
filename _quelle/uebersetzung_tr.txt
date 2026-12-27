@@ -5897,3 +5897,24 @@ TR: Yıla yayılmış olarak:
 
 DE: 4 Infusionen Mito Plus und 3 H.E.L.P.-Apheresen. Die Termine legt unsere Ärztin gemeinsam mit dir fest.
 TR: 4 Mito Plus infüzyonu ve 3 seans H.E.L.P. aferezi. Tarihleri hekimimiz sizinle birlikte belirler.
+
+DE: 4.1 Anmeldung zu Veranstaltungen (Info-Abend)
+TR: 4.1 Etkinliklere kayıt (bilgilendirme akşamı)
+
+DE: Für die Anmeldung zu unserem Info-Abend fragen wir Vorname, Nachname, Telefonnummer, E-Mail-Adresse und die Zahl der Teilnehmenden ab. Wir brauchen diese Angaben, um die Plätze zu planen und Sie bei Änderungen erreichen zu können (Art. 6 Abs. 1 lit. b DSGVO). Das Formular schickt Ihre Angaben per E-Mail an unsere Praxis und Ihnen eine Bestätigung; auf dem Webserver wird nichts gespeichert. Wir löschen die Anmeldung spätestens drei Monate nach der Veranstaltung, sofern keine weitere Beziehung zu Ihnen besteht.
+TR: Bilgilendirme akşamımıza kayıt için adınızı, soyadınızı, telefon numaranızı, e-posta adresinizi ve katılımcı sayısını soruyoruz. Bu bilgilere yerleri planlamak ve değişiklik olduğunda size ulaşabilmek için ihtiyaç duyuyoruz (GVKT md. 6 fıkra 1 b). Form, bilgilerinizi e-posta ile kliniğimize, size de bir onay gönderir; web sunucusunda hiçbir şey kaydedilmez. Sizinle başka bir ilişki olmadığı sürece kaydı en geç etkinlikten üç ay sonra sileriz.
+
+DE: 4.2 Newsletter
+TR: 4.2 Bülten
+
+DE: Wenn Sie unseren Newsletter bestellen, verarbeiten wir Ihre E-Mail-Adresse und freiwillig Ihren Namen auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Wir nutzen das Double-Opt-in-Verfahren: Sie erhalten eine E-Mail mit einem Bestätigungslink, erst nach dem Klick sind Sie angemeldet. Zum Nachweis Ihrer Einwilligung speichern wir den Zeitpunkt der Anmeldung und der Bestätigung, die IP-Adresse beim Bestätigen und die Fassung des Einwilligungstextes. Unbestätigte Anmeldungen speichern wir nicht.
+TR: Bültenimize abone olursanız, e-posta adresinizi ve isteğe bağlı olarak adınızı onayınıza dayanarak işleriz (GVKT md. 6 fıkra 1 a). Çift onay (double opt-in) yöntemini kullanırız: Size onay bağlantısı içeren bir e-posta gönderilir; aboneliğiniz ancak bağlantıya tıkladıktan sonra başlar. Onayınızın kanıtı olarak kayıt ve onay zamanını, onay sırasındaki IP adresini ve onay metninin sürümünü saklarız. Onaylanmamış kayıtları saklamayız.
+
+DE: Wir verschicken den Newsletter selbst über unser E-Mail-Postfach bei Host Europe, ohne externen Versanddienst, und werten weder Öffnungen noch Klicks aus. Sie können Ihre Einwilligung jederzeit widerrufen: über den Link in jedem Newsletter, auf der Seite
+TR: Bülteni harici bir gönderim hizmeti kullanmadan, Host Europe’taki kendi e-posta hesabımızdan kendimiz göndeririz; açılma veya tıklamaları ölçmeyiz. Onayınızı istediğiniz zaman geri alabilirsiniz: her bültendeki bağlantı ile, şu sayfada:
+
+DE: Newsletter abbestellen
+TR: Bülten aboneliğinden çık
+
+DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
+TR: ya da kısa bir “Abonelikten çık” yanıtı ile. Abonelikten çıktıktan sonra size yanlışlıkla tekrar yazmamak için yalnızca e-posta adresinizi ve çıkış tarihini saklarız (GVKT md. 6 fıkra 1 c ve f).
