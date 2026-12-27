@@ -324,9 +324,9 @@ INFOABEND.update({
     "schluss": "2027-01-26T17:00",
     "endpoint": "formular/infoabend.php",
     "max_personen": 6,
-    "formular_live": False,  # erst nach CoCos OK
+    "formular_live": True,  # CoCo Live-Freigabe 27.12.2026
     "popup": {
-        "live": False,  # erst nach CoCos OK
+        "live": True,  # CoCo Live-Freigabe 27.12.2026 (zeigt sich erst ab "ab")
         "ab": "2027-01-05",
         "titel": "Kostenloser Info-Abend",
         "text": "INUSpherese® verstehen: Dienstag, 26. Januar, 17 Uhr in unserer Praxis. Vortrag und Zeit für Ihre Fragen.",
@@ -337,7 +337,7 @@ INFOABEND.update({
 # Newsletter ohne externes Tool (CoCo 10.12./27.12.2026): Anmeldung mit Bestätigungsklick (Double-Opt-in),
 # Nachweis als Mail an newsletter@. Text identisch mit NL_EINWILLIGUNG in formular/_gemeinsam.php halten.
 NEWSLETTER = {
-    "live": False,  # erst nach CoCos OK
+    "live": True,  # CoCo Live-Freigabe 27.12.2026
     "endpoint": "formular/newsletter.php",
     "abmelden": "formular/newsletter-abmelden.php",
 }
