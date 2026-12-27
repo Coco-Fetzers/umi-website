@@ -1350,8 +1350,8 @@ TR: Fiyatlara ve paketlere bakın ↓
 DE: Erstgespräch vereinbaren
 TR: İlk görüşme için randevu al
 
-DE: Info-Abend am 13. Januar
-TR: 13 Ocak’ta bilgilendirme akşamı (Almanca)
+DE: Info-Abend am 26. Januar
+TR: 26 Ocak’ta bilgilendirme akşamı (Almanca)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 TR: Aferez tedavisi sırasında dinlenen hasta
@@ -1743,8 +1743,8 @@ TR: Birlikte size ön görüşmeden değerlendirmeye kadar eşlik ederler.
 DE: Kostenloser Info-Abend
 TR: Ücretsiz bilgilendirme akşamı (Almanca)
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-TR: Çarşamba, 13 Ocak 2027, saat 17:00
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+TR: Salı, 26 Ocak 2027, saat 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 TR: Bizi tanıyın: INUSpheresis®’in nasıl çalıştığını, laboratuvarda neyin ölçüldüğünü ve kimler için uygun olabileceğini anlatıyoruz. Yaklaşık 45 dakikalık sunum, ardından sorularınız için 30 dakika. Akşam Almanca yapılır.

@@ -248,9 +248,9 @@ MELDUNGEN = [
      f"""<p>Im November 2026 wurde die deutsche Leitlinie zu Long und Post COVID überarbeitet und auf die Stufe S2k gehoben. Sie enthält 34 Empfehlungen für Diagnostik und Behandlung, geordnet nach Beschwerden wie Erschöpfung, Konzentrationsstörungen und Schlafproblemen.</p>
 <p>Für Betroffene heißt das: Die Behandlung richtet sich nach den einzelnen Beschwerden, eine zugelassene ursächliche Therapie gibt es weiterhin nicht.</p>
 <p>Quelle: {ext('https://www.pneumologie.de/aktuelles-service/presse/pressemitteilungen/neue-s2k-leitlinie-long-post-covid-34-empfehlungen-fuer-die-klinische-praxis', 'Deutsche Gesellschaft für Pneumologie, 12.11.2026')} · {a('wissen/long-covid-me-cfs/', 'Unsere Wissensseite')}</p>"""),
-    ("aktuelles/2027-01-infoabend-inuspherese", "Dezember 2026", "Veranstaltung", "Infoabend am 13. Januar: So funktioniert die INUSpherese®",
+    ("aktuelles/2027-01-infoabend-inuspherese", "Dezember 2026", "Veranstaltung", "Infoabend am 26. Januar: So funktioniert die INUSpherese®",
      "Kostenloser Infoabend in unserer Praxis: Ablauf, Labordiagnostik und Kosten der Apherese, danach Zeit für Ihre Fragen.",
-     f"""<p>Am Mittwoch, 13. Januar 2027, um 17:00 Uhr erklären wir in unserer Praxis in Stuttgart-Vaihingen, wie die INUSpherese® funktioniert, was im Labor gemessen wird und wie eine Behandlung abläuft. Rund 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
+     f"""<p>Am Dienstag, 26. Januar 2027, um 17:00 Uhr erklären wir in unserer Praxis in Stuttgart-Vaihingen, wie die INUSpherese® funktioniert, was im Labor gemessen wird und wie eine Behandlung abläuft. Rund 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
 <p>Eintritt frei, Anmeldung erbeten unter {tel()} oder per E-Mail.</p>
 <p>{a('inuspherese-zentrum-stuttgart/#info-abend', 'Mehr zum Infoabend')}</p>"""),
 ]

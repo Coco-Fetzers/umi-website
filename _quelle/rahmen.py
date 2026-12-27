@@ -495,23 +495,42 @@ def footer():
 <div class="mobile-bar">{tel('btn ghost', 'Anrufen')}{book('Termin buchen')}</div>"""
 
 
-def clinic_ld():
-    return {
-        "@context": "https://schema.org", "@type": "MedicalClinic",
-        "name": "UMI Stuttgart", "alternateName": C.NAME_LANG,
+def clinic_ld(angebote=True):
+    """Praxisdaten (schema.org) auf jeder Seite (CoCo 27.12.2026). Nur Angaben, die auch sichtbar auf der Website stehen:
+    Adresse, Zeiten, Kontakt, Google-Profil, Ärztin, Leistungen mit Circa-Preisen (aus derselben Quelle wie die
+    Preisübersicht). Keine Krankheiten, keine Wirkversprechen, keine eigenen Bewertungen."""
+    tage, von, bis = C.OEFFNUNGSZEITEN_SPEZ
+    ld = {
+        "@context": "https://schema.org", "@type": "MedicalClinic", "@id": C.DOMAIN + "/#praxis",
+        "name": "UMI Stuttgart", "alternateName": [C.NAME_LANG, "Umweltmedizinisches Institut Stuttgart", "UMI Stuttgart GmbH"],
         "url": C.DOMAIN + "/", "telephone": C.TEL_INTL, "email": C.MAIL,
+        "logo": C.DOMAIN + "/assets/img/apple-touch-icon.png",
+        "image": C.DOMAIN + "/assets/img/fotos/praxis-empfang-schild-gross.jpg",
         "address": {"@type": "PostalAddress", "streetAddress": C.STRASSE,
                     "postalCode": C.PLZ, "addressLocality": "Stuttgart",
                     "addressRegion": "Baden-Württemberg", "addressCountry": "DE"},
+        "geo": {"@type": "GeoCoordinates", "latitude": C.GEO[0], "longitude": C.GEO[1]},
+        "hasMap": C.GOOGLE_PROFIL,
         "openingHours": C.OEFFNUNGSZEITEN_LD,
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": tage, "opens": von, "closes": bis}],
+        "currenciesAccepted": "EUR",
         "medicalSpecialty": ["Umweltmedizin", "Innere Medizin"],
+        "employee": [{"@type": "Person", "name": "Namrata Kafle", "jobTitle": "Ärztin, Innere Medizin",
+                      "url": C.DOMAIN + "/ueber-uns/namrata-kafle/"}],
         "availableService": [
-            {"@type": "MedicalTherapy", "name": "INUSpherese", "alternateName": "Blutwäsche"},
-            {"@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese"},
+            {"@type": "MedicalTherapy", "name": "INUSpherese", "alternateName": "Blutwäsche",
+             "url": C.DOMAIN + "/inuspherese-zentrum-stuttgart/"},
+            {"@type": "MedicalTherapy", "name": "H.E.L.P.-Apherese", "alternateName": "HELP-Apherese",
+             "url": C.DOMAIN + "/medizin/help-apherese/"},
             {"@type": "MedicalTherapy", "name": "Ganzkörperhyperthermie",
-             "alternateName": ["Fieberbett", "Fiebertherapie"]}],
-        "sameAs": [C.INSTAGRAM, C.FACEBOOK, C.DOCTOLIB],
+             "alternateName": ["Fieberbett", "Fiebertherapie"], "url": C.DOMAIN + "/ganzkoerperhyperthermie/"}],
+        "potentialAction": {"@type": "ReserveAction", "target": C.DOCTOLIB, "name": "Termin online buchen (Doctolib)"},
+        "sameAs": [C.GOOGLE_PROFIL, C.INSTAGRAM, C.FACEBOOK, C.DOCTOLIB],
     }
+    if angebote:
+        import seiten_pakete
+        ld["hasOfferCatalog"] = seiten_pakete.angebote_ld()
+    return ld
 
 
 def crumbs_html(page):
@@ -541,8 +560,7 @@ def render(page):
     extra_ld = []
     if isinstance(body, tuple):
         body, extra_ld = body
-    lds = [clinic_ld()] if page.path == "" else []
-    lds += page.jsonld + extra_ld
+    lds = [clinic_ld()] + page.jsonld + extra_ld
     cl = crumbs_ld(page)
     if cl:
         lds.append(cl)
@@ -589,7 +607,7 @@ def render(page):
         for lang, ziel in _ALT[page.path].items():
             _current["path"] = ziel
             b = sprachen.uebersetze(body, lang, page.path, ziel, rel)
-            ld = [clinic_ld()] if page.path == "" else []
+            ld = [clinic_ld(angebote=False)]  # Preise mit deutschen Namen nur auf den deutschen Seiten
             f = sprachen.faq_ld(b)
             if f:
                 ld.append(f)
@@ -793,6 +811,10 @@ def extras(pages):
             f.write("# Vorschau: nicht indexieren\nUser-agent: *\nDisallow: /\n")
         else:
             f.write(f"User-agent: *\nAllow: /\n\nSitemap: {C.DOMAIN}/sitemap.xml\n")
+    # llms.txt für KI-Suchen (CoCo 27.12.2026), Preise aus derselben Quelle wie die Preisübersicht
+    import llms
+    with open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write(llms.text())
     # sitemap.xml
     urls = "".join(f"<url><loc>{C.DOMAIN}/{p.path + '/' if p.path else ''}</loc></url>\n"
                    for p in pages if p.path != "404" and p.path not in NOINDEX)

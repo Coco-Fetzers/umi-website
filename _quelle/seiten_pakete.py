@@ -2,6 +2,7 @@
 Preise kommen aus config.PREISE (None = Platzhalter „ab … €“)."""
 from rahmen import Page, a, book, tel, price
 import config as C
+import re
 from bausteine import hero, liste, gutschein_hinweis
 
 GKHT = "Ganzkörperhyperthermie"
@@ -512,7 +513,9 @@ def _lab(paket):
     return _nb(lab if lab.startswith("ab") else "ca. " + lab)
 
 
-def preisuebersicht():
+def _listen():
+    """Zeilen der Preisübersicht (/kosten/, /longevity/preise/). Auch Quelle für die strukturierten Daten und llms.txt,
+    damit dort nur steht, was sichtbar auf der Website steht (CoCo 27.12.2026)."""
     L = "labordiagnostik/#"
     labor = [
         (L + "umi-kernprofil", "UMI Kernprofil", "rund 35 Laborwerte, Grundlage für beide Linien", _lab("UMI Kompass Plus")),
@@ -559,6 +562,12 @@ def preisuebersicht():
     infusionen = [("longevity/nad-infusion/" if k == "nad" else "longevity/infusionen/", n, i,
                    "ca.&nbsp;" + _nb(C.INFUSIONSPREISE[k])) for n, i, k in SL.INFUSIONEN]
 
+    return labor, checks, therapien, pakete, kurz, infusionen
+
+
+def preisuebersicht():
+    labor, checks, therapien, pakete, kurz, infusionen = _listen()
+
     def tab(rows):
         tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
         return f'<table class="price-table" style="margin-top:16px"><tr><th>Angebot</th><th>Preis</th></tr>{tr}</table>'
@@ -588,3 +597,62 @@ def preisuebersicht():
         '<section class="tight"><div class="wrap narrow"><p class="small muted">Alle Preise sind Circa-Preise nach der Gebührenordnung für Ärzte (GOÄ), '
         'der Betrag richtet sich nach dem tatsächlichen Umfang. Beratung Pflanzenwissen inkl. MwSt., keine GOÄ-Leistung.</p></div></section>',
     ])
+
+
+# ------------------------------------------------------------ Preise für strukturierte Daten und llms.txt (CoCo 27.12.2026)
+# Quelle sind dieselben Zeilen wie die sichtbare Preisübersicht (_listen), Preise bleiben „ca.“ und „nach GOÄ“.
+GOAE_HINWEIS = "Circa-Preis, Abrechnung nach GOÄ"
+
+
+def _zahlen(text):
+    import html as _h
+    t = _h.unescape(re.sub(r"<[^>]+>", "", text)).replace("\xa0", " ")
+    return [int(z.replace(".", "")) for z in re.findall(r"(\d[\d.]*)\s*€", t)], t
+
+
+def angebote():
+    """[(Gruppe, Name, Pfad, min, max, Hinweis)] für alles, was die Preisübersicht mit Preis zeigt."""
+    labor, checks, therapien, pakete, kurz, infusionen = _listen()
+    out = []
+
+    def dazu(gruppe, name, pfad, anzeige, hinweis=GOAE_HINWEIS):
+        z, t = _zahlen(anzeige)
+        if not z:
+            return
+        if "zzgl" in t:
+            hinweis += ", zzgl. Labor je nach Fragestellung"
+        out.append((gruppe, name, pfad, min(z), max(z), hinweis))
+
+    for t, n, d in checks:
+        dazu("Check-ups", n, t, C.PAKET_PREISE_NEU[n][0])
+    for t, n, d, p in infusionen:
+        dazu("Infusionen", "NAD+-Infusion" if n.startswith("NAD") else (n if "Infusion" in n else f"Infusion {n}"), t, p,
+             GOAE_HINWEIS + ", inkl. kurzem ärztlichem Gespräch")
+    for t, n, d, p in therapien:
+        if "Heilpraktikerin" in d:  # Akupunktur: nur telefonisch, Heilpraktikerin verlässt UMI Ende 2026
+            continue
+        dazu("Therapien", n + (f" ({d})" if d and "Kur" in d else ""), t, p,
+             "inkl. MwSt., keine GOÄ-Leistung" if n == "Pflanzenwissen" else GOAE_HINWEIS)
+    for t, n in pakete:
+        v = C.PAKET_PREISE_NEU[n][0] if n in C.PAKET_PREISE_NEU else (C.PREISE.get(_key(n)) or "")
+        zusatz = getattr(C, "PAKET_PREIS_ZUSATZ", {}).get(n)
+        dazu("Behandlungspakete", f"Behandlungspaket {n}", t, v, GOAE_HINWEIS + (f", {zusatz}" if zusatz else ""))
+    return out
+
+
+def angebote_ld():
+    """OfferCatalog für schema.org (nur deutsche Seiten)."""
+    gruppen = {}
+    for g, n, pfad, lo, hi, hinweis in angebote():
+        url = C.DOMAIN + "/" + pfad
+        if lo == hi:
+            ps = {"@type": "PriceSpecification", "price": lo, "priceCurrency": "EUR", "description": "ca. " + f"{lo:,}".replace(",", ".") + " € · " + hinweis}
+        else:
+            ps = {"@type": "PriceSpecification", "minPrice": lo, "maxPrice": hi, "priceCurrency": "EUR", "description": hinweis}
+        if "zzgl. Labor" in hinweis and lo == hi:
+            ps = {"@type": "PriceSpecification", "minPrice": lo, "priceCurrency": "EUR", "description": "ab ca. " + f"{lo:,}".replace(",", ".") + " € · " + hinweis}
+        gruppen.setdefault(g, []).append({"@type": "Offer", "url": url, "priceCurrency": "EUR", "priceSpecification": ps,
+                                          "itemOffered": {"@type": "Service", "name": n}})
+    return {"@type": "OfferCatalog", "name": "Leistungen und Circa-Preise (Abrechnung nach GOÄ)",
+            "url": C.DOMAIN + "/kosten/",
+            "itemListElement": [{"@type": "OfferCatalog", "name": g, "itemListElement": o} for g, o in gruppen.items()]}

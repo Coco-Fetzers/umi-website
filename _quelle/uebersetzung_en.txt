@@ -1374,8 +1374,8 @@ EN: See prices and packages ↓
 DE: Erstgespräch vereinbaren
 EN: Book an initial consultation
 
-DE: Info-Abend am 13. Januar
-EN: Information evening on 13 January (in German)
+DE: Info-Abend am 26. Januar
+EN: Information evening on 26 January (in German)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 EN: Patient relaxing during an apheresis treatment
@@ -1767,8 +1767,8 @@ EN: Together they accompany you from the preliminary consultation to the evaluat
 DE: Kostenloser Info-Abend
 EN: Free information evening (in German)
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-EN: Wednesday, 13 January 2027, 5:00 pm
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+EN: Tuesday, 26 January 2027, 5:00 pm
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 EN: Get to know us: we explain how INUSpheresis® works, what is measured in the lab and who it might be suitable for. About 45 minutes of talk, followed by 30 minutes for your questions. The evening is held in German.

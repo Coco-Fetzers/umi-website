@@ -1350,8 +1350,8 @@ RU: Цены и пакеты ↓
 DE: Erstgespräch vereinbaren
 RU: Записаться на первичную консультацию
 
-DE: Info-Abend am 13. Januar
-RU: Информационный вечер 13 января (на немецком)
+DE: Info-Abend am 26. Januar
+RU: Информационный вечер 26 января (на немецком)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 RU: Пациентка отдыхает во время процедуры афереза
@@ -1743,8 +1743,8 @@ RU: Вместе они сопровождают Вас от предварит�
 DE: Kostenloser Info-Abend
 RU: Бесплатный информационный вечер (на немецком)
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-RU: Среда, 13 января 2027 года, 17:00
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+RU: Вторник, 26 января 2027 года, 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 RU: Познакомьтесь с нами: мы расскажем, как работает INUSpheresis®, что измеряется в лаборатории и кому она может подойти. Около 45 минут доклада, затем 30 минут на Ваши вопросы. Вечер проходит на немецком языке.
