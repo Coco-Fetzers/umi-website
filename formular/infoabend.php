@@ -61,15 +61,21 @@ $gast = "Guten Tag $vorname $nachname,\n\n"
       . "Wann: " . IA_TERMIN . "\nWo: " . IA_ORT . "\nAngemeldet: $pers\n"
       . "Dauer: etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen\n\n"
       . "Falls Sie doch nicht kommen können, antworten Sie einfach kurz auf diese E-Mail oder rufen Sie uns an: " . UMI_TELEFON . ".\n\n"
-      . ($nl_link ? nl_bestaetigungstext($nl_link) . "\n\n" : '')
       . "Mit freundlichen Grüßen\nIhr Team von UMI Stuttgart\n\n" . UMI_FUSS;
 $ok2 = umi_mail($email, $vor . 'Ihre Anmeldung zum Info-Abend am ' . IA_KURZ . ' – UMI Stuttgart', $gast, UMI_INFO);
+
+// Newsletter-Bestätigung als eigene Mail, getrennt von der Anmeldebestätigung (Double-Opt-in)
+if ($nl_link) {
+    umi_mail($email, $vor . 'Bitte bestätigen Sie Ihre Newsletter-Anmeldung – UMI Stuttgart',
+        "Guten Tag $vorname $nachname,\n\n" . nl_bestaetigungstext($nl_link) . "\n\n"
+        . "Ihre Anmeldung zum Info-Abend gilt unabhängig davon.\n\nMit freundlichen Grüßen\nIhr Team von UMI Stuttgart\n\n" . UMI_FUSS, UMI_NEWSLETTER);
+}
 
 if ($ok1) {
     $e = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
     umi_seite('Danke für Ihre Anmeldung', '<p>Wir haben Sie für den Info-Abend am <b>' . IA_TERMIN . '</b> angemeldet (' . htmlspecialchars($pers) . ').</p>'
         . ($ok2 ? "<p>Eine Bestätigung ist unterwegs an $e. Bitte schauen Sie auch im Spam-Ordner nach.</p>" : '')
-        . ($nl_link ? '<p>Für den Newsletter finden Sie in dieser E-Mail einen Bestätigungslink. Erst mit dem Klick darauf sind Sie angemeldet.</p>' : ''), true);
+        . ($nl_link ? '<p>Für den Newsletter schicken wir Ihnen eine zweite E-Mail mit Bestätigungslink. Erst mit der Bestätigung sind Sie angemeldet.</p>' : ''), true);
 }
 umi_seite('Senden fehlgeschlagen', '<p>Ihre Anmeldung konnte gerade nicht automatisch gesendet werden. Bitte melden Sie sich telefonisch an: '
     . UMI_TELEFON . ', oder per E-Mail an <a href="mailto:' . UMI_INFO . '">' . UMI_INFO . '</a>.</p>', false);
