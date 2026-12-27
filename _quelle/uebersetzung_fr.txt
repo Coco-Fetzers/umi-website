@@ -1350,8 +1350,8 @@ FR: Voir les prix et forfaits ↓
 DE: Erstgespräch vereinbaren
 FR: Prendre rendez-vous pour une première consultation
 
-DE: Info-Abend am 13. Januar
-FR: Soirée d’information le 13 janvier (en allemand)
+DE: Info-Abend am 26. Januar
+FR: Soirée d’information le 26 janvier (en allemand)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 FR: Patiente détendue pendant une aphérèse
@@ -1743,8 +1743,8 @@ FR: Ensemble, elles vous accompagnent de la consultation préalable à l’éval
 DE: Kostenloser Info-Abend
 FR: Soirée d’information gratuite (en allemand)
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-FR: Mercredi 13 janvier 2027, 17 h
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+FR: Mardi 26 janvier 2027, 17 h
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 FR: Faites notre connaissance : nous expliquons le fonctionnement de l’INUSpheresis®, ce qui est mesuré en laboratoire et à qui elle pourrait convenir. Environ 45 minutes d’exposé, puis 30 minutes pour vos questions. La soirée se déroule en allemand.

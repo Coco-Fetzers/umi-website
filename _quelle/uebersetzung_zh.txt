@@ -1350,8 +1350,8 @@ ZH: 查看价格和套餐 ↓
 DE: Erstgespräch vereinbaren
 ZH: 预约首诊
 
-DE: Info-Abend am 13. Januar
-ZH: 1 月 13 日信息说明会（德语）
+DE: Info-Abend am 26. Januar
+ZH: 1 月 26 日信息说明会（德语）
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 ZH: 患者在血液分离治疗中放松
@@ -1743,8 +1743,8 @@ ZH: 她们共同陪伴您从预先咨询到结果评估。
 DE: Kostenloser Info-Abend
 ZH: 免费信息说明会（德语）
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-ZH: 2027 年 1 月 13 日（周三）17:00
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+ZH: 2027 年 1 月 26 日（周二）17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 ZH: 欢迎了解我们：我们将介绍 INUSpheresis® 的原理、实验室检测哪些指标以及可能适合哪些人。约 45 分钟讲解，随后 30 分钟答疑。说明会以德语进行。

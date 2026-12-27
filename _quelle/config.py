@@ -13,8 +13,12 @@ BASIS_LIVE = "/"
 
 # ------------------------------------------------------------ Kontakt
 NAME_LANG = "UMI Stuttgart – Umweltmedizinisches Institut"
-# Google-Bewertungen (CoCo 08.12.2026): nur verlinken, keine Zitate. Bei Gelegenheit durch den Rezensionen-Link aus dem Unternehmensprofil ersetzen.
-GOOGLE_BEWERTUNGEN = "https://www.google.com/maps/search/?api=1&query=UMI+Stuttgart+Umweltmedizinisches+Institut+Schulze-Delitzsch-Str.+38+70565+Stuttgart"
+# Google-Unternehmensprofil (Hauptprofil, Place-ID aus dem Bewertungs-Link vom 20.12.2026). Kartenlinks führen direkt dorthin (CoCo 27.12.2026).
+GOOGLE_PLACE_ID = "ChIJfUbAUK_dmUcRroMcyS8Qp4Y"
+GOOGLE_PROFIL = "https://www.google.com/maps/search/?api=1&query=UMI+Stuttgart+%E2%80%93+Umweltmedizinisches+Institut&query_place_id=" + GOOGLE_PLACE_ID
+GOOGLE_BEWERTUNGEN = GOOGLE_PROFIL
+# Koordinaten des Gebäudes Schulze-Delitzsch-Straße 38 (OpenStreetMap), für die strukturierten Daten
+GEO = (48.7204, 9.1271)
 STRASSE = "Schulze-Delitzsch-Str. 38"
 PLZ = "70565"
 ORT_LANG = "Stuttgart"  # Adresse ohne Stadtteil (CoCo 19.12.2026), „Vaihingen“ nur im Fließtext
@@ -31,6 +35,12 @@ WIDERRUF_ENDPOINT = None  # nach Go-live auf PHP-Webspace: "widerruf/senden.php"
 # PRÜFEN: Die heutige Seite nennt meist Mo–Fr 8:30–16:30, das Impressum Fr nur bis 12:00.
 OEFFNUNGSZEITEN = "Montag bis Freitag, 8:30 bis 16:30 Uhr"
 OEFFNUNGSZEITEN_LD = "Mo-Fr 08:30-16:30"
+OEFFNUNGSZEITEN_SPEZ = (["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "08:30", "16:30")
+
+# Kostenloser Info-Abend INUSpherese (CoCo 27.12.2026: verschoben vom 13.01. auf Dienstag, 26.01.2027, Uhrzeit wie bisher).
+# Texte auf der INUSpherese-Seite (seiten_medizin.py) und in uebersetzung_xx.txt bei einer Änderung mit anpassen.
+INFOABEND = {"beginn": "2027-01-26T17:00:00+01:00", "ende": "2027-01-26T18:15:00+01:00", "datum_kurz": "26.01.2027",
+             "anzeige": "Dienstag, 26. Januar 2027, 17:00 Uhr"}
 INSTAGRAM = "https://www.instagram.com/umistuttgart/"
 FACEBOOK = "https://www.facebook.com/umistuttgart/"
 
@@ -309,9 +319,8 @@ SCHLIESSZEIT_HINWEIS = {
 # Info-Abend INUSpherese (CoCo 27.12.2026): Anmeldeformular statt E-Mail-Link, kleines Popup auf der Startseite.
 # Formular schickt über /formular/infoabend.php an info@ (Termin dort auch ändern!). Vorschau zeigt alles,
 # der Live-Bau nur, was hier auf live steht. Popup: ab "ab" (3 Wochen vorher), endet zum Beginn ("schluss").
-INFOABEND = {
-    "termin": "Dienstag, 26. Januar 2027, 17:00 Uhr",
-    "kurz": "26. Januar",
+# Ergänzt das INFOABEND oben (Datum/Anzeige stehen dort).
+INFOABEND.update({
     "schluss": "2027-01-26T17:00",
     "endpoint": "formular/infoabend.php",
     "max_personen": 6,
@@ -323,7 +332,7 @@ INFOABEND = {
         "text": "INUSpherese® verstehen: Dienstag, 26. Januar, 17 Uhr in unserer Praxis. Vortrag und Zeit für Ihre Fragen.",
         "knopf": "Jetzt anmelden",
     },
-}
+})
 
 # Newsletter ohne externes Tool (CoCo 10.12./27.12.2026): Anmeldung mit Bestätigungsklick (Double-Opt-in),
 # Nachweis als Mail an newsletter@. Text identisch mit NL_EINWILLIGUNG in formular/_gemeinsam.php halten.

@@ -536,7 +536,7 @@ Bestellt am (*):<br>Name des/der Verbraucher(s):<br>Anschrift des/der Verbrauche
 
 def start():
     return f"""
-<section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', '', lazy=False)}<div class="wrap">
+<section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', 'Schild Umweltmedizinisches Institut Stuttgart am Empfang', lazy=False)}<div class="wrap">
 <span class="eyebrow nur-desktop">Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen</span>
 <h1>Medizin, die nach Ursachen sucht. <em>Prävention für langfristige Gesundheit.</em></h1>
 <p class="lead">UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>
@@ -544,9 +544,9 @@ def start():
 </div></section>
 
 <section><div class="wrap"><div class="doors" style="margin-top:0">
-<a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
+<a class="door med" href="{a_rel('medizin/')}">{bild('arztgespraech.jpg', 'Ärztliches Gespräch am Schreibtisch')}<span class="line-name">UMI Medizin</span><h2>Ich habe Beschwerden</h2>
 <p>Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht. Mit Apherese, Wärmetherapie und Naturheilkunde.</p><span class="go">Ursachen finden →</span></a>
-<a class="door lon" href="{a_rel('longevity/')}">{bild('longevity-weite.jpg')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
+<a class="door lon" href="{a_rel('longevity/')}">{bild('longevity-weite.jpg', 'Frau steht mit ausgebreiteten Armen in der Natur')}<span class="line-name">UMI Longevity</span><h2>Ich will gesund bleiben</h2>
 <p>Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen, mit einem Plan, der zu deinem Alltag passt.</p><span class="go">Wissen, wo du stehst →</span></a>
 </div></div></section>
 
@@ -572,10 +572,10 @@ def start():
 
 {_start_aktuelles()}<section><div class="wrap"><span class="eyebrow">So arbeiten wir</span><h2>Zuhören, genau hinschauen, gemeinsam planen</h2>
 <div class="grid g4" style="margin-top:28px">
-<div class="card"><span class="tag">01</span>{icon('gespraech')}<h3>Gespräch</h3><p>Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.</p>{foto('praxis-sprechzimmer-1.jpg')}</div>
-<div class="card"><span class="tag">02</span>{icon('diagnostik')}<h3>Diagnostik</h3><p>Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.</p>{foto('labor-mikroskop.jpg')}</div>
-<div class="card"><span class="tag">03</span>{icon('plan')}<h3>Plan</h3><p>Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.</p>{foto('aerztin-notizen.jpg')}</div>
-<div class="card"><span class="tag">04</span>{icon('begleitung')}<h3>Begleitung</h3><p>Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.</p>{foto('infusion.jpg')}</div>
+<div class="card"><span class="tag">01</span>{icon('gespraech')}<h3>Gespräch</h3><p>Ausführlich, mit Zeit für Ihre Geschichte und Ihre Fragen.</p>{foto('praxis-sprechzimmer-1.jpg', 'Sprechzimmer der Praxis UMI Stuttgart')}</div>
+<div class="card"><span class="tag">02</span>{icon('diagnostik')}<h3>Diagnostik</h3><p>Rund 500 Laborwerte, Untersuchung und Messungen, die über den Routine-Check hinausgehen.</p>{foto('labor-mikroskop.jpg', 'Mikroskop im Labor')}</div>
+<div class="card"><span class="tag">03</span>{icon('plan')}<h3>Plan</h3><p>Ein schriftlicher Plan, auf Wunsch mit Kostenvoranschlag. Sie entscheiden in Ruhe.</p>{foto('aerztin-notizen.jpg', 'Ärztin notiert Werte auf einem Klemmbrett')}</div>
+<div class="card"><span class="tag">04</span>{icon('begleitung')}<h3>Begleitung</h3><p>Therapie, Kontrolle und Folgetermine, mit festen Ansprechpartnerinnen.</p>{foto('infusion.jpg', 'Frau im Bademantel entspannt bei einer Infusion')}</div>
 </div></div></section>
 
 <section class="bg-white"><div class="wrap"><span class="eyebrow">Unser Team</span><h2>Ärztin, Heilpraktikerin und examinierte Krankenschwestern mit Apherese-Erfahrung</h2>
@@ -680,7 +680,7 @@ def besuch():
     f'Sie finden uns in Stuttgart-Vaihingen, {C.STRASSE}. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.',
     book() + tel('btn ghost', 'Anrufen'))}
 <section class="bg-white"><div class="wrap"><div class="grid g3">
-<div class="box"><h3>Adresse</h3><p>{C.NAME_LANG}<br>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Schulze-Delitzsch-Str.+38+70565+Stuttgart" rel="noopener" target="_blank">In Google Maps öffnen</a></p></div>
+<div class="box"><h3>Adresse</h3><p>{C.NAME_LANG}<br>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p><a href="{C.GOOGLE_PROFIL.replace('&', '&amp;')}" rel="noopener" target="_blank">In Google Maps öffnen</a></p></div>
 <div class="box"><h3>Mit Bus und Bahn</h3><p>Angaben zu Haltestelle und Fußweg folgen.</p></div>
 <div class="box"><h3>Mit dem Auto</h3><p>Angaben zum Parken folgen.</p></div>
 </div></div></section>

@@ -330,7 +330,7 @@ def apherese():
     t2 = "".join(f"""<div class="stoff filter"><span class="nr">{i}</span><h3>{n}</h3><p class="sub">{s}</p><p>{m}</p></div>""" for i, (n, s, w, k, m) in enumerate(STOFFE, 1))
     fr = "".join(f'<li>{q}</li>' for q in FRAGEN)
     vt = "".join(f'<tr><td><b>{n}</b></td><td style="white-space:normal;font-weight:400">{k}</td><td style="white-space:normal">{u.replace('{HELP_LINK}', a('medizin/help-apherese/', 'Mehr zur H.E.L.P.-Apherese'))}</td></tr>' for n, k, u in VERFAHREN)
-    anmeldung = f"mailto:{C.MAIL}?subject=Anmeldung%20Info-Abend%20INUSpherese%2013.01.2027"
+    anmeldung = f"mailto:{C.MAIL}?subject=Anmeldung%20Info-Abend%20INUSpherese%20" + C.INFOABEND["datum_kurz"]
     # Anmeldeformular (CoCo 27.12.2026): deutsche Seite mit Formular, Sprachfassungen behalten Mail/Telefon
     import formulare
     from rahmen import nur_de, nur_fremd
@@ -344,7 +344,7 @@ def apherese():
 
     body = f"""{hero('Apherese in Stuttgart · INUSpherese-Zentrum', 'INUSpherese®-Zentrum Stuttgart<span class="h1-sub">Blutplasma filtern, Belastungsstoffe reduzieren</span>',
     'Bei der INUSpherese®, umgangssprachlich oft „Blutwäsche“ genannt, wird Ihr Blutplasma außerhalb des Körpers durch einen feinen Spezialfilter geleitet und wieder zurückgeführt. Der Filter hält große Eiweiße, Fette und daran gebundene Stoffe zurück. Was im Filter bleibt, lässt sich im Labor untersuchen. Im Raum Stuttgart sind wir der einzige Anbieter der INUSpherese®.',
-    book('Erstgespräch vereinbaren', url=dtermin('inus_beratung')) + a('#info-abend', 'Info-Abend am 13. Januar', 'btn ghost'), 'dach',
+    book('Erstgespräch vereinbaren', url=dtermin('inus_beratung')) + a('#info-abend', 'Info-Abend am 26. Januar', 'btn ghost'), 'dach',
     '<ul class="pills"><li>Filtration des eigenen Plasmas, ohne Ersatzlösung</li><li>Ambulant, etwa 2 bis 3 Stunden</li><li>Wichtige Eiweiße und Elektrolyte bleiben erhalten</li></ul><p class="sprung"><a href="#pakete">Preise und Pakete ansehen ↓</a></p>')}
 
 <section class="tight bg-dark"><div class="wrap"><p class="claim">Seit 2023 zertifizierter INUS-Partner. Einziges INUSpherese-Zentrum im Raum Stuttgart, in enger Zusammenarbeit mit dem INUS Medical Center in Cham, wo das Verfahren entwickelt wurde.</p></div></section>
@@ -425,14 +425,27 @@ def apherese():
 </div></div></section>
 
 <section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
-<div><span class="eyebrow">Kostenloser Info-Abend</span><h2>Mittwoch, 13. Januar 2027, 17:00 Uhr</h2>
+<div><span class="eyebrow">Kostenloser Info-Abend</span><h2>{C.INFOABEND['anzeige']}</h2>
 <p>Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
 {ia_knoepfe}</div>
 <div class="box"><h3>Programm</h3>{liste(['Vorstellung Praxis und Team', 'Was ist Umweltmedizin?', 'Was sich im Blut ansammeln kann', 'So funktioniert die INUSpherese®', 'Was ergänzend möglich ist'])}</div>
 </div>{ia_formular}</div></section>
 {fh}
 <section class="tight"><div class="wrap"><div class="hint"><p><b>Ob die INUSpherese® zu Ihnen passt, entscheiden wir gemeinsam,</b> nach einem ärztlichen Gespräch und mit Blick auf Ihre Werte.</p>{book('Erstgespräch vereinbaren', 'btn', url=dtermin('inus_beratung'))}</div></div></section>"""
-    return body, [fld, proc]
+    # Info-Abend als Veranstaltung (schema.org), Angaben wie im sichtbaren Abschnitt #info-abend (CoCo 27.12.2026)
+    adr = {"@type": "PostalAddress", "streetAddress": C.STRASSE, "postalCode": C.PLZ, "addressLocality": "Stuttgart", "addressCountry": "DE"}
+    event = {"@context": "https://schema.org", "@type": "Event", "name": "Kostenloser Info-Abend INUSpherese",
+             "description": "Wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.",
+             "startDate": C.INFOABEND["beginn"], "endDate": C.INFOABEND["ende"],
+             "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+             "inLanguage": "de", "isAccessibleForFree": True,
+             "location": {"@type": "Place", "name": "UMI Stuttgart", "address": adr},
+             "organizer": {"@type": "Organization", "name": "UMI Stuttgart", "url": C.DOMAIN + "/"},
+             "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR", "availability": "https://schema.org/InStock",
+                        "url": C.DOMAIN + "/inuspherese-zentrum-stuttgart/#info-abend"},
+             "url": C.DOMAIN + "/inuspherese-zentrum-stuttgart/#info-abend",
+             "image": C.DOMAIN + "/assets/img/fotos/inuspherese-behandlung.jpg"}
+    return body, [fld, proc, event]
 
 
 def help_apherese():

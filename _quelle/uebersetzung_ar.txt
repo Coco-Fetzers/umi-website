@@ -1350,8 +1350,8 @@ AR: الأسعار والباقات ↓
 DE: Erstgespräch vereinbaren
 AR: حجز استشارة أولى
 
-DE: Info-Abend am 13. Januar
-AR: أمسية إعلامية في 13 يناير (بالألمانية)
+DE: Info-Abend am 26. Januar
+AR: أمسية إعلامية في 26 يناير (بالألمانية)
 
 DE: Patientin entspannt während einer Apherese-Behandlung
 AR: مريضة تسترخي أثناء علاج بفصادة البلازما
@@ -1743,8 +1743,8 @@ AR: ترافقانكم معًا من الاستشارة التمهيدية حت�
 DE: Kostenloser Info-Abend
 AR: أمسية إعلامية مجانية (بالألمانية)
 
-DE: Mittwoch, 13. Januar 2027, 17:00 Uhr
-AR: الأربعاء 13 يناير 2027، الساعة 17:00
+DE: Dienstag, 26. Januar 2027, 17:00 Uhr
+AR: الثلاثاء 26 يناير 2027، الساعة 17:00
 
 DE: Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.
 AR: تعرّفوا علينا: نشرح كيف تعمل INUSpheresis® وما الذي يُقاس في المختبر ولمن قد تكون مناسبة. نحو 45 دقيقة من العرض، ثم 30 دقيقة لأسئلتكم. تُعقد الأمسية باللغة الألمانية.
