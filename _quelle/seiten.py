@@ -52,3 +52,6 @@ if _f.newsletter_aktiv():
     PAGES += _NL
 else:
     NUR_VORSCHAU += [p.path for p in _NL]
+
+# Farbentwurf Tangerine Dream (CoCo 28.12.2026): ganze deutsche Seite unter /entwurf-farbe/, nur Vorschau.
+NUR_VORSCHAU += ["entwurf-farbe/"]
