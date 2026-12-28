@@ -139,8 +139,8 @@ PREISMODELL_NEU = True
 PAKET_PREISE_NEU = {
     "UMI Kompass Start": ("280 €", None),
     "UMI Kompass Plus": ("416 €", "136 €"),
-    "UMI Kompass Vital": ("834 €", "555 €"),  # Vitalprofil neu kalkuliert mit B-Komplex bioverfügbar 554,97 € (CoCo 28.12.2026, vorher 910/631)
-    "UMI Neustart": ("5.064 €", "555 €"),  # Vitalprofil neu (CoCo 28.12.2026, vorher 5.140)
+    "UMI Kompass Vital": ("835 €", "555 €"),  # Vitalprofil neu kalkuliert mit B-Komplex bioverfügbar 554,97 € (CoCo 28.12.2026, vorher 910/631)
+    "UMI Neustart": ("5.065 €", "555 €"),  # Vitalprofil neu (CoCo 28.12.2026, vorher 5.140)
     "INUSpherese": ("2.575 €", None),  # Einstieg mit 1 Behandlung, Aufklärung 185 € kommt bei der Erstbehandlung dazu (CoCo 17.12.2026)
     "INUSpherese +": ("5.710 €", None),
     "INUSpherese ++": ("8.990 €", None),
@@ -151,8 +151,8 @@ PAKET_PREISE_NEU = {
     "Longevity Kompass Plus": ("865 €", "525 €"),  # Zellprofil Plus mit Schwermetallprofil Vollblut 82,47 € = 524,86 € (CoCo 28.12.2026, vorher 906/566)
     "Darm-Balance": ("556 €", "222 €"),
     "Stress-Neustart": ("916 €", "527 €"),
-    "Longevity Aufbruch": ("1.839 €", "525 €"),  # Zellprofil Plus neu (CoCo 28.12.2026, vorher 1.880)
-    "Longevity 365": ("22.648 €", "1.050 €"),  # 2 × Zellprofil Plus neu je −40,87 € (CoCo 28.12.2026, vorher 22.730/1.131)  # 3 × H.E.L.P. je 200 € günstiger (CoCo 19.12., vorher 23.330)
+    "Longevity Aufbruch": ("1.840 €", "525 €"),  # Zellprofil Plus neu (CoCo 28.12.2026, vorher 1.880)
+    "Longevity 365": ("22.650 €", "1.050 €"),  # 2 × Zellprofil Plus neu je −40,87 € (CoCo 28.12.2026, vorher 22.730/1.131)  # 3 × H.E.L.P. je 200 € günstiger (CoCo 19.12., vorher 23.330)
 }
 
 # Zusatz unter dem Paketpreis (CoCo 17.12.2026)
@@ -199,15 +199,15 @@ PREISE = {
     "pfas_test": "340 €",
     "pfas_labor": "305 €",
     "pfas_umwelt_kompass": "530 €",
-    "paket_gesundheits_reset": "5.064 €",
+    "paket_gesundheits_reset": "5.065 €",
     "paket_darm_reset": "556 €",
     "paket_stress": "916 €",
     "paket_inus_plus": "5.710 €",
     "paket_inus_plus_plus": "8.990 €",
     "paket_help": "3.885 €",  # 185 Aufklärung + 2 × 1.850 (CoCo 23.12., vorher 3 Sitzungen 5.735 €)
-    "paket_longevity_package": "1.839 €",
-    "paket_gesundheitscheck_vital": "834 €",
-    "paket_longevity_jahr": "22.648 €",
+    "paket_longevity_package": "1.840 €",
+    "paket_gesundheitscheck_vital": "835 €",
+    "paket_longevity_jahr": "22.650 €",
 }
 
 # Infusionsmenü (CoCo, 19.11.): ein Preis je Infusion, inkl. kurzem ärztlichem Gespräch.
