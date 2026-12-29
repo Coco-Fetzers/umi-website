@@ -95,7 +95,7 @@ def wissen_lc():
     fh, fld = faq([
         ("Geht Long COVID wieder weg?", "Bei vielen Menschen bessern sich die Beschwerden im ersten Jahr deutlich. Ein Teil bleibt aber lange krank, vor allem wenn die Kriterien für ME/CFS erfüllt sind."),
         ("Bezahlt die Krankenkasse?", "Gesetzlich Versicherte finden Hilfe in der Hausarztpraxis, bei Fachärzten, in Post-COVID-Ambulanzen und in Spezialambulanzen. Bei privat Versicherten hängt die Erstattung vom Tarif ab."),
-        ("Hilft eine Blutwäsche?", "Apherese-Verfahren, umgangssprachlich „Blutwäsche“, werden bei Long COVID und ME/CFS erforscht. Eine Wirkung ist in kontrollierten Studien bisher nicht belegt. Mehr dazu im Abschnitt „Was die Forschung untersucht“."),
+        ("Gibt es eine Behandlung, die die Ursache beseitigt?", "Bisher nicht. Es gibt keine zugelassene Therapie, die die Ursache von Long COVID oder ME/CFS behandelt. Viele Medikamente und Verfahren werden in Studien geprüft, belegt ist bisher keines. Pacing und die Behandlung einzelner Beschwerden helfen vielen Betroffenen. Seien Sie vorsichtig bei Angeboten, die Heilung versprechen."),
         ("Ist ME/CFS eine psychische Erkrankung?", "Nein. Die Weltgesundheitsorganisation ordnet ME/CFS seit Langem als neurologische Erkrankung ein. Psychische Belastungen können als Folge hinzukommen, sind aber nicht die Ursache."),
     ], "Häufige Fragen")
     return f"""{hero('Wissen · Ratgeber', 'Long COVID und ME/CFS: was man heute weiß',
@@ -162,9 +162,8 @@ def wissen_lc():
 <p class="small muted" style="margin-top:16px">Grundlage: S2k-Leitlinie Long-/Post-COVID (AWMF 020-027, 2026), IQWiG-Bericht zu ME/CFS (2023), Praxisleitfaden der Deutschen Gesellschaft für ME/CFS.</p></div></section>
 
 <section id="forschung"><div class="wrap narrow"><span class="eyebrow">Forschung</span><h2>Was die Forschung untersucht</h2>
-<p>Weltweit wird nach Ursachen und Therapien gesucht. Untersucht werden unter anderem fehlgeleitete Abwehrstoffe (Autoantikörper), winzige Gerinnsel im Blut (Microclots), im Körper verbliebene Virusbestandteile sowie Störungen der Durchblutung und des Energiestoffwechsels.</p>
-<p>Getestet werden Medikamente und Verfahren wie die Apherese, bei der Blutplasma außerhalb des Körpers gefiltert wird. Bisher ist keine dieser Behandlungen in kontrollierten Studien als wirksam belegt. Neue Studien laufen.</p>
-<p>{a('studien/', 'Zur Übersicht der Studien')}</p></div></section>
+<p>Weltweit wird nach Ursachen und Therapien gesucht. Untersucht werden unter anderem fehlgeleitete Abwehrstoffe (Autoantikörper), winzige Gerinnsel im Blut, im Körper verbliebene Virusbestandteile sowie Störungen der Durchblutung und des Energiestoffwechsels.</p>
+<p>Getestet werden verschiedene Medikamente und Behandlungsverfahren. Bisher ist keine dieser Behandlungen in kontrollierten Studien als wirksam belegt. Neue Studien laufen. Den aktuellen Stand fasst die S2k-Leitlinie Long-/Post-COVID zusammen (siehe Quellen).</p></div></section>
 
 <section class="bg-white" id="mythen"><div class="wrap"><span class="eyebrow">Mythen und Fakten</span><h2>Was oft gesagt wird und was stimmt</h2>
 <div class="grid g3" style="margin-top:16px">
@@ -208,7 +207,6 @@ def wissen_lc():
 <li>Deutsche Gesellschaft für Pneumologie: Neue S2k-Leitlinie Long-/Post-COVID, 12.11.2026. {ext('https://www.pneumologie.de/aktuelles-service/presse/pressemitteilungen/neue-s2k-leitlinie-long-post-covid-34-empfehlungen-fuer-die-klinische-praxis', 'Zur Quelle')}</li>
 <li>IQWiG: ME/CFS – aktueller Kenntnisstand (N21-01), 2023. {ext('https://www.iqwig.de/projekte/n21-01.html', 'Zur Quelle')}</li>
 <li>Deutsche Gesellschaft für ME/CFS: Praxisleitfaden. {ext('https://praxisleitfaden.mecfs.de/', 'Zur Quelle')}</li>
-<li>Medizinischer Dienst, IGeL-Monitor: Behandlung von Long und Post COVID, keine Hinweise auf Nutzen der Immunapherese. {ext('https://www.medsach.de/berichte-informationen/behandlung-von-long-und-post-covid-keine-hinweise-auf-nutzen-der-immun', 'Zur Quelle')}</li>
 <li>Zahlen Betroffene: ME/CFS Research Foundation, Schätzung Ende 2025 (vor Veröffentlichung prüfen).</li>
 </ol><p class="small muted">Diese Seite ersetzt keine ärztliche Beratung.</p></div></section>
 <script>
