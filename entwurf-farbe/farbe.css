@@ -14,7 +14,7 @@ a.btn[href*="doctolib"]:not(.ghost):not(.light):hover,a.btn[href$="gutscheine/"]
 .site-header .head-actions .btn:hover{background:var(--pop-hover);border-color:var(--pop-hover);color:var(--pop-ink)}
 
 /* Menüpunkt Gutscheine */
-.nav a.hl{color:var(--pop-text);font-weight:600}
+.nav a.hl{color:var(--pop-text)}
 .home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .nav>a.hl{color:var(--pop)}
 
 /* Rubrik-Labels und Tags */
