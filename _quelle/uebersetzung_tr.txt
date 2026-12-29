@@ -2846,8 +2846,8 @@ TR: L-karnitin, glutatyon, mineraller, C vitamini, B vitaminleri vb.
 DE: Night Out
 TR: Night Out
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-TR: Elektrolitler, glikoz, magnezyum · en iyisi akşamdan önce
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+TR: Elektrolitler, glikoz, magnezyum · en iyisi akşamdan önce veya ertesi gün
 
 DE: Longevity
 TR: Longevity

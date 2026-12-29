@@ -112,7 +112,7 @@ INFUSIONEN = [
     ("Recharge Premium", "Eumetabol Fatigue: Fertigpräparat mit Mikronährstoffen", "recharge_premium"),
     ("Sport", "vier Aminosäuren", "sport"),
     ("Sport Plus", "L-Carnitin, Glutathion, Mineralien, Vitamin C, B-Vitamine u. a.", "sport_plus"),
-    ("Night Out", "Elektrolyte, Glukose, Magnesium · am besten vor dem Abend", "night_out"),
+    ("Night Out", "Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach", "night_out"),
     ("Longevity", "Eumetabol Detox: Fertigpräparat mit Mikronährstoffen", "longevity"),
     ("Longevity Plus", "mit Spermidin", "longevity_plus"),
     ("Longevity Premium", "mit Polyphenolen aus der Olive (Oliphenolia)", "longevity_premium"),

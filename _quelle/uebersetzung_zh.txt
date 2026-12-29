@@ -2846,8 +2846,8 @@ ZH: 左旋肉碱、谷胱甘肽、矿物质、维生素 C、B 族维生素等
 DE: Night Out
 ZH: Night Out
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-ZH: 电解质、葡萄糖、镁 · 最好在晚间活动前
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+ZH: 电解质、葡萄糖、镁 · 最好在晚间活动前或次日
 
 DE: Longevity
 ZH: Longevity

@@ -2876,8 +2876,8 @@ EN: L-carnitine, glutathione, minerals, vitamin C, B vitamins, etc.
 DE: Night Out
 EN: =
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-EN: Electrolytes, glucose, magnesium · best before the evening
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+EN: Electrolytes, glucose, magnesium · best before the evening or the day after
 
 DE: Longevity
 EN: =

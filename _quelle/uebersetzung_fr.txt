@@ -2846,8 +2846,8 @@ FR: L-carnitine, glutathion, minéraux, vitamine C, vitamines B, etc.
 DE: Night Out
 FR: =
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-FR: Électrolytes, glucose, magnésium · de préférence avant la soirée
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+FR: Électrolytes, glucose, magnésium · de préférence avant la soirée ou le lendemain
 
 DE: Longevity
 FR: =

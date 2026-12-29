@@ -2846,8 +2846,8 @@ RU: L-карнитин, глутатион, минералы, витамин C, 
 DE: Night Out
 RU: Night Out
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-RU: Электролиты, глюкоза, магний · лучше всего перед вечером
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+RU: Электролиты, глюкоза, магний · лучше всего перед вечером или на следующий день
 
 DE: Longevity
 RU: Longevity

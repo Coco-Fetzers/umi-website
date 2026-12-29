@@ -2846,8 +2846,8 @@ IT: L-carnitina, glutatione, minerali, vitamina C, vitamine del gruppo B ecc.
 DE: Night Out
 IT: =
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-IT: Elettroliti, glucosio, magnesio · meglio prima della serata
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+IT: Elettroliti, glucosio, magnesio · meglio prima della serata o il giorno dopo
 
 DE: Longevity
 IT: =

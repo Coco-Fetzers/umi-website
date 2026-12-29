@@ -2846,8 +2846,8 @@ AR: L-كارنيتين، غلوتاثيون، معادن، فيتامين C، ف
 DE: Night Out
 AR: Night Out
 
-DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend
-AR: إلكتروليتات، غلوكوز، مغنيسيوم · الأفضل قبل السهرة
+DE: Elektrolyte, Glukose, Magnesium · am besten vor dem Abend oder am Tag danach
+AR: إلكتروليتات، غلوكوز، مغنيسيوم · الأفضل قبل السهرة أو في اليوم التالي
 
 DE: Longevity
 AR: Longevity
