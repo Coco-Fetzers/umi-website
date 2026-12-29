@@ -101,7 +101,7 @@ def wissen_lc():
     return f"""{hero('Wissen · Ratgeber', 'Long COVID und ME/CFS: was man heute weiß',
     'Manche Menschen erholen sich nach einer Infektion über Monate nicht. Hier erklären wir in einfachen Worten, was hinter Long COVID, Post COVID und ME/CFS steckt, woran man Belastungsintoleranz erkennt, was die Leitlinien empfehlen und wo Betroffene Hilfe finden.',
     '<a class="btn ghost" href="#kurz">Zur Kurzfassung</a><button type="button" class="btn ghost" id="vorlesen">Seite vorlesen lassen</button>', 'med',
-    '<p class="small muted" style="margin-top:8px">Lesezeit ca. 10 Minuten · Stand: Dezember 2026 · medizinisch geprüft von Namrata Kafle (Entwurf, Prüfung ausstehend)</p>')}
+    '<p class="small muted" style="margin-top:8px">Lesezeit ca. 10 Minuten · Stand: Dezember 2026' + ('' if _live_bau() else ' · <i>Vorschau: medizinische Prüfung durch Namrata Kafle ausstehend</i>') + '</p>')}
 {ENTWURF_HINWEIS}
 <section class="bg-white" id="kurz"><div class="wrap narrow">
 <div class="box"><h2 style="margin-top:0">Kurz gesagt</h2>{liste([
@@ -122,7 +122,7 @@ def wissen_lc():
 </div></div></section>
 
 <section class="bg-white" id="zahlen"><div class="wrap narrow"><span class="eyebrow">Zahlen</span><h2>Wie viele Menschen betroffen sind</h2>
-<p>Schätzungen gehen für Deutschland Ende 2025 von rund 750.000 Menschen mit Long COVID und rund 650.000 Menschen mit ME/CFS aus. Viele sind nicht mehr arbeitsfähig, manche sind ans Haus oder ans Bett gebunden.</p></div></section>
+<p>Nach einer Modellrechnung der ME/CFS Research Foundation lebten in Deutschland Ende 2025 rund 750.000 Menschen mit Long COVID und rund 650.000 Menschen mit ME/CFS. Viele sind nicht mehr arbeitsfähig, manche sind ans Haus oder ans Bett gebunden.</p></div></section>
 
 <section id="beschwerden"><div class="wrap"><span class="eyebrow">Beschwerden</span><h2>Typische Beschwerden</h2>
 <div class="grid g2" style="margin-top:16px"><div>{liste([
@@ -150,7 +150,7 @@ def wissen_lc():
     "Beschwerdetagebuch über zwei Wochen: Was haben Sie getan, wie ging es Ihnen am Tag danach?",
     "Liste Ihrer Medikamente und Nahrungsergänzungsmittel", "Vorbefunde und Arztbriefe in einer Mappe",
     "Ihre drei wichtigsten Fragen auf einem Zettel", "Wenn möglich eine Begleitperson, die mitschreibt"])}
-<p class="small muted">Pacing- und Beschwerdetagebuch zum Ausdrucken: folgt als PDF.</p></div></section>
+</div></section>
 
 <section class="bg-white" id="hilft"><div class="wrap"><span class="eyebrow">Behandlung</span><h2>Was nach den Leitlinien hilft</h2>
 <div class="grid g2" style="margin-top:16px">
@@ -162,7 +162,7 @@ def wissen_lc():
 <p class="small muted" style="margin-top:16px">Grundlage: S2k-Leitlinie Long-/Post-COVID (AWMF 020-027, 2026), IQWiG-Bericht zu ME/CFS (2023), Praxisleitfaden der Deutschen Gesellschaft für ME/CFS.</p></div></section>
 
 <section id="forschung"><div class="wrap narrow"><span class="eyebrow">Forschung</span><h2>Was die Forschung untersucht</h2>
-<p>Weltweit wird nach Ursachen und Therapien gesucht. Untersucht werden unter anderem fehlgeleitete Abwehrstoffe (Autoantikörper), winzige Gerinnsel im Blut, im Körper verbliebene Virusbestandteile sowie Störungen der Durchblutung und des Energiestoffwechsels.</p>
+<p>Weltweit wird nach Ursachen und Therapien gesucht. Untersucht werden unter anderem fehlgeleitete Abwehrstoffe (Autoantikörper), winzige Gerinnsel im Blut (Microclots), im Körper verbliebene Virusbestandteile sowie Störungen der Durchblutung und des Energiestoffwechsels.</p>
 <p>Getestet werden verschiedene Medikamente und Behandlungsverfahren. Bisher ist keine dieser Behandlungen in kontrollierten Studien als wirksam belegt. Neue Studien laufen. Den aktuellen Stand fasst die S2k-Leitlinie Long-/Post-COVID zusammen (siehe Quellen).</p></div></section>
 
 <section class="bg-white" id="mythen"><div class="wrap"><span class="eyebrow">Mythen und Fakten</span><h2>Was oft gesagt wird und was stimmt</h2>
@@ -179,13 +179,13 @@ def wissen_lc():
 
 <section class="bg-white" id="anlaufstellen"><div class="wrap"><span class="eyebrow">Hilfe finden</span><h2>Anlaufstellen in Baden-Württemberg</h2>
 <div class="grid g2" style="margin-top:16px"><div>{liste([
-    "Ihre Hausarztpraxis als erste Anlaufstelle", "Post-COVID-Ambulanzen der Universitätskliniken in Baden-Württemberg",
-    f"MOVE-ME/CFS Baden-Württemberg ({ext('https://www.move-me-cfs.de/', 'Website')})",
+    "Ihre Hausarztpraxis als erste Anlaufstelle", "Post-COVID-Ambulanzen der Universitätskliniken in Baden-Württemberg, meist mit Überweisung",
+    f"MOVE-ME/CFS Baden-Württemberg, für Kinder und Jugendliche ({ext('https://move-me-cfs.de/', 'Website')})",
     f"Landeshauptstadt Stuttgart: Informationen zu Long und Post COVID ({ext('https://www.stuttgart.de/post-und-long-covid', 'Website')})"])}</div>
 <div>{liste([
     f"Deutsche Gesellschaft für ME/CFS ({ext('https://www.mecfs.de/', 'Website')}), Praxisleitfaden ({ext('https://praxisleitfaden.mecfs.de/', 'Website')})",
-    "Fatigatio e.V., Bundesverband ME/CFS", "Long COVID Deutschland (Betroffeneninitiative)"])}</div></div>
-<p class="small muted">Alle Links werden vor der Veröffentlichung geprüft.</p></div></section>
+    f"Fatigatio e.V., Bundesverband ME/CFS ({ext('https://www.fatigatio.de/', 'Website')})",
+    f"Long COVID Deutschland, Betroffeneninitiative ({ext('https://longcoviddeutschland.org/', 'Website')})"])}</div></div></div></section>
 
 <section id="angehoerige"><div class="wrap narrow"><span class="eyebrow">Angehörige</span><h2>Tipps für Angehörige</h2>{liste([
     "Glauben Sie den Beschwerden, auch wenn man sie nicht sieht.", "Nehmen Sie Wege ab: Termine organisieren, Unterlagen sammeln, zum Arzt begleiten.",
@@ -207,7 +207,7 @@ def wissen_lc():
 <li>Deutsche Gesellschaft für Pneumologie: Neue S2k-Leitlinie Long-/Post-COVID, 12.11.2026. {ext('https://www.pneumologie.de/aktuelles-service/presse/pressemitteilungen/neue-s2k-leitlinie-long-post-covid-34-empfehlungen-fuer-die-klinische-praxis', 'Zur Quelle')}</li>
 <li>IQWiG: ME/CFS – aktueller Kenntnisstand (N21-01), 2023. {ext('https://www.iqwig.de/projekte/n21-01.html', 'Zur Quelle')}</li>
 <li>Deutsche Gesellschaft für ME/CFS: Praxisleitfaden. {ext('https://praxisleitfaden.mecfs.de/', 'Zur Quelle')}</li>
-<li>Zahlen Betroffene: ME/CFS Research Foundation, Schätzung Ende 2025 (vor Veröffentlichung prüfen).</li>
+<li>ME/CFS Research Foundation und Risklayer: Die steigenden Kosten von Long COVID und ME/CFS in Deutschland, Bericht 2025 (Modellrechnung). {ext('https://mecfs-research.org/costreport-long-covid-and-mecfs/', 'Zur Quelle')}</li>
 </ol><p class="small muted">Diese Seite ersetzt keine ärztliche Beratung.</p></div></section>
 <script>
 (function(){{var b=document.getElementById('vorlesen');if(!b)return;if(!('speechSynthesis' in window)){{b.hidden=true;return;}}
