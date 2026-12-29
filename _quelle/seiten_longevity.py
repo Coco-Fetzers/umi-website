@@ -398,7 +398,7 @@ PAGES = [
          "Ganzkörperhyperthermie, Oxyvenierung oder Farblaser als Kur mit festen Terminen bei UMI Longevity in Stuttgart. Nach ärztlichem Vorgespräch.",
          regeneration_lon, line="lon", nav="lon", crumbs=LON + [(None, "Regenerationskuren")]),
     Page("longevity/supplement-analyse", "Mikronährstoffanalyse Stuttgart · UMI Longevity",
-         "Nährstoff-Kompass (Supplement-Analyse) bei UMI Stuttgart: Mikronährstoffstatus messen, eigene Präparate prüfen, und schriftlicher Plan.",
+         "Nährstoff-Kompass (Supplement-Analyse) bei UMI Stuttgart: Mikronährstoffe und Omega-3-Index messen, eigene Präparate prüfen, mit schriftlichem Plan.",
          supplement, line="lon", nav="lon", crumbs=LON + [(None, "Nährstoff-Kompass")]),
     Page("longevity/pflanzenwissen", "Pflanzenwissen: Beratung zu Heilpflanzen in Stuttgart · UMI Longevity",
          "Heilpflanzen verstehen, sicher anwenden, selbst zubereiten: Beratung mit unserer Phytopraktikerin Evelyn Gentsch, auch zu den Wechseljahren. UMI Stuttgart.",
