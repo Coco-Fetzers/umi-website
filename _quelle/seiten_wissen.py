@@ -146,7 +146,7 @@ def apherese_weltweit():
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Was die Forschung noch untersucht</h2>
-<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher vorläufig: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten. Während die teilweise Filtration dieser Stoffe aus dem Blut eindeutig nachweisbar ist, ist die Wirkung individuell in Langzeitstudien bisher noch nicht eindeutig nachgewiesen.</p>
+<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher vorläufig: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten. Während sich die teilweise Filtration bestimmter Stoffe aus dem Blut, zum Beispiel LDL-Cholesterin, Lipoprotein(a) und Fibrinogen, eindeutig nachweisen lässt, ist ein gesundheitlicher Nutzen bei diesen Fragestellungen bisher nicht in Langzeitstudien nachgewiesen.</p>
 <p>{a('studien/', 'Studien zur INUSpherese® und zu verwandten Verfahren')}</p></div>
 <div><h2>Apherese bei UMI</h2>
 <p>UMI bietet die INUSpherese® an, ein Verfahren der Doppelfiltration. Ob eine Apherese für Sie infrage kommt, klären wir ausschließlich im ärztlichen Aufklärungsgespräch.</p>
