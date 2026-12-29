@@ -229,7 +229,7 @@ u.onend=function(){{an=false;b.textContent='Seite vorlesen lassen';}};speechSynt
 MELDUNGEN = [
     ("aktuelles/2026-12-me-cfs-sprechstunde", "Dezember 2026", "Praxis", "Neu: Sprechstunde bei ME/CFS und anhaltender Erschöpfung",
      "Ab Januar sind wir mit einer eigenen Sprechstunde Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung, auch per Video.",
-     f"""<p>Ab Januar 2027 bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an. Sie richtet sich an Menschen, bei denen ME/CFS oder Long COVID festgestellt wurde. Im Mittelpunkt stehen ein ausführliches Erstgespräch, die Behandlung einzelner Beschwerden und eine Begleitung, die Ihre Kräfte respektiert. Offizielle Diagnosen stellen wir nicht.</p>
+     f"""<p>Ab Januar 2027 bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an. Sie richtet sich an Menschen, bei denen ME/CFS oder Long COVID festgestellt wurde. Offizielle Diagnosen stellen wir nicht.</p>
 <p>Weil Belastung für viele Betroffene ein Problem ist, sind Erstgespräch und Kontrolle auch per Video möglich, und in der Praxis können Sie während der Untersuchung liegen.</p>
 <p>{a('me-cfs-sprechstunde/', 'Mehr zur ME/CFS-Sprechstunde')} · {a('wissen/long-covid-me-cfs/', 'Wissensseite Long COVID und ME/CFS')}</p>"""),
     ("aktuelles/2026-12-leitlinie-long-post-covid", "November 2026", "Wissen", "Neue Leitlinie zu Long und Post COVID",
