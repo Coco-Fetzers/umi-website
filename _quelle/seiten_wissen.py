@@ -93,8 +93,11 @@ def pfas():
 <div><h2>Was Sie selbst tun können</h2>
 {liste(["Fragen Sie Ihren Wasserversorger nach den PFAS-Werten im Trinkwasser", "Zerkratzte beschichtete Pfannen nicht weiter nutzen; Edelstahl, Gusseisen und Keramik sind Alternativen", "Bei Outdoor-Kleidung, Imprägniersprays und Kosmetik auf „PFAS-frei“ oder „PFC-frei“ achten", "Verpacktes Fast Food und Mikrowellen-Popcorn seltener essen", "Bei Fisch und Wild aus belasteten Gebieten die Verzehrempfehlungen der Behörden beachten"])}</div>
 <div><h2>Forschung: Lassen sich PFAS-Werte senken?</h2>
-<p>Ob sich PFAS im Blut mit Verfahren wie Plasmaspende oder Apherese verringern lassen, wird seit einigen Jahren untersucht. Erste kleine Studien haben nach der Behandlung niedrigere Blutwerte gemessen. Ob die Belastung im Körper dadurch dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist bisher nicht untersucht.</p>
-<p>{a('studien/', 'Die Studien mit ihren Grenzen')}</p></div>
+<p>PFAS sind im Blut zum großen Teil an Eiweiße und Blutfette gebunden. Deshalb untersucht die Forschung, ob sich die Werte senken lassen, wenn man das Blutplasma filtert. Zwei erste Studien zur Doppelfiltration des Plasmas:</p>
+<ul class="small"><li><b>TU Dresden 2026:</b> Bei 14 Personen waren PFOA, PFOS, PFNA und PFHxS nach zwei Behandlungen um bis zu 25&nbsp;% niedriger. Ein unabhängiges Labor maß bei 4 Personen nach einer Behandlung rund 45 bis 50&nbsp;% weniger PFOS und PFOA. Die Stoffe fanden sich auch im Filter. {ext('https://doi.org/10.61373/bh026a.0024', 'Zur Studie')}</li>
+<li><b>Taiwan 2023:</b> Bei 45 Personen sank PFOS um 43&nbsp;%, PFOA blieb unverändert. {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/', 'Zur Studie')}</li></ul>
+<p class="small"><b>Gut zu wissen:</b> Beide sind kleine Studien ohne Vergleichsgruppe. Die Dresdner Forschenden arbeiten eng mit dem Hersteller des Verfahrens zusammen. Ob die Belastung im Körper dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist noch nicht untersucht.</p>
+<p>{a('studien/', 'Alle Studien mit ihren Grenzen')}</p></div>
 </div></div></section>
 {fh}
 {quellen([
