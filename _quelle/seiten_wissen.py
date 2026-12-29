@@ -143,7 +143,6 @@ def apherese_weltweit():
 <p style="max-width:760px">Die ASFA ordnet jedes Einsatzgebiet in Kategorien ein. <b>Kategorie I</b> heißt: Apherese ist eine Standardbehandlung der ersten Wahl. <b>Kategorie II</b> heißt: Apherese ist eine anerkannte Behandlung, meist wenn andere Behandlungen nicht ausreichen. Beispiele aus der Leitlinie, jeweils mit dem dort bewerteten Verfahren:</p>
 <div class="table-wrap"><table class="price-table" style="margin-top:16px"><tr><th>Einsatzgebiet</th><th>Verfahren laut ASFA</th><th>Kategorie</th></tr>{rows}</table></div>
 <div class="note" style="margin-top:24px"><p style="margin:0">Diese Einsatzgebiete werden in Kliniken und spezialisierten Zentren behandelt. Die Beispiele zeigen, dass Apherese fester Teil der Schulmedizin ist. <b>Sie beziehen sich auf die genannten Verfahren und nicht auf die INUSpherese®.</b> Für die INUSpherese gibt es bisher keine kontrollierten Studien.</p></div>
-<p style="max-width:760px;margin-top:20px">Bei sehr hohem LDL-Cholesterin und Lipoprotein(a) übernehmen die gesetzlichen Krankenkassen in Deutschland die Lipoprotein-Apherese unter Voraussetzungen, die der Gemeinsame Bundesausschuss festgelegt hat.</p>
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Was die Forschung noch untersucht</h2>
@@ -157,7 +156,6 @@ def apherese_weltweit():
     ("Connelly-Smith L et al. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice. ASFA, Ninth Special Issue. J Clin Apher 2023;38(2):77–278.", "https://www.pubmed.gov/37017433/"),
     ("Chevret S, Hughes RAC, Annane D. Plasma exchange for Guillain-Barré syndrome. Cochrane Database Syst Rev 2017.", "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001798.pub3"),
     ("Rock GA et al. Comparison of plasma exchange with plasma infusion in the treatment of thrombotic thrombocytopenic purpura. N Engl J Med 1991;325:393–397.", None),
-    ("Gemeinsamer Bundesausschuss: Richtlinie Methoden vertragsärztliche Versorgung, Anlage I Nr. 1, Apheresen als extrakorporales Hämotherapieverfahren.", None),
 ])}""", []
 
 
