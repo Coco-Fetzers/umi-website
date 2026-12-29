@@ -93,8 +93,11 @@ def pfas():
 <div><h2>Was Sie selbst tun können</h2>
 {liste(["Fragen Sie Ihren Wasserversorger nach den PFAS-Werten im Trinkwasser", "Zerkratzte beschichtete Pfannen nicht weiter nutzen; Edelstahl, Gusseisen und Keramik sind Alternativen", "Bei Outdoor-Kleidung, Imprägniersprays und Kosmetik auf „PFAS-frei“ oder „PFC-frei“ achten", "Verpacktes Fast Food und Mikrowellen-Popcorn seltener essen", "Bei Fisch und Wild aus belasteten Gebieten die Verzehrempfehlungen der Behörden beachten"])}</div>
 <div><h2>Forschung: Lassen sich PFAS-Werte senken?</h2>
-<p>Ob sich PFAS im Blut mit Verfahren wie Plasmaspende oder Apherese verringern lassen, wird seit einigen Jahren untersucht. Erste kleine Studien haben nach der Behandlung niedrigere Blutwerte gemessen. Ob die Belastung im Körper dadurch dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist bisher nicht untersucht.</p>
-<p>{a('studien/', 'Die Studien mit ihren Grenzen')}</p></div>
+<p>PFAS sind im Blut zum großen Teil an Eiweiße und Blutfette gebunden. Deshalb untersucht die Forschung, ob sich die Werte senken lassen, wenn man das Blutplasma filtert. Zwei erste Studien zur Doppelfiltration des Plasmas:</p>
+<ul class="small"><li><b>TU Dresden 2026:</b> Bei 14 Personen waren PFOA, PFOS, PFNA und PFHxS nach zwei Behandlungen um bis zu 25&nbsp;% niedriger. Ein unabhängiges Labor maß bei 4 Personen nach einer Behandlung rund 45 bis 50&nbsp;% weniger PFOS und PFOA. Die Stoffe fanden sich auch im Filter. {ext('https://doi.org/10.61373/bh026a.0024', 'Zur Studie')}</li>
+<li><b>Taiwan 2023:</b> Bei 45 Personen sank PFOS um 43&nbsp;%, PFOA blieb unverändert. {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/', 'Zur Studie')}</li></ul>
+<p class="small"><b>Gut zu wissen:</b> Beide sind kleine Studien ohne Vergleichsgruppe. Die Dresdner Forschenden arbeiten eng mit dem Hersteller des Verfahrens zusammen. Ob die Belastung im Körper dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist noch nicht untersucht.</p>
+<p>{a('studien/', 'Alle Studien mit ihren Grenzen')}</p></div>
 </div></div></section>
 {fh}
 {quellen([
@@ -140,11 +143,10 @@ def apherese_weltweit():
 <p style="max-width:760px">Die ASFA ordnet jedes Einsatzgebiet in Kategorien ein. <b>Kategorie I</b> heißt: Apherese ist eine Standardbehandlung der ersten Wahl. <b>Kategorie II</b> heißt: Apherese ist eine anerkannte Behandlung, meist wenn andere Behandlungen nicht ausreichen. Beispiele aus der Leitlinie, jeweils mit dem dort bewerteten Verfahren:</p>
 <div class="table-wrap"><table class="price-table" style="margin-top:16px"><tr><th>Einsatzgebiet</th><th>Verfahren laut ASFA</th><th>Kategorie</th></tr>{rows}</table></div>
 <div class="note" style="margin-top:24px"><p style="margin:0">Diese Einsatzgebiete werden in Kliniken und spezialisierten Zentren behandelt. Die Beispiele zeigen, dass Apherese fester Teil der Schulmedizin ist. <b>Sie beziehen sich auf die genannten Verfahren und nicht auf die INUSpherese®.</b> Für die INUSpherese gibt es bisher keine kontrollierten Studien.</p></div>
-<p style="max-width:760px;margin-top:20px">Bei sehr hohem LDL-Cholesterin und Lipoprotein(a) übernehmen die gesetzlichen Krankenkassen in Deutschland die Lipoprotein-Apherese unter Voraussetzungen, die der Gemeinsame Bundesausschuss festgelegt hat.</p>
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Was die Forschung noch untersucht</h2>
-<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher gemischt: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten, mehrere größere Studien mit Scheinbehandlung fanden keinen Vorteil. Eine Wirkung ist für diese Fragestellungen nicht belegt.</p>
+<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher vorläufig: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten. Eine Wirkung ist für diese Fragestellungen nicht belegt.</p>
 <p>{a('studien/', 'Studien zur INUSpherese® und zu verwandten Verfahren')}</p></div>
 <div><h2>Apherese bei UMI</h2>
 <p>UMI bietet die INUSpherese® an, ein Verfahren der Doppelfiltration. Ob eine Apherese für Sie infrage kommt, klären wir ausschließlich im ärztlichen Aufklärungsgespräch.</p>
@@ -154,7 +156,6 @@ def apherese_weltweit():
     ("Connelly-Smith L et al. Guidelines on the Use of Therapeutic Apheresis in Clinical Practice. ASFA, Ninth Special Issue. J Clin Apher 2023;38(2):77–278.", "https://www.pubmed.gov/37017433/"),
     ("Chevret S, Hughes RAC, Annane D. Plasma exchange for Guillain-Barré syndrome. Cochrane Database Syst Rev 2017.", "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001798.pub3"),
     ("Rock GA et al. Comparison of plasma exchange with plasma infusion in the treatment of thrombotic thrombocytopenic purpura. N Engl J Med 1991;325:393–397.", None),
-    ("Gemeinsamer Bundesausschuss: Richtlinie Methoden vertragsärztliche Versorgung, Anlage I Nr. 1, Apheresen als extrakorporales Hämotherapieverfahren.", None),
 ])}""", []
 
 
