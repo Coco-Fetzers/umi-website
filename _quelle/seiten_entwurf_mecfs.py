@@ -39,14 +39,8 @@ def mecfs():
 <p>ME/CFS ist eine ernsthafte Erkrankung. Eine zugelassene Therapie, die die Ursache behandelt, gibt es bisher nicht. Die Leitlinien empfehlen, mit der eigenen Energie hauszuhalten und einzelne Beschwerden gezielt zu behandeln. Aktivierungs- oder Trainingsprogramme sind bei Belastungsintoleranz nicht geeignet.</p>
 <p style="margin:0">Wir versprechen keine Heilung. Wir versprechen ein offenes Ohr, eine ehrliche Einschätzung und eine Begleitung, die Ihre Grenzen respektiert.</p></div>
 </div></div></section>
-<section><div class="wrap"><h2>Was es kostet</h2>
-<div class="table-wrap"><table class="price-table" style="margin-top:16px"><tr><th>Leistung</th><th>Preis</th></tr>
-<tr><td>Erstgespräch mit Untersuchung (60 bis 90 Minuten, auch per Video)</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
-<tr><td>Messungen und Basislabor</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
-<tr><td>Ergebnisgespräch mit Arztbrief an Ihre Hausarztpraxis</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
-<tr><td>Kontrolle nach etwa drei Monaten (auch per Video)</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr></table></div>
-<p class="small muted" style="margin-top:12px">Circa-Preise nach GOÄ. Weitere Leistungen nur nach Absprache mit Ihnen.</p>
-<div class="grid g2" style="margin-top:28px">
+<section><div class="wrap"><h2>Passt auch</h2>
+<div class="grid g2" style="margin-top:16px">
 {karte('long-covid-sprechstunde/', 'Schwerpunkt', 'Beschwerden nach Infektionen', 'Wenn Beschwerden nach einer Infektion bleiben.')}
 {karte('energie-check/', 'Check-up', 'Energie-Kompass', 'Zellenergie, Neurostress und Mikronährstoffe im Detail.')}
 </div></div></section>"""
