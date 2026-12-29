@@ -255,39 +255,74 @@ def newsletter_box():
 <p class="small muted" style="margin:0">Vorschau: Die Anmeldung ist noch nicht aktiv. Sie läuft später mit Bestätigungsmail (Double-Opt-in). Hinweise zum Datenschutz folgen.</p></div>"""
 
 
+def _live_bau():
+    import rahmen as _r
+    return _r.LIVE
+
+
+def _hinweis():
+    """Entwurfshinweis nur in der Vorschau (live erscheinen nur freigegebene Seiten, CoCo 29.12.2026)."""
+    return "" if _live_bau() else ENTWURF_HINWEIS
+
+
+def _nl_box():
+    """Vorschau: Platzhalter-Formular. Live: Verweis auf die freigegebene Newsletter-Seite."""
+    if not _live_bau():
+        return newsletter_box()
+    return f"""<div class="box" id="newsletter"><h3>Newsletter</h3>
+<p>Einmal im Monat: Neues aus der Praxis, Termine und verständlich erklärtes Gesundheitswissen. Kostenlos, jederzeit abbestellbar.</p>
+<p style="margin:0">{a('newsletter/', 'Newsletter bestellen', 'btn ghost small')}</p></div>"""
+
+
+def _meldungen():
+    from rahmen import wissen_ok
+    return [m for m in MELDUNGEN if wissen_ok(m[0])]
+
+
 def aktuelles():
-    karten = "".join(karte(p + "/", f"{tag} · {datum}", titel, teaser, "Weiterlesen →") for p, datum, tag, titel, teaser, _ in MELDUNGEN)
+    karten = "".join(karte(p + "/", f"{tag} · {datum}", titel, teaser, "Weiterlesen →") for p, datum, tag, titel, teaser, _ in _meldungen())
     return f"""{hero('Praxis · Aktuelles', 'Aktuelles aus der Praxis', 'Neuigkeiten aus der Praxis, Termine und Veranstaltungen sowie Wissenswertes aus der Forschung, verständlich erklärt. Die Meldungen erscheinen auch einmal im Monat in unserem Newsletter.', a('aktuelles/#newsletter', 'Newsletter abonnieren', 'btn ghost'), 'dach')}
-{ENTWURF_HINWEIS}
+{_hinweis()}
 <section class="bg-white"><div class="wrap"><div class="grid g3">{karten}</div></div></section>
-<section><div class="wrap narrow">{newsletter_box()}</div></section>
+<section><div class="wrap narrow">{_nl_box()}</div></section>
 {gutschein_hinweis()}""", []
 
 
 def meldung_fn(datum, tag, titel, text):
     def f():
+        # Links in MELDUNGEN entstehen beim Import relativ zur Startseite; hier auf die Meldungsseite umrechnen (29.12.2026)
+        import re as _re
+        from rahmen import rel as _rel
+        text_ = _re.sub(r'href="(?!https?:|mailto:|tel:|#|\.\./)([^"]*)"', lambda m: f'href="{_rel(m.group(1))}"', text)
         return f"""{hero(f'Aktuelles · {tag}', titel, datum, '', 'dach')}
-{ENTWURF_HINWEIS}
-<section class="bg-white"><div class="wrap narrow">{text}
+{_hinweis()}
+<section class="bg-white"><div class="wrap narrow">{text_}
 <p style="margin-top:28px">{a('aktuelles/', '← Alle Meldungen')}</p></div></section>
-<section><div class="wrap narrow">{newsletter_box()}</div></section>""", []
+<section><div class="wrap narrow">{_nl_box()}</div></section>""", []
     return f
 
 
 # ------------------------------------------------------------ Wissen (Übersicht)
 
+WISSEN_KARTEN = [
+    ('wissen/long-covid-me-cfs/', 'Ratgeber', 'Long COVID und ME/CFS', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.'),
+    ('umweltmedizin/pfas-im-blut/', 'Ratgeber', 'PFAS im Blut', 'Was PFAS sind, woher sie kommen und wie man die Werte einordnet.'),
+    ('brain-fog-erschoepfung/', 'Ratgeber', 'Brain Fog und Erschöpfung', 'Welche Werte man prüfen kann, wenn der Kopf nicht mehr mitmacht.'),
+    ('apherese-weltweit/', 'Ratgeber', 'Apherese weltweit', 'Verfahren und anerkannte Einsatzgebiete nach internationaler Leitlinie.'),
+    ('studien/', 'Forschung', 'Studien', 'Veröffentlichte Studien, nach Messwerten geordnet.'),
+    ('aktuelles/', 'Praxis', 'Aktuelles', 'Neuigkeiten, Termine und Veranstaltungen.'),
+]
+
+
 def wissen():
+    from rahmen import wissen_ok
+    karten = "\n".join(karte(*k) for k in WISSEN_KARTEN if wissen_ok(k[0]))
     return f"""{hero('Wissen', 'Gesundheitswissen verständlich erklärt', 'Ratgeber zu Themen, nach denen uns Patientinnen und Patienten oft fragen. Sachlich, mit Quellen und ohne Heilversprechen.', a('aktuelles/', 'Aktuelles aus der Praxis', 'btn ghost'), 'dach')}
-{ENTWURF_HINWEIS}
+{_hinweis()}
 <section class="bg-white"><div class="wrap"><span class="eyebrow">Ratgeber</span><h2>Themen</h2><div class="grid g3" style="margin-top:16px">
-{karte('wissen/long-covid-me-cfs/', 'Ratgeber', 'Long COVID und ME/CFS', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.')}
-{karte('umweltmedizin/pfas-im-blut/', 'Ratgeber', 'PFAS im Blut', 'Was PFAS sind, woher sie kommen und wie man die Werte einordnet.')}
-{karte('brain-fog-erschoepfung/', 'Ratgeber', 'Brain Fog und Erschöpfung', 'Welche Werte man prüfen kann, wenn der Kopf nicht mehr mitmacht.')}
-{karte('apherese-weltweit/', 'Ratgeber', 'Apherese weltweit', 'Verfahren und anerkannte Einsatzgebiete nach internationaler Leitlinie.')}
-{karte('studien/', 'Forschung', 'Studien', 'Veröffentlichte Studien, nach Messwerten geordnet.')}
-{karte('aktuelles/', 'Praxis', 'Aktuelles', 'Neuigkeiten, Termine und Veranstaltungen.')}
+{karten}
 </div></div></section>
-<section><div class="wrap narrow">{newsletter_box()}</div></section>""", []
+<section><div class="wrap narrow">{_nl_box()}</div></section>""", []
 
 
 PAGES = [

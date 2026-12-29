@@ -19,18 +19,23 @@ PAGES += seiten_pakete.PAGES
 # Wissensseiten: NUR VORSCHAU, bis CoCo freigibt (Entwurf 15.12.2026). Im Live-Bau nicht erzeugt
 # und vorhandene Ordner gelöscht (rahmen.main), damit ein Deploy aus einem anderen Thread sie nicht mitnimmt.
 import seiten_wissen
-NUR_VORSCHAU = [p.path for p in seiten_wissen.PAGES]
+import config as _C
 import rahmen as _r
+# CoCo 29.12.2026: PFAS im Blut und Brain Fog live (config.WISSEN_LIVE); Apherese weltweit bleibt NUR VORSCHAU
+PAGES += [p for p in seiten_wissen.PAGES if p.path in _C.WISSEN_LIVE]
+NUR_VORSCHAU = [p.path for p in seiten_wissen.PAGES if p.path not in _C.WISSEN_LIVE]
 if not _r.LIVE:
-    PAGES += seiten_wissen.PAGES
+    PAGES += [p for p in seiten_wissen.PAGES if p.path not in _C.WISSEN_LIVE]
 
 # ENTWURF 20.12.2026 (Thread „Long COVID und ME/CFS auf der Website zeigen“): ME/CFS-Sprechstunde, Wissensseite
 # Long COVID und ME/CFS, Wissen-Übersicht, Aktuelles. NUR VORSCHAU wie oben, eigene Liste, damit eine spätere
 # Freigabe der PFAS-/Brain-Fog-Seiten diese Entwürfe nicht mitnimmt.
 import seiten_entwurf_mecfs
-NUR_VORSCHAU += [p.path for p in seiten_entwurf_mecfs.PAGES]
+# CoCo 29.12.2026: Wissen-Übersicht, Aktuelles und die Meldung zum Infoabend live (config.WISSEN_LIVE), Rest NUR VORSCHAU
+PAGES += [p for p in seiten_entwurf_mecfs.PAGES if p.path in _C.WISSEN_LIVE]
+NUR_VORSCHAU += [p.path for p in seiten_entwurf_mecfs.PAGES if p.path not in _C.WISSEN_LIVE]
 if not _r.LIVE:
-    PAGES += seiten_entwurf_mecfs.PAGES
+    PAGES += [p for p in seiten_entwurf_mecfs.PAGES if p.path not in _C.WISSEN_LIVE]
 
 # ENTWURF 20.12.2026 (Thread „Teamseiten und Wikidata für KI-Suche vorschlagen“): Profilseiten für Ärztin und Team.
 # NUR VORSCHAU, eigene Liste. CoCo: darf auch bei anderen Deploys NIE mit live gehen, nur nach ihrer ausdrücklichen Freigabe.
