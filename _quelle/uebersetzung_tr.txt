@@ -5918,3 +5918,6 @@ TR: Bülten aboneliğinden çık
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 TR: ya da kısa bir “Abonelikten çık” yanıtı ile. Abonelikten çıktıktan sonra size yanlışlıkla tekrar yazmamak için yalnızca e-posta adresinizi ve çıkış tarihini saklarız (GVKT md. 6 fıkra 1 c ve f).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+TR: Nazik ve adım adım, isterseniz maliyet tahmini ile.

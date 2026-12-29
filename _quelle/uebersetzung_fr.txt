@@ -5918,3 +5918,6 @@ FR: Se désabonner de la newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 FR: ou par une courte réponse « Désabonner ». Après votre désabonnement, nous conservons uniquement votre adresse e-mail et la date du désabonnement, afin de ne pas vous écrire à nouveau par erreur (art. 6, par. 1, points c et f du RGPD).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+FR: En douceur et par étapes, sur demande avec devis.

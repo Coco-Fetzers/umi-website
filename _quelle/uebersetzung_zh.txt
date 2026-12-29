@@ -5918,3 +5918,6 @@ ZH: 退订新闻通讯
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 ZH: 或简短回复“退订”。退订后，我们只保留您的电子邮箱地址和退订日期，以免误再给您发邮件（GDPR 第 6 条第 1 款 c 项和 f 项）。
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+ZH: 温和且循序渐进，如您希望，附费用估算。

@@ -5918,3 +5918,6 @@ AR: إلغاء الاشتراك في النشرة الإخبارية
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 AR: أو بردّ قصير بعبارة «إلغاء الاشتراك». بعد إلغاء الاشتراك نحتفظ فقط بعنوان بريدكم الإلكتروني وتاريخ الإلغاء، حتى لا نراسلكم مجددًا عن طريق الخطأ (المادة 6، الفقرة 1، البندان ج و و من GDPR).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+AR: بلطف وخطوة بخطوة، وعند الطلب مع تقدير للتكاليف.

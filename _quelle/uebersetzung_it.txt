@@ -5918,3 +5918,6 @@ IT: Disiscriversi dalla newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 IT: oppure con una breve risposta «Disiscrivimi». Dopo la disiscrizione conserviamo solo il vostro indirizzo e-mail e la data della disiscrizione, per non scrivervi di nuovo per errore (art. 6, par. 1, lett. c e f GDPR).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+IT: Con delicatezza e per gradi, su richiesta con preventivo.

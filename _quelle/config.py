@@ -354,4 +354,5 @@ WISSEN_LIVE = [
     "aktuelles/2027-01-infoabend-inuspherese",
     "aktuelles",
     "wissen",
+    "me-cfs-sprechstunde",  # CoCo 29.12.2026 live freigegeben (Nam hat noch nicht gelesen), nur Deutsch
 ]

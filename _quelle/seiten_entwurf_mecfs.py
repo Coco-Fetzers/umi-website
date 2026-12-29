@@ -58,13 +58,14 @@ def mecfs():
          ("Ergebnisgespräch", " Wir erklären die Ergebnisse. Ihre Hausarztpraxis bekommt einen Arztbrief, und wo nötig empfehlen wir Fachärzte."),
          ("Ihr Plan", " Hilfe beim Haushalten mit der eigenen Energie (Pacing), Behandlung einzelner Beschwerden wie Kreislauf, Schlaf oder Schmerzen und, wenn Sie möchten, weitere Möglichkeiten unserer Praxis. Wir besprechen offen, was belegt ist und was nicht. Kontrolle nach etwa drei Monaten, gern per Video.")],
         [("Woran erkenne ich ME/CFS?", "Typisch ist, dass es Ihnen nach körperlicher oder geistiger Anstrengung verzögert deutlich schlechter geht, oft erst am nächsten Tag und für mehrere Tage. Dazu kommen Erschöpfung, die durch Schlaf nicht besser wird, Konzentrationsprobleme und oft Beschwerden beim Stehen. Die Diagnose stellen Hausarztpraxis, Fachärzte oder Spezialambulanzen anhand anerkannter Kriterien."),
-         ("Kann ME/CFS nach COVID-19 auftreten?", "Ja. ME/CFS kann nach verschiedenen Virusinfektionen beginnen, zum Beispiel nach dem Pfeifferschen Drüsenfieber oder nach COVID-19. Mehr dazu auf unserer Wissensseite."),
+         ("Kann ME/CFS nach COVID-19 auftreten?", "Ja. ME/CFS kann nach verschiedenen Virusinfektionen beginnen, zum Beispiel nach dem Pfeifferschen Drüsenfieber oder nach COVID-19."),
          ("Stellen Sie die Diagnose ME/CFS oder Long COVID?", "Nein. Offizielle Diagnosen für ME/CFS oder Long COVID stellen wir nicht. Wir sind Anlaufstelle für Menschen, die diese Diagnose bereits haben, und begleiten sie in unserer Sprechstunde."),
          ("Ersetzen Sie eine Spezialambulanz?", "Nein. Wir arbeiten mit Ihrer Hausarztpraxis zusammen und helfen bei Bedarf, den richtigen Facharzt oder eine Ambulanz zu finden."),
          ("Bieten Sie auch Behandlungen an?", "Im Ergebnisgespräch besprechen wir, was in Ihrem Fall sinnvoll sein kann, auch Möglichkeiten unserer Praxis. Wir sagen Ihnen dabei ehrlich, wie gut die einzelnen Verfahren untersucht sind. Entscheiden können Sie in Ruhe zu Hause.")],
-        karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS: was man heute weiß', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.', 'Zur Wissensseite →'),
+        (karte('wissen/', 'Wissen', 'Gesundheitswissen verständlich erklärt', 'Ratgeber und Aktuelles aus der Praxis, sachlich und mit Quellen.', 'Zum Wissensbereich →') if _live_bau() else
+         karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS: was man heute weiß', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.', 'Zur Wissensseite →')),
         extra=extra, termin_key="longcovid", team=("kafle", "gusic", "gentsch"))
-    return ENTWURF_HINWEIS + body, lds
+    return _hinweis() + body, lds
 
 
 # ------------------------------------------------------------ Wissensseite Long COVID und ME/CFS

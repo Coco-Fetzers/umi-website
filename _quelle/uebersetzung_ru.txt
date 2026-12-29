@@ -5918,3 +5918,6 @@ RU: Отписаться от рассылки
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 RU: или коротким ответом «Отписаться». После отписки мы храним только Ваш адрес электронной почты и дату отписки, чтобы случайно не написать Вам снова (ст. 6 п. 1 лит. c и f GDPR).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+RU: Бережно и поэтапно, по желанию со сметой.

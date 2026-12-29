@@ -5948,3 +5948,6 @@ EN: Unsubscribe from the newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 EN: or with a short reply saying “Unsubscribe”. After you unsubscribe, we keep only your email address and the date of unsubscription so that we do not write to you again by mistake (Art. 6(1)(c) and (f) GDPR).
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+EN: Gentle and step by step, with a cost estimate on request.
