@@ -45,7 +45,7 @@ def mecfs():
 {karte('energie-check/', 'Check-up', 'Energie-Kompass', 'Zellenergie, Neurostress und Mikronährstoffe im Detail.')}
 </div></div></section>"""
     body, lds = schwerpunkt(
-        "Schwerpunkt · UMI Medizin", "Sprechstunde bei ME/CFS und anhaltender Erschöpfung",
+        "Schwerpunkt · UMI Medizin", "ME/CFS-Sprechstunde",
         "Wenn schon kleine Anstrengungen Sie für Tage aus der Bahn werfen, wenn Schlaf nicht mehr erholt und der Kopf nicht mehr mitmacht, brauchen Sie vor allem eines: eine Ärztin, die zuhört und Sie begleitet. Wir sind Anlaufstelle für Menschen mit ME/CFS oder Long COVID, denn wir behandeln Menschen mit dieser Diagnose. Wir nehmen uns Zeit, behandeln einzelne Beschwerden und erarbeiten mit Ihnen einen Plan, der zu Ihrer Belastbarkeit passt. Die Diagnose selbst stellen wir nicht.",
         ["Bei Ihnen wurde ME/CFS oder Long COVID festgestellt, und Sie suchen ärztliche Begleitung",
          "Nach Anstrengung geht es Ihnen verzögert schlechter, manchmal für Tage (Belastungsintoleranz, PEM)",

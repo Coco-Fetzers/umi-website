@@ -5,6 +5,7 @@ from seiten_dach import schema_svg
 from grafiken import filterprinzip
 from seiten_pakete import laborprofile_html, fokus_karte, profil_aufklapp, NEUPATIENT, LABORDAUER_TEXT
 import config as C
+from rahmen import LIVE as _LIVE
 
 MED = [("medizin/", "UMI Medizin")]
 
@@ -27,8 +28,11 @@ HP_NEURAL = '<p style="margin:8px 0 0">Bei der Neuraltherapie nach Huneke wird e
 
 def medizin():
     import rahmen as _r
-    sp_entwurf = "" if _r.LIVE else _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt · Entwurf</span><h3>ME/CFS und anhaltende Erschöpfung</h3><p>Anlaufstelle für Menschen mit ME/CFS oder Long COVID: Begleitung und Behandlung einzelner Beschwerden, auch per Video.</p><span class="more">Mehr erfahren →</span>', "card"))
-    sp = sp_entwurf + "".join(a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") for t, n, d in SCHWERPUNKTE)
+    sp_entwurf = "" if _r.LIVE else _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt · Entwurf</span><h3>ME/CFS-Sprechstunde</h3><p>Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung: Begleitung und Behandlung einzelner Beschwerden, auch per Video.</p><span class="more">Mehr erfahren →</span>', "card"))
+    kachel = lambda t, n, d: a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card")
+    sp = sp_entwurf + "".join(kachel(t, n, d) if (_r.LIVE or t != "long-covid-sprechstunde/") else
+                              _r.nur_de(kachel(t, "Long-COVID-Sprechstunde", "Anlaufstelle für Menschen mit Long COVID oder Post COVID und Beschwerden nach Infektionen. Begleitung mit Plan, auch per Video.")) + _r.nur_fremd(kachel(t, n, d))
+                              for t, n, d in SCHWERPUNKTE)
     hp = liste([f'<details class="aufklapp"><summary>Akupunktur und Schmerzbegleitung</summary>{HP_SCHMERZ.replace('@LAB@', a('labordiagnostik/', 'Blutuntersuchung'))}</details>', f'<details class="aufklapp"><summary>Neuraltherapie</summary>{HP_NEURAL}</details>', "Stress und Entspannung", "Frauengesundheit", f"{a('medizin/kinder/', 'Kindergesundheit')}", "Naturheilkunde und ganzheitliche Begleitung",
                 "Begleitung bei anhaltender Erschöpfung"])
     th = "".join((a(t, f'<span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") if t else
@@ -174,6 +178,15 @@ def subhealth():
 
 
 def infektionen():
+    import rahmen as _r
+    alt, lds = _infektionen_alt()
+    if _r.LIVE:
+        return alt, lds
+    neu, _ = _infektionen_neu()
+    return _r.nur_de(_r.nur_de_fassung(neu)) + _r.nur_fremd(_r.nur_fremd_fassung(alt)), lds
+
+
+def _infektionen_alt():
     return _sp("longcovid", "Schwerpunkt · UMI Medizin", "Beschwerden nach Infektionen",
         "Manche Beschwerden bleiben nach einer Infektion oder Impfung über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. Wir klären gründlich ab und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt.",
         ["Ihre Beschwerden bestehen seit einer Infektion oder Impfung", "Sie haben schon viele Untersuchungen hinter sich, ohne Erklärung",
@@ -189,6 +202,25 @@ def infektionen():
         extra=_infektionen_entwurf())
 
 
+def _infektionen_neu():
+    # ENTWURF 29.12.2026, NUR VORSCHAU (CoCo: „Long-COVID-Sprechstunde“ sichtbar, keine Diagnosen durch UMI,
+    # Apherese-Bezug bleibt nach Entscheidung 20.12.). Fremdsprachen zeigen weiter die alte Fassung.
+    return _sp("longcovid", "Schwerpunkt · UMI Medizin", "Long-COVID-Sprechstunde",
+        "Manche Beschwerden bleiben nach einer Infektion über Wochen und Monate bestehen, etwa Erschöpfung, Konzentrationsprobleme oder Belastungsintoleranz. In unserer Long-COVID-Sprechstunde sind wir Anlaufstelle für Menschen, bei denen Long COVID oder Post COVID festgestellt wurde. Wir nehmen uns Zeit und begleiten Sie mit einem Plan, der zu Ihrer Belastbarkeit passt. Offizielle Diagnosen stellen wir nicht.",
+        ["Bei Ihnen wurde Long COVID oder Post COVID festgestellt, und Sie suchen ärztliche Begleitung", "Ihre Beschwerden bestehen seit einer Infektion oder Impfung",
+         "Sie suchen eine Praxis, die sich mit anhaltender Erschöpfung auskennt", "Sie möchten wissen, ob eine Apherese für Sie in Frage kommt"],
+        [("Vorgespräch", " In der Praxis, bei Wohnort außerhalb Baden-Württembergs auch am Telefon oder per Video."),
+         ("Erstgespräch", " Ausführliche Anamnese, Untersuchung, Sichtung Ihrer Vorbefunde und Arztbriefe."),
+         ("Untersuchungen", " Je nach Bild Immunstatus, Entzündungswerte, Zellenergie, Nervensystem-Messung."),
+         ("Plan", " Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag. Ob eine Apherese sinnvoll sein kann, besprechen wir offen.")],
+        [("Stellen Sie die Diagnose Long COVID?", "Nein. Offizielle Diagnosen für Long COVID, Post COVID oder ME/CFS stellen wir nicht. Wir sind Anlaufstelle für Menschen, die diese Diagnose bereits haben, und begleiten sie in unserer Sprechstunde."),
+         ("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Untersuchungen und Behandlungen in Ihrem Fall sinnvoll sind, besprechen wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
+         ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich."),
+         ("Was ist mit der Apherese?", "Die Apherese ist eine von mehreren Möglichkeiten. Ob sie für Sie in Frage kommt, prüfen wir im Beratungsgespräch. Für einige Anwendungen ist sie nicht zugelassen. Darüber klären wir Sie vorher auf.")],
+        a("inuspherese-zentrum-stuttgart/", '<span class="tag">Therapie</span><h3>Apherese</h3><p>Wie INUSpherese und H.E.L.P. funktionieren.</p><span class="more">Zur Apherese →</span>', "card"), team=("kafle",),
+        extra=_infektionen_entwurf())
+
+
 def _infektionen_entwurf():
     # ENTWURF 20.12.2026, NUR VORSCHAU: Verweise auf ME/CFS-Sprechstunde und Wissensseite
     import rahmen as _r
@@ -197,7 +229,7 @@ def _infektionen_entwurf():
     k = lambda z, t, h, p, m: a(z, f'<span class="tag">{t}</span><h3>{h}</h3><p>{p}</p><span class="more">{m}</span>', "card")
     return _r.nur_de(f"""<section style="padding-top:0"><div class="wrap"><div class="grid g2">
 {k("me-cfs-sprechstunde/", "Schwerpunkt", "ME/CFS-Sprechstunde", "Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung, auch per Video.", "Zur Sprechstunde →")}
-{k("wissen/long-covid-me-cfs/", "Wissen", "Long COVID und ME/CFS: was man heute weiß", "Begriffe, Belastungsintoleranz, Leitlinien, Rechte und Anlaufstellen.", "Zur Wissensseite →")}
+{k("wissen/long-covid-me-cfs/", "Wissen", "Long COVID und ME/CFS: was man heute weiß", "Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.", "Zur Wissensseite →")}
 </div></div></section>""")
 
 
@@ -709,8 +741,9 @@ PAGES = [
     Page("sub-health-syndrom", "Ständig müde? Erschöpfung abklären in Stuttgart · UMI",
          "Erschöpfung und Energie: Ursachen finden, wenn Sie ständig müde sind und die Werte normal. Erstgespräch oder Stress-Neustart bei UMI Stuttgart.",
          subhealth, line="med", nav="med", crumbs=MED + [(None, "Erschöpfung und Energie")]),
-    Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart",
-         "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video.",
+    Page("long-covid-sprechstunde", "Beschwerden nach Infektionen · UMI Medizin Stuttgart" if _LIVE else "Long-COVID-Sprechstunde in Stuttgart · UMI Medizin",
+         "Anhaltende Beschwerden nach Infektion oder Impfung: gründliche Abklärung und Begleitung in Stuttgart-Vaihingen. Vorgespräch bei weiter Anreise auch per Video." if _LIVE else
+         "Long-COVID-Sprechstunde in Stuttgart-Vaihingen: Anlaufstelle für Menschen mit Long COVID oder Post COVID, Begleitung mit Plan, Vorgespräch bei weiter Anreise auch per Video.",
          infektionen, line="med", nav="med", crumbs=MED + [(None, "Beschwerden nach Infektionen")]),
     Page("inuspherese-zentrum-stuttgart", "INUSpherese® Stuttgart: Schadstoffe aus dem Blut filtern",
          "Blutwäsche in Stuttgart: Die INUSpherese® filtert PFAS, Blutfette und Entzündungsstoffe aus dem Plasma. Einziges INUS-Zentrum im Raum Stuttgart. Ca. 2.575 €.",

@@ -465,7 +465,7 @@ def header(page):
 
 def _fuss_entwurf_med():
     # ENTWURF 20.12.2026, NUR VORSCHAU
-    return "" if LIVE else nur_de(f"<li>{a('me-cfs-sprechstunde/', 'ME/CFS-Sprechstunde')}</li>")
+    return "" if LIVE else nur_de(f"<li>{a('long-covid-sprechstunde/', 'Long-COVID-Sprechstunde')}</li><li>{a('me-cfs-sprechstunde/', 'ME/CFS-Sprechstunde')}</li>")
 
 
 def _fuss_entwurf_praxis():
