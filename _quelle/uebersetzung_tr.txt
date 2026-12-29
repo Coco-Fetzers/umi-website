@@ -6145,3 +6145,6 @@ TR: Yeniden ölçmek.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 TR: 3 veya 6 ay sonra, isterseniz değerlerinizi ilk ölçümle karşılaştırırız.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+TR: Nazik ve adım adım, isterseniz maliyet tahmini ile.

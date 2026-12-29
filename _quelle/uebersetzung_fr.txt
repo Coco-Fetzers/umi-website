@@ -6145,3 +6145,6 @@ FR: Mesurer à nouveau.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 FR: Après 3 ou 6 mois, si vous le souhaitez, nous comparons vos résultats à la première mesure.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+FR: En douceur et par étapes, sur demande avec devis.

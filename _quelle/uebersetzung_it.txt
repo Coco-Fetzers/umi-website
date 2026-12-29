@@ -6145,3 +6145,6 @@ IT: Misurare di nuovo.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 IT: Dopo 3 o 6 mesi, se lo desidera, confrontiamo i Suoi valori con la prima misurazione.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+IT: Con delicatezza e per gradi, su richiesta con preventivo.

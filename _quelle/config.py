@@ -343,3 +343,18 @@ NEWSLETTER = {
 }
 NEWSLETTER_EINWILLIGUNG = ("Ja, ich möchte den Newsletter von UMI Stuttgart per E-Mail erhalten (Neuigkeiten aus der Praxis, "
                            "Veranstaltungen und Gesundheitswissen, höchstens einmal im Monat). Die Einwilligung kann ich jederzeit widerrufen.")
+
+# Wissensbereich: Seiten, die LIVE gehen (CoCo 29.12.2026: PFAS im Blut mit Preis, Brain Fog, Meldung Infoabend 26.1.).
+# Alles andere aus seiten_wissen / seiten_entwurf_mecfs bleibt NUR VORSCHAU (Apherese weltweit wartet auf den Anwalt,
+# Long COVID/ME/CFS samt Meldungen auf Nam und Anwalt). Menü „Wissen“, Übersicht und Aktuelles zeigen live nur diese Seiten.
+WISSEN_LIVE = [
+    "umweltmedizin/pfas-im-blut",
+    "brain-fog-erschoepfung",
+    "apherese-weltweit",  # CoCo 29.12.2026 ausdrücklich live freigegeben (Anwaltsfragen 53 ff./92 bleiben offen)
+    "aktuelles/2027-01-infoabend-inuspherese",
+    "aktuelles",
+    "wissen",
+    "me-cfs-sprechstunde",  # CoCo 29.12.2026 live freigegeben (Nam hat noch nicht gelesen), nur Deutsch
+    "aktuelles/2026-12-me-cfs-sprechstunde",  # CoCo 29.12.2026 („Alles andere stellen wir dann live“), ohne Ratgeber-Link
+    "aktuelles/2026-12-leitlinie-long-post-covid",  # dto.
+]

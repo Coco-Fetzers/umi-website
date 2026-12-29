@@ -6175,3 +6175,6 @@ EN: Measuring again.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 EN: After 3 or 6 months we compare your values with the first measurement, if you like.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+EN: Gentle and step by step, with a cost estimate on request.

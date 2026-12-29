@@ -6145,3 +6145,6 @@ AR: إعادة القياس.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 AR: بعد 3 أو 6 أشهر نقارن قيمكم بالقياس الأول، إذا رغبتم.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+AR: بلطف وخطوة بخطوة، وعند الطلب مع تقدير للتكاليف.

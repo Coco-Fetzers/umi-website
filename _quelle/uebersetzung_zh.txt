@@ -6145,3 +6145,6 @@ ZH: 再次测量。
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 ZH: 3 或 6 个月后，如您愿意，我们会将您的指标与第一次测量进行比较。
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+ZH: 温和且循序渐进，如您希望，附费用估算。

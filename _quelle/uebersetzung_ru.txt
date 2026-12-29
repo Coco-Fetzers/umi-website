@@ -6145,3 +6145,6 @@ RU: Измерить снова.
 
 DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
 RU: Через 3 или 6 месяцев, если хотите, мы сравним Ваши показатели с первым измерением.
+
+DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
+RU: Бережно и поэтапно, по желанию со сметой.

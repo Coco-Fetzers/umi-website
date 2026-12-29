@@ -347,8 +347,17 @@ NAV = [
     ("gutscheine/", "Gutscheine", "gut"),
 ]
 # ENTWURF 20.12.2026, NUR VORSCHAU: Menüpunkt „Wissen“ vor „Gutscheine“ (nur deutsche Seiten, siehe NUR_DE)
-if PREVIEW:
-    NAV.insert(5, ("wissen", "Wissen", "wis"))
+# CoCo 29.12.2026: Menüpunkt jetzt auch live, dort nur mit freigegebenen Seiten (config.WISSEN_LIVE)
+NAV.insert(5, ("wissen", "Wissen", "wis"))
+
+
+def wissen_ok(ziel):
+    """Darf ein Link in den Wissensbereich im aktuellen Bau erscheinen? Vorschau: immer. Live: nur freigegebene
+    Seiten aus config.WISSEN_LIVE und schon länger live stehende Seiten (Studien, Newsletter)."""
+    if PREVIEW:
+        return True
+    pfad = ziel.partition("#")[0].strip("/")
+    return pfad in C.WISSEN_LIVE or pfad in ("studien", "newsletter")
 # Teile von Kopf/Fuß/Seiten, die nur in der deutschen Vorschau stehen; Sprachfassungen schneiden sie heraus
 NUR_DE = ("<!--nur-de-->", "<!--/nur-de-->")
 
@@ -400,15 +409,14 @@ DROPDOWNS = {
 }
 
 
-# ENTWURF 20.12.2026, NUR VORSCHAU (sonst würde _dd_aktiv im Live-Bau z. B. auf /studien/ greifen)
-if PREVIEW:
-    DROPDOWNS.update({
-        "wissen": [
-        ("Ratgeber", [("wissen/long-covid-me-cfs/", "Long COVID und ME/CFS"), ("umweltmedizin/pfas-im-blut/", "PFAS im Blut"),
-                      ("brain-fog-erschoepfung/", "Brain Fog und Erschöpfung"), ("apherese-weltweit/", "Apherese weltweit")]),
-        ("Praxis", [("aktuelles/", "Aktuelles"), ("aktuelles/#newsletter", "Newsletter"), ("studien/", "Studien"), ("wissen/", "Alle Themen")]),
-    ],
-    })
+# Menü „Wissen“ (Entwurf 20.12.2026; live seit CoCo 29.12.2026 nur mit freigegebenen Seiten, siehe wissen_ok)
+_WISSEN_DD = [
+    ("Ratgeber", [("wissen/long-covid-me-cfs/", "Long COVID und ME/CFS"), ("umweltmedizin/pfas-im-blut/", "PFAS im Blut"),
+                  ("brain-fog-erschoepfung/", "Brain Fog und Erschöpfung"), ("apherese-weltweit/", "Apherese weltweit")]),
+    ("Praxis", [("aktuelles/", "Aktuelles"), ("aktuelles/#newsletter" if PREVIEW else "newsletter/", "Newsletter"), ("studien/", "Studien"), ("wissen/", "Alle Themen")]),
+]
+DROPDOWNS["wissen"] = [(g, [(t, x) for t, x in links if wissen_ok(t)]) for g, links in _WISSEN_DD]
+DROPDOWNS["wissen"] = [(g, l) for g, l in DROPDOWNS["wissen"] if l]
 
 
 def _dd_aktiv(path):
@@ -457,12 +465,13 @@ def header(page):
 
 def _fuss_entwurf_med():
     # ENTWURF 20.12.2026, NUR VORSCHAU
-    return "" if LIVE else nur_de(f"<li>{a('me-cfs-sprechstunde/', 'ME/CFS-Sprechstunde')}</li>")
+    # Long-COVID- und ME/CFS-Sprechstunde live (CoCo 29.12.2026), nur in der deutschen Fußzeile
+    return nur_de(f"<li>{a('long-covid-sprechstunde/', 'Long-COVID-Sprechstunde')}</li><li>{a('me-cfs-sprechstunde/', 'ME/CFS-Sprechstunde')}</li>")
 
 
 def _fuss_entwurf_praxis():
     # ENTWURF 20.12.2026, NUR VORSCHAU
-    return "" if LIVE else nur_de(f"<li>{a('aktuelles/', 'Aktuelles')}</li><li>{a('wissen/', 'Wissen')}</li>")
+    return nur_de(f"<li>{a('aktuelles/', 'Aktuelles')}</li><li>{a('wissen/', 'Wissen')}</li>")  # live seit CoCo 29.12.2026
 
 
 def _fuss_nl():
