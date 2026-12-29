@@ -6148,3 +6148,6 @@ TR: 3 veya 6 ay sonra, isterseniz değerlerinizi ilk ölçümle karşılaştır�
 
 DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
 TR: Nazik ve adım adım, isterseniz maliyet tahmini ile.
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+TR: Tıbbi hizmetler GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırılır. İsteğiniz üzerine maliyetler hakkında önceden şeffaf bilgi veririz, dilerseniz yazılı maliyet tahmini olarak da. Özel sağlık sigortanızın veya Beihilfe’nin geri ödeme yapıp yapmayacağı ve ne kadar ödeyeceği poliçenize bağlıdır. Başvurunuzda size seve seve yardımcı oluruz.

@@ -6148,3 +6148,6 @@ IT: Dopo 3 o 6 mesi, se lo desidera, confrontiamo i Suoi valori con la prima mis
 
 DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
 IT: Con delicatezza e per gradi, su richiesta con preventivo.
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+IT: Le prestazioni mediche sono fatturate secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche). Su richiesta La informiamo in anticipo e in modo trasparente sui costi, anche con un preventivo scritto se lo desidera. Se e in quale misura la Sua assicurazione sanitaria privata o la Beihilfe rimborsi dipende dalla Sua polizza. La aiutiamo volentieri con la domanda.

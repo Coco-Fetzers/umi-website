@@ -6148,3 +6148,6 @@ AR: بعد 3 أو 6 أشهر نقارن قيمكم بالقياس الأول، �
 
 DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
 AR: بلطف وخطوة بخطوة، وعند الطلب مع تقدير للتكاليف.
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+AR: تُحتسب الخدمات الطبية وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا). عند الطلب نُطلعكم مسبقًا وبشفافية على التكاليف، وإن رغبتم أيضًا في صورة تقدير مكتوب للتكاليف. يتوقف ما إذا كان تأمينكم الصحي الخاص أو الـ Beihilfe (الإعانة الحكومية لموظفي الدولة) يعوّض التكاليف وبأي قدر على شروط عقدكم. يسعدنا مساعدتكم في تقديم الطلب.

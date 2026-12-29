@@ -113,7 +113,8 @@ def kinder():
 
 # ------------------------------------------------------------ Schwerpunkte
 
-def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None, team=("kafle", "buergler")):
+def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis="", termin_key=None, team=("kafle", "buergler"),
+                kosten_ohne_preis=False, team_rollen=None):
     fh, fld = faq(faqs)
     hw = f'<section style="padding-top:0"><div class="wrap"><div class="hint"><p>{hinweis}</p></div></div></section>' if hinweis else ""
     knopf = (book('Erstgespräch buchen', url=dtermin(termin_key)) + tel('btn ghost', 'Anrufen')) if termin_key else tel('btn', 'Anrufen: ' + C.TEL)
@@ -123,8 +124,8 @@ def schwerpunkt(eyebrow, h1, lead, wer, ablauf, faqs, weiter, extra="", hinweis=
 <div><h2>Für wen dieser Schwerpunkt da ist</h2>{liste(wer)}</div>
 <div><h2>So gehen wir vor</h2>{schritte(ablauf)}</div></div></div></section>
 {extra}
-<section><div class="wrap"><div class="grid g2">{weiter}{kosten_box()}</div></div></section>
-{team_mini(list(team))}
+<section><div class="wrap"><div class="grid g2">{weiter}{kosten_box(ohne_preis=kosten_ohne_preis)}</div></div></section>
+{team_mini(list(team), rollen=team_rollen)}
 {fh}{gutschein_hinweis()}"""
     return body, [fld]
 
@@ -186,6 +187,12 @@ def infektionen():
     return _r.nur_de(_r.nur_de_fassung(neu)) + _r.nur_fremd(_r.nur_fremd_fassung(fremd)), lds
 
 
+def _vorschau():
+    # ENTWURF 29.12.2026: Kosten-Kasten ohne Satz „Der genannte Preis …“ und Rollen ohne Titel erst nur Vorschau
+    import rahmen as _r
+    return not _r.LIVE
+
+
 _KARTE_ERSCHOEPFUNG = ('<span class="tag">Schwerpunkt</span><h3>Erschöpfung und Energie</h3>'
                        '<p>Immer müde, aber die Werte sind normal? Wir schauen genauer hin.</p><span class="more">Mehr erfahren →</span>')
 
@@ -201,7 +208,7 @@ def _infektionen_alt():
          ("Plan", " Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.")],
         [("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Diagnostik und Behandlung in Ihrem Fall sinnvoll ist, klären wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
          ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.")],
-        a("sub-health-syndrom/", _KARTE_ERSCHOEPFUNG, "card"), team=("kafle",))
+        a("sub-health-syndrom/", _KARTE_ERSCHOEPFUNG, "card"), team=("kafle",), kosten_ohne_preis=_vorschau())
 
 
 def _infektionen_neu():
@@ -217,7 +224,7 @@ def _infektionen_neu():
         [("Stellen Sie die Diagnose Long COVID?", "Nein. Offizielle Diagnosen für Long COVID, Post COVID oder ME/CFS stellen wir nicht. Wir sind Anlaufstelle für Menschen, die diese Diagnose bereits haben, und begleiten sie in unserer Sprechstunde."),
          ("Behandeln Sie Long-COVID und Post-Vac?", "Wir betreuen Menschen mit anhaltenden Beschwerden nach Infektionen und Impfungen. Welche Untersuchungen und Behandlungen in Ihrem Fall sinnvoll sind, besprechen wir im Erstgespräch. Eine Heilung können wir nicht versprechen."),
          ("Kann ich das Gespräch per Video führen?", "Ja, für Patientinnen und Patienten, die außerhalb Baden-Württembergs wohnen, ist das Vorgespräch per Telefon oder Video möglich.")],
-        a("sub-health-syndrom/", _KARTE_ERSCHOEPFUNG, "card"), team=("kafle",),
+        a("sub-health-syndrom/", _KARTE_ERSCHOEPFUNG, "card"), team=("kafle",), kosten_ohne_preis=_vorschau(),
         extra=_infektionen_entwurf())
 
 

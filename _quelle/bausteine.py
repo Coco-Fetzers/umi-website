@@ -35,7 +35,7 @@ def gutschein_hinweis(du=False, nl=False):
     return f"""<section class="tight"><div class="wrap"><div class="hint"><p>{t}</p>{a('gutscheine/', 'Zu den Gutscheinen', 'btn ghost small')}</div></div></section>""" + extra
 
 
-def kosten_box(du=False, extra=""):
+def kosten_box(du=False, extra="", ohne_preis=False):
     if du:
         txt = ("Ärztliche Leistungen werden nach der Gebührenordnung für Ärzte (GOÄ) berechnet, auch wenn du selbst zahlst. "
                "Der genannte Preis ist deshalb ein voraussichtlicher Betrag. Frag uns gern, wir sagen dir vorher offen, womit du rechnen kannst. Auf Wunsch bekommst du einen schriftlichen Kostenvoranschlag. "
@@ -44,6 +44,8 @@ def kosten_box(du=False, extra=""):
         txt = ("Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Der genannte Preis ist ein voraussichtlicher Betrag. "
                "Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung "
                "oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.")
+    if ohne_preis:  # Seiten ohne genannten Preis (CoCo 29.12.2026, zuerst ME/CFS- und Long-COVID-Sprechstunde)
+        txt = txt.replace(" Der genannte Preis ist ein voraussichtlicher Betrag.", "")
     return f"""<div class="box"><h3>Kosten</h3><p>{txt}</p>{extra}<p style="margin:0">{a('kosten/', 'Mehr zu Kosten und Erstattung')}</p></div>"""
 
 
@@ -53,7 +55,7 @@ def _profil_link(name):
     return seiten_entwurf_team.profil_link(name)
 
 
-def team_mini(names, du=False):
+def team_mini(names, du=False, rollen=None):
     data = {
         "kafle": ("Namrata Kafle", "Ärztliche Leitung, Ärztin, Innere Medizin", "team-namrata-kafle.jpg"),
         "buergler": ("Aurelia Bürgler", "Heilpraktikerin, Entspannungstherapeutin", "team-aurelia-buergler.jpg"),
@@ -63,6 +65,7 @@ def team_mini(names, du=False):
     cards = []
     for n in names:
         name, role, img = data[n]
+        role = (rollen or {}).get(n, role)
         cards.append(f"""<div class="person"><div class="ph"><img src="{a_img(img)}" alt="{name}, {role}" loading="lazy" width="480" height="720"></div>
 <div class="tx"><h3>{name}</h3><p>{role}</p>{_profil_link(name)}</div></div>""")
     head = "Wer dich betreut" if du else "Wer Sie betreut"

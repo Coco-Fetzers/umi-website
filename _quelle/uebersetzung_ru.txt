@@ -6148,3 +6148,6 @@ RU: Через 3 или 6 месяцев, если хотите, мы сравн
 
 DE: Schonend und schrittweise, auf Wunsch mit Kostenvoranschlag.
 RU: Бережно и поэтапно, по желанию со сметой.
+
+DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
+RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии). По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.

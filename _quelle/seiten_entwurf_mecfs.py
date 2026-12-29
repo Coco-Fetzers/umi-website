@@ -64,7 +64,8 @@ def mecfs():
          ("Bieten Sie auch Behandlungen an?", "Im Ergebnisgespräch besprechen wir, was in Ihrem Fall sinnvoll sein kann, auch Möglichkeiten unserer Praxis. Wir sagen Ihnen dabei ehrlich, wie gut die einzelnen Verfahren untersucht sind. Entscheiden können Sie in Ruhe zu Hause.")],
         (karte('wissen/', 'Wissen', 'Gesundheitswissen verständlich erklärt', 'Ratgeber und Aktuelles aus der Praxis, sachlich und mit Quellen.', 'Zum Wissensbereich →') if _live_bau() else
          karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS: was man heute weiß', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.', 'Zur Wissensseite →')),
-        extra=extra, termin_key="longcovid", team=("kafle", "gusic", "gentsch"))
+        extra=extra, termin_key="longcovid", team=("kafle", "gusic", "gentsch"),
+        kosten_ohne_preis=not _live_bau(), team_rollen=None if _live_bau() else {"gusic": "Examinierte Krankenschwester, Fachrichtung Nephrologie"})
     return _hinweis() + body, lds
 
 
