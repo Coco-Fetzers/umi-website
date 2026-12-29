@@ -5918,3 +5918,230 @@ FR: Se désabonner de la newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 FR: ou par une courte réponse « Désabonner ». Après votre désabonnement, nous conservons uniquement votre adresse e-mail et la date du désabonnement, afin de ne pas vous écrire à nouveau par erreur (art. 6, par. 1, points c et f du RGPD).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+FR: Pour les personnes en bonne santé qui veulent savoir où en est réellement leur corps. Sous suivi médical, avec des mesures plutôt que des promesses et un plan adapté à votre quotidien.
+
+DE: Biologisches Alter
+FR: Âge biologique
+
+DE: Wie alt ist dein Körper wirklich?
+FR: Quel âge a vraiment votre corps ?
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+FR: Votre date de naissance indique votre âge. L’âge de votre corps, lui, n’est écrit nulle part. Deux personnes de 50 ans peuvent se sentir tout à fait différemment et avoir des résultats tout à fait différents. La recherche sur le vieillissement parle d’âge biologique et décrit les processus qui le déterminent.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+FR: Un test unique qui exprime de façon fiable votre âge biologique en un seul chiffre n’est pas encore au point. C’est pourquoi le Longevity Compass mesure les processus eux-mêmes, précisément ceux sur lesquels vous pouvez agir.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+FR: La capacité de vos mitochondries, les centrales énergétiques des cellules, à fournir de l’énergie.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+FR: Dans le Compass : fonction mitochondriale, coenzyme Q10
+
+DE: Oxidativer Stress
+FR: Stress oxydatif
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+FR: La capacité de vos cellules à se protéger de l’usure due aux radicaux libres.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+FR: Dans le Compass : glutathion, nitrotyrosine, peroxydation lipidique, LDL oxydé
+
+DE: Stille Entzündung
+FR: Inflammation silencieuse
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+FR: Si une inflammation discrète et durable est présente dans l’organisme. La recherche parle d’« inflammaging ».
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+FR: Dans le Compass : interleukine-6, CRP ultrasensible
+
+DE: Stoffwechsel
+FR: Métabolisme
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+FR: La façon dont votre corps gère le sucre et les graisses, bien avant qu’un paramètre de routine ne soit anormal.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+FR: Dans le Compass : HbA1c, indice HOMA, lipides sanguins
+
+DE: Nervensystem
+FR: Système nerveux
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+FR: Votre capacité à passer de la tension à la récupération.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+FR: Dans le Compass : mesure du système nerveux autonome (SNA)
+
+DE: Organe
+FR: Organes
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+FR: L’état de votre foie, de votre vésicule biliaire, de votre pancréas et de vos reins.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+FR: Dans le Compass : échographie abdominale haute, bilan hépatique et rénal
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+FR: D’abord mesurer. Ensuite décider. La technique fournit des données, l’interprétation est faite par notre médecin, avec vous.
+
+DE: Warum Longevity
+FR: Pourquoi la longévité
+
+DE: Longevity, ärztlich erklärt.
+FR: La longévité, expliquée par des médecins.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+FR: Notre façon de vieillir dépend en grande partie de notre mode de vie. Ce qui vaut pour vous, aucune moyenne ne le montre, seul un bilan précis le peut.
+
+DE: bis zu 14 Jahre
+FR: jusqu’à 14 ans
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+FR: d’espérance de vie en plus lorsque cinq habitudes saines sont réunies.¹
+
+DE: mind. 80 %
+FR: au moins 80 %
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+FR: des maladies cardiaques précoces, des accidents vasculaires cérébraux et des cas de diabète de type 2 sont considérés comme évitables.²
+
+DE: etwa ¼
+FR: environ ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+FR: des différences de durée de vie est héréditaire. Le reste dépend d’autres facteurs, en grande partie du mode de vie.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+FR: ¹ Li Y et al. (2018) : Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Femmes +14, hommes +12 ans à partir de 50 ans, sans tabac, avec un poids normal, de l’activité physique, une alimentation équilibrée et peu d’alcool.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+FR: ² OMS (2005) : Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+FR: ³ Herskind AM et al. (1996) : The heritability of human longevity. Human Genetics 97. Étude danoise sur les jumeaux.
+
+DE: Ablauf
+FR: Déroulement
+
+DE: Was dich bei uns erwartet.
+FR: Ce qui vous attend chez nous.
+
+DE: Am Anfang steht das Gespräch.
+FR: Tout commence par l’entretien.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+FR: Notre médecin s’intéresse à vos objectifs, à votre histoire et à ce que vous faites déjà. Nous prenons le temps qu’il faut.
+
+DE: Du weißt, was gemessen wird.
+FR: Vous savez ce qui est mesuré.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+FR: Chaque paramètre du Compass figure sur cette page, avec le prix et la part de laboratoire. Environ 500 autres paramètres sont possibles si cela est utile.
+
+DE: Befunde werden erklärt, nicht verschickt.
+FR: Les résultats sont expliqués, pas simplement envoyés.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+FR: Lors de la discussion des résultats, vous apprenez ce que signifient vos résultats, quelles sont leurs limites et ce qui reste ouvert.
+
+DE: Dein Plan passt in deinen Alltag.
+FR: Votre plan s’adapte à votre quotidien.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+FR: Pas de liste de vingt compléments, mais quelques étapes pour l’alimentation, l’activité physique, le sommeil et, si nécessaire, les micronutriments.
+
+DE: Wir sagen auch, was du nicht brauchst.
+FR: Nous vous disons aussi ce dont vous n’avez pas besoin.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+FR: Si un complément ou une perfusion n’a pas de sens pour vous, nous vous le disons.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+FR: Vous voyez votre évolution en chiffres.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+FR: Sur demande, nous refaisons les mesures après trois ou six mois et les comparons à votre première mesure. Le bilan est le début, pas le but.
+
+DE: Messen. Verstehen.
+FR: Mesurer. Comprendre.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+FR: Consultation longévité, UMI Cell Profile avec environ 45 paramètres sur l’énergie cellulaire, le stress oxydatif, l’inflammation silencieuse et le métabolisme, mesure du SNA, échographie et discussion des résultats avec plan personnel.
+
+DE: Zum Longevity Kompass →
+FR: Vers le Longevity Compass →
+
+DE: Oder gezielter
+FR: Ou plus ciblé
+
+DE: zusätzlich Schwermetalle
+FR: en plus métaux lourds
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+FR: micronutriments uniquement, avec examen de vos compléments
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+FR: Vous êtes souvent épuisé(e) ou avez des symptômes ? Alors
+
+DE: der Energie-Kompass in UMI Medizin
+FR: l’Energy Compass d’UMI Médecine
+
+DE: der bessere Start.
+FR: est le meilleur point de départ.
+
+DE: Auftanken. Mit ärztlichem Blick.
+FR: Se ressourcer. Sous regard médical.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+FR: Le NAD+ est une coenzyme du métabolisme énergétique dont le taux diminue avec l’âge. 250 mg, en perfusion unique ou en cure, avec un entretien médical avant la première perfusion.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+FR: La longévité à Stuttgart, sous suivi médical
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+FR: Pour nous, la longévité ne signifie pas arrêter le vieillissement. Elle signifie vieillir en bonne santé et savoir tôt où agir. UMI Longevity est le département longévité de l’Umweltmedizinisches Institut Stuttgart à Vaihingen, sous la direction médicale de Namrata Kafle.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+FR: Tout commence par le Longevity Compass : un entretien approfondi, l’UMI Cell Profile avec environ 45 paramètres sur l’énergie cellulaire, le stress oxydatif, l’inflammation silencieuse et le métabolisme, la mesure du système nerveux autonome et une échographie abdominale haute. Vous voyez ainsi les processus qui déterminent le vieillissement biologique, plutôt qu’un seul chiffre. Les résultats donnent lieu à un plan personnel pour l’alimentation, l’activité physique, le sommeil et, si utile, les micronutriments, les perfusions ou les cures de régénération.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+FR: Nous facturons selon la GOÄ (barème des honoraires médicaux en Allemagne) et indiquons tous les prix à l’avance comme prix approximatifs. Le cabinet se trouve dans la zone d’activités Vaihingen/Möhringen.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+FR: Comprendre votre santé aujourd’hui et savoir où agir. Le Longevity Compass examine les processus qui déterminent le vieillissement biologique : énergie cellulaire, stress oxydatif, inflammation silencieuse et métabolisme. S’y ajoutent votre système nerveux et une échographie. Vous recevez ensuite un plan personnel.
+
+DE: Und das biologische Alter?
+FR: Et l’âge biologique ?
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+FR: Une valeur unique qui exprime de façon fiable votre âge biologique en chiffre n’est pas encore au point. Le Longevity Compass mesure à la place les processus que la recherche sur le vieillissement associe au vieillissement biologique : énergie cellulaire, stress oxydatif, inflammation silencieuse et métabolisme, ainsi que votre système nerveux. Ce sont les leviers sur lesquels vous pouvez agir vous-même.
+
+DE: Mit deiner Geschichte beginnen.
+FR: Commencer par votre histoire.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+FR: Consultation longévité avec la médecin : objectifs, antécédents, mode de vie.
+
+DE: Genauer hinsehen.
+FR: Regarder de plus près.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+FR: Prise de sang, mesure du SNA et échographie lors du même rendez-vous, à jeun.
+
+DE: Befunde gemeinsam besprechen.
+FR: Discuter ensemble des résultats.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+FR: Après environ deux à trois semaines au cabinet. Si vous habitez en dehors du Bade-Wurtemberg, elle est aussi possible par téléphone ou en vidéo.
+
+DE: Nachmessen.
+FR: Mesurer à nouveau.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+FR: Après 3 ou 6 mois, si vous le souhaitez, nous comparons vos résultats à la première mesure.

@@ -5918,3 +5918,230 @@ IT: Disiscriversi dalla newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 IT: oppure con una breve risposta «Disiscrivimi». Dopo la disiscrizione conserviamo solo il vostro indirizzo e-mail e la data della disiscrizione, per non scrivervi di nuovo per errore (art. 6, par. 1, lett. c e f GDPR).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+IT: Per persone sane che vogliono sapere come sta davvero il loro corpo. Con accompagnamento medico, con valori misurati invece di promesse e un piano adatto alla Sua vita quotidiana.
+
+DE: Biologisches Alter
+IT: Età biologica
+
+DE: Wie alt ist dein Körper wirklich?
+IT: Quanti anni ha davvero il Suo corpo?
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+IT: La data di nascita dice quanti anni ha. Quanti anni abbia il Suo corpo non è scritto da nessuna parte. Due persone di 50 anni possono sentirsi in modo completamente diverso e avere valori completamente diversi. La ricerca sull’invecchiamento parla di età biologica e descrive i processi che la determinano.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+IT: Un singolo test che esprima in modo affidabile la Sua età biologica con un solo numero non è ancora maturo. Per questo nel Longevity Compass misuriamo i processi stessi, proprio quelli su cui Lei può intervenire.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+IT: Quanto bene i Suoi mitocondri, le centrali energetiche delle cellule, forniscono energia.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+IT: Nel Compass: funzione mitocondriale, coenzima Q10
+
+DE: Oxidativer Stress
+IT: Stress ossidativo
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+IT: Quanto bene le Sue cellule si proteggono dall’usura causata dai radicali liberi.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+IT: Nel Compass: glutatione, nitrotirosina, perossidazione lipidica, LDL ossidate
+
+DE: Stille Entzündung
+IT: Infiammazione silente
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+IT: Se nel corpo è presente un’infiammazione lieve e persistente. La ricerca la chiama “inflammaging”.
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+IT: Nel Compass: interleuchina-6, PCR ad alta sensibilità
+
+DE: Stoffwechsel
+IT: Metabolismo
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+IT: Come il Suo corpo gestisce zuccheri e grassi, molto prima che un valore di routine risulti alterato.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+IT: Nel Compass: HbA1c, indice HOMA, lipidi nel sangue
+
+DE: Nervensystem
+IT: Sistema nervoso
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+IT: Quanto bene passa dalla tensione al recupero.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+IT: Nel Compass: misurazione del sistema nervoso autonomo (SNA)
+
+DE: Organe
+IT: Organi
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+IT: Come stanno fegato, cistifellea, pancreas e reni.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+IT: Nel Compass: ecografia dell’addome superiore, valori epatici e renali
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+IT: Prima misurare. Poi decidere. La tecnica fornisce i dati, l’interpretazione la fa la nostra dottoressa, insieme a Lei.
+
+DE: Warum Longevity
+IT: Perché longevity
+
+DE: Longevity, ärztlich erklärt.
+IT: La longevità, spiegata dai medici.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+IT: Il modo in cui invecchiamo dipende in gran parte da come viviamo. Che cosa vale per Lei non lo mostra una media, ma un’accurata valutazione.
+
+DE: bis zu 14 Jahre
+IT: fino a 14 anni
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+IT: di aspettativa di vita in più quando si combinano cinque abitudini sane.¹
+
+DE: mind. 80 %
+IT: almeno l’80 %
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+IT: delle malattie cardiache precoci, degli ictus e dei casi di diabete di tipo 2 è considerato evitabile.²
+
+DE: etwa ¼
+IT: circa ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+IT: delle differenze nella durata della vita è ereditario. Il resto dipende da altri fattori, in gran parte dallo stile di vita.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+IT: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Donne +14, uomini +12 anni a partire dai 50, senza fumo, con peso normale, attività fisica, alimentazione equilibrata e poco alcol.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+IT: ² OMS (2005): Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+IT: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Studio danese sui gemelli.
+
+DE: Ablauf
+IT: Svolgimento
+
+DE: Was dich bei uns erwartet.
+IT: Che cosa La aspetta da noi.
+
+DE: Am Anfang steht das Gespräch.
+IT: All’inizio c’è il colloquio.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+IT: La nostra dottoressa Le chiede dei Suoi obiettivi, della Sua storia e di ciò che già fa. Per questo ci prendiamo tempo.
+
+DE: Du weißt, was gemessen wird.
+IT: Sa che cosa viene misurato.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+IT: Ogni valore di laboratorio del Compass è indicato in questa pagina, con prezzo e quota di laboratorio. Sono possibili circa 500 altri valori, se utile.
+
+DE: Befunde werden erklärt, nicht verschickt.
+IT: I referti vengono spiegati, non solo inviati.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+IT: Nella discussione dei risultati scopre che cosa significano i Suoi valori, quali sono i loro limiti e che cosa resta aperto.
+
+DE: Dein Plan passt in deinen Alltag.
+IT: Il Suo piano si adatta alla Sua vita quotidiana.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+IT: Non una lista di venti integratori, ma pochi passi per alimentazione, movimento, sonno e, se necessario, micronutrienti.
+
+DE: Wir sagen auch, was du nicht brauchst.
+IT: Le diciamo anche che cosa non Le serve.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+IT: Se un integratore o un’infusione non ha senso per Lei, glielo diciamo.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+IT: Vede i Suoi progressi in numeri.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+IT: Su richiesta ripetiamo le misurazioni dopo tre o sei mesi e le confrontiamo con la prima. Il check-up è l’inizio, non l’obiettivo.
+
+DE: Messen. Verstehen.
+IT: Misurare. Capire.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+IT: Consulenza longevità, UMI Cell Profile con circa 45 valori di laboratorio su energia cellulare, stress ossidativo, infiammazione silente e metabolismo, misurazione del SNA, ecografia e discussione dei risultati con piano personale.
+
+DE: Zum Longevity Kompass →
+IT: Al Longevity Compass →
+
+DE: Oder gezielter
+IT: Oppure più mirato
+
+DE: zusätzlich Schwermetalle
+IT: in più metalli pesanti
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+IT: solo micronutrienti, con verifica dei Suoi integratori
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+IT: È spesso esausto/a o ha disturbi? Allora
+
+DE: der Energie-Kompass in UMI Medizin
+IT: l’Energy Compass di UMI Medicina
+
+DE: der bessere Start.
+IT: è il punto di partenza migliore.
+
+DE: Auftanken. Mit ärztlichem Blick.
+IT: Ricaricarsi. Con occhio medico.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+IT: Il NAD+ è un coenzima del metabolismo energetico i cui livelli diminuiscono con l’età. 250 mg, singolarmente o come ciclo, con colloquio medico prima della prima infusione.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+IT: Longevity a Stoccarda, con accompagnamento medico
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+IT: Per noi longevità non significa fermare l’invecchiamento. Significa invecchiare in salute e sapere presto dove intervenire. UMI Longevity è l’area longevity dell’Umweltmedizinisches Institut Stuttgart a Vaihingen, sotto la direzione medica di Namrata Kafle.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+IT: All’inizio c’è il Longevity Compass: un colloquio approfondito, l’UMI Cell Profile con circa 45 valori di laboratorio su energia cellulare, stress ossidativo, infiammazione silente e metabolismo, la misurazione del sistema nervoso autonomo e un’ecografia dell’addome superiore. Così vede i processi che determinano l’invecchiamento biologico, invece di un singolo numero. Dai referti nasce un piano personale per alimentazione, movimento, sonno e, dove utile, micronutrienti, infusioni o cure rigenerative.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+IT: Fatturiamo secondo la GOÄ (tariffario ufficiale tedesco per le prestazioni mediche) e indichiamo tutti i prezzi in anticipo come prezzi indicativi. Lo studio si trova nella zona industriale Vaihingen/Möhringen.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+IT: Capire la Sua salute oggi e sapere dove intervenire. Il Longevity Compass osserva i processi che determinano l’invecchiamento biologico: energia cellulare, stress ossidativo, infiammazione silente e metabolismo. In più il Suo sistema nervoso e un’ecografia. Poi riceve un piano personale.
+
+DE: Und das biologische Alter?
+IT: E l’età biologica?
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+IT: Un singolo valore che esprima in modo affidabile la Sua età biologica con un numero non è ancora maturo. Il Longevity Compass misura invece i processi che la ricerca sull’invecchiamento collega all’invecchiamento biologico: energia cellulare, stress ossidativo, infiammazione silente e metabolismo, oltre al Suo sistema nervoso. Sono le leve su cui può agire Lei stesso/a.
+
+DE: Mit deiner Geschichte beginnen.
+IT: Iniziare dalla Sua storia.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+IT: Consulenza longevità con la dottoressa: obiettivi, anamnesi, stile di vita.
+
+DE: Genauer hinsehen.
+IT: Guardare più da vicino.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+IT: Prelievo di sangue, misurazione del SNA ed ecografia nello stesso appuntamento, a digiuno.
+
+DE: Befunde gemeinsam besprechen.
+IT: Discutere insieme i risultati.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+IT: Dopo circa due o tre settimane in studio. Se abita fuori dal Baden-Württemberg, è possibile anche per telefono o in video.
+
+DE: Nachmessen.
+IT: Misurare di nuovo.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+IT: Dopo 3 o 6 mesi, se lo desidera, confrontiamo i Suoi valori con la prima misurazione.

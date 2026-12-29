@@ -5918,3 +5918,230 @@ RU: Отписаться от рассылки
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 RU: или коротким ответом «Отписаться». После отписки мы храним только Ваш адрес электронной почты и дату отписки, чтобы случайно не написать Вам снова (ст. 6 п. 1 лит. c и f GDPR).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+RU: Для здоровых людей, которые хотят знать, как на самом деле обстоят дела с их организмом. Под врачебным наблюдением, с измерениями вместо обещаний и с планом, который вписывается в Вашу повседневную жизнь.
+
+DE: Biologisches Alter
+RU: Биологический возраст
+
+DE: Wie alt ist dein Körper wirklich?
+RU: Сколько лет Вашему организму на самом деле?
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+RU: Дата рождения говорит, сколько Вам лет. Сколько лет Вашему организму, нигде не написано. Два человека в 50 лет могут чувствовать себя совершенно по-разному и иметь совершенно разные показатели. Исследования старения говорят о биологическом возрасте и описывают процессы, которые его определяют.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+RU: Единого теста, который надёжно выражал бы Ваш биологический возраст одним числом, пока не существует. Поэтому в Longevity Compass мы измеряем сами процессы, причём именно те, на которые Вы можете повлиять.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+RU: Насколько хорошо Ваши митохондрии, энергетические станции клеток, вырабатывают энергию.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+RU: В Compass: функция митохондрий, коэнзим Q10
+
+DE: Oxidativer Stress
+RU: Оксидативный стресс
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+RU: Насколько хорошо Ваши клетки защищаются от износа, вызванного свободными радикалами.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+RU: В Compass: глутатион, нитротирозин, перекисное окисление липидов, окисленные ЛПНП
+
+DE: Stille Entzündung
+RU: Скрытое воспаление
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+RU: Есть ли в организме тихое, постоянное воспаление. Исследователи называют это «inflammaging».
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+RU: В Compass: интерлейкин-6, высокочувствительный СРБ
+
+DE: Stoffwechsel
+RU: Обмен веществ
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+RU: Как Ваш организм справляется с сахаром и жирами, задолго до того, как отклонится рутинный показатель.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+RU: В Compass: HbA1c, индекс HOMA, липиды крови
+
+DE: Nervensystem
+RU: Нервная система
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+RU: Насколько хорошо Вы переключаетесь между напряжением и восстановлением.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+RU: В Compass: измерение вегетативной нервной системы (ВНС)
+
+DE: Organe
+RU: Органы
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+RU: Как обстоят дела с печенью, желчным пузырём, поджелудочной железой и почками.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+RU: В Compass: УЗИ верхних отделов брюшной полости, печёночные и почечные показатели
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+RU: Сначала измерить. Потом решать. Техника даёт данные, а оценивает их наш врач, вместе с Вами.
+
+DE: Warum Longevity
+RU: Почему longevity
+
+DE: Longevity, ärztlich erklärt.
+RU: Longevity с точки зрения врача.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+RU: То, как мы стареем, во многом зависит от того, как мы живём. Что из этого относится к Вам, показывает не среднее значение, а точное обследование.
+
+DE: bis zu 14 Jahre
+RU: до 14 лет
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+RU: больше ожидаемой продолжительности жизни, когда сочетаются пять здоровых привычек.¹
+
+DE: mind. 80 %
+RU: не менее 80 %
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+RU: преждевременных болезней сердца, инсультов и случаев диабета 2 типа считаются предотвратимыми.²
+
+DE: etwa ¼
+RU: около ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+RU: различий в продолжительности жизни определяется наследственностью. Остальное зависит от других факторов, во многом от образа жизни.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+RU: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Женщины +14, мужчины +12 лет начиная с 50 лет при отказе от курения, нормальном весе, физической активности, сбалансированном питании и небольшом количестве алкоголя.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+RU: ² ВОЗ (2005): Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+RU: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Датское исследование близнецов.
+
+DE: Ablauf
+RU: Как всё проходит
+
+DE: Was dich bei uns erwartet.
+RU: Что Вас ждёт у нас.
+
+DE: Am Anfang steht das Gespräch.
+RU: Всё начинается с беседы.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+RU: Наш врач расспрашивает о Ваших целях, Вашей истории и о том, что Вы уже делаете. На это мы не жалеем времени.
+
+DE: Du weißt, was gemessen wird.
+RU: Вы знаете, что измеряется.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+RU: Каждый лабораторный показатель Compass указан на этой странице, с ценой и долей лаборатории. При необходимости возможны ещё около 500 показателей.
+
+DE: Befunde werden erklärt, nicht verschickt.
+RU: Результаты объясняют, а не просто отправляют.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+RU: При обсуждении результатов Вы узнаёте, что означают Ваши показатели, где их границы и что остаётся открытым.
+
+DE: Dein Plan passt in deinen Alltag.
+RU: Ваш план вписывается в Вашу жизнь.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+RU: Не список из двадцати препаратов, а несколько шагов в питании, движении, сне и, если нужно, микронутриентах.
+
+DE: Wir sagen auch, was du nicht brauchst.
+RU: Мы говорим и о том, что Вам не нужно.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+RU: Если препарат или инфузия Вам не нужны, мы так и скажем.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+RU: Вы видите свою динамику в цифрах.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+RU: По желанию через три или шесть месяцев мы проводим повторные измерения и сравниваем их с первыми. Чек-ап — это начало, а не цель.
+
+DE: Messen. Verstehen.
+RU: Измерить. Понять.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+RU: Консультация по longevity, UMI Cell Profile примерно с 45 лабораторными показателями клеточной энергии, оксидативного стресса, скрытого воспаления и обмена веществ, измерение ВНС, УЗИ и обсуждение результатов с личным планом.
+
+DE: Zum Longevity Kompass →
+RU: К Longevity Compass →
+
+DE: Oder gezielter
+RU: Или более целенаправленно
+
+DE: zusätzlich Schwermetalle
+RU: дополнительно тяжёлые металлы
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+RU: только микронутриенты, с проверкой Ваших препаратов
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+RU: Вы часто чувствуете истощение или у Вас есть жалобы? Тогда
+
+DE: der Energie-Kompass in UMI Medizin
+RU: Energy Compass в UMI Медицина
+
+DE: der bessere Start.
+RU: — лучшее начало.
+
+DE: Auftanken. Mit ärztlichem Blick.
+RU: Восстановиться. Под взглядом врача.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+RU: NAD+ — коэнзим энергетического обмена, уровень которого с возрастом снижается. 250 мг, однократно или курсом, с врачебной консультацией перед первой инфузией.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+RU: Longevity в Штутгарте под врачебным наблюдением
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+RU: Для нас longevity не означает остановить старение. Это значит стареть здоровым и рано знать, где можно что-то изменить. UMI Longevity — направление longevity Umweltmedizinisches Institut Stuttgart в Файингене под медицинским руководством Namrata Kafle.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+RU: Всё начинается с Longevity Compass: подробная беседа, UMI Cell Profile примерно с 45 лабораторными показателями клеточной энергии, оксидативного стресса, скрытого воспаления и обмена веществ, измерение вегетативной нервной системы и УЗИ верхних отделов брюшной полости. Так Вы видите процессы, которые определяют биологическое старение, а не одно число. По результатам составляется личный план питания, движения, сна и, где это целесообразно, микронутриентов, инфузий или восстановительных курсов.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+RU: Мы выставляем счета по GOÄ (официальный тариф на медицинские услуги в Германии) и заранее называем все цены как ориентировочные. Практика находится в промышленной зоне Файинген/Мёринген.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+RU: Понять своё здоровье сегодня и знать, где можно что-то изменить. Longevity Compass рассматривает процессы, которые определяют биологическое старение: клеточную энергию, оксидативный стресс, скрытое воспаление и обмен веществ. Плюс Ваша нервная система и УЗИ. После этого Вы получаете личный план.
+
+DE: Und das biologische Alter?
+RU: А биологический возраст?
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+RU: Единого показателя, который надёжно выражал бы Ваш биологический возраст числом, пока не существует. Вместо этого Longevity Compass измеряет процессы, которые исследования старения связывают с биологическим старением: клеточную энергию, оксидативный стресс, скрытое воспаление и обмен веществ, а также Вашу нервную систему. Это рычаги, на которые Вы можете влиять сами.
+
+DE: Mit deiner Geschichte beginnen.
+RU: Начать с Вашей истории.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+RU: Консультация по longevity с врачом: цели, анамнез, образ жизни.
+
+DE: Genauer hinsehen.
+RU: Посмотреть внимательнее.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+RU: Забор крови, измерение ВНС и УЗИ в один визит, натощак.
+
+DE: Befunde gemeinsam besprechen.
+RU: Обсудить результаты вместе.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+RU: Примерно через две-три недели в практике. Если Вы живёте за пределами Баден-Вюртемберга, это возможно и по телефону или видеосвязи.
+
+DE: Nachmessen.
+RU: Измерить снова.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+RU: Через 3 или 6 месяцев, если хотите, мы сравним Ваши показатели с первым измерением.

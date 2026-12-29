@@ -5948,3 +5948,230 @@ EN: Unsubscribe from the newsletter
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 EN: or with a short reply saying “Unsubscribe”. After you unsubscribe, we keep only your email address and the date of unsubscription so that we do not write to you again by mistake (Art. 6(1)(c) and (f) GDPR).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+EN: For healthy people who want to know how their body is really doing. Medically supervised, with measurements instead of promises and a plan that fits into your everyday life.
+
+DE: Biologisches Alter
+EN: Biological age
+
+DE: Wie alt ist dein Körper wirklich?
+EN: How old is your body really?
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+EN: Your date of birth tells you how old you are. How old your body is isn’t written anywhere. Two people aged 50 can feel completely different and have completely different values. Ageing research speaks of biological age and describes the processes that drive it.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+EN: A single test that reliably expresses your biological age as one number is not yet mature. That is why the Longevity Compass measures the processes themselves, specifically the ones you can change.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+EN: How well your mitochondria, the power plants of your cells, supply energy.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+EN: In the Compass: mitochondrial function, coenzyme Q10
+
+DE: Oxidativer Stress
+EN: Oxidative stress
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+EN: How well your cells protect themselves against wear from free radicals.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+EN: In the Compass: glutathione, nitrotyrosine, lipid peroxidation, oxidised LDL
+
+DE: Stille Entzündung
+EN: Silent inflammation
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+EN: Whether a quiet, persistent inflammation is running in the background. Research calls this “inflammaging”.
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+EN: In the Compass: interleukin-6, hs-CRP
+
+DE: Stoffwechsel
+EN: Metabolism
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+EN: How your body handles sugar and fats, long before a routine value stands out.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+EN: In the Compass: HbA1c, HOMA index, blood lipids
+
+DE: Nervensystem
+EN: Nervous system
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+EN: How well you switch between tension and recovery.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+EN: In the Compass: measurement of the autonomic nervous system (ANS)
+
+DE: Organe
+EN: Organs
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+EN: How your liver, gallbladder, pancreas and kidneys are doing.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+EN: In the Compass: upper abdominal ultrasound, liver and kidney values
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+EN: Measure first. Then decide. Technology provides data; our doctor interprets it, together with you.
+
+DE: Warum Longevity
+EN: Why longevity
+
+DE: Longevity, ärztlich erklärt.
+EN: Longevity, explained by doctors.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+EN: How we age depends to a large extent on how we live. What applies to you is shown not by an average, but by a thorough assessment.
+
+DE: bis zu 14 Jahre
+EN: up to 14 years
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+EN: more life expectancy when five healthy habits come together.¹
+
+DE: mind. 80 %
+EN: at least 80%
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+EN: of premature heart disease, strokes and cases of type 2 diabetes are considered preventable.²
+
+DE: etwa ¼
+EN: about ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+EN: of the differences in lifespan is heritable. The rest depends on other factors, much of it on lifestyle.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+EN: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Women +14, men +12 years from age 50, with not smoking, normal weight, physical activity, a balanced diet and little alcohol.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+EN: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+EN: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Danish twin study.
+
+DE: Ablauf
+EN: How it works
+
+DE: Was dich bei uns erwartet.
+EN: What to expect with us.
+
+DE: Am Anfang steht das Gespräch.
+EN: It all starts with a conversation.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+EN: Our doctor asks about your goals, your history and what you already do. We take our time for this.
+
+DE: Du weißt, was gemessen wird.
+EN: You know what is measured.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+EN: Every lab value in the Compass is listed on this page, with price and lab share. Around 500 further values are possible if useful.
+
+DE: Befunde werden erklärt, nicht verschickt.
+EN: Results are explained, not just sent.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+EN: In the results consultation you learn what your values mean, where their limits lie and what remains open.
+
+DE: Dein Plan passt in deinen Alltag.
+EN: Your plan fits your everyday life.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+EN: Not a list of twenty supplements, but a few steps for nutrition, exercise, sleep and, where needed, micronutrients.
+
+DE: Wir sagen auch, was du nicht brauchst.
+EN: We also tell you what you don’t need.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+EN: If a supplement or an infusion makes no sense for you, we tell you.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+EN: You see your progress in numbers.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+EN: On request, we measure again after three or six months and compare with your first measurement. The check-up is the beginning, not the goal.
+
+DE: Messen. Verstehen.
+EN: Measure. Understand.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+EN: Longevity consultation, UMI Cell Profile with around 45 lab values on cellular energy, oxidative stress, silent inflammation and metabolism, ANS measurement, ultrasound and results consultation with a personal plan.
+
+DE: Zum Longevity Kompass →
+EN: To the Longevity Compass →
+
+DE: Oder gezielter
+EN: Or more targeted
+
+DE: zusätzlich Schwermetalle
+EN: plus heavy metals
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+EN: micronutrients only, with a review of your supplements
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+EN: Are you often exhausted or do you have symptoms? Then
+
+DE: der Energie-Kompass in UMI Medizin
+EN: the Energy Compass in UMI Medicine
+
+DE: der bessere Start.
+EN: is the better place to start.
+
+DE: Auftanken. Mit ärztlichem Blick.
+EN: Recharge. With a medical eye.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+EN: NAD+ is a coenzyme of energy metabolism whose levels decline with age. 250 mg, single or as a course, with a medical consultation before the first infusion.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+EN: Longevity in Stuttgart, with medical supervision
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+EN: For us, longevity does not mean stopping ageing. It means growing older in good health and knowing early where you can make a difference. UMI Longevity is the longevity department of the Umweltmedizinisches Institut Stuttgart in Vaihingen, under the medical direction of Namrata Kafle.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+EN: It starts with the Longevity Compass: an in-depth consultation, the UMI Cell Profile with around 45 lab values on cellular energy, oxidative stress, silent inflammation and metabolism, a measurement of the autonomic nervous system and an upper abdominal ultrasound. This shows you the processes that drive biological ageing, instead of a single number. The results lead to a personal plan for nutrition, exercise, sleep and, where useful, micronutrients, infusions or regeneration courses.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+EN: We bill under the GOÄ (official German fee schedule for medical services) and state all prices in advance as approximate prices. The clinic is located in the Vaihingen/Möhringen business park.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+EN: Understand your health today and know where you can make a difference. The Longevity Compass looks at the processes that drive biological ageing: cellular energy, oxidative stress, silent inflammation and metabolism. Plus your nervous system and an ultrasound. Afterwards you receive a personal plan.
+
+DE: Und das biologische Alter?
+EN: And what about biological age?
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+EN: A single value that reliably expresses your biological age as a number is not yet mature. Instead, the Longevity Compass measures the processes that ageing research links to biological ageing: cellular energy, oxidative stress, silent inflammation and metabolism, plus your nervous system. These are the levers you can adjust yourself.
+
+DE: Mit deiner Geschichte beginnen.
+EN: Starting with your story.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+EN: Longevity consultation with the doctor: goals, medical history, lifestyle.
+
+DE: Genauer hinsehen.
+EN: Taking a closer look.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+EN: Blood sample, ANS measurement and ultrasound at the same appointment, fasting.
+
+DE: Befunde gemeinsam besprechen.
+EN: Discussing the results together.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+EN: After about two to three weeks at the clinic. If you live outside Baden-Württemberg, it is also possible by phone or video.
+
+DE: Nachmessen.
+EN: Measuring again.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+EN: After 3 or 6 months we compare your values with the first measurement, if you like.

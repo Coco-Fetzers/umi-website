@@ -5918,3 +5918,230 @@ AR: إلغاء الاشتراك في النشرة الإخبارية
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 AR: أو بردّ قصير بعبارة «إلغاء الاشتراك». بعد إلغاء الاشتراك نحتفظ فقط بعنوان بريدكم الإلكتروني وتاريخ الإلغاء، حتى لا نراسلكم مجددًا عن طريق الخطأ (المادة 6، الفقرة 1، البندان ج و و من GDPR).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+AR: للأصحاء الذين يريدون معرفة حالة أجسامهم الحقيقية. بإشراف طبي، بقياسات بدلًا من الوعود، وبخطة تناسب حياتكم اليومية.
+
+DE: Biologisches Alter
+AR: العمر البيولوجي
+
+DE: Wie alt ist dein Körper wirklich?
+AR: كم يبلغ عمر جسمكم حقًا؟
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+AR: تاريخ ميلادكم يخبركم بعمركم. أما عمر جسمكم فلا يُكتب في أي مكان. شخصان في الخمسين قد يشعران بشكل مختلف تمامًا ولديهما نتائج مختلفة تمامًا. تتحدث أبحاث الشيخوخة عن العمر البيولوجي وتصف العمليات التي تحدده.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+AR: لا يوجد بعد اختبار واحد ناضج يعبّر عن عمركم البيولوجي برقم واحد بشكل موثوق. لذلك نقيس في Longevity Compass العمليات نفسها، وتحديدًا تلك التي يمكنكم التأثير فيها.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+AR: مدى كفاءة الميتوكوندريا، محطات الطاقة في الخلايا، في إنتاج الطاقة.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+AR: في Compass: وظيفة الميتوكوندريا، الإنزيم المساعد Q10
+
+DE: Oxidativer Stress
+AR: الإجهاد التأكسدي
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+AR: مدى قدرة خلاياكم على حماية نفسها من التلف الناتج عن الجذور الحرة.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+AR: في Compass: الغلوتاثيون، النيتروتيروزين، أكسدة الدهون، LDL المؤكسد
+
+DE: Stille Entzündung
+AR: الالتهاب الصامت
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+AR: ما إذا كان هناك التهاب خفيف ومستمر في الجسم. تسميه الأبحاث «inflammaging».
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+AR: في Compass: إنترلوكين-6، hs-CRP
+
+DE: Stoffwechsel
+AR: الأيض
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+AR: كيف يتعامل جسمكم مع السكر والدهون، قبل وقت طويل من ظهور خلل في قيمة روتينية.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+AR: في Compass: HbA1c، مؤشر HOMA، دهون الدم
+
+DE: Nervensystem
+AR: الجهاز العصبي
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+AR: مدى قدرتكم على الانتقال بين التوتر والاستشفاء.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+AR: في Compass: قياس الجهاز العصبي اللاإرادي
+
+DE: Organe
+AR: الأعضاء
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+AR: حالة الكبد والمرارة والبنكرياس والكليتين.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+AR: في Compass: تصوير البطن العلوي بالموجات فوق الصوتية، وظائف الكبد والكلى
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+AR: القياس أولًا. ثم القرار. التقنية توفر البيانات، والتقييم تقوم به طبيبتنا بالتعاون معكم.
+
+DE: Warum Longevity
+AR: لماذا Longevity
+
+DE: Longevity, ärztlich erklärt.
+AR: Longevity بشرح طبي.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+AR: تعتمد طريقة تقدمنا في العمر إلى حد كبير على طريقة عيشنا. وما ينطبق عليكم لا يظهره متوسط، بل تقييم دقيق.
+
+DE: bis zu 14 Jahre
+AR: حتى 14 عامًا
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+AR: زيادة في متوسط العمر المتوقع عند اجتماع خمس عادات صحية.¹
+
+DE: mind. 80 %
+AR: 80 % على الأقل
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+AR: من أمراض القلب المبكرة والسكتات الدماغية وحالات السكري من النوع الثاني تُعدّ قابلة للوقاية.²
+
+DE: etwa ¼
+AR: نحو ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+AR: من الفروق في طول العمر وراثي. والباقي يعتمد على عوامل أخرى، كثير منها على نمط الحياة.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+AR: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). النساء +14 والرجال +12 عامًا بدءًا من سن 50، مع عدم التدخين والوزن الطبيعي والحركة والتغذية المتوازنة والقليل من الكحول.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+AR: ² منظمة الصحة العالمية (2005): Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+AR: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. دراسة توائم دنماركية.
+
+DE: Ablauf
+AR: سير العمل
+
+DE: Was dich bei uns erwartet.
+AR: ما الذي ينتظركم لدينا.
+
+DE: Am Anfang steht das Gespräch.
+AR: كل شيء يبدأ بالحديث.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+AR: تسألكم طبيبتنا عن أهدافكم وتاريخكم الصحي وما تقومون به بالفعل. ونخصص لذلك الوقت الكافي.
+
+DE: Du weißt, was gemessen wird.
+AR: تعرفون ما الذي يُقاس.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+AR: كل قيمة مخبرية في Compass مذكورة في هذه الصفحة، مع السعر وحصة المختبر. ويمكن إضافة نحو 500 قيمة أخرى عند الحاجة.
+
+DE: Befunde werden erklärt, nicht verschickt.
+AR: النتائج تُشرح، لا تُرسل فقط.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+AR: في جلسة مناقشة النتائج تعرفون ماذا تعني قيمكم، وأين حدودها، وما الذي يبقى مفتوحًا.
+
+DE: Dein Plan passt in deinen Alltag.
+AR: خطتكم تناسب حياتكم اليومية.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+AR: ليست قائمة بعشرين مستحضرًا، بل خطوات قليلة للتغذية والحركة والنوم، والمغذيات الدقيقة عند الحاجة.
+
+DE: Wir sagen auch, was du nicht brauchst.
+AR: ونخبركم أيضًا بما لا تحتاجونه.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+AR: إذا لم يكن مستحضر أو تسريب وريدي مفيدًا لكم، نقول لكم ذلك.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+AR: ترون تطوركم بالأرقام.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+AR: عند الرغبة نعيد القياس بعد ثلاثة أو ستة أشهر ونقارن النتائج بالقياس الأول. الفحص هو البداية، لا الهدف.
+
+DE: Messen. Verstehen.
+AR: القياس. الفهم.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+AR: استشارة Longevity، وUMI Cell Profile مع نحو 45 قيمة مخبرية عن طاقة الخلايا والإجهاد التأكسدي والالتهاب الصامت والأيض، وقياس الجهاز العصبي اللاإرادي، وتصوير بالموجات فوق الصوتية، ومناقشة النتائج مع خطة شخصية.
+
+DE: Zum Longevity Kompass →
+AR: إلى Longevity Compass ←
+
+DE: Oder gezielter
+AR: أو بشكل أكثر تحديدًا
+
+DE: zusätzlich Schwermetalle
+AR: بالإضافة إلى المعادن الثقيلة
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+AR: المغذيات الدقيقة فقط، مع مراجعة مستحضراتكم
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+AR: هل تشعرون بالإرهاق كثيرًا أو لديكم أعراض؟ إذن
+
+DE: der Energie-Kompass in UMI Medizin
+AR: Energy Compass في UMI Medicine
+
+DE: der bessere Start.
+AR: هو البداية الأنسب.
+
+DE: Auftanken. Mit ärztlichem Blick.
+AR: استعادة الطاقة. بعين طبية.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+AR: NAD+ إنزيم مساعد في استقلاب الطاقة ينخفض مستواه مع التقدم في العمر. 250 ملغ، منفردًا أو كدورة، مع استشارة طبية قبل التسريب الأول.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+AR: Longevity في شتوتغارت بإشراف طبي
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+AR: Longevity بالنسبة لنا لا تعني إيقاف الشيخوخة، بل التقدم في العمر بصحة جيدة ومعرفة مبكرة بالمواضع التي يمكنكم البدء منها. UMI Longevity هو قسم Longevity في Umweltmedizinisches Institut Stuttgart في فايهينغن، بإدارة طبية من Namrata Kafle.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+AR: في البداية يأتي Longevity Compass: استشارة مفصلة، وUMI Cell Profile مع نحو 45 قيمة مخبرية عن طاقة الخلايا والإجهاد التأكسدي والالتهاب الصامت والأيض، وقياس الجهاز العصبي اللاإرادي، وتصوير البطن العلوي بالموجات فوق الصوتية. هكذا ترون العمليات التي تحدد الشيخوخة البيولوجية، بدلًا من رقم واحد. ومن النتائج تنشأ خطة شخصية للتغذية والحركة والنوم، وعند الحاجة للمغذيات الدقيقة أو التسريب الوريدي أو الدورات العلاجية للتجديد.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+AR: نحاسب وفق GOÄ (جدول الرسوم الرسمي للخدمات الطبية في ألمانيا) ونذكر جميع الأسعار مسبقًا كأسعار تقريبية. تقع العيادة في المنطقة التجارية فايهينغن/مورينغن.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+AR: فهم صحتكم اليوم ومعرفة من أين يمكنكم البدء. يتناول Longevity Compass العمليات التي تحدد الشيخوخة البيولوجية: طاقة الخلايا والإجهاد التأكسدي والالتهاب الصامت والأيض. بالإضافة إلى جهازكم العصبي وتصوير بالموجات فوق الصوتية. بعد ذلك تحصلون على خطة شخصية.
+
+DE: Und das biologische Alter?
+AR: وماذا عن العمر البيولوجي؟
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+AR: لا توجد بعد قيمة واحدة ناضجة تعبّر عن عمركم البيولوجي برقم بشكل موثوق. بدلًا من ذلك يقيس Longevity Compass العمليات التي تربطها أبحاث الشيخوخة بالشيخوخة البيولوجية: طاقة الخلايا والإجهاد التأكسدي والالتهاب الصامت والأيض، إضافة إلى جهازكم العصبي. هذه هي العوامل التي يمكنكم التأثير فيها بأنفسكم.
+
+DE: Mit deiner Geschichte beginnen.
+AR: البدء بقصتكم.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+AR: استشارة Longevity مع الطبيبة: الأهداف، التاريخ المرضي، نمط الحياة.
+
+DE: Genauer hinsehen.
+AR: نظرة أدق.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+AR: سحب الدم وقياس الجهاز العصبي اللاإرادي والتصوير بالموجات فوق الصوتية في الموعد نفسه، على الريق.
+
+DE: Befunde gemeinsam besprechen.
+AR: مناقشة النتائج معًا.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+AR: بعد نحو أسبوعين إلى ثلاثة أسابيع في العيادة. إذا كنتم تقيمون خارج بادن-فورتمبيرغ، فهي ممكنة أيضًا عبر الهاتف أو الفيديو.
+
+DE: Nachmessen.
+AR: إعادة القياس.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+AR: بعد 3 أو 6 أشهر نقارن قيمكم بالقياس الأول، إذا رغبتم.

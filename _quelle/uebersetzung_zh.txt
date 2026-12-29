@@ -5918,3 +5918,230 @@ ZH: 退订新闻通讯
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 ZH: 或简短回复“退订”。退订后，我们只保留您的电子邮箱地址和退订日期，以免误再给您发邮件（GDPR 第 6 条第 1 款 c 项和 f 项）。
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+ZH: 面向想了解自己身体真实状况的健康人群。医生全程陪伴，以测量数据代替承诺，并制定适合您日常生活的计划。
+
+DE: Biologisches Alter
+ZH: 生物学年龄
+
+DE: Wie alt ist dein Körper wirklich?
+ZH: 您的身体实际上有多少岁？
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+ZH: 出生日期告诉您自己多少岁。身体有多少岁，却没有写在任何地方。两个 50 岁的人可能感觉完全不同，各项指标也完全不同。衰老研究称之为生物学年龄，并描述推动它的各个过程。
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+ZH: 能用一个数字可靠地给出您生物学年龄的单项检测尚不成熟。因此，我们在 Longevity Compass 中直接测量这些过程本身，而且正是您能够改变的那些过程。
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+ZH: 您的线粒体（细胞的发电站）供能状况如何。
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+ZH: Compass 中包含：线粒体功能、辅酶 Q10
+
+DE: Oxidativer Stress
+ZH: 氧化应激
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+ZH: 您的细胞抵御自由基损耗的能力如何。
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+ZH: Compass 中包含：谷胱甘肽、硝基酪氨酸、脂质过氧化、氧化低密度脂蛋白
+
+DE: Stille Entzündung
+ZH: 隐性炎症
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+ZH: 体内是否存在轻微而持续的炎症。研究称之为“炎性衰老”（inflammaging）。
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+ZH: Compass 中包含：白细胞介素-6、超敏 C 反应蛋白
+
+DE: Stoffwechsel
+ZH: 代谢
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+ZH: 您的身体如何处理糖和脂肪，早在常规指标出现异常之前。
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+ZH: Compass 中包含：HbA1c、HOMA 指数、血脂
+
+DE: Nervensystem
+ZH: 神经系统
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+ZH: 您在紧张与恢复之间切换得如何。
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+ZH: Compass 中包含：自主神经系统（ANS）测量
+
+DE: Organe
+ZH: 器官
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+ZH: 肝脏、胆囊、胰腺和肾脏的状况。
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+ZH: Compass 中包含：上腹部超声、肝肾功能指标
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+ZH: 先测量，再决定。技术提供数据，由我们的医生与您一起解读。
+
+DE: Warum Longevity
+ZH: 为什么关注长寿
+
+DE: Longevity, ärztlich erklärt.
+ZH: 长寿，由医生解读。
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+ZH: 我们如何变老，很大程度上取决于我们如何生活。哪些适用于您，平均值无法说明，只有细致的评估才能看清。
+
+DE: bis zu 14 Jahre
+ZH: 最多 14 年
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+ZH: 五种健康习惯同时具备时，预期寿命可延长的年数。¹
+
+DE: mind. 80 %
+ZH: 至少 80%
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+ZH: 的早发心脏病、脑卒中和 2 型糖尿病被认为是可以预防的。²
+
+DE: etwa ¼
+ZH: 约 ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+ZH: 的寿命差异来自遗传。其余取决于其他因素，其中很大一部分取决于生活方式。³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+ZH: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4)。50 岁起，女性 +14 年、男性 +12 年；条件为不吸烟、体重正常、运动、均衡饮食和少量饮酒。
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+ZH: ² 世界卫生组织（2005）：Preventing Chronic Diseases – A Vital Investment。
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+ZH: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97。丹麦双胞胎研究。
+
+DE: Ablauf
+ZH: 流程
+
+DE: Was dich bei uns erwartet.
+ZH: 在这里您可以期待什么。
+
+DE: Am Anfang steht das Gespräch.
+ZH: 一切从谈话开始。
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+ZH: 我们的医生会询问您的目标、您的经历以及您已经在做的事情。我们会为此留出充足时间。
+
+DE: Du weißt, was gemessen wird.
+ZH: 您清楚测量哪些项目。
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+ZH: Compass 中的每项化验指标都列在本页，并注明价格和化验费用部分。如有必要，还可增加约 500 项其他指标。
+
+DE: Befunde werden erklärt, nicht verschickt.
+ZH: 结果会被讲解，而不只是寄给您。
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+ZH: 在结果解读时，您会了解各项指标的含义、它们的局限以及仍未确定的部分。
+
+DE: Dein Plan passt in deinen Alltag.
+ZH: 您的计划适合您的日常生活。
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+ZH: 不是一张二十种补充剂的清单，而是在饮食、运动、睡眠以及必要时微量营养素方面的几个步骤。
+
+DE: Wir sagen auch, was du nicht brauchst.
+ZH: 我们也会告诉您哪些不需要。
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+ZH: 如果某种补充剂或输液对您没有意义，我们会直接告诉您。
+
+DE: Du siehst deine Entwicklung in Zahlen.
+ZH: 您能用数字看到自己的变化。
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+ZH: 如您希望，我们会在三或六个月后再次测量，并与第一次测量进行比较。检查是开始，而不是目标。
+
+DE: Messen. Verstehen.
+ZH: 测量。理解。
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+ZH: Longevity 咨询、包含约 45 项细胞能量、氧化应激、隐性炎症和代谢指标的 UMI Cell Profile、ANS 测量、超声，以及附个人计划的结果解读。
+
+DE: Zum Longevity Kompass →
+ZH: 前往 Longevity Compass →
+
+DE: Oder gezielter
+ZH: 或更有针对性
+
+DE: zusätzlich Schwermetalle
+ZH: 另加重金属检测
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+ZH: 仅微量营养素，并检查您正在服用的补充剂
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+ZH: 您经常感到疲惫或有不适症状？那么
+
+DE: der Energie-Kompass in UMI Medizin
+ZH: UMI 医学的 Energy Compass
+
+DE: der bessere Start.
+ZH: 是更合适的起点。
+
+DE: Auftanken. Mit ärztlichem Blick.
+ZH: 补充能量。医生把关。
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+ZH: NAD+ 是能量代谢中的一种辅酶，其水平随年龄增长而下降。250 mg，可单次或作为疗程，首次输液前有医生问诊。
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+ZH: 斯图加特的长寿医学，医生全程陪伴
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+ZH: 对我们来说，长寿并不意味着阻止衰老，而是健康地变老，并尽早知道可以从哪里着手。UMI Longevity 是位于法伊欣根的 Umweltmedizinisches Institut Stuttgart 的长寿部门，由 Namrata Kafle 担任医疗负责人。
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+ZH: 一切从 Longevity Compass 开始：一次深入的谈话、包含约 45 项细胞能量、氧化应激、隐性炎症和代谢指标的 UMI Cell Profile、自主神经系统测量以及上腹部超声。这样，您看到的是推动生物学衰老的各个过程，而不是一个单一数字。根据结果，我们为您制定饮食、运动、睡眠方面的个人计划，必要时还包括微量营养素、输液或恢复疗程。
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+ZH: 我们按照 GOÄ（德国官方医疗服务收费标准）计费，并提前以大致价格告知所有费用。诊所位于法伊欣根/默林根商业区。
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+ZH: 了解您今天的健康状况，知道可以从哪里着手。Longevity Compass 关注推动生物学衰老的各个过程：细胞能量、氧化应激、隐性炎症和代谢，另外还有您的神经系统和超声检查。之后您会得到一份个人计划。
+
+DE: Und das biologische Alter?
+ZH: 那么生物学年龄呢？
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+ZH: 能用一个数字可靠地给出您生物学年龄的单项指标尚不成熟。Longevity Compass 转而测量衰老研究与生物学衰老相关联的各个过程：细胞能量、氧化应激、隐性炎症和代谢，以及您的神经系统。这些正是您自己可以调节的环节。
+
+DE: Mit deiner Geschichte beginnen.
+ZH: 从您的经历开始。
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+ZH: 与医生进行 Longevity 咨询：目标、病史、生活方式。
+
+DE: Genauer hinsehen.
+ZH: 更仔细地查看。
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+ZH: 抽血、ANS 测量和超声在同一次预约中完成，需空腹。
+
+DE: Befunde gemeinsam besprechen.
+ZH: 一起讨论结果。
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+ZH: 约两到三周后在诊所进行。如果您住在巴登-符腾堡州以外，也可以通过电话或视频进行。
+
+DE: Nachmessen.
+ZH: 再次测量。
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+ZH: 3 或 6 个月后，如您愿意，我们会将您的指标与第一次测量进行比较。

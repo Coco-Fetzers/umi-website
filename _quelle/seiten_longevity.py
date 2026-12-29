@@ -14,44 +14,6 @@ def card(t, tag, n, d, p, more="Mehr erfahren →"):
     return a(t, f'<span class="tag">{tag}</span><h3>{n}</h3><p>{d}</p>{pr}<span class="more">{more}</span>', "card")
 
 
-def _longevity_alt():
-    PF_KARTE = f"""{card('longevity/pflanzenwissen/', 'Beratung', 'Pflanzenwissen', 'Heilpflanzen verstehen und sicher anwenden, mit unserer Phytopraktikerin. Auch zu den Wechseljahren.', 'ab ' + price('pflanzen_30', prefix=''))}"""
-    AP_BLOCK = f"""<div id="apherese"><span class="eyebrow">Premium</span><h2>Apherese</h2>
-{card('longevity/apherese-reset/', 'Premium', 'Apherese Reset', 'Zwei Sitzungen INUSpherese, Labor vorher und nachher und Auswertungsgespräch, Eluat-Analyse optional.', price('apherese_reset'))}</div>"""
-    return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
-    'Für Gesunde, die verstehen wollen, wie es um ihre Gesundheit steht, und dranbleiben möchten. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der zu deinem Alltag passt.',
-    book('Longevity-Gespräch buchen', url=dtermin('checkups')) + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
-<section class="tight"><div class="wrap"><div class="note" style="max-width:860px"><p style="margin:0">UMI Longevity ist die ärztlich geleitete Longevity-Praxis in Stuttgart-Vaihingen, im Gewerbegebiet Vaihingen/Möhringen. Bei uns misst du, wo du stehst: mit Laborprofil, Messung des Nervensystems, Ultraschall und einem persönlichen Plan. Dazu kommen Infusionen, NAD+ und Regenerationskuren, jeweils mit ärztlichem Gespräch und abgerechnet nach GOÄ.</p></div></div></section>
-<section class="bg-soft"><div class="wrap"><div style="max-width:760px">
-<div><h2>So arbeiten wir</h2>{schritte([
-    ('Longevity-Gespräch', ' mit unserer Ärztin: deine Ziele, deine Geschichte, was du schon tust.'),
-    ('Messen', ' Labor und Messungen, die über den Routine-Check hinausgehen.'),
-    ('Auswertung', ' Wir erklären die Werte und machen einen Plan, der in deinen Alltag passt.'),
-    ('Check-in', ' Nach einigen Monaten wird nachgemessen.')])}</div>
-</div></div></section>
-<section class="bg-white" id="messen"><div class="wrap"><span class="eyebrow">Messen</span><h2>Wissen, wo du stehst</h2>
-<div class="grid g4" style="margin-top:24px">
-{card('longevity/supplement-analyse/', 'Supplements?', 'Nährstoff-Kompass', 'Was dir fehlt, was du schon nimmst und was davon sinnvoll ist. Mit schriftlichem Plan.', price_labor('supplement_analyse'))}
-{card('energie-check/', 'Immer müde?', 'Energie-Kompass', 'Wenn du dich ständig erschöpft fühlst, schauen wir in der Medizin genauer hin.', price_labor('energie_check'), 'Zum Energie-Kompass →')}
-{card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, Labor mit UMI Zellprofil (rund 45 Werte, Zellenergie, Zellschutz, stille Entzündung), VNS-Messung, Ultraschall und Auswertung mit persönlichem Plan.', price_labor('longevity_check'))}
-{card('longevity/#pakete', 'Mehr messen', 'Longevity Kompass Plus', 'Der Check mit UMI Zellprofil Plus: zusätzlich Schwermetalle.', price_labor('longevity_check_plus'))}
-</div>
-<p class="small muted" style="margin:16px 0 0;max-width:none">Hast du Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif. Gern beraten wir dich dazu im ersten Gespräch.</p></div></section>
-<section id="auftanken"><div class="wrap"><span class="eyebrow">Auftanken</span><h2>Infusionen und Regeneration</h2>
-<div class="grid g3" style="margin-top:24px">
-{card('longevity/infusionen/', 'Menü', 'Infusionsmenü', '17 Infusionen mit klaren Rezepturen, von Winter über Night Out bis NAD+. Ohne Formular vorab, mit kurzem ärztlichem Gespräch.', 'ab ca. ' + price('infusion_ab', ''))}
-{card('longevity/nad-infusion/', 'Infusion', 'NAD+-Infusion und NAD+-Kur', 'NAD+ 250 mg, einzeln oder als Kur mit 5 oder 10 Infusionen, mit ärztlichem Gespräch vor der ersten Infusion.', price('nad_infusion') + ' je Infusion')}
-{card('longevity/regenerationskuren/', 'Kur', 'Regenerationskuren', 'Ganzkörperhyperthermie, Oxyvenierung oder Farblaser: feste Termine, die du dir für Erholung freihältst.', 'ab ca. ' + price('hyperthermie_sitzung', ''))}
-</div></div></section>
-<!--PAKETE-->
-<section class="bg-white" id="ergaenzen"><div class="wrap"><div class="grid g2 gleich">
-<div><span class="eyebrow">Beratung</span><h2>Pflanzenwissen</h2>
-{PF_KARTE}</div>
-{AP_BLOCK if C.APHERESE_RESET_AKTIV else ''}
-</div></div></section>
-{gutschein_hinweis(True, nl=True)}"""
-
-
 def _check_alt():
     return paket(
         termin_url=dtermin("checkups"),
@@ -282,19 +244,16 @@ def preise():
 
 # ---------------------------------------------------------------------------------------------------------
 # ENTWURF 20.12.2026, NUR VORSCHAU (Thread „Longevity-Seite nach Lanserhof-Vorbild schärfen“, CoCo 20.12.):
-# Longevity-Übersicht und Longevity Kompass im Lanserhof-Muster (Zitat, biologisches Alter, belegte Zahlen,
-# „Was dich erwartet“, ein klarer Einstieg, Schlusstext). Der Live-Bau (rahmen.LIVE) liefert unverändert die
-# alte Fassung (_longevity_alt, _check_alt). In der Vorschau steht der Entwurf nur auf der deutschen Seite
-# (rahmen.nur_de); die Fremdsprachen zeigen weiter die alte, übersetzte Fassung (rahmen.nur_fremd).
-# Zitate sind Entwürfe, Freigabe durch Namrata Kafle offen. Live erst nach ausdrücklicher Freigabe durch CoCo.
+# Longevity-Übersicht und Longevity Kompass im Lanserhof-Muster (biologisches Alter, belegte Zahlen, „Was dich erwartet“,
+# ein klarer Einstieg, Schlusstext). Live seit CoCos Freigabe 29.12.2026, OHNE die Zitate von Namrata Kafle (Freigabe offen,
+# Texte in ZITATE_WARTEN und „09 Website/Longevity-Seite/Zitate Namrata Kafle – warten auf Freigabe.md“).
 # ---------------------------------------------------------------------------------------------------------
 
-_ENTWURF_CSS = """<style>
+_LZ_CSS = """<style>
 .lz-zitat{text-align:center;max-width:820px;margin:0 auto}
 .lz-zitat blockquote{margin:0;font-family:var(--serif);font-size:clamp(1.5rem,3.2vw,2.3rem);line-height:1.3;color:var(--ink,#1f2d33)}
 .lz-zitat blockquote span{display:block}
 .lz-zitat figcaption{margin-top:18px;font-size:.95rem;letter-spacing:.04em;text-transform:uppercase;opacity:.75}
-.lz-entwurf{display:inline-block;background:#fff3b0;color:#5a4a00;font-size:.8rem;padding:2px 8px;border-radius:4px;margin-top:10px}
 .lz-zahlen{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
 .lz-zahlen div{border-top:1px solid rgba(0,0,0,.15);padding-top:16px}
 .lz-zahlen b{display:block;font-family:var(--serif);font-size:2.2rem;font-weight:400;line-height:1.1;margin-bottom:8px}
@@ -313,25 +272,16 @@ def _zitat(z1, z2, wer, rolle, bg="bg-white"):
     return f"""<section class="{bg}"><div class="wrap"><figure class="lz-zitat">
 <blockquote><span>„{z1}</span><span>{z2}“</span></blockquote>
 <figcaption>{wer} · {rolle}</figcaption>
-<span class="lz-entwurf">Zitat-Entwurf, Freigabe durch {wer} offen</span>
 </figure></div></section>"""
 
 
-def _vorschau_mix(neu, alt):
-    """Deutscher Entwurf + alte Fassung für die Fremdsprachen, mit Markern für Bildband und Pakete (rahmen.render)."""
-    def marker(s):
-        if "<!--PAKETE-->" not in s:
-            k = s.find('<section class="faq')
-            if k >= 0:
-                s = s[:k] + "<!--PAKETE-->" + s[k:]
-        if "<!--BILDBAND-->" not in s:
-            k1 = s.find("</section>")
-            k2 = s.find("</section>", k1 + 10) if k1 >= 0 else -1
-            if k2 >= 0:
-                s = s[:k2 + 10] + "<!--BILDBAND-->" + s[k2 + 10:]
-        return s
-    neu = neu.replace(_r.NUR_DE[0], "").replace(_r.NUR_DE[1], "")  # keine verschachtelten nur-de-Marker (Team-Links)
-    return _r.nur_de(_ENTWURF_CSS + marker(neu)) + _r.nur_fremd(marker(alt))
+# Noch nicht freigegeben (CoCo 29.12.2026): werden NICHT ausgegeben. Nach Nams Freigabe mit _zitat() wieder einsetzen.
+ZITATE_WARTEN = {
+    "longevity": ("Biologisches Alter ist keine einzelne Zahl auf dem Befund.", "Es zeigt sich in Entzündung, Zellenergie und Stoffwechsel. Genau dort schauen wir hin.",
+                  "Namrata Kafle", "Ärztliche Leitung UMI Stuttgart"),
+    "longevity/check": ("Ein Laborwert ist eine Momentaufnahme.", "Entscheidend ist, was wir gemeinsam daraus machen.",
+                        "Namrata Kafle", "Ärztliche Leitung UMI Stuttgart"),
+}
 
 
 BIO_PROZESSE = [
@@ -353,7 +303,7 @@ def _longevity_entwurf():
         ("Befunde werden erklärt, nicht verschickt.", "In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt."),
         ("Dein Plan passt in deinen Alltag.", "Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe."),
         ("Wir sagen auch, was du nicht brauchst.", "Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir."),
-        ("Du siehst deine Entwicklung in Zahlen.", "Nach drei oder sechs Monaten messen wir nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel."),
+        ("Du siehst deine Entwicklung in Zahlen.", "Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel."),
     ])
     start = f"""<div class="lz-start">
 {card('longevity/check/', 'Start hier', 'Longevity Kompass', 'Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.', price_labor('longevity_check'), 'Zum Longevity Kompass →')}
@@ -365,7 +315,6 @@ def _longevity_entwurf():
     return f"""{hero('UMI Longevity', 'Wissen, wo du stehst. <em>Gezielt etwas tun.</em>',
     'Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.',
     book('Longevity-Gespräch buchen', url=dtermin('checkups')) + a('longevity/preise/', 'Alle Preise', 'btn ghost'), 'lon')}
-{_zitat('Biologisches Alter ist keine einzelne Zahl auf dem Befund.', 'Es zeigt sich in Entzündung, Zellenergie und Stoffwechsel. Genau dort schauen wir hin.', 'Namrata Kafle', 'Ärztliche Leitung UMI Stuttgart')}
 <!--BILDBAND-->
 <section class="bg-soft" id="biologisches-alter"><div class="wrap"><span class="eyebrow">Biologisches Alter</span><h2>Wie alt ist dein Körper wirklich?</h2>
 <div style="max-width:760px"><p>Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.</p>
@@ -404,15 +353,11 @@ def _longevity_entwurf():
 
 
 def longevity():
-    alt = _longevity_alt()
-    if _r.LIVE:
-        return alt
-    return _vorschau_mix(_longevity_entwurf(), alt)
+    return _LZ_CSS + _longevity_entwurf()
 
 
 def _check_entwurf():
     body, ld = _check_alt()
-    zitat = _zitat('Ein Laborwert ist eine Momentaufnahme.', 'Entscheidend ist, was wir gemeinsam daraus machen.', 'Namrata Kafle', 'Ärztliche Leitung UMI Stuttgart', bg="bg-soft")
     bio = """<section class="tight"><div class="wrap"><div class="box hervor"><h3>Und das biologische Alter?</h3>
 <p style="margin:0">Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.</p></div></div></section>"""
     alt_lead = ("Wissen, wo du stehst. Der Longevity Kompass misst, was für gesundes Älterwerden zählt: Entzündung, Blutzucker, Blutfette, "
@@ -426,16 +371,13 @@ def _check_entwurf():
                    ("<b>Check-in</b> nach 3 oder 6 Monaten, wenn du magst.", "<b>Nachmessen.</b> Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.")]:
         body = body.replace(a_, b_, 1)
     k = body.find("</section>") + len("</section>")  # nach dem Hero
-    body = body[:k] + zitat + "<!--BILDBAND-->" + bio + body[k:]
+    body = body[:k] + "<!--BILDBAND-->" + bio + body[k:]
     return body, ld
 
 
 def check():
-    alt, ld = _check_alt()
-    if _r.LIVE:
-        return alt, ld
-    neu, ld_neu = _check_entwurf()
-    return _vorschau_mix(neu, alt), ld_neu
+    body, ld = _check_entwurf()
+    return _LZ_CSS + body, ld
 
 
 
@@ -444,7 +386,7 @@ PAGES = [
          "UMI Longevity in Stuttgart: Longevity Kompass, NAD+-Infusion, Infusionsmenü und Nährstoff-Kompass. Ärztlich, mit Messwerten statt Versprechen.",
          longevity, line="lon", nav="lon", crumbs=[(None, "UMI Longevity")]),
     Page("longevity/check", "Longevity Kompass: Longevity-Check Stuttgart · UMI Longevity",
-         "Longevity Kompass in Stuttgart: Longevity-Gespräch, Labor mit ApoB, Lp(a), HbA1c, Omega-3-Index, VNS-Analyse und persönlichem Plan. Jetzt online buchen.",
+         "Longevity Kompass in Stuttgart: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, Entzündung und Stoffwechsel, VNS-Analyse, Ultraschall und persönlichem Plan.",
          check, line="lon", nav="lon", crumbs=LON + [(None, "Longevity Kompass")]),
     Page("longevity/nad-infusion", "NAD+ Infusion Stuttgart · UMI Longevity",
          "NAD+-Infusion (250 mg) und NAD+-Kur in Stuttgart, mit ärztlichem Gespräch und unter Aufsicht. Ablauf, Dauer und voraussichtliche Kosten ca. 349 €.",

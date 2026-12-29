@@ -5918,3 +5918,230 @@ TR: Bülten aboneliğinden çık
 
 DE: oder mit einer kurzen Antwort „Abmelden“. Nach der Abmeldung behalten wir nur Ihre E-Mail-Adresse und das Datum der Abmeldung, damit wir Ihnen nicht versehentlich wieder schreiben (Art. 6 Abs. 1 lit. c und f DSGVO).
 TR: ya da kısa bir “Abonelikten çık” yanıtı ile. Abonelikten çıktıktan sonra size yanlışlıkla tekrar yazmamak için yalnızca e-posta adresinizi ve çıkış tarihini saklarız (GVKT md. 6 fıkra 1 c ve f).
+
+# Neue Longevity-Seite und Longevity Kompass (live, CoCo 29.12.2026)
+
+DE: Für Gesunde, die wissen wollen, wie es um ihren Körper wirklich steht. Ärztlich begleitet, mit Messwerten statt Versprechen und einem Plan, der in deinen Alltag passt.
+TR: Vücutlarının gerçekte nasıl olduğunu öğrenmek isteyen sağlıklı kişiler için. Hekim eşliğinde, vaatler yerine ölçümlerle ve günlük hayatınıza uyan bir planla.
+
+DE: Biologisches Alter
+TR: Biyolojik yaş
+
+DE: Wie alt ist dein Körper wirklich?
+TR: Vücudunuz gerçekte kaç yaşında?
+
+DE: Dein Geburtsdatum sagt, wie alt du bist. Wie alt dein Körper ist, steht nirgends. Zwei Menschen mit 50 können sich völlig unterschiedlich fühlen und völlig unterschiedliche Werte haben. Die Altersforschung spricht vom biologischen Alter und beschreibt die Prozesse, die es antreiben.
+TR: Doğum tarihiniz kaç yaşında olduğunuzu söyler. Vücudunuzun kaç yaşında olduğu ise hiçbir yerde yazmaz. 50 yaşındaki iki kişi kendini tamamen farklı hissedebilir ve tamamen farklı değerlere sahip olabilir. Yaşlanma araştırmaları biyolojik yaştan söz eder ve onu yönlendiren süreçleri tanımlar.
+
+DE: Ein einzelner Test, der dein biologisches Alter verlässlich als eine Zahl ausgibt, ist noch nicht ausgereift. Deshalb messen wir im Longevity Kompass die Prozesse selbst, und zwar die, an denen du etwas ändern kannst.
+TR: Biyolojik yaşınızı güvenilir biçimde tek bir sayı olarak veren tek bir test henüz olgunlaşmamıştır. Bu nedenle Longevity Compass’ta süreçlerin kendisini, özellikle de değiştirebileceğiniz süreçleri ölçüyoruz.
+
+DE: Wie gut deine Mitochondrien, die Kraftwerke der Zellen, Energie liefern.
+TR: Hücrelerin enerji santralleri olan mitokondrilerinizin ne kadar iyi enerji sağladığı.
+
+DE: Im Kompass: Mitochondrienfunktion, Coenzym Q10
+TR: Compass’ta: mitokondri fonksiyonu, koenzim Q10
+
+DE: Oxidativer Stress
+TR: Oksidatif stres
+
+DE: Wie gut sich deine Zellen gegen Abnutzung durch freie Radikale schützen.
+TR: Hücrelerinizin serbest radikallerin yol açtığı yıpranmaya karşı kendini ne kadar iyi koruduğu.
+
+DE: Im Kompass: Glutathion, Nitrotyrosin, Lipidperoxidation, oxidiertes LDL
+TR: Compass’ta: glutatyon, nitrotirozin, lipid peroksidasyonu, okside LDL
+
+DE: Stille Entzündung
+TR: Sessiz inflamasyon
+
+DE: Ob im Körper eine leise, dauerhafte Entzündung mitläuft. Die Forschung nennt das „Inflammaging“.
+TR: Vücutta hafif ve sürekli bir iltihabın sürüp sürmediği. Araştırmalar buna “inflammaging” der.
+
+DE: Im Kompass: Interleukin-6, hs-CRP
+TR: Compass’ta: interlökin-6, hs-CRP
+
+DE: Stoffwechsel
+TR: Metabolizma
+
+DE: Wie dein Körper mit Zucker und Fetten umgeht, lange bevor ein Routinewert auffällt.
+TR: Vücudunuzun şeker ve yağlarla nasıl başa çıktığı, rutin bir değer dikkat çekmeden çok önce.
+
+DE: Im Kompass: HbA1c, HOMA-Index, Blutfette
+TR: Compass’ta: HbA1c, HOMA indeksi, kan yağları
+
+DE: Nervensystem
+TR: Sinir sistemi
+
+DE: Wie gut du zwischen Anspannung und Erholung wechselst.
+TR: Gerginlik ile dinlenme arasında ne kadar iyi geçiş yaptığınız.
+
+DE: Im Kompass: Messung des vegetativen Nervensystems (VNS)
+TR: Compass’ta: otonom sinir sistemi (OSS) ölçümü
+
+DE: Organe
+TR: Organlar
+
+DE: Wie es Leber, Gallenblase, Bauchspeicheldrüse und Nieren geht.
+TR: Karaciğer, safra kesesi, pankreas ve böbreklerinizin durumu.
+
+DE: Im Kompass: Ultraschall des Oberbauchs, Leber- und Nierenwerte
+TR: Compass’ta: üst karın ultrasonu, karaciğer ve böbrek değerleri
+
+DE: Erst messen. Dann entscheiden. Technik liefert Daten, die Einordnung macht unsere Ärztin, gemeinsam mit dir.
+TR: Önce ölçmek. Sonra karar vermek. Teknik veri sağlar, değerlendirmeyi hekimimiz sizinle birlikte yapar.
+
+DE: Warum Longevity
+TR: Neden longevity
+
+DE: Longevity, ärztlich erklärt.
+TR: Longevity, hekimler tarafından açıklanmış.
+
+DE: Wie wir älter werden, hängt zu einem großen Teil davon ab, wie wir leben. Was davon für dich gilt, zeigt kein Durchschnitt, sondern eine genaue Bestandsaufnahme.
+TR: Nasıl yaşlandığımız büyük ölçüde nasıl yaşadığımıza bağlıdır. Bunun sizin için ne anlama geldiğini bir ortalama değil, ayrıntılı bir değerlendirme gösterir.
+
+DE: bis zu 14 Jahre
+TR: 14 yıla kadar
+
+DE: mehr Lebenserwartung, wenn fünf gesunde Gewohnheiten zusammenkommen.¹
+TR: beş sağlıklı alışkanlık bir araya geldiğinde daha uzun yaşam beklentisi.¹
+
+DE: mind. 80 %
+TR: en az %80
+
+DE: der vorzeitigen Herzerkrankungen, Schlaganfälle und Fälle von Typ-2-Diabetes gelten als vermeidbar.²
+TR: oranında erken kalp hastalığı, felç ve tip 2 diyabet vakasının önlenebilir olduğu kabul edilir.²
+
+DE: etwa ¼
+TR: yaklaşık ¼
+
+DE: der Unterschiede in der Lebensdauer ist erblich. Der Rest hängt an anderem, vieles davon am Lebensstil.³
+TR: oranında yaşam süresindeki farklılıklar kalıtsaldır. Geri kalanı başka etkenlere, büyük ölçüde yaşam tarzına bağlıdır.³
+
+DE: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). Frauen +14, Männer +12 Jahre ab 50, bei Nichtrauchen, Normalgewicht, Bewegung, ausgewogener Ernährung und wenig Alkohol.
+TR: ¹ Li Y et al. (2018): Impact of Healthy Lifestyle Factors on Life Expectancies in the US Population. Circulation 138(4). 50 yaşından itibaren kadınlarda +14, erkeklerde +12 yıl; sigara içmeme, normal kilo, hareket, dengeli beslenme ve az alkol ile.
+
+DE: ² WHO (2005): Preventing Chronic Diseases – A Vital Investment.
+TR: ² DSÖ (2005): Preventing Chronic Diseases – A Vital Investment.
+
+DE: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Dänische Zwillingsstudie.
+TR: ³ Herskind AM et al. (1996): The heritability of human longevity. Human Genetics 97. Danimarka ikiz çalışması.
+
+DE: Ablauf
+TR: Süreç
+
+DE: Was dich bei uns erwartet.
+TR: Sizi bizde neler bekliyor.
+
+DE: Am Anfang steht das Gespräch.
+TR: Her şey görüşmeyle başlar.
+
+DE: Unsere Ärztin fragt nach deinen Zielen, deiner Geschichte und dem, was du schon tust. Dafür nehmen wir uns Zeit.
+TR: Hekimimiz hedeflerinizi, öykünüzü ve halihazırda neler yaptığınızı sorar. Bunun için zaman ayırıyoruz.
+
+DE: Du weißt, was gemessen wird.
+TR: Neyin ölçüldüğünü bilirsiniz.
+
+DE: Jeder Laborwert im Kompass steht auf dieser Seite, mit Preis und Laboranteil. Rund 500 weitere Werte sind möglich, wenn es sinnvoll ist.
+TR: Compass’taki her laboratuvar değeri, fiyatı ve laboratuvar payıyla birlikte bu sayfada yer alır. Anlamlı olduğunda yaklaşık 500 başka değer de mümkündür.
+
+DE: Befunde werden erklärt, nicht verschickt.
+TR: Bulgular gönderilmez, açıklanır.
+
+DE: In der Befundbesprechung erfährst du, was deine Werte bedeuten, wo ihre Grenzen liegen und was offen bleibt.
+TR: Sonuç görüşmesinde değerlerinizin ne anlama geldiğini, sınırlarının nerede olduğunu ve neyin açık kaldığını öğrenirsiniz.
+
+DE: Dein Plan passt in deinen Alltag.
+TR: Planınız günlük hayatınıza uyar.
+
+DE: Keine Liste mit zwanzig Präparaten, sondern wenige Schritte für Ernährung, Bewegung, Schlaf und, wo nötig, Mikronährstoffe.
+TR: Yirmi preparatlık bir liste değil; beslenme, hareket, uyku ve gerektiğinde mikro besinler için birkaç adım.
+
+DE: Wir sagen auch, was du nicht brauchst.
+TR: Neye ihtiyacınız olmadığını da söyleriz.
+
+DE: Wenn ein Präparat oder eine Infusion für dich keinen Sinn ergibt, sagen wir es dir.
+TR: Bir preparat veya infüzyon sizin için anlamlı değilse bunu size söyleriz.
+
+DE: Du siehst deine Entwicklung in Zahlen.
+TR: Gelişiminizi rakamlarla görürsünüz.
+
+DE: Auf Wunsch messen wir nach drei oder sechs Monaten nach und vergleichen mit deiner ersten Messung. Der Check ist der Anfang, nicht das Ziel.
+TR: İsterseniz üç veya altı ay sonra yeniden ölçer ve ilk ölçümünüzle karşılaştırırız. Check-up hedef değil, başlangıçtır.
+
+DE: Messen. Verstehen.
+TR: Ölçmek. Anlamak.
+
+DE: Longevity-Gespräch, UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, VNS-Messung, Ultraschall und Befundbesprechung mit persönlichem Plan.
+TR: Longevity görüşmesi, hücre enerjisi, oksidatif stres, sessiz inflamasyon ve metabolizmaya ilişkin yaklaşık 45 laboratuvar değeri içeren UMI Cell Profile, OSS ölçümü, ultrason ve kişisel planla sonuç görüşmesi.
+
+DE: Zum Longevity Kompass →
+TR: Longevity Compass’a →
+
+DE: Oder gezielter
+TR: Ya da daha hedefli
+
+DE: zusätzlich Schwermetalle
+TR: ek olarak ağır metaller
+
+DE: nur Mikronährstoffe, mit Prüfung deiner Präparate
+TR: yalnızca mikro besinler, kullandığınız preparatların kontrolüyle
+
+DE: Du bist oft erschöpft oder hast Beschwerden? Dann ist
+TR: Sık sık bitkin mi hissediyorsunuz ya da şikâyetleriniz mi var? O zaman
+
+DE: der Energie-Kompass in UMI Medizin
+TR: UMI Tıp’taki Energy Compass
+
+DE: der bessere Start.
+TR: daha iyi bir başlangıçtır.
+
+DE: Auftanken. Mit ärztlichem Blick.
+TR: Enerji toplamak. Hekim gözüyle.
+
+DE: NAD+ ist ein Coenzym des Energiestoffwechsels, dessen Spiegel mit dem Alter sinkt. 250 mg, einzeln oder als Kur, mit ärztlichem Gespräch vor der ersten Infusion.
+TR: NAD+, düzeyi yaşla birlikte düşen, enerji metabolizmasına ait bir koenzimdir. 250 mg, tek başına veya kür olarak, ilk infüzyondan önce hekim görüşmesiyle.
+
+DE: Longevity in Stuttgart, ärztlich begleitet
+TR: Stuttgart’ta hekim eşliğinde longevity
+
+DE: Longevity bedeutet für uns nicht, das Altern aufzuhalten. Es bedeutet, gesund älter zu werden und früh zu wissen, wo du ansetzen kannst. UMI Longevity ist der Longevity-Bereich des Umweltmedizinischen Instituts Stuttgart in Vaihingen, ärztlich geleitet von Namrata Kafle.
+TR: Longevity bizim için yaşlanmayı durdurmak anlamına gelmez. Sağlıklı yaşlanmak ve nereden başlayabileceğinizi erkenden bilmek demektir. UMI Longevity, Vaihingen’deki Umweltmedizinisches Institut Stuttgart’ın longevity bölümüdür ve tıbbi yönetimi Namrata Kafle’dedir.
+
+DE: Am Anfang steht der Longevity Kompass: ein ausführliches Gespräch, das UMI Zellprofil mit rund 45 Laborwerten zu Zellenergie, oxidativem Stress, stiller Entzündung und Stoffwechsel, die Messung des vegetativen Nervensystems und ein Ultraschall des Oberbauchs. So siehst du die Prozesse, die das biologische Altern antreiben, statt einer einzelnen Zahl. Aus den Befunden entsteht ein persönlicher Plan für Ernährung, Bewegung, Schlaf und, wo sinnvoll, Mikronährstoffe, Infusionen oder Regenerationskuren.
+TR: Başlangıçta Longevity Compass vardır: ayrıntılı bir görüşme, hücre enerjisi, oksidatif stres, sessiz inflamasyon ve metabolizmaya ilişkin yaklaşık 45 laboratuvar değeri içeren UMI Cell Profile, otonom sinir sistemi ölçümü ve üst karın ultrasonu. Böylece tek bir sayı yerine biyolojik yaşlanmayı yönlendiren süreçleri görürsünüz. Bulgulardan beslenme, hareket, uyku ve anlamlı olduğunda mikro besinler, infüzyonlar veya rejenerasyon kürleri için kişisel bir plan oluşur.
+
+DE: Wir rechnen nach der GOÄ ab und nennen alle Preise vorab als Circa-Preise. Die Praxis liegt im Gewerbegebiet Vaihingen/Möhringen.
+TR: GOÄ’ye (Almanya’da tıbbi hizmetler için resmî ücret tarifesi) göre faturalandırır ve tüm fiyatları önceden yaklaşık fiyat olarak belirtiriz. Muayenehane Vaihingen/Möhringen sanayi bölgesindedir.
+
+DE: Deine Gesundheit heute verstehen und wissen, wo du ansetzen kannst. Der Longevity Kompass schaut auf die Prozesse, die das biologische Altern antreiben: Zellenergie, oxidativer Stress, stille Entzündung und Stoffwechsel. Dazu dein Nervensystem und ein Ultraschall. Danach bekommst du einen persönlichen Plan.
+TR: Bugünkü sağlığınızı anlamak ve nereden başlayabileceğinizi bilmek. Longevity Compass, biyolojik yaşlanmayı yönlendiren süreçlere bakar: hücre enerjisi, oksidatif stres, sessiz inflamasyon ve metabolizma. Buna sinir sisteminiz ve bir ultrason eklenir. Ardından kişisel bir plan alırsınız.
+
+DE: Und das biologische Alter?
+TR: Peki biyolojik yaş?
+
+DE: Ein einzelner Wert, der dein biologisches Alter verlässlich als Zahl ausgibt, ist noch nicht ausgereift. Der Longevity Kompass misst stattdessen die Prozesse, die die Altersforschung mit dem biologischen Altern verbindet: Zellenergie, oxidativen Stress, stille Entzündung und Stoffwechsel, dazu dein Nervensystem. Das sind die Stellschrauben, an denen du selbst drehen kannst.
+TR: Biyolojik yaşınızı güvenilir biçimde tek bir sayı olarak veren tek bir değer henüz olgunlaşmamıştır. Longevity Compass bunun yerine yaşlanma araştırmalarının biyolojik yaşlanmayla ilişkilendirdiği süreçleri ölçer: hücre enerjisi, oksidatif stres, sessiz inflamasyon ve metabolizma, ayrıca sinir sisteminiz. Bunlar sizin de etkileyebileceğiniz ayar noktalarıdır.
+
+DE: Mit deiner Geschichte beginnen.
+TR: Öykünüzle başlamak.
+
+DE: Longevity-Gespräch mit der Ärztin: Ziele, Vorgeschichte, Lebensstil.
+TR: Hekimle longevity görüşmesi: hedefler, tıbbi geçmiş, yaşam tarzı.
+
+DE: Genauer hinsehen.
+TR: Daha yakından bakmak.
+
+DE: Blutabnahme, VNS-Messung und Ultraschall am selben Termin, nüchtern.
+TR: Kan alma, OSS ölçümü ve ultrason aynı randevuda, aç karnına.
+
+DE: Befunde gemeinsam besprechen.
+TR: Bulguları birlikte konuşmak.
+
+DE: Nach etwa zwei bis drei Wochen in der Praxis. Wenn du außerhalb Baden-Württembergs wohnst, ist sie auch per Telefon oder Video möglich.
+TR: Yaklaşık iki ila üç hafta sonra muayenehanede. Baden-Württemberg dışında yaşıyorsanız telefonla veya görüntülü görüşmeyle de mümkündür.
+
+DE: Nachmessen.
+TR: Yeniden ölçmek.
+
+DE: Nach 3 oder 6 Monaten vergleichen wir, wenn du magst, deine Werte mit der ersten Messung.
+TR: 3 veya 6 ay sonra, isterseniz değerlerinizi ilk ölçümle karşılaştırırız.
