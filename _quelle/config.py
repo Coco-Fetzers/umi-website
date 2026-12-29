@@ -355,4 +355,6 @@ WISSEN_LIVE = [
     "aktuelles",
     "wissen",
     "me-cfs-sprechstunde",  # CoCo 29.12.2026 live freigegeben (Nam hat noch nicht gelesen), nur Deutsch
+    "aktuelles/2026-12-me-cfs-sprechstunde",  # CoCo 29.12.2026 („Alles andere stellen wir dann live“), ohne Ratgeber-Link
+    "aktuelles/2026-12-leitlinie-long-post-covid",  # dto.
 ]

@@ -221,17 +221,23 @@ u.onend=function(){{an=false;b.textContent='Seite vorlesen lassen';}};speechSynt
 
 # ------------------------------------------------------------ Aktuelles und Newsletter
 
+def _ratgeber(vor, text):
+    # Ratgeber Long COVID/ME/CFS ist noch NUR VORSCHAU (CoCo 29.12.2026): live kein Link darauf
+    import rahmen as _r
+    return "" if _r.LIVE else vor + a('wissen/long-covid-me-cfs/', text)
+
+
 MELDUNGEN = [
     ("aktuelles/2026-12-me-cfs-sprechstunde", "Dezember 2026", "Praxis", "Neu: Sprechstunde bei ME/CFS und anhaltender Erschöpfung",
      "Ab Januar sind wir mit einer eigenen Sprechstunde Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung, auch per Video.",
      f"""<p>Ab Januar 2027 bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an. Sie richtet sich an Menschen, bei denen ME/CFS oder Long COVID festgestellt wurde. Offizielle Diagnosen stellen wir nicht.</p>
 <p>Weil Belastung für viele Betroffene ein Problem ist, sind Erstgespräch und Kontrolle auch per Video möglich, und in der Praxis können Sie während der Untersuchung liegen.</p>
-<p>{a('me-cfs-sprechstunde/', 'Mehr zur ME/CFS-Sprechstunde')} · {a('wissen/long-covid-me-cfs/', 'Wissensseite Long COVID und ME/CFS')}</p>"""),
+<p>{a('me-cfs-sprechstunde/', 'Mehr zur ME/CFS-Sprechstunde')}{_ratgeber(' · ', 'Wissensseite Long COVID und ME/CFS')}</p>"""),
     ("aktuelles/2026-12-leitlinie-long-post-covid", "November 2026", "Wissen", "Neue Leitlinie zu Long und Post COVID",
      "Die Leitlinie zu Long und Post COVID wurde überarbeitet und auf die höhere Stufe S2k gehoben. Was das für Betroffene bedeutet.",
      f"""<p>Im November 2026 wurde die deutsche Leitlinie zu Long und Post COVID überarbeitet und auf die Stufe S2k gehoben. Sie enthält 34 Empfehlungen für Diagnostik und Behandlung, geordnet nach Beschwerden wie Erschöpfung, Konzentrationsstörungen und Schlafproblemen.</p>
 <p>Für Betroffene heißt das: Die Behandlung richtet sich nach den einzelnen Beschwerden, eine zugelassene ursächliche Therapie gibt es weiterhin nicht.</p>
-<p>Quelle: {ext('https://www.pneumologie.de/aktuelles-service/presse/pressemitteilungen/neue-s2k-leitlinie-long-post-covid-34-empfehlungen-fuer-die-klinische-praxis', 'Deutsche Gesellschaft für Pneumologie, 12.11.2026')} · {a('wissen/long-covid-me-cfs/', 'Unsere Wissensseite')}</p>"""),
+<p>Quelle: {ext('https://www.pneumologie.de/aktuelles-service/presse/pressemitteilungen/neue-s2k-leitlinie-long-post-covid-34-empfehlungen-fuer-die-klinische-praxis', 'Deutsche Gesellschaft für Pneumologie, 12.11.2026')}{_ratgeber(' · ', 'Unsere Wissensseite')}</p>"""),
     ("aktuelles/2027-01-infoabend-inuspherese", "Dezember 2026", "Veranstaltung", "Infoabend am 26. Januar: So funktioniert die INUSpherese®",
      "Kostenloser Infoabend in unserer Praxis: Ablauf, Labordiagnostik und Kosten der Apherese, danach Zeit für Ihre Fragen.",
      f"""<p>Am Dienstag, 26. Januar 2027, um 17:00 Uhr erklären wir in unserer Praxis in Stuttgart-Vaihingen, wie die INUSpherese® funktioniert, was im Labor gemessen wird und wie eine Behandlung abläuft. Rund 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
