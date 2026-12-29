@@ -146,7 +146,7 @@ def apherese_weltweit():
 </div></section>
 <section class="bg-white"><div class="wrap"><div class="split">
 <div><h2>Was die Forschung noch untersucht</h2>
-<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher gemischt: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten, mehrere größere Studien mit Scheinbehandlung fanden keinen Vorteil. Eine Wirkung ist für diese Fragestellungen nicht belegt.</p>
+<p>Apherese-Verfahren werden in Studien auch für andere Fragestellungen geprüft. Die Ergebnisse sind bisher vorläufig: Einige kleine Studien ohne Vergleichsgruppe berichten von Veränderungen bei Messwerten. Eine Wirkung ist für diese Fragestellungen nicht belegt.</p>
 <p>{a('studien/', 'Studien zur INUSpherese® und zu verwandten Verfahren')}</p></div>
 <div><h2>Apherese bei UMI</h2>
 <p>UMI bietet die INUSpherese® an, ein Verfahren der Doppelfiltration. Ob eine Apherese für Sie infrage kommt, klären wir ausschließlich im ärztlichen Aufklärungsgespräch.</p>
