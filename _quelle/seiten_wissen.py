@@ -96,7 +96,7 @@ def pfas():
 <p>PFAS sind im Blut zum großen Teil an Eiweiße und Blutfette gebunden. Deshalb untersucht die Forschung, ob sich die Werte senken lassen, wenn man das Blutplasma filtert. Zwei erste Studien zur Doppelfiltration des Plasmas:</p>
 <ul class="small"><li><b>TU Dresden 2026:</b> Bei 14 Personen waren PFOA, PFOS, PFNA und PFHxS nach zwei Behandlungen um bis zu 25&nbsp;% niedriger. Ein unabhängiges Labor maß bei 4 Personen nach einer Behandlung rund 45 bis 50&nbsp;% weniger PFOS und PFOA. Die Stoffe fanden sich auch im Filter. {ext('https://doi.org/10.61373/bh026a.0024', 'Zur Studie')}</li>
 <li><b>Taiwan 2023:</b> Bei 45 Personen sank PFOS um 43&nbsp;%, PFOA blieb unverändert. {ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC9855020/', 'Zur Studie')}</li></ul>
-<p class="small"><b>Gut zu wissen:</b> Beide sind kleine Studien ohne Vergleichsgruppe. Die Dresdner Forschenden arbeiten eng mit dem Hersteller des Verfahrens zusammen. Ob die Belastung im Körper dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist noch nicht untersucht.</p>
+<p class="small"><b>Gut zu wissen:</b> Beide sind kleine Studien ohne Vergleichsgruppe. Ob die Belastung im Körper dauerhaft sinkt und ob das gesundheitlich etwas bringt, ist noch nicht untersucht.</p>
 <p>{a('studien/', 'Alle Studien mit ihren Grenzen')}</p></div>
 </div></div></section>
 {fh}
