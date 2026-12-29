@@ -37,13 +37,13 @@ def mecfs():
 <div class="box"><h3>Rücksicht auf Ihre Kräfte</h3>{kraefte}</div>
 <div class="box"><h3>Was Sie von uns erwarten können und was nicht</h3>
 <p>ME/CFS ist eine ernsthafte Erkrankung. Eine zugelassene Therapie, die die Ursache behandelt, gibt es bisher nicht. Die Leitlinien empfehlen, mit der eigenen Energie hauszuhalten und einzelne Beschwerden gezielt zu behandeln. Aktivierungs- oder Trainingsprogramme sind bei Belastungsintoleranz nicht geeignet.</p>
-<p style="margin:0">Wir versprechen keine Heilung. Wir versprechen eine gründliche Abklärung, eine ehrliche Einschätzung und eine Begleitung, die Ihre Grenzen respektiert.</p></div>
+<p style="margin:0">Wir versprechen keine Heilung. Wir versprechen ein offenes Ohr, eine ehrliche Einschätzung und eine Begleitung, die Ihre Grenzen respektiert.</p></div>
 </div></div></section>
 <section><div class="wrap"><h2>Was es kostet</h2>
 <div class="table-wrap"><table class="price-table" style="margin-top:16px"><tr><th>Leistung</th><th>Preis</th></tr>
 <tr><td>Erstgespräch mit Untersuchung (60 bis 90 Minuten, auch per Video)</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
 <tr><td>Messungen und Basislabor</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
-<tr><td>Befundgespräch mit schriftlichem Befundbericht</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
+<tr><td>Ergebnisgespräch mit Arztbrief an Ihre Hausarztpraxis</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr>
 <tr><td>Kontrolle nach etwa drei Monaten (auch per Video)</td><td>ca. … € <span class="small muted">(folgt)</span></td></tr></table></div>
 <p class="small muted" style="margin-top:12px">Circa-Preise nach GOÄ. Weitere Leistungen nur nach Absprache mit Ihnen.</p>
 <div class="grid g2" style="margin-top:28px">
@@ -52,23 +52,23 @@ def mecfs():
 </div></div></section>"""
     body, lds = schwerpunkt(
         "Schwerpunkt · UMI Medizin", "Sprechstunde bei ME/CFS und anhaltender Erschöpfung",
-        "Wenn schon kleine Anstrengungen Sie für Tage aus der Bahn werfen, wenn Schlaf nicht mehr erholt und der Kopf nicht mehr mitmacht, brauchen Sie vor allem eines: eine Ärztin, die zuhört und gründlich abklärt. Wir nehmen uns Zeit, schließen andere Ursachen aus und ordnen Ihre Beschwerden nach anerkannten Kriterien ein. Sie bekommen einen schriftlichen Befund und einen Plan, der zu Ihrer Belastbarkeit passt.",
-        ["Sie sind seit mehr als sechs Monaten deutlich erschöpft, oft seit einem Infekt",
+        "Wenn schon kleine Anstrengungen Sie für Tage aus der Bahn werfen, wenn Schlaf nicht mehr erholt und der Kopf nicht mehr mitmacht, brauchen Sie vor allem eines: eine Ärztin, die zuhört und Sie begleitet. Wir sind Anlaufstelle für Menschen mit ME/CFS oder Long COVID, denn wir behandeln Menschen mit dieser Diagnose. Wir nehmen uns Zeit, behandeln einzelne Beschwerden und erarbeiten mit Ihnen einen Plan, der zu Ihrer Belastbarkeit passt. Die Diagnose selbst stellen wir nicht.",
+        ["Bei Ihnen wurde ME/CFS oder Long COVID festgestellt, und Sie suchen ärztliche Begleitung",
          "Nach Anstrengung geht es Ihnen verzögert schlechter, manchmal für Tage (Belastungsintoleranz, PEM)",
          "Konzentration, Gedächtnis oder Wortfindung sind schlechter geworden",
-         "Sie haben schon viele Untersuchungen hinter sich und suchen eine Einordnung",
-         "Sie brauchen einen Befund für Hausarzt, Arbeitgeber, Reha oder Versorgungsamt"],
-        [("Vorab", " Sie schicken uns Ihre Vorbefunde und füllen in Ruhe zu Hause einige Fragebögen aus. So sparen Sie im Termin Kraft."),
+         "Sie möchten einzelne Beschwerden wie Kreislauf, Schlaf oder Schmerzen gezielt angehen",
+         "Sie wünschen sich Zeit, Verständnis und Rücksicht auf Ihre Kräfte"],
+        [("Vorab", " Sie schicken uns Ihre Vorbefunde und Arztbriefe, auch zur gestellten Diagnose, und füllen in Ruhe zu Hause einige Fragebögen aus. So sparen Sie im Termin Kraft."),
          ("Erstgespräch", " 60 bis 90 Minuten: ausführliche Vorgeschichte und körperliche Untersuchung. In der Praxis können Sie dabei liegen. Bei weiter Anreise oder an schlechten Tagen auch per Video."),
-         ("Messungen", " Stehtest für Kreislauf und Puls, Messung der Handkraft, EKG und Blutuntersuchung, um andere behandelbare Ursachen auszuschließen, etwa der Schilddrüse, Eisenmangel oder Entzündungen. Belastungstests machen wir nicht, weil sie Beschwerden verschlimmern können."),
-         ("Befundgespräch", " Wir erklären die Ergebnisse und ordnen sie ein. Sie bekommen einen schriftlichen Befundbericht für Ihre Hausarztpraxis und, wo nötig, gezielte Überweisungen."),
+         ("Messungen", " Stehtest für Kreislauf und Puls, Messung der Handkraft, EKG und Blutuntersuchung, um behandelbare Begleitprobleme zu erkennen, etwa der Schilddrüse, Eisenmangel oder Entzündungen. Belastungstests machen wir nicht, weil sie Beschwerden verschlimmern können."),
+         ("Ergebnisgespräch", " Wir erklären die Ergebnisse. Ihre Hausarztpraxis bekommt einen Arztbrief, und wo nötig empfehlen wir Fachärzte."),
          ("Ihr Plan", " Hilfe beim Haushalten mit der eigenen Energie (Pacing), Behandlung einzelner Beschwerden wie Kreislauf, Schlaf oder Schmerzen und, wenn Sie möchten, weitere Möglichkeiten unserer Praxis. Wir besprechen offen, was belegt ist und was nicht. Kontrolle nach etwa drei Monaten, gern per Video.")],
-        [("Woran erkenne ich ME/CFS?", "Typisch ist, dass es Ihnen nach körperlicher oder geistiger Anstrengung verzögert deutlich schlechter geht, oft erst am nächsten Tag und für mehrere Tage. Dazu kommen Erschöpfung, die durch Schlaf nicht besser wird, Konzentrationsprobleme und oft Beschwerden beim Stehen. Ob das auf Sie zutrifft, klären wir mit anerkannten Kriterien."),
+        [("Woran erkenne ich ME/CFS?", "Typisch ist, dass es Ihnen nach körperlicher oder geistiger Anstrengung verzögert deutlich schlechter geht, oft erst am nächsten Tag und für mehrere Tage. Dazu kommen Erschöpfung, die durch Schlaf nicht besser wird, Konzentrationsprobleme und oft Beschwerden beim Stehen. Die Diagnose stellen Hausarztpraxis, Fachärzte oder Spezialambulanzen anhand anerkannter Kriterien."),
          ("Kann ME/CFS nach COVID-19 auftreten?", "Ja. ME/CFS kann nach verschiedenen Virusinfektionen beginnen, zum Beispiel nach dem Pfeifferschen Drüsenfieber oder nach COVID-19. Mehr dazu auf unserer Wissensseite."),
-         ("Bekomme ich eine Bescheinigung?", "Sie bekommen einen schriftlichen Befundbericht. Auf Wunsch unterstützen wir Sie bei Unterlagen für Arbeitgeber, Reha oder Versorgungsamt. Gutachten erstellen wir nicht."),
+         ("Stellen Sie die Diagnose ME/CFS oder Long COVID?", "Nein. Offizielle Diagnosen für ME/CFS oder Long COVID stellen wir nicht. Wir sind Anlaufstelle für Menschen, die diese Diagnose bereits haben, und begleiten sie in unserer Sprechstunde."),
          ("Ersetzen Sie eine Spezialambulanz?", "Nein. Wir arbeiten mit Ihrer Hausarztpraxis zusammen und helfen bei Bedarf, den richtigen Facharzt oder eine Ambulanz zu finden."),
-         ("Bieten Sie auch Behandlungen an?", "Im Befundgespräch besprechen wir, was in Ihrem Fall sinnvoll sein kann, auch Möglichkeiten unserer Praxis. Wir sagen Ihnen dabei ehrlich, wie gut die einzelnen Verfahren untersucht sind. Entscheiden können Sie in Ruhe zu Hause.")],
-        karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS: was man heute weiß', 'Begriffe, Belastungsintoleranz, Diagnose, Leitlinien, Rechte und Anlaufstellen.', 'Zur Wissensseite →'),
+         ("Bieten Sie auch Behandlungen an?", "Im Ergebnisgespräch besprechen wir, was in Ihrem Fall sinnvoll sein kann, auch Möglichkeiten unserer Praxis. Wir sagen Ihnen dabei ehrlich, wie gut die einzelnen Verfahren untersucht sind. Entscheiden können Sie in Ruhe zu Hause.")],
+        karte('wissen/long-covid-me-cfs/', 'Wissen', 'Long COVID und ME/CFS: was man heute weiß', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.', 'Zur Wissensseite →'),
         extra=extra, termin_key="longcovid", team=("kafle", "gusic", "gentsch"))
     return ENTWURF_HINWEIS + body, lds
 
@@ -77,8 +77,8 @@ def mecfs():
 
 INHALT = [("kurz", "Kurz gesagt"), ("begriffe", "Begriffe"), ("zahlen", "Wie viele betroffen sind"), ("beschwerden", "Typische Beschwerden"),
           ("pem", "Belastungsintoleranz (PEM)"), ("diagnose", "Wie die Diagnose gestellt wird"), ("hilft", "Was nach den Leitlinien hilft"),
-          ("forschung", "Was die Forschung untersucht"), ("mythen", "Mythen und Fakten"), ("rechte", "Ihre Rechte"), ("kinder", "Kinder und Jugendliche"),
-          ("arbeit", "Arbeit und Wiedereinstieg"), ("anlaufstellen", "Anlaufstellen"), ("angehoerige", "Für Angehörige"), ("glossar", "Glossar"),
+          ("forschung", "Was die Forschung untersucht"), ("mythen", "Mythen und Fakten"), ("kinder", "Kinder und Jugendliche"),
+          ("anlaufstellen", "Anlaufstellen"), ("angehoerige", "Für Angehörige"), ("glossar", "Glossar"),
           ("fragen", "Häufige Fragen"), ("quellen", "Quellen")]
 
 
@@ -99,8 +99,8 @@ def wissen_lc():
     inhalt = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in INHALT)
     fh, fld = faq([
         ("Geht Long COVID wieder weg?", "Bei vielen Menschen bessern sich die Beschwerden im ersten Jahr deutlich. Ein Teil bleibt aber lange krank, vor allem wenn die Kriterien für ME/CFS erfüllt sind."),
-        ("Bezahlt die Krankenkasse?", "Gesetzlich Versicherte finden Hilfe in der Hausarztpraxis, bei Fachärzten, in Post-COVID-Ambulanzen und über die Reha. Bei privat Versicherten hängt die Erstattung vom Tarif ab."),
-        ("Hilft eine Blutwäsche?", "Apherese-Verfahren, umgangssprachlich „Blutwäsche“, werden bei Long COVID und ME/CFS erforscht. Eine Wirkung ist in kontrollierten Studien bisher nicht belegt, zwei Studien mit Scheinbehandlung fanden keinen Vorteil. Mehr dazu im Abschnitt „Was die Forschung untersucht“."),
+        ("Bezahlt die Krankenkasse?", "Gesetzlich Versicherte finden Hilfe in der Hausarztpraxis, bei Fachärzten, in Post-COVID-Ambulanzen und in Spezialambulanzen. Bei privat Versicherten hängt die Erstattung vom Tarif ab."),
+        ("Hilft eine Blutwäsche?", "Apherese-Verfahren, umgangssprachlich „Blutwäsche“, werden bei Long COVID und ME/CFS erforscht. Eine Wirkung ist in kontrollierten Studien bisher nicht belegt. Mehr dazu im Abschnitt „Was die Forschung untersucht“."),
         ("Ist ME/CFS eine psychische Erkrankung?", "Nein. Die Weltgesundheitsorganisation ordnet ME/CFS seit Langem als neurologische Erkrankung ein. Psychische Belastungen können als Folge hinzukommen, sind aber nicht die Ursache."),
     ], "Häufige Fragen")
     return f"""{hero('Wissen · Ratgeber', 'Long COVID und ME/CFS: was man heute weiß',
@@ -114,7 +114,8 @@ def wissen_lc():
     "Ein Teil von ihnen erfüllt die Kriterien für ME/CFS, eine schwere Erkrankung mit Belastungsintoleranz.",
     "Es gibt bisher keine zugelassene Therapie, die die Ursache behandelt. Pacing und die Behandlung einzelner Beschwerden helfen vielen.",
     "Andere Ursachen der Erschöpfung sollten ärztlich ausgeschlossen werden.",
-    "Unten finden Sie Ihre Rechte, Anlaufstellen und die wichtigsten Quellen."])}</div>
+    "UMI stellt keine offiziellen Diagnosen für Long COVID oder ME/CFS. Wir sind aber Anlaufstelle für Menschen mit dieser Diagnose.",
+    "Unten finden Sie Anlaufstellen und die wichtigsten Quellen."])}</div>
 <details style="margin-top:20px"><summary><b>Inhalt dieser Seite</b></summary><ol class="small">{inhalt}</ol></details>
 </div></section>
 
@@ -149,6 +150,7 @@ def wissen_lc():
 <section id="diagnose"><div class="wrap narrow"><span class="eyebrow">Diagnose</span><h2>Wie die Diagnose gestellt wird</h2>
 <p>Es gibt keinen einzelnen Bluttest für Long COVID oder ME/CFS. Die Diagnose stützt sich auf die Vorgeschichte, die typischen Beschwerden, anerkannte Kriterien (zum Beispiel die Kanadischen Konsenskriterien) und den Ausschluss anderer Ursachen wie Schilddrüsenerkrankungen, Blutarmut, Schlafapnoe, Herz- oder Lungenerkrankungen oder Depression. Hilfreich sind ein Stehtest, die Messung der Handkraft und Fragebögen.</p>
 <div class="hint"><p>Seien Sie skeptisch bei Angeboten, die einen „Long-COVID-Test“ versprechen.</p></div>
+<div class="box" style="margin-top:16px"><p style="margin:0"><b>Wichtig:</b> UMI stellt keine offiziellen Diagnosen für Long COVID oder ME/CFS. Die Diagnose stellen Hausarztpraxis, Fachärzte oder Spezialambulanzen. Wenn Sie die Diagnose bereits haben, sind wir mit unseren Sprechstunden Ihre Anlaufstelle.</p></div>
 <h3 style="margin-top:28px">Arzttermin vorbereiten</h3>{liste([
     "Beschwerdetagebuch über zwei Wochen: Was haben Sie getan, wie ging es Ihnen am Tag danach?",
     "Liste Ihrer Medikamente und Nahrungsergänzungsmittel", "Vorbefunde und Arztbriefe in einer Mappe",
@@ -159,14 +161,14 @@ def wissen_lc():
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>Pacing</h3><p>Die eigene Energie einteilen, Pausen machen, bevor die Erschöpfung kommt, ein Aktivitätstagebuch führen. Ziel ist, unter der eigenen Belastungsgrenze zu bleiben.</p></div>
 <div class="card"><h3>Einzelne Beschwerden behandeln</h3><p>Zum Beispiel Kreislaufbeschwerden beim Stehen mit ausreichend Flüssigkeit, Salz und Kompressionsstrümpfen, dazu Schlaf und Schmerzen gezielt behandeln.</p></div>
-<div class="card"><h3>Entlastung im Alltag</h3><p>Hilfsmittel, Unterstützung durch Angehörige und Pflege, eine schrittweise Rückkehr in den Beruf nur bei stabiler Belastbarkeit.</p></div>
+<div class="card"><h3>Entlastung im Alltag</h3><p>Hilfsmittel und Unterstützung durch Angehörige und Pflege, damit Kräfte für das Wichtigste bleiben.</p></div>
 <div class="card"><h3>Was nicht hilft</h3><p>Aktivierungs- und Trainingsprogramme sind bei Belastungsintoleranz nicht geeignet und können den Zustand verschlechtern.</p></div>
 </div>
 <p class="small muted" style="margin-top:16px">Grundlage: S2k-Leitlinie Long-/Post-COVID (AWMF 020-027, 2026), IQWiG-Bericht zu ME/CFS (2023), Praxisleitfaden der Deutschen Gesellschaft für ME/CFS.</p></div></section>
 
 <section id="forschung"><div class="wrap narrow"><span class="eyebrow">Forschung</span><h2>Was die Forschung untersucht</h2>
 <p>Weltweit wird nach Ursachen und Therapien gesucht. Untersucht werden unter anderem fehlgeleitete Abwehrstoffe (Autoantikörper), winzige Gerinnsel im Blut (Microclots), im Körper verbliebene Virusbestandteile sowie Störungen der Durchblutung und des Energiestoffwechsels.</p>
-<p>Getestet werden Medikamente und Verfahren wie die Apherese, bei der Blutplasma außerhalb des Körpers gefiltert wird. Bisher ist keine dieser Behandlungen in kontrollierten Studien als wirksam belegt. Zwei Studien mit Scheinbehandlung fanden bei Apherese-Verfahren keinen Vorteil gegenüber der Scheinbehandlung. Neue Studien laufen.</p>
+<p>Getestet werden Medikamente und Verfahren wie die Apherese, bei der Blutplasma außerhalb des Körpers gefiltert wird. Bisher ist keine dieser Behandlungen in kontrollierten Studien als wirksam belegt. Neue Studien laufen.</p>
 <p>{a('studien/', 'Zur Übersicht der Studien')}</p></div></section>
 
 <section class="bg-white" id="mythen"><div class="wrap"><span class="eyebrow">Mythen und Fakten</span><h2>Was oft gesagt wird und was stimmt</h2>
@@ -176,23 +178,12 @@ def wissen_lc():
 <div class="card"><h3>„Es gibt einen Bluttest.“</h3><p>Nein. Die Diagnose stellt eine Ärztin oder ein Arzt aus Vorgeschichte, Kriterien und dem Ausschluss anderer Ursachen.</p></div>
 </div></div></section>
 
-<section id="rechte"><div class="wrap"><span class="eyebrow">Ihre Rechte</span><h2>Krankschreibung, Reha, Schwerbehinderung, Rente</h2>
-<div class="grid g2" style="margin-top:16px"><div>{liste([
-    "<b>Krankschreibung:</b> über die Hausarztpraxis, auch längerfristig",
-    "<b>Reha:</b> Antrag bei Rentenversicherung oder Krankenkasse; auf eine Klinik achten, die Belastungsintoleranz berücksichtigt",
-    "<b>Schwerbehinderung:</b> Antrag auf einen Grad der Behinderung (GdB) beim Versorgungsamt"])}</div>
-<div>{liste(["<b>Erwerbsminderungsrente:</b> bei dauerhaft eingeschränkter Arbeitsfähigkeit",
-    "<b>Pflegegrad:</b> bei schweren Verläufen über die Pflegekasse",
-    "Ein ausführlicher ärztlicher Befundbericht hilft bei allen Anträgen."])}</div></div></div></section>
+<section id="kinder"><div class="wrap narrow">
+<span class="eyebrow">Kinder und Jugendliche</span><h2>Wenn Kinder betroffen sind</h2>
+<p>Auch Kinder und Jugendliche können an Long COVID und ME/CFS erkranken. Wichtig sind ein ärztliches Attest für die Schule, Absprachen zu Pausen, Unterricht von zu Hause und Nachteilsausgleich bei Prüfungen.</p>
+</div></section>
 
-<section class="bg-white" id="kinder"><div class="wrap"><div class="grid g2">
-<div><span class="eyebrow">Kinder und Jugendliche</span><h2>Wenn Kinder betroffen sind</h2>
-<p>Auch Kinder und Jugendliche können an Long COVID und ME/CFS erkranken. Wichtig sind ein ärztliches Attest für die Schule, Absprachen zu Pausen, Unterricht von zu Hause und Nachteilsausgleich bei Prüfungen.</p></div>
-<div id="arbeit"><span class="eyebrow">Arbeit</span><h2>Arbeit und Wiedereinstieg</h2>
-<p>Ein Wiedereinstieg gelingt am besten schrittweise, zum Beispiel über die stufenweise Wiedereingliederung („Hamburger Modell“) und das betriebliche Eingliederungsmanagement. Sprechen Sie früh mit Arbeitgeber und Ärztin über Pausen, Homeoffice und reduzierte Stunden.</p></div>
-</div></div></section>
-
-<section id="anlaufstellen"><div class="wrap"><span class="eyebrow">Hilfe finden</span><h2>Anlaufstellen in Baden-Württemberg</h2>
+<section class="bg-white" id="anlaufstellen"><div class="wrap"><span class="eyebrow">Hilfe finden</span><h2>Anlaufstellen in Baden-Württemberg</h2>
 <div class="grid g2" style="margin-top:16px"><div>{liste([
     "Ihre Hausarztpraxis als erste Anlaufstelle", "Post-COVID-Ambulanzen der Universitätskliniken in Baden-Württemberg",
     f"MOVE-ME/CFS Baden-Württemberg ({ext('https://www.move-me-cfs.de/', 'Website')})",
@@ -202,13 +193,11 @@ def wissen_lc():
     "Fatigatio e.V., Bundesverband ME/CFS", "Long COVID Deutschland (Betroffeneninitiative)"])}</div></div>
 <p class="small muted">Alle Links werden vor der Veröffentlichung geprüft.</p></div></section>
 
-<section class="bg-white" id="angehoerige"><div class="wrap narrow"><span class="eyebrow">Angehörige</span><h2>Tipps für Angehörige</h2>{liste([
+<section id="angehoerige"><div class="wrap narrow"><span class="eyebrow">Angehörige</span><h2>Tipps für Angehörige</h2>{liste([
     "Glauben Sie den Beschwerden, auch wenn man sie nicht sieht.", "Nehmen Sie Wege ab: Termine organisieren, Unterlagen sammeln, zum Arzt begleiten.",
-    "Planen Sie Besuche kurz und ruhig.", "Helfen Sie beim Pacing, statt zu mehr Aktivität zu ermutigen.", "Achten Sie auch auf Ihre eigenen Kräfte."])}
-<h3 style="margin-top:28px">Bei schwerem ME/CFS im Krankenhaus</h3>
-<p>Ein kurzes Merkblatt für Klinik und Notaufnahme (Reize vermeiden, liegen lassen, Absprachen) hilft dem Personal. Merkblatt zum Ausdrucken: folgt.</p></div></section>
+    "Planen Sie Besuche kurz und ruhig.", "Helfen Sie beim Pacing, statt zu mehr Aktivität zu ermutigen.", "Achten Sie auch auf Ihre eigenen Kräfte."])}</div></section>
 
-<section id="glossar"><div class="wrap narrow"><span class="eyebrow">Glossar</span><h2>Begriffe kurz erklärt</h2>
+<section class="bg-white" id="glossar"><div class="wrap narrow"><span class="eyebrow">Glossar</span><h2>Begriffe kurz erklärt</h2>
 <dl class="small">
 <dt><b>PEM</b></dt><dd>Post-exertionelle Malaise: Verschlechterung nach Anstrengung, oft verzögert.</dd>
 <dt><b>Pacing</b></dt><dd>Energie so einteilen, dass man unter der eigenen Belastungsgrenze bleibt.</dd>
@@ -217,7 +206,7 @@ def wissen_lc():
 <dt><b>Bell-Score</b></dt><dd>Skala von 0 bis 100, mit der man die Belastbarkeit im Alltag einschätzt.</dd>
 </dl></div></section>
 {fh}
-<section class="tight"><div class="wrap"><div class="hint"><p><b>Hilfe bei UMI:</b> Wir bieten eine Sprechstunde bei ME/CFS und anhaltender Erschöpfung an, auch per Video.</p>
+<section class="tight"><div class="wrap"><div class="hint"><p><b>Hilfe bei UMI:</b> Für Menschen mit ME/CFS oder Long COVID sind wir über unsere Sprechstunden eine Anlaufstelle, auch per Video. Offizielle Diagnosen stellen wir nicht.</p>
 <div class="btns" style="margin:0">{a('me-cfs-sprechstunde/', 'Zur ME/CFS-Sprechstunde', 'btn ghost small')}{a('long-covid-sprechstunde/', 'Beschwerden nach Infektionen', 'btn ghost small')}</div></div></div></section>
 <section class="bg-white" id="quellen"><div class="wrap narrow"><h2>Quellen</h2><ol class="small">
 <li>S2k-Leitlinie Long-/Post-COVID, AWMF-Register 020-027 (2026). {ext('https://register.awmf.org/de/leitlinien/detail/020-027', 'Zur Quelle')}</li>
@@ -239,8 +228,8 @@ u.onend=function(){{an=false;b.textContent='Seite vorlesen lassen';}};speechSynt
 
 MELDUNGEN = [
     ("aktuelles/2026-12-me-cfs-sprechstunde", "Dezember 2026", "Praxis", "Neu: Sprechstunde bei ME/CFS und anhaltender Erschöpfung",
-     "Ab Januar bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an, auch per Video.",
-     f"""<p>Ab Januar 2027 bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an. Im Mittelpunkt stehen eine gründliche Abklärung nach anerkannten Kriterien, der Ausschluss anderer Ursachen und ein schriftlicher Befundbericht für Ihre Hausarztpraxis.</p>
+     "Ab Januar sind wir mit einer eigenen Sprechstunde Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung, auch per Video.",
+     f"""<p>Ab Januar 2027 bieten wir eine eigene Sprechstunde für Menschen mit ME/CFS und anhaltender Erschöpfung an. Sie richtet sich an Menschen, bei denen ME/CFS oder Long COVID festgestellt wurde. Im Mittelpunkt stehen ein ausführliches Erstgespräch, die Behandlung einzelner Beschwerden und eine Begleitung, die Ihre Kräfte respektiert. Offizielle Diagnosen stellen wir nicht.</p>
 <p>Weil Belastung für viele Betroffene ein Problem ist, sind Erstgespräch und Kontrolle auch per Video möglich, und in der Praxis können Sie während der Untersuchung liegen.</p>
 <p>{a('me-cfs-sprechstunde/', 'Mehr zur ME/CFS-Sprechstunde')} · {a('wissen/long-covid-me-cfs/', 'Wissensseite Long COVID und ME/CFS')}</p>"""),
     ("aktuelles/2026-12-leitlinie-long-post-covid", "November 2026", "Wissen", "Neue Leitlinie zu Long und Post COVID",
@@ -291,7 +280,7 @@ def wissen():
     return f"""{hero('Wissen', 'Gesundheitswissen verständlich erklärt', 'Ratgeber zu Themen, nach denen uns Patientinnen und Patienten oft fragen. Sachlich, mit Quellen und ohne Heilversprechen.', a('aktuelles/', 'Aktuelles aus der Praxis', 'btn ghost'), 'dach')}
 {ENTWURF_HINWEIS}
 <section class="bg-white"><div class="wrap"><span class="eyebrow">Ratgeber</span><h2>Themen</h2><div class="grid g3" style="margin-top:16px">
-{karte('wissen/long-covid-me-cfs/', 'Ratgeber', 'Long COVID und ME/CFS', 'Begriffe, Belastungsintoleranz, Leitlinien, Rechte und Anlaufstellen.')}
+{karte('wissen/long-covid-me-cfs/', 'Ratgeber', 'Long COVID und ME/CFS', 'Begriffe, Belastungsintoleranz, Leitlinien und Anlaufstellen.')}
 {karte('umweltmedizin/pfas-im-blut/', 'Ratgeber', 'PFAS im Blut', 'Was PFAS sind, woher sie kommen und wie man die Werte einordnet.')}
 {karte('brain-fog-erschoepfung/', 'Ratgeber', 'Brain Fog und Erschöpfung', 'Welche Werte man prüfen kann, wenn der Kopf nicht mehr mitmacht.')}
 {karte('apherese-weltweit/', 'Ratgeber', 'Apherese weltweit', 'Verfahren und anerkannte Einsatzgebiete nach internationaler Leitlinie.')}
@@ -303,7 +292,7 @@ def wissen():
 
 PAGES = [
     Page("me-cfs-sprechstunde", "ME/CFS und Belastungsintoleranz – Sprechstunde in Stuttgart | UMI Medizin",
-         "Abklärung bei Verdacht auf ME/CFS und anhaltender Erschöpfung in Stuttgart-Vaihingen. Ausführliches Erstgespräch, auch per Video, Befundbericht für Ihre Hausarztpraxis.",
+         "Sprechstunde für Menschen mit ME/CFS oder Long COVID in Stuttgart-Vaihingen: ausführliches Erstgespräch, auch per Video, Behandlung einzelner Beschwerden, Rücksicht auf Ihre Kräfte.",
          mecfs, line="med", nav="med", crumbs=MED + [(None, "ME/CFS-Sprechstunde")]),
     Page("wissen", "Wissen: Ratgeber und Aktuelles · UMI Stuttgart",
          "Gesundheitswissen verständlich erklärt: Ratgeber zu Long COVID und ME/CFS, PFAS, Brain Fog und Apherese, Studien und Aktuelles aus der Praxis.",

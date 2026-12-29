@@ -27,7 +27,7 @@ HP_NEURAL = '<p style="margin:8px 0 0">Bei der Neuraltherapie nach Huneke wird e
 
 def medizin():
     import rahmen as _r
-    sp_entwurf = "" if _r.LIVE else _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt · Entwurf</span><h3>ME/CFS und anhaltende Erschöpfung</h3><p>Gründliche Abklärung nach anerkannten Kriterien, auch per Video, mit Befundbericht für Ihre Hausarztpraxis.</p><span class="more">Mehr erfahren →</span>', "card"))
+    sp_entwurf = "" if _r.LIVE else _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt · Entwurf</span><h3>ME/CFS und anhaltende Erschöpfung</h3><p>Anlaufstelle für Menschen mit ME/CFS oder Long COVID: Begleitung und Behandlung einzelner Beschwerden, auch per Video.</p><span class="more">Mehr erfahren →</span>', "card"))
     sp = sp_entwurf + "".join(a(t, f'<span class="tag">Schwerpunkt</span><h3>{n}</h3><p>{d}</p><span class="more">Mehr erfahren →</span>', "card") for t, n, d in SCHWERPUNKTE)
     hp = liste([f'<details class="aufklapp"><summary>Akupunktur und Schmerzbegleitung</summary>{HP_SCHMERZ.replace('@LAB@', a('labordiagnostik/', 'Blutuntersuchung'))}</details>', f'<details class="aufklapp"><summary>Neuraltherapie</summary>{HP_NEURAL}</details>', "Stress und Entspannung", "Frauengesundheit", f"{a('medizin/kinder/', 'Kindergesundheit')}", "Naturheilkunde und ganzheitliche Begleitung",
                 "Begleitung bei anhaltender Erschöpfung"])
@@ -196,7 +196,7 @@ def _infektionen_entwurf():
         return ""
     k = lambda z, t, h, p, m: a(z, f'<span class="tag">{t}</span><h3>{h}</h3><p>{p}</p><span class="more">{m}</span>', "card")
     return _r.nur_de(f"""<section style="padding-top:0"><div class="wrap"><div class="grid g2">
-{k("me-cfs-sprechstunde/", "Schwerpunkt", "ME/CFS-Sprechstunde", "Abklärung bei ME/CFS und anhaltender Erschöpfung, auch per Video.", "Zur Sprechstunde →")}
+{k("me-cfs-sprechstunde/", "Schwerpunkt", "ME/CFS-Sprechstunde", "Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung, auch per Video.", "Zur Sprechstunde →")}
 {k("wissen/long-covid-me-cfs/", "Wissen", "Long COVID und ME/CFS: was man heute weiß", "Begriffe, Belastungsintoleranz, Leitlinien, Rechte und Anlaufstellen.", "Zur Wissensseite →")}
 </div></div></section>""")
 
