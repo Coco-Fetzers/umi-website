@@ -5102,8 +5102,8 @@ FR: Comment cela s’est-il passé, quelle suite ?
 DE: du gesund bist und deine Regeneration unterstützen willst
 FR: vous êtes en bonne santé et souhaitez soutenir votre régénération
 
-DE: du eine ärztlich begleitete Infusion suchst, keine Drip-Bar
-FR: vous cherchez une perfusion sous suivi médical, pas un bar à perfusions
+DE: du eine ärztlich begleitete Infusion suchst
+FR: vous cherchez une perfusion sous suivi médical
 
 DE: du schwanger bist oder stillst
 FR: vous êtes enceinte ou allaitez
@@ -5210,8 +5210,8 @@ FR: Avant la première perfusion, notre médecin mène un entretien d’informat
 DE: Warum ärztlich?
 FR: Pourquoi un suivi médical ?
 
-DE: Das Bundesinstitut für Arzneimittel hat 2026 vor unkontrollierten Infusionen in Drip-Bars gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
-FR: En 2026, l’Institut fédéral allemand des médicaments a mis en garde contre les perfusions non contrôlées dans les bars à perfusions. Chez nous, chaque perfusion n’est donnée qu’après un entretien médical, avec vérification des contre-indications et sous surveillance. Nous ne promettons aucun effet.
+DE: Das Bundesinstitut für Arzneimittel hat 2026 vor Infusionen ohne ärztliche Aufsicht gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+FR: En 2026, l’Institut fédéral allemand des médicaments a mis en garde contre les perfusions sans surveillance médicale. Chez nous, chaque perfusion n’est donnée qu’après un entretien médical, avec vérification des contre-indications et sous surveillance. Nous ne promettons aucun effet.
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
 FR: Chaque prix comprend le court entretien médical avant la perfusion. Une cure coûte la somme des perfusions individuelles.
