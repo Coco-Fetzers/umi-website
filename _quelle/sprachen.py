@@ -157,6 +157,9 @@ def uebersetze(html, lang, de_seite, ziel_seite, rel):
     html = re.sub(r'<!--nur-de-->.*?<!--/nur-de-->', '', html, flags=re.S)  # Entwurfsteile nur deutsch (20.12.2026)
     m = modul(lang)
     zuo = zuordnung()
+    # Teile nur für Sprachen, die eine bestimmte Seite haben (rahmen.mit_seite, 01.01.2027)
+    html = re.sub(r'<!--mit-seite:([^>]*?)-->(.*?)<!--/mit-seite-->',
+                  lambda mm: mm.group(2) if lang in zuo.get(mm.group(1), {}) else '', html, flags=re.S)
     for de, ue in getattr(m, "BLOECKE", {}).items():  # ganze HTML-Stücke (Sätze mit Links o. Ä.)
         html = html.replace(de, ue)
     for muster, ersatz in getattr(m, "MUSTER", []):

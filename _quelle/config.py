@@ -358,3 +358,9 @@ WISSEN_LIVE = [
     "aktuelles/2026-12-me-cfs-sprechstunde",  # CoCo 29.12.2026 („Alles andere stellen wir dann live“), ohne Ratgeber-Link
     "aktuelles/2026-12-leitlinie-long-post-covid",  # dto.
 ]
+
+# Patienten aus dem Ausland (Entwurf 01.01.2027, Thread „Englische Seite für Auslandspatienten aufbauen“):
+# Seite /internationale-patienten/ und /en/international-patients/, Anfahrt auf /ihr-besuch/, FAQ „Rechnung in
+# anderer Sprache“ auf /kosten/, neuer Sprachhinweis (Rechnungen auf Wunsch in anderen Sprachen).
+# False = nur Vorschau, der Live-Bau bleibt wie vorher. Erst nach CoCos Ja auf True setzen.
+AUSLAND = {"live": False}

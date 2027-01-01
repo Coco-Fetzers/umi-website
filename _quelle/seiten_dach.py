@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel, nur_de, nur_fremd
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel, nur_de, nur_fremd, ausland_neu, mit_seite
 from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
@@ -635,6 +635,10 @@ def kosten():
          "Ja, als Selbstzahler. Wir sind eine Privatpraxis und rechnen nicht mit der gesetzlichen Krankenkasse ab."),
         ("Warum steht „voraussichtlich“ vor den Preisen?",
          "Ärztliche Leistungen müssen nach der GOÄ abgerechnet werden. Der genaue Betrag ergibt sich aus den tatsächlich erbrachten Leistungen. Unsere Preise beschreiben, was ein Paket in der Regel kostet."),
+    ] + ([
+        ("Bekomme ich die Rechnung auch in einer anderen Sprache?",
+         "Die Rechnung ist normalerweise auf Deutsch. Auf ausdrücklichen Wunsch stellen wir Rechnungen auch in anderen Sprachen aus, zum Beispiel auf Englisch. Sagen Sie uns das bitte vor der Behandlung."),
+    ] if ausland_neu() else []) + [
         ("Gibt es Rabatte?",
          "Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird."),
     ])
@@ -646,7 +650,7 @@ def kosten():
 <div class="box"><h3>Kostenvoranschlag auf Wunsch</h3><p>Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.</p></div>
 <div class="box"><h3>Hilfe beim Erstattungsantrag</h3><p>Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.</p></div>
 <div class="box"><h3>Gesetzlich versichert?</h3><p>Sie sind als Selbstzahler herzlich willkommen. Wir beraten Sie vorher offen zu den Kosten.</p></div>
-</div></div></section>
+</div></div></section>{besuch_ausland()}
 {fh}"""
     return body, [fld]
 
@@ -669,6 +673,23 @@ def termin():
 </div></div></section>"""
 
 
+def besuch_anfahrt():
+    """Anfahrt (CoCo 01.01.2027: Parkplätze vor der Praxis, U-Bahn in der Nähe, Bus vor der Tür, Nähe zum Flughafen).
+    Live erst mit config.AUSLAND["live"], bis dahin die alten Platzhalter."""
+    if ausland_neu():
+        import seiten_ausland
+        return seiten_ausland.anfahrt_boxen()
+    return """<div class="box"><h3>Mit Bus und Bahn</h3><p>Angaben zu Haltestelle und Fußweg folgen.</p></div>
+<div class="box"><h3>Mit dem Auto</h3><p>Angaben zum Parken folgen.</p></div>"""
+
+
+def besuch_ausland():
+    """Hinweis auf die Seite für Patienten aus dem Ausland (deutsch und englisch, Entwurf 01.01.2027)."""
+    if not ausland_neu():
+        return ""
+    return mit_seite("internationale-patienten", f"""<section class="tight"><div class="wrap"><div class="hint"><p><b>Sie reisen aus dem Ausland an?</b> Ablauf, Kosten und Anreise für Patientinnen und Patienten aus dem Ausland haben wir auf einer eigenen Seite zusammengefasst.</p>{a('internationale-patienten/', 'Patienten aus dem Ausland', 'btn ghost small')}</div></div></section>""")
+
+
 def besuch():
     fh, fld = faq([
         ("Kann ich eine Begleitperson mitbringen?", "Ja, gern. Bei längeren Behandlungen wie der Apherese ist eine Begleitung für die Heimfahrt sinnvoll."),
@@ -679,11 +700,10 @@ def besuch():
     body = f"""{hero('Ihr Besuch bei uns', 'Anfahrt, Parken und Ablauf',
     f'Sie finden uns in Stuttgart-Vaihingen, {C.STRASSE}. Patientinnen und Patienten kommen aus der ganzen Region Stuttgart und von weiter her zu uns.',
     book() + tel('btn ghost', 'Anrufen'))}
-<section class="bg-white"><div class="wrap"><div class="grid g3">
+<section class="bg-white"><div class="wrap"><div class="grid {'g4' if ausland_neu() else 'g3'}">
 <div class="box"><h3>Adresse</h3><p>{C.NAME_LANG}<br>{C.STRASSE}<br>{C.PLZ} Stuttgart</p><p><a href="{C.GOOGLE_PROFIL.replace('&', '&amp;')}" rel="noopener" target="_blank">In Google Maps öffnen</a></p></div>
-<div class="box"><h3>Mit Bus und Bahn</h3><p>Angaben zu Haltestelle und Fußweg folgen.</p></div>
-<div class="box"><h3>Mit dem Auto</h3><p>Angaben zum Parken folgen.</p></div>
-</div></div></section>
+{besuch_anfahrt()}
+</div></div></section>{besuch_ausland()}
 <section><div class="wrap"><div class="split">
 <div><h2>So läuft Ihr erster Termin</h2>{schritte([
     ('Ankommen', ' Am Empfang nehmen wir Ihre Daten auf. Bitte kommen Sie etwa 10 Minuten früher.'),

@@ -374,6 +374,17 @@ def nur_fremd(html):
     return NUR_FREMD[0] + html + NUR_FREMD[1]
 
 
+def ausland_neu():
+    """Neue Texte für Patienten aus dem Ausland (config.AUSLAND, Entwurf 01.01.2027): Vorschau immer, live erst nach Freigabe."""
+    return not LIVE or C.AUSLAND.get("live", False)
+
+
+# Teil, der nur in Sprachen erscheint, die die genannte Seite haben (z. B. Link auf die nur englische Auslandsseite).
+# sprachen.uebersetze schneidet ihn in allen anderen Sprachen heraus; deutsch bleibt er stehen.
+def mit_seite(pfad, html):
+    return f"<!--mit-seite:{pfad}-->{html}<!--/mit-seite-->"
+
+
 def nur_de_fassung(html):
     """Deutsche Fassung eines Blocks ohne Marker (für Einfügen in einen nur-de-Bereich, keine Verschachtelung)."""
     html = re.sub(r'<!--nur-fremd-->.*?<!--/nur-fremd-->', '', html, flags=re.S)

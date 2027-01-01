@@ -85,6 +85,12 @@ TITEL = {
         "Impressions of the UMI Stuttgart clinic in Stuttgart-Vaihingen: reception, consulting rooms, treatment rooms, infusion room, INUSpheresis® room."),
 }
 
+# Patienten aus dem Ausland (Entwurf 01.01.2027), nur Englisch, live erst mit config.AUSLAND["live"]
+if B.ausland_neu():
+    TITEL["internationale-patienten"] = (
+        "International Patients: Apheresis in Stuttgart, Germany · UMI",
+        "INUSpheresis® and H.E.L.P. apheresis in Stuttgart, Germany, for patients from abroad: how it works, costs under the GOÄ, travel from the airport, invoices in English on request.")
+
 UI = dict(
     skip="Skip to content", sprache="Language", home="Home", preview="Preview of the new website · not public",
     brand_aria="UMI Stuttgart, home page", medicine="Medicine", medicine_lang="Medicine", menu="Menu", menu_aria="Main menu",
@@ -99,6 +105,9 @@ UI = dict(
 
 B.einrichten(
     globals(), lang="en", name="English", kurz="EN", locale="en_GB", ui=UI, titel=TITEL, geld=B.geld_komma,
-    hinweis="This is an English translation of our German website. Our clinic team is happy to correspond with you "
-            "in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at {mail}.",
+    # Rechnungen auf Wunsch in anderen Sprachen (CoCo 01.01.2027), live erst mit config.AUSLAND["live"]
+    hinweis=(("This is an English translation of our German website. Our clinic team is happy to correspond with you "
+            "in German or English. Online booking via Doctolib and forms are in German. On specific request we can also issue invoices in English or other languages. Write to us at {mail}.") if B.ausland_neu() else
+             ("This is an English translation of our German website. Our clinic team is happy to correspond with you "
+            "in German or English. Online booking via Doctolib, forms and invoices are in German. Write to us at {mail}.")),
 )

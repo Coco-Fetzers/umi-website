@@ -98,7 +98,11 @@ UI = dict(
 
 B.einrichten(
     globals(), lang="it", name="Italiano", kurz="IT", locale="it_IT", ui=UI, titel=TITEL, geld=B.geld_punkt,
-    hinweis="Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene "
+    # Rechnungen auf Wunsch in anderen Sprachen (CoCo 01.01.2027), live erst mit config.AUSLAND["live"]
+    hinweis=(("Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene "
+            "in tedesco o in inglese. La prenotazione online tramite Doctolib e i moduli sono in tedesco. Su esplicita richiesta possiamo emettere le fatture anche in inglese o in altre lingue. "
+            "Ci scriva a {mail}.") if B.ausland_neu() else
+             ("Questa è una traduzione del nostro sito tedesco. La corrispondenza con il personale dello studio avviene "
             "in tedesco o in inglese. La prenotazione online tramite Doctolib, i moduli e le fatture sono in tedesco. "
-            "Ci scriva a {mail}.",
+            "Ci scriva a {mail}.")),
 )

@@ -52,6 +52,7 @@ PFADE = {
     "einloesen": "redeem",
     "gutscheine/wunschbetrag": "vouchers/custom-amount",
     "praxis": "practice",
+    "internationale-patienten": "international-patients",  # nur EN, Entwurf 01.01.2027
 }
 
 
@@ -96,6 +97,12 @@ KOPF = {
     "ar": {},
     "zh": {},
 }
+
+
+def ausland_neu():
+    """Wie rahmen.ausland_neu(): neue Texte für Patienten aus dem Ausland, live erst nach config.AUSLAND["live"]."""
+    import sys
+    return "--live" not in sys.argv or C.AUSLAND.get("live", False)
 
 
 def pfad(lang, de):

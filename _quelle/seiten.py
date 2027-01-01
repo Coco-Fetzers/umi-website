@@ -60,3 +60,10 @@ else:
 
 # Farbentwurf Tangerine Dream (CoCo 28.12.2026): ganze deutsche Seite unter /entwurf-farbe/, nur Vorschau.
 NUR_VORSCHAU += ["entwurf-farbe/"]
+
+# Patienten aus dem Ausland (Entwurf 01.01.2027): deutsch und englisch, NUR VORSCHAU bis config.AUSLAND["live"].
+import seiten_ausland
+if _r.ausland_neu():
+    PAGES += seiten_ausland.PAGES
+else:
+    NUR_VORSCHAU += [p.path for p in seiten_ausland.PAGES]

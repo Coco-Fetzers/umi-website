@@ -97,8 +97,11 @@ UI = dict(
 
 B.einrichten(
     globals(), lang="zh", name="中文", kurz="ZH", locale="zh_CN", ui=UI, titel=TITEL, geld=B.geld_komma,
-    hinweis="本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。"
-            "请发送邮件至 {mail}。",
+    # Rechnungen auf Wunsch in anderen Sprachen (CoCo 01.01.2027), live erst mit config.AUSLAND["live"]
+    hinweis=(("本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约和表格均为德语。如您特别要求，我们也可以用英语或其他语言开具账单。"
+            "请发送邮件至 {mail}。") if B.ausland_neu() else
+             ("本页为我们德语网站的翻译。与诊所工作人员的书面沟通使用德语或英语。通过 Doctolib 的在线预约、表格和账单均为德语。"
+            "请发送邮件至 {mail}。")),
 )
 
 # Nach chinesischen Satzzeichen kein Leerzeichen (z. B. Startseiten-Überschrift „…。 <em>…“)

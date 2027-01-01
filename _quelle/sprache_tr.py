@@ -97,7 +97,11 @@ UI = dict(
 
 B.einrichten(
     globals(), lang="tr", name="Türkçe", kurz="TR", locale="tr_TR", ui=UI, titel=TITEL, geld=B.geld_punkt,
-    hinweis="Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce "
+    # Rechnungen auf Wunsch in anderen Sprachen (CoCo 01.01.2027), live erst mit config.AUSLAND["live"]
+    hinweis=(("Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce "
+            "yapılır. Doctolib üzerinden çevrimiçi randevu ve formlar Almancadır. Özel talep üzerine faturaları İngilizce veya başka dillerde de düzenleyebiliriz. Bize {mail} adresinden "
+            "yazabilirsiniz.") if B.ausland_neu() else
+             ("Bu sayfa Almanca web sitemizin çevirisidir. Muayenehane personeliyle yazışmalar Almanca veya İngilizce "
             "yapılır. Doctolib üzerinden çevrimiçi randevu, formlar ve faturalar Almancadır. Bize {mail} adresinden "
-            "yazabilirsiniz.",
+            "yazabilirsiniz.")),
 )
