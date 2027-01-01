@@ -364,3 +364,4 @@ WISSEN_LIVE = [
 # anderer Sprache“ auf /kosten/, neuer Sprachhinweis (Rechnungen auf Wunsch in anderen Sprachen).
 # False = nur Vorschau, der Live-Bau bleibt wie vorher. Erst nach CoCos Ja auf True setzen.
 AUSLAND = {"live": False}
+FOTOS["internationale-patienten"] = ("praxis-empfang-schild.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang")

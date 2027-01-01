@@ -6181,3 +6181,152 @@ EN: Gentle and step by step, with a cost estimate on request.
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 EN: We charge for medical services according to the GOÄ (official German fee schedule for medical services). On request we will tell you the costs transparently in advance, also as a written cost estimate if you wish. Whether and how much your private health insurance or Beihilfe reimburses depends on your plan. We are happy to help you with your application.
+
+# ------------------------------------------------------------------ Patienten aus dem Ausland, Anfahrt, Rechnung in anderen Sprachen (Entwurf 01.01.2027)
+
+DE: Sie reisen aus dem Ausland an?
+EN: Travelling from abroad?
+
+DE: Ablauf, Kosten und Anreise für Patientinnen und Patienten aus dem Ausland haben wir auf einer eigenen Seite zusammengefasst.
+EN: We have put together the process, costs and travel information for international patients on a separate page.
+
+DE: Patienten aus dem Ausland
+EN: International patients
+
+DE: › Patienten aus dem Ausland
+EN: › International patients
+
+DE: Bekomme ich die Rechnung auch in einer anderen Sprache?
+EN: Can I get my invoice in another language?
+
+DE: Die Rechnung ist normalerweise auf Deutsch. Auf ausdrücklichen Wunsch stellen wir Rechnungen auch in anderen Sprachen aus, zum Beispiel auf Englisch. Sagen Sie uns das bitte vor der Behandlung.
+EN: Invoices are normally in German. On specific request we can also issue invoices in other languages, for example in English. Please let us know before your treatment.
+
+DE: Die Bushaltestelle „Schulze-Delitzsch-Straße“ (Linie 80) liegt direkt vor der Tür. Der Bus fährt montags bis freitags ab dem Bahnhof Stuttgart-Vaihingen (S-Bahn S1, S2, S3, Ausgang Ostseite) in wenigen Minuten hierher.
+EN: The bus stop “Schulze-Delitzsch-Straße” (line 80) is right outside the door. From Monday to Friday the bus takes just a few minutes from Stuttgart-Vaihingen station (S-Bahn S1, S2, S3, east exit).
+
+DE: Die Stadtbahn U12 hält an der Haltestelle „Lapp Kabel“, von dort sind es etwa 5 Minuten zu Fuß. Vom Hauptbahnhof fahren Sie mit der U12 etwa 25 Minuten.
+EN: The U12 light rail line stops at “Lapp Kabel”, about a 5-minute walk away. From Stuttgart main station (Hauptbahnhof) the U12 takes about 25 minutes.
+
+DE: Aktuelle Verbindungen:
+EN: Current connections:
+
+DE: Fahrplanauskunft des VVS
+EN: VVS journey planner
+
+DE: Parkplätze finden Sie direkt vor der Praxis. Von der Autobahn A8, Ausfahrt Stuttgart-Möhringen, sind es nur wenige Minuten.
+EN: There is parking directly in front of the clinic. It is just a few minutes from the A8 motorway, exit Stuttgart-Möhringen.
+
+DE: Vom Flughafen
+EN: From the airport
+
+DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
+EN: Stuttgart Airport (STR) is about 8 km away. By taxi or car you will reach us in about 15 to 20 minutes. By S-Bahn, take the S2 or S3 to Stuttgart-Vaihingen (about 15 minutes) and continue with bus 80.
+
+DE: <h1>Aus dem Ausland zur Apherese nach Stuttgart
+EN: Travelling to Stuttgart for apheresis
+
+DE: Aus dem Ausland zur Apherese nach Stuttgart
+EN: Travelling to Stuttgart for apheresis
+
+DE: INUSpherese® und H.E.L.P.-Apherese an einem Ort, ambulant und mit Preisen vorab. Hier lesen Sie, wie Sie zu einem Termin kommen, was er kostet und wie Sie anreisen.
+EN: INUSpheresis® and H.E.L.P. apheresis in one place, as an outpatient and with prices published in advance. Here you can read how to get an appointment, what it costs and how to get here.
+
+DE: E-Mail schreiben
+EN: Send an e-mail
+
+DE: Erfahrung
+EN: Experience
+
+DE: Rund 400 INUSpheresen seit 2023, betreut von unserer Ärztin und examinierten Krankenschwestern mit langjähriger Erfahrung in Dialyse und Apherese.
+EN: Around 400 INUSpheresis® treatments since 2023, supervised by our doctor and by registered nurses with many years of experience in dialysis and apheresis.
+
+DE: Kosten vorab
+EN: Costs in advance
+
+DE: Alle Preise nach GOÄ stehen auf unserer Website. Auf Wunsch erhalten Sie vor der Reise einen schriftlichen Kostenvoranschlag.
+EN: All prices under the GOÄ (official German fee schedule for medical services) are published on our website. On request you will receive a written cost estimate before you travel.
+
+DE: Deutsch und Englisch
+EN: German and English
+
+DE: Unser Team spricht und schreibt Deutsch und Englisch. Rechnungen stellen wir auf ausdrücklichen Wunsch auch in anderen Sprachen aus.
+EN: Our team speaks and writes German and English. On specific request we can also issue invoices in other languages.
+
+DE: So kommen Sie zu Ihrem Termin
+EN: How to get an appointment
+
+DE: Anfrage
+EN: Enquiry
+
+DE: per E-Mail oder Telefon. Sagen Sie uns, für welches Verfahren Sie sich interessieren und wann Sie nach Stuttgart kommen möchten. Bitte schicken Sie uns keine Befunde unverschlüsselt per E-Mail. Bringen Sie sie gern zum Termin mit.
+EN: by e-mail or phone. Tell us which procedure you are interested in and when you would like to come to Stuttgart. Please do not send us medical reports by unencrypted e-mail. Bring them with you to your appointment.
+
+DE: Kosten und Termine
+EN: Costs and dates
+
+DE: Wir nennen Ihnen die voraussichtlichen Kosten, auf Wunsch schriftlich als Kostenvoranschlag, und schlagen Ihnen Termine vor.
+EN: We tell you the expected costs, as a written cost estimate if you wish, and suggest dates.
+
+DE: Rechnung
+EN: Invoice
+
+DE: nach GOÄ mit allen Einzelleistungen. Auf ausdrücklichen Wunsch auch in anderen Sprachen, zum Beispiel auf Englisch.
+EN: under the GOÄ (official German fee schedule for medical services), with every item listed. On specific request also in other languages, for example in English.
+
+DE: Wie lange Sie bleiben
+EN: How long to stay
+
+DE: Aufklärung vor Ort und eine Behandlung: mindestens zwei Tage
+EN: Informed-consent discussion at the clinic and one treatment: at least two days
+
+DE: Aufklärung vorher am Telefon: eine Behandlung an einem Tag
+EN: Informed-consent discussion by phone beforehand: one treatment in one day
+
+DE: Weitere Behandlungen folgen im Abstand von zwei bis drei Tagen
+EN: Further treatments follow two to three days apart
+
+DE: Nach der Apherese bitte nicht selbst Auto fahren, eine Begleitung ist willkommen
+EN: Please do not drive yourself after apheresis; a companion is welcome
+
+DE: Aufklärungsgespräch, einmalig vor der ersten Behandlung
+EN: Informed-consent discussion, once before the first treatment
+
+DE: Voraussichtliche Kosten nach GOÄ, zzgl. Labor je nach Werten. Bei der INUSpherese ist die Begleitinfusion enthalten. Reise und Unterkunft organisieren und zahlen Sie selbst.
+EN: Expected costs under the GOÄ (official German fee schedule for medical services), plus laboratory tests depending on the values measured. For INUSpheresis® the accompanying infusion is included. You arrange and pay for travel and accommodation yourself.
+
+DE: Zur H.E.L.P.-Apherese
+EN: H.E.L.P. apheresis
+
+DE: Anreise
+EN: Getting here
+
+DE: Sie finden uns in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38, 70565 Stuttgart. Der Flughafen Stuttgart ist etwa 15 bis 20 Minuten entfernt, der Hauptbahnhof mit ICE- und TGV-Verbindungen etwa 25 Minuten.
+EN: You will find us in Stuttgart-Vaihingen, Schulze-Delitzsch-Str. 38, 70565 Stuttgart, Germany. Stuttgart Airport is about 15 to 20 minutes away, and Stuttgart main station, with ICE and TGV high-speed trains, about 25 minutes.
+
+DE: Brauche ich eine Überweisung?
+EN: Do I need a referral?
+
+DE: Nein. Bringen Sie vorhandene Befunde, Arztbriefe und Laborwerte gern zum Termin mit. Ob und welche Behandlung für Sie in Frage kommt, klärt unsere Ärztin im Aufklärungsgespräch.
+EN: No. Please bring any medical reports, doctors’ letters and lab results you have to your appointment. Our doctor will discuss in the informed-consent discussion whether and which treatment may be suitable for you.
+
+DE: In welcher Sprache findet die Behandlung statt?
+EN: In which language does the treatment take place?
+
+DE: Unser Team spricht und schreibt Deutsch und Englisch. Die Gespräche mit unserer Ärztin, auch die Aufklärung, sind auf Deutsch oder Englisch möglich.
+EN: Our team speaks and writes German and English. Consultations with our doctor, including the informed-consent discussion, can be held in German or English.
+
+DE: Bekomme ich die Rechnung auch in meiner Sprache?
+EN: Can I get my invoice in my language?
+
+DE: Wir rechnen nach der GOÄ ab, die Rechnung ist normalerweise auf Deutsch. Auf ausdrücklichen Wunsch stellen wir Rechnungen auch in anderen Sprachen aus, zum Beispiel auf Englisch. Sagen Sie uns das bitte vor der Behandlung.
+EN: We charge according to the GOÄ (official German fee schedule for medical services), and invoices are normally in German. On specific request we can also issue invoices in other languages, for example in English. Please let us know before your treatment.
+
+DE: Erstattet meine Versicherung im Heimatland die Kosten?
+EN: Will my insurer at home reimburse the costs?
+
+DE: Das entscheidet Ihre Versicherung. Bitte fragen Sie dort vor der Reise nach. Innerhalb der EU kann die Richtlinie über grenzüberschreitende Gesundheitsversorgung eine Erstattung ermöglichen, meist bis zu dem Betrag, den Ihre Kasse im Heimatland zahlen würde. Wir geben Ihnen die nötigen Unterlagen, eine Erstattung können wir aber nicht zusagen.
+EN: That is for your insurer to decide. Please ask them before you travel. Within the EU, the directive on cross-border healthcare may allow reimbursement, usually up to the amount your insurer would pay at home. We provide the documents you need, but we cannot guarantee reimbursement.
+
+DE: Wir beginnen mit einer Behandlung. Ob weitere sinnvoll sind, besprechen wir danach mit Ihnen.
+EN: We start with one treatment. Afterwards we discuss with you whether further treatments make sense.

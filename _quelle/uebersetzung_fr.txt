@@ -6151,3 +6151,32 @@ FR: En douceur et par étapes, sur demande avec devis.
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou votre mutuelle dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
+
+# ------------------------------------------------------------------ Anfahrt, Rechnung in anderen Sprachen (Entwurf 01.01.2027)
+
+DE: Bekomme ich die Rechnung auch in einer anderen Sprache?
+FR: Puis-je obtenir ma facture dans une autre langue ?
+
+DE: Die Rechnung ist normalerweise auf Deutsch. Auf ausdrücklichen Wunsch stellen wir Rechnungen auch in anderen Sprachen aus, zum Beispiel auf Englisch. Sagen Sie uns das bitte vor der Behandlung.
+FR: La facture est normalement rédigée en allemand. Sur demande expresse, nous pouvons aussi établir les factures dans d’autres langues, par exemple en anglais. Merci de nous le signaler avant le traitement.
+
+DE: Die Bushaltestelle „Schulze-Delitzsch-Straße“ (Linie 80) liegt direkt vor der Tür. Der Bus fährt montags bis freitags ab dem Bahnhof Stuttgart-Vaihingen (S-Bahn S1, S2, S3, Ausgang Ostseite) in wenigen Minuten hierher.
+FR: L’arrêt de bus « Schulze-Delitzsch-Straße » (ligne 80) se trouve juste devant la porte. Du lundi au vendredi, le bus vous y conduit en quelques minutes depuis la gare de Stuttgart-Vaihingen (S-Bahn S1, S2, S3, sortie côté est).
+
+DE: Die Stadtbahn U12 hält an der Haltestelle „Lapp Kabel“, von dort sind es etwa 5 Minuten zu Fuß. Vom Hauptbahnhof fahren Sie mit der U12 etwa 25 Minuten.
+FR: Le métro léger U12 s’arrête à la station « Lapp Kabel », à environ 5 minutes à pied. Depuis la gare centrale (Hauptbahnhof), le trajet en U12 dure environ 25 minutes.
+
+DE: Aktuelle Verbindungen:
+FR: Horaires actuels :
+
+DE: Fahrplanauskunft des VVS
+FR: Calculateur d’itinéraire du VVS
+
+DE: Parkplätze finden Sie direkt vor der Praxis. Von der Autobahn A8, Ausfahrt Stuttgart-Möhringen, sind es nur wenige Minuten.
+FR: Des places de stationnement se trouvent directement devant le cabinet. L’autoroute A8, sortie Stuttgart-Möhringen, n’est qu’à quelques minutes.
+
+DE: Vom Flughafen
+FR: Depuis l’aéroport
+
+DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
+FR: L’aéroport de Stuttgart se trouve à environ 8 km. En taxi ou en voiture, vous êtes chez nous en 15 à 20 minutes environ. En S-Bahn, prenez la S2 ou la S3 jusqu’à Stuttgart-Vaihingen (environ 15 minutes), puis le bus 80.

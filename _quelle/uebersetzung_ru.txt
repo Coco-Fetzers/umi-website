@@ -6151,3 +6151,32 @@ RU: Бережно и поэтапно, по желанию со сметой.
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 RU: Врачебные услуги рассчитываются по GOÄ (официальный тариф на медицинские услуги в Германии). По запросу мы заранее и прозрачно сообщим Вам стоимость, по желанию также в виде письменной сметы. Возместит ли Ваша частная медицинская страховка или Beihilfe расходы и в каком объёме, зависит от Вашего тарифа. Мы охотно поможем Вам с заявлением.
+
+# ------------------------------------------------------------------ Anfahrt, Rechnung in anderen Sprachen (Entwurf 01.01.2027)
+
+DE: Bekomme ich die Rechnung auch in einer anderen Sprache?
+RU: Можно ли получить счёт на другом языке?
+
+DE: Die Rechnung ist normalerweise auf Deutsch. Auf ausdrücklichen Wunsch stellen wir Rechnungen auch in anderen Sprachen aus, zum Beispiel auf Englisch. Sagen Sie uns das bitte vor der Behandlung.
+RU: Обычно счёт составляется на немецком языке. По Вашему особому запросу мы можем выставить счёт и на другом языке, например на английском. Пожалуйста, сообщите нам об этом до начала лечения.
+
+DE: Die Bushaltestelle „Schulze-Delitzsch-Straße“ (Linie 80) liegt direkt vor der Tür. Der Bus fährt montags bis freitags ab dem Bahnhof Stuttgart-Vaihingen (S-Bahn S1, S2, S3, Ausgang Ostseite) in wenigen Minuten hierher.
+RU: Автобусная остановка «Schulze-Delitzsch-Straße» (маршрут 80) находится прямо у входа. С понедельника по пятницу автобус доезжает сюда за несколько минут от вокзала Stuttgart-Vaihingen (S-Bahn S1, S2, S3, восточный выход).
+
+DE: Die Stadtbahn U12 hält an der Haltestelle „Lapp Kabel“, von dort sind es etwa 5 Minuten zu Fuß. Vom Hauptbahnhof fahren Sie mit der U12 etwa 25 Minuten.
+RU: Линия скоростного трамвая U12 останавливается на остановке «Lapp Kabel», оттуда около 5 минут пешком. От главного вокзала (Hauptbahnhof) на U12 около 25 минут.
+
+DE: Aktuelle Verbindungen:
+RU: Актуальное расписание:
+
+DE: Fahrplanauskunft des VVS
+RU: Планировщик маршрутов VVS
+
+DE: Parkplätze finden Sie direkt vor der Praxis. Von der Autobahn A8, Ausfahrt Stuttgart-Möhringen, sind es nur wenige Minuten.
+RU: Парковка находится прямо перед практикой. От автомагистрали A8, съезд Stuttgart-Möhringen, всего несколько минут.
+
+DE: Vom Flughafen
+RU: Из аэропорта
+
+DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
+RU: Аэропорт Штутгарта находится примерно в 8 км. На такси или автомобиле Вы доберётесь до нас примерно за 15–20 минут. На S-Bahn S2 или S3 около 15 минут до станции Stuttgart-Vaihingen, а оттуда на автобусе 80.
