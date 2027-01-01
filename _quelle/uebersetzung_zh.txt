@@ -5210,8 +5210,8 @@ ZH: 首次输液前，我们的医生会进行详细的知情告知咨询。已�
 DE: Warum ärztlich?
 ZH: 为什么由医生主导？
 
-DE: Das Bundesinstitut für Arzneimittel hat 2026 vor Infusionen ohne ärztliche Aufsicht gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
-ZH: 德国联邦药品研究所于 2026 年警告了没有医生监护的输液。在我们这里，每次输液都只在医生咨询、排除禁忌症后并在监护下进行。我们不承诺任何效果。
+DE: Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+ZH: 在我们这里，每次输液都只在医生咨询、排除禁忌症后并在监护下进行。我们不承诺任何效果。
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
 ZH: 每项价格均包含输液前的简短医生咨询。疗程费用为各次输液之和。

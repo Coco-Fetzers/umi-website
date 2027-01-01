@@ -130,7 +130,7 @@ def infusionen():
 <section class="tight" id="sterne"><div class="wrap"><div class="note"><p style="margin:0 0 8px"><b>*</b> {STERN1}</p><p style="margin:0"><b>**</b> {STERN2}</p></div></div></section>
 
 <section class="bg-white"><div class="wrap"><div class="grid g2">
-<div class="box"><h3>Warum ärztlich?</h3><p>Das Bundesinstitut für Arzneimittel hat 2026 vor Infusionen ohne ärztliche Aufsicht gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.</p></div>
+<div class="box"><h3>Warum ärztlich?</h3><p>Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.</p></div>
 {kosten_box(True, '<p>Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.</p>')}
 </div></div></section>
 {team_mini(['kafle', 'buergler'], True)}{fh}{gutschein_hinweis(True, nl=True)}"""

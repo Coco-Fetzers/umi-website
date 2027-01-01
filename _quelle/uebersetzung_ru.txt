@@ -5210,8 +5210,8 @@ RU: Перед первой инфузией наш врач проводит п
 DE: Warum ärztlich?
 RU: Почему под контролем врача?
 
-DE: Das Bundesinstitut für Arzneimittel hat 2026 vor Infusionen ohne ärztliche Aufsicht gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
-RU: Федеральный институт лекарственных средств Германии в 2026 году предупредил об инфузиях без врачебного контроля. У нас каждая инфузия проводится только после беседы с врачом, с проверкой противопоказаний и под наблюдением. Мы не обещаем эффекта.
+DE: Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+RU: У нас каждая инфузия проводится только после беседы с врачом, с проверкой противопоказаний и под наблюдением. Мы не обещаем эффекта.
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
 RU: Каждая цена включает короткую беседу с врачом перед инфузией. Курс стоит как сумма отдельных инфузий.

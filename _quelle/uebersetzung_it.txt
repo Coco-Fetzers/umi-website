@@ -5210,8 +5210,8 @@ IT: Prima della prima infusione la nostra dottoressa svolge un colloquio di cons
 DE: Warum ärztlich?
 IT: Perché con il medico?
 
-DE: Das Bundesinstitut für Arzneimittel hat 2026 vor Infusionen ohne ärztliche Aufsicht gewarnt. Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
-IT: Nel 2026 l’Istituto federale tedesco per i farmaci ha messo in guardia contro le infusioni senza supervisione medica. Da noi ogni infusione si riceve solo dopo un colloquio medico, con verifica delle controindicazioni e sotto sorveglianza. Non promettiamo alcun effetto.
+DE: Bei uns gibt es jede Infusion nur nach ärztlichem Gespräch, mit Prüfung von Gegenanzeigen und unter Aufsicht. Wir versprechen keine Wirkung.
+IT: Da noi ogni infusione si riceve solo dopo un colloquio medico, con verifica delle controindicazioni e sotto sorveglianza. Non promettiamo alcun effetto.
 
 DE: Jeder Preis enthält das kurze ärztliche Gespräch vor der Infusion. Eine Kur kostet die Summe der Einzelinfusionen.
 IT: Ogni prezzo comprende il breve colloquio medico prima dell’infusione. Un ciclo costa la somma delle singole infusioni.
