@@ -303,7 +303,7 @@ GUTSCHEIN_HINWEIS = {
 # Verschwindet am Tag "bis" von selbst (Prüfung beim Bau und im Browser). None = aus.
 SCHLIESSZEIT_HINWEIS = {
     "live": True,  # CoCo Live-Freigabe 19.12.2026
-    "bis": "2027-01-04",  # CoCo 23.12.: zurück ab 4. Januar
+    "bis": "2027-01-01T18:00:00+01:00",  # CoCo 01.01.2027: Leiste schon am 01.01. ab 18:00 Uhr weg (vorher 2027-01-04)
     "text": {
         "de": "Unsere Praxis ist vom 24. Dezember bis einschließlich 3. Januar geschlossen. Ab 4. Januar sind wir wieder für Sie da. In dringenden Fällen: ärztlicher Bereitschaftsdienst {tel}.",
         "en": "Our clinic is closed from 24 December to 3 January inclusive. We are back for you from 4 January. Urgent cases: medical on-call service {tel}.",
