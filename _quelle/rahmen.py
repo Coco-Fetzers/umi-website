@@ -888,9 +888,15 @@ def main():
         if lang not in sprachen.aktiv() and os.path.isdir(os.path.join(ROOT, lang)):
             shutil.rmtree(os.path.join(ROOT, lang))
     if LIVE:
+        import sprache_basis
         for pfad in getattr(seiten, "NUR_VORSCHAU", []):
-            if os.path.isdir(os.path.join(ROOT, pfad)):
-                shutil.rmtree(os.path.join(ROOT, pfad))
+            ziele = [pfad]
+            # auch Sprachfassungen einer Vorschau-Seite (z. B. en/international-patients/, 01.01.2027)
+            if pfad.strip("/") in sprache_basis.PFADE:
+                ziele += [sprache_basis.pfad(l, pfad.strip("/")) for l in sprachen.SPRACHEN]
+            for z in ziele:
+                if z and os.path.isdir(os.path.join(ROOT, z)):
+                    shutil.rmtree(os.path.join(ROOT, z))
     for p in pages:
         render(p)
     for o, n in C.WEITERLEITUNGEN:
