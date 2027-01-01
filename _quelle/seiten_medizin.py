@@ -466,6 +466,7 @@ def apherese():
 <section class="bg-soft" id="info-abend"><div class="wrap"><div class="banner" style="padding:0">
 <div><span class="eyebrow">Kostenloser Info-Abend</span><h2>{C.INFOABEND['anzeige']}</h2>
 <p>Lernen Sie uns kennen: Wir erklären, wie die INUSpherese® funktioniert, was im Labor gemessen wird und für wen sie in Frage kommen könnte. Etwa 45 Minuten Vortrag, danach 30 Minuten für Ihre Fragen.</p>
+<p><b>Teilnahme nur mit vorheriger Anmeldung.</b></p>
 {ia_knoepfe}</div>
 <div class="box"><h3>Programm</h3>{liste(['Vorstellung Praxis und Team', 'Was ist Umweltmedizin?', 'Was sich im Blut ansammeln kann', 'So funktioniert die INUSpherese®', 'Was ergänzend möglich ist'])}</div>
 </div>{ia_formular}</div></section>

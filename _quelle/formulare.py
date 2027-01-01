@@ -42,7 +42,7 @@ def infoabend_formular():
     anz = "".join(f'<option value="{i}">{i} {"Person" if i == 1 else "Personen"}</option>' for i in range(1, ia.get("max_personen", 6) + 1))
     nl = newsletter_einwilligung() if newsletter_aktiv() else ""
     return f"""<div class="uf-karte" id="anmeldung"><h3>Zum Info-Abend anmelden</h3>
-<p class="small muted">Alle Felder sind Pflichtfelder. Die Teilnahme ist kostenlos, die Plätze sind begrenzt.</p>
+<p class="small muted">Alle Felder sind Pflichtfelder. Die Teilnahme ist kostenlos und nur mit Anmeldung möglich, die Plätze sind begrenzt.</p>
 <form {_form_attr(ia["endpoint"])} data-ziel="ia" data-bis="{ia["schluss"]}">
 <div class="uf-grid">
 <div><label for="ia-vorname">Vorname</label><input id="ia-vorname" name="vorname" required autocomplete="given-name" maxlength="80"></div>

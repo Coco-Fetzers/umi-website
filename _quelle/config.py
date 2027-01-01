@@ -329,7 +329,7 @@ INFOABEND.update({
         "live": True,  # CoCo Live-Freigabe 27.12.2026 (zeigt sich erst ab "ab")
         "ab": "2027-01-05",
         "titel": "Kostenloser Info-Abend",
-        "text": "INUSpherese® verstehen: Dienstag, 26. Januar, 17 Uhr in unserer Praxis. Vortrag und Zeit für Ihre Fragen.",
+        "text": "INUSpherese® verstehen: Dienstag, 26. Januar, 17 Uhr in unserer Praxis. Vortrag und Zeit für Ihre Fragen. Nur mit Anmeldung.",
         "knopf": "Jetzt anmelden",
     },
 })

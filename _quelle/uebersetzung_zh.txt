@@ -6151,3 +6151,6 @@ ZH: 温和且循序渐进，如您希望，附费用估算。
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 ZH: 医疗服务按照 GOÄ（德国官方医疗服务收费标准）计费。应您的要求，我们会事先透明地告知费用，如您希望，也可提供书面费用估算。您的私人医疗保险或 Beihilfe 是否报销以及报销多少，取决于您的保险条款。我们乐意协助您办理申请。
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+ZH: 仅限提前报名者参加。

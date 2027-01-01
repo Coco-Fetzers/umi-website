@@ -6181,3 +6181,6 @@ EN: Gentle and step by step, with a cost estimate on request.
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 EN: We charge for medical services according to the GOÄ (official German fee schedule for medical services). On request we will tell you the costs transparently in advance, also as a written cost estimate if you wish. Whether and how much your private health insurance or Beihilfe reimburses depends on your plan. We are happy to help you with your application.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+EN: Participation only with prior registration.

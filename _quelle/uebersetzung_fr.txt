@@ -6151,3 +6151,6 @@ FR: En douceur et par étapes, sur demande avec devis.
 
 DE: Ärztliche Leistungen berechnen wir nach der Gebührenordnung für Ärzte (GOÄ). Auf Nachfrage geben wir Ihnen vorab transparent Auskunft zu den Kosten, auf Wunsch auch als schriftlichen Kostenvoranschlag. Ob und in welcher Höhe Ihre private Krankenversicherung oder Beihilfe erstattet, hängt von Ihrem Tarif ab. Wir helfen Ihnen beim Antrag.
 FR: Les prestations médicales sont facturées selon la nomenclature allemande des honoraires médicaux (GOÄ). Sur demande, nous vous informons à l’avance en toute transparence sur les coûts, également sous forme de devis écrit si vous le souhaitez. Le remboursement par votre assurance maladie privée ou votre mutuelle dépend de votre contrat. Nous vous aidons volontiers dans vos démarches.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+FR: Participation uniquement sur inscription préalable.

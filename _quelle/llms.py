@@ -75,7 +75,7 @@ Die Praxis hat zwei Bereiche:
 - Telefon: {C.TEL}, {C.OEFFNUNGSZEITEN}
 - E-Mail: {C.MAIL}
 - Alle Wege auf einer Seite: {d}/terminvereinbarung/
-- Kostenloser Info-Abend INUSpherese am {datum} in der Praxis (etwa 45 Minuten Vortrag, danach 30 Minuten Fragen), Anmeldung per E-Mail oder Telefon: {d}/inuspherese-zentrum-stuttgart/#info-abend
+- Kostenloser Info-Abend INUSpherese am {datum} in der Praxis (etwa 45 Minuten Vortrag, danach 30 Minuten Fragen), Teilnahme nur mit vorheriger Anmeldung (Formular auf der Seite oder Telefon): {d}/inuspherese-zentrum-stuttgart/#info-abend
 
 ## Preise
 
