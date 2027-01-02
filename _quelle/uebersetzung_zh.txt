@@ -6180,3 +6180,6 @@ ZH: 从机场出发
 
 DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
 ZH: 斯图加特机场距离我们约 8 公里。乘出租车或自驾约 15 至 20 分钟即可到达。也可乘 S-Bahn S2 或 S3 约 15 分钟到 Stuttgart-Vaihingen，再换乘 80 路公交车。
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+ZH: 仅限提前报名者参加。

@@ -6180,3 +6180,6 @@ IT: Dall’aeroporto
 
 DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
 IT: L’aeroporto di Stoccarda dista circa 8 km. In taxi o in auto arriva da noi in circa 15–20 minuti. Con la S-Bahn S2 o S3 raggiunge Stuttgart-Vaihingen in circa 15 minuti e da lì prosegue con l’autobus 80.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+IT: Partecipazione solo previa iscrizione.

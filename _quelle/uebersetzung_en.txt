@@ -6330,3 +6330,6 @@ EN: That is for your insurer to decide. Please ask them before you travel. Withi
 
 DE: Wir beginnen mit einer Behandlung. Ob weitere sinnvoll sind, besprechen wir danach mit Ihnen.
 EN: We start with one treatment. Afterwards we discuss with you whether further treatments make sense.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+EN: Participation only with prior registration.

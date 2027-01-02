@@ -6180,3 +6180,6 @@ TR: Havalimanından
 
 DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
 TR: Stuttgart Havalimanı yaklaşık 8 km uzaklıktadır. Taksi veya araçla yaklaşık 15–20 dakikada bize ulaşırsınız. S-Bahn S2 veya S3 ile yaklaşık 15 dakikada Stuttgart-Vaihingen’e gidip oradan 80 numaralı otobüsle devam edebilirsiniz.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+TR: Katılım yalnızca önceden kayıt ile mümkündür.

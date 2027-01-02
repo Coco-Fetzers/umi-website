@@ -6180,3 +6180,6 @@ AR: من المطار
 
 DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
 AR: يبعد مطار شتوتغارت نحو 8 كم. بسيارة الأجرة أو بالسيارة تصلون إلينا في نحو 15 إلى 20 دقيقة. وبقطار S-Bahn S2 أو S3 تصلون إلى Stuttgart-Vaihingen في نحو 15 دقيقة، ومن هناك تتابعون بالحافلة رقم 80.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+AR: المشاركة فقط بتسجيل مسبق.

@@ -6180,3 +6180,6 @@ RU: Из аэропорта
 
 DE: Der Flughafen Stuttgart liegt etwa 8 km entfernt. Mit Taxi oder Auto sind Sie in etwa 15 bis 20 Minuten bei uns. Mit der S-Bahn S2 oder S3 fahren Sie in etwa 15 Minuten bis Stuttgart-Vaihingen und von dort mit dem Bus 80 weiter.
 RU: Аэропорт Штутгарта находится примерно в 8 км. На такси или автомобиле Вы доберётесь до нас примерно за 15–20 минут. На S-Bahn S2 или S3 около 15 минут до станции Stuttgart-Vaihingen, а оттуда на автобусе 80.
+
+DE: Teilnahme nur mit vorheriger Anmeldung.
+RU: Участие только по предварительной записи.
