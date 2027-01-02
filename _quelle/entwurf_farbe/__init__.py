@@ -14,6 +14,7 @@ ZIEL = "entwurf-farbe"
 VARIANTEN = [
     ("entwurf-farbe", ["farbe.css"], "Tangerine Dream"),
     ("entwurf-farbe-2", ["farbe.css", "farbe-2.css"], "Tangerine reduziert"),
+    ("entwurf-farbe-3", ["farbe.css", "farbe-3.css"], "Tangerine ohne Stone"),
 ]
 _HIER = os.path.dirname(os.path.abspath(__file__))
 _HOCH = re.compile(r'(["\'(,\s=])((?:\.\./)*)(assets/|(?:en|fr|it|tr|ru|ar|zh)/)')
