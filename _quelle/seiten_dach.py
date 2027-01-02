@@ -632,6 +632,10 @@ def _start_einfach():
 <div class="hint" style="margin-top:20px"><p><b>Unsicher, was zu Ihnen passt?</b> Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.</p>{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn ghost small')}</div>
 </div></section>
 """
+    # CoCo 02.01.2027: Gutschein-Block nicht entfernen, sondern weiter unten (vor „Ihr Besuch bei uns“)
+    banner = alt[i_banner:alt.index('</section>', i_banner) + len('</section>')]
+    k = rest.rindex('<section><div class="wrap"><div class="split">')
+    rest = rest[:k] + banner + "\n\n" + rest[k:]
     return kopf + tueren + rest
 
 

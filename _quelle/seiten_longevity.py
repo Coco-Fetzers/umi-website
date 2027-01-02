@@ -104,11 +104,10 @@ def infusionen():
 
     import rahmen as _r
     if _r.einfach():
-        # Website-Check 02.01.2027: zwei Spalten (Inhalt klein unter dem Namen), Buchungsknopf auch in der Mitte der Liste
+        # Website-Check 02.01.2027: zwei Spalten (Inhalt klein unter dem Namen)
         zeilen = [f'<tr><td>{name(n, k)}<br><span class="small muted" style="font-weight:400">{i}</span></td>'
                   f'<td style="white-space:nowrap">{one(C.INFUSIONSPREISE[k])}</td></tr>' for n, i, k in INFUSIONEN]
-        mitte = len(zeilen) // 2
-        zeilen.insert(mitte, f'<tr class="tab-buchen"><td colspan="2">{book("Infusion buchen", url=url, cls="btn small")}</td></tr>')
+        # CoCo 02.01.2027: kein zusätzlicher Knopf in der Mitte der Liste
         table = (f'<div class="table-wrap"><table class="price-table infusions-kompakt"><tr><th>Infusion und Inhalt</th>'
                  f'<th>Preis<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr>{"".join(zeilen)}</table></div>')
     else:
@@ -389,7 +388,8 @@ def _longevity_einfach(body):
     messen = messen.replace(' der bessere Start.</p></div>',
                             ' der bessere Start.</p><p class="small muted" style="margin:10px 0 0">Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.</p></div>', 1)
     messen = messen.replace('<span class="eyebrow">Messen</span><h2>Messen. Verstehen.</h2>', '<span class="eyebrow">Dein Einstieg</span><h2>Messen. Verstehen.</h2>', 1)
-    return "\n".join([kopf, messen, auftanken, "<!--PAKETE-->", "<!--BILDBAND-->", erwartet, bio, warum, rest])
+    # CoCo 02.01.2027: Paketblock (Kompass-Vergleich und Behandlungspakete) nicht so weit oben
+    return "\n".join([kopf, messen, auftanken, "<!--BILDBAND-->", erwartet, bio, warum, "<!--PAKETE-->", rest])
 
 
 def _check_entwurf():
