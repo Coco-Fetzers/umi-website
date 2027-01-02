@@ -76,7 +76,7 @@ def gutschein_danke():
 .gkv .hint{display:block;background:none;border:0;border-radius:0;padding:0}
 .gkv .front .claim{font-family:'Hanken Grotesk',sans-serif;line-height:normal;max-width:none;margin-bottom:0}
 .gkv .greet,.gkv .name{font-family:'Cormorant Garamond',serif}
-.gkv #o-nr:empty::before{content:"folgt per E-Mail";color:#9B8C82;font-weight:400;font-style:italic}
+.gkv #o-nr:empty::before{content:"folgt per E-Mail";color:#5F6770;font-weight:400;font-style:italic}
 /* Popup mit Eingabe links und Gutschein (A4-Blatt, verkleinert) rechts */
 .gk-dialog{border:0;border-radius:20px;padding:22px 24px;max-width:1180px;width:calc(100% - 24px);max-height:calc(100% - 24px);background:var(--shell);box-shadow:0 20px 60px rgba(0,0,0,.25)}
 .gk-dialog::backdrop{background:rgba(62,69,77,.55)}

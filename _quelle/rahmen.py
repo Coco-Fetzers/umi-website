@@ -211,7 +211,7 @@ def faq(items, heading="Fragen und Antworten"):
 def mark(variant="dach", size=None):
     """UMI-Bildmarke (nachgezeichnet aus dem Linien-Design)."""
     cols = {
-        "dach": ("#A8B5A5", "#9B8C82", "#5F6770"),
+        "dach": ("#A8B5A5", "#F6A15A", "#5F6770"),
         "med": ("#BCC8CF", "#5F6770", "#6F8796"),
         "lon": ("#6F806E", "#F7F3ED", "#3E454D"),
         "light": ("#F7F3ED", "#F7F3ED", "#F7F3ED"),
