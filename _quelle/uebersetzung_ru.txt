@@ -6183,3 +6183,92 @@ RU: Аэропорт Штутгарта находится примерно в 8
 
 DE: Teilnahme nur mit vorheriger Anmeldung.
 RU: Участие только по предварительной записи.
+
+# Vereinfachung für die Personas (Entwurf 02.01.2027, nur Vorschau bis zur Freigabe)
+
+DE: Alle Schwerpunkte in UMI Medizin →
+RU: Все направления UMI Medicine →
+
+DE: Alles zu UMI Longevity →
+RU: Всё о UMI Longevity →
+
+DE: Analyse bei Stress und Erschöpfung
+RU: Анализ при стрессе и истощении
+
+DE: Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.
+RU: И в период менопаузы Longevity Compass — хорошая отправная точка.
+
+DE: Check-up bei anhaltender Müdigkeit
+RU: Чек-ап при постоянной усталости
+
+DE: Check-up mit Basislabor
+RU: Чек-ап с базовыми анализами
+
+DE: Check-up mit großem Labor
+RU: Чек-ап с расширенными анализами
+
+DE: Check-up ohne Labor
+RU: Чек-ап без лабораторных анализов
+
+DE: Check-up plus Regenerationskur
+RU: Чек-ап плюс курс восстановления
+
+DE: Darm-Analyse mit Behandlung
+RU: Анализ кишечника с лечением
+
+DE: Dein Einstieg
+RU: Ваш первый шаг
+
+DE: Drei Behandlungen in zwei Runden
+RU: Три процедуры в два этапа
+
+DE: Ein Jahr ärztliche Begleitung
+RU: Год врачебного сопровождения
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht.
+RU: Тщательное обследование, когда показатели в норме, а Вы всё равно чувствуете себя плохо.
+
+DE: Gründliche Diagnostik und Verfahren, die es in der Region sonst kaum gibt: für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen.
+RU: Тщательная диагностика и методы, которые в регионе почти нигде больше не предлагаются: для людей с длительными жалобами и для всех, кто хочет оставаться здоровым.
+
+DE: INUSpherese (Blutwäsche)
+RU: INUSpheresis («промывание крови»)
+
+DE: Im Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon führen.
+RU: На предварительной консультации мы выясним, можем ли и как мы можем Вам помочь. Те, кто живёт за пределами Баден-Вюртемберга, могут провести её также по телефону.
+
+DE: Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.
+RU: На короткой предварительной консультации мы выясним, можем ли и как мы можем Вам помочь.
+
+DE: Immer müde: Energie-Kompass
+RU: Постоянная усталость: Energy Compass
+
+DE: Infusion und Inhalt
+RU: Инфузия и состав
+
+DE: Long COVID und Beschwerden nach Infektionen
+RU: Жалобы после инфекций
+
+DE: Longevity-Check-up
+RU: Longevity чек-ап
+
+DE: Longevity-Check-up mit Schwermetallen
+RU: Longevity чек-ап с тяжёлыми металлами
+
+DE: Longevity-Check-up plus erste Behandlungen
+RU: Longevity чек-ап плюс первые процедуры
+
+DE: Longevity-Check-up: Longevity Kompass
+RU: Longevity чек-ап: Longevity Compass
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen.
+RU: Измерить, понять, действовать целенаправленно. Под врачебным контролем, без обещаний.
+
+DE: Mikronährstoff-Analyse
+RU: Анализ микронутриентов
+
+DE: Umweltbelastung prüfen
+RU: Проверить экологическую нагрузку
+
+DE: Unsicher, was zu Ihnen passt?
+RU: Не уверены, что Вам подходит?

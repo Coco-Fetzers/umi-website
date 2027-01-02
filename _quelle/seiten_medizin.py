@@ -25,7 +25,7 @@ HP_SCHMERZ = '<p style="margin:8px 0 0">Wer lange mit Schmerzen lebt, nimmt oft 
 HP_NEURAL = '<p style="margin:8px 0 0">Bei der Neuraltherapie nach Huneke wird ein örtliches Betäubungsmittel gezielt in den betroffenen Bereich gespritzt. Ziel ist, über das vegetative Nervensystem gereizte Strukturen zu beruhigen. Das Verfahren verbindet naturheilkundliches Denken mit einer schulmedizinischen Technik und ist meist wenig schmerzhaft.</p><p style="margin:8px 0 0"><b>Segmenttherapie:</b> kleine Injektionen oder Infiltrationen in dem Körperabschnitt, in dem die Beschwerden liegen.<br><b>Störfeldtherapie:</b> kommt infrage, wenn die Segmenttherapie nicht anspricht, zum Beispiel an Narben.</p><p style="margin:8px 0 0">Häufige Einsatzbereiche sind schmerzhafte Muskelverhärtungen, gereizte Bänder, Sehnen und Muskelansätze, Rücken- und Gelenkschmerzen sowie Narben. Ob die Neuraltherapie für Sie infrage kommt, klären wir im Gespräch.</p>'
 
 
-def medizin():
+def _medizin_alt():
     import rahmen as _r
     # ME/CFS-Sprechstunde live (CoCo 29.12.2026), nur Deutsch
     sp_entwurf = _r.nur_de(a("me-cfs-sprechstunde/", '<span class="tag">Schwerpunkt</span><h3>ME/CFS-Sprechstunde</h3><p>Anlaufstelle für Menschen mit ME/CFS und anhaltender Erschöpfung: Begleitung und Behandlung einzelner Beschwerden, auch per Video.</p><span class="more">Mehr erfahren →</span>', "card"))
@@ -75,6 +75,30 @@ def medizin():
 </div>
 </div></div></section>
 <section><div class="wrap"><div class="hint"><p><b>Noch unsicher?</b> Im Vorgespräch klären wir, ob wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon oder per Video führen.</p>{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn small')}</div></div></section>"""
+
+
+def medizin():
+    import rahmen as _r
+    body = _medizin_alt()
+    if not _r.einfach():
+        return body
+    # Website-Check 02.01.2027: Schwerpunkte kompakter, Angehörige und Vorgespräch direkt danach, Pakete mit Klartext
+    angeh_alt = body[body.index('<div class="box"><h3>Für Angehörige</h3>'):]
+    angeh_alt = angeh_alt[:angeh_alt.index('</div></div>') + len('</div></div>')]
+    body = body.replace(angeh_alt, "", 1)
+    hint_alt = body[body.rindex('<section><div class="wrap"><div class="hint">'):]
+    body = body.replace(hint_alt, "", 1)
+    neu = f"""<section class="tight"><div class="wrap"><div class="grid g2">
+<div class="box"><h3>Noch unsicher?</h3><p>Im Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon führen.</p><div class="box-cta">{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn small')}</div></div>
+<div class="box"><h3>Für Angehörige</h3><p>Sie suchen Hilfe für Ihre Mutter, Ihren Vater oder Ihren Partner? Im <b>Angehörigengespräch</b> klären wir Ihre Fragen, auch zu Belastung, Ablauf und Anreise. Termine können Sie auch für eine andere Person buchen.</p><div class="box-cta">{tel('btn small ghost', 'Anrufen')}</div></div>
+</div></div></section>
+"""
+    k = body.index('</section>', body.index('id="schwerpunkte"')) + len('</section>')
+    body = body[:k] + "\n" + neu + body[k:]
+    body = body.replace('<div class="grid g3" style="margin-top:28px">', '<div class="grid g3 kompakt" style="margin-top:28px">', 1)
+    from seiten_pakete import klar
+    body = body.replace('<h3>Energie-Kompass</h3>', '<h3>Energie-Kompass</h3>' + klar('Energie-Kompass'), 1)
+    return body
 
 
 def kinder():

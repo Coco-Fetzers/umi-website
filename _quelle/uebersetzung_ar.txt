@@ -6183,3 +6183,92 @@ AR: يبعد مطار شتوتغارت نحو 8 كم. بسيارة الأجرة 
 
 DE: Teilnahme nur mit vorheriger Anmeldung.
 AR: المشاركة فقط بتسجيل مسبق.
+
+# Vereinfachung für die Personas (Entwurf 02.01.2027, nur Vorschau bis zur Freigabe)
+
+DE: Alle Schwerpunkte in UMI Medizin →
+AR: كل مجالات التركيز في UMI Medicine →
+
+DE: Alles zu UMI Longevity →
+AR: كل شيء عن UMI Longevity →
+
+DE: Analyse bei Stress und Erschöpfung
+AR: تحليل في حالات التوتر والإرهاق
+
+DE: Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.
+AR: Longevity Compass نقطة انطلاق جيدة أيضًا في سن انقطاع الطمث.
+
+DE: Check-up bei anhaltender Müdigkeit
+AR: فحص شامل عند التعب المستمر
+
+DE: Check-up mit Basislabor
+AR: فحص شامل مع تحاليل أساسية
+
+DE: Check-up mit großem Labor
+AR: فحص شامل مع تحاليل موسّعة
+
+DE: Check-up ohne Labor
+AR: فحص شامل دون تحاليل مخبرية
+
+DE: Check-up plus Regenerationskur
+AR: فحص شامل مع دورة علاجية للتجدّد
+
+DE: Darm-Analyse mit Behandlung
+AR: تحليل الأمعاء مع علاج
+
+DE: Dein Einstieg
+AR: نقطة البداية
+
+DE: Drei Behandlungen in zwei Runden
+AR: ثلاث جلسات علاجية على دفعتين
+
+DE: Ein Jahr ärztliche Begleitung
+AR: عام من المتابعة الطبية
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht.
+AR: فحص شامل عندما تكون نتائجكم طبيعية ومع ذلك لا تشعرون بأنكم بخير.
+
+DE: Gründliche Diagnostik und Verfahren, die es in der Region sonst kaum gibt: für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen.
+AR: تشخيص شامل وإجراءات نادرًا ما تتوفر في مكان آخر في المنطقة: للأشخاص الذين يعانون من شكاوى مستمرة، ولكل من يريد أن يبقى بصحة جيدة.
+
+DE: INUSpherese (Blutwäsche)
+AR: INUSpheresis («غسيل الدم»)
+
+DE: Im Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon führen.
+AR: في الاستشارة التمهيدية نوضّح ما إذا كنا نستطيع مساعدتكم وكيف. من يقيم خارج بادن-فورتمبيرغ يمكنه إجراؤها هاتفيًا أيضًا.
+
+DE: Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.
+AR: في استشارة تمهيدية قصيرة نوضّح ما إذا كنا نستطيع مساعدتكم وكيف.
+
+DE: Immer müde: Energie-Kompass
+AR: متعبون دائمًا: Energy Compass
+
+DE: Infusion und Inhalt
+AR: التسريب الوريدي والمكوّنات
+
+DE: Long COVID und Beschwerden nach Infektionen
+AR: شكاوى بعد العدوى
+
+DE: Longevity-Check-up
+AR: فحص Longevity الشامل
+
+DE: Longevity-Check-up mit Schwermetallen
+AR: فحص Longevity الشامل مع المعادن الثقيلة
+
+DE: Longevity-Check-up plus erste Behandlungen
+AR: فحص Longevity الشامل مع أولى الجلسات العلاجية
+
+DE: Longevity-Check-up: Longevity Kompass
+AR: فحص Longevity الشامل: Longevity Compass
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen.
+AR: القياس والفهم ثم التصرف بشكل هادف. بإشراف طبي، ودون وعود.
+
+DE: Mikronährstoff-Analyse
+AR: تحليل المغذيات الدقيقة
+
+DE: Umweltbelastung prüfen
+AR: فحص التعرّض البيئي
+
+DE: Unsicher, was zu Ihnen passt?
+AR: لستم متأكدين مما يناسبكم؟

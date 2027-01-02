@@ -6333,3 +6333,92 @@ EN: We start with one treatment. Afterwards we discuss with you whether further 
 
 DE: Teilnahme nur mit vorheriger Anmeldung.
 EN: Participation only with prior registration.
+
+# Vereinfachung für die Personas (Entwurf 02.01.2027, nur Vorschau bis zur Freigabe)
+
+DE: Alle Schwerpunkte in UMI Medizin →
+EN: All focus areas in UMI Medicine →
+
+DE: Alles zu UMI Longevity →
+EN: All about UMI Longevity →
+
+DE: Analyse bei Stress und Erschöpfung
+EN: Assessment for stress and exhaustion
+
+DE: Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.
+EN: The Longevity Compass is also a good starting point during menopause.
+
+DE: Check-up bei anhaltender Müdigkeit
+EN: Check-up for persistent tiredness
+
+DE: Check-up mit Basislabor
+EN: Check-up with basic lab tests
+
+DE: Check-up mit großem Labor
+EN: Check-up with extended lab tests
+
+DE: Check-up ohne Labor
+EN: Check-up without lab tests
+
+DE: Check-up plus Regenerationskur
+EN: Check-up plus regeneration programme
+
+DE: Darm-Analyse mit Behandlung
+EN: Gut analysis with treatment
+
+DE: Dein Einstieg
+EN: Your starting point
+
+DE: Drei Behandlungen in zwei Runden
+EN: Three treatments in two rounds
+
+DE: Ein Jahr ärztliche Begleitung
+EN: One year of medical support
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht.
+EN: A thorough assessment when your test results are normal but you still don’t feel well.
+
+DE: Gründliche Diagnostik und Verfahren, die es in der Region sonst kaum gibt: für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen.
+EN: Thorough diagnostics and procedures that are rarely available elsewhere in the region: for people with persistent complaints and for everyone who wants to stay healthy.
+
+DE: INUSpherese (Blutwäsche)
+EN: INUSpheresis (blood washing)
+
+DE: Im Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon führen.
+EN: In the preliminary consultation we clarify whether and how we can help you. If you live outside Baden-Württemberg, you can also have it by phone.
+
+DE: Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.
+EN: In a short preliminary consultation we clarify whether and how we can help you.
+
+DE: Immer müde: Energie-Kompass
+EN: Always tired: Energy Compass
+
+DE: Infusion und Inhalt
+EN: Infusion and contents
+
+DE: Long COVID und Beschwerden nach Infektionen
+EN: Complaints after infections
+
+DE: Longevity-Check-up
+EN: Longevity check-up
+
+DE: Longevity-Check-up mit Schwermetallen
+EN: Longevity check-up with heavy metals
+
+DE: Longevity-Check-up plus erste Behandlungen
+EN: Longevity check-up plus first treatments
+
+DE: Longevity-Check-up: Longevity Kompass
+EN: Longevity check-up: Longevity Compass
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen.
+EN: Measure, understand, take targeted action. With medical supervision, without promises.
+
+DE: Mikronährstoff-Analyse
+EN: Micronutrient analysis
+
+DE: Umweltbelastung prüfen
+EN: Check for environmental exposure
+
+DE: Unsicher, was zu Ihnen passt?
+EN: Not sure what suits you?

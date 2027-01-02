@@ -1,5 +1,5 @@
 """Seiten unter dem Dach UMI Stuttgart (Ansprache: Sie)."""
-from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel, nur_de, nur_fremd, ausland_neu, mit_seite
+from rahmen import Page, a, book, shop, shop_aktiv, tel, faq, mark, price, price_labor, LIVE, doctolib_termin as dtermin, rel, nur_de, nur_fremd, ausland_neu, mit_seite, einfach
 from grafiken import icon, bild, foto, kreislauf
 from bausteine import hero, liste, schritte, a_img
 import config as C
@@ -534,7 +534,7 @@ Bestellt am (*):<br>Name des/der Verbraucher(s):<br>Anschrift des/der Verbrauche
 
 # ------------------------------------------------------------ Startseite
 
-def start():
+def _start_alt():
     return f"""
 <section class="hero hero-start">{bild('praxis-empfang-schild-gross.jpg', 'Schild Umweltmedizinisches Institut Stuttgart am Empfang', lazy=False)}<div class="wrap">
 <span class="eyebrow nur-desktop">Umweltmedizinisches Institut Stuttgart · Privatpraxis und INUSpherese-Zentrum in Vaihingen</span>
@@ -597,6 +597,44 @@ def start():
 </div></div></section>"""
 
 
+def start():
+    return _start_einfach() if einfach() else _start_alt()
+
+
+def _start_einfach():
+    """Vereinfachte Startseite (Website-Check 02.01.2027): Eingänge direkt unter dem Kopf, Gutschein-Block entfällt,
+    Vorgespräch und Info-Abend als kleiner erster Schritt."""
+    alt = _start_alt()
+    i_doors = alt.index('<section><div class="wrap"><div class="doors"')
+    i_banner = alt.index('<section class="tight"><div class="wrap"><div class="banner">')
+    i_hint = alt.index('<section class="tight"><div class="wrap"><div class="hint">')
+    kopf = alt[:i_doors].replace(
+        '<p class="lead">UMI Stuttgart verbindet gründliche Diagnostik mit Verfahren, die es in der Region sonst kaum gibt. Für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen. Wir verbinden schulmedizinische Diagnostik mit Umweltmedizin, Apherese und Naturheilkunde.</p>',
+        '<p class="lead">Gründliche Diagnostik und Verfahren, die es in der Region sonst kaum gibt: für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen.</p>', 1)
+    kopf = kopf.replace('<section class="hero hero-start">', '<section class="hero hero-start einfach">', 1)
+    rest = alt[alt.index('</section>', i_hint) + len('</section>'):]  # Energie-Hinweis steckt jetzt in der Medizin-Tür
+
+    def tuer(cls, ziel, foto_, alt_, linie, h2, text, links, go):
+        li = "".join(f"<li>{a(t, n)}</li>" for t, n in links)
+        return (f'<div class="door {cls}">{foto_ and bild(foto_, alt_)}<span class="line-name">{linie}</span>'
+                f'<h2>{a(ziel, h2)}</h2><p>{text}</p><ul class="door-links">{li}</ul>'
+                f'<span class="go">{a(ziel, go)}</span></div>')
+    tueren = f"""<section class="tight einfach-tueren"><div class="wrap"><div class="doors einfach" style="margin-top:0">
+{tuer('med', 'medizin/', 'arztgespraech.jpg', 'Ärztliches Gespräch am Schreibtisch', 'UMI Medizin', 'Ich habe Beschwerden',
+      'Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht.',
+      [('long-covid-sprechstunde/', 'Long COVID und Beschwerden nach Infektionen'), ('energie-check/', 'Immer müde: Energie-Kompass'),
+       ('inuspherese-zentrum-stuttgart/', 'INUSpherese (Blutwäsche)')], 'Alle Schwerpunkte in UMI Medizin →')}
+{tuer('lon', 'longevity/', 'longevity-weite.jpg', 'Frau steht mit ausgebreiteten Armen in der Natur', 'UMI Longevity', 'Ich will gesund bleiben',
+      'Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen.',
+      [('longevity/check/', 'Longevity-Check-up: Longevity Kompass'), ('longevity/infusionen/', 'Infusionsmenü'),
+       ('longevity/nad-infusion/', 'NAD+-Infusion')], 'Alles zu UMI Longevity →')}
+</div>
+<div class="hint" style="margin-top:20px"><p><b>Unsicher, was zu Ihnen passt?</b> Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.</p>{book('Vorgespräch buchen', url=dtermin('integrativ'), cls='btn ghost small')}</div>
+</div></section>
+"""
+    return kopf + tueren + rest
+
+
 def _start_aktuelles():
     # ENTWURF 20.12.2026, NUR VORSCHAU: neueste Meldungen aus „Aktuelles“
     import rahmen as _r
@@ -642,10 +680,12 @@ def kosten():
         ("Gibt es Rabatte?",
          "Nein. Ärztinnen und Ärzte dürfen keine Rabatte auf Behandlungen geben. Erhalten Sie dieselbe Infusion innerhalb von 4 Wochen erneut, kostet sie etwas weniger, weil das ärztliche Gespräch nach der GOÄ dann nicht noch einmal berechnet wird."),
     ])
+    if einfach():
+        fh = fh.replace('<section class="faq bg-paper">', '<section class="faq bg-paper" id="fragen">', 1)
     body = f"""{hero('Kosten und Erstattung', 'Was kostet eine Behandlung bei UMI Stuttgart?',
     'Wir sind eine Privatpraxis und rechnen nach der Gebührenordnung für Ärzte (GOÄ) ab. Fragen Sie uns gern vorab nach den Kosten, wir geben Ihnen transparent Auskunft. Auf Wunsch erhalten Sie einen schriftlichen Kostenvoranschlag. Haben Sie Beschwerden oder gibt es einen medizinischen Anlass, erstatten private Krankenversicherungen viele unserer Diagnostik- und Check-up-Leistungen ganz oder teilweise, je nach Tarif.',
     book('Vorgespräch buchen', url=dtermin('inus_beratung')) + tel('btn ghost', 'Anrufen'))}
-{__import__("seiten_pakete").preisuebersicht()}
+{_kosten_sprung()}{__import__("seiten_pakete").preisuebersicht()}
 <section><div class="wrap"><div class="grid g3">
 <div class="box"><h3>Kostenvoranschlag auf Wunsch</h3><p>Fragen Sie uns vor der Behandlung, was sie voraussichtlich kostet. Wir geben Ihnen transparent Auskunft. Wenn Sie es schriftlich möchten, zum Beispiel für Ihre Versicherung, erstellen wir Ihnen einen Kostenvoranschlag.</p></div>
 <div class="box"><h3>Hilfe beim Erstattungsantrag</h3><p>Für Ihre private Krankenversicherung oder Beihilfe stellen wir die nötigen Unterlagen zusammen und erklären, was Sie einreichen.</p></div>
@@ -653,6 +693,16 @@ def kosten():
 </div></div></section>{besuch_ausland()}
 {fh}"""
     return body, [fld]
+
+
+def _kosten_sprung():
+    """Sprungleiste oben auf der Kosten-Seite (Website-Check 02.01.2027). Reihenfolge der Preise bleibt (CoCo: INUS-Preis bleibt unten)."""
+    if not einfach():
+        return ""
+    ziele = [("#laborprofile", "UMI Laborprofile"), ("#checkups", "UMI Check-ups"), ("#infusionen", "Infusionen"),
+             ("#therapien", "Therapien"), ("#behandlungspakete", "Behandlungspakete"), ("#fragen", "Fragen und Antworten")]
+    li = "".join(f'<a class="sprung-link" href="{z}">{t}</a>' for z, t in ziele)
+    return f'<section class="tight sprung"><div class="wrap narrow"><nav class="sprungleiste" aria-label="Inhalt">{li}</nav></div></section>\n'
 
 
 # ------------------------------------------------------------ Termin und Kontakt

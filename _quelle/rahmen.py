@@ -379,6 +379,11 @@ def ausland_neu():
     return not LIVE or C.AUSLAND.get("live", False)
 
 
+def einfach():
+    """Vereinfachte Seiten für die Personas (config.VEREINFACHUNG, Entwurf 02.01.2027): Vorschau immer, live erst nach Freigabe."""
+    return not LIVE or C.VEREINFACHUNG.get("live", False)
+
+
 # Teil, der nur in Sprachen erscheint, die die genannte Seite haben (z. B. Link auf die nur englische Auslandsseite).
 # sprachen.uebersetze schneidet ihn in allen anderen Sprachen heraus; deutsch bleibt er stehen.
 def mit_seite(pfad, html):

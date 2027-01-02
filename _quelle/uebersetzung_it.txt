@@ -6183,3 +6183,92 @@ IT: L’aeroporto di Stoccarda dista circa 8 km. In taxi o in auto arriva da noi
 
 DE: Teilnahme nur mit vorheriger Anmeldung.
 IT: Partecipazione solo previa iscrizione.
+
+# Vereinfachung für die Personas (Entwurf 02.01.2027, nur Vorschau bis zur Freigabe)
+
+DE: Alle Schwerpunkte in UMI Medizin →
+IT: Tutte le aree di UMI Medicina →
+
+DE: Alles zu UMI Longevity →
+IT: Tutto su UMI Longevity →
+
+DE: Analyse bei Stress und Erschöpfung
+IT: Analisi in caso di stress ed esaurimento
+
+DE: Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.
+IT: Anche in menopausa il Longevity Compass è un buon punto di partenza.
+
+DE: Check-up bei anhaltender Müdigkeit
+IT: Check-up in caso di stanchezza persistente
+
+DE: Check-up mit Basislabor
+IT: Check-up con esami di base
+
+DE: Check-up mit großem Labor
+IT: Check-up con esami estesi
+
+DE: Check-up ohne Labor
+IT: Check-up senza esami di laboratorio
+
+DE: Check-up plus Regenerationskur
+IT: Check-up più ciclo rigenerante
+
+DE: Darm-Analyse mit Behandlung
+IT: Analisi intestinale con trattamento
+
+DE: Dein Einstieg
+IT: Il tuo punto di partenza
+
+DE: Drei Behandlungen in zwei Runden
+IT: Tre trattamenti in due cicli
+
+DE: Ein Jahr ärztliche Begleitung
+IT: Un anno di accompagnamento medico
+
+DE: Gründliche Abklärung, wenn die Werte normal sind und es Ihnen trotzdem nicht gut geht.
+IT: Un accertamento approfondito quando i valori sono normali ma Lei non si sente bene.
+
+DE: Gründliche Diagnostik und Verfahren, die es in der Region sonst kaum gibt: für Menschen mit anhaltenden Beschwerden und für alle, die gesund bleiben wollen.
+IT: Diagnostica approfondita e procedure altrimenti poco diffuse nella regione: per persone con disturbi persistenti e per tutti coloro che vogliono restare in salute.
+
+DE: INUSpherese (Blutwäsche)
+IT: INUSpheresis (“lavaggio del sangue”)
+
+DE: Im Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können. Wer außerhalb Baden-Württembergs wohnt, kann es auch am Telefon führen.
+IT: Nel colloquio preliminare chiariamo se e come possiamo aiutarLa. Chi vive fuori dal Baden-Württemberg può farlo anche per telefono.
+
+DE: Im kurzen Vorgespräch klären wir, ob und wie wir Ihnen weiterhelfen können.
+IT: In un breve colloquio preliminare chiariamo se e come possiamo aiutarLa.
+
+DE: Immer müde: Energie-Kompass
+IT: Sempre stanchi: Energy Compass
+
+DE: Infusion und Inhalt
+IT: Infusione e contenuto
+
+DE: Long COVID und Beschwerden nach Infektionen
+IT: Disturbi dopo infezioni
+
+DE: Longevity-Check-up
+IT: Check-up Longevity
+
+DE: Longevity-Check-up mit Schwermetallen
+IT: Check-up Longevity con metalli pesanti
+
+DE: Longevity-Check-up plus erste Behandlungen
+IT: Check-up Longevity più primi trattamenti
+
+DE: Longevity-Check-up: Longevity Kompass
+IT: Check-up Longevity: Longevity Compass
+
+DE: Messen, verstehen, gezielt etwas tun. Ärztlich, ohne Versprechen.
+IT: Misurare, capire, agire in modo mirato. Con supervisione medica, senza promesse.
+
+DE: Mikronährstoff-Analyse
+IT: Analisi dei micronutrienti
+
+DE: Umweltbelastung prüfen
+IT: Verificare l’esposizione ambientale
+
+DE: Unsicher, was zu Ihnen passt?
+IT: Non sa cosa fa per Lei?
