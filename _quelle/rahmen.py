@@ -905,9 +905,6 @@ def main():
     with open(os.path.join(ROOT, "assets/img/favicon.svg"), "w") as f:
         f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#F7F3ED"/>'
                 '<circle cx="52" cy="27" r="11" fill="#3E454D"/><path d="M12 33 C30 38 44 44 52 46 C62 42 78 32 94 22 C76 40 60 60 54 97 C46 66 30 46 12 33 Z" fill="#3E454D"/></svg>')
-    if not LIVE:
-        import entwurf_farbe  # Farbentwurf Tangerine Dream, nur Vorschau (CoCo 28.12.2026)
-        entwurf_farbe.erzeuge(ROOT, pages)
     sprachen.bericht()
     print(f"{len(pages)} Seiten erzeugt ({'LIVE' if LIVE else 'Vorschau, noindex'}).")
 

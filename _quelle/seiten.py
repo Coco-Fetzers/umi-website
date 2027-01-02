@@ -58,8 +58,6 @@ if _f.newsletter_aktiv():
 else:
     NUR_VORSCHAU += [p.path for p in _NL]
 
-# Farbentwurf Tangerine Dream (CoCo 28.12.2026): ganze deutsche Seite unter /entwurf-farbe/, nur Vorschau.
-NUR_VORSCHAU += ["entwurf-farbe/", "entwurf-farbe-2/", "entwurf-farbe-3/"]
 
 # Patienten aus dem Ausland (Entwurf 01.01.2027): deutsch und englisch, NUR VORSCHAU bis config.AUSLAND["live"].
 import seiten_ausland

@@ -801,3 +801,57 @@ details.profil-auf ul.punkte li::before{content:none}
 .site-footer .fuss-nl .btn.ghost{color:var(--shell);border-color:rgba(247,243,237,.55);background:transparent}
 .site-footer .fuss-nl .btn.ghost:hover{background:rgba(247,243,237,.1)}
 @media (max-width:600px){.uf-grid{grid-template-columns:1fr}.uf-karte{padding:22px 18px}}
+
+/* ===== Farbschema Coastal Calm + Tangerine Dream, ohne Stone (CoCo freigegeben 02.01.2027, Variante 3) =====
+   Tangerine nur für Handlungsaufrufe, Labels, Nummern und kleine Akzente; Schrift auf Orange immer Slate tief;
+   Orange als Text auf Hell nur im Ton --pop-text; keine Preisflächen in Orange. Stone ist durch Tangerine ersetzt. */
+:root{--pop:#F6A15A;--pop-hover:#F9B57A;--pop-ink:#3E454D;--pop-text:#94500F;--pop-tint:#FCE6D2}
+
+/* Handlungsaufrufe: Termin (Doctolib) und Gutschein */
+a.btn[href*="doctolib"]:not(.ghost):not(.light),a.btn[href$="gutscheine/"]:not(.ghost):not(.light),
+.gutschein-kauf .btn:not(.ghost),button.btn[type=submit]{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+a.btn[href*="doctolib"]:not(.ghost):not(.light):hover,a.btn[href$="gutscheine/"]:not(.ghost):not(.light):hover,
+.gutschein-kauf .btn:not(.ghost):hover,button.btn[type=submit]:hover{background:var(--pop-hover);border-color:var(--pop-hover);color:var(--pop-ink)}
+
+/* Termin-Knopf im Kopf, auch über dem Startbild */
+.site-header .head-actions .btn,.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .head-actions .btn{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.site-header .head-actions .btn:hover{background:var(--pop-hover);border-color:var(--pop-hover);color:var(--pop-ink)}
+
+/* Menüpunkt Gutscheine */
+.nav a.hl{color:var(--pop-text)}
+.home .site-header:not(.scrolled):not(.menu-open):not(:has(.dd:hover,.dd.open)) .nav>a.hl{color:var(--pop)}
+
+/* Rubrik-Labels und Tags */
+main .eyebrow{color:var(--pop-text)}
+.hero .eyebrow{color:#fff}
+.hero:not(.hero-start) .eyebrow{color:var(--pop-text)}
+.bg-dark .eyebrow{color:var(--pop)}
+.tag{color:var(--pop-text)}
+
+/* Hinweisflächen */
+.banner{background:var(--pop-tint)}
+.gs-hinweis{border-left-color:var(--pop)}
+.steps li::before{background:var(--pop-tint);color:var(--pop-text)}
+
+/* Dachlogo: nur der Punkt zwischen MEDIZIN und LONGEVITY */
+.brand-sub i{background:var(--pop)!important;opacity:1!important}
+
+
+:root{--stone:var(--pop)}
+.brand svg path[stroke="#9B8C82"],.site-footer svg path[stroke="#9B8C82"],svg path[stroke="#9B8C82"]{stroke:var(--pop)}
+.menu-toggle{border-color:var(--slate)}
+.person .ph{color:var(--mist-deep)}
+.preis-offen{border-bottom-color:var(--slate)}
+
+/* Alle Hauptknöpfe in Tangerine (Kontur-Knöpfe bleiben) */
+.btn:not(.ghost),.btn.light:not(.ghost){background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.btn:not(.ghost):hover{background:var(--pop-hover);border-color:var(--pop-hover);color:var(--pop-ink)}
+.btn.ghost:hover{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+
+/* Kleine Pops */
+.steps li::before,.stoff .nr{background:var(--pop);color:var(--pop-ink)}
+a.card:hover{border-color:var(--pop)}
+.card .more,.card .go,a.more{color:var(--pop-text)}
+main p a:not(.btn),main li a:not(.btn){text-decoration-color:var(--pop);text-decoration-thickness:2px;text-underline-offset:3px}
+.faq summary::after{color:var(--pop-text)}
+.site-footer h4{color:var(--pop)}
