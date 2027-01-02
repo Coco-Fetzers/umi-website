@@ -1,0 +1,38 @@
+/* Farbentwurf 2 „Tangerine reduziert“ (CoCo 02.01.2027, NUR VORSCHAU): baut auf farbe.css auf.
+   Weniger Farben: Flax und Pfirsich hell fallen weg (Flächen weiß oder Shell, Linien in neutralem Shell tief),
+   Stone nur noch im Logo-Bogen. Mehr Tangerine: alle Hauptknöpfe, Überschriften-Akzente, Nummern, Pfeile,
+   Linkunterstreichung, Fußzeilen-Überschriften, dunkler Gutschein-Kasten mit orangem Knopf.
+   Schrift auf Orange bleibt Slate tief; keine Preisflächen in Orange. */
+:root{--flax:#E8E4DE;--shell-tief:#E8E4DE;--pop-hell:#B8620F}
+
+/* Flächen ohne Flax */
+.bg-flax,.door.lon,.gs-erwartet,.sprachleiste,.sprach-hinweis,.person .ph,.foto{background:var(--white)}
+.sprachleiste{border-bottom:1px solid var(--shell-tief)}
+body.lon{--accent-soft:var(--white)}
+.price-table th{background:var(--white)}
+
+/* Gutschein-Kasten: dunkel statt Pfirsich, Knopf in Tangerine */
+.banner{background:var(--slate-deep);color:var(--shell)}
+.banner h2,.banner p,.banner .small{color:var(--shell)}
+.banner .eyebrow{color:var(--pop)}
+
+/* Alle Hauptknöpfe in Tangerine (nicht Kontur-Knöpfe) */
+.btn:not(.ghost),.btn.light:not(.ghost){background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.btn:not(.ghost):hover{background:var(--pop-hover);border-color:var(--pop-hover);color:var(--pop-ink)}
+.btn.ghost:hover{background:var(--pop);border-color:var(--pop);color:var(--pop-ink)}
+.bg-dark .btn.ghost.light,.banner .btn.ghost{color:var(--shell);border-color:var(--shell)}
+
+/* Akzente in Überschriften (zweiter Teil der Überschrift), nicht über dem Startbild */
+h1 em,h2 em{color:var(--pop-hell)}
+.hero-start h1 em{color:#fff}
+.bg-dark h2 em,.banner h2 em{color:var(--pop)}
+
+/* Labels, Nummern, Pfeile, Links */
+.card .tag,.tag{color:var(--pop-text)}
+.steps li::before,.stoff .nr{background:var(--pop);color:var(--pop-ink)}
+a.card:hover{border-color:var(--pop)}
+.card .more,.card .go,a.more{color:var(--pop-text)}
+main p a:not(.btn),main li a:not(.btn){text-decoration-color:var(--pop);text-decoration-thickness:2px;text-underline-offset:3px}
+.faq summary::after{color:var(--pop-text)}
+.site-footer h4{color:var(--pop)}
+.nav a:hover,.nav a[aria-current],.dd-btn:hover,.dd-btn[aria-expanded="true"],.nav .dd-btn[aria-current]{background:var(--shell-tief)}
