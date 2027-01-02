@@ -102,19 +102,10 @@ def infusionen():
         t = a("longevity/nad-infusion/", n) if n == "NAD+" else n
         return f"<b>{t}</b>" + ('<sup><a href="#sterne" style="text-decoration:none">**</a></sup>' if k in AUSFUEHRLICH else "")
 
-    import rahmen as _r
-    if _r.einfach():
-        # Website-Check 02.01.2027: zwei Spalten (Inhalt klein unter dem Namen)
-        zeilen = [f'<tr><td>{name(n, k)}<br><span class="small muted" style="font-weight:400">{i}</span></td>'
-                  f'<td style="white-space:nowrap">{one(C.INFUSIONSPREISE[k])}</td></tr>' for n, i, k in INFUSIONEN]
-        # CoCo 02.01.2027: kein zusätzlicher Knopf in der Mitte der Liste
-        table = (f'<div class="table-wrap"><table class="price-table infusions-kompakt"><tr><th>Infusion und Inhalt</th>'
-                 f'<th>Preis<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr>{"".join(zeilen)}</table></div>')
-    else:
-        rows = "".join(f'<tr><td>{name(n, k)}</td><td style="font-weight:400;white-space:normal">{i}</td>'
-                       f'<td style="white-space:nowrap">{one(C.INFUSIONSPREISE[k])}</td></tr>' for n, i, k in INFUSIONEN)
-        table = (f'<div class="table-wrap"><table class="price-table"><tr><th>Infusion</th><th>Inhalt</th>'
-                 f'<th>Preis<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr>{rows}</table></div>')
+    rows = "".join(f'<tr><td>{name(n, k)}</td><td style="font-weight:400;white-space:normal">{i}</td>'
+                   f'<td style="white-space:nowrap">{one(C.INFUSIONSPREISE[k])}</td></tr>' for n, i, k in INFUSIONEN)
+    table = (f'<div class="table-wrap"><table class="price-table"><tr><th>Infusion</th><th>Inhalt</th>'
+             f'<th>Preis<sup><a href="#sterne" style="text-decoration:none">*</a></sup></th></tr>{rows}</table></div>')
     fh, fld = faq([
         ("Gibt es vor jeder Infusion ein Arztgespräch?", "Ja. Wir sind eine Arztpraxis, deshalb gibt es vor jeder Infusion ein kurzes ärztliches Gespräch. Darauf kann man nicht verzichten. Es ist im Preis enthalten."),
         ("Bei welchen Infusionen ist das Gespräch ausführlicher?", "Bei NAD+. Vor der ersten Infusion führt unsere Ärztin ein ausführliches Aufklärungsgespräch, dafür planen wir beim ersten Termin mehr Zeit ein. Auch das ist im Preis enthalten."),
@@ -362,34 +353,7 @@ def _longevity_entwurf():
 
 
 def longevity():
-    import rahmen as _r
-    body = _longevity_entwurf()
-    if _r.einfach():
-        body = _longevity_einfach(body)
-    return _LZ_CSS + body
-
-
-def _longevity_einfach(body):
-    """Website-Check 02.01.2027: Angebote zuerst (Kompass, Infusionen, Pakete), Wissen zum biologischen Alter danach."""
-    from seiten_pakete import klar
-
-    def schnitt(anfang):
-        i = body.index(anfang)
-        return body[i:body.index('</section>', i) + len('</section>')]
-    hero_ende = body.index('</section>') + len('</section>')
-    kopf = body[:hero_ende]
-    bio = schnitt('<section class="bg-soft" id="biologisches-alter">')
-    warum = schnitt('<section class="bg-white"><div class="wrap"><span class="eyebrow">Warum Longevity</span>')
-    erwartet = schnitt('<section><div class="wrap"><span class="eyebrow">Ablauf</span>')
-    messen = schnitt('<section class="bg-white" id="messen">')
-    auftanken = schnitt('<section id="auftanken">')
-    rest = body[body.index('<section class="bg-white" id="ergaenzen">'):]
-    messen = messen.replace('<h3>Longevity Kompass</h3>', '<h3>Longevity Kompass</h3>' + klar('Longevity Kompass'), 1)
-    messen = messen.replace(' der bessere Start.</p></div>',
-                            ' der bessere Start.</p><p class="small muted" style="margin:10px 0 0">Auch in den Wechseljahren ist der Longevity Kompass ein guter Startpunkt.</p></div>', 1)
-    messen = messen.replace('<span class="eyebrow">Messen</span><h2>Messen. Verstehen.</h2>', '<span class="eyebrow">Dein Einstieg</span><h2>Messen. Verstehen.</h2>', 1)
-    # CoCo 02.01.2027: Paketblock (Kompass-Vergleich und Behandlungspakete) nicht so weit oben
-    return "\n".join([kopf, messen, auftanken, "<!--BILDBAND-->", erwartet, bio, warum, "<!--PAKETE-->", rest])
+    return _LZ_CSS + _longevity_entwurf()
 
 
 def _check_entwurf():

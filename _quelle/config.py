@@ -365,7 +365,3 @@ WISSEN_LIVE = [
 # False = nur Vorschau, der Live-Bau bleibt wie vorher. Erst nach CoCos Ja auf True setzen.
 AUSLAND = {"live": True}  # CoCo OK 02.01.2027 („die englische Seite und Anfahrt ist so ok!“)
 FOTOS["internationale-patienten"] = ("praxis-empfang-schild.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang")
-
-# Vereinfachung für die Personas (Website-Check 02.01.2027): Start, Medizin, Longevity, Infusionen, Kosten, Klartext zu Paketnamen.
-# CoCo 02.01.2027: in der Vorschau umsetzen. Live erst nach ihrer ausdrücklichen Freigabe auf True setzen.
-VEREINFACHUNG = {"live": False}

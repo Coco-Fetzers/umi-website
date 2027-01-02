@@ -128,34 +128,6 @@ GRUPPEN = [
 ]
 
 
-# Klartext zu jedem Paketnamen (Website-Check 02.01.2027, CoCo: Namen bleiben, eine Zeile Klartext immer dazu).
-# Nur mit config.VEREINFACHUNG (Vorschau), live erst nach Freigabe.
-KLARTEXT = {
-    "UMI Kompass Start": "Check-up ohne Labor",
-    "UMI Kompass Plus": "Check-up mit Basislabor",
-    "UMI Kompass Vital": "Check-up mit großem Labor",
-    "Longevity Kompass": "Longevity-Check-up",
-    "Longevity Kompass Plus": "Longevity-Check-up mit Schwermetallen",
-    "Energie-Kompass": "Check-up bei anhaltender Müdigkeit",
-    "Nährstoff-Kompass": "Mikronährstoff-Analyse",
-    "Umwelt-Kompass": "Umweltbelastung prüfen",
-    "Stress-Neustart": "Analyse bei Stress und Erschöpfung",
-    "Darm-Balance": "Darm-Analyse mit Behandlung",
-    "UMI Neustart": "Check-up plus Regenerationskur",
-    "Longevity Aufbruch": "Longevity-Check-up plus erste Behandlungen",
-    "Longevity 365": "Ein Jahr ärztliche Begleitung",
-    "INUSpherese +": "Zwei Behandlungen",
-    "INUSpherese ++": "Drei Behandlungen in zwei Runden",
-}
-
-
-def klar(name, tag="span"):
-    """Klartext-Zeile unter einem Paketnamen (leer, wenn nicht freigeschaltet oder kein Eintrag)."""
-    import rahmen as _r
-    t = KLARTEXT.get(name)
-    return f'<{tag} class="pk-klar">{t}</{tag}>' if t and _r.einfach() else ""
-
-
 def _nb(t):
     return t.replace(" €", "&nbsp;€")
 
@@ -191,7 +163,7 @@ def _karte(name, key, kurz, inhalte, link, linktext, labor=()):
         li += f'<details class="labor"><summary>Diagnostik im Detail</summary>{liste(labor)}{LABOR_500}</details>'
     more = f'<p style="margin-top:auto;padding-top:10px">{a(link, linktext + " →")}</p>' if link else ""
     tag = f'<span class="tag">{PROFIL[name]}</span>' if name in PROFIL else ""
-    return f'<div class="card">{tag}<h3>{name}</h3>{klar(name)}<p>{kurz}</p>{li}<p class="price">{preis_html(name, key)}</p>{more}</div>'
+    return f'<div class="card">{tag}<h3>{name}</h3><p>{kurz}</p>{li}<p class="price">{preis_html(name, key)}</p>{more}</div>'
 
 
 def pakete():
@@ -300,7 +272,7 @@ STUFEN = {
 
 
 def _stufe_kopf(name, key, kurz):
-    return (f'<div class="stufe-kopf"><div><h3>{name}</h3>{klar(name)}<p class="small muted" style="margin:0">{kurz}</p></div>'
+    return (f'<div class="stufe-kopf"><div><h3>{name}</h3><p class="small muted" style="margin:0">{kurz}</p></div>'
             f'<p class="stufe-preis">{preis_html(name, key)}</p></div>')
 
 
@@ -420,7 +392,7 @@ def treppe(schluessel):
     st = t["stufen"]
     karten = ""
     for i, (name, k, stufe, labor, kurz) in enumerate(st):
-        karten += (f'<div class="treppe-karte t{i + 1}"><span class="treppe-stufe">{stufe}</span><h3>{name}</h3>{klar(name)}'
+        karten += (f'<div class="treppe-karte t{i + 1}"><span class="treppe-stufe">{stufe}</span><h3>{name}</h3>'
                    + (f'<p class="treppe-labor"><b>{labor}</b></p>' if labor else '') + f'<p class="small muted">{kurz}</p><p class="price">{preis_html(name, k)}</p></div>')
     kopf = "".join(f"<th>{name.replace(t['kurz'], '')}</th>" for name, *_ in st)
 
@@ -597,8 +569,7 @@ def preisuebersicht():
     labor, checks, therapien, pakete, kurz, infusionen = _listen()
 
     def tab(rows):
-        tr = "".join(f'<tr><td>{a(t, n)}{klar(n)}<span class="small muted">{d}</span></td><td>{p}</td></tr>' if klar(n) else
-                     f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
+        tr = "".join(f'<tr><td>{a(t, n)}<br><span class="small muted">{d}</span></td><td>{p}</td></tr>' for t, n, d, p in rows)
         return f'<table class="price-table" style="margin-top:16px"><tr><th>Angebot</th><th>Preis</th></tr>{tr}</table>'
 
     def abschnitt(anker, eyebrow, h2, intro, rows, bg="", nach=""):
