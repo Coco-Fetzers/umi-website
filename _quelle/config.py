@@ -363,5 +363,5 @@ WISSEN_LIVE = [
 # Seite /internationale-patienten/ und /en/international-patients/, Anfahrt auf /ihr-besuch/, FAQ „Rechnung in
 # anderer Sprache“ auf /kosten/, neuer Sprachhinweis (Rechnungen auf Wunsch in anderen Sprachen).
 # False = nur Vorschau, der Live-Bau bleibt wie vorher. Erst nach CoCos Ja auf True setzen.
-AUSLAND = {"live": False}
+AUSLAND = {"live": True}  # CoCo OK 02.01.2027 („die englische Seite und Anfahrt ist so ok!“)
 FOTOS["internationale-patienten"] = ("praxis-empfang-schild.jpg", "Schild Umweltmedizinisches Institut Stuttgart am Empfang")
